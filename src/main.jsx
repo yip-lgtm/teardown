@@ -18,6 +18,12 @@ const allTopics = chapters.flatMap(chapter => chapter.items.map(([name, detail],
 
 function studyNotes(topic) {
   const text = `${topic.name} ${topic.detail} ${topic.chapterTitle}`;
+  if (topic.name === '蒸汽機車') return {
+    principle: '火箱加熱鍋爐中的水，蒸汽進入汽缸推動活塞。活塞桿帶動曲柄與連桿，將往復運動轉為動輪旋轉，輪緣與鋼軌間的牽引力推動機車前進。',
+    trace: '燃料燃燒 → 鍋爐產生蒸汽 → 汽缸推動活塞 → 曲柄連桿 → 動輪與鋼軌',
+    question: '蒸汽壓力在哪個零件轉換成直線力？曲柄半徑如何影響行程？為什麼動輪需要連桿同步？',
+    concepts: ['熱能轉機械功', '往復轉旋轉', '曲柄連桿', '輪軌牽引'],
+  };
   if (/引擎|蒸汽|渦輪|發電|風車|風機|水力|馬達|電動|燃料|泵|推進|噴射|旋翼|飛機|飛船|火箭/.test(text)) return {
     principle: '將能量來源轉換為可用的機械功，再透過軸、葉片或傳動件傳遞到輸出端。',
     trace: '能源輸入 → 能量轉換 → 旋轉／直線輸出 → 負載',

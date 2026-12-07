@@ -60,7 +60,146 @@ function classify(topic) {
   return 'mechanism';
 }
 
+function buildSteamLocomotive() {
+  const assembly = new THREE.Group();
+  const parts = [];
+  const addPart = (name, group, axis, distance) => {
+    assembly.add(group);
+    parts.push({ name, group, axis: axis.clone().normalize(), distance });
+  };
+
+  const chassis = new THREE.Group();
+  chassis.add(box(5.15, .2, 1.45, DARK, [.1, -.38, 0]));
+  chassis.add(box(5.7, .12, .16, STEEL, [.15, -.89, -.92]));
+  chassis.add(box(5.7, .12, .16, STEEL, [.15, -.89, .92]));
+  for (const x of [-2.2, -1.45, -.7, .05, .8, 1.55, 2.3]) {
+    chassis.add(box(.12, .11, 2.25, GOLD, [x, -1.0, 0]));
+  }
+  addPart('底盤與鐵軌', chassis, new THREE.Vector3(0, -1, 0), .45);
+
+  const boiler = new THREE.Group();
+  boiler.add(cylinder(.53, 2.65, BLUE, [-.28, .82, 0], 'x'));
+  boiler.add(cylinder(.48, .28, STEEL, [-1.62, .82, 0], 'x'));
+  for (const x of [-1.25, -.76, -.27, .22, .71]) {
+    const band = new THREE.Mesh(new THREE.TorusGeometry(.535, .035, 10, 48), GOLD);
+    band.position.set(x, .82, 0); band.rotation.y = Math.PI / 2; boiler.add(band);
+  }
+  boiler.add(cylinder(.21, .26, COPPER, [-.32, 1.43, 0], 'y'));
+  boiler.add(cylinder(.08, .22, STEEL, [-.32, 1.66, 0], 'y'));
+  addPart('鍋爐與蒸汽穹頂', boiler, new THREE.Vector3(0, 1, 0), .8);
+
+  const stack = new THREE.Group();
+  stack.add(cylinder(.15, .48, DARK, [-1.35, 1.32, 0], 'y'));
+  stack.add(cylinder(.23, .13, COPPER, [-1.35, 1.62, 0], 'y'));
+  stack.add(cylinder(.09, .32, STEEL, [-1.35, 1.16, 0], 'y'));
+  addPart('煙室與煙囪', stack, new THREE.Vector3(0, 1, 0), .95);
+
+  const firebox = new THREE.Group();
+  firebox.add(box(.82, .77, 1.08, COPPER, [.75, .66, 0]));
+  firebox.add(box(.5, .38, .08, DARK, [.76, .65, .56]));
+  firebox.add(box(.5, .38, .08, DARK, [.76, .65, -.56]));
+  firebox.add(box(.45, .12, .12, GOLD, [.75, .23, .6]));
+  addPart('火箱與燃燒室', firebox, new THREE.Vector3(0, 1, 0), .68);
+
+  const cab = new THREE.Group();
+  cab.add(box(.95, .13, 1.36, DARK, [1.48, 1.47, 0]));
+  cab.add(box(.13, .92, .13, STEEL, [1.05, .99, -.59]));
+  cab.add(box(.13, .92, .13, STEEL, [1.88, .99, -.59]));
+  cab.add(box(.13, .92, .13, STEEL, [1.05, .99, .59]));
+  cab.add(box(.13, .92, .13, STEEL, [1.88, .99, .59]));
+  cab.add(box(.18, .62, 1.12, BLUE, [1.95, .91, 0]));
+  cab.add(box(.1, .2, .18, GOLD, [1.89, .52, .32]));
+  addPart('駕駛室與車頂', cab, new THREE.Vector3(0, 1, 0), .72);
+
+  const tender = new THREE.Group();
+  tender.add(box(1.14, .82, 1.18, BLUE, [2.7, .24, 0]));
+  tender.add(box(1.02, .12, 1.05, DARK, [2.7, .71, 0]));
+  for (let i = 0; i < 9; i++) {
+    const coal = new THREE.Mesh(new THREE.DodecahedronGeometry(.17 + (i % 3) * .03, 0), DARK);
+    coal.position.set(2.35 + (i % 3) * .32, .84 + (i % 2) * .08, -.3 + Math.floor(i / 3) * .3);
+    coal.castShadow = true; tender.add(coal);
+  }
+  addPart('煤水車', tender, new THREE.Vector3(1, 0, 0), .85);
+
+  const cylinderPair = new THREE.Group();
+  for (const z of [-.79, .79]) {
+    cylinderPair.add(cylinder(.2, .72, STEEL, [-1.07, -.06, z], 'x'));
+    cylinderPair.add(cylinder(.12, .12, COPPER, [-1.18, -.06, z], 'x'));
+    cylinderPair.add(cylinder(.045, .52, GOLD, [-.72, -.06, z], 'x'));
+  }
+  addPart('蒸汽汽缸與活塞桿', cylinderPair, new THREE.Vector3(0, 0, 1), .72);
+
+  const drive = new THREE.Group();
+  const axles = [];
+  for (const x of [-1.55, -.65, .45, 1.48, 2.72]) {
+    const pair = new THREE.Group();
+    const r = (x === -.65 || x === .45) ? .47 : .31;
+    for (const z of [-.77, .77]) {
+      const wheel = new THREE.Mesh(new THREE.TorusGeometry(r - .045, .075, 12, 40), STEEL);
+      wheel.position.set(0, 0, z); pair.add(wheel);
+      pair.add(cylinder(r * .72, .09, DARK, [0, 0, z], 'z'));
+      pair.add(cylinder(.105, 1.6, GOLD, [0, 0, 0], 'z'));
+    }
+    pair.position.set(x, -.59, 0);
+    drive.add(pair); axles.push({ pair, x });
+  }
+  const sideRods = [];
+  for (const z of [-.91, .91]) {
+    const rod = rodBetween([-.65, -.59, z], [.45, -.59, z], .055, LIME);
+    drive.add(rod); sideRods.push({ rod, z });
+    drive.add(cylinder(.11, .1, COPPER, [-.65, -.59, z], 'z'));
+    drive.add(cylinder(.11, .1, COPPER, [.45, -.59, z], 'z'));
+  }
+  addPart('動輪、輪軸與連桿', drive, new THREE.Vector3(0, 0, 1), .95);
+
+  const pistonSliders = [];
+  const pistonLinks = [];
+  const pistons = new THREE.Group();
+  for (const z of [-.79, .79]) {
+    const slider = new THREE.Group();
+    slider.add(cylinder(.105, .18, GOLD, [0, 0, 0], 'x'));
+    slider.add(cylinder(.045, .46, STEEL, [.28, 0, 0], 'x'));
+    slider.position.set(-1.28, -.06, z);
+    pistons.add(slider); pistonSliders.push(slider);
+    const link = rodBetween([-1.0, -.06, z], [-.45, -.36, z], .035, COPPER);
+    link.userData.baseLength = link.geometry.parameters.height;
+    pistons.add(link); pistonLinks.push({ link, z });
+  }
+  addPart('雙側活塞滑塊', pistons, new THREE.Vector3(-1, 0, 0), .75);
+
+  const update = time => {
+    const theta = time * 1.6;
+    axles.forEach(({ pair }) => { pair.rotation.z = theta; });
+    for (const { rod, z } of sideRods) {
+      const left = new THREE.Vector3(-.65 + .23 * Math.cos(theta), -.59 + .23 * Math.sin(theta), z);
+      const right = new THREE.Vector3(.45 + .23 * Math.cos(theta), -.59 + .23 * Math.sin(theta), z);
+      const delta = right.clone().sub(left);
+      rod.position.copy(left).add(right).multiplyScalar(.5);
+      rod.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), delta.normalize());
+    }
+    pistonSliders.forEach((slider, i) => {
+      const crankX = -.65 + .23 * Math.cos(theta);
+      const crankY = -.59 + .23 * Math.sin(theta);
+      const vertical = crankY - (-.06);
+      const rodLength = .82;
+      const horizontal = Math.sqrt(Math.max(.01, rodLength * rodLength - vertical * vertical));
+      const pistonX = crankX - horizontal - .28;
+      slider.position.x = pistonX;
+      const { link, z } = pistonLinks[i];
+      const start = new THREE.Vector3(pistonX + .28, -.06, z);
+      const end = new THREE.Vector3(crankX, crankY, z);
+      const delta = end.clone().sub(start);
+      link.position.copy(start).add(end).multiplyScalar(.5);
+      link.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), delta.clone().normalize());
+      link.scale.y = delta.length() / link.userData.baseLength;
+    });
+  };
+  update(0);
+  return { assembly, parts, moving: [], kind: 'steam', update };
+}
+
 function buildAssembly(topic) {
+  if (topic.chapter === 1 && topic.name === '蒸汽機車') return buildSteamLocomotive();
   const kind = classify(topic);
   const assembly = new THREE.Group();
   const moving = [];
@@ -162,14 +301,32 @@ function buildAssembly(topic) {
 export default function MechanismViewer({ topic }) {
   const host = useRef(null);
   const mechanics = useRef(null);
+  const runningRef = useRef(true);
   const [explosion, setExplosion] = useState(0);
   const [running, setRunning] = useState(true);
   const [resetView, setResetView] = useState(0);
   const [selectedPart, setSelectedPart] = useState('');
+  const [steamPhase, setSteamPhase] = useState(0);
+  const [partNames, setPartNames] = useState([]);
+  const isSteam = topic.chapter === 1 && topic.name === '蒸汽機車';
+  const steamSteps = [
+    ['燃燒加熱', '火箱燃燒燃料，熱量傳給鍋爐中的水。'],
+    ['蒸汽建立壓力', '高溫蒸汽由鍋爐導入汽缸，作用在活塞上。'],
+    ['活塞往復運動', '蒸汽推動活塞，活塞桿沿汽缸方向前後移動。'],
+    ['連桿帶動動輪', '曲柄與連桿把往復位移轉成車輪旋轉，輪緣推動鋼軌上的機車。'],
+  ];
+
+  useEffect(() => { runningRef.current = running; }, [running]);
+  useEffect(() => {
+    setSteamPhase(0);
+    if (!isSteam || !running) return undefined;
+    const timer = window.setInterval(() => setSteamPhase(value => (value + 1) % 4), 3000);
+    return () => window.clearInterval(timer);
+  }, [topic.id, isSteam, running]);
 
   useEffect(() => {
     if (!host.current) return undefined;
-    setExplosion(0); setSelectedPart(''); setRunning(true);
+    setExplosion(0); setSelectedPart(''); setRunning(true); setPartNames([]);
     const root = host.current;
     const scene = new THREE.Scene();
     scene.background = new THREE.Color('#111410');
@@ -194,17 +351,19 @@ export default function MechanismViewer({ topic }) {
     const grid = new THREE.GridHelper(20, 40, '#48513c', '#252a22'); grid.position.y = -1.08; scene.add(grid);
     const floor = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), mat('#151813', .18, .86));
     floor.rotation.x = -Math.PI / 2; floor.position.y = -1.1; floor.receiveShadow = true; scene.add(floor);
-    const { assembly, parts, moving } = buildAssembly(topic);
-    mechanics.current = { parts, moving };
+    const { assembly, parts, moving, update } = buildAssembly(topic);
+    setPartNames(parts.map(part => part.name));
+    mechanics.current = { parts, moving, update };
     scene.add(assembly);
     let frame;
     const clock = new THREE.Clock();
     const animate = () => {
       frame = requestAnimationFrame(animate);
       const delta = Math.min(clock.getDelta(), .05);
-      if (running) {
+      if (runningRef.current) {
         moving.forEach((piece, i) => { piece.rotation.y += delta * (i % 2 ? -1 : 1) * .68; });
-        assembly.rotation.y += delta * .08;
+        if (update) update(clock.elapsedTime);
+        else assembly.rotation.y += delta * .08;
       }
       controls.update();
       renderer.render(scene, camera);
@@ -223,7 +382,6 @@ export default function MechanismViewer({ topic }) {
     });
   }, [explosion, topic.id]);
 
-  const partNames = mechanics.current?.parts.map(p => p.name) || [];
   return <div className="viewer-shell">
     <div className="viewer-topline"><span><i/> 3D 機構模擬器</span><span>章節 {String(topic.chapter).padStart(2, '0')} / {String(topic.number).padStart(2, '0')}</span></div>
     <div className="viewer-stage" ref={host}>
@@ -234,6 +392,7 @@ export default function MechanismViewer({ topic }) {
     </div>
     <div className="exploder-control"><div className="range-label"><label htmlFor="explosion">拆解程度</label><span>{explosion}%</span></div><input id="explosion" type="range" min="0" max="100" value={explosion} onChange={e => setExplosion(Number(e.target.value))}/><div className="range-ends"><span>組裝</span><span>逐件拆開</span></div></div>
     <div className="viewer-part-list"><div className="parts-title"><Scan size={14}/> 模型零件 <span>點選以選取</span></div><div className="part-chips">{partNames.map(name => <button key={name} className={selectedPart === name ? 'selected' : ''} onClick={() => setSelectedPart(selectedPart === name ? '' : name)}>{selectedPart === name && <i/>}{name}</button>)}</div></div>
+    {isSteam && <div className="steam-cycle"><div className="steam-cycle-head"><span>蒸汽動力循環</span><span>動畫步驟 {steamPhase + 1} / 4</span></div><div className="steam-cycle-track">{steamSteps.map(([title], index) => <button key={title} className={steamPhase === index ? 'active' : ''} onClick={() => setSteamPhase(index)}><i>{String(index + 1).padStart(2, '0')}</i><span>{title}</span></button>)}</div><p><b>{steamSteps[steamPhase][0]}：</b>{steamSteps[steamPhase][1]}</p></div>}
     <p className="viewer-disclaimer">教學示意模型；不代表實物比例、製造尺寸或工程級物理分析。</p>
   </div>;
 }
