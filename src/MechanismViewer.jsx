@@ -60,6 +60,147 @@ function classify(topic) {
   return 'mechanism';
 }
 
+function longestAxis(size) {
+  return size.indexOf(Math.max(...size));
+}
+
+function shortestAxis(size) {
+  return size.indexOf(Math.min(...size));
+}
+
+function orientAlongAxis(object, axis) {
+  if (axis === 0) object.rotation.z = Math.PI / 2;
+  if (axis === 2) object.rotation.x = Math.PI / 2;
+  return object;
+}
+
+function makeProfileObject(part, material) {
+  const size = part.scale.map(value => Math.max(.04, Math.abs(value)));
+  let object;
+  if (part.geometry === 'sphere') {
+    object = new THREE.Mesh(new THREE.SphereGeometry(.5, 32, 20), material);
+    object.scale.set(...size);
+  } else if (part.geometry === 'torus' || part.geometry === 'belt') {
+    object = new THREE.Mesh(new THREE.TorusGeometry(.38, .12, 12, 48), material);
+    object.scale.set(size[0], size[1], size[2] / .24);
+  } else if (part.geometry === 'spring') {
+    const points = [];
+    for (let i = 0; i <= 120; i++) {
+      const t = i / 120, angle = t * Math.PI * 16;
+      points.push(new THREE.Vector3(.28 * Math.cos(angle), t - .5, .28 * Math.sin(angle)));
+    }
+    const curve = new THREE.CatmullRomCurve3(points);
+    object = new THREE.Mesh(new THREE.TubeGeometry(curve, 120, .035, 8, false), material);
+    object.scale.set(size[0] / .6, size[1], size[2] / .6);
+  } else if (part.geometry === 'gear') {
+    const axis = shortestAxis(size);
+    const radial = size.filter((_, index) => index !== axis);
+    object = makeGear(Math.max(...radial) * .48, size[axis], 14, material);
+    orientAlongAxis(object, axis);
+  } else if (part.geometry === 'wing') {
+    const shape = new THREE.Shape();
+    shape.moveTo(-.5, -.16); shape.lineTo(.5, -.5); shape.lineTo(.34, .5); shape.lineTo(-.2, .48); shape.closePath();
+    object = new THREE.Mesh(new THREE.ShapeGeometry(shape), material);
+    object.rotation.x = -Math.PI / 2;
+    object.scale.set(size[0], size[2], size[1]);
+  } else if (part.geometry === 'propeller') {
+    object = new THREE.Group();
+    const axis = shortestAxis(size), radius = Math.max(...size.filter((_, index) => index !== axis)) * .43;
+    object.add(cylinder(Math.min(size[axis] * .55, .18), size[axis], material, [0, 0, 0], 'y'));
+    for (let i = 0; i < 3; i++) {
+      const blade = box(radius * 1.45, Math.max(.06, size[axis] * .28), Math.max(.05, radius * .2), material);
+      blade.position.x = radius * .52;
+      blade.rotation.y = i * Math.PI * 2 / 3;
+      object.add(blade);
+    }
+    orientAlongAxis(object, axis);
+    object.scale.set(size[0] / Math.max(...size), size[1] / Math.max(...size), size[2] / Math.max(...size));
+  } else if (part.geometry === 'hull' || part.geometry === 'capsule') {
+    const axis = longestAxis(size);
+    const mappedScale = axis === 0 ? [size[1], size[0], size[2]] : axis === 2 ? [size[0], size[2], size[1]] : size;
+    object = new THREE.Mesh(new THREE.CapsuleGeometry(.32, .36, 5, 16), material);
+    object.scale.set(...mappedScale);
+    orientAlongAxis(object, axis);
+  } else if (part.geometry === 'cone') {
+    const axis = longestAxis(size);
+    const mappedScale = axis === 0 ? [size[1], size[0], size[2]] : axis === 2 ? [size[0], size[2], size[1]] : size;
+    object = new THREE.Mesh(new THREE.ConeGeometry(.5, 1, 32), material);
+    object.scale.set(...mappedScale);
+    orientAlongAxis(object, axis);
+  } else if (part.geometry === 'cylinder' || part.geometry === 'pipe' || part.geometry === 'rod' || part.geometry === 'disc') {
+    const axis = part.geometry === 'disc' ? shortestAxis(size) : longestAxis(size);
+    const mappedScale = axis === 0 ? [size[1], size[0], size[2]] : axis === 2 ? [size[0], size[2], size[1]] : size;
+    if (part.geometry === 'pipe') {
+      const group = new THREE.Group();
+      const tubeMat = material.clone(); tubeMat.side = THREE.DoubleSide;
+      group.add(new THREE.Mesh(new THREE.CylinderGeometry(.47, .47, 1, 32, 1, true), tubeMat));
+      for (const y of [-.5, .5]) {
+        const rim = new THREE.Mesh(new THREE.TorusGeometry(.47, .04, 8, 32), material);
+        rim.position.y = y; group.add(rim);
+      }
+      object = group;
+    } else {
+      object = new THREE.Mesh(new THREE.CylinderGeometry(.5, .5, 1, 32), material);
+    }
+    object.scale.set(...mappedScale);
+    orientAlongAxis(object, axis);
+  } else {
+    object = box(size[0], size[1], size[2], material);
+  }
+  object.traverse?.(child => { if (child.isMesh) { child.castShadow = true; child.receiveShadow = true; } });
+  if (object.isMesh) { object.castShadow = true; object.receiveShadow = true; }
+  return object;
+}
+
+function buildProfileAssembly(profile) {
+  const assembly = new THREE.Group();
+  let explosionProgress = 0;
+  const parts = profile.parts.map(part => {
+    const group = new THREE.Group();
+    const material = new THREE.MeshStandardMaterial({ color: part.color || '#8c989f', metalness: .56, roughness: .35 });
+    group.add(makeProfileObject(part, material));
+    const basePosition = new THREE.Vector3(...part.position);
+    group.position.copy(basePosition);
+    assembly.add(group);
+    return {
+      id: part.id,
+      name: part.label,
+      group,
+      basePosition,
+      explodeOffset: new THREE.Vector3(...part.explodeOffset),
+      explodeIndex: profile.explodedSequence.indexOf(part.id),
+      distance: 1,
+      motions: profile.motionPlans.filter(motion => motion.partId === part.id),
+      baseScale: group.scale.clone(),
+    };
+  });
+  const update = time => {
+    for (const part of parts) {
+      const explodeAmount = Math.min(1, Math.max(0, explosionProgress * parts.length - Math.max(0, part.explodeIndex)));
+      part.group.position.copy(part.basePosition).addScaledVector(part.explodeOffset, explodeAmount);
+      part.group.scale.copy(part.baseScale);
+      part.group.quaternion.identity();
+      for (const motion of part.motions) {
+        const axis = new THREE.Vector3(...motion.axis).normalize();
+        const wave = Math.sin(time * motion.rate);
+        if (motion.mode === 'rotate') {
+          part.group.quaternion.multiply(new THREE.Quaternion().setFromAxisAngle(axis, time * motion.rate * motion.amplitude));
+        } else if (motion.mode === 'swing') {
+          part.group.quaternion.multiply(new THREE.Quaternion().setFromAxisAngle(axis, wave * motion.amplitude));
+        } else if (motion.mode === 'flow') {
+          part.group.position.addScaledVector(axis, ((time * motion.rate) % 1 - .5) * motion.amplitude);
+        } else if (motion.mode === 'oscillate' || motion.mode === 'translate') {
+          part.group.position.addScaledVector(axis, wave * motion.amplitude);
+        } else if (motion.mode === 'pulse' || motion.mode === 'inflate') {
+          const factor = Math.max(.2, 1 + wave * Math.min(.7, motion.amplitude));
+          part.group.scale.multiplyScalar(factor);
+        }
+      }
+    }
+  };
+  return { assembly, parts, moving: [], update, kind: 'profile', setExplosion: value => { explosionProgress = value / 100; } };
+}
+
 function buildSteamLocomotive() {
   const assembly = new THREE.Group();
   const parts = [];
@@ -198,8 +339,9 @@ function buildSteamLocomotive() {
   return { assembly, parts, moving: [], kind: 'steam', update };
 }
 
-function buildAssembly(topic) {
+function buildAssembly(topic, profile) {
   if (topic.chapter === 1 && topic.name === '蒸汽機車') return buildSteamLocomotive();
+  if (profile?.parts?.length) return buildProfileAssembly(profile);
   const kind = classify(topic);
   const assembly = new THREE.Group();
   const moving = [];
@@ -298,7 +440,7 @@ function buildAssembly(topic) {
   return { assembly, parts, moving, kind };
 }
 
-export default function MechanismViewer({ topic }) {
+export default function MechanismViewer({ topic, profile }) {
   const host = useRef(null);
   const mechanics = useRef(null);
   const runningRef = useRef(true);
@@ -317,12 +459,15 @@ export default function MechanismViewer({ topic }) {
   ];
 
   useEffect(() => { runningRef.current = running; }, [running]);
+  const animationSteps = isSteam
+    ? steamSteps.map(([title, explanation]) => ({ title, explanation, activeParts: [] }))
+    : (profile?.animationStages || []);
   useEffect(() => {
     setSteamPhase(0);
-    if (!isSteam || !running) return undefined;
-    const timer = window.setInterval(() => setSteamPhase(value => (value + 1) % 4), 3000);
+    if (!animationSteps.length || !running) return undefined;
+    const timer = window.setInterval(() => setSteamPhase(value => (value + 1) % animationSteps.length), 3000);
     return () => window.clearInterval(timer);
-  }, [topic.id, isSteam, running]);
+  }, [topic.id, isSteam, running, profile]);
 
   useEffect(() => {
     if (!host.current) return undefined;
@@ -351,9 +496,10 @@ export default function MechanismViewer({ topic }) {
     const grid = new THREE.GridHelper(20, 40, '#48513c', '#252a22'); grid.position.y = -1.08; scene.add(grid);
     const floor = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), mat('#151813', .18, .86));
     floor.rotation.x = -Math.PI / 2; floor.position.y = -1.1; floor.receiveShadow = true; scene.add(floor);
-    const { assembly, parts, moving, update } = buildAssembly(topic);
+    const built = buildAssembly(topic, profile);
+    const { assembly, parts, moving, update } = built;
     setPartNames(parts.map(part => part.name));
-    mechanics.current = { parts, moving, update };
+    mechanics.current = { parts, moving, update, setExplosion: built.setExplosion };
     scene.add(assembly);
     let frame;
     const clock = new THREE.Clock();
@@ -372,15 +518,25 @@ export default function MechanismViewer({ topic }) {
     const resize = () => { if (!root.clientWidth || !root.clientHeight) return; camera.aspect = root.clientWidth / root.clientHeight; camera.updateProjectionMatrix(); renderer.setSize(root.clientWidth, root.clientHeight); };
     const observer = new ResizeObserver(resize); observer.observe(root);
     return () => { cancelAnimationFrame(frame); observer.disconnect(); controls.dispose(); renderer.dispose(); if (renderer.domElement.parentNode === root) root.removeChild(renderer.domElement); scene.traverse(obj => { if (obj.isMesh) { obj.geometry.dispose(); if (Array.isArray(obj.material)) obj.material.forEach(m => m.dispose()); else obj.material.dispose(); } }); mechanics.current = null; };
-  }, [topic.id, resetView]);
+  }, [topic.id, resetView, profile]);
 
   useEffect(() => {
     if (!mechanics.current) return;
+    mechanics.current.setExplosion?.(explosion);
     mechanics.current.parts.forEach((part, index) => {
-      const amount = explosion / 100 * part.distance;
-      part.group.position.copy(part.axis.clone().multiplyScalar(amount));
+      const progress = explosion / 100;
+      const amount = progress * part.distance;
+      if (part.explodeOffset && part.basePosition) {
+        const staged = part.explodeIndex == null ? progress : Math.min(1, Math.max(0, progress * mechanics.current.parts.length - Math.max(0, part.explodeIndex)));
+        part.group.position.copy(part.basePosition).addScaledVector(part.explodeOffset, staged);
+      } else {
+        part.group.position.copy(part.axis.clone().multiplyScalar(amount));
+      }
     });
   }, [explosion, topic.id]);
+
+  const activeStage = animationSteps[steamPhase];
+  const activePartLabels = new Set((profile?.parts || []).filter(part => activeStage?.activeParts?.includes(part.id)).map(part => part.label));
 
   return <div className="viewer-shell">
     <div className="viewer-topline"><span><i/> 3D 機構模擬器</span><span>章節 {String(topic.chapter).padStart(2, '0')} / {String(topic.number).padStart(2, '0')}</span></div>
@@ -391,8 +547,8 @@ export default function MechanismViewer({ topic }) {
       <div className="viewer-tools"><button aria-label="切換動畫" onClick={() => setRunning(!running)}>{running ? <Pause size={15}/> : <Play size={15}/>}</button><button aria-label="重設視角" onClick={() => setResetView(value => value + 1)}><RotateCcw size={15}/></button><span><ZoomIn size={14}/> 滾輪縮放</span></div>
     </div>
     <div className="exploder-control"><div className="range-label"><label htmlFor="explosion">拆解程度</label><span>{explosion}%</span></div><input id="explosion" type="range" min="0" max="100" value={explosion} onChange={e => setExplosion(Number(e.target.value))}/><div className="range-ends"><span>組裝</span><span>逐件拆開</span></div></div>
-    <div className="viewer-part-list"><div className="parts-title"><Scan size={14}/> 模型零件 <span>點選以選取</span></div><div className="part-chips">{partNames.map(name => <button key={name} className={selectedPart === name ? 'selected' : ''} onClick={() => setSelectedPart(selectedPart === name ? '' : name)}>{selectedPart === name && <i/>}{name}</button>)}</div></div>
-    {isSteam && <div className="steam-cycle"><div className="steam-cycle-head"><span>蒸汽動力循環</span><span>動畫步驟 {steamPhase + 1} / 4</span></div><div className="steam-cycle-track">{steamSteps.map(([title], index) => <button key={title} className={steamPhase === index ? 'active' : ''} onClick={() => setSteamPhase(index)}><i>{String(index + 1).padStart(2, '0')}</i><span>{title}</span></button>)}</div><p><b>{steamSteps[steamPhase][0]}：</b>{steamSteps[steamPhase][1]}</p></div>}
+    <div className="viewer-part-list"><div className="parts-title"><Scan size={14}/> 模型零件 <span>點選以選取</span></div><div className="part-chips">{partNames.map(name => <button key={name} className={`${selectedPart === name ? 'selected ' : ''}${activePartLabels.has(name) ? 'stage-active' : ''}`} onClick={() => setSelectedPart(selectedPart === name ? '' : name)}>{selectedPart === name && <i/>}{name}</button>)}</div></div>
+    {activeStage && <div className="steam-cycle"><div className="steam-cycle-head"><span>{isSteam ? '蒸汽動力循環' : '機構運作循環'}</span><span>動畫步驟 {steamPhase + 1} / {animationSteps.length}</span></div><div className="steam-cycle-track">{animationSteps.map((step, index) => <button key={step.title} className={steamPhase === index ? 'active' : ''} onClick={() => setSteamPhase(index)}><i>{String(index + 1).padStart(2, '0')}</i><span>{step.title}</span></button>)}</div><p><b>{activeStage.title}：</b>{activeStage.explanation}</p></div>}
     <p className="viewer-disclaimer">教學示意模型；不代表實物比例、製造尺寸或工程級物理分析。</p>
   </div>;
 }
