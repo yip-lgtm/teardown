@@ -1,115 +1,171 @@
 {
   "id": "9-5",
-  "title": "短翼飛機",
+  "title": "Short-Wing Aircraft",
   "equations": [
     {
-      "name": "主翼升力的動壓模型",
+      "name": "Dynamic-Pressure Model of Main-Wing Lift",
       "equation": "L = ½ρV²SC_L",
       "variables": [
-        {"symbol": "L", "meaning": "主翼氣動升力（模型中的垂直氣動力分量）", "unit": "N"},
-        {"symbol": "ρ", "meaning": "未受擾動來流的空氣密度", "unit": "kg/m³"},
-        {"symbol": "V", "meaning": "主翼相對來流速度", "unit": "m/s"},
-        {"symbol": "S", "meaning": "用於升力係數定義的參考翼面積", "unit": "m²"},
-        {"symbol": "C_L", "meaning": "依翼型、迎角與流況而定的無因次升力係數", "unit": "1"}
+        {
+          "symbol": "L",
+          "meaning": "Main-wing aerodynamic lift (the vertical aerodynamic force component in the model)",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Air density in the undisturbed freestream",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "V",
+          "meaning": "Freestream velocity relative to the main wing",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "S",
+          "meaning": "Reference wing area used to define the lift coefficient",
+          "unit": "m²"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "Dimensionless lift coefficient, depending on airfoil, angle of attack, and flow conditions",
+          "unit": "1"
+        }
       ],
-      "assumptions": "此為定常、低速、連續流體的升力尺度模型，假設密度及參考速度可代表來流，且 C_L 已由適用的氣動資料或模型指定。短展弦比可能使翼尖渦與三維效應更顯著，不能由短翼外觀直接推定 C_L 或真實升力；失速、強烈非定常流、地面效應或壓縮性效應下，簡化估算可能失效。",
+      "assumptions": "This is a lift-scaling model for steady, low-speed, continuous flow. It assumes that the density and reference velocity are representative of the freestream, and that C_L has been specified using applicable aerodynamic data or a model. A low aspect ratio may make wingtip vortices and three-dimensional effects more pronounced; C_L or the actual lift cannot be inferred from the short-wing appearance alone. Simplified estimates may fail under stall, strongly unsteady flow, ground effect, or compressibility effects.",
       "workedExample": {
-        "question": "作為教學假設，若空氣密度取 1.20 kg/m³、來流速度 18.0 m/s、參考翼面積 0.80 m²、升力係數 0.50，模型升力為多少？",
+        "question": "As a teaching assumption, if the air density is 1.20 kg/m³, the freestream velocity is 18.0 m/s, the reference wing area is 0.80 m², and the lift coefficient is 0.50, what is the model lift?",
         "steps": [
-          "先算動壓：q = ½ρV² = 0.5 × 1.20 × (18.0)² = 194.4 Pa。",
-          "代入升力式：L = qSC_L = 194.4 × 0.80 × 0.50 = 77.76 N。"
+          "First calculate the dynamic pressure: q = ½ρV² = 0.5 × 1.20 × (18.0)² = 194.4 Pa.",
+          "Substitute into the lift equation: L = qSC_L = 194.4 × 0.80 × 0.50 = 77.76 N."
         ],
-        "answer": "模型升力為 77.76 N（約 77.8 N）；這些是假設教學值，不代表特定飛機的性能。"
+        "answer": "The model lift is 77.76 N (about 77.8 N); these are assumed teaching values and do not represent the performance of any particular aircraft."
       }
     },
     {
-      "name": "螺旋槳氣流的軸向動量推力",
+      "name": "Axial Momentum Thrust from Propeller-Driven Flow",
       "equation": "T = ṁ(V_out − V_in)",
       "variables": [
-        {"symbol": "T", "meaning": "由軸向氣流動量變化所對應的推力", "unit": "N"},
-        {"symbol": "ṁ", "meaning": "穿過推進控制體的空氣質量流率", "unit": "kg/s"},
-        {"symbol": "V_in", "meaning": "控制體入口處空氣的軸向速度", "unit": "m/s"},
-        {"symbol": "V_out", "meaning": "控制體出口處空氣的軸向速度", "unit": "m/s"}
+        {
+          "symbol": "T",
+          "meaning": "Thrust corresponding to the change in axial airflow momentum",
+          "unit": "N"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Air mass flow rate through the propulsion control volume",
+          "unit": "kg/s"
+        },
+        {
+          "symbol": "V_in",
+          "meaning": "Axial air velocity at the control-volume inlet",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "V_out",
+          "meaning": "Axial air velocity at the control-volume outlet",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "此式是沿螺旋槳軸向的一維穩態動量守恆簡化，假設質量流率穩定，且壓力推力、流場旋流、非均勻速度分布及機身干擾可忽略或另行處理。它說明空氣向後獲得動量與飛機向前受力的關係，不提供螺旋槳幾何、動力艙型式或特定飛機推力性能。",
+      "assumptions": "This equation is a simplified one-dimensional, steady momentum-conservation model along the propeller axis. It assumes a steady mass flow rate and that pressure thrust, flow swirl, nonuniform velocity distribution, and fuselage interference are negligible or handled separately. It explains the relationship between air gaining momentum rearward and the aircraft experiencing a forward force; it does not specify propeller geometry, powerplant configuration, or the thrust performance of a particular aircraft.",
       "workedExample": {
-        "question": "假設某教學控制體的空氣質量流率為 0.35 kg/s，入口軸向速度為 4.0 m/s，出口軸向速度為 16.0 m/s，簡化模型的推力是多少？",
+        "question": "Suppose the air mass flow rate through a teaching control volume is 0.35 kg/s, the inlet axial velocity is 4.0 m/s, and the outlet axial velocity is 16.0 m/s. What is the thrust in the simplified model?",
         "steps": [
-          "計算空氣軸向速度增量：ΔV = V_out − V_in = 16.0 − 4.0 = 12.0 m/s。",
-          "代入動量式：T = ṁΔV = 0.35 × 12.0 = 4.2 kg·m/s²。"
+          "Calculate the change in axial air velocity: ΔV = V_out − V_in = 16.0 − 4.0 = 12.0 m/s.",
+          "Substitute into the momentum equation: T = ṁΔV = 0.35 × 12.0 = 4.2 kg·m/s²."
         ],
-        "answer": "簡化軸向推力為 4.2 N；這是任意設定的教學例，不是實機參數。"
+        "answer": "The simplified axial thrust is 4.2 N; this is an arbitrarily specified teaching example, not a real-aircraft parameter."
       }
     },
     {
-      "name": "穩定直線飛行的力與俯仰力矩平衡",
-      "equation": "ΣF_x = T − D = 0；ΣF_z = L − W = 0；ΣM_y = 0",
+      "name": "Force and Pitch-Moment Equilibrium in Steady, Straight Flight",
+      "equation": "ΣF_x = T − D = 0;ΣF_z = L − W = 0;ΣM_y = 0",
       "variables": [
-        {"symbol": "T", "meaning": "沿前進方向的推力", "unit": "N"},
-        {"symbol": "D", "meaning": "沿前進方向反向的總阻力", "unit": "N"},
-        {"symbol": "L", "meaning": "向上的總氣動力近似值", "unit": "N"},
-        {"symbol": "W", "meaning": "重力，W = mg", "unit": "N"},
-        {"symbol": "M_y", "meaning": "繞橫向軸的俯仰力矩合量", "unit": "N·m"}
+        {
+          "symbol": "T",
+          "meaning": "Thrust in the direction of travel",
+          "unit": "N"
+        },
+        {
+          "symbol": "D",
+          "meaning": "Total drag opposing the direction of travel",
+          "unit": "N"
+        },
+        {
+          "symbol": "L",
+          "meaning": "Approximate total upward aerodynamic force",
+          "unit": "N"
+        },
+        {
+          "symbol": "W",
+          "meaning": "Weight, W = mg",
+          "unit": "N"
+        },
+        {
+          "symbol": "M_y",
+          "meaning": "Net pitch moment about the lateral axis",
+          "unit": "N·m"
+        }
       ],
-      "assumptions": "這組平衡關係適用於近似定常、直線、水平且姿態不變的概念飛行狀態，並以機體軸近似前進與垂直方向；水平尾翼對俯仰力矩的貢獻須與其他力矩合計為零。若有加速、爬升、轉彎或角加速度，合力或合力矩一般不為零；起落架只在接地時提供支承反力，不能當作飛行升力來源。",
+      "assumptions": "These equilibrium relationships apply to an approximately steady, straight, level conceptual flight condition with unchanged attitude, and treat the body axes as approximations of the forward and vertical directions. The horizontal tail's contribution to pitch moment must sum to zero with the other moments. During acceleration, climb, turning, or angular acceleration, the net force or moment is generally nonzero. The landing gear provides a support reaction only when in contact with the ground; it cannot be treated as a source of in-flight lift.",
       "workedExample": {
-        "question": "某純教學的穩定水平飛行情境假設重量為 90 N、阻力為 12 N，並假設水平尾翼的力臂為 0.60 m、其力對重心產生 3.0 N·m 的俯仰力矩。依簡化平衡，推力、升力及抵銷該力矩所需的尾翼力大小為何？",
+        "question": "In a purely instructional steady, level-flight scenario, suppose the weight is 90 N and the drag is 12 N. Also suppose the horizontal tail has a moment arm of 0.60 m and its force produces a pitch moment of 3.0 N·m about the center of gravity. According to the simplified equilibrium, what are the thrust, lift, and magnitude of the tail force needed to counteract that moment?",
         "steps": [
-          "水平力平衡給出 T − D = 0，因此 T = D = 12 N；垂直力平衡給出 L − W = 0，因此 L = W = 90 N。",
-          "以力矩大小關係 |M| = |F|ℓ 計算尾翼力：|F_tail| = 3.0 N·m ÷ 0.60 m = 5.0 N，方向須與已知力矩相反。"
+          "Horizontal force equilibrium gives T − D = 0, so T = D = 12 N; vertical force equilibrium gives L − W = 0, so L = W = 90 N.",
+          "Calculate the tail force using the moment-magnitude relationship |M| = |F|ℓ: |F_tail| = 3.0 N·m ÷ 0.60 m = 5.0 N. Its direction must oppose the known moment."
         ],
-        "answer": "簡化平衡所需推力為 12 N、升力為 90 N；若尾翼是唯一抵銷該指定力矩的來源，其力大小為 5.0 N。數值僅為教學假設，不代表特定機型。"
+        "answer": "The simplified equilibrium requires a thrust of 12 N and a lift of 90 N; if the tail is the only source counteracting the specified moment, its force magnitude is 5.0 N. These values are teaching assumptions only and do not represent a particular aircraft type."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能觀察拆解模型，指出短翼主翼、機身、螺旋槳、尾翼和起落架各自位置，並用推、托、支撐等詞描述不同功能。",
-      "prerequisites": "能辨認前後、左右、上方與下方，並理解物體可以受到不同方向的推力或支撐。",
-      "lesson": "動力艙帶動螺旋槳旋轉，螺旋槳把空氣向後推，飛機因此受到向前的作用。飛機前進時，主翼與氣流作用，形成大致向上的氣動力；這與螺旋槳的推力不是同一件事。水平尾翼和垂直安定面協助穩定，起落架則在地面支承飛機。",
-      "activity": "以手指沿模型依序指出動力艙、螺旋槳、主翼與起落架，替每個零件貼上「推進」「受流」「穩定」或「地面支承」標籤，再用箭頭畫出向前氣流反作用與向上升力方向。",
-      "challenge": "假設螺旋槳停轉但模型仍向前移動，說明主翼是否仍可能受到氣流作用，並解釋起落架為何不能取代主翼提供飛行升力。"
+      "level": "Elementary School",
+      "objective": "Can observe a disassembled model, identify the locations of the short-wing main wing, fuselage, propeller, tail, and landing gear, and describe their different functions using words such as push, support, and hold up.",
+      "prerequisites": "Can identify front, back, left, right, above, and below, and understand that an object can experience pushes or support in different directions.",
+      "lesson": "The powerplant drives the propeller, which pushes air backward; the aircraft consequently experiences a forward force. As the aircraft moves forward, the main wing interacts with the airflow to produce an approximately upward aerodynamic force. This is not the same thing as propeller thrust. The horizontal tail and vertical stabilizer help stabilize the aircraft, while the landing gear supports it on the ground.",
+      "activity": "Use a finger to point along the model in sequence to the powerplant, propeller, main wing, and landing gear. Label each part “propulsion,” “interacts with airflow,” “stability,” or “ground support,” then draw arrows to show the reaction to the rearward airflow and the upward lift direction.",
+      "challenge": "Suppose the propeller has stopped rotating but the model is still moving forward. Explain whether the main wing may still interact with the airflow, and why the landing gear cannot replace the main wing in providing in-flight lift."
     },
     {
-      "level": "國中",
-      "objective": "能以比例推理與簡單代入，說明速度、參考翼面積和升力係數如何影響升力模型，並分辨推力和升力。",
-      "prerequisites": "已能理解力的方向、面積、速度及簡單乘法，並熟悉公式中符號代表量值。",
-      "lesson": "升力模型 L = ½ρV²SC_L 顯示在其他條件固定時，升力與翼面積及升力係數成正比，與速度平方成正比。螺旋槳的簡化動量式 T = ṁ(V_out − V_in) 則把空氣軸向動量增加與推力連結。短展弦比是幾何描述，不足以單獨給出升力係數或飛機性能。",
-      "activity": "使用公式中的教學假設值，分別把來流速度從 18 m/s 改成 9 m/s、再把參考翼面積加倍，計算升力比例如何變化；將結果整理成速度與模型升力的簡單表格。",
-      "challenge": "用動量式比較出口速度增加與質量流率增加各自對推力的比例影響，並指出這個一維估算忽略了哪些真實氣流特徵。"
+      "level": "Middle School",
+      "objective": "Can use proportional reasoning and simple substitution to explain how velocity, reference wing area, and lift coefficient affect the lift model, and distinguish thrust from lift.",
+      "prerequisites": "Already understands force direction, area, velocity, and simple multiplication, and is familiar with the quantities represented by the symbols in a formula.",
+      "lesson": "The lift model L = ½ρV²SC_L shows that, with other conditions held constant, lift is proportional to wing area and lift coefficient, and proportional to the square of velocity. The simplified propeller momentum equation T = ṁ(V_out − V_in) links the increase in axial air momentum to thrust. A low aspect ratio is a geometric description and is not sufficient on its own to determine the lift coefficient or aircraft performance.",
+      "activity": "Using the assumed teaching values in the formula, first change the freestream velocity from 18 m/s to 9 m/s, then double the reference wing area. Calculate how the lift ratio changes in each case, and organize the results in a simple table of velocity and model lift.",
+      "challenge": "Use the momentum equation to compare the proportional effects on thrust of increasing the outlet velocity and increasing the mass flow rate. Identify which real-flow characteristics this one-dimensional estimate neglects."
     },
     {
-      "level": "高中",
-      "objective": "能整理並代數操作升力、軸向動量推力及定常受力平衡方程，製作表格或圖表檢視假設變數的影響。",
-      "prerequisites": "已學會代數移項、平方與單位換算，並理解牛頓第二定律及力矩的基本概念。",
-      "lesson": "以 T = ṁ(V_out − V_in) 解釋螺旋槳如何令氣流向後加速，並以動作與反作用辨別飛機推力方向。水平直線定常飛行的簡化平衡為 T = D、L = W，俯仰力矩合量也須為零。可用圖表呈現 L 對 V² 的關係，但其斜率仍取決於空氣密度、參考翼面積與 C_L。",
-      "activity": "建立試算表，固定教學用 ρ、S 與 C_L，逐列改變 V，計算 L 並繪製 L 對 V 與 L 對 V² 的圖；再把平衡條件標在力向量圖上。",
-      "challenge": "若速度加倍而其餘升力模型參數固定，推導升力變為幾倍；接著說明真實飛行中為何不能僅憑這項比例便推定安全速度或性能。"
+      "level": "High School",
+      "objective": "Can organize and manipulate algebraically the lift, axial momentum thrust, and steady force-equilibrium equations, and create tables or graphs to examine the effects of assumed variables.",
+      "prerequisites": "Has learned algebraic rearrangement, squaring, and unit conversion, and understands Newton's second law and the basic concept of moment.",
+      "lesson": "Use T = ṁ(V_out − V_in) to explain how a propeller accelerates airflow rearward, and use action and reaction to identify the direction of aircraft thrust. The simplified equilibrium for steady, straight, level flight is T = D, L = W, and the net pitch moment must also be zero. A graph can show the relationship between L and V², but its slope still depends on air density, reference wing area, and C_L.",
+      "activity": "Create a spreadsheet, hold the teaching values of ρ, S, and C_L fixed, vary V row by row, calculate L, and plot L against V and L against V². Then mark the equilibrium conditions on a force-vector diagram.",
+      "challenge": "If velocity doubles while all other lift-model parameters remain fixed, derive the factor by which lift changes. Then explain why this proportional relationship alone cannot be used to infer safe speeds or performance in real flight."
     },
     {
-      "level": "大學",
-      "objective": "能以向量與微積分觀點描述飛機的平動與轉動，將主翼、推進器及尾翼作用納入簡化工程模型。",
-      "prerequisites": "已學習向量、微積分、牛頓運動定律、力矩與基本流體密度概念。",
-      "lesson": "把合力寫成 m·a，並以合力矩與角加速度連結，可將定常平衡擴展到加速或姿態改變的情況。升力式中的動壓 q = ½ρV² 是把來流速度與氣動力尺度聯繫起來的工程近似，而 C_L 承載翼型、迎角及三維流動的影響。短展弦比翼的翼尖效應不可由二維翼型直覺完全代表，水平尾翼的力臂則會改變俯仰力矩。",
-      "activity": "畫出含重心、主翼氣動力、尾翼力、推力與阻力的自由體圖，選定座標軸，寫出 ΣF = m·a 與 ΣM = I·α，並比較定常與非定常情境下哪些項為零。",
-      "challenge": "以符號推導主翼升力與尾翼力對重心的俯仰力矩平衡式，指出若缺少翼面尺寸、氣動係數與力臂資料，哪些量無法由模型外觀唯一決定。"
+      "level": "University",
+      "objective": "Can describe aircraft translation and rotation using vector and calculus concepts, and incorporate the effects of the main wing, propulsion system, and tail into a simplified engineering model.",
+      "prerequisites": "Has studied vectors, calculus, Newton's laws of motion, moments, and basic concepts of fluid density.",
+      "lesson": "Writing the net force as m·a and relating the net moment to angular acceleration extends steady equilibrium to situations involving acceleration or changes in attitude. The dynamic pressure in the lift equation, q = ½ρV², is an engineering approximation that links freestream velocity to the scale of aerodynamic force, while C_L accounts for the effects of airfoil, angle of attack, and three-dimensional flow. Wingtip effects on a low-aspect-ratio wing cannot be fully represented by two-dimensional airfoil intuition, and the horizontal tail's moment arm changes the pitch moment.",
+      "activity": "Draw a free-body diagram showing the center of gravity, main-wing aerodynamic force, tail force, thrust, and drag. Select coordinate axes, write ΣF = m·a and ΣM = I·α, and compare which terms are zero in steady and unsteady situations.",
+      "challenge": "Derive symbolically the pitch-moment equilibrium equation about the center of gravity for the main-wing lift and tail force. Identify which quantities cannot be uniquely determined from the model's appearance if wing dimensions, aerodynamic coefficients, and moment-arm data are unavailable."
     },
     {
-      "level": "研究所",
-      "objective": "能使用無因次量、數值方法與系統辨識思想，評估短展弦比主翼概念模型的尺度效應、敏感度與參數可辨識性。",
-      "prerequisites": "已具備流體力學、數值分析、量綱分析及基本實驗設計知識，並能區分模型與觀測資料。",
-      "lesson": "可用雷諾數 Re = ρVc/μ 與展弦比 AR = b²/S 描述黏性尺度及翼面幾何特徵，但它們不會單獨決定升力係數或性能。以 L = qSC_L 作為低階模型時，C_L 可視為待辨識函數，需明確指定迎角、流況及量測範圍。數值模型應檢查網格或時間步長收斂，並評估推力、升力與阻力參數間的耦合，避免把概念模型當成完整飛行模擬。",
-      "activity": "設計一個安全的低速翼面桌上量測方案或使用明確標註假設的公開教學資料，計算 Re 與 AR，對 L = qSC_L 做參數敏感度分析，並比較不同簡化模型的殘差。",
-      "challenge": "提出一個可辨識性檢驗：說明僅量得總力時，如何判斷 C_L、流速校正與支架干擾是否彼此混淆，並列出需要增加的獨立量測。"
+      "level": "Graduate School",
+      "objective": "Can use dimensionless quantities, numerical methods, and system-identification concepts to assess scale effects, sensitivity, and parameter identifiability in a conceptual model of a low-aspect-ratio main wing.",
+      "prerequisites": "Has a foundation in fluid mechanics, numerical analysis, dimensional analysis, and basic experimental design, and can distinguish between models and observational data.",
+      "lesson": "The Reynolds number Re = ρVc/μ and aspect ratio AR = b²/S can describe viscous scaling and wing geometry, respectively, but neither alone determines the lift coefficient or performance. When L = qSC_L is used as a low-order model, C_L can be treated as an unknown function that must be specified explicitly in terms of angle of attack, flow conditions, and measurement range. Numerical models should be checked for grid or time-step convergence, and coupling among thrust, lift, and drag parameters should be assessed to avoid treating a conceptual model as a complete flight simulation.",
+      "activity": "Design a safe, low-speed benchtop wing measurement setup, or use publicly available instructional data with clearly stated assumptions. Calculate Re and AR, conduct a parameter sensitivity analysis for L = qSC_L, and compare the residuals of different simplified models.",
+      "challenge": "Propose an identifiability test: explain how, when only total force is measured, you would determine whether C_L, flow-speed calibration, and support interference are confounded, and list the additional independent measurements required."
     },
     {
-      "level": "博士",
-      "objective": "能形成可檢驗的短展弦比翼氣動或整機穩定研究問題，規劃實驗與模型驗證，並量化不確定度及研究邊界。",
-      "prerequisites": "具備進階氣動力學、實驗流體或計算流體力學、統計推論與不確定度傳播能力；研究方向可依專長調整。",
-      "lesson": "研究可聚焦於有限展弦比、翼尖渦及非定常來流如何改變低階升力模型的適用範圍，或探討尾翼力矩與整機靜穩定性如何在參數不確定下變化。應將風洞量測、流場可視化或高保真數值結果與動量及受力平衡模型互相驗證，而非把單一公式視為完整真理。研究報告需呈現幾何、邊界條件、儀器校正、重複性、模型偏差與信賴區間，並區分可觀測結果和外推推論。",
-      "activity": "撰寫一頁研究計畫，界定一項可由量測反駁的假設，設計控制變因與對照組，預先規劃資料擬合、殘差診斷及量測不確定度傳播。",
-      "challenge": "提出至少兩條可延伸方向，例如短翼非定常渦流模型或尾翼耦合穩定性辨識；比較其所需證據、模型限制及可能的替代解釋，並說明如何避免由概念模型外推特定飛機性能。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate a testable research question on the aerodynamics of a low-aspect-ratio wing or whole-aircraft stability, plan experiments and model validation, and quantify uncertainty and the scope of the research.",
+      "prerequisites": "Has expertise in advanced aerodynamics, experimental or computational fluid mechanics, statistical inference, and uncertainty propagation; the research direction can be adapted to their area of specialization.",
+      "lesson": "Research may focus on how finite aspect ratio, wingtip vortices, and unsteady inflow affect the applicability of low-order lift models, or investigate how tail forces and moments and whole-aircraft static stability vary under parameter uncertainty. Wind-tunnel measurements, flow visualization, or high-fidelity numerical results should be cross-validated against momentum and force-balance models, rather than treating a single equation as complete truth. Research reports should present the geometry, boundary conditions, instrument calibration, repeatability, model bias, and confidence intervals, and distinguish observable results from extrapolated inferences.",
+      "activity": "Write a one-page research proposal that defines a hypothesis that can be refuted by measurement, designs controlled variables and a control group, and plans in advance the data fitting, residual diagnostics, and propagation of measurement uncertainty.",
+      "challenge": "Propose at least two possible extensions, such as an unsteady vortex model for a short wing or identification of coupled tailplane stability. Compare the evidence each would require, model limitations, and possible alternative explanations, and explain how to avoid extrapolating from a conceptual model to the performance of a specific aircraft."
     }
   ]
 }

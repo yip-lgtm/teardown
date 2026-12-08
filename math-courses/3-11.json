@@ -1,114 +1,166 @@
 {
   "id": "3-11",
-  "title": "打釘機（釘槍）",
+  "title": "Nail gun (nailer)",
   "equations": [
     {
-      "name": "壓差對活塞的理想推力",
+      "name": "Ideal thrust on a piston due to a pressure difference",
       "equation": "F = Δp × A",
       "variables": [
-        { "symbol": "F", "meaning": "壓差作用於活塞的理想軸向推力", "unit": "N" },
-        { "symbol": "Δp", "meaning": "活塞兩側的氣體壓力差", "unit": "Pa" },
-        { "symbol": "A", "meaning": "活塞受壓的有效面積", "unit": "m²" }
+        {
+          "symbol": "F",
+          "meaning": "Ideal axial thrust exerted on a piston by a pressure difference",
+          "unit": "N"
+        },
+        {
+          "symbol": "Δp",
+          "meaning": "Gas pressure difference across the piston",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Effective pressurized area of the piston",
+          "unit": "m²"
+        }
       ],
-      "assumptions": "把活塞視為平面受壓面，並假設壓力在面上均勻；未計密封摩擦、流動壓降、閥路瞬態、活塞慣性及另一側背壓變化。實際受力需使用有效壓差與有效面積，不能由此推定特定產品的輸出。",
+      "assumptions": "Treat the piston as a flat pressurized surface and assume the pressure is uniform across it. Seal friction, flow pressure drop, valve transients, piston inertia, and changes in back pressure on the other side are not included. Actual forces require the effective pressure difference and effective area; this model cannot be used to infer the output of a specific product.",
       "workedExample": {
-        "question": "教學假設某活塞有效面積為 0.0015 m²、兩側壓差為 180000 Pa，理想推力是多少？",
+        "question": "In a teaching example, suppose a piston has an effective area of 0.0015 m² and a pressure difference across its sides of 180000 Pa. What is the ideal thrust?",
         "steps": [
-          "使用 F = Δp × A，代入 Δp = 180000 Pa、A = 0.0015 m²。",
-          "計算 F = 180000 × 0.0015 = 270；單位 Pa·m² 等於 N。"
+          "Use F = Δp × A, substituting Δp = 180000 Pa and A = 0.0015 m².",
+          "Calculate F = 180000 × 0.0015 = 270; the unit Pa·m² is equivalent to N."
         ],
-        "answer": "理想軸向推力為 270 N。這是自訂教學數值，不代表任何實際釘槍規格。"
+        "answer": "The ideal axial thrust is 270 N. These are values chosen for a teaching example and do not represent the specifications of any actual nail gun."
       }
     },
     {
-      "name": "定壓差短行程的氣體作功模型",
+      "name": "Gas-work model for a short stroke at a constant pressure difference",
       "equation": "W ≈ Δp × A × s = Δp × ΔV",
       "variables": [
-        { "symbol": "W", "meaning": "壓差在活塞行程中所作的近似功", "unit": "J" },
-        { "symbol": "Δp", "meaning": "活塞兩側的平均壓力差", "unit": "Pa" },
-        { "symbol": "A", "meaning": "活塞有效面積", "unit": "m²" },
-        { "symbol": "s", "meaning": "活塞沿氣缸軸線的位移", "unit": "m" },
-        { "symbol": "ΔV", "meaning": "活塞移動所掃過的體積變化，近似為 A×s", "unit": "m³" }
+        {
+          "symbol": "W",
+          "meaning": "Approximate work done by the pressure difference over the piston stroke",
+          "unit": "J"
+        },
+        {
+          "symbol": "Δp",
+          "meaning": "Average pressure difference across the piston",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Effective area of the piston",
+          "unit": "m²"
+        },
+        {
+          "symbol": "s",
+          "meaning": "Displacement of the piston along the cylinder axis",
+          "unit": "m"
+        },
+        {
+          "symbol": "ΔV",
+          "meaning": "Change in volume swept by the moving piston, approximately A×s",
+          "unit": "m³"
+        }
       ],
-      "assumptions": "此式以行程內平均壓差近似固定、活塞面積不變且運動沿氣缸軸線為前提；真實壓縮空氣會膨脹、壓力隨時間與位置改變，且存在排氣、摩擦與熱交換，因此應以壓力對體積的積分及損失模型取代。此式描述可用能量來源，不等同全部轉成釘子的能量。",
+      "assumptions": "This equation assumes that the average pressure difference is approximately constant over the stroke, the piston area is constant, and motion is along the cylinder axis. In reality, compressed air expands, pressure varies with time and position, and exhaust, friction, and heat transfer are present. Therefore, the equation should be replaced by an integral of pressure with respect to volume and a loss model. It describes the available energy source; it does not mean that all of this energy is converted into the nail's energy.",
       "workedExample": {
-        "question": "若一個簡化教學行程的平均壓差為 160000 Pa、有效面積為 0.0012 m²、位移為 0.04 m，估算壓差作功。",
+        "question": "For a simplified teaching stroke with an average pressure difference of 160000 Pa, an effective area of 0.0012 m², and a displacement of 0.04 m, estimate the work done by the pressure difference.",
         "steps": [
-          "先算掃掠體積 ΔV = A×s = 0.0012 m²×0.04 m = 0.000048 m³。",
-          "代入 W ≈ Δp×ΔV = 160000 Pa×0.000048 m³ = 7.68 J。"
+          "First calculate the swept volume: ΔV = A×s = 0.0012 m²×0.04 m = 0.000048 m³.",
+          "Substitute into W ≈ Δp×ΔV = 160000 Pa×0.000048 m³ = 7.68 J."
         ],
-        "answer": "近似壓差作功為 7.68 J；該教學估算未扣除機械與氣動損失。"
+        "answer": "The approximate work done by the pressure difference is 7.68 J; this teaching estimate does not account for mechanical or pneumatic losses."
       }
     },
     {
-      "name": "衝擊的衝量－動量關係",
+      "name": "Impulse–momentum relation for impact",
       "equation": "J = ∫F dt = Δpₘ = m(v₂ − v₁)",
       "variables": [
-        { "symbol": "J", "meaning": "沿驅動方向的衝量", "unit": "N·s" },
-        { "symbol": "F", "meaning": "作用於所選活動件的軸向合力", "unit": "N" },
-        { "symbol": "Δt", "meaning": "所考察的衝擊時間區間", "unit": "s" },
-        { "symbol": "m", "meaning": "所選活動件的質量", "unit": "kg" },
-        { "symbol": "v₁、v₂", "meaning": "活動件在區間起點、終點的軸向速度", "unit": "m/s" }
+        {
+          "symbol": "J",
+          "meaning": "Impulse along the driving direction",
+          "unit": "N·s"
+        },
+        {
+          "symbol": "F",
+          "meaning": "Net axial force acting on the selected moving component",
+          "unit": "N"
+        },
+        {
+          "symbol": "Δt",
+          "meaning": "Time interval over which the impact is considered",
+          "unit": "s"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Mass of the selected moving component",
+          "unit": "kg"
+        },
+        {
+          "symbol": "v₁, v₂",
+          "meaning": "Axial velocities of the moving component at the start and end of the interval",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "取一維軸向運動，並將衝擊期間的所有外力合併為合力；若使用平均力，才可寫成 J ≈ F平均×Δt。活塞撞擊驅動刀、驅動刀推釘及釘子進入工件是多體接觸過程，能量會耗散並受材料與接觸條件影響，不能以此式單獨預測實際送釘深度或工具性能。",
+      "assumptions": "Assume one-dimensional axial motion and combine all external forces during impact into a net force. Only when using the average force can this be written as J ≈ Faverage×Δt. The piston striking the driver blade, the driver blade pushing the nail, and the nail entering the workpiece are a multi-body contact process. Energy is dissipated, and the process depends on materials and contact conditions; this equation alone cannot predict actual nail penetration depth or tool performance.",
       "workedExample": {
-        "question": "自訂一個非特定設備的簡化衝擊例：質量 0.12 kg 的活動件在短暫作用後，軸向速度由 0.5 m/s 變為 3.0 m/s，動量改變量是多少？",
+        "question": "Consider a simplified impact example with values chosen independently of any specific equipment: after a brief interaction, the axial velocity of a moving component with a mass of 0.12 kg changes from 0.5 m/s to 3.0 m/s. What is the change in momentum?",
         "steps": [
-          "使用 Δpₘ = m(v₂−v₁)，速度改變為 3.0−0.5 = 2.5 m/s。",
-          "計算 Δpₘ = 0.12 kg×2.5 m/s = 0.30 kg·m/s；其等價單位為 N·s。"
+          "Use Δpₘ = m(v₂−v₁); the change in velocity is 3.0−0.5 = 2.5 m/s.",
+          "Calculate Δpₘ = 0.12 kg×2.5 m/s = 0.30 kg·m/s; the equivalent unit is N·s."
         ],
-        "answer": "軸向動量改變量為 0.30 N·s；此值是教學例，不是實機性能資料。"
+        "answer": "The change in axial momentum is 0.30 N·s; this is a teaching example, not performance data for an actual tool."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能依模型指出機身與握把、扳機控制閥、氣缸、活塞、驅動刀、釘匣、釘子和工件，並說明釘匣負責排列供釘而不是提供擊發能量。",
-      "prerequisites": "能觀察物體的移動方向，並區分推動物體的原因與物體本身。",
-      "lesson": "觀察剖開模型中各零件的位置，追蹤壓縮空氣如何在控制閥開啟後推動氣缸內的活塞。活塞帶動驅動刀，驅動刀將力傳給釘匣出口的一枚釘子；釘匣只把釘子排好並送到位置。一次行程後，排氣和回程機構使活動件回到待機狀態。",
-      "activity": "用紙卡標出氣體、活塞、驅動刀、釘子與工件，在圖上用箭頭依序連起能量與運動的方向，再口述各箭頭代表的變化。",
-      "challenge": "假設釘匣仍能把釘子定位，但氣缸沒有壓縮空氣，請沿零件因果順序說明為何不會形成送釘衝擊。"
+      "level": "Elementary School",
+      "objective": "Using a model, identify the housing and handle, trigger control valve, cylinder, piston, driver blade, magazine, nail, and workpiece. Explain that the magazine arranges and feeds nails; it does not provide the driving energy.",
+      "prerequisites": "Observe the direction in which an object moves and distinguish the cause that moves the object from the object itself.",
+      "lesson": "Observe the positions of the components in a cutaway model, and trace how compressed air pushes the piston inside the cylinder after the control valve opens. The piston moves the driver blade, which transfers force to a nail at the magazine outlet; the magazine only arranges the nails and feeds one into position. After one stroke, the exhaust and return mechanism bring the moving components back to the ready state.",
+      "activity": "Use paper cards to label the gas, piston, driver blade, nail, and workpiece. Connect them in sequence with arrows on a diagram to show the direction of energy transfer and motion, then explain what each arrow represents.",
+      "challenge": "Suppose the magazine can still position a nail, but there is no compressed air in the cylinder. Explain, in the causal sequence of the components, why no driving impact will occur."
     },
     {
-      "level": "國中",
-      "objective": "能以 F=Δp×A 和 W≈Δp×A×s 描述壓差、活塞面積、行程與理想推力或作功的定性關係，並正確代入 SI 單位。",
-      "prerequisites": "理解力、面積、壓力與距離的基本概念，能進行小數乘法及單位換算。",
-      "lesson": "在理想活塞模型中，面積不變時，壓差增加會使推力按比例增加；壓差與行程共同影響近似作功。用自訂數值代入公式，並檢查 Pa×m² 得到 N、N×m 得到 J。指出這些關係是簡化估算，實際氣體壓力與摩擦並非恆定或可忽略。",
-      "activity": "建立一張小表格，固定面積而改變假設壓差，再固定壓差而改變假設行程；計算推力或作功並將各組數值畫成散點圖。",
-      "challenge": "若釘匣成功供出釘子但沒有氣壓推動活塞，分別用能量來源與零件功能解釋故障因果，並說明只增加釘匣內釘子數量不能補足哪一項物理量。"
+      "level": "Middle School",
+      "objective": "Use F=Δp×A and W≈Δp×A×s to describe the qualitative relationships between pressure difference, piston area, stroke, and ideal thrust or work, and correctly substitute values with SI units.",
+      "prerequisites": "Understand the basic concepts of force, area, pressure, and distance, and be able to multiply decimals and convert units.",
+      "lesson": "In the ideal piston model, with the area unchanged, increasing the pressure difference increases thrust proportionally; pressure difference and stroke together affect approximate work. Substitute values chosen for the example into the equations, and check that Pa×m² gives N and N×m gives J. Point out that these relationships are simplified estimates: in reality, gas pressure and friction are not constant or negligible.",
+      "activity": "Create a small table: keep the area fixed and vary the assumed pressure difference, then keep the pressure difference fixed and vary the assumed stroke. Calculate thrust or work and plot each set of values as a scatter plot.",
+      "challenge": "If the magazine feeds a nail successfully but no air pressure pushes the piston, explain the causal failure in terms of both the energy source and the functions of the components. State which physical quantity cannot be made up for simply by adding more nails to the magazine."
     },
     {
-      "level": "高中",
-      "objective": "能以代數和圖表分析推力、位移、近似氣體作功及衝量－動量變化，並辨認平均量與瞬時量的差別。",
-      "prerequisites": "熟悉牛頓第二定律、功與能量、動量、比例關係及基本函數圖形。",
-      "lesson": "把活塞視為一維運動物體，將兩側壓力差換算為軸向推力，並以壓力對位移的圖形面積理解作功。再用衝量等於動量改變，描述活塞、驅動刀與釘子接觸時的短暫作用。理想模型不等於完整多體撞擊模型，氣體膨脹、摩擦、排氣和材料變形都會改變結果。",
-      "activity": "使用三組自訂的壓差與活塞位移資料，計算理想推力及近似作功，繪製 F–s 圖並以圖下面積估算作功；另以假設質量和前後速度計算動量改變。",
-      "challenge": "比較兩個平均推力相同但作用時間不同的假設衝擊，推導其衝量是否相同取決於哪些條件，並說明為何不能只憑衝量決定釘子在工件中的最終狀態。"
+      "level": "High School",
+      "objective": "Analyze thrust, displacement, approximate gas work, and impulse–momentum change using algebra and graphs, and distinguish average quantities from instantaneous quantities.",
+      "prerequisites": "Be familiar with Newton's second law, work and energy, momentum, proportional relationships, and basic function graphs.",
+      "lesson": "Treat the piston as a one-dimensional moving body, convert the pressure difference across its sides into axial thrust, and use the area under a pressure-versus-displacement graph to understand work. Then use impulse equal to the change in momentum to describe the brief interaction when the piston, driver blade, and nail make contact. An ideal model is not a complete multi-body impact model; gas expansion, friction, exhaust, and material deformation all change the result.",
+      "activity": "Use three sets of assumed pressure-difference and piston-displacement data to calculate ideal thrust and approximate work. Plot an F–s graph and estimate work from the area beneath the graph; also calculate the momentum change using an assumed mass and initial and final velocities.",
+      "challenge": "Compare two assumed impacts with the same average thrust but different durations. Determine what conditions affect whether their impulses are the same, and explain why impulse alone cannot determine the nail's final state in the workpiece."
     },
     {
-      "level": "大學",
-      "objective": "能以向量和微積分建立簡化氣動活塞模型，從力的方向、壓力作功積分與動量平衡解釋送釘循環的能量傳遞。",
-      "prerequisites": "具備微積分、向量力學、功與能量、動量守恆及常微分方程入門知識。",
-      "lesson": "選擇氣缸軸線為一維座標，將活塞運動寫成 m ẍ = Δp(t)A−F阻力，並說明控制閥使壓力差成為時間相關輸入。若壓差隨活塞位移改變，氣體對活塞的作功應寫為 ∫Δp(x)A dx，而非直接假定常數。以衝量積分連接活塞與驅動刀的速度改變，並把接觸、排氣與回程視為不同階段。",
-      "activity": "為簡化模型指定明確的假設壓差函數及阻力項，數值積分一段短行程的運動方程，繪出位置、速度與壓力差隨時間的曲線，並標註閥開啟、撞擊與回程階段。",
-      "challenge": "在不指定真實產品參數的前提下，建立活塞與驅動刀的兩質量接觸模型，列出接觸力對兩者動量的作用，並說明模型須增加哪些材料或阻尼資訊才能描述耗散。"
+      "level": "University",
+      "objective": "Use vectors and calculus to develop a simplified pneumatic piston model, and explain energy transfer during the nailing cycle in terms of force direction, pressure-work integration, and momentum balance.",
+      "prerequisites": "Have introductory knowledge of calculus, vector mechanics, work and energy, conservation of momentum, and ordinary differential equations.",
+      "lesson": "Choose the cylinder axis as the one-dimensional coordinate and write the piston motion as m ẍ = Δp(t)A−F_resist, explaining that the control valve makes the pressure difference a time-dependent input. If the pressure difference changes with piston displacement, the work done by the gas on the piston should be written as ∫Δp(x)A dx, rather than simply assuming a constant. Use the impulse integral to connect the velocity changes of the piston and driver blade, and treat contact, exhaust, and return as separate stages.",
+      "activity": "Specify an explicit assumed pressure-difference function and resistance term for a simplified model. Numerically integrate the equation of motion over a short stroke, plot position, velocity, and pressure difference against time, and mark the valve-opening, impact, and return stages.",
+      "challenge": "Without specifying parameters for a real product, develop a two-mass contact model for the piston and driver blade. List the effects of the contact force on the momentum of each, and explain what additional material or damping information is needed to describe energy dissipation."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法與系統辨識思考氣動壓力輸入、活塞慣性、接觸衝擊及復位之間的耦合，並設計可檢驗的教學模型。",
-      "prerequisites": "具備流體力學、動力系統、數值積分與量測不確定度的基礎，並能閱讀模型假設與限制。",
-      "lesson": "選取特徵長度、時間、壓力與質量尺度，形成慣性、壓力作用及阻尼相對大小的無因次參數，檢查不同尺度模型是否可能動態相似。以耦合狀態方程表示閥門輸入、氣缸壓力與活塞位置，並使用數值方法處理接觸造成的快速狀態變化。系統辨識時須分清可觀測訊號與不可直接辨識的摩擦、洩漏及接觸參數，避免把教學模型當成產品性能預測。",
-      "activity": "設計一個低能量、非擊發的桌上型模型或純數值模擬方案，量測或輸出假設的壓力與位移時間序列；比較不同時間步長的數值解，並以參數掃描檢查摩擦假設對結果的敏感度。",
-      "challenge": "提出一種能區分閥門延遲與機械摩擦影響的辨識策略，說明所需感測量、可識別條件、模型殘差檢查與主要不確定度來源。"
+      "level": "Graduate School",
+      "objective": "Use dimensional analysis, numerical methods, and system identification to analyze the coupling between pneumatic pressure input, piston inertia, impact contact, and return, and design a testable teaching model.",
+      "prerequisites": "Have a foundation in fluid mechanics, dynamic systems, numerical integration, and measurement uncertainty, and be able to evaluate model assumptions and limitations.",
+      "lesson": "Select characteristic length, time, pressure, and mass scales to form dimensionless parameters representing the relative magnitudes of inertia, pressure forces, and damping, and assess whether models at different scales could be dynamically similar. Represent the valve input, cylinder pressure, and piston position with coupled state equations, and use numerical methods to handle rapid state changes caused by contact. In system identification, distinguish observable signals from friction, leakage, and contact parameters that cannot be identified directly, and avoid treating a teaching model as a predictor of product performance.",
+      "activity": "Design a low-energy, non-firing benchtop model or purely numerical simulation to measure or output hypothetical pressure and displacement time series. Compare numerical solutions using different time steps, and use a parameter sweep to examine how sensitive the results are to the friction assumptions.",
+      "challenge": "Propose an identification strategy that can distinguish the effects of valve delay from those of mechanical friction. Explain the required measurements, identifiability conditions, model-residual checks, and main sources of uncertainty."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證且具範圍界定的研究問題，批判性分析氣動衝擊工具簡化模型的結構假設，並規劃不依賴未經證實實機參數的研究延伸。",
-      "prerequisites": "具備非線性動力學、氣體熱力學或流固接觸建模、實驗設計與統計不確定度分析經驗；研究方向可依專長選擇。",
-      "lesson": "以研究問題為核心，明確界定從控制閥、氣缸、活塞、驅動刀到工件的系統邊界，檢視壓力均勻、定壓差、剛性零件及一維接觸等近似何時失效。可比較降階模型與高解析數值模型，但須用量測資料驗證，而非以模型輸出冒充實機性能。研究報告應傳遞參數、量測校正、數值誤差及模型形式造成的不確定度，並說明外推限制。",
-      "activity": "撰寫一頁研究設計，從閥流量與壓力耦合、活塞—驅動刀接觸耗散、或不同工件材料的非臨床材料力學等方向擇一，預先登錄假說、觀測變數、驗證方式及不確定度傳遞方法。",
-      "challenge": "提出至少一個可被反證的研究問題，設計安全且非操作導向的實驗或數值驗證方案，並比較兩種模型結構的殘差與不確定度；討論結果如何改進教學理解，同時明確聲明其不能用於推定特定工具性能或操作參數。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate verifiable, well-scoped research questions; critically analyze the structural assumptions of simplified models of pneumatic impact tools; and plan research extensions that do not rely on unverified parameters from real equipment.",
+      "prerequisites": "Experience in nonlinear dynamics, gas thermodynamics or fluid–structure contact modeling, experimental design, and statistical uncertainty analysis; the research direction may be selected according to expertise.",
+      "lesson": "Center the work on a research question and clearly define the system boundary from the control valve, cylinder, piston, and driver blade to the workpiece. Examine when approximations such as uniform pressure, constant pressure differential, rigid components, and one-dimensional contact cease to be valid. Reduced-order models may be compared with high-resolution numerical models, but they must be validated against measurement data rather than presenting model outputs as real-equipment performance. Research reports should communicate uncertainty arising from parameters, measurement calibration, numerical error, and model form, and explain the limitations on extrapolation.",
+      "activity": "Write a one-page research design focused on one of the following: coupling between valve flow and pressure; dissipation at the piston–driver blade contact; or nonclinical material mechanics involving different workpiece materials. Pre-register the hypothesis, observed variables, validation method, and uncertainty-propagation method.",
+      "challenge": "Propose at least one falsifiable research question, design a safe, non-operationally oriented experimental or numerical validation plan, and compare the residuals and uncertainty of two model structures. Discuss how the results could improve conceptual understanding while explicitly stating that they cannot be used to infer the performance or operating parameters of any specific tool."
     }
   ]
 }

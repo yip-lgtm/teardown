@@ -1,15 +1,15 @@
 {
   "id": "10-6",
   "chapter": 10,
-  "chapterTitle": "環保機械",
-  "name": "被動式太陽能供應法",
-  "detail": "剖面式被動太陽能建築教學模型：呈現日照經透明集熱面進入、深色熱質吸收並儲熱，再以自然對流與熱傳導將熱量送入室內的概念。模型以八個互異可視零件拆解因果關係，不含泵、風扇或主動控制器。",
-  "modelFamily": "建築被動式太陽能集熱與熱質儲能概念剖面",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Environmentally friendly machinery",
+  "name": "Passive solar energy supply method",
+  "detail": "Sectional passive-solar building teaching model: illustrates sunlight entering through a transparent collector, being absorbed and stored by dark thermal mass, and then transferred indoors by natural convection and heat conduction. The model separates the cause-and-effect relationships into eight distinct visible components and contains no pumps, fans, or active controllers.",
+  "modelFamily": "Section illustrating passive solar collection and thermal-mass storage in a building",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "sunlight",
-      "label": "入射日照光束",
+      "label": "Incident sunlight beam",
       "geometry": "rod",
       "position": [
         -2.25,
@@ -27,11 +27,11 @@
         0.5
       ],
       "color": "#F6C445",
-      "function": "以斜向光束標示太陽短波輻射射向集熱面；它是能量路徑的視覺表示，不是建築構件。"
+      "function": "An angled beam indicates solar shortwave radiation directed at the collector; it is a visual representation of the energy path, not a building component."
     },
     {
       "id": "glazing",
-      "label": "南向透明集熱面",
+      "label": "South-facing transparent collector",
       "geometry": "panel",
       "position": [
         -1.05,
@@ -49,11 +49,11 @@
         0.75
       ],
       "color": "#79C9D2",
-      "function": "位於日照與室內熱質之間，透射部分短波日照並減少室內暖空氣直接逸散；以半透明感呈現。"
+      "function": "Located between the sunlight and the indoor thermal mass, it transmits some shortwave sunlight and reduces the direct escape of warm indoor air; shown as translucent."
     },
     {
       "id": "absorber",
-      "label": "深色吸收表面",
+      "label": "Dark absorbing surface",
       "geometry": "panel",
       "position": [
         -0.63,
@@ -71,11 +71,11 @@
         0.8
       ],
       "color": "#34404A",
-      "function": "設於透明面內側並朝向日照，吸收穿透玻璃的輻射並將其轉成熱，再傳給其後方熱質。"
+      "function": "Positioned on the inside of the transparent surface and facing the sunlight, it absorbs radiation transmitted through the glazing and converts it to heat, then transfers the heat to the thermal mass behind it."
     },
     {
       "id": "thermal-mass",
-      "label": "蓄熱厚重牆體",
+      "label": "Massive heat-storage wall",
       "geometry": "box",
       "position": [
         0.05,
@@ -93,11 +93,11 @@
         0.65
       ],
       "color": "#B66D4C",
-      "function": "緊鄰吸收表面的高熱容量牆體，白天吸收並儲存熱量，之後透過熱傳導及向室內放熱延遲供暖。"
+      "function": "A high-heat-capacity wall immediately adjacent to the absorbing surface. It absorbs and stores heat during the day, then delays heating by conducting heat and releasing it indoors."
     },
     {
       "id": "floor-slab",
-      "label": "室內蓄熱地坪",
+      "label": "Indoor heat-storage floor slab",
       "geometry": "box",
       "position": [
         1.05,
@@ -115,11 +115,11 @@
         0.65
       ],
       "color": "#9A7860",
-      "function": "位於室內底部的熱質表面，接收室內空氣與輻射傳來的熱並增加熱儲存；不是燃燒或發電元件。"
+      "function": "A thermal-mass surface at the bottom of the interior that receives heat from indoor air and radiation and increases heat storage; it is not a combustion or power-generation component."
     },
     {
       "id": "lower-inlet",
-      "label": "低位補氣通道",
+      "label": "Low-level air inlet passage",
       "geometry": "pipe",
       "position": [
         -0.8,
@@ -137,11 +137,11 @@
         -0.65
       ],
       "color": "#6EA7C7",
-      "function": "概念性標示低位空氣進入集熱腔的通道，使受熱上升的空氣可由下方補入；其是否開啟取決於實際通風設計。"
+      "function": "Conceptually indicates a passage through which air enters the collector cavity at a low level, allowing heated, rising air to be replenished from below; whether it is open depends on the actual ventilation design."
     },
     {
       "id": "upper-outlet",
-      "label": "高位暖氣出口",
+      "label": "High-level warm-air outlet",
       "geometry": "pipe",
       "position": [
         -0.78,
@@ -159,11 +159,11 @@
         -0.65
       ],
       "color": "#E58B48",
-      "function": "概念性標示集熱腔上部暖空氣通往室內的出口；只有具適當通道與壓差時才形成自然循環，並非主動送風。"
+      "function": "Conceptually indicates an outlet at the top of the collector cavity through which warm air can enter the interior; natural circulation occurs only when suitable passages and a pressure difference are present, and this is not forced air."
     },
     {
       "id": "building-shell",
-      "label": "建築保溫外殼",
+      "label": "Insulated building envelope",
       "geometry": "box",
       "position": [
         1.35,
@@ -181,29 +181,29 @@
         -0.75
       ],
       "color": "#D9D2C3",
-      "function": "以開放剖面外殼界定室內空間並示意保溫與減少熱損失；開口朝向集熱組件以便看見內部關係。"
+      "function": "An open-section envelope defines the interior space and illustrates insulation and reduced heat loss; the opening faces the collector assembly so the internal relationships are visible."
     }
   ],
   "energyPath": [
-    "太陽短波輻射沿 sunlight 指向南向 glazing；透明面讓部分日照進入集熱空間。",
-    "日照被深色 absorber 吸收並轉為熱，吸收表面再以熱傳導將熱交給相鄰 thermal-mass。",
-    "thermal-mass 與 floor-slab 儲熱並向室內表面及空氣放熱，因熱容量而造成升溫與降溫的時間延遲。",
-    "集熱腔空氣受熱後密度降低而上升；在具連通通道的設計下，暖空氣可經 upper-outlet 進入室內，較冷空氣由 lower-inlet 補入，形成自然對流循環。",
-    "building-shell 降低向外熱損失；夜間無日照時不再有新的太陽熱輸入，蓄熱體逐步向室內釋熱，實際效果受朝向、遮陽、氣密、通風及氣候影響。"
+    "Solar shortwave radiation travels along sunlight toward the south-facing glazing; the transparent surface allows some sunlight to enter the collector space.",
+    "Sunlight is absorbed by the dark absorber and converted to heat; the absorbing surface then transfers the heat by conduction to the adjacent thermal-mass.",
+    "The thermal-mass and floor-slab store heat and release it to interior surfaces and air, causing a time lag in warming and cooling because of their heat capacity.",
+    "As the air in the collector cavity heats up, its density decreases and it rises. In a design with connected passages, warm air can enter the interior through the upper-outlet, while cooler air enters through the lower-inlet, forming a natural-convection loop.",
+    "The building-shell reduces heat loss to the outdoors. At night, when there is no sunlight, no new solar heat is supplied; the thermal mass gradually releases heat indoors. Actual performance depends on orientation, shading, airtightness, ventilation, and climate."
   ],
-  "principle": "被動式太陽能供應不依賴泵或風扇，而利用建築朝向與透明集熱面引入日照、深色表面吸收輻射、熱質的熱容量儲存熱量，以及自然對流和熱傳導在適當位置供熱。日照能量先轉成吸收表面與熱質的內能，再逐漸傳到室內；保溫外殼減少熱量流失。若採用熱虹吸式空氣通道，受熱空氣上升、冷空氣下沉可形成循環，但通道須實際連通且具適當壓差。此原理不是保證任何建築都可自動供暖：夜間只能釋放先前儲存的熱，雲量、季節、方位、遮蔭、熱質、通風與保溫均會影響效果。",
+  "principle": "Passive solar heating does not rely on pumps or fans. It uses building orientation and a transparent collector to admit sunlight, a dark surface to absorb radiation, the heat capacity of thermal mass to store heat, and natural convection and heat conduction to deliver heat where needed. Solar energy is first converted into internal energy in the absorbing surface and thermal mass, then gradually transferred indoors; the insulated envelope reduces heat loss. If a thermosiphon air passage is used, heated air rises and cooler air sinks to create circulation, but the passages must actually be connected and a suitable pressure difference must exist. This principle does not guarantee that every building will heat itself automatically: at night, only previously stored heat can be released, and cloud cover, season, orientation, shading, thermal mass, ventilation, and insulation all affect performance.",
   "animationStages": [
     {
-      "title": "日照進入集熱面",
-      "explanation": "以光束由外側移向透明集熱面並穿入的視覺效果，說明能量來源是太陽輻射；建築本體與通風構件保持靜止。",
+      "title": "Sunlight enters the collector",
+      "explanation": "A visual effect shows a beam moving from outside toward and through the transparent collector, indicating that the energy source is solar radiation; the building itself and ventilation components remain stationary.",
       "activeParts": [
         "sunlight",
         "glazing"
       ]
     },
     {
-      "title": "吸收輻射並蓄熱",
-      "explanation": "吸收表面呈現升溫脈動，熱質隨後逐漸變暖，表達日照先轉為熱、再經熱傳導儲存在高熱容量材料，而非熱量瞬間穿牆。",
+      "title": "Absorbing radiation and storing heat",
+      "explanation": "The absorbing surface is shown pulsing as it warms, followed by the thermal mass gradually warming. This represents sunlight first being converted to heat and then stored in high-heat-capacity material by conduction, rather than heat passing through the wall instantaneously.",
       "activeParts": [
         "absorber",
         "thermal-mass",
@@ -211,8 +211,8 @@
       ]
     },
     {
-      "title": "自然對流供熱",
-      "explanation": "集熱腔中的暖空氣以向上流動表示並由高位出口進入室內，較冷空氣由低位通道補入；循環由密度差造成，不展示風扇或機械泵。",
+      "title": "Heating by natural convection",
+      "explanation": "Warm air in the collector cavity is represented as rising and entering the interior through the high-level outlet, while cooler air enters through the low-level passage. The circulation is driven by a density difference; no fan or mechanical pump is shown.",
       "activeParts": [
         "lower-inlet",
         "upper-outlet",
@@ -221,8 +221,8 @@
       ]
     },
     {
-      "title": "日落後緩慢釋熱",
-      "explanation": "日照光束淡出，蓄熱牆與地坪由暖色逐步回落但仍向室內傳熱，呈現熱質的延遲放熱；不暗示夜間仍有太陽輸入。",
+      "title": "Gradual heat release after sunset",
+      "explanation": "The sunlight beam fades, and the warm colors of the heat-storage wall and floor gradually diminish while they continue transferring heat indoors, illustrating the delayed heat release of thermal mass; this does not imply that solar energy continues entering at night.",
       "activeParts": [
         "sunlight",
         "thermal-mass",
@@ -310,180 +310,180 @@
     "floor-slab"
   ],
   "learningObjectives": [
-    "辨認透明集熱面、深色吸收表面、蓄熱牆體及保溫外殼各自的功能，並依正確相鄰關係說明日照如何轉成室內熱量。",
-    "用能量守恆與熱容量概念解釋白天吸熱儲熱、夜間延遲放熱，並指出被動供熱不等於持續產熱。",
-    "根據暖空氣密度較低的原理，描述高位出氣與低位補氣如何在通道連通時形成自然對流，並區分自然循環與風扇送風。"
+    "Identify the respective functions of the transparent collector, dark absorbing surface, heat-storage wall, and insulated envelope, and explain how sunlight is converted to indoor heat based on their correct spatial relationships.",
+    "Use the concepts of energy conservation and heat capacity to explain heat absorption and storage during the day and delayed heat release at night, and point out that passive heating is not the same as continuous heat generation.",
+    "Using the principle that warm air is less dense, describe how a high-level outlet and low-level inlet can form natural convection when the passages are connected, and distinguish natural circulation from fan-driven airflow."
   ],
-  "studyQuestion": "若遮住南向透明集熱面但保留室內蓄熱牆，白天的熱量輸入與夜間供熱會分別如何改變？請用能量路徑與熱質的儲放熱解釋，並說明自然對流通道是否仍能自行產生熱量。",
-  "caveat": "這是用於教學的概念工程模型，不代表某一既有建築、特定產品或可直接施工的設計。被動太陽能建築的構造與性能取決於所在地氣候、方位、遮陽、材料熱性質、氣密與通風策略；圖中低位補氣及高位暖氣出口僅示意一種可能的自然循環安排，需經建築設計驗證。動畫流線和脈動是能量傳遞的示意，並非實際流速或溫度數據。",
+  "studyQuestion": "If the south-facing transparent collector is covered while the indoor heat-storage wall remains, how would heat input during the day and heating at night change? Explain using the energy path and the thermal mass’s heat storage and release, and state whether the natural-convection passages can generate heat on their own.",
+  "caveat": "This is a conceptual engineering model for teaching. It does not represent an existing building, a specific product, or a design ready for construction. The construction and performance of passive-solar buildings depend on the local climate, orientation, shading, material thermal properties, airtightness, and ventilation strategy. The low-level air inlet and high-level warm-air outlet shown illustrate only one possible natural-circulation arrangement and require validation through building design. Animated flow lines and pulsing illustrate energy transfer; they are not actual air-speed or temperature data.",
   "mathCourse": {
     "id": "10-6",
-    "title": "被動式太陽能供應法",
+    "title": "Passive Solar Heating Method",
     "equations": [
       {
-        "name": "透明集熱面後吸收的太陽輻射功率",
+        "name": "Solar radiation power absorbed behind the transparent collector surface",
         "equation": "P_abs = G · A · τ · α",
         "variables": [
           {
             "symbol": "P_abs",
-            "meaning": "吸收表面接收並轉為熱的輻射功率",
+            "meaning": "Radiant power received and converted to heat by the absorbing surface",
             "unit": "W"
           },
           {
             "symbol": "G",
-            "meaning": "集熱面上的入射太陽輻照度",
+            "meaning": "Incident solar irradiance on the collector surface",
             "unit": "W/m²"
           },
           {
             "symbol": "A",
-            "meaning": "有效受光面積",
+            "meaning": "Effective illuminated area",
             "unit": "m²"
           },
           {
             "symbol": "τ",
-            "meaning": "透明面對該入射輻射的透射率",
+            "meaning": "Transmittance of the transparent surface for the incident radiation",
             "unit": "1"
           },
           {
             "symbol": "α",
-            "meaning": "深色吸收表面的吸收率",
+            "meaning": "Absorptance of the dark absorbing surface",
             "unit": "1"
           }
         ],
-        "assumptions": "假設輻照度在所取面積及時間內均勻、光線角度效應可忽略，且 τ 與 α 可視為常數；未計反射回逸、邊框遮蔽、長波輻射與對流散熱，因此不是建築淨得熱量。陰影、入射角或光譜改變時需重新估計參數。",
+        "assumptions": "Assume that irradiance is uniform over the selected area and time period, that the effects of light angle can be ignored, and that τ and α can be treated as constants. Reflections escaping back out, frame shading, longwave radiation, and convective heat loss are not included; therefore, this is not the building's net heat gain. Parameters must be re-estimated if shading, incidence angle, or spectrum changes.",
         "workedExample": {
-          "question": "某教學示例取 G=420 W/m²、A=1.5 m²、τ=0.70、α=0.80，估算吸收功率。這些是示例假設，並非特定設備參數。",
+          "question": "A teaching example uses G=420 W/m², A=1.5 m², τ=0.70, and α=0.80 to estimate absorbed power. These are example assumptions, not parameters for a specific device.",
           "steps": [
-            "將輻照度乘面積：420 W/m² × 1.5 m² = 630 W 入射到有效面積。",
-            "再乘透射率與吸收率：630 W × 0.70 × 0.80 = 352.8 W。"
+            "Multiply irradiance by area: 420 W/m² × 1.5 m² = 630 W incident on the effective area.",
+            "Then multiply by transmittance and absorptance: 630 W × 0.70 × 0.80 = 352.8 W."
           ],
-          "answer": "在此理想化估算下，吸收功率為 352.8 W（約 353 W）。"
+          "answer": "Under this idealized estimate, the absorbed power is 352.8 W (about 353 W)."
         }
       },
       {
-        "name": "熱質顯熱儲存與溫升",
+        "name": "Sensible Heat Storage and Temperature Rise in Thermal Mass",
         "equation": "Q = m · c · ΔT",
         "variables": [
           {
             "symbol": "Q",
-            "meaning": "熱質吸收或釋出的顯熱量",
+            "meaning": "Sensible heat absorbed or released by the thermal mass",
             "unit": "J"
           },
           {
             "symbol": "m",
-            "meaning": "熱質質量",
+            "meaning": "Mass of the thermal mass",
             "unit": "kg"
           },
           {
             "symbol": "c",
-            "meaning": "材料比熱容量",
+            "meaning": "Specific heat capacity of the material",
             "unit": "J/(kg·K)"
           },
           {
             "symbol": "ΔT",
-            "meaning": "熱質溫度變化",
+            "meaning": "Temperature change of the thermal mass",
             "unit": "K"
           }
         ],
-        "assumptions": "假設材料在所考察溫度範圍內比熱近似不變，且只計顯熱；忽略相變、內部溫度不均、邊界熱損失及吸收過程中的能量分流。厚牆若存在顯著溫度梯度，單一平均溫度模型會失準。",
+        "assumptions": "Assume the material's specific heat is approximately constant over the temperature range considered, and account only for sensible heat. Ignore phase changes, nonuniform internal temperature, boundary heat losses, and energy diverted during absorption. If a thick wall has significant temperature gradients, a single-average-temperature model will be inaccurate.",
         "workedExample": {
-          "question": "一塊概念熱質的質量取 18 kg、比熱取 840 J/(kg·K)，若平均升溫 4.0 K，儲存多少顯熱？數值僅供練習。",
+          "question": "A conceptual thermal mass has a mass of 18 kg and a specific heat of 840 J/(kg·K). If its average temperature rises by 4.0 K, how much sensible heat is stored? The values are for practice only.",
           "steps": [
-            "代入 Q = m·c·ΔT：Q = 18 kg × 840 J/(kg·K) × 4.0 K。",
-            "計算 18 × 840 × 4.0 = 60,480，單位 kg·J/kg = J。"
+            "Substitute into Q = m·c·ΔT: Q = 18 kg × 840 J/(kg·K) × 4.0 K.",
+            "Calculate 18 × 840 × 4.0 = 60,480, with units kg·J/kg = J."
           ],
-          "answer": "理想化顯熱增量為 60,480 J，亦即 60.48 kJ。"
+          "answer": "The idealized sensible heat increase is 60,480 J, or 60.48 kJ."
         }
       },
       {
-        "name": "自然對流通道的浮力壓差近似",
+        "name": "Approximation of Buoyancy Pressure Difference in a Natural-Convection Channel",
         "equation": "Δp ≈ ρ · g · H · (ΔT / T)",
         "variables": [
           {
             "symbol": "Δp",
-            "meaning": "暖柱與環境空氣造成的浮力壓差近似值",
+            "meaning": "Approximate buoyancy pressure difference caused by the warm column and ambient air",
             "unit": "Pa"
           },
           {
             "symbol": "ρ",
-            "meaning": "環境空氣密度的代表值",
+            "meaning": "Representative density of ambient air",
             "unit": "kg/m³"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Gravitational acceleration",
             "unit": "m/s²"
           },
           {
             "symbol": "H",
-            "meaning": "低位補氣口與高位出口的垂直高度差",
+            "meaning": "Vertical height difference between the low-level air inlet and the high-level outlet",
             "unit": "m"
           },
           {
             "symbol": "ΔT/T",
-            "meaning": "暖空氣相對於代表絕對溫度的溫差比，其中 T 為代表絕對溫度",
+            "meaning": "Ratio of the warm air's temperature difference to a representative absolute temperature, where T is the representative absolute temperature",
             "unit": "1"
           }
         ],
-        "assumptions": "由靜水壓差與小溫差理想氣體近似得到；假設通道連通、暖柱及環境有代表性平均溫度，且 |ΔT| 遠小於 T。此式只估浮力驅動壓差，不給定流量；通道阻力、漏風、風壓、開口尺寸與方向均會影響實際流動，通道不連通時不能據此宣稱有循環。",
+        "assumptions": "Derived from the hydrostatic pressure difference and the ideal-gas approximation for small temperature differences. Assume the channel is connected, and that the warm column and ambient air have representative average temperatures, with |ΔT| much smaller than T. This equation estimates only the buoyancy driving pressure difference; it does not specify flow rate. Channel resistance, air leakage, wind pressure, and opening size and orientation all affect actual flow. If the channel is not connected, circulation cannot be claimed on this basis.",
         "workedExample": {
-          "question": "概念通道高度差取 H=2.0 m，環境空氣密度取 1.2 kg/m³，g=9.81 m/s²，空氣代表溫度 T=293 K，暖空氣高 ΔT=8 K，估算浮力壓差。這些是自訂教學值。",
+          "question": "For a conceptual channel, take the height difference as H=2.0 m, ambient air density as 1.2 kg/m³, g=9.81 m/s², representative air temperature as T=293 K, and warm-air temperature rise as ΔT=8 K. Estimate the buoyancy pressure difference. These are instructional values chosen for this example.",
           "steps": [
-            "先求相對溫差：ΔT/T = 8 K / 293 K ≈ 0.0273。",
-            "代入 Δp ≈ 1.2 kg/m³ × 9.81 m/s² × 2.0 m × 0.0273 ≈ 0.642 Pa。"
+            "First find the relative temperature difference: ΔT/T = 8 K / 293 K ≈ 0.0273.",
+            "Substitute: Δp ≈ 1.2 kg/m³ × 9.81 m/s² × 2.0 m × 0.0273 ≈ 0.642 Pa."
           ],
-          "answer": "浮力壓差約為 0.64 Pa；這是驅動自然循環的近似壓差，不是風量或供熱功率。"
+          "answer": "The buoyancy pressure difference is approximately 0.64 Pa. This is an approximate pressure difference driving natural circulation, not an airflow rate or heating power."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出透明集熱面、深色吸收表面、蓄熱牆與地坪、低位補氣口及高位出口，並用觀察描述日照如何變成室內熱。",
-        "prerequisites": "能分辨明暗、冷熱與物體受光後可能變暖的現象。",
-        "lesson": "觀察模型中的日照先穿過透明面，再照到深色吸收面。吸收面把光能轉成熱，旁邊的厚牆與地坪像較大的熱量儲存處。暖空氣可能向上，冷空氣由較低處補入，但通道不會自己製造熱。",
-        "activity": "用手電筒照射淺色與深色材料模型並比較溫度變化，再依能量路徑卡片排列透明面、吸收面及熱質。",
-        "challenge": "遮住透明集熱面後，說明白天進入模型的日照熱會如何改變，以及蓄熱牆夜間為何只能釋放先前存下的熱。"
+        "level": "Elementary School",
+        "objective": "Can identify the transparent collector surface, dark absorbing surface, thermal storage wall and floor, low-level air inlet, and high-level outlet, and describe through observation how sunlight becomes indoor heat.",
+        "prerequisites": "Can distinguish light and dark, hot and cold, and the phenomenon of objects possibly warming when exposed to light.",
+        "lesson": "Observe how sunlight in the model first passes through the transparent surface and then shines on the dark absorbing surface. The absorbing surface converts light energy into heat, while the thick wall and floor nearby act like larger heat storage reservoirs. Warm air may rise and cool air may enter from below, but the channel does not create heat by itself.",
+        "activity": "Shine a flashlight on models of light-colored and dark-colored materials and compare their temperature changes. Then arrange cards showing the energy path to place the transparent surface, absorbing surface, and thermal mass in order.",
+        "challenge": "After covering the transparent collector surface, explain how the solar heat entering the model during the day would change, and why the thermal storage wall can release at night only the heat stored earlier."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與公式代入估算吸收功率及熱質儲熱量，並說明通道高度和溫差如何影響自然對流的驅動壓差。",
-        "prerequisites": "具備比例、面積、質量、溫度差及基本單位換算概念。",
-        "lesson": "吸收功率 P_abs = G·A·τ·α，表示受光面積或入射輻照度增加時，理想化吸收量按比例增加。熱質儲熱 Q = m·c·ΔT，質量、比熱或溫升加倍時，顯熱也加倍。低位與高位開口間的浮力壓差隨高度差及相對溫差增加，但壓差不等於實際風量。",
-        "activity": "使用自訂的 G、A、τ、α 與 m、c、ΔT 數值各算一次，並將通道高度或溫差改成原值兩倍，比較簡化壓差估算。",
-        "challenge": "在相同日照條件下比較小質量與大質量熱質的升溫量，並指出若集熱通道被堵住，哪個計算仍可描述儲熱、哪個循環假設失效。"
+        "level": "Middle School",
+        "objective": "Can substitute values into proportions and formulas to estimate absorbed power and heat stored in the thermal mass, and explain how channel height and temperature difference affect the driving pressure difference for natural convection.",
+        "prerequisites": "Understands proportions, area, mass, temperature difference, and basic unit conversions.",
+        "lesson": "Absorbed power P_abs = G·A·τ·α indicates that, in an idealized model, the absorbed amount increases in proportion to illuminated area or incident irradiance. Thermal storage Q = m·c·ΔT means that doubling the mass, specific heat, or temperature rise also doubles the sensible heat. The buoyancy pressure difference between low- and high-level openings increases with height difference and relative temperature difference, but pressure difference is not the same as actual airflow rate.",
+        "activity": "Use chosen values for G, A, τ, and α, and for m, c, and ΔT, to perform one calculation for each. Then double either the channel height or the temperature difference and compare the simplified pressure-difference estimate.",
+        "challenge": "Compare the temperature rise of a small-mass thermal mass with that of a large-mass thermal mass under the same sunlight conditions. Identify which calculation can still describe heat storage if the collector channel is blocked, and which circulation assumption no longer holds."
       },
       {
-        "level": "高中",
-        "objective": "能整理變數、解公式、繪製比例關係圖，並辨識集熱輸入、熱質儲能與自然對流輸送各自的邊界。",
-        "prerequisites": "熟悉代數移項、一次比例圖、科學記號及 SI 單位分析。",
-        "lesson": "由 Q = m·c·ΔT 可得 ΔT = Q/(m·c)，說明熱容量較大時，同一熱輸入造成的溫升較小。將 P_abs 對 G 作圖，在其餘量固定時得到通過原點的理想直線；實際建築還有反射與熱損失。自然對流式可用 Δp 對 H 或 ΔT/T 作圖，但不能僅由壓差推得流量，還須知道通道阻力。",
-        "activity": "建立試算表，掃描不同 G 與熱質質量，分別繪出吸收功率及固定能量下溫升曲線，並標出模型未納入的損失。",
-        "challenge": "設計一個定性比較：遮蔭、降低透射率或增加熱質質量，分別對白天輸入功率與溫度變化造成何種不同影響，並用圖表支持判斷。"
+        "level": "High School",
+        "objective": "Can organize variables, rearrange formulas, plot proportional relationships, and identify the respective boundaries of collector input, thermal-mass energy storage, and natural-convection heat transport.",
+        "prerequisites": "Familiar with algebraic rearrangement, linear proportionality graphs, scientific notation, and SI unit analysis.",
+        "lesson": "From Q = m·c·ΔT, we obtain ΔT = Q/(m·c), showing that a larger heat capacity results in a smaller temperature rise for the same heat input. Plotting P_abs against G with all other quantities fixed gives an ideal straight line through the origin; actual buildings also have reflection and heat losses. The natural-convection equation can be used to plot Δp against H or ΔT/T, but flow rate cannot be inferred from pressure difference alone; channel resistance must also be known.",
+        "activity": "Build a spreadsheet to scan different values of G and thermal-mass mass, plot absorbed power and temperature-rise curves for a fixed energy input, and mark the losses not included in the model.",
+        "challenge": "Design a qualitative comparison of the different effects of shading, reducing transmittance, and increasing thermal-mass mass on daytime input power and temperature change, and support the conclusions with charts."
       },
       {
-        "level": "大學",
-        "objective": "能以能量平衡、熱阻與浮力尺度建立被動集熱腔的工程模型，並說明集中參數近似的適用範圍。",
-        "prerequisites": "具備熱力學第一定律、微積分、理想氣體密度趨勢及基本流體力學概念。",
-        "lesson": "可將吸收表面與熱質視為熱容量節點，寫成 C_th·dT/dt = P_abs − Q_loss − Q_to_room，其中 C_th = m·c，藉此描述日照變動下的升溫及延遲放熱。熱傳導可用傅立葉定律連結牆內溫度梯度，表面對流則以邊界熱通量表示。浮力壓差提供自然循環的驅動尺度，但流量還須與開口及通道壓損聯立求解。",
-        "activity": "為吸收表面、熱質和室內空氣畫控制體與熱阻網路，建立簡化常微分方程，並以自訂邊界條件數值積分一日的升降溫趨勢。",
-        "challenge": "比較單一均溫熱質模型與具有牆厚方向溫度梯度的模型，說明何種材料尺度、時間尺度或邊界變化會使集中參數模型失效。"
+        "level": "University",
+        "objective": "Can establish an engineering model of a passive solar collector cavity using energy balance, thermal resistance, and buoyancy scaling, and explain the applicable range of the lumped-parameter approximation.",
+        "prerequisites": "Understands the first law of thermodynamics, calculus, ideal-gas density trends, and basic fluid mechanics.",
+        "lesson": "The absorbing surface and thermal mass can be treated as thermal-capacitance nodes, described by C_th·dT/dt = P_abs − Q_loss − Q_to_room, where C_th = m·c. This describes temperature rise and delayed heat release as sunlight changes. Heat conduction can be related to the temperature gradient within a wall using Fourier's law, while surface convection can be expressed as a boundary heat flux. The buoyancy pressure difference provides a driving scale for natural circulation, but flow rate must be solved together with pressure losses at the openings and in the channel.",
+        "activity": "Draw control volumes and a thermal-resistance network for the absorbing surface, thermal mass, and indoor air. Develop simplified ordinary differential equations and numerically integrate them using chosen boundary conditions to model temperature changes over one day.",
+        "challenge": "Compare a single uniform-temperature thermal-mass model with a model that includes a temperature gradient through the wall thickness. Explain what material dimensions, time scales, or boundary changes cause the lumped-parameter model to fail."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次尺度、數值方法及系統辨識分析集熱面—熱質—空氣通道耦合，並檢查參數可辨識性。",
-        "prerequisites": "具備傳熱與流體力學、常微分方程、數值計算及實驗資料處理基礎。",
-        "lesson": "可用 Rayleigh 數或 Grashof 數衡量浮力相對於黏性效應的重要性，並以 Nusselt 數關聯自然對流換熱；適用關聯式需符合其幾何與流況範圍。將能量平衡離散後，可用穩定的時間步進法求解多節點熱網路，並對日射、透射率及熱損失作敏感度分析。若只量室溫，吸收率、熱容量與外殼損失可能互相混淆，須設計額外量測提高可辨識性。",
-        "activity": "以自訂資料產生器模擬日射、吸收表面與熱質溫度序列，加入量測雜訊後比較最小平方參數估計與交叉驗證殘差。",
-        "challenge": "提出一個辨識自然循環熱輸送與固體熱傳貢獻的量測方案，說明感測器位置、時間解析度、邊界擾動及參數不確定度如何影響結論。"
+        "level": "Graduate School",
+        "objective": "Can analyze coupling among the collector surface, thermal mass, and air channel using dimensionless scales, numerical methods, and system identification, and assess parameter identifiability.",
+        "prerequisites": "Background in heat transfer and fluid mechanics, ordinary differential equations, numerical computation, and experimental data processing.",
+        "lesson": "Rayleigh or Grashof numbers can be used to measure the importance of buoyancy relative to viscous effects, and Nusselt-number correlations can be used for natural-convection heat transfer; the selected correlation must be valid for the geometry and flow conditions. After discretizing the energy balance, a stable time-stepping method can be used to solve a multi-node thermal network and perform sensitivity analyses of solar radiation, transmittance, and heat loss. If only room temperature is measured, absorptance, heat capacity, and envelope losses may be confounded; additional measurements must be designed to improve identifiability.",
+        "activity": "Use a custom data generator to simulate time series of solar irradiance, absorber-surface temperature, and thermal-mass temperature. Add measurement noise, then compare least-squares parameter estimates with cross-validation residuals.",
+        "challenge": "Propose a measurement plan to distinguish heat transport by natural circulation from heat transfer through solids. Explain how sensor locations, temporal resolution, boundary-condition disturbances, and parameter uncertainty affect the conclusions."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的被動太陽能熱耦合研究問題，設計實驗與模型驗證策略，並量化不確定度及外推限制。",
-        "prerequisites": "具備進階建築熱物理、模型驗證、實驗設計與不確定度傳播能力；可依研究問題補充輻射或建築物理專長。",
-        "lesson": "可研究透明集熱面光譜特性、吸收層—厚重熱質接觸熱阻與通道浮力流的耦合，檢驗簡化模型何時足以預測延遲供熱。將模型結構誤差與參數不確定度分開，藉重複量測、能量閉合及獨立驗證資料評估可信度。研究方向可延伸至不同氣候邊界、遮陽時序或被動通風策略，並不預設唯一的學習或研究路徑。",
-        "activity": "規劃概念試驗台的日射輸入、表面熱流、牆體多點溫度與進出口空氣溫度量測，預先設定能量平衡檢查、校正程序及不確定度傳播方法。",
-        "challenge": "提出一項可被否證的研究假說，說明如何以實驗與數值模型比較其預測、如何避免把示意模型當成實機性能，以及結果可外推至何種邊界條件。"
+        "level": "Doctoral Level",
+        "objective": "Develop testable research questions about passive-solar thermal coupling, design experiments and model-validation strategies, and quantify uncertainty and limits on extrapolation.",
+        "prerequisites": "Demonstrate advanced expertise in building thermophysics, model validation, experimental design, and uncertainty propagation; supplement this with expertise in radiation or building physics as needed for the research question.",
+        "lesson": "Investigate the coupled effects of the spectral properties of transparent collector surfaces, contact resistance between the absorber layer and thermal mass, and buoyancy-driven flow in channels. Test when simplified models are sufficient to predict delayed heat delivery. Separate model-form error from parameter uncertainty, and assess confidence through repeated measurements, energy-balance closure, and independent validation data. Research directions may extend to different climatic boundary conditions, shading schedules, or passive-ventilation strategies; no single learning or research path is assumed.",
+        "activity": "Plan measurements of solar-irradiance input, surface heat flux, temperatures at multiple points in the wall, and inlet and outlet air temperatures for a conceptual test rig. Define energy-balance checks, calibration procedures, and uncertainty-propagation methods in advance.",
+        "challenge": "Propose a falsifiable research hypothesis, explain how experiments and numerical models can be used to compare predictions, how to avoid treating a schematic model as real-system performance, and the boundary conditions to which the results can be extrapolated."
       }
     ]
   }

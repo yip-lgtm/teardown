@@ -1,15 +1,15 @@
 {
   "id": "8-8",
   "chapter": 8,
-  "chapterTitle": "奇想機械",
-  "name": "斜翼飛機",
-  "detail": "以可變幾何斜翼為核心的概念工程模型。機身沿縱向配置，中央翼樞軸容許整片主翼在俯視平面內相對機身旋轉：低速起降時翼展方向橫置以取得較大升力；高速巡航時主翼轉向後掠以降低迎風阻力。模型把旋轉樞軸、翼面、操縱與動力分開呈現，所有活動均為原理示意而非飛行器性能模擬。",
-  "modelFamily": "可變幾何航空器／斜翼概念工程模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Whimsical Machines",
+  "name": "Oblique-Wing Aircraft",
+  "detail": "A conceptual engineering model centered on a variable-geometry oblique wing. The fuselage is arranged longitudinally, and a central wing pivot allows the entire main wing to rotate relative to the fuselage in the plan view: during low-speed takeoff and landing, the wing is positioned crosswise to provide greater lift; during high-speed cruise, the main wing rotates into a swept-back position to reduce drag from the oncoming airflow. The model presents the rotating pivot, wing surfaces, controls, and propulsion separately. All motion is illustrative of the principle, not a simulation of aircraft performance.",
+  "modelFamily": "Variable-Geometry Aircraft / Oblique-Wing Conceptual Engineering Model",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "fuselage",
-      "label": "中央機身",
+      "label": "Central Fuselage",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#637487",
-      "function": "承載駕駛艙、動力與翼樞軸，提供全機縱向基準；主翼穿過機身中央的樞軸區。"
+      "function": "Houses the cockpit, propulsion system, and wing pivot, and provides the aircraft’s longitudinal reference; the main wing passes through the pivot area at the center of the fuselage."
     },
     {
       "id": "pivot",
-      "label": "中央翼樞軸座",
+      "label": "Central Wing Pivot Mount",
       "geometry": "cylinder",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#D89A3D",
-      "function": "固定在機身中央並支承主翼旋轉軸；允許主翼在水平面內改變後掠角，不是讓左右翼各自折疊。"
+      "function": "Fixed at the center of the fuselage and supporting the main wing’s rotation axis; allows the main wing’s sweep angle to change in the horizontal plane, rather than allowing the left and right wings to fold independently."
     },
     {
       "id": "swept_wing",
-      "label": "整片旋轉主翼",
+      "label": "Rotating Main Wing Assembly",
       "geometry": "wing",
       "position": [
         0,
@@ -71,11 +71,11 @@
         1.25
       ],
       "color": "#4C9A9A",
-      "function": "左右連成一體的橫向升力翼面，繞中央垂直樞軸整體旋轉；展開位置翼展橫置，後掠位置翼展斜向後。"
+      "function": "A transverse lifting surface with the left and right wings joined as one piece, rotating as a whole around a central vertical pivot; in the extended position, the wingspan is crosswise, and in the swept position, it angles rearward."
     },
     {
       "id": "actuator",
-      "label": "翼角伺服致動器",
+      "label": "Wing-Angle Servo Actuator",
       "geometry": "cylinder",
       "position": [
         -0.3,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#C45C48",
-      "function": "依控制訊號輸出轉矩，驅動翼樞軸與主翼改變角度；代表概念致動裝置，未指定特定液壓或電動實作。"
+      "function": "Outputs torque in response to control signals, driving the wing pivot and changing the main wing’s angle; represents a conceptual actuator and does not specify a particular hydraulic or electric implementation."
     },
     {
       "id": "controller",
-      "label": "翼角控制器",
+      "label": "Wing-Angle Controller",
       "geometry": "box",
       "position": [
         0.25,
@@ -115,11 +115,11 @@
         0.6
       ],
       "color": "#8064A2",
-      "function": "示意接收飛行狀態／駕駛指令並向致動器發出翼角命令；不代表特定感測器或控制律。"
+      "function": "Illustratively receives flight-state / pilot commands and sends wing-angle commands to the actuator; it does not represent any particular sensor or control law."
     },
     {
       "id": "engine",
-      "label": "機身動力核心",
+      "label": "Fuselage Propulsion Power Core",
       "geometry": "cylinder",
       "position": [
         0.88,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#D06F35",
-      "function": "提供推進所需的機械功，帶動機身尾端推進器；在本原理模型中與翼角調整的致動能量路徑分開表示。"
+      "function": "Provides the mechanical power required for propulsion and drives the propeller at the rear of the fuselage; in this principle model, it is shown separately from the energy path for wing-angle adjustment."
     },
     {
       "id": "propeller",
-      "label": "尾置推進螺旋槳",
+      "label": "Rear-Mounted Propeller",
       "geometry": "propeller",
       "position": [
         1.45,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#E2C15A",
-      "function": "由動力核心驅動，向後加速空氣以產生向前推力；僅以慢速旋轉示意，不代表實際轉速。"
+      "function": "Driven by the power core, it accelerates air rearward to produce forward thrust; shown rotating slowly for illustration only, not to indicate an actual rotational speed."
     },
     {
       "id": "tail",
-      "label": "尾翼穩定面",
+      "label": "Tail Stabilizing Surfaces",
       "geometry": "wing",
       "position": [
         -1.03,
@@ -181,37 +181,37 @@
         0
       ],
       "color": "#77A2C8",
-      "function": "位於機身後段，提供縱向與方向穩定的概念性表面；與可旋轉主翼分工，不參與翼角變換。"
+      "function": "Conceptual surfaces at the rear of the fuselage that provide longitudinal and directional stability; they serve a different function from the rotating main wing and do not participate in changing its angle."
     }
   ],
   "energyPath": [
-    "飛行狀態／駕駛需求形成翼角目標，控制器將其轉成控制訊號。",
-    "控制訊號送至翼角伺服致動器；致動器把供給的能量轉為旋轉轉矩。",
-    "轉矩經中央翼樞軸座作用於整片主翼，使翼面在水平面內由橫置轉向後掠或反向回轉。",
-    "主翼角度改變翼展投影與相對來流方向，因而在升力特性與阻力之間作設計取捨；這是氣動效果，不是樞軸自行產生升力。",
-    "另一條推進因果鏈為動力核心輸出機械功，帶動尾置螺旋槳加速空氣，空氣動量改變形成向前推力。"
+    "Flight conditions / pilot requirements determine a target wing angle, which the controller converts into a control signal.",
+    "The control signal is sent to the wing-angle servo actuator; the actuator converts supplied energy into rotational torque.",
+    "Torque is applied through the central wing pivot mount to the entire main wing, rotating the wing surface in the horizontal plane from a crosswise position into a swept-back position, or back again.",
+    "The main wing’s angle changes the projected wingspan and its direction relative to the oncoming airflow, creating a design trade-off between lift characteristics and drag; this is an aerodynamic effect, not lift generated by the pivot itself.",
+    "A separate propulsion causal chain begins with mechanical power from the power core, which drives the rear-mounted propeller to accelerate air; the resulting change in air momentum produces forward thrust."
   ],
-  "principle": "斜翼飛機的可變幾何重點是左右翼面構成的整片主翼繞機身中央的垂直軸旋轉，而非兩翼分別像摺扇折起。低速階段可把主翼轉至近似橫向，使翼展投影較大並利於低速升力；高速巡航時將翼面轉為後掠，降低翼面迎向高速來流的有效分量，以減少波阻／阻力趨勢，但會改變升力、操縱與結構負荷，不能解讀為所有速度下皆更有效。控制器發出翼角命令，致動器經樞軸轉動主翼；推進器則由獨立動力鏈產生推力。此模型用概念化活動表示原理，沒有宣稱某一實際飛機具備這套完整配置或其性能已經驗證。",
+  "principle": "The defining variable-geometry feature of an oblique-wing aircraft is that the entire main wing, made up of the left and right wing surfaces, rotates around a vertical axis at the center of the fuselage. The wings do not fold up separately like a folding fan. During low-speed flight, the main wing can be rotated to a nearly transverse position, increasing its projected wingspan and helping provide lift at low speeds. During high-speed cruise, the wing is rotated into a swept-back position, reducing the effective component of the wing surface facing the high-speed oncoming airflow and thereby reducing the tendency toward wave drag / drag. However, this changes lift, control, and structural loads, so it should not be interpreted as being more effective at all speeds. The controller issues a wing-angle command, and the actuator rotates the main wing through the pivot; the propulsor produces thrust through a separate power chain. This model illustrates the principle through conceptual motion and does not claim that any particular real aircraft has this complete configuration or that its performance has been validated.",
   "animationStages": [
     {
-      "title": "低速構型：主翼橫置",
-      "explanation": "主翼與機身縱軸近乎垂直，翼展投影較大，適合用來說明低速時需要較多升力的設計取捨；尾翼維持穩定面位置。",
+      "title": "Low-Speed Configuration: Main Wing Crosswise",
+      "explanation": "The main wing is nearly perpendicular to the fuselage’s longitudinal axis, giving a larger projected wingspan. This illustrates the design trade-off of needing more lift at low speeds; the tail surfaces remain in their stabilizing position.",
       "activeParts": [
         "swept_wing",
         "pivot"
       ]
     },
     {
-      "title": "控制器提出翼角命令",
-      "explanation": "速度／飛行狀態需求送入控制器，控制器向伺服致動器輸出命令；本階段表示訊號因果，不讓主翼無因自行轉動。",
+      "title": "Controller Issues a Wing-Angle Command",
+      "explanation": "Speed / flight-state requirements are sent to the controller, which outputs a command to the servo actuator; this stage illustrates the signal’s causal role, rather than having the main wing rotate spontaneously.",
       "activeParts": [
         "controller",
         "actuator"
       ]
     },
     {
-      "title": "致動器轉動中央樞軸",
-      "explanation": "致動器施加轉矩，樞軸支承整片主翼在水平面內轉向後掠；翼面是整體轉動，機身與尾翼不跟著旋轉。",
+      "title": "Actuator Rotates the Central Pivot",
+      "explanation": "The actuator applies torque, and the pivot supports the entire main wing as it rotates toward a swept-back position in the horizontal plane; the wing rotates as a whole, while the fuselage and tail surfaces do not rotate with it.",
       "activeParts": [
         "actuator",
         "pivot",
@@ -219,8 +219,8 @@
       ]
     },
     {
-      "title": "高速構型：後掠巡航並推進",
-      "explanation": "主翼到達較後掠角度後維持構型，展示迎風阻力取捨；動力核心帶動尾置螺旋槳向後推送空氣，形成向前推力。需要返回低速構型時，控制命令反向，致動器沿樞軸反向轉回。",
+      "title": "High-Speed Configuration: Swept-Back Cruise and Propulsion",
+      "explanation": "Once the main wing reaches a more swept-back angle, it holds that configuration to demonstrate the trade-off involving drag from the oncoming airflow; the power core drives the rear-mounted propeller to push air rearward, producing forward thrust. To return to the low-speed configuration, the control command is reversed and the actuator rotates the wing back along the pivot.",
       "activeParts": [
         "swept_wing",
         "pivot",
@@ -275,165 +275,165 @@
     "tail"
   ],
   "learningObjectives": [
-    "辨認中央翼樞軸如何支承整片主翼，並區分主翼整體轉向與左右翼各自折疊。",
-    "說明低速橫置與高速後掠構型各自的氣動取捨，理解改變幾何並非無代價地同時增加升力、降低阻力。",
-    "依序追蹤控制訊號、致動器轉矩、樞軸旋轉，以及動力核心—螺旋槳—空氣推力兩條不同因果鏈。"
+    "Identify how the central wing pivot supports the entire main wing, and distinguish rotation of the whole main wing from the left and right wings folding independently.",
+    "Explain the aerodynamic trade-offs of the crosswise low-speed configuration and the swept-back high-speed configuration, and understand that changing geometry does not increase lift and reduce drag simultaneously without a cost.",
+    "Trace in sequence the two distinct causal chains: control signal, actuator torque, and pivot rotation; and power core, propeller, and thrust from the air."
   ],
-  "studyQuestion": "若飛機由低速爬升進入高速巡航，控制器、致動器、中央翼樞軸與整片主翼依序發生什麼事？主翼後掠後，為何不能簡化成「升力必定增加且阻力必定消失」？請另指出推進螺旋槳的能量來源及其與翼角致動的差別。",
-  "caveat": "本題是概念工程模型：以可旋轉斜翼說明可變幾何的機械與氣動原理，不是對某架已存在並經驗證的斜翼飛機之復原。致動器、控制方式及外形均為教學性抽象；動畫幅度與速度僅為視覺示意，不是裝配尺寸、製造參數、飛行包線或性能數據。",
+  "studyQuestion": "As an aircraft transitions from a low-speed climb to high-speed cruise, what happens in sequence to the controller, actuator, central wing pivot, and entire main wing? After the main wing sweeps back, why can this not be simplified to “lift must increase and drag must disappear”? Also identify the propeller’s energy source and how it differs from the energy used for wing-angle actuation.",
+  "caveat": "This is a conceptual engineering model: it uses a rotatable oblique wing to illustrate the mechanical and aerodynamic principles of variable geometry, and is not a reconstruction of any existing, validated oblique-wing aircraft. The actuator, control method, and external form are educational abstractions; the animation’s range and speed are for visual illustration only and are not assembly dimensions, manufacturing parameters, a flight envelope, or performance data.",
   "mathCourse": {
     "id": "8-8",
-    "title": "斜翼飛機",
+    "title": "Oblique-wing aircraft",
     "equations": [
       {
-        "name": "準定常升力模型",
+        "name": "Quasi-steady lift model",
         "equation": "L = ½ ρ V² S C_L",
         "variables": [
           {
             "symbol": "L",
-            "meaning": "主翼所受升力",
+            "meaning": "Lift on the main wing",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "來流空氣密度",
+            "meaning": "Freestream air density",
             "unit": "kg/m³"
           },
           {
             "symbol": "V",
-            "meaning": "主翼相對來流速度",
+            "meaning": "Main-wing speed relative to the freestream",
             "unit": "m/s"
           },
           {
             "symbol": "S",
-            "meaning": "所採用構型的參考翼面積",
+            "meaning": "Reference wing area for the configuration used",
             "unit": "m²"
           },
           {
             "symbol": "C_L",
-            "meaning": "依構型與迎角而定的升力係數",
-            "unit": "1（無因次）"
+            "meaning": "Lift coefficient, depending on configuration and angle of attack",
+            "unit": "1 (dimensionless)"
           }
         ],
-        "assumptions": "將氣流視為密度近似均勻、翼面處於準定常狀態，並把構型影響收納於 S 與 C_L；未描述失速、強烈非定常效應、壓縮性或實際斜翼飛機性能。後掠改變來流方向及升力特性，不能由此式推論升力必然增加。",
+        "assumptions": "Treat the airflow as having approximately uniform density and the wing as being in a quasi-steady state, with configuration effects incorporated into S and C_L. This does not describe stall, strong unsteady effects, compressibility, or the performance of an actual oblique-wing aircraft. Sweep changes the freestream direction relative to the wing and its lift characteristics; this equation does not imply that lift must increase.",
         "workedExample": {
-          "question": "假設某教學算例的空氣密度為 1.2 kg/m³、相對來流速度為 20 m/s、參考面積為 10 m²、升力係數為 0.5，準定常升力是多少？",
+          "question": "In a hypothetical teaching example, suppose the air density is 1.2 kg/m³, the speed relative to the freestream is 20 m/s, the reference area is 10 m², and the lift coefficient is 0.5. What is the quasi-steady lift?",
           "steps": [
-            "代入公式：L = ½ × 1.2 × (20)² × 10 × 0.5。",
-            "先算動壓 ½ρV² = 0.5 × 1.2 × 400 = 240 N/m²，再乘以 10 m² 與 0.5。"
+            "Substitute into the equation: L = ½ × 1.2 × (20)² × 10 × 0.5.",
+            "First calculate the dynamic pressure: ½ρV² = 0.5 × 1.2 × 400 = 240 N/m². Then multiply by 10 m² and 0.5."
           ],
-          "answer": "L = 1,200 N。這是自訂教學數值的模型結果，不代表特定飛機性能。"
+          "answer": "L = 1,200 N. This is a model result using hypothetical teaching values and does not represent the performance of a specific aircraft."
         }
       },
       {
-        "name": "整片主翼的翼展投影幾何",
+        "name": "Planform geometry of the entire main wing",
         "equation": "b_proj = b cos Λ",
         "variables": [
           {
             "symbol": "b_proj",
-            "meaning": "主翼在橫向的翼展投影長度",
+            "meaning": "Spanwise projected length of the main wing",
             "unit": "m"
           },
           {
             "symbol": "b",
-            "meaning": "主翼未旋轉時的完整幾何翼展",
+            "meaning": "Full geometric wingspan before the main wing is rotated",
             "unit": "m"
           },
           {
             "symbol": "Λ",
-            "meaning": "翼展方向相對機身橫向的後掠轉角",
+            "meaning": "Sweep angle of the spanwise direction relative to the fuselage lateral axis",
             "unit": "rad"
           }
         ],
-        "assumptions": "假設左右翼連成一體、繞中央垂直樞軸作水平面剛體旋轉，且 Λ 從翼展橫置的零角度量起；忽略翼面彈性與翼根幾何細節。此式只計算橫向幾何投影，並不直接等同有效升力面積或升力。",
+        "assumptions": "Assume the left and right wings are joined as one unit and rotate as a rigid body in the horizontal plane about a central vertical pivot, with Λ measured from the zero-angle position in which the span is transverse. Ignore wing flexibility and wing-root geometric details. This equation calculates only the lateral geometric projection; it is not directly equivalent to effective lifting area or lift.",
         "workedExample": {
-          "question": "一片概念主翼的翼展 b = 8.0 m，整體旋轉至 Λ = 60°（即 π/3 rad）時，橫向翼展投影是多少？",
+          "question": "A conceptual main wing has a wingspan b = 8.0 m. When the entire wing is rotated to Λ = 60° (that is, π/3 rad), what is its lateral span projection?",
           "steps": [
-            "使用 b_proj = b cos Λ，並取 cos 60° = 0.5。",
-            "計算 b_proj = 8.0 m × 0.5 = 4.0 m。"
+            "Use b_proj = b cos Λ, taking cos 60° = 0.5.",
+            "Calculate b_proj = 8.0 m × 0.5 = 4.0 m."
           ],
-          "answer": "橫向翼展投影為 4.0 m；這只是自訂幾何算例，不是實機尺寸。"
+          "answer": "The lateral span projection is 4.0 m. This is a hypothetical geometric example, not the dimension of an actual aircraft."
         }
       },
       {
-        "name": "翼樞軸轉動的角加速度模型",
+        "name": "Angular acceleration model for rotation about the wing pivot",
         "equation": "τ_net = I α",
         "variables": [
           {
             "symbol": "τ_net",
-            "meaning": "繞中央翼樞軸的淨轉矩",
+            "meaning": "Net torque about the central wing pivot",
             "unit": "N·m"
           },
           {
             "symbol": "I",
-            "meaning": "主翼相對該樞軸的轉動慣量",
+            "meaning": "Moment of inertia of the main wing about that pivot",
             "unit": "kg·m²"
           },
           {
             "symbol": "α",
-            "meaning": "主翼繞樞軸的角加速度",
+            "meaning": "Angular acceleration of the main wing about the pivot",
             "unit": "rad/s²"
           }
         ],
-        "assumptions": "把整片主翼視為繞固定軸轉動的剛體，且淨轉矩為致動器及其他轉矩的合成；採用固定轉動慣量的轉動版牛頓第二定律。若摩擦、氣動鉸鏈力矩、結構變形或控制器動態不可忽略，須另建模型；不由此推定特定致動器規格。",
+        "assumptions": "Treat the entire main wing as a rigid body rotating about a fixed axis, with the net torque being the combined torque from the actuator and other sources. Use the rotational form of Newton’s second law with constant moment of inertia. If friction, aerodynamic hinge moments, structural deformation, or controller dynamics cannot be neglected, a separate model is required; this does not establish the specifications of any particular actuator.",
         "workedExample": {
-          "question": "自訂算例中，作用於翼樞軸的淨轉矩為 12 N·m，主翼對樞軸的轉動慣量為 3.0 kg·m²，角加速度為多少？",
+          "question": "In a hypothetical example, the net torque acting on the wing pivot is 12 N·m, and the main wing’s moment of inertia about the pivot is 3.0 kg·m². What is the angular acceleration?",
           "steps": [
-            "由 τ_net = I α 得 α = τ_net / I。",
-            "代入 α = 12 N·m / 3.0 kg·m² = 4.0 s⁻²，角加速度單位寫作 rad/s²。"
+            "From τ_net = I α, we obtain α = τ_net / I.",
+            "Substitute α = 12 N·m / 3.0 kg·m² = 4.0 s⁻². The angular acceleration unit is written as rad/s²."
           ],
-          "answer": "α = 4.0 rad/s²。這是忽略其他未建模效應的教學算例，不代表實際伺服致動器能力。"
+          "answer": "α = 4.0 rad/s². This is a teaching example that neglects other unmodeled effects; it does not represent the capability of an actual servo actuator."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出中央翼樞軸讓左右連成一體的主翼整片轉向，而不是兩翼各自折疊。",
-        "prerequisites": "能辨認機身、主翼、尾翼與螺旋槳，並理解推或拉會使物體移動。",
-        "lesson": "觀察翼展橫置和斜向後掠兩種構型，說出主翼是繞機身中央轉動。用手比出主翼方向，發現轉向後從正面看到的翼展投影會變短。控制器發出命令、致動器轉動樞軸；螺旋槳則由另一條動力鏈推動空氣。",
-        "activity": "以紙條代表整片主翼、中央圖釘代表樞軸，在紙上畫出橫置與斜置時的橫向投影並比較長短。",
-        "challenge": "用自己的話說明為什麼主翼後掠不代表升力必定變大，也指出哪個零件負責讓主翼轉向。"
+        "level": "Elementary School",
+        "objective": "Can identify that the central wing pivot turns the joined left and right main wings as one unit, rather than folding each wing separately.",
+        "prerequisites": "Can identify the fuselage, main wing, tail, and propeller, and understand that pushing or pulling can move an object.",
+        "lesson": "Observe the two configurations—the span transverse to the fuselage and the wing swept diagonally—and describe how the main wing rotates about the center of the fuselage. Use a hand to represent the wing direction and notice that the span projection viewed from the front becomes shorter after rotation. The controller sends a command, and the actuator turns the pivot; the propeller, in contrast, drives air through a separate power system.",
+        "activity": "Use a strip of paper to represent the entire main wing and a pin at its center to represent the pivot. Draw the lateral projections for the transverse and swept positions on paper and compare their lengths.",
+        "challenge": "Explain in your own words why sweeping the main wing does not necessarily increase lift, and identify which component turns the wing."
       },
       {
-        "level": "國中",
-        "objective": "能以比例關係解讀升力模型與翼展投影模型，並追蹤翼角控制的因果順序。",
-        "prerequisites": "理解面積、速度、密度與角度的基本量，並能代入簡單公式。",
-        "lesson": "升力模型顯示在其他條件固定時，升力與空氣密度、參考面積及升力係數成正比，與速度平方成正比。翼展投影 b_proj = b cos Λ 說明整體後掠角增加時橫向投影改變，但不直接給出升力。控制器命令經致動器與中央樞軸改變主翼角度，推進器的作用則不同。",
-        "activity": "選取幾個指定角度，計算同一翼展的橫向投影，製作角度與投影長度的表格並畫圖。",
-        "challenge": "若相對來流速度加倍而其他升力模型變數不變，推導模型升力的倍率，並說出此比例推論的假設。"
+        "level": "Middle School",
+        "objective": "Can interpret the lift and span-projection models using proportional relationships and trace the cause-and-effect sequence of wing-angle control.",
+        "prerequisites": "Understand the basic quantities of area, speed, density, and angle, and substitute values into simple equations.",
+        "lesson": "The lift model shows that, with other conditions held constant, lift is proportional to air density, reference area, and lift coefficient, and to the square of speed. The span-projection equation b_proj = b cos Λ shows how the lateral projection changes as the overall sweep angle increases, but it does not directly determine lift. A controller command changes the main-wing angle through the actuator and central pivot; the propulsion system has a different function.",
+        "activity": "Choose several specified angles, calculate the lateral projection for the same wingspan, and make a table and graph of angle versus projection length.",
+        "challenge": "If the speed relative to the freestream doubles while all other variables in the lift model remain unchanged, derive the factor by which the model lift changes and state the assumptions behind this proportional relationship."
       },
       {
-        "level": "高中",
-        "objective": "能代數操作三個模型、檢查單位，並以圖表比較幾何後掠與氣動升力的不同意義。",
-        "prerequisites": "熟悉平方比例、三角函數、牛頓第二定律及 SI 單位換算。",
-        "lesson": "從 L = ½ρV²SC_L 解出升力係數或速度，並檢查右側量綱為牛頓。以 b_proj = b cos Λ 建立角度—投影曲線，注意它描述幾何而不是氣動係數。以 τ_net = Iα 連結致動器淨轉矩和主翼角加速度，區分命令訊號與實際運動。",
-        "activity": "用試算表繪製 0° 至 75° 的翼展投影曲線，另以自訂的 ρ、V、S、C_L 算出升力，避免把兩張圖混為一談。",
-        "challenge": "在模型條件不變時，說明速度由 20 m/s 增至 30 m/s 對升力的比例影響，並列出何種流動狀況會使簡單推論失效。"
+        "level": "High School",
+        "objective": "Can manipulate the three models algebraically, check units, and use graphs to compare the different meanings of geometric sweep and aerodynamic lift.",
+        "prerequisites": "Familiar with square-law relationships, trigonometric functions, Newton’s second law, and SI unit conversions.",
+        "lesson": "Rearrange L = ½ρV²SC_L to solve for lift coefficient or speed, and check that the dimensions on the right-hand side reduce to newtons. Use b_proj = b cos Λ to construct an angle-versus-projection curve, noting that it describes geometry rather than an aerodynamic coefficient. Use τ_net = Iα to relate the net actuator torque to the main wing’s angular acceleration, distinguishing the command signal from the actual motion.",
+        "activity": "Use a spreadsheet to plot the span-projection curve from 0° to 75°, then calculate lift using hypothetical values of ρ, V, S, and C_L. Do not conflate the two graphs.",
+        "challenge": "With the model conditions unchanged, explain the proportional effect on lift of increasing the speed from 20 m/s to 30 m/s, and list flow conditions under which this simple inference would fail."
       },
       {
-        "level": "大學",
-        "objective": "能以向量投影、自由體圖與轉動方程建立主翼構型及樞軸致動的初步工程模型。",
-        "prerequisites": "具備微積分、向量、基礎流體力學與剛體轉動力學概念。",
-        "lesson": "把翼展向量投影至機身橫向軸，得到 b_proj = b cos Λ，並將幾何角 Λ 與氣流相對翼面方向分開定義。將升力模型視為準定常近似，討論參考面積與 C_L 如何隨構型及迎角選取。由翼樞軸自由體圖列出致動、摩擦與氣動力矩的平衡，必要時以 Iα = Στ 表示轉動。",
-        "activity": "建立簡化主翼旋轉的自由體圖，對不同角加速度情境計算所需淨轉矩，並以清楚標記的假設繪製角度時序。",
-        "challenge": "說明單靠翼展投影不足以預測升力或阻力，並提出還需量測或建模的來流與氣動變數。"
+        "level": "University",
+        "objective": "Can use vector projection, free-body diagrams, and rotational equations to develop preliminary engineering models of main-wing configuration and pivot actuation.",
+        "prerequisites": "Knowledge of calculus, vectors, introductory fluid mechanics, and rigid-body rotational dynamics.",
+        "lesson": "Project the span vector onto the fuselage lateral axis to obtain b_proj = b cos Λ, and define the geometric angle Λ separately from the direction of the airflow relative to the wing. Treat the lift model as a quasi-steady approximation and discuss how the reference area and C_L are selected for a given configuration and angle of attack. Draw a free-body diagram of the wing pivot to account for actuator, friction, and aerodynamic torques; where appropriate, express rotational motion as Iα = Στ.",
+        "activity": "Develop a free-body diagram for simplified main-wing rotation, calculate the required net torque for different angular-acceleration scenarios, and plot an angle time history with clearly stated assumptions.",
+        "challenge": "Explain why span projection alone is insufficient to predict lift or drag, and identify the freestream and aerodynamic variables that would also need to be measured or modeled."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次量、數值方法及系統辨識思路分析可變幾何主翼的耦合與模型邊界。",
-        "prerequisites": "具備流體力學、控制系統、數值計算及實驗資料分析基礎。",
-        "lesson": "使用雷諾數與馬赫數等無因次量判斷準定常升力模型的相似性及壓縮性限制，並明確區分翼展投影與氣動有效面積。將樞軸模型擴充為含摩擦、外加氣動力矩及控制輸入的常微分方程，以數值積分探索角度響應。可由角度、轉矩與狀態資料辨識等效慣量或阻尼，但須檢查參數可辨識性。",
-        "activity": "以自訂模擬資料比較理想 τ_net = Iα 與加入黏性阻尼後的角運動，並報告數值步長及模型誤差。",
-        "challenge": "設計一個可區分致動器動態與氣動鉸鏈力矩影響的參數辨識方案，說明所需輸入、觀測量與驗證資料。"
+        "level": "Graduate School",
+        "objective": "Can analyze coupling and model boundaries in variable-geometry main wings using dimensionless quantities, numerical methods, and system-identification approaches.",
+        "prerequisites": "Background in fluid mechanics, control systems, numerical computation, and experimental data analysis.",
+        "lesson": "Use dimensionless quantities such as Reynolds and Mach numbers to assess similarity and compressibility limits for the quasi-steady lift model, and clearly distinguish span projection from aerodynamic effective area. Extend the pivot model to an ordinary differential equation that includes friction, applied aerodynamic torque, and control input, then use numerical integration to investigate the angle response. Equivalent inertia or damping can be identified from angle, torque, and state data, but parameter identifiability must be checked.",
+        "activity": "Use hypothetical simulation data to compare ideal τ_net = Iα with angular motion that includes viscous damping, and report the numerical step size and model error.",
+        "challenge": "Design a parameter-identification plan that can distinguish actuator dynamics from the effects of aerodynamic hinge moments. Describe the required inputs, measurements, and validation data."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的斜翼耦合研究問題，規劃實驗或高保真模擬驗證，並量化不確定度。",
-        "prerequisites": "具備高等空氣動力學、結構與控制耦合、研究設計及不確定度分析能力；可依專長採不同研究路徑。",
-        "lesson": "研究可聚焦於後掠角變化下的非定常升力與樞軸氣動力矩耦合，或聚焦於控制器—致動器—彈性主翼的閉迴路響應；兩者都是可延伸方向而非唯一課程路徑。將簡化升力及剛體轉動模型視為可比較的基準，與風洞量測、縮尺試驗或經驗證的高保真計算交叉檢驗。對幾何、來流、感測器、網格與模型形式的不確定度進行傳播，界定可支持結論的範圍。",
-        "activity": "撰寫一頁研究計畫，提出可否證假設、控制變因、量測翼角與氣動載荷的方法、基準模型及不確定度預算。",
-        "challenge": "比較可變後掠構型的模型預測與獨立實驗資料，提出殘差診斷及模型更新策略，並指出哪些結論仍受尺度效應或資料品質限制。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate a testable research question on oblique-wing coupling, plan experimental or high-fidelity simulation validation, and quantify uncertainty.",
+        "prerequisites": "Expertise in advanced aerodynamics, structural and control coupling, research design, and uncertainty analysis; different research paths may be taken depending on specialization.",
+        "lesson": "Research may focus on the coupling between unsteady lift and pivot aerodynamic moment as sweep angle varies, or on the closed-loop response of a controller–actuator–flexible main wing. Both are potential extensions, not the only course pathways. Treat simplified lift and rigid-body rotation models as comparable baselines, and cross-check them against wind-tunnel measurements, scale-model tests, or validated high-fidelity computations. Propagate uncertainties in geometry, inflow, sensors, mesh, and model form to define the scope within which conclusions are supported.",
+        "activity": "Write a one-page research proposal that presents a falsifiable hypothesis, controlled variables, methods for measuring wing angle and aerodynamic loads, a baseline model, and an uncertainty budget.",
+        "challenge": "Compare model predictions for a variable-sweep configuration with independent experimental data, propose residual-diagnostic and model-update strategies, and indicate which conclusions remain limited by scale effects or data quality."
       }
     ]
   }

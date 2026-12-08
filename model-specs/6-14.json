@@ -1,15 +1,15 @@
 {
   "id": "6-14",
   "chapter": 6,
-  "chapterTitle": "戰爭機械",
-  "name": "核子武器",
-  "detail": "以非功能性、教育用途的系統外觀模型，呈現軍事裝備的外部承載、隔離、防護與安全管理概念。模型刻意不描繪任何可運作的武器核心、內部構造或操作機制。",
-  "modelFamily": "非功能性軍事裝備安全管理示意模型",
-  "designStatus": "安全示意模型",
+  "chapterTitle": "War machinery",
+  "name": "Nuclear weapon",
+  "detail": "Presenting concepts of external support, isolation, protection, and safety management for military equipment through a nonfunctional, educational system-appearance model. The model deliberately does not depict any operable weapon core, internal structure, or operating mechanism.",
+  "modelFamily": "Nonfunctional Illustrative Model for Military Equipment Safety Management",
+  "designStatus": "Safety Schematic Model",
   "parts": [
     {
       "id": "outer-shell",
-      "label": "中性外殼",
+      "label": "Neutral Casing",
       "geometry": "capsule",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#536273",
-      "function": "抽象呈現裝備外部包覆與外觀辨識；不表示任何武器內部配置或可承受特定作用的性能。"
+      "function": "Abstractly represents the equipment’s external enclosure and visual identification; it does not indicate any weapon internal configuration or performance under specific effects."
     },
     {
       "id": "isolation-band",
-      "label": "隔離環帶",
+      "label": "Isolation Ring",
       "geometry": "torus",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#4AA6A8",
-      "function": "以可視環帶示意不同系統區域之間的抽象隔離邊界，不代表實際材料、屏蔽規格或內部結構。"
+      "function": "Uses a visible ring to illustrate an abstract isolation boundary between different system areas; it does not represent actual materials, shielding specifications, or internal structures."
     },
     {
       "id": "support-cradle",
-      "label": "承載支架",
+      "label": "Support Stand",
       "geometry": "hull",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#7B8792",
-      "function": "以寬底座表示靜態承載與穩定支撐的概念，僅供展示，不含運輸或部署設計。"
+      "function": "A wide base represents the concepts of static load-bearing and stable support. It is for display only and includes no transport or deployment design."
     },
     {
       "id": "guard-panel",
-      "label": "外部防護板",
+      "label": "External Protective Panel",
       "geometry": "panel",
       "position": [
         0,
@@ -93,11 +93,11 @@
         1.1
       ],
       "color": "#D29A52",
-      "function": "作為外觀層級的防護界面示意，讓學習者辨認外層保護與本體外殼的分層關係。"
+      "function": "Illustrates a protective interface at the level of external appearance, helping learners identify the layered relationship between the outer protective layer and the main casing."
     },
     {
       "id": "access-cover",
-      "label": "封閉式檢視蓋板",
+      "label": "Sealed Inspection Cover",
       "geometry": "box",
       "position": [
         0,
@@ -115,11 +115,11 @@
         1.45
       ],
       "color": "#C4CDD4",
-      "function": "標示外殼上的抽象檢視界面；模型中保持封閉，不呈現可拆解內部或維修操作方式。"
+      "function": "Marks an abstract inspection interface on the casing; it remains closed in the model, which does not show a disassemblable interior or maintenance procedures."
     },
     {
       "id": "monitor-console",
-      "label": "安全監測面板",
+      "label": "Safety Monitoring Panel",
       "geometry": "box",
       "position": [
         1.65,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#426B82",
-      "function": "以獨立面板概括一般設備狀態監測與安全管理界面，不顯示武器控制、觸發或瞄準功能。"
+      "function": "Uses a separate panel to represent a general equipment status-monitoring and safety-management interface; it does not show weapon control, triggering, or aiming functions."
     },
     {
       "id": "status-beacon",
-      "label": "狀態指示燈",
+      "label": "Status Indicator Light",
       "geometry": "sphere",
       "position": [
         1.65,
@@ -159,11 +159,11 @@
         0.25
       ],
       "color": "#E3B94F",
-      "function": "以不具控制作用的燈光圖示表示抽象狀態回饋，僅作教學動畫提示。"
+      "function": "Uses a non-controlling light graphic to represent abstract status feedback, solely as a teaching animation cue."
     },
     {
       "id": "safety-boundary",
-      "label": "安全隔離界線",
+      "label": "Safety Isolation Boundary",
       "geometry": "torus",
       "position": [
         0,
@@ -181,20 +181,20 @@
         -0.4
       ],
       "color": "#D6C75A",
-      "function": "在展示底座周圍標示抽象安全隔離區，傳達管理與限制接近的概念，而非實際部署指引。"
+      "function": "Marks an abstract safety isolation zone around the display base, conveying the concept of management and restricted access rather than actual deployment guidance."
     }
   ],
   "energyPath": [
-    "本模型不呈現或模擬核武能量釋放、武器內部能量轉換或任何觸發鏈。",
-    "教學示意的資訊流僅為：外部狀態觀察 → 安全監測面板 → 狀態指示燈的非操作性視覺回饋。",
-    "外殼與防護板提供可見的外層界面；承載支架支撐展示本體，安全隔離界線提示管理上的空間區隔。",
-    "各層之間只表示抽象的包覆、支撐、隔離與監測關係，不代表真實核武器的工程配置。"
+    "This model does not depict or simulate nuclear weapon energy release, internal weapon energy conversion, or any trigger chain.",
+    "The illustrative information flow is limited to: external status observation → safety monitoring panel → non-operational visual feedback from the status indicator light.",
+    "The casing and protective panel provide visible outer interfaces; the support stand supports the display body, while the safety isolation boundary indicates spatial separation for management purposes.",
+    "The layers indicate only abstract relationships of enclosure, support, isolation, and monitoring; they do not represent an actual nuclear weapon engineering configuration."
   ],
-  "principle": "本模型說明複雜軍事裝備可從系統層級辨識外部包覆、承載支撐、防護界面、狀態監測與安全隔離等不同職能。其因果關係限於一般設備管理：外部可觀察狀態由監測界面呈現，再以指示燈提供非操作性的狀態提示；支架承載外殼，防護板與隔離環帶則用來教學分層與隔離概念。模型刻意不呈現核武原理、內部結構、武器效能或運作流程，因此不能據此推論任何可實作的武器設計。",
+  "principle": "This model explains how complex military equipment can be understood at the system level by identifying distinct functions such as external enclosure, load-bearing support, protective interfaces, status monitoring, and safety isolation. Its causal relationships are limited to general equipment management: externally observable status is presented through a monitoring interface, and indicator lights then provide non-operational status cues; the stand supports the casing, while the protective panel and isolation ring are used to teach the concepts of layering and isolation. The model deliberately does not depict nuclear weapon principles, internal structures, weapon performance, or operating processes, and therefore cannot be used to infer any implementable weapon design.",
   "animationStages": [
     {
-      "title": "安全展示狀態",
-      "explanation": "所有外觀部件保持固定，觀察外殼、承載支架、防護界面與安全隔離界線的相對位置；不暗示裝備可運作。",
+      "title": "Safe Display State",
+      "explanation": "All exterior components remain fixed while the relative positions of the casing, support stand, protective interface, and safety isolation boundary are observed; this does not imply that the equipment is operable.",
       "activeParts": [
         "outer-shell",
         "support-cradle",
@@ -203,16 +203,16 @@
       ]
     },
     {
-      "title": "外部狀態示意",
-      "explanation": "安全監測面板以抽象資訊界面呈現狀態，指示燈短暫亮起作為視覺回饋；此動畫不連結任何武器功能。",
+      "title": "External Status Illustration",
+      "explanation": "The safety monitoring panel presents status through an abstract information interface, and the indicator light briefly illuminates as visual feedback; this animation is not connected to any weapon function.",
       "activeParts": [
         "monitor-console",
         "status-beacon"
       ]
     },
     {
-      "title": "隔離與界面辨識",
-      "explanation": "以輕微位移高亮隔離環帶和封閉式檢視蓋板，說明外部可辨識的分層及界面；蓋板不開啟，不顯示內部。",
+      "title": "Isolation and Interface Identification",
+      "explanation": "Use slight movement to highlight the isolation ring and sealed inspection cover, explaining externally identifiable layers and interfaces; the cover does not open, and no interior is shown.",
       "activeParts": [
         "isolation-band",
         "access-cover",
@@ -220,8 +220,8 @@
       ]
     },
     {
-      "title": "回復安全展示狀態",
-      "explanation": "提示燈回到中性狀態，視覺強調各層仍維持封閉、承載與隔離；循環結束於不可運作的靜態展示。",
+      "title": "Return to Safe Display State",
+      "explanation": "The indicator light returns to a neutral state, visually emphasizing that all layers remain enclosed, supported, and isolated; the cycle ends with a static, non-operational display.",
       "activeParts": [
         "status-beacon",
         "outer-shell",
@@ -276,165 +276,165 @@
     "safety-boundary"
   ],
   "learningObjectives": [
-    "辨識外殼、承載支架、防護界面與安全隔離標示在系統層級示意中的不同角色。",
-    "說明一般設備的外部狀態觀察、監測界面與指示回饋之間的資訊因果關係，並區分此資訊示意與武器控制功能。",
-    "理解本模型是非功能性的安全示意，不能用來推論核武內部結構、運作原理或製作方式。"
+    "Identify the different roles of the casing, support stand, protective interface, and safety isolation markings in a system-level illustration.",
+    "Explain the information and causal relationship among external status observation, a monitoring interface, and indicator feedback in general equipment, and distinguish this information illustration from weapon control functions.",
+    "Understand that this model is a nonfunctional safety illustration and cannot be used to infer nuclear weapon internal structure, operating principles, or methods of manufacture."
   ],
-  "studyQuestion": "在這個不可運作的安全示意模型中，承載支架、防護板、安全隔離界線與監測面板分別表示什麼一般系統職能？為什麼指示燈的狀態動畫不等於武器運作？",
-  "caveat": "此為教育用途的安全示意模型，不是真實核武器、歷史實物復原或可運作裝置。外觀、部件關係與狀態動畫均為抽象化教學設計；不含武器運作細節、爆炸物、引信、發射、導引、瞄準參數、可組裝內部設計、製作或操作步驟。",
+  "studyQuestion": "In this non-operational safety illustrative model, what general system functions are represented by the support stand, protective panel, safety isolation boundary, and monitoring panel, respectively? Why is the indicator light’s status animation not equivalent to weapon operation?",
+  "caveat": "This is an educational safety illustrative model, not a real nuclear weapon, a historical artifact reconstruction, or an operable device. Its appearance, component relationships, and status animation are all abstract educational designs; it contains no weapon operating details, explosives, fuzes, launch, guidance, aiming parameters, assemblable internal design, manufacturing steps, or operating procedures.",
   "mathCourse": {
     "id": "6-14",
-    "title": "核子武器",
+    "title": "Nuclear weapon",
     "equations": [
       {
-        "name": "靜態承載的垂直力平衡",
-        "equation": "ΣFᵧ = 0；N = mg",
+        "name": "Vertical force equilibrium under static loading",
+        "equation": "ΣFᵧ = 0;N = mg",
         "variables": [
           {
             "symbol": "N",
-            "meaning": "承載支架提供的向上支持力",
+            "meaning": "Upward support force provided by the supporting stand",
             "unit": "N"
           },
           {
             "symbol": "m",
-            "meaning": "展示模型的質量",
+            "meaning": "Mass of the display model",
             "unit": "kg"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度；例題採用的近似值",
+            "meaning": "Acceleration due to gravity; approximate value used in the example",
             "unit": "m/s²"
           },
           {
             "symbol": "Fᵧ",
-            "meaning": "各垂直方向外力的分量",
+            "meaning": "Components of external forces in the vertical direction",
             "unit": "N"
           }
         ],
-        "assumptions": "適用於物體靜止、支架承受全部垂直重量且忽略其他垂直外力的簡化情況；若有加速、傾斜接觸、額外支承或結構變形，須改用完整受力平衡模型。本式只描述一般展示支撐，不代表任何特定裝備的支架規格。",
+        "assumptions": "Applies to the simplified case of a stationary object where the stand bears the entire vertical weight and other vertical external forces are ignored; if there is acceleration, inclined contact, additional support, or structural deformation, a complete force-equilibrium model must be used. This equation describes general display support only and does not represent the specifications of any particular equipment stand.",
         "workedExample": {
-          "question": "一個教學用外觀模型質量為 2.4 kg，取 g = 9.8 m/s² 且靜置於支架上，支架需提供多大的向上支持力？",
+          "question": "A nonfunctional teaching display model has a mass of 2.4 kg and rests on a stand, with g = 9.8 m/s². What upward support force must the stand provide?",
           "steps": [
-            "靜止時垂直合力為零，因此支持力 N 等於重量 mg。",
-            "代入 N = 2.4 kg × 9.8 m/s² = 23.52 kg·m/s²。"
+            "When the object is stationary, the net vertical force is zero, so the support force N equals the weight mg.",
+            "Substitute: N = 2.4 kg × 9.8 m/s² = 23.52 kg·m/s²."
           ],
-          "answer": "N = 23.52 N，約為 23.5 N。此為自訂教學數值，不代表實機參數。"
+          "answer": "N = 23.52 N, or about 23.5 N. This is a custom teaching value and does not represent parameters of real equipment."
         }
       },
       {
-        "name": "均勻平均壓力（外部防護界面示意）",
+        "name": "Uniform average pressure (illustration of an external protective interface)",
         "equation": "p = F⊥ / A",
         "variables": [
           {
             "symbol": "p",
-            "meaning": "作用於界面的平均壓力",
+            "meaning": "Average pressure acting on the interface",
             "unit": "Pa"
           },
           {
             "symbol": "F⊥",
-            "meaning": "垂直作用於界面的合力",
+            "meaning": "Resultant force acting perpendicular to the interface",
             "unit": "N"
           },
           {
             "symbol": "A",
-            "meaning": "承受該合力的界面面積",
+            "meaning": "Area of the interface bearing the resultant force",
             "unit": "m²"
           }
         ],
-        "assumptions": "假設力垂直於平坦界面且在面積上均勻分布；若受力集中、方向不垂直、材料彎曲或局部接觸，平均壓力不能代表局部應力。本模型的外部防護板僅示意界面分層，不可用本式推斷其實際防護能力。",
+        "assumptions": "Assumes the force is perpendicular to a flat interface and uniformly distributed over its area; if the load is concentrated, the direction is not perpendicular, the material bends, or contact is localized, average pressure cannot represent local stress. The model’s external protective panel only illustrates interface layering; this equation must not be used to infer its actual protective capability.",
         "workedExample": {
-          "question": "假設自訂教學情境中，外部示意板承受均勻垂直力 12 N，受力面積為 0.030 m²，平均壓力是多少？",
+          "question": "In a custom teaching scenario, suppose an illustrative external panel bears a uniform perpendicular force of 12 N over an area of 0.030 m². What is the average pressure?",
           "steps": [
-            "使用 p = F⊥ / A。",
-            "代入 p = 12 N / 0.030 m² = 400 N/m²。"
+            "Use p = F⊥ / A.",
+            "Substitute: p = 12 N / 0.030 m² = 400 N/m²."
           ],
-          "answer": "平均壓力為 400 Pa。此簡化計算不描述實際防護板或裝備性能。"
+          "answer": "The average pressure is 400 Pa. This simplified calculation does not describe the performance of any actual protective panel or equipment."
         }
       },
       {
-        "name": "一階狀態監測回應模型",
-        "equation": "τ·dy/dt + y = x；若輸入階躍 X，則 y(t) = X(1 − e^(−t/τ))",
+        "name": "First-order state-monitoring response model",
+        "equation": "τ·dy/dt + y = x;for a step input X, then y(t) = X(1 − e^(−t/τ))",
         "variables": [
           {
             "symbol": "x",
-            "meaning": "外部狀態的抽象輸入量",
-            "unit": "1（正規化量）"
+            "meaning": "Abstract input representing an external state",
+            "unit": "1 (normalized quantity)"
           },
           {
             "symbol": "y",
-            "meaning": "面板或指示燈顯示的正規化回應",
-            "unit": "1（正規化量）"
+            "meaning": "Normalized response displayed by a panel or indicator light",
+            "unit": "1 (normalized quantity)"
           },
           {
             "symbol": "t",
-            "meaning": "輸入改變後經過的時間",
+            "meaning": "Time elapsed after the input changes",
             "unit": "s"
           },
           {
             "symbol": "τ",
-            "meaning": "假想一階監測顯示的時間常數",
+            "meaning": "Time constant of a hypothetical monitoring display",
             "unit": "s"
           }
         ],
-        "assumptions": "假設監測顯示可近似為線性、時不變的一階系統，初始輸出為零，輸入為固定階躍；實際介面可能有延遲、閾值、雜訊或非線性，並不符合此模型。此處只談一般狀態視覺回饋，不涉及武器控制、觸發或瞄準。",
+        "assumptions": "Assume the monitoring display can be approximated as a linear, time-invariant first-order system, with zero initial output and a constant step input; actual interfaces may have delays, thresholds, noise, or nonlinearities and may not conform to this model. This discusses only general visual feedback about a state and does not involve weapon control, triggering, or aiming.",
         "workedExample": {
-          "question": "抽象監測面板收到正規化狀態階躍 X = 1，假設時間常數 τ = 2.0 s，經過 t = 2.0 s 後輸出 y 為何？",
+          "question": "An abstract monitoring panel receives a normalized state step X = 1. Assuming a time constant τ = 2.0 s, what is the output y after t = 2.0 s?",
           "steps": [
-            "使用 y(t) = X(1 − e^(−t/τ))，代入 t/τ = 2.0 s / 2.0 s = 1。",
-            "計算 y = 1 × (1 − e^(−1)) ≈ 1 − 0.3679 = 0.6321。"
+            "Use y(t) = X(1 − e^(−t/τ)), substituting t/τ = 2.0 s / 2.0 s = 1.",
+            "Calculate y = 1 × (1 − e^(−1)) ≈ 1 − 0.3679 = 0.6321."
           ],
-          "answer": "y ≈ 0.632（無因次正規化量），即輸出約達階躍幅度的 63.2%。τ 為假想教學值，不代表任何實際設備。"
+          "answer": "y ≈ 0.632 (a dimensionless normalized quantity), meaning the output reaches about 63.2% of the step amplitude. τ is a hypothetical teaching value and does not represent any actual equipment."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能從不可運作的模型外觀指出外殼、支架、防護板、監測面板、指示燈與安全隔離界線的不同用途。",
-        "prerequisites": "能觀察物件的位置，並理解物體放在支架上時支架會托住它。",
-        "lesson": "承載支架像桌腳一樣托住靜止的展示物，安全隔離界線則提醒人們保持管理上的空間區隔。外殼和防護板是外部可見的不同層，封閉式檢視蓋板不會打開。監測面板與指示燈只用抽象訊號表示狀態，不代表裝備正在運作。",
-        "activity": "用紙卡標出模型各外觀部件，再以箭頭畫出重量向下、支架支持力向上的方向，並圈出安全隔離界線。",
-        "challenge": "用自己的話說明為什麼狀態燈亮起只是視覺提示，不能據此推論內部機制或武器運作。"
+        "level": "Elementary School",
+        "objective": "Can identify the different purposes of the casing, stand, protective panel, monitoring panel, indicator lights, and safety perimeter on the exterior of a nonfunctional model.",
+        "prerequisites": "Can observe an object's position and understand that a stand supports an object placed on it.",
+        "lesson": "Like the legs of a table, the supporting stand holds up a stationary display object, while the safety perimeter reminds people to maintain a managed separation distance. The casing and protective panel are distinct visible outer layers; the sealed inspection cover does not open. The monitoring panel and indicator lights use only abstract signals to represent a state; they do not mean the equipment is operating.",
+        "activity": "Use paper labels to identify the model’s exterior components, then draw arrows showing the weight acting downward and the support force acting upward, and circle the safety perimeter.",
+        "challenge": "Explain in your own words why an illuminated status light is only a visual indication and cannot be used to infer the internal mechanism or weapon operation."
       },
       {
-        "level": "國中",
-        "objective": "能以重量和支持力的比例關係，計算簡單靜置模型的支架支持力，並辨認平均壓力的量綱。",
-        "prerequisites": "具備質量、重力、力的方向，以及面積與除法的基本概念。",
-        "lesson": "靜止模型在垂直方向沒有加速度，因此向上的支持力與向下的重量大小相等，可用 N = mg 代入計算。平均壓力 p = F⊥/A 表示相同作用力分布於不同面積時的平均值；面積變大時，簡化模型中的平均值按反比降低。兩式只用於一般教學承載和界面描述，不提供特定裝備性能數據。",
-        "activity": "自行選擇一組合理的教學質量與重力加速度，算出模型重量；再固定一個假想作用力，比較兩個不同面積的平均壓力。",
-        "challenge": "若模型在支架上開始向上加速，指出 N = mg 不再足夠，並說明還需要知道哪一個運動量。"
+        "level": "Middle School",
+        "objective": "Can use the proportional relationship between weight and support force to calculate the support force for a simple stationary model and identify the dimensions of average pressure.",
+        "prerequisites": "Understands the basic concepts of mass, gravity, force direction, area, and division.",
+        "lesson": "A stationary model has no vertical acceleration, so the upward support force has the same magnitude as the downward weight and can be calculated using N = mg. Average pressure p = F⊥/A represents the average when the same force is distributed over different areas; as the area increases, the average value in the simplified model decreases inversely. Both equations are for general teaching descriptions of support and interfaces only and do not provide performance data for specific equipment.",
+        "activity": "Choose a reasonable teaching value for mass and gravitational acceleration, and calculate the model’s weight; then hold a hypothetical force constant and compare the average pressures over two different areas.",
+        "challenge": "If the model begins accelerating upward on the stand, explain why N = mg is no longer sufficient and identify what additional motion quantity must be known."
       },
       {
-        "level": "高中",
-        "objective": "能用代數式、單位分析與簡單圖表，描述靜態支撐、界面平均壓力及一階狀態顯示的變化。",
-        "prerequisites": "熟悉代數代入、科學記號、指數函數及 SI 力、面積與壓力單位。",
-        "lesson": "將 ΣFᵧ = 0 寫成 N − mg = 0，可看出支持力對質量呈線性正比。壓力公式要求力除以面積，單位可化為 N/m²，也就是 Pa。一階階躍回應 y/X = 1 − e^(−t/τ) 可用圖表呈現，經過一個時間常數時約達最終變化量的 63.2%，但這是抽象監測模型而非武器功能。",
-        "activity": "以自訂數據繪製 t/τ 對 y/X 的曲線，標出 t/τ = 1，並另外製作質量對支持力的直線圖。",
-        "challenge": "列出三個會讓均勻平均壓力假設失效的情形，並指出哪些量測能協助辨識監測顯示是否符合一階回應。"
+        "level": "High School",
+        "objective": "Can use algebraic expressions, unit analysis, and simple graphs to describe static support, average interface pressure, and changes in a first-order state display.",
+        "prerequisites": "Familiar with algebraic substitution, scientific notation, exponential functions, and SI units for force, area, and pressure.",
+        "lesson": "Writing ΣFᵧ = 0 as N − mg = 0 shows that the support force is linearly proportional to mass. The pressure formula requires force divided by area; its unit simplifies to N/m², or Pa. The first-order step response y/X = 1 − e^(−t/τ) can be shown on a graph; after one time constant, it reaches about 63.2% of the final change, but this is an abstract monitoring model, not a weapon function.",
+        "activity": "Using custom data, plot y/X against t/τ, mark t/τ = 1, and also create a straight-line graph of support force against mass.",
+        "challenge": "List three situations in which the uniform average-pressure assumption fails, and identify which measurements could help determine whether a monitoring display conforms to a first-order response."
       },
       {
-        "level": "大學",
-        "objective": "能以自由體圖、向量平衡與微分方程建立外部展示承載及抽象狀態回饋的工程模型。",
-        "prerequisites": "具備牛頓運動定律、向量分解、常微分方程初步及力學單位分析。",
-        "lesson": "從自由體圖寫出向量式 ΣF = m a，靜態時 a = 0，垂直方向才化為支持力等於重量的特例；多支承時須另外考慮力矩平衡與反力分配。平均壓力是界面合力除以面積的粗略指標，局部應力需更細緻的材料與幾何模型。監測顯示可寫成 τ·dy/dt + y = x，並透過初始條件與輸入型態求解；不可將其延伸為武器操作或內部能量模型。",
-        "activity": "以簡化二維自由體圖分析一個自訂展示物由兩個支點承載的反力，並對一組假想狀態輸入數值求解一階顯示回應。",
-        "challenge": "比較靜態力平衡、局部結構應力分析和監測動態模型各自需要的邊界條件，說明目前抽象模型缺少哪些資訊而不能預測真實性能。"
+        "level": "University",
+        "objective": "Can use free-body diagrams, vector equilibrium, and differential equations to build engineering models of external display support and abstract state feedback.",
+        "prerequisites": "Understands Newton’s laws of motion, vector decomposition, introductory ordinary differential equations, and mechanics unit analysis.",
+        "lesson": "Write the vector equation ΣF = m a from a free-body diagram. For a static case, a = 0, and only then does the vertical equation reduce to the special case where the support force equals the weight; with multiple supports, moment equilibrium and reaction-force distribution must also be considered. Average pressure is a rough indicator obtained by dividing the resultant interface force by the area; local stress requires a more detailed material and geometric model. A monitoring display can be written as τ·dy/dt + y = x and solved using the initial conditions and input type; this must not be extended to weapon operation or internal-energy models.",
+        "activity": "Use a simplified two-dimensional free-body diagram to analyze the reactions supporting a custom display object at two points, and solve the first-order display response for a hypothetical state input.",
+        "challenge": "Compare the boundary conditions required for static force equilibrium, local structural stress analysis, and a monitoring dynamic model. Explain what information is missing from the current abstract model that prevents it from predicting real-world performance."
       },
       {
-        "level": "研究所",
-        "objective": "能辨識簡化模型的適用範圍，以無因次參數、數值方法及系統辨識檢查支撐或狀態回饋模型。",
-        "prerequisites": "熟悉線性系統、數值積分、誤差傳播、靜力學，以及量測資料的基本處理。",
-        "lesson": "將一階回應時間正規化為 θ = t/τ，可把不同時間常數的曲線放在同一無因次座標比較；該相似性只在模型確為線性一階時成立。對多支點承載，可用平衡方程組求反力，再以敏感度或有限元素教學模型探索幾何與支撐剛度的影響，但不把結果解讀成特定裝備規格。利用合成或安全的一般設備資料進行系統辨識時，應檢查取樣間隔、雜訊、飽和與模型殘差，避免將視覺指示等同內部狀態。",
-        "activity": "生成一組標明為合成資料的指數回應樣本，使用最小平方法估計時間常數，並以殘差圖檢查一階模型是否合理。",
-        "challenge": "設計一項僅使用一般安全監測介面的辨識研究，說明可觀測量、無因次化方式、模型失配檢查及保護資料解讀的界線。"
+        "level": "Graduate School",
+        "objective": "Can identify the scope of simplified models and use dimensionless parameters, numerical methods, and system identification to evaluate support or state-feedback models.",
+        "prerequisites": "Familiar with linear systems, numerical integration, error propagation, statics, and basic processing of measurement data.",
+        "lesson": "Normalize the first-order response time as θ = t/τ to compare curves with different time constants on the same dimensionless axes; this similarity holds only when the model is truly linear and first-order. For support at multiple points, use a system of equilibrium equations to solve for the reactions, then use sensitivity analysis or a finite-element teaching model to explore the effects of geometry and support stiffness, without interpreting the results as specifications for particular equipment. When using synthetic data or data from safe, general-purpose equipment for system identification, check the sampling interval, noise, saturation, and model residuals, and avoid equating visual indications with internal states.",
+        "activity": "Generate a set of exponential-response samples labeled as synthetic data, estimate the time constant using least squares, and use a residual plot to check whether the first-order model is reasonable.",
+        "challenge": "Design an identification study using only a general-purpose, safe monitoring interface. Describe the observable quantities, nondimensionalization approach, model-mismatch checks, and limits on interpreting the data to protect it."
       },
       {
-        "level": "博士",
-        "objective": "能提出與安全示意模型相符、可實驗驗證的研究問題，並量化模型不確定度及其對結論的影響。",
-        "prerequisites": "具備系統辨識或工程建模經驗，能設計可重現實驗並進行統計不確定度分析。",
-        "lesson": "研究可探討一階監測假設在不同介面延遲、量測雜訊與觀察者判讀下的有效區間，並以交叉驗證或替代模型比較檢驗結論。對自製的無害承載展示台，可研究支點位置或載荷測量誤差如何影響反力估計，明確區分模型參數、量測誤差與結構變異。任何外推均須限於一般設備管理或教學模型，不能推及核武內部、武器效能或操作方式；可由研究者依倫理、安全及可取得資料選擇不同路徑。",
-        "activity": "提出一份短研究計畫，包含可檢驗假設、一般安全裝置上的實驗設計、重複量測、參數估計、置信區間或其他不確定度表達，以及預先界定的外推限制。",
-        "challenge": "選擇一個可公開討論的研究延伸方向，例如監測介面的人因可讀性、支撐反力的誤差傳遞或一階模型失配偵測，說明如何以獨立實驗驗證，並列出可能使結論不成立的替代解釋。"
+        "level": "Doctoral Level",
+        "objective": "Can propose experimentally verifiable research questions consistent with a safe illustrative model and quantify model uncertainty and its effect on conclusions.",
+        "prerequisites": "Experience in system identification or engineering modeling, with the ability to design reproducible experiments and conduct statistical uncertainty analysis.",
+        "lesson": "Research may examine the range over which a first-order monitoring assumption remains valid under different interface delays, measurement noise, and observer interpretations, and test the conclusions through cross-validation or comparison with alternative models. For a homemade, harmless load-bearing demonstration rig, research may investigate how support locations or load-measurement errors affect reaction-force estimates, clearly distinguishing model parameters, measurement errors, and structural variability. Any extrapolation must be limited to general equipment management or educational models; it must not extend to the internal workings, performance, or operation of nuclear weapons. Researchers may choose different approaches based on ethical and safety considerations and the availability of data.",
+        "activity": "Prepare a short research proposal that includes a testable hypothesis, an experimental design using ordinary safety equipment, repeated measurements, parameter estimation, confidence intervals or other expressions of uncertainty, and predefined limits on extrapolation.",
+        "challenge": "Choose a research extension that can be discussed publicly, such as the human-factors readability of a monitoring interface, error propagation in support reactions, or detection of first-order model mismatch. Explain how it could be validated through an independent experiment, and list alternative explanations that could invalidate the conclusions."
       }
     ]
   }

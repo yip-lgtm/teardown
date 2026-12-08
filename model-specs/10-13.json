@@ -1,15 +1,15 @@
 {
   "id": "10-13",
   "chapter": 10,
-  "chapterTitle": "環保機械",
-  "name": "熱電半導體",
-  "detail": "以概念工程剖面模型呈現一組熱電發電模組：熱源側熱量經熱端導熱板進入 p 型與 n 型熱電柱，冷端由散熱板與散熱片帶走熱量；兩種半導體柱以金屬導電橋交替串接形成電路，溫差所建立的電動勢經端子輸出至外接負載。各板件採分層、可拆解配置，正面保留觀察視角並以顏色區分熱端、冷端、半導體與電流路徑。此為說明熱電轉換原理的簡化工程示意，不代表特定商品或實際可量產裝置。",
-  "modelFamily": "固態熱電發電模組（Seebeck 效應概念剖面）",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Environmentally friendly machinery",
+  "name": "Thermoelectric Semiconductors",
+  "detail": "A set of thermoelectric generator modules is shown as a conceptual engineering cross-sectional model: heat from the hot side enters the p-type and n-type thermoelectric legs through the hot-side heat-conducting plate, while the cold side carries heat away through the heat spreader and fins. The two types of semiconductor legs are alternately connected in series by metal conductive bridges to form a circuit, and the electromotive force established by the temperature difference is output through terminals to an external load. The plates are arranged in layers and are removable, with a front-facing view retained for inspection and colors used to distinguish the hot side, cold side, semiconductors, and current path. This is a simplified engineering illustration explaining the principle of thermoelectric conversion; it does not represent a specific product or an actual device suitable for mass production.",
+  "modelFamily": "Solid-State Thermoelectric Generator Module (Seebeck Effect Conceptual Cross Section)",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "hot-source",
-      "label": "熱源接觸面",
+      "label": "Heat-Source Contact Surface",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#E85B3A",
-      "function": "提供熱輸入並與熱端導熱板接觸；模型只表示熱源邊界，不指定燃燒器或實際熱源型式。"
+      "function": "Provides heat input and contacts the hot-side heat-conducting plate; the model represents only the heat-source boundary and does not specify a burner or actual type of heat source."
     },
     {
       "id": "hot-plate",
-      "label": "熱端導熱板",
+      "label": "Hot-Side Heat-Conducting Plate",
       "geometry": "panel",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#F28E2B",
-      "function": "把熱源的熱量較均勻地傳至各熱電柱熱端，建立熱端溫度邊界。"
+      "function": "Transfers heat from the heat source more uniformly to the hot ends of all thermoelectric legs, establishing the hot-side temperature boundary."
     },
     {
       "id": "p-legs",
-      "label": "p 型熱電柱組",
+      "label": "p-Type Thermoelectric Leg Array",
       "geometry": "rod",
       "position": [
         -0.38,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#B05CC8",
-      "function": "與 n 型柱交替排列；載子在溫差下擴散，對串接電路的熱電動勢作出一極性貢獻。"
+      "function": "Arranged alternately with n-type legs; charge carriers diffuse under the temperature difference, contributing one polarity to the thermoelectric electromotive force in the series circuit."
     },
     {
       "id": "n-legs",
-      "label": "n 型熱電柱組",
+      "label": "n-Type Thermoelectric Leg Array",
       "geometry": "rod",
       "position": [
         0.38,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#3978C5",
-      "function": "與 p 型柱交替排列；載子在溫差下擴散，提供相反材料極性的熱電動勢貢獻，與 p 型柱串接後累加輸出電壓。"
+      "function": "Arranged alternately with p-type legs; charge carriers diffuse under the temperature difference, providing a thermoelectric electromotive force contribution with the opposite material polarity, which adds to the output voltage when connected in series with the p-type legs."
     },
     {
       "id": "bridges",
-      "label": "交替導電橋",
+      "label": "Alternating Conductive Bridges",
       "geometry": "box",
       "position": [
         0,
@@ -115,11 +115,11 @@
         0.85
       ],
       "color": "#D9A441",
-      "function": "在熱端與冷端交替連接相鄰 p、n 柱，形成電氣串聯迴路；不把熱傳路徑誤畫成單一導線。"
+      "function": "Alternately connect adjacent p- and n-type legs at the hot and cold sides to form an electrical series circuit; do not mistakenly depict the heat-transfer path as a single wire."
     },
     {
       "id": "cold-plate",
-      "label": "冷端導熱板",
+      "label": "Cold-Side Heat-Conducting Plate",
       "geometry": "panel",
       "position": [
         0,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#53B7C5",
-      "function": "收集熱電柱冷端的熱量並傳往散熱器，使熱端與冷端維持溫差。"
+      "function": "Collects heat from the cold ends of the thermoelectric legs and transfers it to the heat sink, maintaining a temperature difference between the hot and cold sides."
     },
     {
       "id": "heat-sink",
-      "label": "散熱片組",
+      "label": "Heat-Sink Fin Assembly",
       "geometry": "panel",
       "position": [
         0,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#6F9FA8",
-      "function": "以多片薄散熱肋增加對環境的換熱面積，將冷端熱量排至周圍空氣；本模型不指定風扇。"
+      "function": "Uses multiple thin cooling fins to increase the heat-transfer area to the surroundings, rejecting heat from the cold side to the surrounding air; this model does not specify a fan."
     },
     {
       "id": "terminals-load",
-      "label": "輸出端子與負載",
+      "label": "Output Terminals and Load",
       "geometry": "box",
       "position": [
         1.35,
@@ -181,21 +181,21 @@
         0
       ],
       "color": "#E5C84B",
-      "function": "端子接出串聯模組的正負輸出，連接示意負載；只有溫差建立且迴路閉合時才有電流流經負載。"
+      "function": "The terminals provide the positive and negative outputs of the series-connected module and connect to a representative load; current flows through the load only when a temperature difference is established and the circuit is closed."
     }
   ],
   "energyPath": [
-    "熱源接觸面向熱端導熱板輸入熱量。",
-    "熱端導熱板把熱量傳入 p 型與 n 型熱電柱的熱端；部分熱量穿過柱體傳至冷端。",
-    "散熱片組把冷端導熱板收到的熱量排向環境，與熱端共同維持溫差；溫差而非單純高溫是發電的必要條件。",
-    "p、n 型柱內載子在溫度梯度下擴散，產生 Seebeck 電動勢；交替導電橋使各柱電壓串聯累加。",
-    "電能由輸出端子流入閉合外部負載並轉為負載所需能量；若溫差消失，輸出電動勢隨之趨近於零。"
+    "The heat-source contact surface supplies heat to the hot-side heat-conducting plate.",
+    "The hot-side heat-conducting plate transfers heat into the hot ends of the p-type and n-type thermoelectric legs; some heat passes through the legs to the cold side.",
+    "The heat-sink fin assembly rejects the heat received by the cold-side heat-conducting plate to the surroundings, working with the hot side to maintain a temperature difference; a temperature difference, rather than high temperature alone, is necessary for power generation.",
+    "Charge carriers in the p- and n-type legs diffuse under a temperature gradient, producing a Seebeck electromotive force; the alternating conductive bridges connect the voltages of the legs in series so they add together.",
+    "Electrical energy flows from the output terminals into a closed external load and is converted into the energy required by the load; if the temperature difference disappears, the output electromotive force approaches zero."
   ],
-  "principle": "本模型說明 Seebeck 熱電效應：不同溫度端之間形成溫度梯度時，半導體中的載子會由熱端向冷端擴散，產生電荷分離與電動勢。熱電模組以 p 型、n 型半導體柱交替排列，透過導電橋電氣串聯，使各柱的電壓貢獻相加；熱端吸熱、冷端排熱，才能持續維持溫差與輸出。能量轉換不是熱量直接變成可見的機械運動，也不是只有加熱而沒有冷端就能維持穩定發電。實際輸出受材料、溫差、熱阻、電阻與負載等因素影響，本概念模型不提供性能數值。",
+  "principle": "This model explains the Seebeck thermoelectric effect: when a temperature gradient forms between ends at different temperatures, charge carriers in the semiconductor diffuse from the hot side toward the cold side, creating charge separation and an electromotive force. The thermoelectric module has alternating p-type and n-type semiconductor legs connected electrically in series through conductive bridges, so the voltage contributions of the individual legs add together. Heat must be absorbed at the hot side and rejected at the cold side to maintain the temperature difference and sustain output. Energy conversion does not mean that heat directly becomes visible mechanical motion, nor can stable power generation be sustained by heating alone without a cold side. Actual output depends on factors such as the materials, temperature difference, thermal resistance, electrical resistance, and load; this conceptual model provides no performance values.",
   "animationStages": [
     {
-      "title": "建立熱端與冷端",
-      "explanation": "熱源接觸面向熱端導熱板供熱；冷端導熱板與散熱片開始把熱排向環境，兩側逐步形成溫差。",
+      "title": "Establishing the Hot and Cold Sides",
+      "explanation": "The heat-source contact surface supplies heat to the hot-side heat-conducting plate; the cold-side heat-conducting plate and fins begin rejecting heat to the surroundings, and a temperature difference gradually forms between the two sides.",
       "activeParts": [
         "hot-source",
         "hot-plate",
@@ -204,8 +204,8 @@
       ]
     },
     {
-      "title": "熱量穿過半導體柱",
-      "explanation": "熱由熱端經 p 型與 n 型柱傳向冷端，載子在溫度梯度下擴散；用柱體脈動表示熱流與載子作用，不代表柱體本身往復運動。",
+      "title": "Heat Flowing Through the Semiconductor Legs",
+      "explanation": "Heat flows from the hot side to the cold side through the p-type and n-type legs, while charge carriers diffuse under the temperature gradient; pulsing of the legs represents heat flow and carrier interaction, not back-and-forth movement of the legs themselves.",
       "activeParts": [
         "p-legs",
         "n-legs",
@@ -214,8 +214,8 @@
       ]
     },
     {
-      "title": "串聯電動勢形成",
-      "explanation": "各 p、n 型柱的熱電動勢經熱端、冷端交替導電橋串接而累加，動畫以導電橋上的訊號脈衝依序流動呈現電氣連接關係。",
+      "title": "Series Electromotive Force Developed",
+      "explanation": "The thermoelectric electromotive forces of the p- and n-type legs add together through the alternating conductive bridges at the hot and cold sides; the animation represents the electrical connections with signal pulses moving sequentially along the conductive bridges.",
       "activeParts": [
         "p-legs",
         "n-legs",
@@ -223,8 +223,8 @@
       ]
     },
     {
-      "title": "負載取用電能並排熱",
-      "explanation": "閉合輸出迴路後，電流由端子流經示意負載；同時冷端散熱片持續向環境排熱。若熱端與冷端溫差消失，電流脈衝與輸出即逐漸停止。",
+      "title": "Load Uses Electrical Energy and Heat Is Rejected",
+      "explanation": "Once the output circuit is closed, current flows from the terminals through the representative load; at the same time, the cold-side heat-sink fins continue to reject heat to the surroundings. If the temperature difference between the hot and cold sides disappears, the current pulses and output gradually cease.",
       "activeParts": [
         "terminals-load",
         "bridges",
@@ -312,175 +312,175 @@
     "terminals-load"
   ],
   "learningObjectives": [
-    "辨認熱源接觸面、熱端板、p/n 型熱電柱、交替導電橋、冷端板、散熱片與輸出負載，並說明各自功能。",
-    "用能量與訊號路徑解釋：熱端吸熱、冷端排熱維持溫差，Seebeck 電動勢形成，串聯後供電給負載。",
-    "判斷為何單純提高整體溫度而沒有冷熱端溫差，或外部迴路未閉合時，不能得到持續的負載電流。"
+    "Identify the heat-source contact surface, hot-side plate, p/n-type thermoelectric legs, alternating conductive bridges, cold-side plate, heat-sink fins, and output load, and explain the function of each.",
+    "Explain the energy and signal paths: heat is absorbed at the hot side, heat is rejected at the cold side to maintain a temperature difference, a Seebeck electromotive force is generated, and the series-connected module supplies power to the load.",
+    "Determine why simply raising the overall temperature without a temperature difference between the hot and cold sides, or leaving the external circuit open, cannot produce sustained load current."
   ],
-  "studyQuestion": "若熱源仍然加熱，但散熱片被隔熱而使冷端逐漸升溫至接近熱端，模組的熱流、溫差、輸出電動勢與負載電流會如何依序改變？請用零件關係說明原因。",
-  "caveat": "本題以概念工程模型呈現熱電半導體發電原理。零件配置與動畫為教學用的簡化示意，並非對某一已存在產品的實物復刻；柱體脈動和導電橋訊號脈衝是視覺化提示，不代表半導體柱實際振動或電子流的宏觀外觀。模型未指定材料、尺寸、接線極性細節、散熱條件或性能，不能據此推定特定裝置已存在或可達到某項輸出。",
+  "studyQuestion": "If the heat source continues to heat the module but the heat-sink fins are insulated, causing the cold side to gradually warm until it approaches the hot-side temperature, how will the heat flow, temperature difference, output electromotive force, and load current change in sequence? Explain why in terms of the relationships between the components.",
+  "caveat": "This question uses a conceptual engineering model to illustrate the principle of thermoelectric power generation using semiconductors. The component arrangement and animation are simplified teaching illustrations, not physical reproductions of any existing product; the pulsing legs and signal pulses on the conductive bridges are visual cues and do not represent actual vibration of the semiconductor legs or the macroscopic appearance of electron flow. The model does not specify materials, dimensions, wiring-polarity details, cooling conditions, or performance, and therefore cannot be used to infer that a particular device exists or can achieve a given output.",
   "mathCourse": {
     "id": "10-13",
-    "title": "熱電半導體",
+    "title": "Thermoelectric semiconductor",
     "equations": [
       {
-        "name": "Seebeck 開路電壓近似",
+        "name": "Seebeck open-circuit voltage approximation",
         "equation": "V_oc = N·α_pair·(T_h − T_c)",
         "variables": [
           {
             "symbol": "V_oc",
-            "meaning": "串聯模組的開路電壓",
+            "meaning": "Open-circuit voltage of a series-connected module",
             "unit": "V"
           },
           {
             "symbol": "N",
-            "meaning": "串接的 p-n 熱電偶對數",
+            "meaning": "Number of series-connected p–n thermocouple pairs",
             "unit": "1"
           },
           {
             "symbol": "α_pair",
-            "meaning": "每一對 p、n 柱的有效 Seebeck 係數差",
+            "meaning": "Effective Seebeck coefficient difference for each p- and n-type leg pair",
             "unit": "V·K⁻¹"
           },
           {
             "symbol": "T_h − T_c",
-            "meaning": "熱端與冷端的溫度差",
+            "meaning": "Temperature difference between the hot and cold sides",
             "unit": "K"
           }
         ],
-        "assumptions": "假設各熱電偶對相同且串聯極性相加，材料係數在所考慮溫度範圍近似不變，並採均勻端點溫度；內部電阻造成的負載壓降不包含在開路電壓中。溫差很大、係數隨溫度顯著變化、熱端與冷端不均勻或存在接點效應時，應對溫度依賴的 Seebeck 係數沿溫度積分並考慮實際熱電路。",
+        "assumptions": "Assume that all thermocouple pairs are identical and connected in series with additive polarities, that the material coefficient is approximately constant over the temperature range considered, and that the endpoint temperatures are uniform. The load-induced voltage drop due to internal resistance is not included in the open-circuit voltage. For large temperature differences, significant temperature dependence of the coefficient, nonuniform hot- and cold-side temperatures, or contact effects, integrate the temperature-dependent Seebeck coefficient over temperature and account for the actual thermoelectric circuit.",
         "workedExample": {
-          "question": "一個純教學假設的模組有 4 對串聯熱電偶，每對有效係數差為 0.00020 V·K⁻¹，熱端 330 K、冷端 300 K；估算開路電壓。",
+          "question": "A purely hypothetical teaching module has 4 thermocouple pairs connected in series, with an effective coefficient difference of 0.00020 V·K⁻¹ per pair, a hot-side temperature of 330 K, and a cold-side temperature of 300 K. Estimate the open-circuit voltage.",
           "steps": [
-            "先求溫差：ΔT = 330 K − 300 K = 30 K。",
-            "代入近似式：V_oc = 4 × 0.00020 V·K⁻¹ × 30 K = 0.024 V。"
+            "First, calculate the temperature difference: ΔT = 330 K − 300 K = 30 K.",
+            "Substitute into the approximation: V_oc = 4 × 0.00020 V·K⁻¹ × 30 K = 0.024 V."
           ],
-          "answer": "估算開路電壓為 0.024 V；這是自訂教學數值，不代表實際產品性能。"
+          "answer": "The estimated open-circuit voltage is 0.024 V; these are custom teaching values and do not represent actual product performance."
         }
       },
       {
-        "name": "熱電柱一維穩態導熱",
+        "name": "One-dimensional steady-state heat conduction through a thermoelectric leg",
         "equation": "Q̇_cond = k·A·(T_h − T_c)/L",
         "variables": [
           {
             "symbol": "Q̇_cond",
-            "meaning": "沿柱體傳導的熱功率",
+            "meaning": "Rate of heat transfer by conduction along the leg",
             "unit": "W"
           },
           {
             "symbol": "k",
-            "meaning": "柱體材料的熱導率",
+            "meaning": "Thermal conductivity of the leg material",
             "unit": "W·m⁻¹·K⁻¹"
           },
           {
             "symbol": "A",
-            "meaning": "熱流方向垂直截面積",
+            "meaning": "Cross-sectional area perpendicular to the direction of heat flow",
             "unit": "m²"
           },
           {
             "symbol": "T_h − T_c",
-            "meaning": "柱體兩端溫差",
+            "meaning": "Temperature difference between the ends of the leg",
             "unit": "K"
           },
           {
             "symbol": "L",
-            "meaning": "柱體沿熱流方向長度",
+            "meaning": "Length of the leg in the direction of heat flow",
             "unit": "m"
           }
         ],
-        "assumptions": "假設柱體均質、截面與熱導率固定、一維穩態導熱，且側面絕熱、端面溫度已知；此式只計算傅立葉導熱分量，不包含熱電效應伴隨的熱輸運、接觸熱阻及向周圍散熱。存在顯著三維熱流、材料參數隨溫度變化或瞬態升溫時，需改用相應熱傳模型。",
+        "assumptions": "Assume that the leg is homogeneous, has a constant cross section and thermal conductivity, and undergoes one-dimensional steady-state heat conduction, with adiabatic sides and known end-face temperatures. This equation calculates only the Fourier conduction component; it does not include heat transport associated with thermoelectric effects, contact thermal resistance, or heat loss to the surroundings. If there is significant three-dimensional heat flow, material properties vary with temperature, or the system is undergoing transient heating, use an appropriate heat-transfer model instead.",
         "workedExample": {
-          "question": "一根教學用假設熱電柱取 k = 1.5 W·m⁻¹·K⁻¹、A = 0.000020 m²、L = 0.010 m，兩端溫差 25 K；估算穩態導熱功率。",
+          "question": "For a hypothetical teaching example, a thermoelectric leg has k = 1.5 W·m⁻¹·K⁻¹, A = 0.000020 m², and L = 0.010 m, with a temperature difference of 25 K between its ends. Estimate the steady-state conductive heat-transfer rate.",
           "steps": [
-            "代入 Q̇_cond = kAΔT/L，分子為 1.5 × 0.000020 × 25 = 0.00075 W·m。",
-            "除以 0.010 m，得 Q̇_cond = 0.075 W。"
+            "Substitute into Q̇_cond = kAΔT/L; the numerator is 1.5 × 0.000020 × 25 = 0.00075 W·m.",
+            "Dividing by 0.010 m gives Q̇_cond = 0.075 W."
           ],
-          "answer": "一維穩態傅立葉導熱功率估算為 0.075 W；數值僅為自訂教學例題。"
+          "answer": "The estimated one-dimensional steady-state Fourier conduction rate is 0.075 W; this value is from a custom teaching example only."
         }
       },
       {
-        "name": "熱電源內阻與外接負載電流",
+        "name": "Thermoelectric source internal resistance and external load current",
         "equation": "I = V_oc/(R_int + R_L)",
         "variables": [
           {
             "symbol": "I",
-            "meaning": "閉合外部迴路的電流",
+            "meaning": "Current in the closed external circuit",
             "unit": "A"
           },
           {
             "symbol": "V_oc",
-            "meaning": "等效熱電源的開路電動勢",
+            "meaning": "Open-circuit electromotive force of the equivalent thermoelectric source",
             "unit": "V"
           },
           {
             "symbol": "R_int",
-            "meaning": "模組及其串接導橋的等效內電阻",
+            "meaning": "Equivalent internal resistance of the module and its series-connected interconnects",
             "unit": "Ω"
           },
           {
             "symbol": "R_L",
-            "meaning": "外接負載電阻",
+            "meaning": "External load resistance",
             "unit": "Ω"
           }
         ],
-        "assumptions": "假設溫差在計算期間固定、模組可視為理想電動勢串聯線性內電阻，負載為純電阻且迴路閉合；熱電源的溫差會受負載熱電耦合影響時，電動勢與內阻未必固定。開路時 R_L 趨於無限大，電流趨近零；非線性負載、接觸電阻或溫度動態需另行建模。",
+        "assumptions": "Assume that the temperature difference remains constant during the calculation, the module can be modeled as an ideal electromotive force in series with a linear internal resistance, the load is purely resistive, and the circuit is closed. If the source temperature difference is affected by thermal coupling to the load, the electromotive force and internal resistance may not remain constant. Under open-circuit conditions, R_L tends to infinity and the current approaches zero. Nonlinear loads, contact resistance, or temperature dynamics require separate modeling.",
         "workedExample": {
-          "question": "假設一個教學等效熱電模組開路電動勢為 0.024 V、內電阻 1.2 Ω，接上 2.8 Ω 純電阻負載；求穩態電流。",
+          "question": "Suppose a hypothetical equivalent thermoelectric teaching module has an open-circuit electromotive force of 0.024 V and an internal resistance of 1.2 Ω, and is connected to a 2.8 Ω purely resistive load. Find the steady-state current.",
           "steps": [
-            "迴路總電阻為 R_int + R_L = 1.2 Ω + 2.8 Ω = 4.0 Ω。",
-            "依歐姆定律 I = 0.024 V/4.0 Ω = 0.006 A。"
+            "The total circuit resistance is R_int + R_L = 1.2 Ω + 2.8 Ω = 4.0 Ω.",
+            "By Ohm’s law, I = 0.024 V/4.0 Ω = 0.006 A."
           ],
-          "answer": "在假設參數下，負載電流為 0.006 A（6 mA）；不是特定實機的性能數值。"
+          "answer": "With the assumed parameters, the load current is 0.006 A (6 mA); this is not a performance value for any specific real device."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出熱源接觸面、熱端板、p 型與 n 型熱電柱、導電橋、冷端板、散熱片和負載，並觀察熱端與冷端不同溫度才有發電現象。",
-        "prerequisites": "知道溫度可用溫度計比較，並能分辨電池、導線與小燈泡等簡單電路元件。",
-        "lesson": "熱源把熱送到熱端導熱板，熱量穿過 p 型與 n 型柱後由冷端板和散熱片排向空氣。兩種柱透過導電橋接成電路，溫差能建立電動勢；若冷端也變得和熱端一樣熱，電動勢就會減弱。",
-        "activity": "用兩個溫度計觀察一個僅供教學的熱端與冷端示意，畫箭頭標出熱量由熱端流向冷端及端子到負載的電路路徑。",
-        "challenge": "說明為什麼只把整個模組放在溫暖環境中，卻沒有冷端散熱，不能保證負載持續有電流。"
+        "level": "Elementary School",
+        "objective": "Can identify the heat-source contact surface, hot-side plate, p-type and n-type thermoelectric legs, conductive interconnects, cold-side plate, heat sink, and load, and observe that power generation occurs only when the hot and cold sides are at different temperatures.",
+        "prerequisites": "Knows that temperatures can be compared using thermometers and can distinguish simple circuit components such as a battery, wires, and a small light bulb.",
+        "lesson": "The heat source transfers heat to the hot-side conducting plate. Heat passes through the p-type and n-type legs, then flows from the cold-side plate and heat sink into the air. The two types of legs are connected into a circuit through conductive interconnects, and the temperature difference can establish an electromotive force. If the cold side also becomes as hot as the hot side, the electromotive force weakens.",
+        "activity": "Use two thermometers to observe a hot-side and cold-side diagram intended for teaching only. Draw arrows showing heat flowing from the hot side to the cold side, and the circuit path from the terminals to the load.",
+        "challenge": "Explain why placing the entire module in a warm environment, without cooling the cold side, cannot guarantee a sustained current through the load."
       },
       {
-        "level": "國中",
-        "objective": "能以溫差與串聯對數的比例關係估算開路電壓，並用簡單電阻計算閉合負載電流。",
-        "prerequisites": "理解溫差、比例、串聯電路及歐姆定律，會使用 V、A、Ω 等單位。",
-        "lesson": "在材料係數近似固定時，Seebeck 模型表示開路電壓隨熱端與冷端溫差增加，也隨串聯熱電偶對數增加。閉合負載後，模組的等效內電阻與負載電阻共同限制電流；開路則沒有負載電流。",
-        "activity": "使用自訂係數與端點溫度，逐項代入 V_oc = N·α_pair·ΔT，再以 I = V_oc/(R_int + R_L) 比較兩個負載值下的電流。",
-        "challenge": "保持材料係數與電阻不變，將溫差減半並增加一倍串聯對數，推算開路電壓如何改變，並說出模型假設。"
+        "level": "Middle School",
+        "objective": "Can estimate open-circuit voltage using the proportional relationship with temperature difference and the number of pairs in series, and calculate the closed-circuit load current using simple resistance calculations.",
+        "prerequisites": "Understands temperature difference, proportions, series circuits, and Ohm’s law, and can use units such as V, A, and Ω.",
+        "lesson": "When the material coefficient is approximately constant, the Seebeck model indicates that open-circuit voltage increases with the temperature difference between the hot and cold sides and with the number of thermocouple pairs connected in series. When a load is connected to close the circuit, the module’s equivalent internal resistance and the load resistance together limit the current; under open-circuit conditions, there is no load current.",
+        "activity": "Use custom coefficients and endpoint temperatures, substitute each quantity into V_oc = N·α_pair·ΔT, then compare the current for two load values using I = V_oc/(R_int + R_L).",
+        "challenge": "Keeping the material coefficient and resistance constant, halve the temperature difference and double the number of pairs in series. Predict how the open-circuit voltage changes and state the model assumptions."
       },
       {
-        "level": "高中",
-        "objective": "能整理 Seebeck 電壓、柱體導熱與負載電流的代數關係，並以圖表分辨熱路與電路。",
-        "prerequisites": "具備代數式變形、一次函數圖表、功率與熱傳導的基本概念，以及量綱檢查能力。",
-        "lesson": "將 V_oc = N·α_pair·ΔT 視為固定係數下的線性模型，可由斜率理解溫差對輸出的影響。傅立葉一維導熱式 Q̇_cond = kAΔT/L 描述柱體傳熱，與導電橋構成的電路路徑不同。再把開路電壓與內阻串聯負載模型連接，可分析溫差消失或迴路斷開的結果。",
-        "activity": "用自訂的 ΔT 取值繪製 V_oc 對 ΔT 圖，另以柱體幾何資料計算 Q̇_cond，並在剖面圖上分別標示熱流箭頭與電流迴路。",
-        "challenge": "在給定自訂 V_oc、R_int 與 R_L 下計算負載電流，並用量綱及極端情形檢查答案是否合理。"
+        "level": "High School",
+        "objective": "Can organize the algebraic relationships for Seebeck voltage, heat conduction through a leg, and load current, and distinguish the heat-flow path from the electrical circuit using diagrams.",
+        "prerequisites": "Has a basic understanding of algebraic manipulation, linear-function graphs, power, and heat conduction, and can check dimensional consistency.",
+        "lesson": "Treat V_oc = N·α_pair·ΔT as a linear model with fixed coefficients; the slope shows how the temperature difference affects the output. The one-dimensional Fourier conduction equation Q̇_cond = kAΔT/L describes heat transfer through the leg and is distinct from the electrical path formed by the conductive interconnects. Connecting the open-circuit voltage to the series internal-resistance and load model allows analysis of what happens when the temperature difference disappears or the circuit is opened.",
+        "activity": "Plot V_oc against ΔT using custom values of ΔT, separately calculate Q̇_cond using the leg geometry, and mark heat-flow arrows and the current loop separately on a cross-sectional diagram.",
+        "challenge": "Calculate the load current for given custom values of V_oc, R_int, and R_L, and check whether the answer is reasonable using dimensional analysis and limiting cases."
       },
       {
-        "level": "大學",
-        "objective": "能從熱電模組的熱端、半導體柱、冷端與外電路建立耦合的向量及微積分模型，辨識穩態公式的邊界。",
-        "prerequisites": "具備微積分、向量場、熱力學第一定律、傅立葉定律及基本電路分析。",
-        "lesson": "Seebeck 電壓更一般地寫成沿溫度變化的材料係數積分；只有係數近似常數、端點明確時才化為 αΔT。柱體熱流可由傅立葉定律的向量形式描述，並須留意熱電輸運與接觸熱阻會改變單純導熱估算。端子接負載後，電流、焦耳熱、熱流及端點溫度互相影響，應以電路方程與能量守恆聯立。",
-        "activity": "建立一個一維柱體控制體，分別畫出熱端輸入、冷端排熱、電功率與內部耗散，然後以自訂常係數參數求解簡化穩態方程。",
-        "challenge": "推導材料係數隨溫度變化時的開路電壓積分式，並討論何時不能把冷端溫度當作固定邊界。"
+        "level": "University",
+        "objective": "Can develop coupled vector and calculus models of the hot side, semiconductor legs, cold side, and external circuit of a thermoelectric module, and identify the limits of steady-state formulas.",
+        "prerequisites": "Has a background in calculus, vector fields, the first law of thermodynamics, Fourier’s law, and basic circuit analysis.",
+        "lesson": "More generally, the Seebeck voltage is written as an integral of the material coefficient as it varies with temperature; it reduces to αΔT only when the coefficient is approximately constant and the endpoints are well defined. Heat flow through a leg can be described using the vector form of Fourier’s law, while noting that thermoelectric transport and contact thermal resistance affect simple conduction estimates. Once a load is connected to the terminals, current, Joule heating, heat flow, and endpoint temperatures affect one another, so the circuit equations and energy conservation should be solved together.",
+        "activity": "Set up a one-dimensional control volume for a leg, separately diagram the heat input at the hot side, heat rejection at the cold side, electrical power, and internal dissipation, then solve simplified steady-state equations using custom constant-coefficient parameters.",
+        "challenge": "Derive the open-circuit voltage integral when the material coefficient varies with temperature, and discuss when the cold-side temperature cannot be treated as a fixed boundary."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次尺度、數值方法和系統辨識分析熱電柱、散熱界面與負載共同決定的動態行為。",
-        "prerequisites": "具備傳熱與電磁學基礎、常微分方程、數值計算及實驗資料回歸概念。",
-        "lesson": "可用熱擴散時間與電路時間尺度比較，判斷端點溫度及電流能否採準穩態近似，並以適當無因次群描述幾何與熱阻效應。將熱端板、p/n 柱、冷端板和散熱片離散成熱阻—熱容網路，再與 Seebeck 電壓源及內阻方程耦合。數值解應檢查能量平衡、網格或時間步長收斂，並將模型參數辨識的不確定度納入結果。",
-        "activity": "以自行設定而非實機宣稱的熱阻、熱容與等效電阻建立低階動態模型，對熱端施加階躍輸入，模擬冷端升溫與輸出電流變化並做參數敏感度分析。",
-        "challenge": "設計一個可辨識接觸熱阻與材料等效 Seebeck 係數的量測方案，說明哪些參數可能互相混淆以及如何改善可辨識性。"
+        "level": "Graduate School",
+        "objective": "Can analyze the dynamic behavior jointly determined by thermoelectric legs, heat-dissipation interfaces, and the load using dimensionless scales, numerical methods, and system identification.",
+        "prerequisites": "Has a background in heat transfer and electromagnetism, ordinary differential equations, numerical computation, and regression of experimental data.",
+        "lesson": "Compare thermal diffusion and electrical-circuit time scales to determine whether endpoint temperatures and current can be approximated as quasi-steady, and use appropriate dimensionless groups to describe geometric and thermal-resistance effects. Discretize the hot-side plate, p/n legs, cold-side plate, and heat sink into a thermal resistance–capacitance network, then couple it to the Seebeck voltage source and internal-resistance equations. Check numerical solutions for energy balance and grid or time-step convergence, and include parameter-identification uncertainty in the results.",
+        "activity": "Build a low-order dynamic model using self-selected thermal resistances, thermal capacitances, and equivalent resistances, without claiming they represent a real device. Apply a step input at the hot side, simulate the cold-side temperature rise and output-current variation, and perform a parameter sensitivity analysis.",
+        "challenge": "Design a measurement protocol to identify contact thermal resistance and the effective Seebeck coefficient of a material. Explain which parameters may be confounded and how identifiability can be improved."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證的熱電轉換研究問題，將微觀載子輸運、宏觀熱網路與量測不確定度連結，而非預設唯一研究路徑。",
-        "prerequisites": "具備熱電輸運、連續介質熱傳、實驗設計及統計不確定度分析的進階能力，並能批判模型假設。",
-        "lesson": "可從不同尺度研究 p/n 柱與金屬導電橋的界面傳輸、材料係數溫度依賴，或散熱片邊界條件如何改變有效溫差。研究模型可採耦合傳輸方程或經驗降階形式，須明確交代參數來源、邊界條件、假設和適用範圍。實驗驗證應以獨立量測熱端與冷端溫度、開路電壓及負載電流，傳播感測器與幾何量測不確定度，並檢查能量守恆。",
-        "activity": "選擇一個可行方向，例如接觸熱阻辨識或溫度依賴 Seebeck 係數，提出可重複的控制變因、對照條件、校正程序及模型殘差分析計畫。",
-        "challenge": "提出一項能區分兩種競爭熱電模組模型的研究問題，說明所需觀測量、數值方法、實驗驗證步驟與不確定度報告方式；研究方向可依材料、界面或系統尺度另行發展。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions on thermoelectric conversion that connect microscopic carrier transport, macroscopic thermal networks, and measurement uncertainty, without presupposing a single research path.",
+        "prerequisites": "Demonstrates advanced capabilities in thermoelectric transport, continuum heat transfer, experimental design, and statistical uncertainty analysis, and can critically assess model assumptions.",
+        "lesson": "Research can examine, across different scales, interfacial transport between p/n legs and metallic interconnects, the temperature dependence of material coefficients, or how heat-sink boundary conditions alter the effective temperature difference. The research model may use coupled transport equations or an empirical reduced-order formulation, but must clearly state parameter sources, boundary conditions, assumptions, and range of applicability. Experimental validation should independently measure hot-side and cold-side temperatures, open-circuit voltage, and load current; propagate uncertainties in sensor readings and geometric measurements; and check energy conservation.",
+        "activity": "Choose a feasible direction, such as identifying contact thermal resistance or a temperature-dependent Seebeck coefficient, and propose a reproducible plan for controlled variables, comparison conditions, calibration procedures, and model residual analysis.",
+        "challenge": "Propose a research question that can distinguish between two competing thermoelectric module models. Explain the required observables, numerical methods, experimental validation steps, and uncertainty reporting approach; the research direction may be developed independently at the material, interface, or system scale."
       }
     ]
   }

@@ -1,113 +1,161 @@
 {
   "id": "7-13",
-  "title": "人力直升機",
+  "title": "Human-Powered Helicopter",
   "equations": [
     {
-      "name": "旋翼軸功率與轉矩",
+      "name": "Rotor Shaft Power and Torque",
       "equation": "P = τω",
       "variables": [
-        { "symbol": "P", "meaning": "傳至旋翼軸的機械功率", "unit": "W" },
-        { "symbol": "τ", "meaning": "傳動軸上的轉矩", "unit": "N·m" },
-        { "symbol": "ω", "meaning": "旋翼角速度", "unit": "rad/s" }
+        {
+          "symbol": "P",
+          "meaning": "Mechanical power transmitted to the rotor shaft",
+          "unit": "W"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "Torque on the drive shaft",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Rotor angular velocity",
+          "unit": "rad/s"
+        }
       ],
-      "assumptions": "適用於旋轉狀態下的瞬時機械功率；若轉速或轉矩隨時間變化，應使用同一時刻的數值，整段能量還須對功率積分。未計軸承、傳動與空氣阻力損失，不能由此推定概念模型的實際可飛行性能。",
+      "assumptions": "Applies to instantaneous mechanical power during rotation. If rotational speed or torque varies over time, use values from the same instant; to determine energy over an interval, power must also be integrated over that interval. Bearing, transmission, and aerodynamic drag losses are not included, so this cannot be used to infer the actual flight performance of the conceptual model.",
       "workedExample": {
-        "question": "某教學假設中，曲柄傳到旋翼軸的轉矩為 1.8 N·m，旋翼角速度為 12 rad/s；軸功率是多少？",
+        "question": "In a hypothetical teaching example, the torque transmitted from the crank to the rotor shaft is 1.8 N·m and the rotor angular velocity is 12 rad/s. What is the shaft power?",
         "steps": [
-          "使用 P = τω，代入 τ = 1.8 N·m、ω = 12 rad/s。",
-          "計算 P = 1.8 × 12 = 21.6 N·m·rad/s；弧度視為無量綱，單位為 W。"
+          "Use P = τω, substituting τ = 1.8 N·m and ω = 12 rad/s.",
+          "Calculate P = 1.8 × 12 = 21.6 N·m·rad/s; radians are treated as dimensionless, so the unit is W."
         ],
-        "answer": "軸功率為 21.6 W（僅為自訂教學數值）。"
+        "answer": "The shaft power is 21.6 W (a made-up teaching value only)."
       }
     },
     {
-      "name": "葉片準定常升力模型",
+      "name": "Quasi-Steady Blade Lift Model",
       "equation": "L = ½ρV²S C_L",
       "variables": [
-        { "symbol": "L", "meaning": "所考慮葉片區段的氣動升力", "unit": "N" },
-        { "symbol": "ρ", "meaning": "空氣密度", "unit": "kg/m³" },
-        { "symbol": "V", "meaning": "葉片區段相對氣流速度", "unit": "m/s" },
-        { "symbol": "S", "meaning": "該區段的參考面積", "unit": "m²" },
-        { "symbol": "C_L", "meaning": "依翼型、迎角及流況而定的升力係數", "unit": "1" }
+        {
+          "symbol": "L",
+          "meaning": "Aerodynamic lift on the blade section being considered",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Air density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "V",
+          "meaning": "Relative airflow velocity at the blade section",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "S",
+          "meaning": "Reference area of the section",
+          "unit": "m²"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "Lift coefficient, depending on the airfoil, angle of attack, and flow conditions",
+          "unit": "1"
+        }
       ],
-      "assumptions": "是以動壓乘參考面積與升力係數表示的準定常近似，假設所用 V、ρ、C_L 可代表該區段。旋翼葉片各半徑位置的速度及迎角通常不同，總升力須沿葉片積分；失速、強烈非定常流、誘導速度或葉尖效應顯著時，簡單代入不準確。",
+      "assumptions": "This is a quasi-steady approximation expressed as dynamic pressure multiplied by reference area and lift coefficient, assuming the values of V, ρ, and C_L used represent the section. Velocity and angle of attack generally vary along the radius of a rotor blade, so total lift must be integrated along the blade. Simple substitution is inaccurate when stall, strongly unsteady flow, induced velocity, or tip effects are significant.",
       "workedExample": {
-        "question": "自訂一片葉片上的小區段，取 ρ = 1.2 kg/m³、V = 8.0 m/s、S = 0.030 m²、C_L = 0.60，估算此區段升力。",
+        "question": "For a made-up small section of a blade, take ρ = 1.2 kg/m³, V = 8.0 m/s, S = 0.030 m², and C_L = 0.60. Estimate the lift on this section.",
         "steps": [
-          "代入 L = ½ρV²S C_L = 0.5 × 1.2 × (8.0)² × 0.030 × 0.60。",
-          "先算 0.5 × 1.2 × 64 = 38.4 Pa，再乘 0.030 m² 與 0.60，得 0.6912 N。"
+          "Substitute into L = ½ρV²S C_L = 0.5 × 1.2 × (8.0)² × 0.030 × 0.60.",
+          "First calculate 0.5 × 1.2 × 64 = 38.4 Pa, then multiply by 0.030 m² and 0.60 to obtain 0.6912 N."
         ],
-        "answer": "此理想化區段的估算升力為 0.6912 N，約 0.69 N；不能視為整副旋翼或真實設備性能。"
+        "answer": "The estimated lift for this idealized section is 0.6912 N, or about 0.69 N; it should not be taken as the performance of a complete rotor or real equipment."
       }
     },
     {
-      "name": "理想旋翼盤動量推力模型",
+      "name": "Ideal Rotor-Disk Momentum-Thrust Model",
       "equation": "T = 2ρA vᵢ²",
       "variables": [
-        { "symbol": "T", "meaning": "理想懸停旋翼的推力", "unit": "N" },
-        { "symbol": "ρ", "meaning": "遠場空氣密度", "unit": "kg/m³" },
-        { "symbol": "A", "meaning": "旋翼盤掃掠面積", "unit": "m²" },
-        { "symbol": "vᵢ", "meaning": "理想化旋翼盤處的誘導氣流速度", "unit": "m/s" }
+        {
+          "symbol": "T",
+          "meaning": "Thrust of an ideal hovering rotor",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Far-field air density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Rotor-disk swept area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "vᵢ",
+          "meaning": "Induced airflow velocity at the idealized rotor disk",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "源自不可壓縮、均勻、穩態的一維致動盤動量理論，適用於理想懸停近似；忽略旋翼剖面阻力、旋流、地面效應及非均勻流。實際旋翼若前飛、強烈渦流或流場非穩態，需更完整模型；推力也不等同於已證明升力足以支持整機。",
+      "assumptions": "Derived from incompressible, uniform, steady, one-dimensional actuator-disk momentum theory, this applies to an idealized hover approximation; it neglects rotor profile drag, swirl, ground effect, and nonuniform flow. A more complete model is needed for a real rotor in forward flight, strong vortical flow, or unsteady flow. Thrust also does not, by itself, prove that lift is sufficient to support the entire aircraft.",
       "workedExample": {
-        "question": "用自訂教學值 ρ = 1.2 kg/m³、A = 0.50 m²、vᵢ = 2.0 m/s，估算理想懸停推力。",
+        "question": "Using the made-up teaching values ρ = 1.2 kg/m³, A = 0.50 m², and vᵢ = 2.0 m/s, estimate the ideal hovering thrust.",
         "steps": [
-          "代入 T = 2ρA vᵢ² = 2 × 1.2 × 0.50 × (2.0)²。",
-          "計算 2 × 1.2 × 0.50 × 4.0 = 4.8，量綱為 (kg/m³)(m²)(m²/s²) = kg·m/s²。"
+          "Substitute into T = 2ρA vᵢ² = 2 × 1.2 × 0.50 × (2.0)².",
+          "Calculate 2 × 1.2 × 0.50 × 4.0 = 4.8. The dimensions are (kg/m³)(m²)(m²/s²) = kg·m/s²."
         ],
-        "answer": "理想化推力為 4.8 N；此數值只示範模型代入，不代表實機或本概念模型的性能。"
+        "answer": "The idealized thrust is 4.8 N; this value demonstrates substitution into the model only and does not represent the performance of a real machine or this conceptual model."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能沿著座椅旁的踏板曲柄、傳動軸、旋翼頭和兩片主旋翼說出力量與能量傳遞的大致順序。",
-      "prerequisites": "能觀察物體轉動，並知道推、拉會使物體受力。",
-      "lesson": "踩踏先讓曲柄轉動，再經傳動軸帶動旋翼頭；踏板本身不直接產生升力。旋翼葉片轉動會推動空氣向下，空氣也會對旋翼產生向上的反作用力。",
-      "activity": "用紙片或手掌在安全距離感受手持小風扇的氣流方向，並畫出人體輸入到空氣受推的箭頭；不製作或測試載人旋翼。",
-      "challenge": "說明為什麼看到旋翼轉動，仍不能單憑這件事判定整機一定能升空。"
+      "level": "Elementary School",
+      "objective": "Can describe the general sequence of force and energy transfer through the pedal crank beside the seat, drive shaft, rotor head, and two main rotor blades.",
+      "prerequisites": "Can observe objects rotating and understand that pushing or pulling applies a force to an object.",
+      "lesson": "Pedaling first turns the crank, which then drives the rotor head through the drive shaft; the pedals do not directly generate lift. As the rotor blades turn, they push air downward, and the air produces an equal and opposite upward force on the rotor.",
+      "activity": "Use a sheet of paper or your palm to feel the airflow direction from a handheld small fan from a safe distance, and draw arrows showing the input from the person and the air being pushed. Do not build or test a crewed rotor.",
+      "challenge": "Explain why seeing a rotor turn is not, by itself, enough to conclude that the entire aircraft can definitely take off."
     },
     {
-      "level": "國中",
-      "objective": "能用比例與簡單代入理解軸功率 P = τω，並比較升力與整機重量的意義。",
-      "prerequisites": "能計算乘法、平方及基本單位，並理解力與重量的差別。",
-      "lesson": "在轉矩固定時，角速度增加會使軸功率按比例增加；但損失與人體可持續輸出並未包含在這個理想關係中。升力與重量相等時才可能維持高度，升力不足時不能靠「正在旋轉」取代受力比較。",
-      "activity": "用自訂練習值 τ = 1.0 N·m，分別代入 ω = 4 與 8 rad/s，計算功率並用表格表示角速度加倍的結果。",
-      "challenge": "列出至少兩個本概念示意未確定、但會影響能否升空的因素，並指出它們在能量路徑中的位置。"
+      "level": "Middle School",
+      "objective": "Can use proportions and simple substitution to understand shaft power P = τω and compare the meaning of lift and the total weight of the aircraft.",
+      "prerequisites": "Can calculate multiplication, squares, and basic units, and understand the difference between force and weight.",
+      "lesson": "At constant torque, increasing angular velocity increases shaft power proportionally; however, losses and the power a person can sustain are not included in this ideal relationship. Only when lift equals weight can altitude potentially be maintained. If lift is insufficient, the fact that the rotor is “spinning” cannot replace a comparison of forces.",
+      "activity": "Using the made-up practice value τ = 1.0 N·m, calculate power for ω = 4 and 8 rad/s, respectively, and use a table to show the result of doubling angular velocity.",
+      "challenge": "List at least two factors not determined by this conceptual diagram that would affect whether the aircraft can take off, and indicate where they occur in the energy pathway."
     },
     {
-      "level": "高中",
-      "objective": "能運用葉片升力式及理想旋翼盤動量式估算模型量級，並解讀變數關係與適用限制。",
-      "prerequisites": "熟悉平方、代數移項、SI 單位與牛頓第二定律的基本概念。",
-      "lesson": "葉片區段升力近似隨空氣密度、參考面積及升力係數成正比，並隨相對氣流速度平方改變。致動盤模型則把理想懸停推力連到旋翼盤面積與誘導速度平方；兩式描述不同尺度，不能把單一葉片區段的力直接當成整機推力。",
-      "activity": "以一組自行設定且標明為教學假設的 ρ、V、S、C_L 計算區段升力，再改變 V 並繪製升力對 V 的表格或圖，檢查平方比例。",
-      "challenge": "用自由體圖比較理想推力與總重量，說明等於、較大及較小三種情況對垂直加速度的含義。"
+      "level": "High School",
+      "objective": "Can use the blade lift equation and ideal rotor-disk momentum equation to estimate model magnitudes and interpret variable relationships and applicability limits.",
+      "prerequisites": "Familiar with squares, rearranging algebraic equations, SI units, and the basic concepts of Newton’s second law.",
+      "lesson": "The lift on a blade section is approximately proportional to air density, reference area, and lift coefficient, and varies with the square of the relative airflow velocity. The actuator-disk model, in turn, relates ideal hovering thrust to rotor-disk area and the square of induced velocity. The two equations describe different scales; the force on a single blade section cannot be treated directly as the thrust of the entire aircraft.",
+      "activity": "Calculate the lift on a blade section using a set of self-selected ρ, V, S, and C_L values clearly identified as teaching assumptions. Then vary V and create a table or graph of lift versus V to check the square-law relationship.",
+      "challenge": "Use a free-body diagram to compare ideal thrust with total weight, and explain the implications for vertical acceleration when thrust is equal to, greater than, or less than weight."
     },
     {
-      "level": "大學",
-      "objective": "能以旋轉向量、功率平衡及積分觀點建構從曲柄到旋翼氣動負載的初步工程模型。",
-      "prerequisites": "具備微積分、向量力學、轉動運動學與流體力學入門知識。",
-      "lesson": "軸功率是轉矩與角速度的內積在同軸情形下的簡化，傳動損失可用效率或損失項另行表達，而不能假設為零。對旋翼而言，局部相對速度隨半徑變化，區段升力應沿葉片積分，整體推力還要與重量及機身反作用力矩一併檢查。",
-      "activity": "建立一個符號化的徑向葉片模型，令局部速度含 ωr，將準定常區段升力對半徑積分；用不同簡化速度分布比較結果並標註忽略項。",
-      "challenge": "提出一個能量帳本，分別記錄人體輸入功率、傳動損耗、旋翼誘導功率與剖面阻力功率，指出哪些量需實驗測得。"
+      "level": "University",
+      "objective": "Can develop a preliminary engineering model from crank to rotor aerodynamic load using rotational vectors, power balance, and integration.",
+      "prerequisites": "Introductory knowledge of calculus, vector mechanics, rotational kinematics, and fluid mechanics.",
+      "lesson": "Shaft power is a simplified form of the dot product of torque and angular velocity for the coaxial case. Transmission losses can be represented separately using efficiency or loss terms and must not be assumed to be zero. For a rotor, local relative velocity varies with radius, so the lift on blade sections should be integrated along the blade. Overall thrust must also be checked against weight and the reaction torque on the fuselage.",
+      "activity": "Develop a symbolic radial blade model, let local velocity include ωr, and integrate quasi-steady section lift along the radius. Compare results using different simplified velocity distributions and identify the neglected terms.",
+      "challenge": "Prepare an energy ledger that separately records human input power, transmission losses, rotor induced power, and profile-drag power, and identify which quantities need to be measured experimentally."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次尺度、數值方法與系統辨識分析概念旋翼模型的敏感度及模型不確定性。",
-      "prerequisites": "熟悉流體力學、數值計算、實驗誤差傳播及基本控制或系統辨識。",
-      "lesson": "可用雷諾數與葉尖速度比等無因次量整理幾何、轉速與流況的相似性，但相似數相同並不保證結構、功率及流場完全相似。數值模型應明確區分動量盤與葉素層級，並透過網格或時間步收斂檢查及敏感度分析辨識主要不確定來源。",
-      "activity": "以安全、非載人的低能量實驗台或公開自建量測資料為例，設計轉速、扭矩與推力同步量測方案，使用迴歸辨識簡化功率損失係數並報告信賴區間。",
-      "challenge": "比較理想動量理論與量測資料的殘差，提出可檢驗的解釋，例如流場非均勻或支架干擾，並設計控制變因的後續測試。"
+      "level": "Graduate School",
+      "objective": "Can analyze the sensitivity and model uncertainty of a conceptual rotor model using dimensionless scaling, numerical methods, and system identification.",
+      "prerequisites": "Familiar with fluid mechanics, numerical computation, experimental error propagation, and basic control or system identification.",
+      "lesson": "Dimensionless quantities such as Reynolds number and tip-speed ratio can be used to organize similarities in geometry, rotational speed, and flow conditions, but matching similarity parameters does not guarantee complete similarity in structure, power, and flow field. Numerical models should clearly distinguish between momentum-disk and blade-element levels, and use grid or time-step convergence checks and sensitivity analysis to identify major sources of uncertainty.",
+      "activity": "Using a safe, non-crewed, low-power test rig or publicly available self-generated measurement data as an example, design a synchronized measurement scheme for rotational speed, torque, and thrust. Use regression to identify simplified power-loss coefficients and report confidence intervals.",
+      "challenge": "Compare residuals between ideal momentum theory and measurement data. Propose testable explanations, such as nonuniform flow or support-stand interference, and design follow-up tests with controlled variables."
     },
     {
-      "level": "博士",
-      "objective": "能界定人力旋翼概念研究的可驗證問題，選擇理論、實驗或計算途徑，並嚴謹量化不確定度。",
-      "prerequisites": "具備旋翼氣動、實驗設計、模型驗證與研究倫理的進階基礎；可依研究方向補足相關專長。",
-      "lesson": "研究問題可延伸至非定常葉片負載、人體功率波動與傳動柔性耦合，或旋翼反扭矩與整機穩定性之系統層級評估。應先聲明概念模型不代表可飛行裝置，再以量測校準、獨立驗證資料及不確定度傳播檢查推論範圍。不同研究路徑可互補，並非唯一的先修或研究次序。",
-      "activity": "撰寫一頁研究計畫，提出可否證假設、儀器校正與安全的非載人實驗方案，預先規劃重複次數、誤差預算、模型比較指標及資料公開方式。",
-      "challenge": "選擇一個延伸方向，說明如何區分模型偏差與量測誤差，並提出一項可推翻自身假設的驗證實驗；避免把估算結果外推為載人或適航結論。"
+      "level": "Doctoral Level",
+      "objective": "Can define a verifiable research question for a human-powered rotor concept, select a theoretical, experimental, or computational approach, and rigorously quantify uncertainty.",
+      "prerequisites": "Advanced foundations in rotor aerodynamics, experimental design, model validation, and research ethics; additional expertise can be developed as required by the research direction.",
+      "lesson": "Research questions can be extended to system-level assessments of unsteady blade loading, fluctuations in human power and flexible drivetrain coupling, or rotor torque reaction and overall vehicle stability. First state that the conceptual model does not represent a flyable device, then use measurement-based calibration, independent validation data, and uncertainty propagation to check the scope of the inferences. Different research pathways can complement one another; there is no single prerequisite or research sequence.",
+      "activity": "Write a one-page research proposal that sets out a falsifiable hypothesis, instrument calibration, and a safe uncrewed experimental plan. Plan in advance the number of repetitions, error budget, model-comparison metrics, and how the data will be made public.",
+      "challenge": "Choose one extension direction, explain how to distinguish model bias from measurement error, and propose a validation experiment that could disprove your own hypothesis. Avoid extrapolating estimates into conclusions about crewed operation or airworthiness."
     }
   ]
 }

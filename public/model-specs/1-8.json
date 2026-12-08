@@ -1,15 +1,15 @@
 {
   "id": "1-8",
   "chapter": 1,
-  "chapterTitle": "劃時代的機械",
-  "name": "滾動軸承",
-  "detail": "以一具可拆解的單列深溝球滾動軸承作為機械原理教學模型，呈現內圈、外圈、滾珠、保持架及其支承關係。模型採剖開式展示：外圈與內圈的局部環體保留可辨識的環形滾道，滾珠置於兩圈相對的滾道之間，保持架均勻分隔滾珠；另以軸、軸承座、潤滑脂示意團塊呈現安裝與潤滑的關係。此為解說用概念工程模型，不代表特定尺寸、型號或製造規格。",
-  "modelFamily": "單列深溝球滾動軸承剖解教學模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Revolutionary Machines",
+  "name": "Rolling-Element Bearings",
+  "detail": "A disassemblable single-row deep-groove ball bearing is used as a teaching model for mechanical principles, showing the inner ring, outer ring, balls, cage, and their supporting relationships. The model is shown in a cutaway form: portions of the outer and inner rings retain recognizable annular raceways, the balls sit between the opposing raceways, and the cage evenly spaces the balls. A shaft, bearing housing, and illustrative lump of grease are also included to show mounting and lubrication. This is a conceptual engineering model for explanation and does not represent any particular dimensions, model, or manufacturing specifications.",
+  "modelFamily": "Cutaway Teaching Model of a Single-Row Deep-Groove Ball Bearing",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "outer_race",
-      "label": "外圈與外滾道",
+      "label": "Outer Ring and Outer Raceway",
       "geometry": "torus",
       "position": [
         0,
@@ -27,11 +27,11 @@
         1.25
       ],
       "color": "#65758B",
-      "function": "固定於軸承座的外側環形承載件；其內側環形滾道與內圈滾道共同限制滾珠的運動路徑並承受傳入的徑向負荷。為便於看清內部，示意模型將環體局部剖開。"
+      "function": "The outer annular load-bearing component, fixed in the bearing housing; its inner raceway and the inner-ring raceway together constrain the balls' paths and support the transmitted radial load. Part of the ring is cut away in the illustrative model to make the interior visible."
     },
     {
       "id": "inner_race",
-      "label": "內圈與內滾道",
+      "label": "Inner Ring and Inner Raceway",
       "geometry": "torus",
       "position": [
         0,
@@ -49,11 +49,11 @@
         -1.05
       ],
       "color": "#B7C4D3",
-      "function": "套在軸上並隨軸轉動的內側環形承載件；外周滾道與外圈滾道相對，讓滾珠在兩者之間滾動並傳遞負荷。"
+      "function": "The inner annular load-bearing component, fitted onto the shaft and rotating with it; its outer raceway faces the outer-ring raceway, allowing the balls to roll between them and transmit load."
     },
     {
       "id": "ball_a",
-      "label": "滾珠甲",
+      "label": "Ball A",
       "geometry": "sphere",
       "position": [
         1.66,
@@ -71,11 +71,11 @@
         0.5
       ],
       "color": "#F4C95D",
-      "function": "在內、外滾道間承載並滾動，將原本可能發生的相對滑動主要轉為滾動接觸；與其餘滾珠共同分擔負荷。"
+      "function": "Supports load and rolls between the inner and outer raceways, converting most of the relative motion that might otherwise occur as sliding into rolling contact; it shares the load with the other balls."
     },
     {
       "id": "ball_b",
-      "label": "滾珠乙",
+      "label": "Ball B",
       "geometry": "sphere",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0.45
       ],
       "color": "#F4C95D",
-      "function": "第二顆承載滾珠，沿環形滾道運動；與滾珠甲相隔分布，示範負荷可由多個滾動體共同承受。"
+      "function": "A second load-bearing ball that travels along the annular raceways. It is spaced apart from Ball A to demonstrate how multiple rolling elements can share the load."
     },
     {
       "id": "ball_c",
-      "label": "滾珠丙",
+      "label": "Ball C",
       "geometry": "sphere",
       "position": [
         -1.66,
@@ -115,11 +115,11 @@
         0.5
       ],
       "color": "#F4C95D",
-      "function": "第三顆承載滾珠，位於環周的另一側，顯示滾動體不是單一接觸點，而是沿周向排列以支承轉動。"
+      "function": "A third load-bearing ball, positioned on another side of the circumference, showing that the rolling elements are arranged around the circumference to support rotation rather than acting as a single contact point."
     },
     {
       "id": "cage",
-      "label": "保持架",
+      "label": "Cage",
       "geometry": "torus",
       "position": [
         0,
@@ -137,11 +137,11 @@
         1.85
       ],
       "color": "#49A89A",
-      "function": "以環狀骨架和等距隔欄示意，保持滾珠彼此分開並大致均勻分布，減少滾珠互相碰撞或摩擦；不負責取代內、外圈承載。"
+      "function": "Shown as an annular framework with evenly spaced dividers, the cage keeps the balls apart and approximately evenly distributed, reducing collisions and friction between them; it does not replace the load-bearing function of the inner and outer rings."
     },
     {
       "id": "shaft",
-      "label": "旋轉軸",
+      "label": "Rotating Shaft",
       "geometry": "cylinder",
       "position": [
         0,
@@ -159,11 +159,11 @@
         -2.05
       ],
       "color": "#C66B4E",
-      "function": "穿過內圈中心並與內圈配合，提供輸入轉動；軸的旋轉帶動內圈，並經滾珠與滾道傳遞支承負荷。"
+      "function": "Passes through the center of the inner ring and fits with it to provide rotational input. The shaft's rotation drives the inner ring, while the balls and raceways transmit the supporting load."
     },
     {
       "id": "housing",
-      "label": "軸承座",
+      "label": "Bearing Housing",
       "geometry": "box",
       "position": [
         0,
@@ -181,20 +181,20 @@
         2.5
       ],
       "color": "#8067A8",
-      "function": "外部支承結構示意，包圍並定位外圈，將軸承承受的負荷傳到機架；以分離的框形展示件表示，避免遮蔽軸承內部。"
+      "function": "An illustration of the external support structure, which surrounds and locates the outer ring and transfers the bearing load to the frame. It is shown as a separate frame-shaped component to avoid obscuring the bearing interior."
     }
   ],
   "energyPath": [
-    "外部驅動向旋轉軸輸入轉矩，使軸繞中心軸轉動。",
-    "軸帶動與其配合的內圈及內滾道旋轉。",
-    "內、外滾道的相對運動使其間的滾珠沿環周滾動，並在接觸處傳遞負荷；保持架維持滾珠間距。",
-    "外圈將軸承負荷傳至軸承座與機架；潤滑脂示意接觸界面有潤滑作用，可減少摩擦與磨耗，但不消除摩擦。"
+    "An external drive applies torque to the rotating shaft, causing it to turn about its central axis.",
+    "The shaft drives the fitted inner ring and its inner raceway to rotate.",
+    "Relative motion between the inner and outer raceways causes the balls to roll around the circumference and transmit load at the contact points; the cage maintains spacing between the balls.",
+    "The outer ring transfers the bearing load to the bearing housing and frame. The illustrative grease indicates lubrication at the contact interfaces, which can reduce friction and wear but does not eliminate friction."
   ],
-  "principle": "滾動軸承以滾珠隔開相對運動的內、外圈，讓接觸處主要以滾動取代直接滑動，因此在適當負荷、對中與潤滑條件下，可降低相對滑動摩擦及磨耗。轉矩由軸傳到內圈，滾珠在內、外滾道間滾動並傳遞負荷，外圈再把負荷傳給軸承座。保持架只負責分隔與定位滾珠，不是主要承載滾道；潤滑可進一步減少接觸摩擦並保護表面。軸承仍有滾動阻力、接觸變形與潤滑損失，並非無摩擦。",
+  "principle": "A rolling bearing uses balls to separate the relatively moving inner and outer rings, so that contact occurs mainly by rolling rather than direct sliding. Under suitable load, alignment, and lubrication conditions, this can reduce friction and wear due to relative sliding. Torque is transmitted from the shaft to the inner ring; the balls roll between the inner and outer raceways and transmit the load, and the outer ring then transfers the load to the bearing housing. The cage only separates and locates the balls; it is not a primary load-bearing raceway. Lubrication can further reduce contact friction and protect surfaces. Bearings still have rolling resistance, contact deformation, and lubrication losses; they are not frictionless.",
   "animationStages": [
     {
-      "title": "輸入轉動",
-      "explanation": "驅動使軸旋轉，與軸配合的內圈隨之轉動；外圈由軸承座定位。",
+      "title": "Rotational Input",
+      "explanation": "The drive rotates the shaft, and the inner ring fitted to the shaft rotates with it; the bearing housing locates the outer ring.",
       "activeParts": [
         "shaft",
         "inner_race",
@@ -202,8 +202,8 @@
       ]
     },
     {
-      "title": "滾珠開始滾動",
-      "explanation": "內圈滾道相對外圈滾道運動，接觸作用帶動滾珠在兩滾道之間滾動，而非整顆滾珠固定不動或只沿直線滑動。",
+      "title": "The Balls Begin to Roll",
+      "explanation": "The inner raceway moves relative to the outer raceway, and contact forces drive the balls to roll between the two raceways, rather than remaining fixed in place or sliding only in a straight line.",
       "activeParts": [
         "inner_race",
         "outer_race",
@@ -213,8 +213,8 @@
       ]
     },
     {
-      "title": "保持間隔並傳遞負荷",
-      "explanation": "保持架維持滾珠間距；滾珠在內、外滾道接觸處承受並傳遞負荷，外圈將負荷交給軸承座。",
+      "title": "Maintain Spacing and Transmit Load",
+      "explanation": "The cage maintains spacing between the balls. The balls support and transmit load at the contacts with the inner and outer raceways, and the outer ring transfers the load to the bearing housing.",
       "activeParts": [
         "cage",
         "ball_a",
@@ -225,8 +225,8 @@
       ]
     },
     {
-      "title": "持續支承並降低摩擦",
-      "explanation": "軸持續轉動時，內圈與滾珠循環運動，外圈維持定位；適當潤滑可降低接觸摩擦與磨耗，但不將其歸零。",
+      "title": "Continuous Support and Reduced Friction",
+      "explanation": "As the shaft continues to rotate, the inner ring and balls move in a cycle while the outer ring remains located. Appropriate lubrication can reduce contact friction and wear, but does not reduce them to zero.",
       "activeParts": [
         "shaft",
         "inner_race",
@@ -306,160 +306,160 @@
     "housing"
   ],
   "learningObjectives": [
-    "辨認軸、內圈、外圈、滾珠、保持架、軸承座與潤滑示意的相對位置及各自功能。",
-    "說明軸轉動如何帶動內圈，並使滾珠在內、外滾道之間滾動及傳遞負荷。",
-    "解釋滾動取代主要滑動接觸如何減少摩擦，並指出保持架與潤滑的作用及軸承仍有摩擦損失。"
+    "Identify the relative positions and functions of the shaft, inner ring, outer ring, balls, cage, bearing housing, and lubrication illustration.",
+    "Explain how shaft rotation drives the inner ring and causes the balls to roll between the inner and outer raceways and transmit load.",
+    "Explain how replacing predominantly sliding contact with rolling contact reduces friction, and describe the roles of the cage and lubrication as well as the fact that bearings still have friction losses."
   ],
-  "studyQuestion": "若拆除保持架但保留其餘零件，滾珠的間距與相互碰撞風險會如何改變？請沿著「軸—內圈—滾珠與滾道—外圈—軸承座」說明轉動和負荷的傳遞，並指出為何此系統只能減少而不能消除摩擦。",
-  "caveat": "此為依單列深溝球滾動軸承一般原理製作的概念工程模型，採局部剖解與簡化幾何以利教學；軸承座、保持架、潤滑脂形態和部件比例均為示意，不代表特定歷史實物、實際產品型號、裝配尺寸或製造參數。真實滾動軸承的接觸、負荷分布、保持架形式及潤滑狀況會依設計與工況而異；滾動軸承可降低摩擦，並非沒有摩擦。",
+  "studyQuestion": "If the cage is removed while all other parts are retained, how would the spacing between the balls and the risk of collisions between them change? Explain the transmission of rotation and load along the path “shaft—inner ring—balls and raceways—outer ring—bearing housing,” and state why this system can reduce friction but cannot eliminate it.",
+  "caveat": "This is a conceptual engineering model based on the general principles of a single-row deep-groove ball bearing. It uses a partial cutaway and simplified geometry for teaching. The bearing housing, cage, form of the grease, and component proportions are illustrative and do not represent any specific historical artifact, actual product model, assembly dimensions, or manufacturing parameters. In real rolling bearings, contact, load distribution, cage design, and lubrication conditions vary with the design and operating conditions. Rolling bearings can reduce friction, but are not frictionless.",
   "mathCourse": {
     "id": "1-8",
-    "title": "滾動軸承",
+    "title": "Rolling bearings",
     "equations": [
       {
-        "name": "純滾動接觸的切向速度關係",
+        "name": "Tangential velocity relationship for pure rolling contact",
         "equation": "v = rω",
         "variables": [
           {
             "symbol": "v",
-            "meaning": "接觸點相對參考座標的切向速度",
+            "meaning": "Tangential velocity of the contact point relative to the reference frame",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "r",
-            "meaning": "滾動體相對其瞬時轉軸的有效半徑",
+            "meaning": "Effective radius of the rolling element relative to its instantaneous axis of rotation",
             "unit": "m"
           },
           {
             "symbol": "ω",
-            "meaning": "滾動體繞瞬時轉軸的角速度",
+            "meaning": "Angular velocity of the rolling element about its instantaneous axis of rotation",
             "unit": "rad·s⁻¹"
           }
         ],
-        "assumptions": "適用於剛性圓形滾動體在接觸點無滑動的瞬時運動學；實際軸承有彈性接觸變形、微滑、潤滑膜剪切與接觸角變化時，關係僅作局部近似，且不可單憑此式推定完整軸承各圈角速度。",
+        "assumptions": "Applies to the instantaneous kinematics of a rigid circular rolling element with no slip at the contact point. In an actual bearing, elastic contact deformation, microslip, lubricant-film shear, and changes in contact angle make this relationship only a local approximation; the angular velocities of all the bearing rings cannot be inferred from this equation alone.",
         "workedExample": {
-          "question": "一顆教學用示意滾珠有效半徑取 0.012 m，接觸處理想純滾動，若其自轉角速度為 8.0 rad·s⁻¹，接觸切向速度是多少？",
+          "question": "For a rolling-ball teaching schematic, let the effective radius be 0.012 m. If the contact is ideal pure rolling and the ball's spin angular velocity is 8.0 rad·s⁻¹, what is the tangential velocity at the contact?",
           "steps": [
-            "採用純滾動關係 v = rω，代入 r = 0.012 m、ω = 8.0 rad·s⁻¹。",
-            "計算 v = 0.012 × 8.0 = 0.096 m·s⁻¹；rad 為無因次量。"
+            "Use the pure-rolling relationship v = rω, substituting r = 0.012 m and ω = 8.0 rad·s⁻¹.",
+            "Calculate v = 0.012 × 8.0 = 0.096 m·s⁻¹; rad is dimensionless."
           ],
-          "answer": "接觸切向速度為 0.096 m·s⁻¹。此為自訂理想例題，不是特定軸承的性能資料。"
+          "answer": "The tangential velocity at the contact is 0.096 m·s⁻¹. This is a custom idealized example, not performance data for a specific bearing."
         }
       },
       {
-        "name": "軸輸入的轉動功率",
+        "name": "Rotational power input to a shaft",
         "equation": "P = τω",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "旋轉軸輸入或傳遞的機械功率",
+            "meaning": "Mechanical power input to or transmitted by a rotating shaft",
             "unit": "W"
           },
           {
             "symbol": "τ",
-            "meaning": "作用於旋轉軸的轉矩",
+            "meaning": "Torque applied to a rotating shaft",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "旋轉軸角速度",
+            "meaning": "Angular velocity of the rotating shaft",
             "unit": "rad·s⁻¹"
           }
         ],
-        "assumptions": "適用於固定轉軸、轉矩與角速度方向一致且所求為瞬時機械功率；若轉矩隨時間變化，須以瞬時值處理或對功率積分求能量。此式描述軸端輸入功率，不等於軸承可用輸出功率；摩擦、潤滑與接觸變形會造成損失。",
+        "assumptions": "Applies to a fixed axis of rotation, with torque and angular velocity in the same direction, when calculating instantaneous mechanical power. If torque varies with time, use its instantaneous value or integrate power to find energy. This equation describes input power at the shaft end; it is not the usable output power of the bearing. Friction, lubrication, and contact deformation cause losses.",
         "workedExample": {
-          "question": "自訂例題中，一根軸承教學模型的旋轉軸承受 0.18 N·m 轉矩並以 12 rad·s⁻¹ 轉動，軸端傳遞功率為何？",
+          "question": "In a custom example, the rotating shaft of a bearing teaching model is subjected to a torque of 0.18 N·m and rotates at 12 rad·s⁻¹. What power is transmitted at the shaft end?",
           "steps": [
-            "使用 P = τω，代入 τ = 0.18 N·m、ω = 12 rad·s⁻¹。",
-            "計算 P = 0.18 × 12 = 2.16 N·m·s⁻¹ = 2.16 W。"
+            "Use P = τω, substituting τ = 0.18 N·m and ω = 12 rad·s⁻¹.",
+            "Calculate P = 0.18 × 12 = 2.16 N·m·s⁻¹ = 2.16 W."
           ],
-          "answer": "軸端機械功率為 2.16 W；未扣除軸承與其他部件的損失。"
+          "answer": "The mechanical power at the shaft end is 2.16 W; losses in the bearing and other components have not been deducted."
         }
       },
       {
-        "name": "等效滾動阻力的耗散功率近似",
+        "name": "Approximation of power dissipated by equivalent rolling resistance",
         "equation": "P_loss ≈ Cᵣᵣ N v",
         "variables": [
           {
             "symbol": "P_loss",
-            "meaning": "等效滾動阻力造成的機械能耗散功率",
+            "meaning": "Mechanical power dissipated by equivalent rolling resistance",
             "unit": "W"
           },
           {
             "symbol": "Cᵣᵣ",
-            "meaning": "本模型定義的等效滾動阻力係數，無因次",
+            "meaning": "Equivalent rolling-resistance coefficient defined by this model, dimensionless",
             "unit": "1"
           },
           {
             "symbol": "N",
-            "meaning": "所考慮接觸或等效支承的法向負荷",
+            "meaning": "Normal load on the contact or equivalent support under consideration",
             "unit": "N"
           },
           {
             "symbol": "v",
-            "meaning": "接觸處或等效運動方向上的速度",
+            "meaning": "Velocity at the contact or in the direction of equivalent motion",
             "unit": "m·s⁻¹"
           }
         ],
-        "assumptions": "把多種小損失合併成與法向負荷成正比的等效阻力 Fᵣᵣ = CᵣᵣN，再以功率等於力乘速度估算；僅適合指定工況附近的概念估算。軸承實際損失還可能包括潤滑脂攪動、密封、滑動、微滑及負荷分布效應；Cᵣᵣ 不是本模型或所有軸承的固定實測常數，速度、溫度、潤滑與結構改變時此近似可能失效。",
+        "assumptions": "Combine various small losses into an equivalent resistance proportional to the normal load, Fᵣᵣ = CᵣᵣN, then estimate power as force multiplied by velocity. This is suitable only for a conceptual estimate near the specified operating conditions. Actual bearing losses may also include grease churning, seals, sliding, microslip, and load-distribution effects. Cᵣᵣ is not a fixed experimentally measured constant for this model or for all bearings; this approximation may fail when speed, temperature, lubrication, or structure changes.",
         "workedExample": {
-          "question": "在一個純教學計算中，假設等效係數 Cᵣᵣ = 0.015、法向負荷 N = 20 N、等效速度 v = 0.40 m·s⁻¹，估算耗散功率。",
+          "question": "In a purely instructional calculation, assume an equivalent coefficient Cᵣᵣ = 0.015, a normal load N = 20 N, and an equivalent velocity v = 0.40 m·s⁻¹. Estimate the dissipated power.",
           "steps": [
-            "以等效阻力模型 P_loss ≈ CᵣᵣNv 計算，代入 0.015、20 N 與 0.40 m·s⁻¹。",
-            "P_loss ≈ 0.015 × 20 × 0.40 = 0.12 N·m·s⁻¹ = 0.12 W。"
+            "Calculate using the equivalent-resistance model P_loss ≈ CᵣᵣNv, substituting 0.015, 20 N, and 0.40 m·s⁻¹.",
+            "P_loss ≈ 0.015 × 20 × 0.40 = 0.12 N·m·s⁻¹ = 0.12 W."
           ],
-          "answer": "此組自訂假設下的等效耗散功率約為 0.12 W；該係數僅供例題使用，不代表任何真實軸承。"
+          "answer": "Under these custom assumptions, the equivalent dissipated power is approximately 0.12 W. The coefficient is used only for this example and does not represent any real bearing."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出軸、內圈、外圈、滾珠、保持架與軸承座，並觀察滾珠讓轉動部件較容易相對運動。",
-        "prerequisites": "能辨認圓形物體、推拉與轉動，並知道接觸面會互相作用。",
-        "lesson": "觀察拆解模型：軸帶動內圈，滾珠位於內外滾道之間，外圈由軸承座定位。用球在表面滾動與物體直接拖滑作比較，說明軸承以滾動減少主要滑動，但不會完全沒有摩擦。",
-        "activity": "在教師提供的安全教學模型上依序指出零件，輕輕轉動軸並記錄哪些部分跟著轉、哪些部分維持定位。",
-        "challenge": "若拿掉保持架，猜想滾珠彼此間距會有何變化，並用模型零件功能解釋。"
+        "level": "Elementary School",
+        "objective": "Can identify the shaft, inner ring, outer ring, balls, cage, and bearing housing, and observe that the balls make it easier for rotating components to move relative to one another.",
+        "prerequisites": "Can recognize circular objects, pushing and pulling, and rotation, and understand that contact surfaces interact with one another.",
+        "lesson": "Observe a disassembled model: the shaft drives the inner ring, the balls lie between the inner and outer raceways, and the housing locates the outer ring. Compare a ball rolling on a surface with an object being dragged directly across it, explaining that bearings use rolling to reduce sliding as the primary motion, but do not eliminate friction entirely.",
+        "activity": "On a safe teaching model provided by the teacher, point out the components in sequence, gently turn the shaft, and record which parts turn with it and which remain in place.",
+        "challenge": "Predict how the spacing between the balls might change if the cage were removed, and explain your prediction using the functions of the model's components."
       },
       {
-        "level": "國中",
-        "objective": "能用比例與代入理解純滾動速度關係，並沿零件鏈描述轉動與負荷傳遞。",
-        "prerequisites": "具備長度、時間、速度與簡單比例運算概念，能讀取 m、s 與 rad·s⁻¹ 等單位。",
-        "lesson": "在理想純滾動下，接觸切向速度滿足 v = rω；半徑不變時，角速度加倍會使切向速度加倍。結合模型說明軸—內圈—滾珠與滾道—外圈—軸承座的作用順序，保持架主要分隔滾珠而非取代滾道承載。",
-        "activity": "使用自訂半徑與角速度各組數值代入 v = rω，整理成表格並比較半徑或角速度改變時速度如何變化。",
-        "challenge": "提出一個能區分「滾動」與「滑動」的可觀察證據，並說明真實接觸為何可能偏離理想比例。"
+        "level": "Middle School",
+        "objective": "Can use proportional reasoning and substitution to understand the pure-rolling velocity relationship, and describe the sequence of rotation and load transmission through the components.",
+        "prerequisites": "Understands length, time, velocity, and simple proportional calculations, and can read units such as m, s, and rad·s⁻¹.",
+        "lesson": "For ideal pure rolling, the tangential velocity at the contact satisfies v = rω; with a constant radius, doubling the angular velocity doubles the tangential velocity. Use the model to explain the sequence of functions: shaft—inner ring—balls and raceways—outer ring—bearing housing. The cage primarily separates the balls; it does not replace the raceways in carrying the load.",
+        "activity": "Use custom values for radius and angular velocity in v = rω, organize the results in a table, and compare how velocity changes when the radius or angular velocity changes.",
+        "challenge": "Give an observable piece of evidence that distinguishes “rolling” from “sliding,” and explain why actual contact may deviate from the ideal proportional relationship."
       },
       {
-        "level": "高中",
-        "objective": "能以代數運算計算軸端轉動功率，並以圖表比較輸入功率、運動速度與理想化損失的關係。",
-        "prerequisites": "熟悉代數代入、比例圖表、功率與能量概念，並能進行單位換算。",
-        "lesson": "以 P = τω 描述軸輸入的轉動功率，辨別軸端輸入不等於扣除摩擦損失後的有效功率。再以 P_loss ≈ CᵣᵣNv 建立等效阻力的概念估算，指出這只是局部近似而非產品規格。",
-        "activity": "選取明確標示為假設值的轉矩、角速度、負荷與等效係數，計算功率並繪製其中一個變數改變時的結果圖。",
-        "challenge": "比較兩個自訂情境的理想輸入與估計耗散功率，檢查量綱並說明為何不能把示例係數當成實測軸承參數。"
+        "level": "High School",
+        "objective": "Can calculate rotational power at the shaft end using algebra and compare the relationships among input power, motion speed, and idealized losses using graphs.",
+        "prerequisites": "Familiar with algebraic substitution, proportional graphs, and the concepts of power and energy, and can perform unit conversions.",
+        "lesson": "Use P = τω to describe rotational power input to a shaft, distinguishing shaft-end input power from effective power after friction losses have been deducted. Then use P_loss ≈ CᵣᵣNv to develop a conceptual estimate using equivalent resistance, noting that this is only a local approximation and not a product specification.",
+        "activity": "Choose torque, angular velocity, load, and equivalent-coefficient values explicitly labeled as assumptions, calculate power, and plot the result as one of the variables changes.",
+        "challenge": "Compare ideal input power and estimated dissipated power in two custom scenarios, check the dimensions, and explain why an example coefficient cannot be treated as a measured bearing parameter."
       },
       {
-        "level": "大學",
-        "objective": "能以向量與微積分觀點分析轉動軸承的瞬時運動與功率，並建立明確界定的工程簡化模型。",
-        "prerequisites": "具備微積分、向量力學、剛體轉動、功與功率及量綱分析基礎。",
-        "lesson": "以接觸點速度向量相等的純滾動條件理解 v = rω，並討論內圈、滾珠與外圈的運動不能只由單一半徑公式完整決定。以 P = τω 連結軸端功率，並將滾動阻力式視為等效耗散項，透過能量平衡辨識未建模的潤滑與微滑損失。",
-        "activity": "建立一個低階軸承模型，列出軸端輸入、負荷傳遞路徑與等效耗散項，對假設參數進行敏感度圖表分析。",
-        "challenge": "說明接觸變形、滑移或潤滑脂攪動會如何破壞簡化模型，並提出需要增加的狀態量或觀測量。"
+        "level": "University",
+        "objective": "Can analyze the instantaneous motion and power of a rolling bearing using vector and calculus concepts, and develop an engineering simplified model with clearly defined scope.",
+        "prerequisites": "Background in calculus, vector mechanics, rigid-body rotation, work and power, and dimensional analysis.",
+        "lesson": "Use the pure-rolling condition of equal contact-point velocity vectors to understand v = rω, and discuss why the motion of the inner ring, balls, and outer ring cannot be fully determined by a single-radius formula. Relate shaft-end power using P = τω, and treat the rolling-resistance equation as an equivalent dissipation term, using an energy balance to identify unmodeled lubrication and microslip losses.",
+        "activity": "Develop a low-order bearing model, listing shaft-end input, the load-transmission path, and equivalent dissipation terms; perform sensitivity analysis of assumed parameters using plots.",
+        "challenge": "Explain how contact deformation, slip, or grease churning can invalidate a simplified model, and propose additional state variables or measurements that would be needed."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法與系統辨識檢驗簡化軸承模型在不同操作條件下的適用範圍。",
-        "prerequisites": "具備連續力學或機械設計基礎、數值計算、實驗資料處理與誤差概念。",
-        "lesson": "以無因次群整理慣性、黏性潤滑與接觸尺度的相對影響，避免將單一等效阻力係數外推至所有速度或負荷。可將接觸運動學、軸端功率平衡及等效耗散結合為低階數值模型，並與量測資料辨識參數。",
-        "activity": "設計一組非臨床、非產品認證用途的台架教學量測方案，記錄假設模型所需的轉速、轉矩或溫升等資料，並以殘差圖及參數敏感度評估模型。",
-        "challenge": "提出一種能分辨滾動阻力與潤滑攪動損失的辨識策略，說明參數可識別性及量測不確定度如何限制結論。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to assess the range of applicability of a simplified bearing model under different operating conditions.",
+        "prerequisites": "Background in continuum mechanics or mechanical design, numerical computation, experimental data processing, and measurement error.",
+        "lesson": "Use dimensionless groups to organize the relative effects of inertia, viscous lubrication, and contact scale, avoiding extrapolation of a single equivalent resistance coefficient to all speeds or loads. Contact kinematics, shaft-end power balance, and equivalent dissipation can be combined into a low-order numerical model, with parameters identified from measurement data.",
+        "activity": "Design a nonclinical, non-product-certification teaching test-rig measurement plan. Record data required by the assumed model, such as rotational speed, torque, or temperature rise, and evaluate the model using residual plots and parameter sensitivity.",
+        "challenge": "Propose an identification strategy that can distinguish rolling resistance from lubricant-churning losses, and explain how parameter identifiability and measurement uncertainty limit the conclusions."
       },
       {
-        "level": "博士",
-        "objective": "能形成可檢驗的軸承接觸、潤滑或耗散研究問題，並設計實驗與不確定度分析以驗證或修正模型。",
-        "prerequisites": "具備軸承或接觸力學相關研究能力、模型驗證經驗，以及實驗設計與不確定度傳播知識；研究方向可依專長調整。",
-        "lesson": "由理想純滾動、軸端功率及等效阻力模型的邊界出發，辨析微滑、接觸彈性、潤滑流變與保持架動力學如何共同影響損失。研究可採多尺度模型、資料驅動系統辨識或混合方法，並明確界定可觀測量、可辨識參數與外推限制。",
-        "activity": "擬定一項可重現的研究計畫，包含模型假說、控制變因、校正流程、重複量測、基準比較、誤差傳播及公開資料記錄方式。",
-        "challenge": "從接觸微滑、潤滑脂流變、保持架—滾珠耦合或模型可辨識性中選擇一個延伸方向，提出可被反證的研究問題與實驗驗證準則，而非假定存在唯一研究路徑。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions about bearing contact, lubrication, or dissipation, and design experiments and uncertainty analyses to validate or revise a model.",
+        "prerequisites": "Research capability in bearings or contact mechanics, experience in model validation, and knowledge of experimental design and uncertainty propagation; the research direction may be adjusted to suit the area of expertise.",
+        "lesson": "Starting from the limits of ideal pure rolling, shaft-end power, and equivalent-resistance models, distinguish how microslip, contact elasticity, lubricant rheology, and cage dynamics jointly affect losses. Research may use multiscale models, data-driven system identification, or hybrid methods, and should clearly define observable quantities, identifiable parameters, and extrapolation limits.",
+        "activity": "Develop a reproducible research plan that includes model hypotheses, controlled variables, a calibration procedure, repeated measurements, baseline comparisons, error propagation, and a method for documenting publicly available data.",
+        "challenge": "Choose one extension topic from contact microslip, grease rheology, cage–ball coupling, or model identifiability. Propose a falsifiable research question and criteria for experimental validation rather than assuming there is a single research path."
       }
     ]
   }

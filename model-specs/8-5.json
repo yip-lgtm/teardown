@@ -1,15 +1,15 @@
 {
   "id": "8-5",
   "chapter": 8,
-  "chapterTitle": "奇想機械",
-  "name": "太空垃圾的處理",
-  "detail": "一具在軌服務概念載具，以感測、接近、柔性捕獲與封存方式處理失效小型衛星及碎片。模型聚焦「先確認相對運動、再安全捕獲、最後封存並離開工作軌道」的清理構想；不表示已有此型實物或已證實任務能力。",
-  "modelFamily": "在軌碎片清理概念載具",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Whimsical Machines",
+  "name": "Space Debris Disposal",
+  "detail": "An on-orbit servicing concept vehicle that handles failed small satellites and debris through sensing, approach, flexible capture, and containment. The model focuses on the cleanup concept of “first confirming relative motion, then capturing safely, and finally containing the target and leaving the working orbit”; it does not indicate that a physical vehicle of this type exists or that its mission capability has been demonstrated.",
+  "modelFamily": "Concept Vehicle for On-Orbit Debris Removal",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "bus",
-      "label": "服務載台",
+      "label": "Service Bus",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         1.35
       ],
       "color": "#65788A",
-      "function": "承載推進、控制與捕獲設備，提供整體結構基準；不是被清理的目標物。"
+      "function": "Carries the propulsion, control, and capture equipment and provides the structural reference for the overall assembly; it is not the object being removed."
     },
     {
       "id": "solar",
-      "label": "太陽能板",
+      "label": "Solar Panel",
       "geometry": "panel",
       "position": [
         -1.55,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#2459A6",
-      "function": "把陽光轉為電力供載台、感測器及捕獲機構使用；以展開板面示意供能，不代表特定翼板設計。"
+      "function": "Converts sunlight into electrical power for the bus, sensors, and capture mechanism. The deployed panel surface illustrates power generation and does not represent a specific panel design."
     },
     {
       "id": "sensor",
-      "label": "相對導航感測頭",
+      "label": "Relative Navigation Sensor Head",
       "geometry": "sphere",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0.55
       ],
       "color": "#43B7C6",
-      "function": "以光學／測距感測概念辨識目標位置與相對運動，將觀測資訊交由控制系統估算接近狀態。"
+      "function": "Uses optical/ranging sensor concepts to determine the target’s position and relative motion, and provides observations to the control system to estimate the approach state."
     },
     {
       "id": "thrusters",
-      "label": "姿態與軌道微推進器",
+      "label": "Attitude and Orbit Microthrusters",
       "geometry": "cylinder",
       "position": [
         0.92,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#D47A3A",
-      "function": "提供小幅推力以修正載台姿態與接近速度；推力方向須配合導航估計，避免高速碰撞。"
+      "function": "Provide small thrusts to adjust the bus attitude and approach velocity. The thrust direction must be coordinated with the navigation estimate to avoid a high-speed collision."
     },
     {
       "id": "arm",
-      "label": "捕獲操作臂",
+      "label": "Capture Manipulator Arm",
       "geometry": "rod",
       "position": [
         0.88,
@@ -115,11 +115,11 @@
         0.2
       ],
       "color": "#D6B86A",
-      "function": "將末端捕獲器伸向已確認的目標接觸區，控制接觸而非直接撞擊；此處以單段桿件簡化多關節操作臂。"
+      "function": "Extends the end-effector toward a confirmed target contact area and controls contact rather than striking the target directly. A single rod segment is used here to simplify a multi-joint manipulator arm."
     },
     {
       "id": "net",
-      "label": "柔性網捕獲器",
+      "label": "Flexible Net Capture Device",
       "geometry": "torus",
       "position": [
         1.72,
@@ -137,11 +137,11 @@
         0.25
       ],
       "color": "#E6A64C",
-      "function": "張開後包覆適合尺寸的非合作目標，利用柔性包絡降低硬性夾爪對形狀與姿態的依賴；環形僅為網口示意。"
+      "function": "Opens to enclose non-cooperative targets of a suitable size. Its flexible enclosure reduces reliance on rigid grippers matching the target’s shape and attitude; the ring merely illustrates the net opening."
     },
     {
       "id": "target",
-      "label": "失效衛星／碎片目標",
+      "label": "Failed Satellite / Debris Target",
       "geometry": "box",
       "position": [
         2.15,
@@ -159,11 +159,11 @@
         0.35
       ],
       "color": "#A65F5F",
-      "function": "代表被清理的非合作目標；以簡化箱體呈現，實際碎片形狀與質量可能各異，並非清理器本體零件。"
+      "function": "Represents the non-cooperative target being removed. It is shown as a simplified box; actual debris can vary in shape and mass, and this is not a component of the removal vehicle."
     },
     {
       "id": "tether",
-      "label": "繫留與封存帶",
+      "label": "Tether and Containment Strap",
       "geometry": "cylinder",
       "position": [
         1.95,
@@ -181,29 +181,29 @@
         0.45
       ],
       "color": "#7D9A67",
-      "function": "在捕獲後束緊網口並把目標約束於載台附近，降低目標再次漂離或形成新碰撞危害的風險；示意封存連結，不代表已驗證的再入裝置。"
+      "function": "Tightens the net opening after capture and restrains the target near the bus, reducing the risk of the target drifting away again or creating a new collision hazard. It illustrates a containment connection and does not represent a verified deorbit device."
     }
   ],
   "energyPath": [
-    "陽光照射太陽能板，轉換成電力並供給載台控制、導航感測與捕獲機構。",
-    "感測頭取得目標位置與相對運動資訊，訊號送至載台控制系統；控制系統據此安排安全接近與捕獲時機。",
-    "控制指令驅動微推進器修正相對速度與姿態，令載台在受控狀態下靠近目標。",
-    "操作臂將柔性網捕獲器送至目標附近並張開；目標進入網口後，網具包覆目標。",
-    "捕獲確認後繫留／封存帶束緊並約束目標，載台再以推進器執行後續軌道處置概念。"
+    "Sunlight illuminates the solar panel, which converts it into electrical power for the bus control system, navigation sensors, and capture mechanism.",
+    "The sensor head obtains information about the target’s position and relative motion and sends the signals to the bus control system. The control system uses this information to plan a safe approach and the timing of capture.",
+    "Control commands drive the microthrusters to adjust relative velocity and attitude, allowing the bus to approach the target in a controlled state.",
+    "The manipulator arm moves the flexible net capture device close to the target and opens it. Once the target enters the net opening, the net encloses it.",
+    "After capture is confirmed, the tether/containment strap is tightened to restrain the target. The bus then uses its thrusters to carry out the subsequent orbit-disposal concept."
   ],
-  "principle": "太空碎片清理的核心不是單純抓取，而是管理相對運動與捕獲後的風險。清理器先以感測資訊估算目標相對位置和速度，再以微推力降低接近速度並調整姿態；只有在接觸條件可控時才伸出捕獲器。柔性網以包覆方式捕捉形狀不規則、缺乏合作介面的目標，之後以繫留帶限制其自由漂移。這是概念工程流程；目標辨識、網具可靠性、碰撞碎裂風險及最終軌道處置皆須經任務與安全驗證，不能由示意模型推定已具實際能力。",
+  "principle": "The key to space debris removal is not simply grabbing an object, but managing relative motion and the risks after capture. The servicer first uses sensor data to estimate the target’s relative position and velocity, then uses small thrusts to reduce the approach speed and adjust attitude; the capture device is extended only when contact conditions are controllable. The flexible net captures targets with irregular shapes and no cooperative interfaces by enclosing them, after which a tether limits their free drift. This is a conceptual engineering process; target identification, net reliability, collision-induced fragmentation risk, and final orbit disposal all require mission and safety verification. Actual capability cannot be inferred from an illustrative model.",
   "animationStages": [
     {
-      "title": "觀測與判定",
-      "explanation": "感測頭掃描目標並更新相對位置及運動估計；在資訊不足或接近條件不安全時，載台不進行捕獲。",
+      "title": "Observe and Assess",
+      "explanation": "The sensor head scans the target and updates estimates of its relative position and motion. If information is insufficient or approach conditions are unsafe, the bus does not attempt capture.",
       "activeParts": [
         "sensor",
         "bus"
       ]
     },
     {
-      "title": "受控接近",
-      "explanation": "控制系統依感測結果命令微推進器，逐步修正相對速度與姿態，使操作臂可在低相對速度下到達目標附近。",
+      "title": "Controlled Approach",
+      "explanation": "Based on sensor data, the control system commands the microthrusters to gradually adjust relative velocity and attitude, allowing the manipulator arm to reach the vicinity of the target at low relative speed.",
       "activeParts": [
         "thrusters",
         "bus",
@@ -211,8 +211,8 @@
       ]
     },
     {
-      "title": "包覆捕獲",
-      "explanation": "操作臂把網口送至目標接觸區並張開；確認目標進入捕獲範圍後收攏網具，避免把未捕獲的目標當成已固定。",
+      "title": "Enclose and Capture",
+      "explanation": "The manipulator arm moves the net opening to the target contact area and opens it. After confirming that the target is within the capture range, the net is drawn closed, so an uncaptured target is not mistakenly treated as secured.",
       "activeParts": [
         "arm",
         "net",
@@ -221,8 +221,8 @@
       ]
     },
     {
-      "title": "繫留封存與處置",
-      "explanation": "捕獲確認後束緊繫留帶，將目標約束於載台；之後載台才可依任務設計移往安全處置軌道或執行其他核准的處置方案。",
+      "title": "Tether, Contain, and Dispose",
+      "explanation": "After capture is confirmed, the tether is tightened to restrain the target against the bus. Only then may the bus move to a safe disposal orbit or carry out another approved disposal plan, as specified by the mission design.",
       "activeParts": [
         "tether",
         "target",
@@ -288,185 +288,185 @@
     "tether"
   ],
   "learningObjectives": [
-    "能說明相對導航感測與微推進修正如何配合，降低接近失效目標時的相對速度與碰撞風險。",
-    "能辨認操作臂、柔性網與繫留封存帶的不同功能，並描述從伸臂、包覆到束緊的因果順序。",
-    "能指出此模型是概念工程構想，並舉出至少一項仍需驗證的安全或任務限制。"
+    "Can explain how relative navigation sensors and microthruster adjustments work together to reduce relative speed and collision risk when approaching a failed target.",
+    "Can distinguish the functions of the manipulator arm, flexible net, and tether/containment strap, and describe the causal sequence from arm extension through enclosure to tightening.",
+    "Can identify this model as a conceptual engineering proposal and name at least one safety or mission limitation that still requires verification."
   ],
-  "studyQuestion": "若感測頭尚未確認目標相對速度已降至可控範圍，為什麼不應直接伸臂張網？請依序說明感測、推進修正、包覆捕獲及繫留封存各自的作用，並指出任一可能造成二次碎片風險的失效情況。",
-  "caveat": "本模型為概念工程模型，呈現一種以相對導航、柔性網捕獲及繫留封存清理小型非合作目標的教學構想；不代表已存在或已完成驗證的特定航天器。太陽能板、感測器、推進器與網具均為功能示意，實際適用性、目標尺寸限制、碰撞與碎裂風險、軌道變更及最終處置方式須由專業任務設計與安全驗證決定。",
+  "studyQuestion": "If the sensor head has not yet confirmed that the target’s relative speed has been reduced to a controllable range, why should the arm not be extended and the net opened immediately? Explain in sequence the roles of sensing, propulsion adjustments, capture by enclosure, and tether containment, and identify one possible failure that could create a secondary debris risk.",
+  "caveat": "This is a conceptual engineering model presenting an educational concept for removing small non-cooperative targets using relative navigation, flexible-net capture, and tether containment; it does not represent a specific spacecraft that exists or has completed verification. The solar panel, sensors, thrusters, and net are all functional illustrations. Their actual suitability, target-size limits, collision and fragmentation risks, orbit changes, and final disposal method must be determined through professional mission design and safety verification.",
   "mathCourse": {
     "id": "8-5",
-    "title": "太空垃圾的處理",
+    "title": "Space Debris Removal",
     "equations": [
       {
-        "name": "相對直線運動的受控接近模型",
-        "equation": "x(t) = x₀ + v₀t + ½at²；v(t) = v₀ + at",
+        "name": "Controlled Approach Model for Relative Linear Motion",
+        "equation": "x(t) = x₀ + v₀t + ½at²;v(t) = v₀ + at",
         "variables": [
           {
             "symbol": "x(t)",
-            "meaning": "沿選定接近軸的相對位置（正方向由載台指向目標）",
+            "meaning": "Relative position along the selected approach axis (positive direction from the servicing vehicle toward the target)",
             "unit": "m"
           },
           {
             "symbol": "x₀",
-            "meaning": "起始相對位置",
+            "meaning": "Initial relative position",
             "unit": "m"
           },
           {
             "symbol": "v₀",
-            "meaning": "起始相對速度",
+            "meaning": "Initial relative velocity",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "a",
-            "meaning": "此時間段內近似固定的相對加速度",
+            "meaning": "Approximately constant relative acceleration during this time interval",
             "unit": "m·s⁻²"
           },
           {
             "symbol": "t",
-            "meaning": "經過時間",
+            "meaning": "Elapsed time",
             "unit": "s"
           }
         ],
-        "assumptions": "只描述短時間、單一方向且加速度可視為常數的相對運動；假設座標軸定義固定，未納入軌道曲率、重力梯度、推進器脈衝細節或感測誤差。長時間軌道運動或多軸姿態耦合時，須改用相對軌道及姿態動力學模型。",
+        "assumptions": "Describes only short-duration, single-axis relative motion for which acceleration can be treated as constant; assumes a fixed coordinate-axis definition and does not account for orbital curvature, gravity gradients, thruster pulse details, or sensor errors. For long-duration orbital motion or multi-axis attitude coupling, relative orbital and attitude dynamics models must be used instead.",
         "workedExample": {
-          "question": "教學假設載台與目標沿接近軸相距 12 m，相對速度為 −0.4 m·s⁻¹（彼此接近為負），控制器在 5 s 內提供 +0.06 m·s⁻² 的相對加速度。求 5 s 後間距與相對速度。",
+          "question": "For this instructional example, assume the servicing vehicle and target are 12 m apart along the approach axis, with a relative velocity of −0.4 m·s⁻¹ (approaching one another is negative). The controller provides a relative acceleration of +0.06 m·s⁻² for 5 s. Find the separation and relative velocity after 5 s.",
           "steps": [
-            "代入位置式：x(5) = 12 + (−0.4)(5) + ½(0.06)(5²) = 12 − 2 + 0.75 = 10.75 m。",
-            "代入速度式：v(5) = −0.4 + (0.06)(5) = −0.10 m·s⁻¹；負號表示仍在接近，但速率已降低。"
+            "Substitute into the position equation: x(5) = 12 + (−0.4)(5) + ½(0.06)(5²) = 12 − 2 + 0.75 = 10.75 m.",
+            "Substitute into the velocity equation: v(5) = −0.4 + (0.06)(5) = −0.10 m·s⁻¹; the negative sign indicates that the objects are still approaching, but their speed has decreased."
           ],
-          "answer": "5 s 後間距為 10.75 m，相對速度為 −0.10 m·s⁻¹。這是自訂教學數值，不代表特定載具性能。"
+          "answer": "After 5 s, the separation is 10.75 m and the relative velocity is −0.10 m·s⁻¹. These are hypothetical instructional values and do not represent the performance of any specific vehicle."
         }
       },
       {
-        "name": "推進器脈衝的動量變化與相對動能",
-        "equation": "J = ∫F dt ≈ FΔt；Δv = J/m；Eᵣ = ½μvᵣ²，μ = m₁m₂/(m₁ + m₂)",
+        "name": "Momentum Change from a Thruster Pulse and Relative Kinetic Energy",
+        "equation": "J = ∫F dt ≈ FΔt;Δv = J/m;Eᵣ = ½μvᵣ², μ = m₁m₂/(m₁ + m₂)",
         "variables": [
           {
             "symbol": "J",
-            "meaning": "脈衝期間施加於所選物體的力積",
+            "meaning": "Impulse applied to the selected object during the pulse",
             "unit": "N·s"
           },
           {
             "symbol": "F",
-            "meaning": "沿分析方向的平均推力",
+            "meaning": "Average thrust along the direction of analysis",
             "unit": "N"
           },
           {
             "symbol": "Δt",
-            "meaning": "推力作用時間",
+            "meaning": "Thrust duration",
             "unit": "s"
           },
           {
             "symbol": "m",
-            "meaning": "接受脈衝之物體的質量",
+            "meaning": "Mass of the object receiving the pulse",
             "unit": "kg"
           },
           {
             "symbol": "Eᵣ",
-            "meaning": "兩物體在質心系中的相對平動動能；μ 為約化質量，vᵣ 為相對速度",
+            "meaning": "Relative translational kinetic energy of the two objects in the center-of-mass frame; μ is the reduced mass, and vᵣ is the relative velocity",
             "unit": "J"
           }
         ],
-        "assumptions": "力積—動量式適用於所選物體的質量可視為不變且外力脈衝可估計的短時段；FΔt 僅在平均推力近似成立時使用。相對動能式限於兩物體的平動相對運動，未包含旋轉、柔性網變形、軌道勢能與非彈性捕獲損失；不得由此單獨推定捕獲安全性。",
+        "assumptions": "The impulse–momentum relation applies over a short interval during which the selected object's mass can be treated as constant and the external force pulse can be estimated; use FΔt only when the average-thrust approximation is reasonable. The relative kinetic energy equation applies only to the translational relative motion of the two objects; it does not include rotation, deformation of the flexible net, orbital potential energy, or inelastic capture losses. Capture safety must not be inferred from this equation alone.",
         "workedExample": {
-          "question": "教學假設一個質量 20 kg 的載台受到 0.12 N 平均修正推力 4 s，目標質量為 5 kg，修正後相對速度為 0.08 m·s⁻¹。求載台速度改變量及該相對速度下的平動相對動能。",
+          "question": "For this instructional example, assume a 20 kg servicing vehicle experiences an average corrective thrust of 0.12 N for 4 s, the target has a mass of 5 kg, and the relative velocity after the correction is 0.08 m·s⁻¹. Find the change in the servicing vehicle's velocity and the translational relative kinetic energy at that relative velocity.",
           "steps": [
-            "力積 J = FΔt = (0.12 N)(4 s) = 0.48 N·s；故載台速度改變量 Δv = J/m = 0.48/20 = 0.024 m·s⁻¹。",
-            "約化質量 μ = (20×5)/(20+5) = 4 kg；相對動能 Eᵣ = ½(4 kg)(0.08 m·s⁻¹)² = 0.0128 J。"
+            "Impulse J = FΔt = (0.12 N)(4 s) = 0.48 N·s; therefore, the change in the servicing vehicle's velocity is Δv = J/m = 0.48/20 = 0.024 m·s⁻¹.",
+            "Reduced mass μ = (20×5)/(20+5) = 4 kg; relative kinetic energy Eᵣ = ½(4 kg)(0.08 m·s⁻¹)² = 0.0128 J."
           ],
-          "answer": "載台速度改變量為 0.024 m·s⁻¹；在所假設相對速度下，兩物體平動相對動能為 0.0128 J。數值僅供教學計算。"
+          "answer": "The change in the servicing vehicle's velocity is 0.024 m·s⁻¹; at the assumed relative velocity, the translational relative kinetic energy of the two objects is 0.0128 J. These values are for instructional calculations only."
         }
       },
       {
-        "name": "繫留帶的線性彈簧—阻尼近似",
-        "equation": "T = max(0, kΔℓ + cΔℓ̇)；Eₛ = ½k(Δℓ)²",
+        "name": "Linear Spring–Damper Approximation for a Tether",
+        "equation": "T = max(0, kΔℓ + cΔℓ̇);Eₛ = ½k(Δℓ)²",
         "variables": [
           {
             "symbol": "T",
-            "meaning": "繫留帶沿帶方向的拉力近似值（不允許承受壓縮）",
+            "meaning": "Approximate tension in the tether along its direction (compression is not allowed)",
             "unit": "N"
           },
           {
             "symbol": "k",
-            "meaning": "繫留系統的等效軸向剛度",
+            "meaning": "Equivalent axial stiffness of the tether system",
             "unit": "N·m⁻¹"
           },
           {
             "symbol": "Δℓ",
-            "meaning": "相對於鬆弛長度的伸長量",
+            "meaning": "Extension relative to the relaxed length",
             "unit": "m"
           },
           {
             "symbol": "c",
-            "meaning": "等效黏性阻尼係數",
+            "meaning": "Equivalent viscous damping coefficient",
             "unit": "N·s·m⁻¹"
           },
           {
             "symbol": "Δℓ̇",
-            "meaning": "伸長量變化率",
+            "meaning": "Rate of change of extension",
             "unit": "m·s⁻¹"
           }
         ],
-        "assumptions": "將網具、繫留帶及連接點簡化為一維、線性、集中參數的彈簧—阻尼系統，並以 max(0,·) 表示柔性連結不可推壓；彈簧儲能式只描述線性彈性儲存能量。真實網具可能呈非線性、鬆弛、遲滯、局部衝擊或材料損傷，此模型不提供承載能力或安全設計值。",
+        "assumptions": "Simplify the net, tether, and connection points as a one-dimensional, linear, lumped-parameter spring–damper system, using max(0,·) to represent that a flexible connection cannot push. The spring energy equation describes only energy stored through linear elasticity. Real nets may exhibit nonlinear behavior, slack, hysteresis, local impacts, or material damage; this model does not provide load capacity or safe design values.",
         "workedExample": {
-          "question": "自訂教學模型中，等效繫留剛度 k = 8 N·m⁻¹、阻尼係數 c = 1.5 N·s·m⁻¹，伸長 Δℓ = 0.10 m，伸長速度 Δℓ̇ = 0.20 m·s⁻¹。求瞬時拉力近似值及彈簧儲能。",
+          "question": "In a hypothetical instructional model, the equivalent tether stiffness is k = 8 N·m⁻¹, the damping coefficient is c = 1.5 N·s·m⁻¹, the extension is Δℓ = 0.10 m, and the extension rate is Δℓ̇ = 0.20 m·s⁻¹. Find the approximate instantaneous tension and the spring energy.",
           "steps": [
-            "計算拉力：T = max(0, (8)(0.10) + (1.5)(0.20)) N = max(0, 0.8 + 0.3) N = 1.1 N。",
-            "計算彈簧儲能：Eₛ = ½(8 N·m⁻¹)(0.10 m)² = 0.04 J。"
+            "Calculate the tension: T = max(0, (8)(0.10) + (1.5)(0.20)) N = max(0, 0.8 + 0.3) N = 1.1 N.",
+            "Calculate the spring energy: Eₛ = ½(8 N·m⁻¹)(0.10 m)² = 0.04 J."
           ],
-          "answer": "線性模型的瞬時繫留拉力近似為 1.1 N，彈簧儲能為 0.04 J；這些自訂參數只用於示範計算，不代表實機規格或允許載荷。"
+          "answer": "The instantaneous tether tension approximated by the linear model is 1.1 N, and the spring energy is 0.04 J. These hypothetical parameters are for demonstration calculations only and do not represent actual hardware specifications or allowable loads."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能用日常語言說明先觀察相對運動、再慢慢接近、以柔性網包覆並用繫留帶限制漂移的順序。",
-        "prerequisites": "能辨認距離、快慢、方向與推拉等基本概念。",
-        "lesson": "相對導航感測頭像是持續觀察載台與碎片之間的位置和移動方向。微推進器讓載台小幅調整，不是直接衝向目標。柔性網負責包覆，繫留帶則在捕獲確認後限制目標漂離。",
-        "activity": "用兩個小物件代表載台與碎片，逐次記錄它們的間距，並用手勢模擬觀察、減慢接近、張網包覆與繫留。",
-        "challenge": "如果兩物件仍快速靠近，請指出應先做哪一件事，並解釋為何不能把伸出網子當成已完成捕獲。"
+        "level": "Elementary School",
+        "objective": "Can explain in everyday language the sequence of first observing relative motion, then approaching slowly, enclosing the object with a flexible net, and using a tether to limit drift.",
+        "prerequisites": "Can recognize basic concepts such as distance, speed, direction, pushing, and pulling.",
+        "lesson": "A relative-navigation sensor head is like an observer that continuously tracks the position and direction of motion between the servicing vehicle and the debris. Microthrusters make small adjustments to the vehicle rather than sending it directly toward the target. The flexible net encloses the target, while the tether limits its drift after capture has been confirmed.",
+        "activity": "Use two small objects to represent the servicing vehicle and the debris. Record the distance between them at successive times, and use hand gestures to simulate observing, slowing the approach, deploying the net to enclose the target, and tethering it.",
+        "challenge": "If the two objects are still approaching quickly, identify what should be done first and explain why extending the net does not mean that capture is complete."
       },
       {
-        "level": "國中",
-        "objective": "能以比例、方向與代入計算，描述恆定相對加速度下的距離和速度變化，並辨別力積與質量對速度改變的影響。",
-        "prerequisites": "理解速度、加速度、正負方向及基本代數代入，並能使用 SI 單位。",
-        "lesson": "把感測到的接近軸簡化成一維，位置由初始位置、初速與加速度共同決定。微推力的力積等於推力乘作用時間，質量較大的物體在相同力積下速度改變較小。這些關係可協助理解為何要先修正相對速度，再安排捕獲。",
-        "activity": "使用公式 x(t) = x₀ + v₀t + ½at² 與 Δv = FΔt/m，將不同自訂數值代入表格，檢查單位並比較接近速度的改變。",
-        "challenge": "自訂兩組不同質量但相同推力與作用時間的情境，計算速度改變並解釋哪一組較容易被同一脈衝改變運動。"
+        "level": "Middle School",
+        "objective": "Can describe changes in distance and velocity under constant relative acceleration using ratios, direction, and substitution in calculations, and distinguish the effects of impulse and mass on velocity change.",
+        "prerequisites": "Understand velocity, acceleration, positive and negative directions, and basic algebraic substitution, and can use SI units.",
+        "lesson": "Simplify the sensed approach axis to one dimension, where position is determined jointly by initial position, initial velocity, and acceleration. The impulse from a microthrust equals thrust multiplied by its duration; under the same impulse, an object with greater mass has a smaller change in velocity. These relationships help explain why relative velocity should be corrected before arranging capture.",
+        "activity": "Use the formulas x(t) = x₀ + v₀t + ½at² and Δv = FΔt/m. Substitute different hypothetical values into a table, check the units, and compare changes in approach velocity.",
+        "challenge": "Create two hypothetical scenarios with different masses but the same thrust and duration, calculate the change in velocity, and explain which object is more easily affected by the same pulse."
       },
       {
-        "level": "高中",
-        "objective": "能整理相對運動方程、繪製位置—時間與速度—時間圖，並利用約化質量估算相對平動動能。",
-        "prerequisites": "熟悉等加速度運動、向量正負號、圖表斜率與功／能量單位。",
-        "lesson": "由位置式對時間變化可得速度式，位置—時間圖的斜率代表相對速度，速度—時間圖的斜率代表相對加速度。對載台與目標的兩體相對平動，可用約化質量把動能寫成 Eᵣ = ½μvᵣ²。繫留帶的彈簧—阻尼式則說明伸長與伸長速度都可能影響瞬時張力，但線性模型不是實際承載規格。",
-        "activity": "以自訂初始條件計算數個時間點，繪製位置與速度圖，並比較不同相對速度下的相對動能及不同伸長速度下的模型張力。",
-        "challenge": "說明為什麼相對速度加倍時平動相對動能不只是加倍，並指出網具變形或鬆弛會使簡單線性繫留模型失準的原因。"
+        "level": "High School",
+        "objective": "Can organize relative-motion equations, plot position–time and velocity–time graphs, and use reduced mass to estimate relative translational kinetic energy.",
+        "prerequisites": "Be familiar with constant-acceleration motion, vector signs, graph slopes, and units of work and energy.",
+        "lesson": "Differentiating the position equation with respect to time gives the velocity equation. The slope of a position–time graph represents relative velocity, and the slope of a velocity–time graph represents relative acceleration. For the translational relative motion of the servicing vehicle and target as a two-body system, the reduced mass can be used to express the kinetic energy as Eᵣ = ½μvᵣ². The tether spring–damper equation shows that both extension and its rate can affect instantaneous tension, but the linear model is not an actual load specification.",
+        "activity": "Use hypothetical initial conditions to calculate several time points, plot position and velocity, and compare relative kinetic energy at different relative velocities and model tension at different extension rates.",
+        "challenge": "Explain why doubling the relative velocity does not merely double the translational relative kinetic energy, and identify why net deformation or slack can make the simple linear tether model inaccurate."
       },
       {
-        "level": "大學",
-        "objective": "能以向量與微積分描述相對運動、以力積與能量檢視受控接近，並建立繫留捕獲後的簡化工程模型。",
-        "prerequisites": "具備微積分、向量力學、牛頓定律、常微分方程與基本數值計算概念。",
-        "lesson": "將一維方程推廣為向量形式 r̈ᵣ = aᵣ，並將感測估計、推進修正與目標相對狀態放在同一狀態描述中。脈衝推力造成的動量改變可與相對動能變化並列，提醒分析者分清載台自身速度改變與兩體相對運動。捕獲後可用彈簧—阻尼微分方程近似繫留系統的振動，但必須明確列出忽略的旋轉、網面形變及軌道效應。",
-        "activity": "建立含位置、速度與繫留伸長狀態的簡化常微分方程模型，以小型程式或試算表比較不同阻尼係數下的自由響應，並標註模型假設。",
-        "challenge": "提出一個從觀測狀態到推力脈衝再到捕獲後繫留響應的狀態轉移圖，指出至少兩個可能造成模型預測偏差的物理因素。"
+        "level": "University",
+        "objective": "Can describe relative motion using vectors and calculus, examine controlled approach using impulse and energy, and develop a simplified engineering model for the tether after capture.",
+        "prerequisites": "Have a working knowledge of calculus, vector mechanics, Newton's laws, ordinary differential equations, and basic numerical computation.",
+        "lesson": "Extend the one-dimensional equation to the vector form r̈ᵣ = aᵣ, and represent sensor estimates, thruster corrections, and the target's relative state within a single state description. Momentum change caused by a thrust pulse can be considered alongside the change in relative kinetic energy, reminding analysts to distinguish the servicing vehicle's own velocity change from the relative motion of the two bodies. After capture, a spring–damper differential equation can approximate tether-system oscillations, but the neglected effects of rotation, net deformation, and orbital dynamics must be explicitly listed.",
+        "activity": "Build a simplified ordinary differential equation model with position, velocity, and tether extension as state variables. Use a small program or spreadsheet to compare free responses for different damping coefficients, and document the model assumptions.",
+        "challenge": "Propose a state-transition diagram from the observed state to the thrust pulse and then to the post-capture tether response. Identify at least two physical factors that could cause the model's predictions to deviate."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次參數、數值方法及系統辨識觀點，分析相對導航、低速接近與柔性繫留的模型敏感度及不確定性。",
-        "prerequisites": "具備剛體／軌道力學基礎、數值 ODE、線性系統、估測或控制入門知識。",
-        "lesson": "可用特徵時間與特徵長度將相對運動無因次化，並以速度尺度比較接近慣性與推力修正的相對重要性。對繫留模型可形成阻尼比等無因次量，檢視不同參數組合下的響應型態，而非假定教學參數代表實機。以含感測雜訊與推力偏差的數值模擬，並透過參數辨識估計等效剛度、阻尼及其信賴區間，可辨別可觀測與不可辨識的參數。",
-        "activity": "設計可重現的模擬實驗，掃描自訂初始相對速度、阻尼比與量測雜訊，使用不同步長的數值積分比較收斂性，並用合成量測進行參數估計。",
-        "challenge": "分析在何種觀測條件下剛度與阻尼可能彼此混淆，提出能提高參數可辨識性的量測或激振方案，並量化數值與量測不確定度。"
+        "level": "Graduate School",
+        "objective": "Can analyze model sensitivity and uncertainty in relative navigation, low-speed approach, and flexible tethering using dimensionless parameters, numerical methods, and system-identification perspectives.",
+        "prerequisites": "Foundational knowledge of rigid-body/orbital mechanics, numerical ODEs, linear systems, estimation, or control.",
+        "lesson": "Use characteristic times and lengths to nondimensionalize relative motion, and compare the relative importance of near-inertial effects and thrust corrections using a velocity scale. For a tethered system model, formulate dimensionless quantities such as the damping ratio and examine response behavior across different parameter combinations, rather than assuming that instructional parameters represent a real system. Use numerical simulations with sensor noise and thrust bias, and estimate equivalent stiffness, damping, and their confidence intervals through parameter identification to distinguish observable from unidentifiable parameters.",
+        "activity": "Design reproducible simulation experiments that sweep user-defined initial relative velocities, damping ratios, and measurement noise; compare convergence using numerical integration with different step sizes; and estimate parameters from synthetic measurements.",
+        "challenge": "Analyze the observation conditions under which stiffness and damping may be confounded, propose measurement or excitation strategies to improve parameter identifiability, and quantify numerical and measurement uncertainty."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證的在軌碎片柔性捕獲研究問題，構造跨感測、相對運動與繫留動力學的模型，並嚴謹報告不確定度及安全邊界。",
-        "prerequisites": "具備相對軌道動力學、柔性多體系統、狀態估測、實驗設計與統計不確定度分析的進階基礎。",
-        "lesson": "可研究非合作目標形狀與旋轉不確定性如何傳遞至相對導航誤差、包覆接觸及繫留載荷，並以高保真模型與降階模型互相校核。研究設計應把感測器模型、推進器輸入、網具接觸與繫留非線性明確分層，使用實驗或硬體迴路資料驗證，而非由概念示意直接推論任務能力。可延伸方向包括網面拓樸的統計建模、接觸事件的混合系統估測、捕獲可靠度的不確定度傳播，以及可觀測性與安全約束的共同設計；此等方向並非唯一研究路徑。",
-        "activity": "選定一項延伸問題，預先註冊可反駁的模型假設與量測指標，建立含模型差異和參數分布的數值實驗，再以地面等效試驗資料或公開可重現資料驗證並報告信賴區間。",
-        "challenge": "提出一項能區分競爭性接觸／繫留模型的研究假說，設計具對照組的驗證方案，說明樣本與量測不確定度如何影響結論，並界定哪些結果不能外推為實際任務安全或效能保證。"
+        "level": "Doctoral Level",
+        "objective": "Formulate a verifiable research question on the flexible capture of on-orbit debris, construct a model spanning sensing, relative motion, and tether dynamics, and rigorously report uncertainty and safety margins.",
+        "prerequisites": "Advanced foundational knowledge of relative orbital dynamics, flexible multibody systems, state estimation, experimental design, and statistical uncertainty analysis.",
+        "lesson": "Study how uncertainty in the shape and rotation of a non-cooperative target propagates into relative navigation errors, net-enclosure contact, and tether loads, and cross-validate high-fidelity and reduced-order models. The research design should clearly separate sensor models, thruster inputs, net contact, and tether nonlinearities into distinct layers, and validate them using experimental or hardware-in-the-loop data rather than inferring mission capabilities directly from conceptual illustrations. Possible extensions include statistical modeling of net topology, hybrid-system estimation of contact events, uncertainty propagation in capture reliability, and joint design of observability and safety constraints; these are not the only possible research paths.",
+        "activity": "Select an extension question, preregister falsifiable model assumptions and measurement metrics, and develop a numerical experiment incorporating model discrepancies and parameter distributions. Then validate it using ground-based equivalent test data or publicly available reproducible data, and report confidence intervals.",
+        "challenge": "Propose a research hypothesis that distinguishes competing contact/tether models, design a validation plan with control groups, explain how sample and measurement uncertainty affect the conclusions, and define which results cannot be extrapolated as guarantees of actual mission safety or performance."
       }
     ]
   }

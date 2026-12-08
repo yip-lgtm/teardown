@@ -1,15 +1,15 @@
 {
   "id": "2-1",
   "chapter": 2,
-  "chapterTitle": "生活中的機械",
-  "name": "洗碗機",
-  "detail": "以家用循環式洗碗機為例，採可剖視、可拆解的教學配置，展示內膽、旋轉噴臂、循環泵、集水濾網、排水泵、排水管及控制器的相對位置與功能。水由內膽底部集水區循環加壓，經噴臂孔口射向餐具；洗程結束或需要換水時，另由排水泵將槽底污水送往排水管。模型表現功能關係而非實際品牌或特定機型。",
-  "modelFamily": "家用循環式洗碗機的噴水與排水機械原理模型",
-  "designStatus": "機械原理模型",
+  "chapterTitle": "Machines in Everyday Life",
+  "name": "Dishwasher",
+  "detail": "Using a household recirculating dishwasher as an example, this sectional, disassemblable teaching model shows the relative positions and functions of the tub, rotating spray arm, circulation pump, sump filter, drain pump, drain hose, and controller. Water is recirculated under pressure from the collection area at the bottom of the tub and directed through the spray-arm openings onto the dishes. At the end of a wash cycle, or when the water needs to be changed, a separate drain pump sends wastewater from the bottom of the tub to the drain hose. The model illustrates functional relationships rather than any actual brand or specific model.",
+  "modelFamily": "Mechanical Principle Model of the Spray and Drain Systems in a Household Recirculating Dishwasher",
+  "designStatus": "Mechanical Principles Model",
   "parts": [
     {
       "id": "tub",
-      "label": "洗滌內膽",
+      "label": "Washing Tub",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#AFC7D5",
-      "function": "形成容納碗盤與噴淋水的洗滌空間；以半透明開放剖視外殼呈現內部零件，底部向集水區導流。"
+      "function": "Provides a washing space for dishes and spray water. A translucent, open sectional housing reveals the internal components, and the bottom directs water toward the collection area."
     },
     {
       "id": "rack",
-      "label": "碗盤架",
+      "label": "Dish Rack",
       "geometry": "rod",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#667985",
-      "function": "支撐並定位碗盤，使餐具表面暴露於噴臂水流之中，且保留水流穿行空間。"
+      "function": "Supports and positions dishes so their surfaces are exposed to the spray-arm water flow while leaving space for water to pass through."
     },
     {
       "id": "sprayarm",
-      "label": "旋轉噴臂",
+      "label": "Rotating Spray Arm",
       "geometry": "pipe",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#3789B8",
-      "function": "位於內膽底部並連通加壓供水；偏向側方的噴孔射出水流，反作用力使噴臂繞垂直軸旋轉。"
+      "function": "Located at the bottom of the tub and connected to the pressurized water supply. Water exits openings angled to the side, and the resulting reaction force rotates the arm around a vertical axis."
     },
     {
       "id": "sumpfilter",
-      "label": "集水槽與濾網",
+      "label": "Sump and Filter",
       "geometry": "cylinder",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#D2A94F",
-      "function": "承接內膽底部回流水並攔截較大的食物殘渣；讓循環水入口保持相對潔淨，並為泵提供集水位置。"
+      "function": "Collects returning water at the bottom of the tub and traps larger food particles. This helps keep the recirculation-water inlet relatively clean and provides a collection point for the pump."
     },
     {
       "id": "circpump",
-      "label": "循環泵",
+      "label": "Circulation Pump",
       "geometry": "cylinder",
       "position": [
         -0.92,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#E47B45",
-      "function": "由電能驅動，從集水槽吸入水並加壓送往噴臂；洗滌循環中負責噴水，不負責將污水排出機外。"
+      "function": "Powered by electricity, it draws water from the sump, pressurizes it, and sends it to the spray arm. It supplies water during the wash cycle but does not pump wastewater out of the machine."
     },
     {
       "id": "drainpump",
-      "label": "排水泵",
+      "label": "Drain Pump",
       "geometry": "cylinder",
       "position": [
         0.92,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#9A6BC1",
-      "function": "在控制器啟動排水階段時抽送集水槽中的污水至排水管；與循環泵功能區分，並非噴臂的加壓來源。"
+      "function": "When the controller initiates the drain phase, it pumps wastewater from the sump to the drain hose. Its function is distinct from that of the circulation pump; it does not provide the pressure that drives the spray arm."
     },
     {
       "id": "drainhose",
-      "label": "排水管",
+      "label": "Drain Hose",
       "geometry": "pipe",
       "position": [
         1.55,
@@ -159,11 +159,11 @@
         0.35
       ],
       "color": "#49A58A",
-      "function": "由排水泵出口通往機外排水端，提供污水離開洗碗機的通道；水流方向由泵送建立。"
+      "function": "Runs from the drain-pump outlet to the external drain, providing a route for wastewater to leave the dishwasher. The pump drives the flow."
     },
     {
       "id": "controller",
-      "label": "洗程控制器",
+      "label": "Wash-Cycle Controller",
       "geometry": "panel",
       "position": [
         -1.48,
@@ -181,21 +181,21 @@
         -0.75
       ],
       "color": "#52677D",
-      "function": "依洗程時序發出循環泵與排水泵的啟停訊號；控制切換決定水是在內膽內循環還是被排出。"
+      "function": "Sends start and stop signals to the circulation and drain pumps according to the wash-cycle sequence. Switching the pumps determines whether water recirculates within the tub or is discharged."
     }
   ],
   "energyPath": [
-    "電能供給洗碗機，控制器按洗程發出泵浦啟停訊號。",
-    "循環階段：控制器啟動循環泵，泵將集水槽中的水加壓送至旋轉噴臂。",
-    "加壓水由噴臂孔口射出並沖洗碗盤；噴流反作用力帶動噴臂旋轉，水受重力回流至內膽底部。",
-    "回流水經集水槽與濾網攔截較大殘渣後，再由循環泵吸入，形成洗滌水循環。",
-    "排水階段：控制器停止或切換循環噴水並啟動排水泵，泵將槽底污水推送經排水管排出機外。"
+    "Electrical energy powers the dishwasher, and the controller sends pump start and stop signals according to the wash cycle.",
+    "Recirculation phase: The controller starts the circulation pump, which pressurizes water from the sump and sends it to the rotating spray arm.",
+    "Pressurized water exits the spray-arm openings and washes the dishes. The reaction force of the jets rotates the arm, and gravity returns the water to the bottom of the tub.",
+    "Returning water passes through the sump filter, which traps larger particles, and is then drawn in by the circulation pump, forming a wash-water recirculation loop.",
+    "Drain phase: The controller stops or switches the recirculating spray and starts the drain pump, which pushes wastewater from the bottom of the tub through the drain hose and out of the machine."
   ],
-  "principle": "洗碗機將電能轉為水的壓力與流動：循環泵從底部集水區吸水、加壓並送入噴臂，噴孔水流沖洗餐具，噴流反作用力可使噴臂轉動；水隨後回落至槽底並經濾網回到循環路徑。排水不是靠噴臂或重力單獨完成，而是在控制器安排的排水階段由排水泵把污水送入排水管。實際機型可能採不同泵浦、濾網及水路配置，本模型著重常見功能關係。",
+  "principle": "The dishwasher converts electrical energy into water pressure and flow. The circulation pump draws water from the collection area at the bottom, pressurizes it, and sends it to the spray arm. Water jets from the spray openings wash the dishes, and their reaction force can rotate the arm. The water then falls back to the bottom of the tub and passes through the filter into the recirculation path. Drainage is not accomplished by the spray arm or gravity alone: during the drain phase scheduled by the controller, the drain pump sends wastewater into the drain hose. Actual models may use different pump, filter, and water-path configurations; this model focuses on common functional relationships.",
   "animationStages": [
     {
-      "title": "集水與準備循環",
-      "explanation": "洗滌水匯至內膽底部集水槽，先經濾網攔截較大殘渣；控制器隨後啟動循環泵。",
+      "title": "Water Collection and Recirculation Setup",
+      "explanation": "Wash water flows to the sump at the bottom of the tub and first passes through the filter, which traps larger particles. The controller then starts the circulation pump.",
       "activeParts": [
         "tub",
         "sumpfilter",
@@ -204,8 +204,8 @@
       ]
     },
     {
-      "title": "加壓噴淋與噴臂旋轉",
-      "explanation": "循環泵把水送入噴臂，噴孔向餐具方向噴水；側向噴流的反作用力使噴臂旋轉，水流沖洗後回落槽底。",
+      "title": "Pressurized Spraying and Spray-Arm Rotation",
+      "explanation": "The circulation pump sends water to the spray arm, whose openings spray toward the dishes. The reaction force of the sideways jets rotates the arm, and the water falls back to the bottom of the tub after washing.",
       "activeParts": [
         "controller",
         "circpump",
@@ -215,8 +215,8 @@
       ]
     },
     {
-      "title": "回流與濾渣",
-      "explanation": "完成噴淋的水因重力回到內膽底部，流經集水槽濾網後重新進入循環泵入口，形成循環而非直接排出。",
+      "title": "Return Flow and Particle Filtration",
+      "explanation": "After spraying, gravity returns the water to the bottom of the tub. It passes through the sump filter and re-enters the circulation-pump inlet, forming a recirculating loop rather than being discharged directly.",
       "activeParts": [
         "tub",
         "rack",
@@ -225,8 +225,8 @@
       ]
     },
     {
-      "title": "切換排水",
-      "explanation": "洗程進入排水階段時，控制器啟動排水泵；槽底污水由泵推送通過排水管排出機外，與循環噴淋水路區分。",
+      "title": "Switching to Drainage",
+      "explanation": "When the wash cycle enters the drain phase, the controller starts the drain pump. The pump pushes wastewater from the bottom of the tub through the drain hose and out of the machine, separately from the recirculating spray-water path.",
       "activeParts": [
         "controller",
         "sumpfilter",
@@ -293,175 +293,175 @@
     "controller"
   ],
   "learningObjectives": [
-    "指出內膽、噴臂、集水槽濾網與循環泵如何構成噴淋及回流路徑。",
-    "說明噴孔水流如何沖洗餐具，以及噴流反作用力如何帶動噴臂旋轉。",
-    "比較循環泵與排水泵的工作時機和水流去向，解釋污水如何經排水管離開機器。"
+    "Identify how the tub, spray arm, sump filter, and circulation pump form the spraying and return-flow paths.",
+    "Explain how water from the spray openings washes the dishes and how the reaction force of the jets rotates the spray arm.",
+    "Compare when the circulation pump and drain pump operate and where their water flows go. Explain how wastewater leaves the machine through the drain hose."
   ],
-  "studyQuestion": "洗程由噴淋切換到排水時，控制器如何改變泵浦工作？請依序說明污水從內膽底部經過哪些零件離開機器，並指出為什麼循環泵不是排水泵。",
-  "caveat": "此為常見家用循環式洗碗機的教學原理模型，不代表特定品牌或機型；實際設備的泵浦整合方式、水路與控制程序可能不同。噴臂轉動由噴孔水流反作用力示意，模型未呈現感測器、加熱器、洗劑分配器及全部安全結構。",
+  "studyQuestion": "When the wash cycle switches from spraying to draining, how does the controller change pump operation? Describe in order which components wastewater passes through as it leaves the machine from the bottom of the tub, and explain why the circulation pump is not the drain pump.",
+  "caveat": "This is a teaching model of a common household recirculating dishwasher; it does not represent any specific brand or model. Actual equipment may differ in pump integration, water paths, and control sequences. Spray-arm rotation is illustrated using the reaction force of water from the spray openings. The model does not show sensors, a heater, a detergent dispenser, or all safety structures.",
   "mathCourse": {
     "id": "2-1",
-    "title": "洗碗機",
+    "title": "Dishwasher",
     "equations": [
       {
-        "name": "噴孔流量連續關係",
+        "name": "Continuity Relation for Nozzle Flow",
         "equation": "Q = A v",
         "variables": [
           {
             "symbol": "Q",
-            "meaning": "單一噴孔的體積流率",
+            "meaning": "Volumetric Flow Rate Through a Single Nozzle",
             "unit": "m³/s"
           },
           {
             "symbol": "A",
-            "meaning": "噴孔截面積",
+            "meaning": "Nozzle Cross-Sectional Area",
             "unit": "m²"
           },
           {
             "symbol": "v",
-            "meaning": "噴孔截面平均水流速度",
+            "meaning": "Cross-Sectional Average Water Velocity at the Nozzle",
             "unit": "m/s"
           }
         ],
-        "assumptions": "適用於穩定流動、液體近似不可壓縮且速度以截面平均值表示的情況。若流速在截面差異很大，需積分速度分布；若多個噴孔並聯，總流量為各孔流量總和，不能把單孔流量直接當作泵浦總流量。",
+        "assumptions": "Applies to steady flow of a nearly incompressible liquid, with velocity represented by its cross-sectional average. If the velocity varies greatly across the section, the velocity profile must be integrated. If multiple nozzles are arranged in parallel, the total flow rate is the sum of the flow rates through the individual nozzles; the flow rate through a single nozzle cannot be treated as the pump's total flow rate.",
         "workedExample": {
-          "question": "教學假設一個圓形噴孔面積為 2.0×10⁻⁶ m²，截面平均水速為 3.0 m/s，求通過該孔的體積流率。",
+          "question": "In a teaching example, assume a circular nozzle has an area of 2.0×10⁻⁶ m² and a cross-sectional average water velocity of 3.0 m/s. Find the volumetric flow rate through the nozzle.",
           "steps": [
-            "使用 Q = A v，將數值代入：Q = (2.0×10⁻⁶ m²)(3.0 m/s)。",
-            "相乘並檢查單位：Q = 6.0×10⁻⁶ m³/s。"
+            "Use Q = A v and substitute the values: Q = (2.0×10⁻⁶ m²)(3.0 m/s).",
+            "Multiply and check the units: Q = 6.0×10⁻⁶ m³/s."
           ],
-          "answer": "該教學噴孔的體積流率為 6.0×10⁻⁶ m³/s；這是自訂示例，不代表特定洗碗機性能。"
+          "answer": "The volumetric flow rate through this teaching-example nozzle is 6.0×10⁻⁶ m³/s; this is a made-up example and does not represent the performance of any particular dishwasher."
         }
       },
       {
-        "name": "噴臂供水的伯努力能量關係（理想化）",
+        "name": "Bernoulli Energy Relation for Spray-Arm Water Supply (Idealized)",
         "equation": "p₁ + ½ρv₁² + ρgz₁ = p₂ + ½ρv₂² + ρgz₂",
         "variables": [
           {
             "symbol": "p",
-            "meaning": "流體靜壓",
+            "meaning": "Fluid static pressure",
             "unit": "Pa"
           },
           {
             "symbol": "ρ",
-            "meaning": "水的密度",
+            "meaning": "Water density",
             "unit": "kg/m³"
           },
           {
             "symbol": "v",
-            "meaning": "流速",
+            "meaning": "Flow velocity",
             "unit": "m/s"
           },
           {
             "symbol": "z",
-            "meaning": "相對基準面的高度",
+            "meaning": "Elevation relative to a reference level",
             "unit": "m"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Gravitational acceleration",
             "unit": "m/s²"
           }
         ],
-        "assumptions": "適用於沿同一流線的穩定、不可壓縮、近似無黏流動，且兩截面間沒有泵浦作功或顯著能量損失的理想化段落。真實洗碗機水路有管路、彎頭、濾網和噴孔損失，循環泵也會加入能量；分析完整水路時必須加入泵浦揚程及損失項，不能將此式當作實機壓力預測。",
+        "assumptions": "Applies to an idealized section of steady, incompressible, nearly inviscid flow along the same streamline, with no pump work or significant energy loss between the two cross sections. Real dishwasher water paths have losses in pipes, elbows, filters, and nozzles, and the circulation pump also adds energy. Analyzing the complete water path requires including pump head and loss terms; this equation must not be used to predict pressure in an actual machine.",
         "workedExample": {
-          "question": "在一段水平的理想供水示例中，水速由 1.0 m/s 增至 3.0 m/s；取 ρ = 1000 kg/m³，求兩處靜壓差 p₁−p₂。",
+          "question": "In an idealized example of a horizontal water supply section, the water velocity increases from 1.0 m/s to 3.0 m/s. Taking ρ = 1000 kg/m³, find the static pressure difference p₁−p₂ at the two locations.",
           "steps": [
-            "水平表示 z₁ = z₂，伯努力式化為 p₁−p₂ = ½ρ(v₂²−v₁²)。",
-            "代入數值：p₁−p₂ = 0.5×1000 kg/m³×[(3.0 m/s)²−(1.0 m/s)²] = 4000 Pa。"
+            "Because the section is horizontal, z₁ = z₂, and Bernoulli's equation reduces to p₁−p₂ = ½ρ(v₂²−v₁²).",
+            "Substitute the values: p₁−p₂ = 0.5×1000 kg/m³×[(3.0 m/s)²−(1.0 m/s)²] = 4000 Pa."
           ],
-          "answer": "理想化條件下，上游靜壓比高速處高 4.0×10³ Pa（4.0 kPa）；此為教學計算，未計入泵浦與真實水路損失。"
+          "answer": "Under idealized conditions, the upstream static pressure is 4.0×10³ Pa (4.0 kPa) higher than at the high-velocity location. This is a teaching calculation and does not account for the pump or losses in a real water path."
         }
       },
       {
-        "name": "噴流角動量造成的噴臂反作用轉矩（簡化模型）",
+        "name": "Spray-Arm Reaction Torque Due to Jet Angular Momentum (Simplified Model)",
         "equation": "τ ≈ r ρ Q vₜ",
         "variables": [
           {
             "symbol": "τ",
-            "meaning": "噴流對噴臂軸的反作用轉矩大小",
+            "meaning": "Magnitude of the reaction torque exerted by the jet on the spray-arm axis",
             "unit": "N·m"
           },
           {
             "symbol": "r",
-            "meaning": "噴孔至垂直旋轉軸的距離",
+            "meaning": "Distance from the nozzle to the vertical axis of rotation",
             "unit": "m"
           },
           {
             "symbol": "ρ",
-            "meaning": "水的密度",
+            "meaning": "Water density",
             "unit": "kg/m³"
           },
           {
             "symbol": "Q",
-            "meaning": "該噴孔的體積流率",
+            "meaning": "Volumetric flow rate through the nozzle",
             "unit": "m³/s"
           },
           {
             "symbol": "vₜ",
-            "meaning": "噴流離開噴孔時的切向速度分量大小",
+            "meaning": "Magnitude of the tangential velocity component as the jet exits the nozzle",
             "unit": "m/s"
           }
         ],
-        "assumptions": "由角動量流率近似得到，假設噴流穩定、噴孔相對旋轉軸的位置固定，且忽略噴臂水流內部的角動量、噴流與環境交互作用及摩擦阻力。式中是作用於噴臂的反作用轉矩大小；真實噴臂角加速度還取決於轉動慣量、軸承阻力和其他噴孔的合成轉矩，若噴流方向沒有切向分量則此簡化轉矩為零。",
+        "assumptions": "This is approximated from the angular momentum flow rate, assuming steady jet flow and a fixed nozzle position relative to the axis of rotation, and neglecting the angular momentum of water inside the spray arm, interactions between the jet and its surroundings, and frictional resistance. The equation gives the magnitude of the reaction torque acting on the spray arm. The actual angular acceleration of the spray arm also depends on its moment of inertia, bearing resistance, and the net torque from other nozzles. If the jet has no tangential velocity component, this simplified torque is zero.",
         "workedExample": {
-          "question": "一個自訂噴臂示例中，噴孔距旋轉軸 r = 0.12 m，水密度 ρ = 1000 kg/m³，單孔流率 Q = 6.0×10⁻⁶ m³/s，切向速度分量 vₜ = 2.0 m/s，估算反作用轉矩大小。",
+          "question": "In a made-up spray-arm example, the nozzle is r = 0.12 m from the axis of rotation, the water density is ρ = 1000 kg/m³, the single-nozzle flow rate is Q = 6.0×10⁻⁶ m³/s, and the tangential velocity component is vₜ = 2.0 m/s. Estimate the magnitude of the reaction torque.",
           "steps": [
-            "使用 τ ≈ rρQvₜ，代入 τ ≈ 0.12 m×1000 kg/m³×6.0×10⁻⁶ m³/s×2.0 m/s。",
-            "計算係數與單位：τ ≈ 1.44×10⁻³ kg·m²/s² = 1.44×10⁻³ N·m。"
+            "Use τ ≈ rρQvₜ and substitute: τ ≈ 0.12 m×1000 kg/m³×6.0×10⁻⁶ m³/s×2.0 m/s.",
+            "Calculate the coefficient and units: τ ≈ 1.44×10⁻³ kg·m²/s² = 1.44×10⁻³ N·m."
           ],
-          "answer": "簡化估算的反作用轉矩大小約為 1.44×10⁻³ N·m；數值僅供教學示範，並非特定設備參數。"
+          "answer": "The simplified estimate of the reaction torque magnitude is approximately 1.44×10⁻³ N·m; this value is for teaching purposes only and is not a parameter for any particular appliance."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依水流方向指出內膽、噴臂、碗盤架、底部集水槽與濾網，並用觀察說出水為何會回到底部。",
-        "prerequisites": "具備水會流動、物體會旋轉及能按先後描述事件的日常經驗即可。",
-        "lesson": "先觀察透明剖視模型中水從噴臂孔噴出、碰到碗盤後落回內膽底部的路徑。噴孔朝側方出水時，水向一側流，噴臂受到反向推動而轉動。底部濾網攔住較大的殘渣，水仍留在循環路徑中。",
-        "activity": "用安全的低壓桌上水流示範或模型動畫追蹤一滴水，依序把「泵送、噴淋、回流、濾渣」卡片排成循環，並找出排水管在哪個階段才有水流出。",
-        "challenge": "畫出循環階段與排水階段兩條不同路徑，並用箭頭標示為什麼排水泵不能和循環泵混為一談。"
+        "level": "Elementary School",
+        "objective": "Can identify the tub, spray arm, dish racks, bottom sump, and filter by following the direction of water flow, and use observations to explain why water returns to the bottom.",
+        "prerequisites": "Everyday experience with water flowing, objects rotating, and describing events in sequence is sufficient.",
+        "lesson": "First, observe the path of water in a transparent cutaway model as it sprays out of the spray-arm holes, hits the dishes, and falls back to the bottom of the tub. When water exits sideways from a nozzle, it flows to one side and pushes the spray arm in the opposite direction, causing it to rotate. The filter at the bottom traps larger food scraps while the water remains in the circulation path.",
+        "activity": "Use a safe, low-pressure tabletop water-flow demonstration or an animated model to track a drop of water. Arrange the cards “pumping,” “spraying,” “returning,” and “filtering debris” in a cycle, and identify the stage at which water flows out through the drain hose.",
+        "challenge": "Draw two different paths—one for the circulation stage and one for the draining stage—and use arrows to show why the drain pump and circulation pump should not be confused."
       },
       {
-        "level": "國中",
-        "objective": "能用 Q = Av 解釋噴孔面積或水速變化如何影響流量，並比較循環泵與排水泵所負責的不同水路。",
-        "prerequisites": "理解面積、速度、體積與時間的意義，並能進行比例和單位換算。",
-        "lesson": "把噴孔視為水流通過的截面，流量等於截面積乘平均速度。若孔面積固定，速度加倍時理想流量也加倍；若同一流量被更少的孔分擔，平均速度可能改變，但實際結果還受泵浦和水路阻力影響。濾網、集水槽與循環泵形成回流供水路，而排水泵則把水送進排水管。",
-        "activity": "以題目給定的兩組噴孔面積與平均速度代入 Q = Av，先換算單位，再用表格比較單孔流量；另畫箭頭區分泵送循環與排水。",
-        "challenge": "若噴孔面積不變而平均流速變為原來的 1.5 倍，預測單孔流量比例，並說明這項理想比例不能直接保證實機噴洗效果也增加同一倍數。"
+        "level": "Middle School",
+        "objective": "Can use Q = Av to explain how changes in nozzle area or water velocity affect flow rate, and compare the different water paths served by the circulation pump and drain pump.",
+        "prerequisites": "Understand the meanings of area, velocity, volume, and time, and be able to work with proportions and unit conversions.",
+        "lesson": "Treat the nozzle as a cross section through which water flows: the flow rate equals the cross-sectional area multiplied by the average velocity. If the nozzle area is fixed, doubling the velocity also doubles the ideal flow rate. If fewer nozzles carry the same flow rate, the average velocity may change, but the actual result also depends on the pump and resistance in the water path. The filter, sump, and circulation pump form a return-water supply path, while the drain pump sends water into the drain hose.",
+        "activity": "Substitute the two given sets of nozzle area and average velocity into Q = Av, convert the units first, and then compare the flow rates per nozzle in a table. Also draw arrows to distinguish pump-driven circulation from draining.",
+        "challenge": "If the nozzle area remains unchanged and the average velocity becomes 1.5 times its original value, predict the ratio of the single-nozzle flow rate. Explain why this ideal ratio does not guarantee that the actual washing performance will increase by the same factor."
       },
       {
-        "level": "高中",
-        "objective": "能代數整理理想伯努力式，從速度與高度變化分析壓力能轉換，並以圖表表達泵浦供水、噴孔射流與回流的能量路徑。",
-        "prerequisites": "熟悉代數方程、平方運算、流體密度、壓力和能量守恆的基本概念。",
-        "lesson": "在穩定、不可壓縮且可忽略損失的流線段，伯努力式把壓力、動能與重力位能相加。水平段的速度增加會對應理想靜壓下降，但洗碗機實際水路還有泵浦輸入與濾網、管件及噴孔損失。噴流的動量改變則提供噴臂反作用轉矩，與供水能量關係互補而非互相取代。",
-        "activity": "以自訂的兩處水速和水位數據代入伯努力式，計算理想壓差；再繪製壓力頭、速度頭與高度頭的堆疊圖，標示哪些部分在真實機器中可能有損失。",
-        "challenge": "提出一個可用觀察或量測區分「循環泵加壓」與「排水泵排水」的測試方案，並預測控制器切換時水流方向、噴臂狀態與排水管流量如何改變。"
+        "level": "High School",
+        "objective": "Can rearrange the ideal Bernoulli equation algebraically, analyze pressure-energy conversion due to changes in velocity and elevation, and use a diagram to represent the energy path through pump supply, nozzle jets, and return flow.",
+        "prerequisites": "Familiarity with algebraic equations, squaring, fluid density, pressure, and the basic concept of energy conservation.",
+        "lesson": "For a steady, incompressible streamline section where losses can be neglected, Bernoulli's equation sums pressure, kinetic, and gravitational potential energy. In a horizontal section, an increase in velocity corresponds to an ideal decrease in static pressure. However, an actual dishwasher water path also has pump input and losses in the filter, fittings, and nozzles. Changes in jet momentum produce a reaction torque on the spray arm; this complements, rather than replaces, the water-supply energy relation.",
+        "activity": "Substitute made-up velocity and elevation data at two locations into Bernoulli's equation to calculate the ideal pressure difference. Then draw a stacked plot of pressure head, velocity head, and elevation head, marking which parts may involve losses in a real machine.",
+        "challenge": "Propose a test using observations or measurements to distinguish “pressurization by the circulation pump” from “draining by the drain pump.” Predict how the flow direction, spray-arm state, and drain-hose flow rate will change when the controller switches between them."
       },
       {
-        "level": "大學",
-        "objective": "能以控制體積與向量動量觀點建立噴孔流量和噴臂轉矩的工程模型，並指出模型邊界及泵浦能量項。",
-        "prerequisites": "具備微積分、向量分解、質量守恆、伯努力方程及基本工程單位分析能力。",
-        "lesson": "以噴孔截面作控制面可由質量守恆得到 Q = Av；速度若不均勻，應對截面速度場積分。對旋轉軸取角動量流率，可得到噴流切向動量造成的近似轉矩 τ ≈ rρQvₜ，方向依噴流方向決定。完整水路模型須把泵浦揚程、沿程與局部損失加入能量方程，回流濾網阻力也會影響泵的工作點。",
-        "activity": "建立一個含集水槽、循環泵、噴臂與回流的控制體積圖，分別寫出質量平衡和簡化能量平衡；使用自訂孔徑、流率與噴流角度計算轉矩量級並做單位檢查。",
-        "challenge": "比較單孔與多孔噴臂的總角動量流率，說明孔口位置、切向速度分量及水路損失如何改變合轉矩；不得把理想轉矩直接等同實際轉速。"
+        "level": "University",
+        "objective": "Can develop an engineering model of nozzle flow and spray-arm torque using control-volume and vector-momentum concepts, and identify the model boundaries and pump energy term.",
+        "prerequisites": "Proficiency in calculus, vector decomposition, conservation of mass, Bernoulli's equation, and basic engineering unit analysis.",
+        "lesson": "Using the nozzle cross section as a control surface, mass conservation gives Q = Av; if the velocity is nonuniform, the velocity field across the section should be integrated. Taking the angular momentum flow rate about the axis of rotation gives the approximate torque due to the jet's tangential momentum, τ ≈ rρQvₜ, with its direction determined by the jet direction. A complete water-path model must include pump head and major and minor losses in the energy equation; resistance in the return-path filter also affects the pump operating point.",
+        "activity": "Develop a control-volume diagram including the sump, circulation pump, spray arm, and return path. Write the mass balance and a simplified energy balance separately; use made-up nozzle diameter, flow rate, and jet angle values to calculate the order of magnitude of the torque and check the units.",
+        "challenge": "Compare the total angular momentum flow rates for a single-nozzle spray arm and a multi-nozzle spray arm. Explain how nozzle location, tangential velocity components, and water-path losses affect the net torque; do not equate ideal torque directly with actual rotational speed."
       },
       {
-        "level": "研究所",
-        "objective": "能運用無因次分析、數值方法與系統辨識，檢視泵浦—噴孔—噴臂—回流耦合模型的適用性與可識別參數。",
-        "prerequisites": "具備流體力學、常微分方程、數值計算、量測誤差與基本實驗設計知識。",
-        "lesson": "可用雷諾數 Re = ρvD/μ 與幾何比值描述噴孔流動的慣性、黏性及尺度效應，並檢查理想伯努力近似是否合理。可將泵浦壓升、管路損失、孔口流量與噴臂轉動方程耦合，以數值積分求出暫態響應；但模型參數需由量測識別，不能由示意模型外觀臆測。透過壓力、流率與角速度的同步資料，可比較不同模型並量化殘差。",
-        "activity": "以無因次變數整理一組自訂或實驗室量測資料，建立含等效損失係數的模型；用不同時間區段估參數、保留資料驗證，並繪製預測與觀測曲線及殘差。",
-        "challenge": "分析濾網逐漸堵塞時，泵浦工作點與噴臂轉矩模型哪些參數可能混淆，提出增加哪一種感測或激勵量測能改善參數可識別性。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to examine the applicability and identifiable parameters of a coupled pump–nozzle–spray-arm–return-flow model.",
+        "prerequisites": "Knowledge of fluid mechanics, ordinary differential equations, numerical computation, measurement uncertainty, and basic experimental design.",
+        "lesson": "The Reynolds number Re = ρvD/μ and geometric ratios can be used to describe inertial, viscous, and scale effects in nozzle flow and to assess whether the ideal Bernoulli approximation is reasonable. Pump pressure rise, pipe losses, nozzle flow, and the spray-arm rotational equation can be coupled and numerically integrated to determine the transient response. However, model parameters must be identified from measurements and cannot be inferred from the appearance of a schematic model. Synchronized pressure, flow-rate, and angular-velocity data can be used to compare different models and quantify residuals.",
+        "activity": "Organize a set of custom or laboratory-measured data using dimensionless variables to build a model that includes an equivalent loss coefficient. Estimate parameters from different time intervals, reserve data for validation, and plot the predicted and observed curves along with the residuals.",
+        "challenge": "Analyze which parameters in the pump operating-point and spray-arm torque models may be confounded as the filter gradually clogs. Propose an additional sensor or excitation measurement that could improve parameter identifiability."
       },
       {
-        "level": "博士",
-        "objective": "能以可檢驗假說拓展洗碗機水路的多物理場模型，設計實驗驗證噴流反作用、回流與控制切換的耦合機制，並完整報告不確定度。",
-        "prerequisites": "具備流體與旋轉系統建模、實驗量測、統計推論及學術研究倫理的相關基礎；可依研究方向補足控制或界面流體知識。",
-        "lesson": "研究可探討非定常多孔噴流、噴臂慣性、液滴撞擊與回流水膜如何共同影響角速度及覆蓋範圍，而非預設單一理想公式足以描述全機。可選擇控制體積模型、計算流體力學或降階系統辨識，明確列出邊界條件並以可重現資料驗證。不同方法皆可形成合理研究路徑；結論須報告量測校正、參數不確定度、模型偏差及外推限制。",
-        "activity": "設計一項安全的非臨床水路台架研究，分別量測泵浦入口／出口壓力、總流率和噴臂角速度；預先定義校正程序、重複次數、同步方式及不確定度傳遞，再以獨立資料驗證模型。",
-        "challenge": "提出一個可發表的延伸問題，例如濾網阻力演化與噴流覆蓋的耦合，或控制器泵浦切換造成的暫態；說明競爭假說、可區分假說的實驗、模型可否證條件，以及如何避免將特定模型結論不當泛化至所有機型。"
+        "level": "Doctoral Level",
+        "objective": "Extend a dishwasher water-circuit multiphysics model using testable hypotheses; design experiments to validate coupled mechanisms involving jet reaction forces, recirculation, and control switching; and report uncertainty comprehensively.",
+        "prerequisites": "A relevant foundation in fluid and rotating-system modeling, experimental measurement, statistical inference, and research ethics is required. Control or interfacial-fluid knowledge can be developed further as needed for the research direction.",
+        "lesson": "Research could investigate how unsteady multipore jets, spray-arm inertia, droplet impacts, and recirculating water films jointly affect angular velocity and coverage, rather than assuming that a single idealized equation can describe the entire machine. Possible approaches include control-volume modeling, computational fluid dynamics, or reduced-order system identification. Clearly specify boundary conditions and validate the model using reproducible data. Any of these methods can provide a sound research path; conclusions must report measurement calibration, parameter uncertainty, model bias, and limitations on extrapolation.",
+        "activity": "Design a safe, non-clinical water-circuit bench study that separately measures pump inlet/outlet pressure, total flow rate, and spray-arm angular velocity. Define the calibration procedure, number of replicates, synchronization method, and uncertainty propagation in advance, then validate the model using independent data.",
+        "challenge": "Propose a publishable research question, such as the coupling between filter-resistance evolution and jet coverage, or transients caused by controller-driven pump switching. Explain the competing hypotheses, experiments that can distinguish them, conditions under which the model could be falsified, and how to avoid improperly generalizing conclusions from a specific model to all machine types."
       }
     ]
   }

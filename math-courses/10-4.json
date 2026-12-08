@@ -1,113 +1,161 @@
 {
   "id": "10-4",
-  "title": "小規模水力發電",
+  "title": "Small-Scale Hydropower",
   "equations": [
     {
-      "name": "管路體積流率連續關係",
+      "name": "Continuity Relationship for Volumetric Flow Rate in a Pipe",
       "equation": "Q = A v",
       "variables": [
-        { "symbol": "Q", "meaning": "通過管路截面的體積流率", "unit": "m³/s" },
-        { "symbol": "A", "meaning": "管路內部的有效流通截面積", "unit": "m²" },
-        { "symbol": "v", "meaning": "截面平均流速", "unit": "m/s" }
+        {
+          "symbol": "Q",
+          "meaning": "Volumetric flow rate through a pipe cross-section",
+          "unit": "m³/s"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Effective flow area inside the pipe",
+          "unit": "m²"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Cross-sectional average velocity",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "此式用於穩定流動、液體近似不可壓縮且所取截面沒有旁漏或分流的情況；若流量隨時間顯著變化，須描述 Q(t)，若速度分布不均，v 應理解為截面平均值。",
+      "assumptions": "This equation applies to steady flow of a liquid that is approximately incompressible, with no leakage or branching at the selected cross-section. If the flow rate varies significantly over time, Q(t) must be specified. If the velocity distribution is nonuniform, v should be understood as the cross-sectional average velocity.",
       "workedExample": {
-        "question": "概念管路的有效截面積為 0.020 m²，截面平均流速為 0.60 m/s，體積流率是多少？",
+        "question": "A conceptual pipe has an effective cross-sectional area of 0.020 m² and a cross-sectional average velocity of 0.60 m/s. What is the volumetric flow rate?",
         "steps": [
-          "依連續關係 Q = A v，將 A = 0.020 m²、v = 0.60 m/s 代入。",
-          "計算 Q = 0.020 × 0.60 = 0.012 m³/s，且 m²·m/s = m³/s。"
+          "Using the continuity relationship Q = A v, substitute A = 0.020 m² and v = 0.60 m/s.",
+          "Calculate Q = 0.020 × 0.60 = 0.012 m³/s, and m²·m/s = m³/s."
         ],
-        "answer": "體積流率為 0.012 m³/s。這是自訂教學數值，不代表特定設備性能。"
+        "answer": "The volumetric flow rate is 0.012 m³/s. This is an illustrative value chosen for teaching and does not represent the performance of any specific equipment."
       }
     },
     {
-      "name": "水頭提供的理想水力功率",
+      "name": "Ideal Hydraulic Power from Head",
       "equation": "Pₕ = ρ g Q H",
       "variables": [
-        { "symbol": "Pₕ", "meaning": "水流可提供的理想水力功率", "unit": "W" },
-        { "symbol": "ρ", "meaning": "水的質量密度", "unit": "kg/m³" },
-        { "symbol": "g", "meaning": "重力加速度", "unit": "m/s²" },
-        { "symbol": "Q", "meaning": "體積流率", "unit": "m³/s" },
-        { "symbol": "H", "meaning": "有效水頭，即供能水位差扣除所考慮水路損失後的水頭", "unit": "m" }
+        {
+          "symbol": "Pₕ",
+          "meaning": "Ideal hydraulic power available from the water flow",
+          "unit": "W"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Mass density of water",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Acceleration due to gravity",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "Volumetric flow rate",
+          "unit": "m³/s"
+        },
+        {
+          "symbol": "H",
+          "meaning": "Effective head, defined as the elevation difference supplying energy minus the head losses in the waterway under consideration",
+          "unit": "m"
+        }
       ],
-      "assumptions": "以穩定流量、近似固定密度及明確定義的有效水頭估算流體重力能輸送率；這是可供轉換的理想水力功率，不等於水輪軸功率或電功率。若 H 未扣除取水口、引水渠及壓力管損失，估值會偏高；設備效率亦須另行計入。",
+      "assumptions": "This estimates the rate of gravitational energy transfer by a fluid for steady flow, approximately constant density, and a clearly defined effective head. It is the ideal hydraulic power available for conversion, not the turbine shaft power or electrical power. If H does not account for losses at the intake, channel, and penstock, the estimate will be too high. Equipment efficiency must also be accounted for separately.",
       "workedExample": {
-        "question": "一個假想教學情境中，水密度取 1000 kg/m³、重力加速度取 9.81 m/s²、體積流率為 0.012 m³/s、有效水頭為 4.0 m，理想水力功率是多少？",
+        "question": "In a hypothetical teaching scenario, the water density is 1000 kg/m³, acceleration due to gravity is 9.81 m/s², the volumetric flow rate is 0.012 m³/s, and the effective head is 4.0 m. What is the ideal hydraulic power?",
         "steps": [
-          "使用 Pₕ = ρ g Q H，代入 1000 × 9.81 × 0.012 × 4.0。",
-          "先算 9.81 × 0.012 × 4.0 = 0.47088，再乘 1000，得 470.88 W。"
+          "Use Pₕ = ρ g Q H, substituting 1000 × 9.81 × 0.012 × 4.0.",
+          "First calculate 9.81 × 0.012 × 4.0 = 0.47088, then multiply by 1000 to get 470.88 W."
         ],
-        "answer": "理想水力功率為 470.88 W，約 471 W；此例不表示實際水輪或發電機可輸出同等功率。"
+        "answer": "The ideal hydraulic power is 470.88 W, or approximately 471 W. This example does not indicate that an actual turbine or generator can deliver the same power."
       }
     },
     {
-      "name": "軸功率至電功率的轉換估算",
+      "name": "Estimating the Conversion from Shaft Power to Electrical Power",
       "equation": "Pₑ = ηg τ ω",
       "variables": [
-        { "symbol": "Pₑ", "meaning": "發電機電力輸出功率", "unit": "W" },
-        { "symbol": "ηg", "meaning": "發電機將軸功率轉為電功率的效率，介於 0 與 1", "unit": "無因次" },
-        { "symbol": "τ", "meaning": "傳動軸施於發電機轉子的平均轉矩", "unit": "N·m" },
-        { "symbol": "ω", "meaning": "轉子的角速度", "unit": "rad/s" }
+        {
+          "symbol": "Pₑ",
+          "meaning": "Electrical power output of the generator",
+          "unit": "W"
+        },
+        {
+          "symbol": "ηg",
+          "meaning": "Efficiency with which the generator converts shaft power to electrical power, between 0 and 1",
+          "unit": "dimensionless"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "Average torque applied to the generator rotor by the drive shaft",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Angular velocity of the rotor",
+          "unit": "rad/s"
+        }
       ],
-      "assumptions": "適用於穩態或所取時間區間內轉矩與角速度可用平均值代表、發電機效率可近似固定的情況；τ ω 是軸輸入機械功率，並非水力功率。若轉速、負載或效率隨時間大幅改變，需使用瞬時量與變動效率，且尚未計入水輪及傳動損失。",
+      "assumptions": "This applies to steady operation, or to a time interval over which torque and angular velocity can be represented by average values and generator efficiency can be approximated as constant. τ ω is the mechanical power input at the shaft, not hydraulic power. If speed, load, or efficiency changes substantially over time, instantaneous values and time-varying efficiency are needed. Turbine and transmission losses are not yet included.",
       "workedExample": {
-        "question": "假想發電機的平均軸轉矩為 2.0 N·m、角速度為 30 rad/s、轉換效率為 0.80，電功率輸出估算值是多少？",
+        "question": "A hypothetical generator has an average shaft torque of 2.0 N·m, an angular velocity of 30 rad/s, and a conversion efficiency of 0.80. What is the estimated electrical power output?",
         "steps": [
-          "軸輸入功率為 τω = 2.0 × 30 = 60 W。",
-          "以效率換算 Pₑ = 0.80 × 60 W = 48 W。"
+          "The shaft input power is τω = 2.0 × 30 = 60 W.",
+          "Apply the efficiency to calculate Pₑ = 0.80 × 60 W = 48 W."
         ],
-        "answer": "估算電功率為 48 W；數值為自訂教學例，不是實際設備規格或性能宣稱。"
+        "answer": "The estimated electrical power is 48 W. This is an illustrative teaching example, not an actual equipment specification or performance claim."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能依能量流向指出取水口與攔污柵、引水渠、壓力管、水輪轉輪、傳動軸、發電機、尾水道和電纜的大致作用。",
-      "prerequisites": "具備水會由高處流向低處、物體可以轉動及電能可以點亮負載等日常觀察經驗。",
-      "lesson": "先觀察水由上游經引水渠與壓力管流到水輪，再沿尾水道回到下游。水流使轉輪和傳動軸轉動，發電機把部分機械能轉成電能。攔污柵攔截較大的雜物，並不製造能量；尾水也不是被消耗掉。",
-      "activity": "用箭頭卡片排出水路與能量轉換順序，並以手轉玩具小發電機觀察轉動與電能輸出的關係；不接觸任何市電或真實水壓設備。",
-      "challenge": "若水位差看起來相同但水流變小，請預測水輪轉動和可供發電的能量會如何改變，並用圖示說明原因。"
+      "level": "Elementary School",
+      "objective": "Can identify the general function of the intake and trash rack, headrace channel, penstock, turbine runner, drive shaft, generator, tailrace, and electrical cable in the direction of energy flow.",
+      "prerequisites": "Everyday experience with water flowing from higher to lower elevations, objects rotating, and electrical energy lighting a load.",
+      "lesson": "First observe the water flowing from upstream through the headrace channel and penstock to the turbine, then returning downstream through the tailrace. The water flow turns the runner and drive shaft, and the generator converts some of the mechanical energy into electrical energy. The trash rack intercepts larger debris; it does not create energy. The tailwater is not consumed.",
+      "activity": "Arrange cards with arrows to show the sequence of water flow and energy conversion, then turn a toy hand-crank generator to observe the relationship between rotation and electrical output. Do not touch mains electricity or equipment under real water pressure.",
+      "challenge": "If the head difference appears unchanged but the water flow decreases, predict how the turbine's rotation and the energy available for generation will change, and explain why with a diagram."
     },
     {
-      "level": "國中",
-      "objective": "能以 Q = A v 描述截面積、流速與體積流率的比例關係，並說明水頭和流量共同影響水力能供應。",
-      "prerequisites": "了解面積與速度的基本量、比例關係、單位換算，以及高低位置差可代表重力位能差。",
-      "lesson": "對近似不可壓縮的穩定水流，截面積乘平均流速可得體積流率 Q = A v。較大的有效水頭 H 或流量 Q，通常代表較大的理想水力功率 Pₕ = ρgQH。實際能量還會在水路與水輪、傳動及發電機轉換中損失，因此不能把理想水力功率直接當作電力輸出。",
-      "activity": "以自訂的 A = 0.020 m²、v = 0.60 m/s 算出 Q，再將所得流量代入不同假設水頭，製作水力功率的簡單比例表並標示單位。",
-      "challenge": "若有效水頭不變而流量減半，根據功率式預測理想水力功率如何變化，並解釋真實輸出還會受哪些效率或水路因素影響。"
+      "level": "Middle School",
+      "objective": "Can describe the proportional relationship between cross-sectional area, velocity, and volumetric flow rate using Q = A v, and explain that head and flow rate together affect the available hydraulic energy.",
+      "prerequisites": "Understand the basic quantities of area and velocity, proportional relationships, unit conversion, and how an elevation difference can represent a difference in gravitational potential energy.",
+      "lesson": "For approximately incompressible steady water flow, cross-sectional area multiplied by average velocity gives the volumetric flow rate, Q = A v. A greater effective head H or flow rate Q generally means greater ideal hydraulic power, Pₕ = ρgQH. In practice, energy is also lost in the waterway and during conversion by the turbine, transmission, and generator, so ideal hydraulic power cannot be treated directly as electrical output.",
+      "activity": "Use the illustrative values A = 0.020 m² and v = 0.60 m/s to calculate Q. Then substitute the resulting flow rate into the equation using different assumed heads to create a simple proportional table of hydraulic power, with units indicated.",
+      "challenge": "If the effective head remains constant while the flow rate is halved, predict how ideal hydraulic power changes according to the power equation, and explain what efficiency or waterway factors may also affect actual output."
     },
     {
-      "level": "高中",
-      "objective": "能代數操作流量與水力功率模型，繪製輸出對流量或有效水頭的圖表，並區分理想水力功率、軸功率和電功率。",
-      "prerequisites": "具備代數代入、線性關係圖表、功率與能量概念，以及 W、m³/s、kg/m³ 等 SI 單位換算能力。",
-      "lesson": "由 Pₕ = ρgQH 可知，在密度與另一個變數固定時，理想水力功率分別與流量及有效水頭成正比。水輪將其中一部分水力能轉成軸的旋轉機械能，發電機再按其效率把軸功率轉為電功率。以 Pₑ = ηgτω 估算時，必須明確知道轉矩、角速度與效率，不能把示意模型的外形當成性能資料。",
-      "activity": "使用自訂流量與水頭組合計算 Pₕ，畫出 Pₕ 對 Q 的直線圖；另以自訂 τ、ω、ηg 求 Pₑ，逐項檢查量綱是否為瓦特。",
-      "challenge": "比較有效水頭固定時兩組流量的理想功率，再說明若管路損失隨流動改變，圖上的理想直線為何未必代表實際發電輸出。"
+      "level": "High School",
+      "objective": "Can manipulate the flow-rate and hydraulic-power models algebraically, plot output against flow rate or effective head, and distinguish ideal hydraulic power, shaft power, and electrical power.",
+      "prerequisites": "Can substitute values into algebraic equations, plot linear relationships, understand power and energy, and convert between SI units such as W, m³/s, and kg/m³.",
+      "lesson": "From Pₕ = ρgQH, ideal hydraulic power is proportional to flow rate and effective head, respectively, when density and the other variable are held constant. The turbine converts some of the hydraulic energy into rotational mechanical energy at the shaft, and the generator then converts shaft power into electrical power according to its efficiency. To estimate power using Pₑ = ηgτω, torque, angular velocity, and efficiency must be known explicitly; the appearance of a conceptual model must not be mistaken for performance data.",
+      "activity": "Calculate Pₕ using illustrative combinations of flow rate and head, and plot Pₕ against Q as a straight line. Separately, use illustrative values of τ, ω, and ηg to calculate Pₑ, checking the dimensions at each step to ensure the result is in watts.",
+      "challenge": "Compare the ideal power for two flow rates at a fixed effective head, then explain why the ideal straight line on the graph may not represent actual electrical output if pipe losses vary with flow."
     },
     {
-      "level": "大學",
-      "objective": "能以能量守恆和控制體積觀點連結有效水頭、體積流率、轉輪軸功率及發電機電功率，並辨識穩態模型的邊界。",
-      "prerequisites": "熟悉微積分、向量與基本流體力學，理解質量守恆、機械功率、轉矩及效率定義。",
-      "lesson": "將上游至水輪入口的水路視為控制體積，可用能量方程把高程、壓力與速度水頭的變化及水頭損失分開；有效水頭 H 應反映真正可供水輪轉換的部分。體積流率可由截面積及截面平均速度估算，水輪軸功率則由轉矩與角速度表示。串聯轉換時，各段效率限制可得電力，且不同截面流速分布、非定常流及局部損失會使簡化平均量模型失準。",
-      "activity": "為一個假想水路畫出控制體積與能量帳，分別列出可用水頭、假設損失、轉輪軸功率及發電機效率；用量綱分析檢查每一步，不引用特定設備參數。",
-      "challenge": "提出一個能量方程的簡化版本，說明哪些邊界條件允許忽略速度水頭差或局部損失，並討論忽略後可能造成的功率估計偏差方向。"
+      "level": "University",
+      "objective": "Can use energy conservation and control-volume concepts to relate effective head, volumetric flow rate, turbine shaft power, and generator electrical power, and identify the limits of steady-state models.",
+      "prerequisites": "Familiarity with calculus, vectors, and basic fluid mechanics, with an understanding of conservation of mass, mechanical power, torque, and the definition of efficiency.",
+      "lesson": "Treating the waterway from upstream to the turbine inlet as a control volume, the energy equation can separate changes in elevation, pressure, and velocity head from head losses. The effective head H should represent the portion actually available for conversion by the turbine. Volumetric flow rate can be estimated from cross-sectional area and cross-sectional average velocity, while turbine shaft power is expressed in terms of torque and angular velocity. In a series of conversions, the efficiencies of each stage limit the electrical power obtained. Nonuniform velocity distributions across sections, unsteady flow, and local losses can also make simplified average-value models inaccurate.",
+      "activity": "Draw a control volume and energy balance for a hypothetical waterway, listing the available head, assumed losses, turbine shaft power, and generator efficiency separately. Check the dimensions at each step, without citing parameters from specific equipment.",
+      "challenge": "Present a simplified version of the energy equation, explain which boundary conditions allow the velocity-head difference or local losses to be neglected, and discuss the direction of the potential bias in the power estimate resulting from those omissions."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法及系統辨識評估微型引水式水力系統的水路—轉輪—發電機耦合，而不把概念模型誤作已知設備性能。",
-      "prerequisites": "具備流體力學、能源轉換、數值計算及實驗資料分析基礎，能區分模型參數、邊界條件與量測不確定度。",
-      "lesson": "可用雷諾數等無因次量判斷黏滯效應與流態相似性，並以控制體積能量式與水輪轉矩平衡建構耦合模型。數值計算可採時間步進或參數掃描，比較水頭損失、流量波動及效率曲線對電力估值的影響。系統辨識須由獨立量測的流量、水位差、軸轉速、轉矩與電輸出估參，並處理感測器偏差及參數可識別性。",
-      "activity": "建立可重現的簡化計算表或程式，以無因次流動指標和效率作參數掃描；使用明確標示為假設的參數，對輸入水頭與流量施加小幅擾動並比較模型輸出。",
-      "challenge": "設計一套可分辨水路損失與機電轉換損失的辨識策略，指出需要哪些同步量測、哪些參數可能彼此混淆，以及如何以殘差和敏感度檢查模型。"
+      "level": "Graduate School",
+      "objective": "Can use nondimensional analysis, numerical methods, and system identification to evaluate the coupling of the waterway, turbine, and generator in a small run-of-river hydropower system, without mistaking a conceptual model for known equipment performance.",
+      "prerequisites": "Background in fluid mechanics, energy conversion, numerical computation, and experimental data analysis, with the ability to distinguish model parameters, boundary conditions, and measurement uncertainty.",
+      "lesson": "Nondimensional quantities such as the Reynolds number can be used to assess viscous effects and flow-regime similarity, while a control-volume energy equation and turbine torque balance can be used to build a coupled model. Numerical calculations can use time stepping or parameter sweeps to compare the effects of head losses, flow fluctuations, and efficiency curves on estimated electrical power. System identification should estimate parameters from independently measured flow rate, head difference, shaft speed, torque, and electrical output, while accounting for sensor bias and parameter identifiability.",
+      "activity": "Build a reproducible simplified spreadsheet or program, and perform parameter sweeps using nondimensional flow indicators and efficiency. Use parameters explicitly labeled as assumptions, apply small perturbations to the input head and flow rate, and compare the model outputs.",
+      "challenge": "Design an identification strategy that can distinguish waterway losses from electromechanical conversion losses. Specify which measurements need to be synchronized, which parameters may be confounded, and how to check the model using residuals and sensitivity analysis."
     },
     {
-      "level": "博士",
-      "objective": "能提出可檢驗的微型水力系統研究問題，發展可驗證的多物理模型或實驗方法，並量化結論的不確定度與適用範圍。",
-      "prerequisites": "具備進階流體與能源系統建模、實驗設計、統計推論及研究倫理能力；可依研究問題補充電磁、控制或環境專長。",
-      "lesson": "研究可聚焦於非定常流量如何與水輪慣性及發電機負載互相作用，或不同水路尺度下損失與轉換效率的相似律。需將控制方程、邊界條件、離散誤差和感測器校正納入可追溯的不確定度預算，並以獨立資料驗證模型，而不是只以擬合資料證明模型。研究路徑可依問題選擇實驗、數值或混合方法，並明確說明模型何時失效。",
-      "activity": "撰寫一頁研究設計：提出可證偽假設、界定水路至電力輸出的控制邊界，預先規劃同步量測、重複試驗、誤差傳播與外部驗證資料。",
-      "challenge": "提出一個可延伸的研究方向，例如低流量條件下的流固耦合、效率不確定度傳遞或小型水路的相似尺度效應；說明可能的替代假設、驗證實驗及結果對不同場址的外推限制，不預設唯一研究路徑。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate testable research questions for micro-hydropower systems, develop verifiable multiphysics models or experimental methods, and quantify the uncertainty and scope of applicability of the conclusions.",
+      "prerequisites": "Has advanced capabilities in fluid and energy-system modeling, experimental design, statistical inference, and research ethics; can develop expertise in electromagnetics, control, or environmental science as required by the research question.",
+      "lesson": "Research may focus on how unsteady flow interacts with turbine inertia and generator load, or on similarity laws for losses and conversion efficiency across different waterway scales. The governing equations, boundary conditions, discretization error, and sensor calibration should be included in a traceable uncertainty budget, and the model should be validated using independent data rather than demonstrated solely by fitting data. The research approach may use experimental, numerical, or hybrid methods, depending on the question, and should clearly explain when the model fails.",
+      "activity": "Write a one-page research design: propose a falsifiable hypothesis, define the control boundary from the waterway to electrical power output, and plan in advance for synchronized measurements, repeated trials, error propagation, and external validation data.",
+      "challenge": "Propose an extensible research direction, such as fluid–structure interaction under low-flow conditions, propagation of efficiency uncertainty, or similarity-scale effects in small waterways. Explain possible alternative hypotheses, validation experiments, and limitations on extrapolating results to different sites, without presupposing a single research path."
     }
   ]
 }

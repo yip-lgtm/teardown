@@ -1,113 +1,161 @@
 {
   "id": "6-3",
-  "title": "防空彈射器",
+  "title": "Anti-Aircraft Missile Launcher",
   "equations": [
     {
-      "name": "靜力垂直力平衡（簡化承載路徑）",
-      "equation": "ΣFᵧ = 0；R₁ + R₂ = W",
+      "name": "Static Vertical Force Equilibrium (Simplified Load Path)",
+      "equation": "ΣFᵧ = 0;R₁ + R₂ = W",
       "variables": [
-        { "symbol": "R₁", "meaning": "第一個等效支承點的向上反力", "unit": "N" },
-        { "symbol": "R₂", "meaning": "第二個等效支承點的向上反力", "unit": "N" },
-        { "symbol": "W", "meaning": "展示模型及其承載物的總重力", "unit": "N" }
+        {
+          "symbol": "R₁",
+          "meaning": "Upward reaction force at the first equivalent support point",
+          "unit": "N"
+        },
+        {
+          "symbol": "R₂",
+          "meaning": "Upward reaction force at the second equivalent support point",
+          "unit": "N"
+        },
+        {
+          "symbol": "W",
+          "meaning": "Total weight of the display model and its load",
+          "unit": "N"
+        }
       ],
-      "assumptions": "適用於靜置、近似剛體且僅考慮垂直方向的示意載荷平衡；將複雜底座、支承立座與方向承載架簡化為兩個等效反力。若有加速度、水平力、彈性變形、接觸不均或其他支點，須加入相應力與支承反力，不能直接用兩支點分配代表實物。",
+      "assumptions": "Applies to a stationary, approximately rigid body when only the vertical direction is considered, as a schematic load-balance model; complex bases, support pedestals, and directional support frames are simplified as two equivalent reactions. If acceleration, horizontal forces, elastic deformation, uneven contact, or other support points are present, the corresponding forces and support reactions must be included; the two-point distribution cannot be used directly to represent the actual object.",
       "workedExample": {
-        "question": "某個自訂的靜置示意模型總重力為 18 N，簡化為兩個等效支承點；若 R₁ = 7 N，求 R₂。",
+        "question": "A custom stationary schematic model has a total weight of 18 N and is simplified to two equivalent support points. If R₁ = 7 N, find R₂.",
         "steps": [
-          "靜力平衡給出 R₁ + R₂ = W，因此 R₂ = W − R₁。",
-          "代入 R₂ = 18 N − 7 N = 11 N，且 7 N + 11 N = 18 N。"
+          "Static equilibrium gives R₁ + R₂ = W, so R₂ = W − R₁.",
+          "Substituting, R₂ = 18 N − 7 N = 11 N, and 7 N + 11 N = 18 N."
         ],
-        "answer": "R₂ = 11 N。這是自訂教學數值，不代表任何實際設備的重量或支承性能。"
+        "answer": "R₂ = 11 N. These are custom instructional values and do not represent the weight or support performance of any actual equipment."
       }
     },
     {
-      "name": "繞底座邊緣的靜力矩平衡與穩定餘量",
-      "equation": "M_net = ΣM = 0；M_rest = W·b，M_margin = M_rest − M_overturn",
+      "name": "Static Moment Equilibrium About the Base Edge and Stability Margin",
+      "equation": "M_net = ΣM = 0;M_rest = W·b, M_margin = M_rest − M_overturn",
       "variables": [
-        { "symbol": "M_rest", "meaning": "重力對假設支承邊緣形成的恢復力矩", "unit": "N·m" },
-        { "symbol": "M_overturn", "meaning": "外力對同一支承邊緣形成的傾覆力矩", "unit": "N·m" },
-        { "symbol": "W", "meaning": "模型的總重力", "unit": "N" },
-        { "symbol": "b", "meaning": "重心投影至假設支承邊緣的水平距離", "unit": "m" },
-        { "symbol": "M_margin", "meaning": "簡化恢復力矩扣除傾覆力矩後的力矩餘量", "unit": "N·m" }
+        {
+          "symbol": "M_rest",
+          "meaning": "Restoring moment produced by gravity about the assumed support edge",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "M_overturn",
+          "meaning": "Overturning moment produced by the external force about the same support edge",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "W",
+          "meaning": "Total weight of the model",
+          "unit": "N"
+        },
+        {
+          "symbol": "b",
+          "meaning": "Horizontal distance from the projection of the center of gravity to the assumed support edge",
+          "unit": "m"
+        },
+        {
+          "symbol": "M_margin",
+          "meaning": "Moment margin after subtracting the overturning moment from the simplified restoring moment",
+          "unit": "N·m"
+        }
       ],
-      "assumptions": "僅適用於靜態、剛體與指定支承邊緣的二維力矩示意；假設重力作用線與水平力作用點已知。正的力矩餘量只表示此簡化模型下恢復力矩較大，並不構成結構安全認證；底座變形、振動、地面不平、錨固、複雜三維載荷或材料失效均未納入。",
+      "assumptions": "Applies only to a static, rigid body in a two-dimensional moment schematic about a specified support edge; assumes the lines of action of gravity and the point of application of the horizontal force are known. A positive moment margin indicates only that the restoring moment is greater in this simplified model; it does not constitute structural safety certification. Base deformation, vibration, uneven ground, anchoring, complex three-dimensional loads, and material failure are not included.",
       "workedExample": {
-        "question": "自訂教學模型的總重力為 20 N，重心投影距假設支承邊緣 0.15 m，示意外力造成的傾覆力矩為 1.8 N·m。求恢復力矩與力矩餘量。",
+        "question": "A custom instructional model has a total weight of 20 N, and the projection of its center of gravity is 0.15 m from the assumed support edge. The illustrative external force causes an overturning moment of 1.8 N·m. Find the restoring moment and moment margin.",
         "steps": [
-          "計算恢復力矩：M_rest = W·b = 20 N × 0.15 m = 3.0 N·m。",
-          "計算餘量：M_margin = 3.0 N·m − 1.8 N·m = 1.2 N·m。"
+          "Calculate the restoring moment: M_rest = W·b = 20 N × 0.15 m = 3.0 N·m.",
+          "Calculate the margin: M_margin = 3.0 N·m − 1.8 N·m = 1.2 N·m."
         ],
-        "answer": "M_rest = 3.0 N·m，M_margin = 1.2 N·m；數值只用於抽象靜力教學，不代表實機參數或安全門檻。"
+        "answer": "M_rest = 3.0 N·m, M_margin = 1.2 N·m; these values are for abstract static-equilibrium instruction only and do not represent actual equipment parameters or safety thresholds."
       }
     },
     {
-      "name": "一階線性狀態顯示響應模型",
-      "equation": "τ·dy/dt + y = u；若 u 為常數，y(t) = u + [y(0) − u]·e^(−t/τ)",
+      "name": "First-Order Linear State Display Response Model",
+      "equation": "τ·dy/dt + y = u;if u is constant, y(t) = u + [y(0) − u]·e^(−t/τ)",
       "variables": [
-        { "symbol": "u", "meaning": "抽象輸入狀態量（教學中以無量綱比例表示）", "unit": "1" },
-        { "symbol": "y", "meaning": "狀態指示面板的抽象顯示量", "unit": "1" },
-        { "symbol": "t", "meaning": "時間", "unit": "s" },
-        { "symbol": "τ", "meaning": "一階響應時間常數", "unit": "s" }
+        {
+          "symbol": "u",
+          "meaning": "Abstract input state (represented as a dimensionless ratio for instructional purposes)",
+          "unit": "1"
+        },
+        {
+          "symbol": "y",
+          "meaning": "Abstract display value on the status indicator panel",
+          "unit": "1"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Time",
+          "unit": "s"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "First-order response time constant",
+          "unit": "s"
+        }
       ],
-      "assumptions": "此為描述感測概念罩至狀態指示面板之抽象資訊呈現的線性教學模型，不代表題目指定任何實際感測器、電路或訊號處理方式。假設系統時不變、單一時間常數且輸入保持常數；非線性、延遲、雜訊、飽和、離散取樣或多時間尺度行為會使模型不充分。",
+      "assumptions": "This is a linear instructional model describing the abstract presentation of information from a sensor-concept housing to a status indicator panel. It does not specify any actual sensor, circuit, or signal-processing method. It assumes a time-invariant system with a single time constant and a constant input; nonlinearities, delays, noise, saturation, discrete sampling, or behavior involving multiple time scales may make the model inadequate.",
       "workedExample": {
-        "question": "以無量綱比例示範：面板初始值 y(0)=0，抽象輸入固定為 u=1，時間常數 τ=2 s。求 t=2 s 時的顯示量，並取 e^(−1)≈0.368。",
+        "question": "For a dimensionless-ratio illustration, let the panel's initial value be y(0)=0, the abstract input be fixed at u=1, and the time constant be τ=2 s. Find the display value at t=2 s, using e^(−1)≈0.368.",
         "steps": [
-          "代入一階響應解：y(2)=1+[0−1]·e^(−2/2)=1−e^(−1)。",
-          "使用題定近似值得 y(2)≈1−0.368=0.632；所有比例量均無量綱。"
+          "Substitute into the first-order response solution: y(2)=1+[0−1]·e^(−2/2)=1−e^(−1).",
+          "Using the given approximation, y(2)≈1−0.368=0.632; all ratio quantities are dimensionless."
         ],
-        "answer": "t=2 s 時 y≈0.632（輸入最終值的約 63.2%）；這是抽象教學示例，不是設備感測性能宣稱。"
+        "answer": "At t=2 s, y≈0.632 (about 63.2% of the final input value); this is an abstract instructional example, not a claim about equipment sensor performance."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出承載底座、支承立座、方向承載架和封閉展示筒體，並用箭頭描述重量由上往下傳到平台的路徑。",
-      "prerequisites": "具備上下、重物與支撐物等日常詞彙，並能觀察靜置物體。",
-      "lesson": "觀察靜置模型，展示筒體由方向承載架支撐，載荷再經支承立座傳到底座。用積木或紙盒表示底座與支柱，說明寬而平的支撐面如何幫助物體保持穩定。感測概念罩和狀態面板只代表資訊呈現，不表示辨識或瞄準。",
-      "activity": "用箭頭貼紙標出展示筒體、承載架、立座、底座到桌面的承載順序，再將感測罩至面板畫成另一種顏色的資訊箭頭。",
-      "challenge": "若把模型的重心想像成移到支撐面外側，描述它可能如何失去平衡，並指出這只是觀察推理而非實物測試。"
+      "level": "Elementary School",
+      "objective": "Identify the load-bearing base, support pedestal, directional support frame, and enclosed display tube, and use arrows to describe how the weight is transferred downward to the platform.",
+      "prerequisites": "Have everyday vocabulary such as up, down, heavy object, and support, and be able to observe stationary objects.",
+      "lesson": "Observe the stationary model: the display tube is supported by the directional support frame, and the load is then transferred through the support pedestal to the base. Use building blocks or a cardboard box to represent the base and supports, and explain how a wide, flat support surface helps an object remain stable. The sensor-concept housing and status panel represent only the presentation of information, not detection or aiming.",
+      "activity": "Use arrow stickers to mark the load-bearing sequence from the display tube through the support frame, pedestal, and base to the table. Then draw the information arrow from the sensor housing to the panel in a different color.",
+      "challenge": "Imagine that the model's center of gravity moves outside the support surface. Describe how it might lose balance, and point out that this is observational reasoning, not a test of the actual object."
     },
     {
-      "level": "國中",
-      "objective": "能以簡單加總表示靜置時向上支承力與總重力平衡，並解釋重心位置和支撐邊緣的關係。",
-      "prerequisites": "理解力的方向、重量以牛頓表示，以及基本加減乘法。",
-      "lesson": "把複雜承載路徑簡化成兩個向上反力，靜置時兩者相加等於總重力。以重力乘水平距離理解力矩，並比較恢復力矩與傾覆力矩的大小。這些比例與代入僅描述理想靜力，不代表真實設備尺寸或安全標準。",
-      "activity": "使用不同位置放置的小砝碼和紙板底座，記錄支點反力的簡化示例，並用給定的 W、b 代入 M_rest=W·b。",
-      "challenge": "在一個自訂數值例中，已知總重力與一支點反力，求另一反力；再說明若重心投影越過支承邊緣，簡化力矩判斷會如何改變。"
+      "level": "Middle School",
+      "objective": "Represent the balance between upward support forces and total weight at rest using simple addition, and explain the relationship between the center-of-gravity position and the support edge.",
+      "prerequisites": "Understand force direction, weight expressed in newtons, and basic addition, subtraction, and multiplication.",
+      "lesson": "Simplify a complex load path to two upward reactions; at rest, their sum equals the total weight. Understand moment as weight multiplied by horizontal distance, and compare the magnitudes of the restoring and overturning moments. These ratios and substitutions describe ideal static equilibrium only; they do not represent actual equipment dimensions or safety standards.",
+      "activity": "Use small weights placed at different positions and a cardboard base to record a simplified example of support reactions, then substitute the given W and b into M_rest=W·b.",
+      "challenge": "In a custom numerical example, given the total weight and one support reaction, find the other reaction. Then explain how the simplified moment assessment changes if the projection of the center of gravity passes beyond the support edge."
     },
     {
-      "level": "高中",
-      "objective": "能以自由體圖列出垂直力和力矩平衡方程，並繪製一階狀態顯示響應隨時間變化的圖。",
-      "prerequisites": "具備代數方程、座標軸、指數函數及力矩的初步概念。",
-      "lesson": "為底座、支承立座與承載架畫出簡化自由體圖，分別套用 ΣFᵧ=0 與 ΣM=0，並說明方程的正負方向慣例。對狀態面板使用 τ·dy/dt+y=u 的一階模型，定輸入下響應以指數曲線漸近最終值。圖上的無量綱狀態量是資訊呈現示例，不能解讀成感測精度或追蹤能力。",
-      "activity": "以試算表建立 y(t)=u+[y(0)−u]e^(−t/τ) 的資料表，繪製不同 τ 的示意曲線，並用力矩公式計算自訂模型的恢復餘量。",
-      "challenge": "比較兩個自訂支承配置的力矩餘量，指出增加重心至支承邊緣距離對理想模型的影響，並列出至少兩項未被模型包含的現實因素。"
+      "level": "High School",
+      "objective": "Use a free-body diagram to formulate vertical force and moment equilibrium equations, and plot how a first-order state display response changes over time.",
+      "prerequisites": "Have introductory knowledge of algebraic equations, coordinate axes, exponential functions, and moments.",
+      "lesson": "Draw simplified free-body diagrams for the base, support pedestal, and support frame; apply ΣFᵧ=0 and ΣM=0 separately, and explain the sign conventions used in the equations. Use the first-order model τ·dy/dt+y=u for the status panel; for a constant input, the response approaches its final value asymptotically along an exponential curve. The dimensionless state variable on the graph is an example of information display and must not be interpreted as sensor accuracy or tracking capability.",
+      "activity": "Create a spreadsheet of values for y(t)=u+[y(0)−u]e^(−t/τ), plot illustrative curves for different τ values, and use the moment equation to calculate the restoring margin for a custom model.",
+      "challenge": "Compare the moment margins of two custom support configurations, describe the effect of increasing the distance from the center of gravity to the support edge in the ideal model, and list at least two real-world factors not included in the model."
     },
     {
-      "level": "大學",
-      "objective": "能以向量形式建立靜力平衡，從一階微分方程推導狀態響應，並辨識簡化工程模型的邊界。",
-      "prerequisites": "具備微積分、向量、自由體圖與常微分方程入門知識。",
-      "lesson": "將靜力條件寫為 ΣF⃗=0 與 ΣM⃗=0，沿底座至承載架分段追蹤載荷，但不指定未提供的幾何或材料參數。對固定輸入的一階線性方程求解，得到指數暫態並以時間常數描述接近穩態的尺度。討論剛體、靜態與線性等近似何時不適用，並將資訊顯示模型與實際感測器分開。",
-      "activity": "用自訂幾何和載荷建立二維靜力方程組，透過數值求解檢查反力與力矩平衡，再比較解析的一階響應與時間步進解。",
-      "challenge": "提出一個加入支承彈性的擴充模型，說明新增狀態變數、邊界條件與可觀測量；不得將其外推為題目未提供的實機結構。"
+      "level": "University",
+      "objective": "Formulate static equilibrium in vector form, derive the state response from a first-order differential equation, and identify the limits of simplified engineering models.",
+      "prerequisites": "Have introductory knowledge of calculus, vectors, free-body diagrams, and ordinary differential equations.",
+      "lesson": "Write the static conditions as ΣF⃗=0 and ΣM⃗=0, and trace the load segment by segment from the base to the support frame without specifying geometric or material parameters that have not been provided. Solve the first-order linear equation for a fixed input to obtain the exponential transient, and use the time constant to describe the timescale for approaching steady state. Discuss when the rigid-body, static, and linear approximations are inapplicable, and distinguish the information-display model from an actual sensor.",
+      "activity": "Use custom geometry and loads to formulate a two-dimensional static-equilibrium system, check reaction and moment balance by numerical solution, and compare the analytical first-order response with a time-stepping solution.",
+      "challenge": "Propose an extended model that includes support elasticity, explaining the added state variables, boundary conditions, and observable quantities; do not extrapolate it to an actual structure that has not been specified in the prompt."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次參數與數值方法比較簡化模型，並設計用於估計抽象響應時間常數的系統辨識方案。",
-      "prerequisites": "具備線性系統、數值微分方程、量測誤差和實驗設計基礎。",
-      "lesson": "將一階響應以時間常數 τ 無因次化，使用 T=t/τ 及規一化輸入輸出比較不同尺度的曲線。對靜力子模型以殘差檢查力與力矩平衡，並評估支點位置、載荷分配假設造成的敏感度。辨識教學資料中的 τ 時，須區分模型參數、測量噪聲與模型失配。",
-      "activity": "生成帶有明確自訂噪聲的虛擬狀態資料，以最小平方估計 τ，並用不同時間步長重算微分方程，檢查估計偏差與數值收斂。",
-      "challenge": "比較單一時間常數與雙時間尺度模型對虛擬數據的殘差和複雜度，提出選模準則及哪些參數能由現有觀測辨識。"
+      "level": "Graduate School",
+      "objective": "Compare simplified models using dimensionless parameters and numerical methods, and design a system-identification approach for estimating an abstract response time constant.",
+      "prerequisites": "Have a foundation in linear systems, numerical differential equations, measurement error, and experimental design.",
+      "lesson": "Nondimensionalize the first-order response using the time constant τ, and use T=t/τ and normalized input and output to compare curves at different scales. Check force and moment equilibrium in the static submodel using residuals, and assess sensitivity to support-point locations and load-distribution assumptions. When identifying τ from instructional data, distinguish model parameters from measurement noise and model mismatch.",
+      "activity": "Generate virtual state data with explicitly specified custom noise, estimate τ by least squares, and recompute the differential equation using different time steps to check estimation bias and numerical convergence.",
+      "challenge": "Compare the residuals and complexity of single-time-constant and two-time-scale models fitted to virtual data, and propose model-selection criteria and identify which parameters can be determined from the available observations."
     },
     {
-      "level": "博士",
-      "objective": "能提出可檢驗的研究問題，設計非危險的模型驗證實驗，並以不確定度傳播與可重現分析評估結論。",
-      "prerequisites": "具備工程建模、統計推論、實驗量測與研究倫理的進階基礎；可依研究方向補充結構力學或系統辨識專長。",
-      "lesson": "研究可檢驗的問題，例如簡化支承反力模型在幾何誤差與柔性底座下何時失效，或一階抽象顯示模型能否由有限且含噪觀測區分。以安全的桌上型非功能示範件或純虛擬資料驗證，預先定義量測量、基準模型和拒絕準則。以誤差傳播、信賴區間與模型不確定度報告結果，研究方向可依興趣延伸而非唯一必經路徑。",
-      "activity": "提出一份可重現的研究計畫，包含研究假設、低風險實驗或合成資料、校正流程、盲化或重複量測方案，以及不確定度與模型比較方法。",
-      "challenge": "選擇一個延伸方向（例如柔性支承、多體靜力、非線性狀態響應或感測資訊延遲），明確界定模型適用範圍，並設計能反駁假設的實驗及公開分析流程。"
+      "level": "Doctoral Level",
+      "objective": "Formulate testable research questions, design non-hazardous model-validation experiments, and evaluate conclusions using uncertainty propagation and reproducible analysis.",
+      "prerequisites": "Have an advanced foundation in engineering modeling, statistical inference, experimental measurement, and research ethics; additional expertise in structural mechanics or system identification can be developed according to the research direction.",
+      "lesson": "Investigate testable questions, such as when a simplified support-reaction model fails in the presence of geometric errors and a flexible base, or whether first-order abstract display models can be distinguished using limited, noisy observations. Validate them using safe, non-functional desktop demonstrators or purely virtual data, with measurement quantities, baseline models, and rejection criteria defined in advance. Report results using error propagation, confidence intervals, and model uncertainty. Research directions may be extended according to interest rather than treated as a single required pathway.",
+      "activity": "Prepare a reproducible research plan that includes a research hypothesis, a low-risk experiment or synthetic data, a calibration procedure, a blinding or repeated-measurement plan, and methods for assessing uncertainty and comparing models.",
+      "challenge": "Choose an extension direction (for example, flexible supports, multibody statics, nonlinear state response, or sensor-information latency), clearly define the model’s scope of applicability, and design an experiment capable of refuting the hypothesis, along with a public analysis workflow."
     }
   ]
 }

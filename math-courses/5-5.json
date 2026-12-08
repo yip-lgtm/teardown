@@ -1,112 +1,156 @@
 {
   "id": "5-5",
-  "title": "防止橫向滑動的煞車器",
+  "title": "A brake that prevents lateral sliding",
   "equations": [
     {
-      "name": "左右差動制動的偏航力矩",
+      "name": "Yaw moment from differential braking between the left and right sides",
       "equation": "M_z = (t / 2)(F_{x,R} − F_{x,L})",
       "variables": [
-        { "symbol": "M_z", "meaning": "左右輪縱向路面力差對車身重心造成的偏航力矩（正負取決於座標與力方向約定）", "unit": "N·m" },
-        { "symbol": "t", "meaning": "左右輪接地位置的橫向距離（輪距）", "unit": "m" },
-        { "symbol": "F_{x,R}", "meaning": "右側輪胎作用於車身的縱向路面力", "unit": "N" },
-        { "symbol": "F_{x,L}", "meaning": "左側輪胎作用於車身的縱向路面力", "unit": "N" }
+        {
+          "symbol": "M_z",
+          "meaning": "Yaw moment about the vehicle body's center of gravity caused by the difference in longitudinal road forces at the left and right wheels (the sign depends on the coordinate and force-direction conventions)",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Lateral distance between the left and right tire contact points (track width)",
+          "unit": "m"
+        },
+        {
+          "symbol": "F_{x,R}",
+          "meaning": "Longitudinal road force exerted by the right tire on the vehicle body",
+          "unit": "N"
+        },
+        {
+          "symbol": "F_{x,L}",
+          "meaning": "Longitudinal road force exerted by the left tire on the vehicle body",
+          "unit": "N"
+        }
       ],
-      "assumptions": "適用於左右力作用點相對車身縱向中心線近似對稱、且只計算這對縱向力所生偏航力矩的平面簡化模型；正負號依座標慣例而定。忽略輪胎側向力、其他車輪、懸吊與瞬態力矩時，不能視為整車總偏航力矩。",
+      "assumptions": "Applicable to a planar simplified model in which the left and right force application points are approximately symmetric about the vehicle body's longitudinal centerline, and only the yaw moment produced by this pair of longitudinal forces is calculated; the sign depends on the coordinate convention. When tire lateral forces, other wheels, suspension, and transient moments are ignored, this must not be treated as the total yaw moment of the vehicle.",
       "workedExample": {
-        "question": "一個假想模型的左右輪距 t = 1.6 m，某瞬間右側縱向力 F_{x,R} = 900 N、左側 F_{x,L} = 500 N。此力差造成的偏航力矩大小為何？",
+        "question": "In a hypothetical model, the left-to-right track width is t = 1.6 m. At a certain instant, the right-side longitudinal force is F_{x,R} = 900 N and the left-side force is F_{x,L} = 500 N. What is the magnitude of the yaw moment caused by this force difference?",
         "steps": [
-          "先求左右力差：F_{x,R} − F_{x,L} = 900 N − 500 N = 400 N。",
-          "代入 M_z = (t / 2)(F_{x,R} − F_{x,L})，得 M_z = (1.6 m / 2)(400 N) = 320 N·m。"
+          "First find the difference between the left and right forces: F_{x,R} − F_{x,L} = 900 N − 500 N = 400 N.",
+          "Substituting into M_z = (t / 2)(F_{x,R} − F_{x,L}), we get M_z = (1.6 m / 2)(400 N) = 320 N·m."
         ],
-        "answer": "偏航力矩大小為 320 N·m；方向須依所採座標及力的正負定義判定。"
+        "answer": "The yaw moment has a magnitude of 320 N·m; its direction must be determined according to the adopted coordinate system and force sign definitions."
       }
     },
     {
-      "name": "偏航轉動的牛頓第二定律",
+      "name": "Newton's second law for yaw rotation",
       "equation": "I_z · dω_z/dt = ΣM_z",
       "variables": [
-        { "symbol": "I_z", "meaning": "車身相對垂直偏航軸的轉動慣量", "unit": "kg·m²" },
-        { "symbol": "ω_z", "meaning": "車身偏航角速度", "unit": "rad/s" },
-        { "symbol": "t", "meaning": "時間", "unit": "s" },
-        { "symbol": "ΣM_z", "meaning": "對偏航軸取矩的合偏航力矩", "unit": "N·m" }
+        {
+          "symbol": "I_z",
+          "meaning": "Moment of inertia of the vehicle body about its vertical yaw axis",
+          "unit": "kg·m²"
+        },
+        {
+          "symbol": "ω_z",
+          "meaning": "Yaw angular velocity of the vehicle body",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Time",
+          "unit": "s"
+        },
+        {
+          "symbol": "ΣM_z",
+          "meaning": "Net yaw moment about the yaw axis",
+          "unit": "N·m"
+        }
       ],
-      "assumptions": "以車身近似剛體、固定垂直軸與常數 I_z 描述偏航轉動；需將所有相關外力矩納入 ΣM_z。若要描述大幅姿態變化、軸向耦合、輪胎非線性或瞬態控制，須使用更完整的車輛動力學模型；本式不表示煞車必然消除側滑。",
+      "assumptions": "Describes yaw rotation by approximating the vehicle body as a rigid body about a fixed vertical axis with constant I_z; all relevant external moments must be included in ΣM_z. To describe large changes in attitude, axis coupling, tire nonlinearities, or transient control, a more complete vehicle dynamics model is required; this equation does not imply that braking necessarily eliminates skidding.",
       "workedExample": {
-        "question": "假想平面模型的偏航轉動慣量 I_z = 1200 kg·m²，某短時間內合偏航力矩近似為 240 N·m。估算偏航角加速度。",
+        "question": "For a hypothetical planar model, the yaw moment of inertia is I_z = 1200 kg·m², and the net yaw moment is approximately 240 N·m over a short interval. Estimate the yaw angular acceleration.",
         "steps": [
-          "由 I_z · dω_z/dt = ΣM_z，整理得 dω_z/dt = ΣM_z / I_z。",
-          "代入數值：dω_z/dt = 240 N·m / 1200 kg·m² = 0.20 s⁻²；以角度單位表示為 0.20 rad/s²。"
+          "From I_z · dω_z/dt = ΣM_z, rearranging gives dω_z/dt = ΣM_z / I_z.",
+          "Substituting the values: dω_z/dt = 240 N·m / 1200 kg·m² = 0.20 s⁻²; expressed in angular units, this is 0.20 rad/s²."
         ],
-        "answer": "偏航角加速度估算為 0.20 rad/s²，方向與合偏航力矩相同。"
+        "answer": "The estimated yaw angular acceleration is 0.20 rad/s², in the same direction as the net yaw moment."
       }
     },
     {
-      "name": "輪胎縱向附著力上限的簡化模型",
+      "name": "Simplified model of the tire's maximum longitudinal traction force",
       "equation": "|F_x| ≤ μF_z",
       "variables": [
-        { "symbol": "F_x", "meaning": "輪胎與路面間的縱向力", "unit": "N" },
-        { "symbol": "μ", "meaning": "此簡化模型中的有效縱向摩擦係數（無因次）", "unit": "1" },
-        { "symbol": "F_z", "meaning": "該輪胎承受的法向載荷", "unit": "N" }
+        {
+          "symbol": "F_x",
+          "meaning": "Longitudinal force between the tire and the road",
+          "unit": "N"
+        },
+        {
+          "symbol": "μ",
+          "meaning": "Effective longitudinal coefficient of friction in this simplified model (dimensionless)",
+          "unit": "1"
+        },
+        {
+          "symbol": "F_z",
+          "meaning": "Normal load on the tire",
+          "unit": "N"
+        }
       ],
-      "assumptions": "這是庫侖摩擦式的縱向力上限近似，用於說明制動力受輪胎—路面附著限制；假設 μ 與 F_z 在考察瞬間可代表該接觸狀態。實際輪胎力會受滑移率、側向力、載荷轉移、路況及溫度等影響，縱橫向合力共享附著能力，因此本式不是完整輪胎模型，也不提供特定路面或車輛的性能值。",
+      "assumptions": "This is a Coulomb-friction-based approximation of the maximum longitudinal force, used to illustrate that braking force is limited by tire–road traction; it assumes that μ and F_z represent the contact conditions at the instant being considered. Actual tire forces are affected by slip ratio, lateral force, load transfer, road conditions, temperature, and other factors. Longitudinal and lateral forces share the available traction, so this is not a complete tire model and does not provide performance values for any specific road or vehicle.",
       "workedExample": {
-        "question": "假想教學情境中，某輪法向載荷 F_z = 3000 N，有效摩擦係數 μ = 0.40。依簡化模型估算縱向力上限。",
+        "question": "In a hypothetical teaching scenario, a wheel has a normal load F_z = 3000 N and an effective coefficient of friction μ = 0.40. Estimate the maximum longitudinal force using the simplified model.",
         "steps": [
-          "使用 |F_x| ≤ μF_z，計算上限 μF_z = 0.40 × 3000 N = 1200 N。",
-          "因此縱向力的大小不得超過此近似上限；若輪胎同時承受側向力，可用於縱向制動的力通常還會更少。"
+          "Using |F_x| ≤ μF_z, calculate the limit μF_z = 0.40 × 3000 N = 1200 N.",
+          "Therefore, the magnitude of the longitudinal force must not exceed this approximate limit; if the tire is also subject to lateral force, the force available for longitudinal braking is usually even lower."
         ],
-        "answer": "簡化模型的縱向力上限為 1200 N；這是自訂教學數值，不代表任何實際車輛或路面性能。"
+        "answer": "The simplified model gives a maximum longitudinal force of 1200 N; this is an illustrative value chosen for teaching and does not represent the performance of any actual vehicle or road."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能用觀察描述感測器、控制器、煞車與輪胎如何先後合作，並指出左右輪煞車力不一樣時可能讓車身轉向。",
-      "prerequisites": "知道車輪會轉動、煞車會讓車輪減速，也能辨認左、右與前進方向。",
-      "lesson": "觀察概念模型中的底盤、左右車輪、感測單元、控制器、液壓管路與左右卡鉗制動盤。感測器回報車身偏航或側滑狀態，控制器發出命令，液壓調制器再調節制動壓力。左右輪胎受到不同縱向制動力時，路面反作用力可能使車身產生轉動效果；煞車不能憑空增加輪胎與地面的抓地力。",
-      "activity": "用兩隻手模擬左右輪，先同時向後推，再只加強一側推力，觀察手掌代表的車身方向如何改變；口頭按順序說出感測、控制、液壓、輪胎反力。",
-      "challenge": "畫出一條由側滑偏差到感測訊號、控制器命令、液壓制動及路面反力的流程圖，並標示哪個部件負責感測、哪個部件實際施力。"
+      "level": "Elementary School",
+      "objective": "Can describe, based on observation, how the sensor, controller, brakes, and tires work together in sequence, and point out that unequal braking forces on the left and right wheels may cause the vehicle body to turn.",
+      "prerequisites": "Knows that wheels rotate and brakes slow them down, and can identify left, right, and the forward direction.",
+      "lesson": "Observe the chassis, left and right wheels, sensing unit, controller, hydraulic lines, and left and right brake calipers and discs in the conceptual model. Sensors report the vehicle body's yaw or skidding state, the controller issues commands, and the hydraulic modulator then adjusts the brake pressure. When the left and right tires experience different longitudinal braking forces, the road reaction forces may cause the vehicle body to rotate; braking cannot create additional tire–road grip.",
+      "activity": "Use your two hands to represent the left and right wheels. First push both backward at the same time, then push harder on only one side. Observe how the direction of the body represented by your hands changes; say aloud, in order: sensing, control, hydraulics, and tire reaction.",
+      "challenge": "Draw a flowchart from skidding deviation to sensor signal, controller command, hydraulic braking, and road reaction. Label which component senses and which component actually applies force."
     },
     {
-      "level": "國中",
-      "objective": "能以輪距及左右縱向力差的比例關係解釋偏航力矩，並用單位正確的數值代入差動制動公式。",
-      "prerequisites": "理解力、力臂、乘法比例與 N、m 等基本單位，並能閱讀簡單流程圖。",
-      "lesson": "把左右接地點視為距中心線各 t/2 的力臂，左右縱向力不等時，力矩由力差與半輪距共同決定。使用 M_z = (t / 2)(F_{x,R} − F_{x,L})，可見輪距或力差增加會使此簡化偏航力矩按比例增加。公式的正負表示方向，例題只計算指定左右力對中心線的貢獻，不代表整車完整反應。",
-      "activity": "以自選的小數力值和輪距進行兩組計算，將左右力互換一次，比較力矩大小及方向；檢查 N·m 的單位由 N 乘 m 得到。",
-      "challenge": "若左右制動力相等，公式預測這一對縱向力產生的偏航力矩為何？說明為何這不代表整車完全沒有偏航力矩。"
+      "level": "Middle School",
+      "objective": "Can explain the yaw moment using the proportional relationship between track width and the difference in left and right longitudinal forces, and substitute values with correct units into the differential braking formula.",
+      "prerequisites": "Understands the basic concepts of force, moment arm, multiplication-based proportionality, and units such as N and m, and can read a simple flowchart.",
+      "lesson": "Treat the left and right contact points as having moment arms of t/2 from the centerline. When the left and right longitudinal forces are unequal, the moment is determined by the force difference and half the track width. Using M_z = (t / 2)(F_{x,R} − F_{x,L}), we can see that increasing the track width or force difference increases this simplified yaw moment proportionally. The sign of the formula indicates direction. The example calculates only the contribution from the specified left and right forces about the centerline; it does not represent the vehicle's complete response.",
+      "activity": "Choose decimal force values and a track width for two calculations, then swap the left and right forces once and compare the moment magnitudes and directions. Check that the unit N·m results from multiplying N by m.",
+      "challenge": "If the left and right braking forces are equal, what yaw moment does the formula predict for this pair of longitudinal forces? Explain why this does not mean that the vehicle has no yaw moment at all."
     },
     {
-      "level": "高中",
-      "objective": "能代數整理偏航轉動方程與附著力上限，並以表格或圖表分析制動力差、偏航角加速度及路面附著限制的關係。",
-      "prerequisites": "具備代數移項、比例圖表、力矩與牛頓運動定律的基本概念，並能使用 SI 單位。",
-      "lesson": "把偏航車身近似成繞垂直軸轉動的剛體，使用 I_z·dω_z/dt = ΣM_z 將合力矩連到偏航角加速度。再配合左右差動力矩模型，說明控制器改變制動力差可改變角加速度，但反應亦取決於轉動慣量及其他力矩。附著上限 |F_x| ≤ μF_z 表示可用制動力受法向載荷與有效摩擦係數限制；它不是任意可達的實際力值。",
-      "activity": "建立一張自訂參數表，逐次改變左右力差、轉動慣量或 μ，計算公式結果並作圖；清楚標出哪些數值是教學假設，並檢查力矩與角加速度單位。",
-      "challenge": "在低附著情境下，解釋為何控制器即使要求更大的差動制動，也未必能得到相同比例的修正偏航力矩；討論縱向力與側向力共用輪胎附著能力的影響。"
+      "level": "High School",
+      "objective": "Can rearrange the yaw rotation equation and the traction limit algebraically, and use tables or graphs to analyze the relationships among braking force difference, yaw angular acceleration, and road traction limits.",
+      "prerequisites": "Has a basic understanding of algebraic rearrangement, proportional graphs, moments, and Newton's laws of motion, and can use SI units.",
+      "lesson": "Approximate the yawing vehicle body as a rigid body rotating about a vertical axis, and use I_z·dω_z/dt = ΣM_z to relate the net moment to yaw angular acceleration. Then, together with the left–right differential moment model, explain that the controller can change angular acceleration by changing the braking force difference, but the response also depends on moment of inertia and other moments. The traction limit |F_x| ≤ μF_z indicates that the available braking force is limited by normal load and effective coefficient of friction; it is not an arbitrary force value that can necessarily be achieved.",
+      "activity": "Create a table of chosen parameters, vary the left–right force difference, moment of inertia, or μ one at a time, calculate the results, and plot them. Clearly label which values are teaching assumptions, and check the units of moment and angular acceleration.",
+      "challenge": "In a low-traction scenario, explain why the controller may not obtain a proportional increase in corrective yaw moment even if it requests greater differential braking. Discuss how longitudinal and lateral forces share the tire's available traction."
     },
     {
-      "level": "大學",
-      "objective": "能以向量力矩與剛體偏航方程建立此概念機構的工程簡化模型，辨識模型邊界並規劃基本數值模擬。",
-      "prerequisites": "熟悉微積分、向量叉積、平面剛體動力學及基本數值運算，理解輪胎—路面力的物理意義。",
-      "lesson": "從 M = r × F 推導左右接地點縱向力對質心的偏航力矩，並說明符號取決於座標系及力作用方向。以 I_z·dω_z/dt = ΣM_z 描述偏航角速度演化，再加入簡化的縱向附著約束，形成可計算但有限制的工程模型。感測與控制器在此層次視為量測與命令環節，不能將其訊號誤作直接作用於車身的力。",
-      "activity": "用短程程式或試算表對自訂的左右力差時序積分偏航角加速度，繪製角速度對時間圖；另以附著上限截斷力指令，觀察限制前後差異。",
-      "challenge": "列出模型忽略的至少三項效應（例如側向輪胎力、載荷轉移、其他車輪力矩或感測延遲），並說明其中一項可能如何改變模擬結果。"
+      "level": "University",
+      "objective": "Can develop an engineering simplified model of this conceptual mechanism using vector moments and a rigid-body yaw equation, identify the model's boundaries, and plan a basic numerical simulation.",
+      "prerequisites": "Is familiar with calculus, vector cross products, planar rigid-body dynamics, and basic numerical computation, and understands the physical meaning of tire–road forces.",
+      "lesson": "Derive the yaw moment about the center of gravity due to the longitudinal forces at the left and right tire contact points from M = r × F, and explain that the sign depends on the coordinate system and force direction. Describe yaw angular velocity evolution using I_z·dω_z/dt = ΣM_z, then add a simplified longitudinal traction constraint to form a computable but limited engineering model. At this level, treat the sensor and controller as measurement and command elements; do not mistake their signals for forces acting directly on the vehicle body.",
+      "activity": "Use a short program or spreadsheet to integrate yaw angular acceleration over time for a chosen time history of left–right force difference, and plot angular velocity against time. Also cap the force command at the traction limit and observe the difference before and after applying the limit.",
+      "challenge": "List at least three effects omitted from the model (for example, lateral tire forces, load transfer, moments from other wheel forces, or sensor delay) and explain how one of them could change the simulation results."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次化、數值方法及系統辨識觀點評估差動制動概念模型，提出可檢驗的控制與輪胎模型擴充方向。",
-      "prerequisites": "具備車輛動力學或控制系統基礎、常微分方程數值解法、參數估計與實驗資料分析經驗。",
-      "lesson": "將偏航方程以特徵時間、輪距及代表性力尺度無因次化，辨別制動力差與轉動慣量等因素的相對影響，不把未量測的實機參數當成已知。比較顯式積分步長、剛性與附著力飽和處理對模擬結果的影響，並為感測器噪聲、延遲及控制命令建立可辨識的輸入輸出描述。系統辨識須以明確的激勵、狀態量測和不確定度分析支持，避免由單一軌跡過度推論普遍性能。",
-      "activity": "設計一個純教學資料流程：以可重現的合成偏航與輪力資料估計等效轉動慣量或延遲，再以留出資料檢驗；報告參數信賴區間及不同模型假設下的敏感度。",
-      "challenge": "提出一種能區分附著力飽和與控制延遲效應的辨識實驗設計，列明可觀測量、待估參數、主要混淆因素與不確定度來源。"
+      "level": "Graduate School",
+      "objective": "Can evaluate a differential braking conceptual model from the perspectives of nondimensionalization, numerical methods, and system identification, and propose testable directions for extending the control and tire models.",
+      "prerequisites": "Has a foundation in vehicle dynamics or control systems, experience with numerical methods for ordinary differential equations, parameter estimation, and experimental data analysis.",
+      "lesson": "Nondimensionalize the yaw equation using a characteristic time, track width, and representative force scale to distinguish the relative influence of factors such as braking force difference and moment of inertia, without treating unmeasured real-vehicle parameters as known. Compare the effects of explicit integration step size, stiffness, and traction saturation handling on simulation results, and establish identifiable input–output descriptions for sensor noise, delay, and control commands. System identification must be supported by clearly defined excitation, state measurements, and uncertainty analysis; avoid drawing overly broad conclusions about general performance from a single trajectory.",
+      "activity": "Design a purely educational data pipeline: use reproducible synthetic yaw and wheel-force data to estimate equivalent moment of inertia or delay, then test the estimates on held-out data; report parameter confidence intervals and sensitivity to different model assumptions.",
+      "challenge": "Propose an identification experiment design that can distinguish tire-force saturation from control-delay effects. Specify the observable quantities, parameters to be estimated, major confounding factors, and sources of uncertainty."
     },
     {
-      "level": "博士",
-      "objective": "能從研究問題出發，提出可驗證的差動制動穩定性研究假說，並設計具不確定度量化的理論、模擬或安全實驗方法。",
-      "prerequisites": "具備進階非線性車輛動力學、控制理論、實驗設計及統計推論能力；可依研究問題補充輪胎、感測或估測專長。",
-      "lesson": "將左右差動制動視為受附著約束且含量測回饋的偏航力矩來源，研究問題可涵蓋輪胎非線性、載荷轉移、估測誤差或延遲對模型預測的影響。以無因次參數或可辨識性分析界定哪些機制能由資料區分，使用數值方法檢查模型在不同假設下的穩健性。可延伸方向包括感測融合、摩擦不確定度下的控制評估與模型驗證，但選題及方法不必只有單一路徑。",
-      "activity": "撰寫一頁研究設計，提出可被否證的假說、基準模型、替代模型、量測變數、重複試驗或合成資料策略，並預先規劃參數不確定度與模型誤差的報告方式。",
-      "challenge": "規劃一項分層驗證研究，說明如何由方程與數值模擬進展到安全、受控且不涉及道路危險操控的驗證資料；明確區分可支持的結論、外推限制與尚待研究的問題。"
+      "level": "Doctoral Level",
+      "objective": "Starting from a research question, formulate a testable hypothesis about differential-braking stability and design a theoretical, simulation-based, or safe experimental method that quantifies uncertainty.",
+      "prerequisites": "Demonstrate advanced skills in nonlinear vehicle dynamics, control theory, experimental design, and statistical inference; develop additional expertise in tires, sensing, or estimation as required by the research question.",
+      "lesson": "Treat left-right differential braking as a source of yaw moment subject to tire-force constraints and measurement feedback. Research questions may address how tire nonlinearity, load transfer, estimation errors, or delays affect model predictions. Use dimensionless parameters or identifiability analysis to determine which mechanisms can be distinguished from the data, and use numerical methods to check model robustness under different assumptions. Possible extensions include sensor fusion, control evaluation under friction uncertainty, and model validation, but the research topic and methods need not follow a single path.",
+      "activity": "Write a one-page research plan proposing a falsifiable hypothesis, baseline model, alternative model, measured variables, a repeat-trial or synthetic-data strategy, and a plan for reporting parameter uncertainty and model error.",
+      "challenge": "Plan a tiered validation study explaining how to progress from equations and numerical simulation to validation data obtained safely and under controlled conditions, without hazardous on-road maneuvers. Clearly distinguish the conclusions the evidence can support, the limits of extrapolation, and the questions that remain for future research."
     }
   ]
 }

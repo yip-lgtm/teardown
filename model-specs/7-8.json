@@ -1,15 +1,15 @@
 {
   "id": "7-8",
   "chapter": 7,
-  "chapterTitle": "個人機械",
-  "name": "單人潛水艇",
-  "detail": "以一艘假想的單人電力潛水艇作為教學用概念工程模型，剖析耐壓艙、觀察窗、壓載系統、電池、電動機、推進器、操縱面與生命維持控制台的相互關係。外形採短而流線的單人載具，不借用蒸汽機車或一般機械模板。外殼以船首朝 +X、垂直方向為 Y、橫向為 Z 的座標呈現；耐壓艙居中，視窗朝船首，艉部推進器朝後。拆解時各零件沿 explodeOffset 指定方向分離，仍保留原本的功能脈絡。",
-  "modelFamily": "單人載人式電力潛水器｜耐壓艙、可調浮力與艉部電力推進",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Personal machines",
+  "name": "One-person submarine",
+  "detail": "Use a hypothetical single-person electric submarine as a conceptual engineering model for instruction, analyzing the interactions among the pressure hull, viewing window, ballast system, battery, electric motor, propeller, control surfaces, and life-support console. The exterior is a short, streamlined, single-person vehicle, not based on a steam locomotive or a generic machinery template. The hull is shown with the bow facing +X, the vertical direction as Y, and the transverse direction as Z; the pressure hull is centered, the window faces the bow, and the stern thruster points aft. During disassembly, each part separates in the direction specified by explodeOffset while retaining its original functional context.",
+  "modelFamily": "Single-Person Crewed Electric Submersible | Pressure Hull, Adjustable Buoyancy, and Stern Electric Propulsion",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "pressure_hull",
-      "label": "耐壓艙殼",
+      "label": "Pressure Hull",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#315A72",
-      "function": "構成載人艙的主要承壓邊界，隔開外部水壓與艙內空氣；艙殼須維持完整，觀察窗和穿艙接口是特別需要密封的部位。模型以半透明剖示方式呈現內部配置，但不代表真實壁厚或耐壓數值。"
+      "function": "Forms the main pressure boundary of the crew compartment, separating the external water pressure from the air inside. The hull must remain intact; the viewing window and hull penetrations are areas that particularly require sealing. The model uses a semi-transparent cutaway to show the internal layout, but does not represent actual wall thickness or pressure ratings."
     },
     {
       "id": "viewport",
-      "label": "前向觀察窗",
+      "label": "Forward Viewing Window",
       "geometry": "disc",
       "position": [
         1.13,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#62C8D6",
-      "function": "安裝於艙首的密封透明觀察面，使駕駛者能辨認外界方向與環境；它是耐壓艙的一部分，並非開口或可任意拆下的普通玻璃。"
+      "function": "A sealed transparent viewing surface installed at the bow, allowing the pilot to identify the direction and surrounding environment. It is part of the pressure hull, not an opening or ordinary glass that can be removed at will."
     },
     {
       "id": "ballast_system",
-      "label": "左右壓載水艙與氣路",
+      "label": "Port and Starboard Ballast Tanks and Air Lines",
       "geometry": "cylinder",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#318A9B",
-      "function": "以左右對稱的外置壓載艙作簡化示意，並把注排水通道及概念性的壓縮氣源閥組合畫在此組件內。進水增加載具總質量而使其下潛；上浮時由氣體排水、減少艙內水量以恢復正浮力。"
+      "function": "Shown in simplified form as symmetrical external ballast tanks on the port and starboard sides. The component also depicts the water intake and discharge passages and a conceptual valve assembly for the compressed-air source. Taking in water increases the vehicle's total mass and causes it to descend; during ascent, gas expels water, reducing the amount of water in the tanks and restoring positive buoyancy."
     },
     {
       "id": "battery",
-      "label": "牽引電池組",
+      "label": "Traction Battery Pack",
       "geometry": "box",
       "position": [
         -0.25,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#D69A35",
-      "function": "儲存電能，經電力控制送往電動機；此教學模型不指定電池化學體系、容量或續航數據。電池提供推進用能量，並可供艙內儀表與生命維持設備使用。"
+      "function": "Stores electrical energy and supplies it to the electric motor through power controls. This instructional model does not specify battery chemistry, capacity, or range. The battery provides energy for propulsion and may also power instruments and life-support equipment inside the cabin."
     },
     {
       "id": "electric_motor",
-      "label": "艉部電動機",
+      "label": "Stern Electric Motor",
       "geometry": "cylinder",
       "position": [
         -1.45,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#A9B5BE",
-      "function": "接收電池的電力，將電能轉為旋轉機械能，並經軸系驅動艉部推進器。馬達與螺旋槳同軸工作，不負責改變潛艇浮力。"
+      "function": "Receives electrical power from the battery, converts electrical energy into rotational mechanical energy, and drives the stern propeller through the shaft system. The motor and propeller operate coaxially; the motor does not change the submarine's buoyancy."
     },
     {
       "id": "propeller",
-      "label": "艉部螺旋槳",
+      "label": "Stern Propeller",
       "geometry": "propeller",
       "position": [
         -2.05,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#D2D8DC",
-      "function": "由電動機帶動旋轉，向後加速水流並以反作用力推動潛艇向前；反轉旋向可提供倒車推力。它產生前進推力，不是舵面。"
+      "function": "Driven by the electric motor, it rotates to accelerate water aft and propel the submarine forward through the reaction force. Reversing its direction of rotation can provide reverse thrust. It produces forward thrust; it is not a control surface."
     },
     {
       "id": "control_fins",
-      "label": "艉部水平與垂直操縱面",
+      "label": "Stern Horizontal and Vertical Control Surfaces",
       "geometry": "wing",
       "position": [
         -1.72,
@@ -159,11 +159,11 @@
         0.9
       ],
       "color": "#557C91",
-      "function": "以水平面與垂直面作成一組艉部舵面示意。載具前進時，舵面偏轉使水流產生側向或垂直力矩，協助改變航向與俯仰；低速或靜止時其操縱效果有限，不能代替壓載系統控制整體浮沉。"
+      "function": "A set of stern control surfaces is illustrated with horizontal and vertical planes. When the vehicle is moving forward, deflecting the surfaces creates lateral or vertical moments through the flow of water, helping to change heading and pitch. Their control effect is limited at low speed or when stationary, and they cannot replace the ballast system for controlling the vehicle's overall ascent and descent."
     },
     {
       "id": "life_support_console",
-      "label": "單人生命維持與操控台",
+      "label": "Single-Person Life-Support and Control Console",
       "geometry": "panel",
       "position": [
         0.48,
@@ -181,29 +181,29 @@
         0
       ],
       "color": "#77A66D",
-      "function": "面向駕駛者的儀表與操控界面，顯示深度、艙壓及電力狀態，並提供推進與壓載指令；生命維持功能代表概念性供氧、二氧化碳管理與循環監控，不將其描繪為已驗證的實機系統。"
+      "function": "An instrument and control interface facing the pilot. It displays depth, cabin pressure, and electrical status, and provides propulsion and ballast commands. The life-support function represents conceptual oxygen supply, carbon-dioxide management, and circulation monitoring; it is not depicted as a validated, operational system."
     }
   ],
   "energyPath": [
-    "電池組儲存的電能送至電動機；操控台發出的推進指令決定馬達的啟停與轉向。",
-    "電動機把電能轉為軸的旋轉機械能，帶動艉部螺旋槳旋轉。",
-    "螺旋槳向後推水，水的反作用力形成前進推力；前進水流再讓艉部操縱面得以產生轉向或俯仰力矩。",
-    "駕駛者依深度與浮力讀值操作壓載閥：下潛時水進入壓載艙，增加總質量；上浮時概念性壓縮氣體將水推出，恢復正浮力。",
-    "電池亦供應儀表與生命維持監控；操控台訊號控制設備，但訊號本身不等同於推進能量或壓載水流。"
+    "Electrical energy stored in the battery pack is delivered to the electric motor; propulsion commands from the control console determine whether the motor starts or stops and its direction of rotation.",
+    "The electric motor converts electrical energy into rotational mechanical energy at the shaft, driving the stern propeller.",
+    "The propeller pushes water aft, and the reaction force of the water produces forward thrust. The resulting forward flow then allows the stern control surfaces to generate heading or pitch moments.",
+    "The pilot operates the ballast valves based on depth and buoyancy readings: during descent, water enters the ballast tanks, increasing total mass; during ascent, conceptual compressed gas pushes water out, restoring positive buoyancy.",
+    "The battery also supplies power to the instruments and life-support monitoring systems. Control-console signals operate the equipment, but the signals themselves are not the same as propulsion energy or ballast water flow."
   ],
-  "principle": "潛艇靠浮力而非螺旋槳決定主要的垂直浮沉：當壓載艙進水，排水體積近似不變而艇的總質量增加，浮力相對於重量變小，艇可下潛；排出壓載水後，重量下降，艇恢復正浮力而上浮。水平航行則由電池供電的電動機驅動螺旋槳，透過加速水流產生推力。艉部舵面須有相對水流才有效，主要改變方向或姿態；深度控制與水平操縱因此是不同機制。耐壓艙維持載人空間與外界水壓隔離，觀察窗必須是密封承壓界面。模型把浮力調節、電力推進、操縱和生命維持分開呈現，顯示操作指令、能量與物料（水／氣）流動的因果差異。",
+  "principle": "A submarine's primary vertical ascent and descent are governed by buoyancy, not by the propeller. When water enters the ballast tanks, the displaced volume remains approximately unchanged while the submarine's total mass increases, reducing buoyancy relative to weight so the submarine can descend. When ballast water is expelled, weight decreases and the submarine regains positive buoyancy and rises. Horizontal travel is produced by a battery-powered electric motor driving the propeller, which generates thrust by accelerating water. Stern control surfaces require relative water flow to be effective and primarily change direction or attitude; depth control and horizontal maneuvering are therefore distinct mechanisms. The pressure hull isolates the crew space from external water pressure, and the viewing window must be a sealed pressure-bearing interface. The model presents buoyancy adjustment, electric propulsion, maneuvering, and life support separately, illustrating the causal differences among control commands, energy flow, and material (water/gas) flow.",
   "animationStages": [
     {
-      "title": "水面待航：正浮力與系統檢查",
-      "explanation": "壓載艙保持排水狀態，載具重量小於其排水所提供的浮力，艇浮在水面。駕駛者由操控台確認艙況與電力；推進器尚未造成下潛。",
+      "title": "Surface Standby: Positive Buoyancy and System Checks",
+      "explanation": "The ballast tanks remain drained, and the vehicle's weight is less than the buoyant force provided by the water it displaces, so the submarine floats at the surface. The pilot checks cabin status and electrical power at the control console; the thruster has not caused a descent.",
       "activeParts": [
         "ballast_system",
         "life_support_console"
       ]
     },
     {
-      "title": "下潛：壓載艙注水",
-      "explanation": "操控台發出下潛指令，壓載系統開啟進水路徑並排出艙內氣體；水進入壓載空間後，整艇重量增加，浮力裕度縮小，艇開始下沉。這是浮力改變造成的下潛，不是螺旋槳把艇往下拉。",
+      "title": "Descent: Filling the Ballast Tanks",
+      "explanation": "The control console issues a descent command, and the ballast system opens the water intake path and vents the air in the tanks. As water enters the ballast spaces, the vehicle's total weight increases and its buoyancy margin decreases, so it begins to sink. This descent is caused by a change in buoyancy, not by the propeller pulling the vehicle downward.",
       "activeParts": [
         "life_support_console",
         "ballast_system",
@@ -211,8 +211,8 @@
       ]
     },
     {
-      "title": "水下巡航：電力推進與舵面操縱",
-      "explanation": "到達目標深度後調整壓載使艇接近平衡浮力；操控台命令電池供電，電動機旋轉並帶動螺旋槳推水前進。艇有前進速度時，艉部舵面偏轉才可藉水流改變航向或俯仰。",
+      "title": "Underwater Cruise: Electric Propulsion and Control-Surface Maneuvering",
+      "explanation": "After reaching the target depth, the ballast is adjusted so the submarine approaches neutral buoyancy. The control console commands power from the battery, and the electric motor turns the propeller to push water and move the submarine forward. Only when the submarine has forward speed can the deflected stern control surfaces use the flow of water to change heading or pitch.",
       "activeParts": [
         "battery",
         "life_support_console",
@@ -222,8 +222,8 @@
       ]
     },
     {
-      "title": "上浮：氣體排水恢復正浮力",
-      "explanation": "操控台指令壓載系統以概念性壓縮氣體將水從壓載艙推出；艇的總質量降低，浮力大於重量而上升。接近水面後關閉排水氣路並穩定浮態；生命維持監控在全程持續運作。",
+      "title": "Ascent: Expelling Water with Gas to Restore Positive Buoyancy",
+      "explanation": "The control console commands the ballast system to use conceptual compressed gas to expel water from the ballast tanks. The submarine's total mass decreases, and it rises as buoyancy exceeds weight. Near the surface, the water-discharge air path is closed and the floating condition is stabilized; life-support monitoring continues throughout.",
       "activeParts": [
         "life_support_console",
         "ballast_system",
@@ -288,185 +288,185 @@
     "life_support_console"
   ],
   "learningObjectives": [
-    "能說明壓載艙進水與排水如何分別改變潛艇總質量、浮力裕度及上浮／下潛方向。",
-    "能沿電能到馬達旋轉、螺旋槳推水、反作用力推艇的因果鏈，解釋水平推進如何產生。",
-    "能區分耐壓艙與觀察窗的密封承壓功能、艉部舵面的動態操縱功能，以及生命維持監控的艙內安全功能。"
+    "Explain how water entering and leaving the ballast tanks changes the submarine's total mass, buoyancy margin, and direction of ascent or descent.",
+    "Explain how horizontal propulsion is generated by tracing the causal chain from electrical energy to motor rotation, propeller-driven water flow, and the reaction force propelling the submarine.",
+    "Distinguish the sealed pressure-bearing function of the pressure hull and viewing window, the dynamic maneuvering function of the stern control surfaces, and the cabin-safety function of life-support monitoring."
   ],
-  "studyQuestion": "若潛艇在水下已近中性浮力且推進器停止，單純偏轉艉部水平舵面為何不能像壓載艙注水那樣使它穩定下潛？請用水流、舵面受力與整艇浮力／重量平衡的因果關係說明；再指出若要上浮，哪個部件及其物料流動需要改變。",
-  "caveat": "本件是用來教學的概念工程模型，不是對某一已存在或已驗證單人潛艇的復刻。單人載人潛水器確有多種設計，但此處的艙體布局、壓載艙與整合氣路、單一艉部推進配置及生命維持安排屬概念化簡化，未經工程驗證；不得據此推定可載人、可達深度、耐壓、續航或安全性能。尺寸僅為場景建模比例，非裝配或製造參數。",
+  "studyQuestion": "If a submarine is already close to neutral buoyancy underwater and its propeller is stopped, why can't simply deflecting the stern horizontal control surfaces make it descend steadily in the way that filling the ballast tanks does? Explain using the causal relationships among water flow, forces on the control surfaces, and the balance between the submarine's buoyancy and weight. Then identify which component and material flow would need to change to make it ascend.",
+  "caveat": "This is a conceptual engineering model for teaching, not a replica of any existing or validated single-person submarine. Although many designs of single-person crewed submersibles exist, the cabin layout, ballast tanks and integrated air lines, single stern propulsion configuration, and life-support arrangement shown here are conceptual simplifications that have not been engineering-validated. Do not infer that the model is crew-capable, or make assumptions about its achievable depth, pressure resistance, endurance, or safety performance. The dimensions are only for scene-modeling proportions, not assembly or manufacturing parameters.",
   "mathCourse": {
     "id": "7-8",
-    "title": "單人潛水艇",
+    "title": "Single-Person Submarine",
     "equations": [
       {
-        "name": "阿基米德浮力與垂直合力",
+        "name": "Archimedean Buoyancy and Net Vertical Force",
         "equation": "F_net,y = ρ_w g V_disp − m g",
         "variables": [
           {
             "symbol": "F_net,y",
-            "meaning": "向上為正的垂直合力",
+            "meaning": "Net vertical force, positive upward",
             "unit": "N"
           },
           {
             "symbol": "ρ_w",
-            "meaning": "周圍水的密度",
+            "meaning": "Density of the surrounding water",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "V_disp",
-            "meaning": "艇體排開的水體積",
+            "meaning": "Volume of water displaced by the submarine",
             "unit": "m³"
           },
           {
             "symbol": "m",
-            "meaning": "艇及其載荷的總質量",
+            "meaning": "Total mass of the submarine and its payload",
             "unit": "kg"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Gravitational acceleration",
             "unit": "m·s⁻²"
           }
         ],
-        "assumptions": "把艇視為整體，水密度近似均勻且靜止，排水體積由外部浸沒部分決定；忽略垂直水動力、自由液面效應及瞬態晃動。若深度造成水密度顯著變化、艇體變形或水流作用不可忽略，須改用更完整模型。壓載進水主要增加 m，而不是由螺旋槳直接控制浮力。",
+        "assumptions": "Treat the submarine as a single body, and assume the water density is approximately uniform and the water is stationary. The displaced volume is determined by the externally submerged portion. Ignore vertical hydrodynamic forces, free-surface effects, and transient sloshing. If water density varies significantly with depth, the hull deforms, or flow effects cannot be neglected, a more complete model is required. Ballast water primarily increases m; buoyancy is not directly controlled by the propeller.",
         "workedExample": {
-          "question": "某教學假想艇在淡水中排水 0.120 m³，艇與載荷總質量為 118 kg。取 ρ_w=1000 kg·m⁻³、g=9.8 m·s⁻²，求垂直合力及初始運動趨勢。",
+          "question": "A hypothetical submarine used for instruction displaces 0.120 m³ of fresh water, and the total mass of the submarine and its payload is 118 kg. Take ρ_w=1000 kg·m⁻³ and g=9.8 m·s⁻². Find the net vertical force and the initial tendency of motion.",
           "steps": [
-            "浮力 B=ρ_w g V_disp=1000×9.8×0.120=1176 N；重量 W=mg=118×9.8=1156.4 N。",
-            "F_net,y=B−W=1176−1156.4=19.6 N，正值代表合力向上。"
+            "Buoyancy B=ρ_w g V_disp=1000×9.8×0.120=1176 N; weight W=mg=118×9.8=1156.4 N.",
+            "F_net,y=B−W=1176−1156.4=19.6 N, and the positive value indicates a net force upward."
           ],
-          "answer": "垂直合力為 19.6 N 向上，簡化模型預測艇有上升趨勢；這是自訂教學數值，不代表任何實艇性能。"
+          "answer": "The net vertical force is 19.6 N upward, so the simplified model predicts that the submarine has a tendency to rise. These are instructional values chosen for this example and do not represent the performance of any real submarine."
         }
       },
       {
-        "name": "靜水壓差與承壓界面載荷",
-        "equation": "Δp = ρ_w g h；F = Δp A",
+        "name": "Hydrostatic Pressure Difference and Loads on Pressure-Bearing Interfaces",
+        "equation": "Δp = ρ_w g h;F = Δp A",
         "variables": [
           {
             "symbol": "Δp",
-            "meaning": "內外壓力差",
+            "meaning": "Pressure difference between the interior and exterior",
             "unit": "Pa"
           },
           {
             "symbol": "ρ_w",
-            "meaning": "水的密度",
+            "meaning": "Density of water",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "h",
-            "meaning": "水面下深度",
+            "meaning": "Depth below the water surface",
             "unit": "m"
           },
           {
             "symbol": "F",
-            "meaning": "均勻壓差作用於面上的合力大小",
+            "meaning": "Magnitude of the resultant force from a uniform pressure difference acting over a surface",
             "unit": "N"
           },
           {
             "symbol": "A",
-            "meaning": "承受壓差的面積",
+            "meaning": "Area subjected to the pressure difference",
             "unit": "m²"
           }
         ],
-        "assumptions": "第一式適用於密度近似固定的靜止液體，並以表壓差近似 ρ_wgh；第二式是假設壓差在平面面積 A 上均勻。若壓力隨高度變化、表面曲面、存在動壓、材料變形或局部應力集中，須積分壓力分布並做結構分析。此式僅作概念教學，不能用來判定耐壓艙殼或觀察窗的安全性。",
+        "assumptions": "The first equation applies to a stationary liquid with approximately constant density, using the gauge pressure difference approximated by ρ_wgh. The second equation assumes that the pressure difference is uniform over the planar area A. If pressure varies with height, the surface is curved, dynamic pressure is present, the material deforms, or local stress concentrations occur, the pressure distribution must be integrated and a structural analysis performed. This equation is for conceptual instruction only; it cannot be used to determine the safety of a pressure hull or observation window.",
         "workedExample": {
-          "question": "假設一個概念性的平面觀察面中心位於水下 2.0 m，面積為 0.015 m²，內部壓力近似水面大氣壓。取 ρ_w=1000 kg·m⁻³、g=9.8 m·s⁻²，估算壓差與壓差合力。",
+          "question": "Assume a conceptual planar observation surface whose center is 2.0 m underwater and whose area is 0.015 m². The internal pressure is approximately atmospheric pressure at the water surface. Take ρ_w=1000 kg·m⁻³ and g=9.8 m·s⁻². Estimate the pressure difference and the resultant force due to the pressure difference.",
           "steps": [
-            "Δp=ρ_wgh=1000×9.8×2.0=19600 Pa。",
-            "F=ΔpA=19600×0.015=294 N。"
+            "Δp=ρ_wgh=1000×9.8×2.0=19600 Pa.",
+            "F=ΔpA=19600×0.015=294 N."
           ],
-          "answer": "簡化估算的壓差為 19,600 Pa（19.6 kPa），面上合力為 294 N；這不是對實際觀察窗的設計或安全評估。"
+          "answer": "The simplified estimate gives a pressure difference of 19,600 Pa (19.6 kPa) and a resultant force on the surface of 294 N. This is not a design or safety assessment of an actual observation window."
         }
       },
       {
-        "name": "定常推進的動量流率推力模型",
-        "equation": "T ≈ ṁ Δv；P_jet ≈ ½ ṁ (v_out² − v_in²)",
+        "name": "Steady-Propulsion Momentum-Flux Thrust Model",
+        "equation": "T ≈ ṁ Δv;P_jet ≈ ½ ṁ (v_out² − v_in²)",
         "variables": [
           {
             "symbol": "T",
-            "meaning": "推進水流造成的軸向推力大小近似值",
+            "meaning": "Approximate magnitude of the axial thrust generated by the propulsive water flow",
             "unit": "N"
           },
           {
             "symbol": "ṁ",
-            "meaning": "通過推進器控制體的水質量流率",
+            "meaning": "Water mass flow rate through the propulsor control volume",
             "unit": "kg·s⁻¹"
           },
           {
             "symbol": "Δv",
-            "meaning": "水流軸向速度改變量 v_out−v_in",
+            "meaning": "Change in the axial velocity of the water v_out−v_in",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "P_jet",
-            "meaning": "水流動能增加率",
+            "meaning": "Rate of increase in the kinetic energy of the water",
             "unit": "W"
           },
           {
-            "symbol": "v_in、v_out",
-            "meaning": "進入與離開控制體的軸向水速",
+            "symbol": "v_in, v_out",
+            "meaning": "Axial water velocities entering and leaving the control volume",
             "unit": "m·s⁻¹"
           }
         ],
-        "assumptions": "以穩態、不可壓縮流體的一維控制體近似，忽略壓力推力項、旋流、艇體與船體尾流交互作用及損失；T 的大小由水的軸向動量流率變化估算，艇受到相反方向反作用力。若流場高度非均勻、推進器近壁、流動非定常或壓力差重要，須使用更完整的動量方程或流場分析。這是原理估算，不是推進器選型或實機效能公式。",
+        "assumptions": "Use a one-dimensional control-volume approximation for steady, incompressible flow, neglecting the pressure-thrust term, swirl, interaction between the submarine and the hull wake, and losses. The magnitude of T is estimated from the change in the axial momentum flux of the water; the submarine experiences a reaction force in the opposite direction. If the flow field is highly nonuniform, the propulsor is close to a wall, the flow is unsteady, or pressure differences are significant, a more complete momentum equation or flow-field analysis is required. This is a conceptual estimate, not a formula for propulsor selection or real-world performance.",
         "workedExample": {
-          "question": "自訂教學例中，假設一個理想化推進控制體的水質量流率為 2.0 kg·s⁻¹，水軸向速度由 0.5 m·s⁻¹ 增至 1.5 m·s⁻¹。估算推力大小及水流動能增加率。",
+          "question": "In a made-up instructional example, assume the water mass flow rate through an idealized propulsor control volume is 2.0 kg·s⁻¹, and the axial water velocity increases from 0.5 m·s⁻¹ to 1.5 m·s⁻¹. Estimate the thrust magnitude and the rate of increase in the water’s kinetic energy.",
           "steps": [
-            "Δv=1.5−0.5=1.0 m·s⁻¹，因此 T≈ṁΔv=2.0×1.0=2.0 N。",
-            "P_jet≈½×2.0×(1.5²−0.5²)=1×(2.25−0.25)=2.0 W。"
+            "Δv=1.5−0.5=1.0 m·s⁻¹, so T≈ṁΔv=2.0×1.0=2.0 N.",
+            "P_jet≈½×2.0×(1.5²−0.5²)=1×(2.25−0.25)=2.0 W."
           ],
-          "answer": "理想化推力估算為 2.0 N，水流動能增加率為 2.0 W；忽略損失的模型數值不代表任何特定電動機或螺旋槳性能。"
+          "answer": "The idealized thrust estimate is 2.0 N, and the rate of increase in the water’s kinetic energy is 2.0 W. The model neglects losses, and its values do not represent the performance of any particular electric motor or propeller."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能用浮沉觀察說明壓載艙進水或排水會改變潛水艇的總重量，也能指出螺旋槳負責向前而不是直接下潛。",
-        "prerequisites": "能辨認水面、上浮、下沉、重與輕等日常概念，並能依觀察描述物體運動方向。",
-        "lesson": "比較空瓶與部分裝水的密封瓶在水中的浮沉，觀察重量改變後浮態如何改變。把瓶子類比成概念艇的壓載系統：進水增加總質量，排水則減少總質量。再辨認耐壓艙、前向觀察窗、電池、馬達與螺旋槳各自不同的工作。",
-        "activity": "用透明容器與可封口塑膠瓶做安全的浮沉觀察，記錄瓶內水量改變前後的位置，並畫箭頭表示壓載水、浮力與重量的方向。",
-        "challenge": "假設艇已靜止且浮力大致平衡，解釋只讓螺旋槳旋轉為何主要造成水平移動，而不是像壓載艙進水那樣改變整艇重量。"
+        "level": "Elementary School",
+        "objective": "Can use observations of floating and sinking to explain that filling or emptying a ballast tank changes the submarine’s total weight, and can identify that the propeller is responsible for forward motion rather than directly controlling descent.",
+        "prerequisites": "Can recognize everyday concepts such as the water surface, rising, sinking, heavy, and light, and describe an object’s direction of motion based on observation.",
+        "lesson": "Compare an empty sealed bottle with a sealed bottle partially filled with water as they float or sink. Observe how changing the weight affects their floating behavior. Use the bottles as an analogy for a conceptual submarine ballast system: taking in water increases total mass, while expelling water decreases total mass. Then identify the different functions of the pressure hull, forward-facing observation window, battery, motor, and propeller.",
+        "activity": "Use a transparent container and a sealable plastic bottle to safely observe floating and sinking. Record the bottle’s position before and after changing the amount of water inside, and draw arrows showing the directions of the ballast water, buoyancy, and weight.",
+        "challenge": "Assuming the submarine is stationary and buoyancy is approximately balanced, explain why rotating only the propeller mainly causes horizontal movement rather than changing the submarine’s total weight, as taking water into the ballast tank does."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與代入計算浮力、重量及簡化垂直合力，並由靜水壓和水流速度變化解釋承壓界面與推進原理。",
-        "prerequisites": "理解質量、體積、密度、力、速度及比例關係，能將數值連同 SI 單位代入公式。",
-        "lesson": "使用 F_net,y=ρ_wgV_disp−mg 比較浮力與重量，練習判斷合力方向；將壓載水加入視為質量增加的情境。以 Δp=ρ_wgh 說明水深增加會提高靜水壓差，並理解面積會影響承壓合力。再以 T≈ṁΔv 描述螺旋槳加速水流後的反作用推力，區分推進與舵面轉向。",
-        "activity": "以兩組自訂淡水密度、排水體積和質量完成計算表，繪製淨垂直力對總質量的簡單圖；另以不同水深數值比較靜水壓差。",
-        "challenge": "給定艇的排水體積不變，推算加入少量壓載水後合力如何變化，並以單位檢查說明推力公式中質量流率乘速度差為何得到牛頓。"
+        "level": "Middle School",
+        "objective": "Can calculate buoyancy, weight, and simplified net vertical force using proportions and substitution, and explain pressure-bearing interfaces and propulsion principles in terms of hydrostatic pressure and changes in water-flow velocity.",
+        "prerequisites": "Understands mass, volume, density, force, velocity, and proportional relationships, and can substitute values into formulas with SI units.",
+        "lesson": "Use F_net,y=ρ_wgV_disp−mg to compare buoyancy and weight and practice determining the direction of the net force; consider taking on ballast water as a scenario that increases mass. Use Δp=ρ_wgh to explain that increasing water depth increases the hydrostatic pressure difference, and understand that area affects the resultant force on a pressure-bearing surface. Then use T≈ṁΔv to describe the reaction thrust after a propeller accelerates the water flow, distinguishing propulsion from steering with control surfaces.",
+        "activity": "Complete a calculation table using two sets of made-up values for fresh-water density, displaced volume, and mass, and plot a simple graph of net vertical force versus total mass. Also compare hydrostatic pressure differences at different depths.",
+        "challenge": "Given that the submarine’s displaced volume remains constant, predict how adding a small amount of ballast water changes the net force. Use unit analysis to explain why mass flow rate multiplied by velocity difference in the thrust equation gives newtons."
       },
       {
-        "level": "高中",
-        "objective": "能整理浮力、壓力與推力模型的代數關係，繪製參數圖並說明模型假設及其適用邊界。",
-        "prerequisites": "熟悉牛頓第二定律、代數移項、函數圖形、SI 單位與平均變化率。",
-        "lesson": "將垂直合力寫成 F_net,y=g(ρ_wV_disp−m)，以圖表分析排水體積或總質量改變時的浮沉趨勢，並指出中性浮力對應合力為零。以深度 h 的線性壓差關係討論壓力變化，再以控制體的質量流率和速度差估算推進推力及水流動能增加率。比較模型預測與實際可能存在的流場損失、非定常效應及結構應力集中。",
-        "activity": "用試算表建立自訂參數表，分別改變壓載質量、水深與水流速度差，繪製淨浮力對質量、水壓差對深度、推力對速度差的圖並標註假設。",
-        "challenge": "在排水體積固定的簡化情況下求出中性浮力的總質量，並討論若艇以舵面產生垂直水動力，為何該動態力不能直接等同於壓載造成的靜態浮力裕度改變。"
+        "level": "High School",
+        "objective": "Can organize the algebraic relationships in the buoyancy, pressure, and thrust models, plot parameter relationships, and explain the model assumptions and limits of applicability.",
+        "prerequisites": "Familiar with Newton’s second law, rearranging algebraic equations, function graphs, SI units, and average rates of change.",
+        "lesson": "Write the net vertical force as F_net,y=g(ρ_wV_disp−m), and use graphs to analyze the tendency to float or sink as displaced volume or total mass changes, noting that neutral buoyancy corresponds to zero net force. Discuss pressure variation using the linear relationship between pressure difference and depth h, then use the mass flow rate and velocity difference in a control volume to estimate propulsion thrust and the rate of increase in the water’s kinetic energy. Compare model predictions with possible flow losses, unsteady effects, and structural stress concentrations in practice.",
+        "activity": "Build a made-up parameter table in a spreadsheet, varying ballast mass, water depth, and water-flow velocity difference separately. Plot net buoyancy versus mass, water pressure difference versus depth, and thrust versus velocity difference, and annotate the assumptions.",
+        "challenge": "For the simplified case of fixed displaced volume, find the total mass corresponding to neutral buoyancy. Discuss why, if a submarine generates vertical hydrodynamic forces with control surfaces, this dynamic force cannot be equated directly to the change in static buoyancy margin caused by ballast."
       },
       {
-        "level": "大學",
-        "objective": "能以向量受力、控制體動量方程與微積分描述潛水艇浮沉、承壓界面受力及電力推進的耦合邊界。",
-        "prerequisites": "具備微積分、向量力學、流體靜力學、基本控制體分析與工程單位換算能力。",
-        "lesson": "以向量形式寫出艇體垂直方向的浮力與重力平衡，並將水密度隨深度變化時的浮力表示為體積積分。對觀察窗承壓面，從局部壓力分布積分求合力，說明平面均勻壓差公式只是特例。以控制體動量通量建立推力近似，並追蹤電池電能、馬達軸功率與水流動能之間的能量轉換和損失。",
-        "activity": "建立不含真實設備參數的簡化計算模型，掃描壓載質量和排水體積，繪製垂直合力；再比較理想動量模型與假設效率折減下的能量需求，清楚標示模型而非性能規格。",
-        "challenge": "提出一個含舵面水動力與浮力配平的縱向自由體圖，說明速度趨近零時舵面控制力如何減弱，並界定需要增加哪些狀態量才能分析非定常運動。"
+        "level": "University",
+        "objective": "Can use vector forces, control-volume momentum equations, and calculus to describe submarine buoyancy and sinking, forces on pressure-bearing interfaces, and the coupled limits of electric propulsion.",
+        "prerequisites": "Has skills in calculus, vector mechanics, fluid statics, basic control-volume analysis, and engineering unit conversions.",
+        "lesson": "Express the balance of buoyancy and gravity in the submarine’s vertical direction in vector form, and represent buoyancy as a volume integral when water density varies with depth. For the pressure-bearing surface of an observation window, integrate the local pressure distribution to obtain the resultant force and explain that the uniform pressure-difference formula for a plane surface is only a special case. Develop a thrust approximation using control-volume momentum flux, and track energy conversion and losses among battery electrical energy, motor shaft power, and water-flow kinetic energy.",
+        "activity": "Build a simplified computational model without parameters from real equipment, vary ballast mass and displaced volume, and plot the net vertical force. Then compare the ideal momentum model with the energy requirement under an assumed efficiency reduction, clearly labeling these as model results rather than performance specifications.",
+        "challenge": "Propose a longitudinal free-body diagram that includes control-surface hydrodynamic forces and buoyancy trim. Explain how control force from the control surfaces weakens as speed approaches zero, and identify which additional state variables are needed to analyze unsteady motion."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法與系統辨識思考壓載—浮力—推進耦合，並評估簡化模型的可辨識性與誤差來源。",
-        "prerequisites": "具備流體力學、數值計算、常微分方程、量測不確定度及基本系統辨識概念。",
-        "lesson": "由控制體推進模型與艇體運動方程選取特徵尺度，討論雷諾數等無因次量對流場相似性的限制，避免把理想推力式視為全尺度通用預測。建立含壓載質量變化、排水體積與舵面水動力的低階狀態模型，再以數值積分檢查配平與瞬態響應。設計可觀測量與參數擾動，辨別僅靠深度記錄時浮力改變與外力作用可能無法唯一分離的情形。",
-        "activity": "以合成資料進行參數掃描或最小平方擬合，估計簡化模型中的等效阻尼或推進係數，並用殘差圖、敏感度分析及單位核查呈現數值模型限制。",
-        "challenge": "規劃一項非載人水槽概念驗證研究，說明如何分開量測壓載質量變化、垂直加速度與推進水流，並分析感測偏差、模型結構誤差和參數相關性。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system-identification concepts to examine ballast–buoyancy–propulsion coupling and assess the identifiability and sources of error in simplified models.",
+        "prerequisites": "Has knowledge of fluid mechanics, numerical computation, ordinary differential equations, measurement uncertainty, and basic system-identification concepts.",
+        "lesson": "Select characteristic scales from a control-volume propulsion model and the submarine equations of motion, and discuss how dimensionless quantities such as the Reynolds number limit flow-field similarity, avoiding the assumption that an ideal thrust equation is universally predictive at full scale. Develop a low-order state model incorporating changes in ballast mass, displaced volume, and control-surface hydrodynamic forces, then use numerical integration to examine trim and transient response. Design observable quantities and parameter perturbations to identify cases in which buoyancy changes and external forces cannot be uniquely distinguished using depth records alone.",
+        "activity": "Use synthetic data for parameter sweeps or least-squares fitting to estimate the equivalent damping or thrust coefficient in a simplified model, and use residual plots, sensitivity analysis, and unit checks to demonstrate the limitations of numerical models.",
+        "challenge": "Plan an uncrewed water-tank proof-of-concept study. Explain how to measure changes in ballast mass, vertical acceleration, and propulsive water flow separately, and analyze sensor bias, model-form error, and parameter correlation."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的潛水艇浮力控制或電力推進研究問題，設計驗證路徑並量化不確定度，而不將概念模型誤稱為已驗證載人系統。",
-        "prerequisites": "具備流體與結構耦合建模、實驗設計、統計推論及研究倫理與安全邊界意識；研究方向可依專長調整。",
-        "lesson": "可延伸研究包括壓載水氣兩相流對配平瞬態的影響、艇體與觀察窗承壓界面的多物理場建模，或低速推進器尾流與舵面控制的耦合。針對選定問題建立可反駁假設，交代量測模型、網格或時間步收斂、參數辨識及驗證資料的獨立性。報告結果時以不確定度區間、敏感度與失效情境呈現結論範圍，並明確區分教學概念模型與任何實際載人設備的認證要求。",
-        "activity": "撰寫研究計畫摘要，提出一項非載人、可控風險的台架或水槽實驗，預先規定校正程序、重複次數、誤差傳播方式與模型驗證指標。",
-        "challenge": "比較至少兩種合理的低階模型假設，提出能區分兩者的實驗觀測與統計判準，並說明若資料不足或系統不可辨識，如何限制結論而非外推未經驗證的耐壓、深度或續航性能。"
+        "level": "Doctoral Level",
+        "objective": "Formulate a testable research question about submarine buoyancy control or electric propulsion, design a validation pathway, and quantify uncertainty without misrepresenting a conceptual model as a validated crewed system.",
+        "prerequisites": "Demonstrate competence in coupled fluid–structure modeling, experimental design, statistical inference, and awareness of research ethics and safety boundaries; the research direction can be adapted to the researcher’s expertise.",
+        "lesson": "Possible extensions include studying the effects of two-phase ballast-water flow on trim transients, multiphysics modeling of pressure-bearing interfaces between the hull and observation windows, or coupling between low-speed propeller wakes and rudder control. For the selected problem, formulate a falsifiable hypothesis and specify the measurement model, mesh or time-step convergence, parameter identification, and independence of validation data. Report the scope of the conclusions using uncertainty intervals, sensitivity, and failure scenarios, and clearly distinguish educational conceptual models from the certification requirements for any actual crewed equipment.",
+        "activity": "Write a research proposal abstract for an uncrewed, risk-controlled bench or water-tank experiment, specifying in advance the calibration procedure, number of repetitions, method of error propagation, and model-validation metrics.",
+        "challenge": "Compare at least two reasonable low-order model assumptions, propose experimental observations and statistical criteria that can distinguish between them, and explain how to limit conclusions if data are insufficient or the system is unidentifiable, rather than extrapolating unvalidated pressure-resistance, depth, or endurance performance."
       }
     ]
   }

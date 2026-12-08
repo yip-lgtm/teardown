@@ -1,15 +1,15 @@
 {
   "id": "6-12",
   "chapter": 6,
-  "chapterTitle": "戰爭機械",
-  "name": "導引式飛彈",
-  "detail": "以非功能性、外觀與系統層級為主的概念展示模型。模型呈現細長飛行載具的外殼、穩定面、抽象感測窗、隔離承載艙與狀態顯示部件；不呈現可工作的推進、武器、引信、發射、導引或瞄準構造。動畫僅用於解釋一般載具姿態與訊號/狀態示意，不代表真實武器流程。",
-  "modelFamily": "飛行載具系統層級安全示意模型",
-  "designStatus": "安全示意模型",
+  "chapterTitle": "War machinery",
+  "name": "Guided missile",
+  "detail": "A conceptual display model focused on non-functional appearance and system-level concepts. The model depicts the shell of an elongated flight vehicle, stabilizing surfaces, an abstract sensor window, an isolated payload bay, and status-indicator components. It does not depict functional propulsion, weapons, fuzing, launch, guidance, or targeting structures. Animation is used only to explain general vehicle attitude and illustrative signals/status; it does not represent an actual weapon sequence.",
+  "modelFamily": "System-Level Safety Illustration Model of a Flight Vehicle",
+  "designStatus": "Safety Schematic Model",
   "parts": [
     {
       "id": "outer-shell",
-      "label": "流線外殼",
+      "label": "Streamlined Shell",
       "geometry": "capsule",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#718096",
-      "function": "以中性封閉外形表示載具外部承載與防護殼體；不揭示內部可組裝結構。"
+      "function": "A neutral, enclosed exterior represents the vehicle’s outer load-bearing and protective shell; no internally assemblable structure is revealed."
     },
     {
       "id": "forward-sensor-window",
-      "label": "前端感測示意窗",
+      "label": "Front Sensor Illustration Window",
       "geometry": "sphere",
       "position": [
         2.25,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#4A90A4",
-      "function": "以不透明、無光學細節的外觀標示一般感測器可能所在區域，不呈現感測、導引或瞄準機制。"
+      "function": "An opaque appearance with no optical detail marks a general area where sensors might be located; no sensing, guidance, or targeting mechanisms are depicted."
     },
     {
       "id": "rear-stabilizer",
-      "label": "尾段穩定面組",
+      "label": "Tail Stabilizing Surface Assembly",
       "geometry": "wing",
       "position": [
         -1.55,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#D19A66",
-      "function": "概念性表示尾段外部穩定面，說明外形與氣流作用可影響載具姿態穩定；不表示可動控制面。"
+      "function": "A conceptual representation of external stabilizing surfaces at the tail, illustrating how shape and airflow can affect vehicle attitude stability; it does not represent movable control surfaces."
     },
     {
       "id": "mid-body-panels",
-      "label": "中段外覆面板",
+      "label": "Midsection Outer Panels",
       "geometry": "panel",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0.25
       ],
       "color": "#8DA0AE",
-      "function": "以外覆板件抽象表示外殼表面分區與檢視邊界，並非可拆解的內部安裝圖。"
+      "function": "Outer panels abstractly represent surface divisions and inspection boundaries on the shell; this is not a diagram of detachable internal components."
     },
     {
       "id": "isolated-payload-module",
-      "label": "隔離承載模組示意",
+      "label": "Illustration of an Isolated Payload Module",
       "geometry": "box",
       "position": [
         0.35,
@@ -115,11 +115,11 @@
         0.9
       ],
       "color": "#B7A47A",
-      "function": "以中性、不可運作的封閉模組表示載具內部可被隔離承載的空間概念；不代表彈頭或任何有效載荷設計。"
+      "function": "A neutral, non-functional enclosed module represents the concept of space inside a vehicle that can be isolated for carrying purposes; it does not represent a warhead or any payload design."
     },
     {
       "id": "service-band",
-      "label": "環形服務區標記",
+      "label": "Annular Service-Area Marker",
       "geometry": "torus",
       "position": [
         -0.75,
@@ -137,11 +137,11 @@
         0.55
       ],
       "color": "#D5C9A8",
-      "function": "用環帶標記外殼上的抽象分區，供教學辨識前後段與服務/檢查區域，不表示接合或操作步驟。"
+      "function": "A band marks an abstract section of the shell for teaching purposes, to help identify front and rear sections and service/inspection areas; it does not represent joining or operating steps."
     },
     {
       "id": "status-indicator",
-      "label": "狀態示意燈",
+      "label": "Status Indicator Light",
       "geometry": "disc",
       "position": [
         -0.15,
@@ -159,11 +159,11 @@
         -0.25
       ],
       "color": "#67C587",
-      "function": "僅以燈色脈動示意系統狀態回報的抽象概念；不代表武器待發、啟動或目標鎖定狀態。"
+      "function": "Pulsing light colors illustrate the abstract concept of reporting system status only; they do not represent a weapon being ready to fire, activation, or target lock."
     },
     {
       "id": "aft-cover",
-      "label": "尾端封閉護罩",
+      "label": "Enclosed Tail Cover",
       "geometry": "cone",
       "position": [
         -2.25,
@@ -181,43 +181,43 @@
         0
       ],
       "color": "#596B78",
-      "function": "封閉尾端外觀的防護示意件，用以完整呈現載具輪廓；不含推進器或排放通道細節。"
+      "function": "A protective illustrative component with an enclosed tail appearance, used to complete the vehicle’s outline; it contains no details of propulsion units or exhaust passages."
     }
   ],
   "energyPath": [
-    "外界氣流作用於封閉載具外形與固定穩定面，形成一般性的氣動力與姿態穩定效果。",
-    "感測示意窗只代表資訊可能由外部環境進入抽象感測系統；本模型不模擬或解說實際導引訊號。",
-    "狀態示意燈以脈動表達資訊狀態可被顯示的概念，不代表武器啟動或交戰流程。",
-    "隔離承載模組以封閉外觀表示載荷隔離與安全管理概念；模型中沒有能量釋放、爆炸物或可運作機構。"
+    "External airflow acts on the enclosed vehicle shape and fixed stabilizing surfaces, producing general aerodynamic effects and attitude stability.",
+    "The sensor illustration window represents only the possibility that information could enter an abstract sensing system from the external environment; this model does not simulate or explain actual guidance signals.",
+    "The status indicator light pulses to illustrate the concept that information status can be displayed; it does not represent weapon activation or an engagement sequence.",
+    "The isolated payload module’s enclosed appearance represents the concepts of payload isolation and safety management; the model contains no energy release, explosives, or functional mechanisms."
   ],
-  "principle": "本模型以一般飛行載具的系統概念說明：外殼提供外部承載與防護，外形及固定穩定面與氣流共同影響姿態；感測窗、狀態標記與隔離承載區僅用來辨認抽象的感測、資訊呈現與安全隔離角色。零件採外觀化、封閉化處理，沒有可運作內部結構。動畫只呈現穩定面相對氣流的概念示意、狀態提示，以及外觀零件分離檢視，不呈現發射、推進、爆炸、導引或瞄準流程。",
+  "principle": "This model explains general flight-vehicle system concepts: the shell provides external load-bearing and protection, while the shape and fixed stabilizing surfaces interact with airflow to affect attitude. The sensor window, status marker, and isolated payload area are used only to identify abstract roles in sensing, information display, and safety isolation. Components are represented as enclosed exterior forms, with no functional internal structure. Animation shows only a conceptual illustration of the stabilizing surfaces relative to airflow, status indications, and an exploded view of exterior components; it does not depict launch, propulsion, explosion, guidance, or targeting sequences.",
   "animationStages": [
     {
-      "title": "外形與外部氣流",
-      "explanation": "以平順流線提示外界氣流沿封閉外殼通過；穩定面保持固定，說明外形與外部氣流的基本關係。",
+      "title": "Shape and External Airflow",
+      "explanation": "Smooth flow lines indicate external airflow passing along the enclosed shell; the stabilizing surfaces remain fixed to illustrate the basic relationship between shape and external airflow.",
       "activeParts": [
         "outer-shell",
         "rear-stabilizer"
       ]
     },
     {
-      "title": "感測區域辨識",
-      "explanation": "前端感測示意窗以柔和脈動作為位置提示，僅表示載具可設有感測區域，不顯示訊號處理、導引或瞄準行為。",
+      "title": "Identifying the Sensor Area",
+      "explanation": "The front sensor illustration window pulses gently as a location cue, indicating only that a vehicle may have a sensor area; it does not show signal processing, guidance, or targeting behavior.",
       "activeParts": [
         "forward-sensor-window"
       ]
     },
     {
-      "title": "狀態資訊示意",
-      "explanation": "狀態示意燈短暫明暗變化，呈現抽象資訊回報；其變化不代表武器進入任何操作階段。",
+      "title": "Illustration of Status Information",
+      "explanation": "The status indicator light briefly changes in brightness to illustrate abstract information reporting; these changes do not represent the weapon entering any operational phase.",
       "activeParts": [
         "status-indicator",
         "mid-body-panels"
       ]
     },
     {
-      "title": "隔離承載與外觀檢視",
-      "explanation": "隔離承載模組維持封閉且靜止；外觀部件可在教學檢視模式中分離展示，強調承載、防護與安全隔離的概念，並非實際拆裝程序。",
+      "title": "Isolated Payload and Exterior Inspection",
+      "explanation": "The isolated payload module remains enclosed and stationary; exterior components can be separated for display in an educational inspection mode, emphasizing the concepts of carrying, protection, and safety isolation. This is not an actual disassembly procedure.",
       "activeParts": [
         "isolated-payload-module",
         "service-band",
@@ -272,160 +272,160 @@
     "aft-cover"
   ],
   "learningObjectives": [
-    "辨識外殼、固定穩定面、外覆板件與封閉尾罩在載具外觀及防護層級的不同角色。",
-    "說明一般氣流與載具外形、固定穩定面之間的基本因果關係，並區分此概念示意與實際控制機制。",
-    "理解感測、狀態顯示與隔離承載可作為系統層級功能分類，且本模型未呈現可運作武器構造。"
+    "Identify the distinct roles of the shell, fixed stabilizing surfaces, outer panels, and enclosed tail cover in the vehicle’s exterior appearance and protection.",
+    "Explain the basic causal relationship between general airflow, vehicle shape, and fixed stabilizing surfaces, and distinguish this conceptual illustration from actual control mechanisms.",
+    "Understand that sensing, status display, and isolated payload carrying can be classified as system-level functions, and that this model does not depict functional weapon structures."
   ],
-  "studyQuestion": "在不假設任何武器操作流程的前提下，外殼與固定穩定面如何共同呈現一般載具的氣動穩定概念？模型中的感測示意窗、狀態燈與隔離承載模組各自代表哪一類系統功能，又有哪些實際機制刻意未被呈現？",
-  "caveat": "本件為安全示意模型，僅供一般工程原理與系統分類教學；不是可運作的導引式飛彈，也不代表任何特定實物或已驗證配置。內部承載模組為不可運作的中性封閉體。未提供或暗示武器運作細節、爆炸物/引信、發射、推進、導引或瞄準參數、可組裝內部設計及製作/操作步驟。",
+  "studyQuestion": "Without assuming any weapon operating sequence, how do the shell and fixed stabilizing surfaces together illustrate the concept of general aerodynamic stability in a vehicle? What categories of system function are represented by the model’s sensor illustration window, status light, and isolated payload module, and which actual mechanisms have been deliberately omitted?",
+  "caveat": "This is a safety illustration model intended solely for teaching general engineering principles and system classification; it is not a functional guided missile and does not represent any specific real object or verified configuration. The internal payload module is a non-functional, neutral, enclosed body. No weapon operating details, explosives/fuzes, launch, propulsion, guidance or targeting parameters, assemblable internal designs, or manufacturing/operating steps are provided or implied.",
   "mathCourse": {
     "id": "6-12",
-    "title": "導引式飛彈",
+    "title": "Guided missile",
     "equations": [
       {
-        "name": "動壓模型",
+        "name": "Dynamic pressure model",
         "equation": "q = ½ρv²",
         "variables": [
           {
             "symbol": "q",
-            "meaning": "氣流動壓，表示流動造成的壓力量級",
+            "meaning": "Dynamic pressure of the airflow, indicating the pressure scale associated with the flow",
             "unit": "Pa"
           },
           {
             "symbol": "ρ",
-            "meaning": "周遭流體密度",
+            "meaning": "Density of the surrounding fluid",
             "unit": "kg/m³"
           },
           {
             "symbol": "v",
-            "meaning": "載具相對於周遭流體的速度大小",
+            "meaning": "Magnitude of the vehicle’s velocity relative to the surrounding fluid",
             "unit": "m/s"
           }
         ],
-        "assumptions": "適用於可視為連續介質的低速、近似不可壓縮流動，且 v 是相對流速；高速可壓縮流、強烈非定常流或稀薄氣體下，不能單靠此式完整描述氣動狀態。此式只說明外界氣流與封閉外殼／固定穩定面所處流動強度的關係，不代表特定載具性能。",
+        "assumptions": "Applicable to low-speed, approximately incompressible flows that can be treated as a continuum, where v is the relative flow velocity. This equation alone cannot fully describe the aerodynamic state in high-speed compressible flows, strongly unsteady flows, or rarefied gases. It only describes the relationship between the external airflow and the flow intensity around a closed shell/fixed stabilizing surfaces; it does not represent the performance of any specific vehicle.",
         "workedExample": {
-          "question": "教學假想氣流密度為 1.2 kg/m³、相對流速為 10 m/s，動壓約為多少？",
+          "question": "In a hypothetical teaching example, the airflow density is 1.2 kg/m³ and the relative flow speed is 10 m/s. What is the approximate dynamic pressure?",
           "steps": [
-            "代入 q = ½ρv²：q = 0.5 × 1.2 kg/m³ × (10 m/s)²。",
-            "先算 10² = 100 m²/s²，再算 q = 60 kg/(m·s²) = 60 Pa。"
+            "Substitute into q = ½ρv²: q = 0.5 × 1.2 kg/m³ × (10 m/s)².",
+            "First calculate 10² = 100 m²/s², then calculate q = 60 kg/(m·s²) = 60 Pa."
           ],
-          "answer": "動壓為 60 Pa；此為自訂教學數值，不是特定實物參數。"
+          "answer": "The dynamic pressure is 60 Pa; this is an illustrative teaching value, not a parameter of any specific real object."
         }
       },
       {
-        "name": "氣動力尺度模型",
+        "name": "Aerodynamic force scaling model",
         "equation": "F = q C A",
         "variables": [
           {
             "symbol": "F",
-            "meaning": "沿所選方向的氣動力分量大小",
+            "meaning": "Magnitude of the aerodynamic force component along the selected direction",
             "unit": "N"
           },
           {
             "symbol": "q",
-            "meaning": "動壓",
+            "meaning": "Dynamic pressure",
             "unit": "Pa"
           },
           {
             "symbol": "C",
-            "meaning": "與外形、姿態及流況相關的無因次力係數",
+            "meaning": "Dimensionless force coefficient related to the shape, orientation, and flow conditions",
             "unit": "1"
           },
           {
             "symbol": "A",
-            "meaning": "選定的參考面積",
+            "meaning": "Selected reference area",
             "unit": "m²"
           }
         ],
-        "assumptions": "這是以動壓、無因次係數與參考面積表示氣動力的準穩態尺度模型；係數須對應所選力方向、幾何與流況，並非普適常數。若流況、姿態或幾何改變，係數可能改變；本式不提供特定載具係數、效能估算或設計最佳化。",
+        "assumptions": "This is a quasi-steady scaling model that expresses aerodynamic force in terms of dynamic pressure, a dimensionless coefficient, and a reference area. The coefficient must correspond to the selected force direction, geometry, and flow conditions; it is not a universal constant. If the flow conditions, orientation, or geometry change, the coefficient may change. This equation does not provide coefficients for any specific vehicle, performance estimates, or design optimization.",
         "workedExample": {
-          "question": "假設一個抽象外形的教學氣動力分量模型中 q = 60 Pa、C = 0.20、A = 0.030 m²，力的大小為何？",
+          "question": "In an aerodynamic force-component model for an abstract shape, suppose q = 60 Pa, C = 0.20, and A = 0.030 m². What is the magnitude of the force?",
           "steps": [
-            "使用 F = qCA，代入 F = 60 Pa × 0.20 × 0.030 m²。",
-            "計算得 F = 0.36 Pa·m²；由 1 Pa·m² = 1 N，故 F = 0.36 N。"
+            "Use F = qCA and substitute F = 60 Pa × 0.20 × 0.030 m².",
+            "The calculation gives F = 0.36 Pa·m²; since 1 Pa·m² = 1 N, F = 0.36 N."
           ],
-          "answer": "此抽象教學模型的氣動力分量為 0.36 N；數值僅供練習，不代表真實載具。"
+          "answer": "The aerodynamic force component in this abstract teaching model is 0.36 N; this value is for practice only and does not represent a real vehicle."
         }
       },
       {
-        "name": "剛體姿態轉動方程",
+        "name": "Rigid-body attitude rotation equation",
         "equation": "τ = Iα",
         "variables": [
           {
             "symbol": "τ",
-            "meaning": "繞固定主軸的合外力矩",
+            "meaning": "Net external moment about a fixed principal axis",
             "unit": "N·m"
           },
           {
             "symbol": "I",
-            "meaning": "剛體對該軸的轉動慣量",
+            "meaning": "Moment of inertia of the rigid body about that axis",
             "unit": "kg·m²"
           },
           {
             "symbol": "α",
-            "meaning": "繞該軸的角加速度",
+            "meaning": "Angular acceleration about that axis",
             "unit": "rad/s²"
           }
         ],
-        "assumptions": "適用於繞固定主軸、轉動慣量近似不變的剛體，並以該軸上的合力矩描述角加速度；一般三維姿態運動需使用向量形式的角動量方程，且可能須納入慣量耦合。外殼與固定穩定面的概念可用來討論外力矩如何影響姿態，不代表模型具有可動控制面或任何實際導引機制。",
+        "assumptions": "Applicable to a rigid body rotating about a fixed principal axis with an approximately constant moment of inertia, with angular acceleration described by the net moment about that axis. General three-dimensional attitude motion requires the vector form of the angular momentum equation and may require accounting for inertia coupling. The concepts of a shell and fixed stabilizing surfaces can be used to discuss how external moments affect attitude; they do not imply that the model has movable control surfaces or any actual guidance mechanism.",
         "workedExample": {
-          "question": "一個假想剛體的主軸轉動慣量為 0.12 kg·m²，承受 0.024 N·m 的合力矩，角加速度為何？",
+          "question": "A hypothetical rigid body has a principal-axis moment of inertia of 0.12 kg·m² and is subjected to a net moment of 0.024 N·m. What is its angular acceleration?",
           "steps": [
-            "由 τ = Iα 得 α = τ/I。",
-            "代入 α = 0.024 N·m ÷ 0.12 kg·m² = 0.20 s⁻²，等同 0.20 rad/s²。"
+            "From τ = Iα, we obtain α = τ/I.",
+            "Substitute α = 0.024 N·m ÷ 0.12 kg·m² = 0.20 s⁻², equivalent to 0.20 rad/s²."
           ],
-          "answer": "角加速度為 0.20 rad/s²；此為自訂剛體教學例，不是特定實物參數。"
+          "answer": "The angular acceleration is 0.20 rad/s²; this is a made-up rigid-body teaching example, not a parameter of any specific real object."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出流線外殼、固定尾段穩定面、前端感測示意窗與狀態示意燈，並用觀察描述氣流與外形的關係。",
-        "prerequisites": "具備觀察物體形狀、方向與快慢的日常經驗，無須先備公式。",
-        "lesson": "觀察安全示意模型，辨認外殼如何形成封閉輪廓，固定穩定面則是外部形狀的一部分。用紙片置於微弱氣流旁觀察偏轉，討論氣流會對物體施力，但模型沒有可運作推進、導引或瞄準機構。感測窗、隔離承載模組與狀態燈分別是位置、封閉空間與資訊顯示的抽象標記。",
-        "activity": "用紙板剪出不同外形，在桌面風扇的低風量、遠距離下觀察紙片偏移方向，並畫出外殼與固定面的簡單示意圖；不製作或投擲任何飛行物。",
-        "challenge": "不計算數值，說明若氣流變強，物體受到的推動感可能如何改變，並指出這是一般觀察而非特定載具的性能結論。"
+        "level": "Elementary School",
+        "objective": "Can identify the streamlined shell, fixed tail stabilizing surfaces, illustrative front sensor window, and status indicator lights, and describe the relationship between airflow and shape through observation.",
+        "prerequisites": "Everyday experience observing the shape, direction, and speed of objects; no prior knowledge of formulas is required.",
+        "lesson": "Observe a safe illustrative model and identify how the shell forms a closed outline, while the fixed stabilizing surfaces are part of its external shape. Place a sheet of paper near a gentle airflow and observe its deflection; discuss how airflow exerts force on objects, while noting that the model has no operational propulsion, guidance, or aiming mechanisms. The sensor window, isolated payload module, and status lights are abstract markers for location, an enclosed space, and information display, respectively.",
+        "activity": "Cut different shapes out of cardboard. Using a table fan on a low setting from a distance, observe the direction in which the paper shifts, and draw a simple diagram of the shell and fixed surfaces; do not make or throw any flying objects.",
+        "challenge": "Without calculating numerical values, explain how the apparent push on an object might change if the airflow becomes stronger, and point out that this is a general observation, not a performance conclusion about any specific vehicle."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與代入計算動壓和簡單氣動力尺度，並辨識單位及模型假設。",
-        "prerequisites": "理解平方、比例、基本代數代入，並能使用 kg、m、s、N 與 Pa 等單位。",
-        "lesson": "引入動壓 q = ½ρv²，說明在密度固定時，速度加倍會使動壓變為四倍。再以 F = qCA 估算抽象外形在選定參考面積上的力分量，並把 C 視為依外形與流況而異的無因次量。強調這些式子是一般流體力學教學模型，不提供真實載具的係數或性能。",
-        "activity": "使用自訂的密度、速度、係數與面積資料表，分別計算 q 與 F，檢查每一步量綱，並以表格比較只改變速度或面積時的結果。",
-        "challenge": "在密度與其他條件不變時，推算速度增加 50% 對動壓的倍率影響，並解釋為何不能假設氣動力係數永遠不變。"
+        "level": "Middle School",
+        "objective": "Can use proportionality and substitution to calculate dynamic pressure and simple aerodynamic force scales, and identify units and model assumptions.",
+        "prerequisites": "Understand squares, proportionality, and basic algebraic substitution, and be able to use units such as kg, m, s, N, and Pa.",
+        "lesson": "Introduce dynamic pressure q = ½ρv² and explain that, at constant density, doubling the speed quadruples the dynamic pressure. Then use F = qCA to estimate the force component on an abstract shape over a selected reference area, treating C as a dimensionless quantity that depends on the shape and flow conditions. Emphasize that these equations are general fluid-mechanics teaching models and do not provide coefficients or performance data for real vehicles.",
+        "activity": "Use a table of made-up density, speed, coefficient, and area values to calculate q and F separately, check the dimensions at every step, and use a table to compare the results when only speed or area is changed.",
+        "challenge": "With density and all other conditions held constant, determine the factor by which dynamic pressure changes when speed increases by 50%, and explain why the aerodynamic force coefficient cannot be assumed to remain constant."
       },
       {
-        "level": "高中",
-        "objective": "能整理氣動力與單軸轉動的代數關係，繪製變因圖表並說明固定穩定面造成力矩的概念。",
-        "prerequisites": "熟悉比例函數、平方關係、向量方向、力矩與基礎圖表判讀。",
-        "lesson": "由 q = ½ρv² 和 F = qCA 建立從流速、動壓到力分量的計算鏈，檢查 Pa·m² 與 N 等價。再使用 τ = Iα 說明力的作用線若不通過質心，可能形成使剛體轉動的力矩；固定穩定面只作一般外形與氣流作用的示意。以圖表比較速度平方項與力矩／角加速度的比例，並討論穩態、不可壓縮及固定主軸等近似限制。",
-        "activity": "以試算表建立自訂參數的 q-v 與 F-v 曲線，另以固定 I 的 τ-α 圖檢查線性關係；在圖旁註記哪些量是假設固定、哪些模型條件可能失效。",
-        "challenge": "給定一個抽象模型的 q、C、A、I 與力臂，先由力求力矩，再求單軸角加速度，並用文字說明此串接計算無法代表真實姿態控制。"
+        "level": "High School",
+        "objective": "Can organize the algebraic relationships for aerodynamic force and single-axis rotation, plot variable relationships, and explain the concept of fixed stabilizing surfaces generating a moment.",
+        "prerequisites": "Familiarity with proportional functions, squared relationships, vector directions, moments, and basic graph interpretation.",
+        "lesson": "Use q = ½ρv² and F = qCA to establish a calculation chain from flow speed to dynamic pressure to force component, and check the equivalence of Pa·m² and N. Then use τ = Iα to explain that if a force’s line of action does not pass through the center of mass, it may create a moment that causes the rigid body to rotate; fixed stabilizing surfaces are only an illustration of general shape and airflow interaction. Use graphs to compare the speed-squared term with the proportional relationships between moment and angular acceleration, and discuss the limitations of assumptions such as steady flow, incompressibility, and a fixed principal axis.",
+        "activity": "Use a spreadsheet to create q-v and F-v curves with made-up parameters, and separately use a τ-α plot with fixed I to check the linear relationship; annotate beside the graphs which quantities are assumed fixed and which model conditions may fail.",
+        "challenge": "Given q, C, A, I, and a moment arm for an abstract model, first calculate the moment from the force, then calculate the single-axis angular acceleration, and explain in words why this chained calculation cannot represent real attitude control."
       },
       {
-        "level": "大學",
-        "objective": "能以向量力矩與微積分觀點建立簡化剛體姿態模型，並界定氣動準穩態模型的適用範圍。",
-        "prerequisites": "具備微積分、向量運算、牛頓力學、轉動慣量與基礎流體力學知識。",
-        "lesson": "將力矩寫成 τ = r × F，並將單軸 τ = Iα 視為固定主軸、慣量不變時的簡化。以 q = ½ρv² 及 F = qCA 連結流況和力尺度，再討論係數可能隨姿態、雷諾數或可壓縮性變化。可由 α = dω/dt 進一步積分建立概念性姿態響應，但不得把固定穩定面示意誤解為可動控制機制。",
-        "activity": "用自訂低速流場與簡化幾何，寫出單軸角速度微分方程並以數值積分比較兩種假設力矩；檢查步長、量綱與固定主軸近似。",
-        "challenge": "說明三維轉動中為何單一標量 τ = Iα 可能不足，並提出將外形氣動力、力臂及剛體慣量納入向量模型所需的狀態變數。"
+        "level": "University",
+        "objective": "Can develop a simplified rigid-body attitude model using vector moments and calculus, and define the applicability of a quasi-steady aerodynamic model.",
+        "prerequisites": "Knowledge of calculus, vector operations, Newtonian mechanics, moments of inertia, and basic fluid mechanics.",
+        "lesson": "Write the moment as τ = r × F, and treat single-axis τ = Iα as a simplification for a fixed principal axis and constant moment of inertia. Use q = ½ρv² and F = qCA to link flow conditions to force scale, then discuss how the coefficient may vary with orientation, Reynolds number, or compressibility. Integrate further from α = dω/dt to establish a conceptual attitude response, but do not mistake the illustration of fixed stabilizing surfaces for a movable control mechanism.",
+        "activity": "Using a made-up low-speed flow field and simplified geometry, write a single-axis angular-velocity differential equation and use numerical integration to compare two assumed moments; check the time step, dimensions, and fixed-principal-axis approximation.",
+        "challenge": "Explain why a single scalar equation, τ = Iα, may be insufficient for three-dimensional rotation, and identify the state variables needed for a vector model incorporating the aerodynamic force on the shape, moment arm, and rigid-body inertia."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法與系統辨識規劃安全的抽象氣動—姿態研究，並量化模型適用性。",
-        "prerequisites": "具備流體力學、剛體動力學、常微分方程、數值分析及實驗誤差基礎。",
-        "lesson": "以雷諾數與馬赫數等無因次量判斷黏性及可壓縮效應是否可能使簡化動壓／係數模型失準，避免把單一 C 當成普遍常數。將抽象剛體姿態方程離散化時，檢查數值步長、穩定性與參數敏感度。可用非武器化、低速教學模型辨識簡化力矩係數，並清楚區分量測結果、模型假設與外推範圍。",
-        "activity": "設計不含推進或導引的桌上低速風流示範，對非敏感的抽象外形量測力或角偏轉，使用重複試驗與簡單回歸估計教學模型參數，並記錄儀器解析度。",
-        "challenge": "比較準穩態係數模型與含時間延遲的簡化模型，提出可辨識性檢查、交叉驗證方法，以及在何種無因次流況下應停止外推。"
+        "level": "Graduate School",
+        "objective": "Can plan safe, abstract aerodynamic-attitude studies using dimensional analysis, numerical methods, and system identification, and quantify model applicability.",
+        "prerequisites": "Background in fluid mechanics, rigid-body dynamics, ordinary differential equations, numerical analysis, and experimental error.",
+        "lesson": "Use dimensionless quantities such as Reynolds number and Mach number to judge whether viscous and compressibility effects may make a simplified dynamic-pressure/coefficient model inaccurate, and avoid treating a single C as a universal constant. When discretizing abstract rigid-body attitude equations, check the numerical time step, stability, and parameter sensitivity. Simplified moment coefficients may be identified using non-weaponized, low-speed teaching models; clearly distinguish measurement results, model assumptions, and the range of extrapolation.",
+        "activity": "Design a low-speed tabletop airflow demonstration without propulsion or guidance, measure force or angular deflection for a non-sensitive abstract shape, use repeated trials and simple regression to estimate teaching-model parameters, and record instrument resolution.",
+        "challenge": "Compare a quasi-steady coefficient model with a simplified model that includes time delay; propose identifiability checks and cross-validation methods, and specify the dimensionless flow conditions beyond which extrapolation should stop."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證且安全的研究問題，設計實驗或模型比較方案，並以不確定度與可重現性評估結論。",
-        "prerequisites": "具備進階流體與剛體動力學、模型選擇、實驗設計、統計推論及不確定度傳播能力；研究路徑可依專長調整。",
-        "lesson": "研究問題可聚焦於固定穩定面與封閉外殼在低速抽象模型中的非定常力矩、姿態耦合，或感測／狀態示意如何在系統圖中被正確區分為資訊功能而非致動功能。以方程、數值模擬與可重複實驗互相驗證，對流速、密度、幾何量測、力矩與慣量的不確定度作傳播分析。可延伸比較不同降階模型或辨識策略，但研究範圍應維持一般工程教育，不觸及武器導引、推進、效能或操作。",
-        "activity": "提出一份預先註冊式研究計畫，包含可否證假說、低速非武器化測試物、量測校正、樣本重複、模型基線、誤差預算及資料公開格式，並安排實驗與數值結果的獨立交叉驗證。",
-        "challenge": "發展一項可延伸的研究方向，例如低階氣動—姿態耦合模型的可信度界限或感測狀態顯示的系統抽象表示；說明潛在混淆變因、參數可識別性、統計不確定度及何種證據足以支持或否定主張。"
+        "level": "Doctoral Level",
+        "objective": "Can propose a verifiable and safe research question, design an experiment or model-comparison plan, and evaluate conclusions in terms of uncertainty and reproducibility.",
+        "prerequisites": "Demonstrate advanced capabilities in fluid and rigid-body dynamics, model selection, experimental design, statistical inference, and uncertainty propagation; the research path may be tailored to areas of expertise.",
+        "lesson": "The research question may focus on unsteady moments and attitude coupling of fixed stabilizing surfaces and an enclosed shell in a low-speed abstract model, or on how sensor/state representations are correctly distinguished in a system diagram as information functions rather than actuation functions. Validate equations, numerical simulations, and reproducible experiments against one another, and analyze the propagation of uncertainty in flow speed, density, geometric measurements, moments, and inertia. The work may be extended to compare different reduced-order models or identification strategies, but its scope should remain within general engineering education and must not address weapon guidance, propulsion, performance, or operation.",
+        "activity": "Propose a preregistered-style research plan that includes falsifiable hypotheses, a low-speed non-weaponized test article, measurement calibration, sample replication, a model baseline, an error budget, and a data-release format, with independent cross-validation between experimental and numerical results.",
+        "challenge": "Develop an extensible research direction, such as confidence bounds for a low-order aerodynamic–attitude coupling model or a systems-level abstract representation of sensor-state displays; describe potential confounding variables, parameter identifiability, statistical uncertainty, and what evidence would be sufficient to support or reject the claim."
       }
     ]
   }

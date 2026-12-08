@@ -1,15 +1,15 @@
 {
   "id": "3-8",
   "chapter": 3,
-  "chapterTitle": "工廠生產機械",
-  "name": "捆線機",
-  "detail": "以單束物料的環繞式金屬線捆紮循環為主題，展示線材由供線、導線、張緊到扭結並切斷的因果流程。模型採前方開口的工作台配置，捆紮線環繞置於台面的物料束；各部件以不同形體和顏色辨識，著重捆綁機構，不描繪無關的工廠產線。",
-  "modelFamily": "環繞式供線—張緊—扭結捆紮機構",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Factory Production Machinery",
+  "name": "Wire Tying Machine",
+  "detail": "Focus on a single bundle’s surrounding-wire tying cycle, showing the causal sequence from wire feeding and guiding through tensioning, twisting, and cutting. The model uses a workbench with an open front, with the tying wire looped around a bundle placed on the bench. Distinguish the components by shape and color, emphasizing the tying mechanism and omitting unrelated factory production lines.",
+  "modelFamily": "Surrounding-Wire Feed–Tension–Twist Tying Mechanism",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "frame",
-      "label": "承載機架",
+      "label": "Supporting Frame",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#526579",
-      "function": "承托工作台及捆線機構，提供穩定的反力基準；中央留出物料束的放置區。"
+      "function": "Supports the workbench and wire-tying mechanism, providing a stable reaction-force reference; the center is left open for placing the material bundle."
     },
     {
       "id": "wire_spool",
-      "label": "捆線卷盤",
+      "label": "Tying-Wire Reel",
       "geometry": "disc",
       "position": [
         -1.25,
@@ -49,11 +49,11 @@
         -0.7
       ],
       "color": "#D7A84B",
-      "function": "收納連續捆線，卷盤轉動時放出線材；其位置在機架後側，線材由此進入供線路徑。"
+      "function": "Stores continuous tying wire and releases it as the reel rotates; located at the rear of the frame, it feeds the wire into the supply path."
     },
     {
       "id": "feed_rollers",
-      "label": "送線滾輪組",
+      "label": "Wire-Feed Roller Assembly",
       "geometry": "cylinder",
       "position": [
         -0.72,
@@ -71,11 +71,11 @@
         -0.45
       ],
       "color": "#55A6A2",
-      "function": "夾持並牽引卷盤放出的線材，將線材送往工作區；滾輪轉動方向決定放線方向。"
+      "function": "Grips and pulls wire released from the reel, feeding it to the work area; the direction of roller rotation determines the feed direction."
     },
     {
       "id": "tensioner",
-      "label": "張線導輪",
+      "label": "Tensioning Guide Roller",
       "geometry": "cylinder",
       "position": [
         -0.28,
@@ -93,11 +93,11 @@
         -0.65
       ],
       "color": "#7FC7B5",
-      "function": "使送入的線材轉向並維持張力，降低鬆弛；線材張緊後才能貼合物料束並供扭結頭可靠抓持。"
+      "function": "Redirects the incoming wire and maintains tension to reduce slack; the wire must be tensioned before it can conform to the bundle and be reliably gripped by the twisting head."
     },
     {
       "id": "guide_loop",
-      "label": "環繞導線架",
+      "label": "Surrounding-Wire Guide Frame",
       "geometry": "torus",
       "position": [
         0,
@@ -115,11 +115,11 @@
         0.35
       ],
       "color": "#E0C15A",
-      "function": "在物料束周圍形成線材通行的環形路徑，使線材可被送到工作區另一側並回到扭結位置；它是導向件，不是會自行收緊的活動夾具。"
+      "function": "Creates a loop-shaped path for the wire around the bundle, allowing it to be fed to the other side of the work area and back to the twisting position; it is a guide, not a moving clamp that tightens the wire by itself."
     },
     {
       "id": "bundle_table",
-      "label": "物料承放台",
+      "label": "Material Support Table",
       "geometry": "panel",
       "position": [
         0,
@@ -137,11 +137,11 @@
         1.15
       ],
       "color": "#8795A1",
-      "function": "支承待捆物料束並定位於導線環中央；台面本身不負責送線或扭結。"
+      "function": "Supports the material bundle to be tied and positions it at the center of the guide loop; the table itself does not feed or twist the wire."
     },
     {
       "id": "twist_head",
-      "label": "夾線扭結頭",
+      "label": "Wire-Gripping and Twisting Head",
       "geometry": "cylinder",
       "position": [
         0.98,
@@ -159,11 +159,11 @@
         0.45
       ],
       "color": "#C96F4A",
-      "function": "在導線環回線的交會處夾住線材兩端並繞轉，使兩端互相扭結固定；張緊後才執行扭結。"
+      "function": "At the intersection where the wire returns along the guide loop, grips both wire ends and rotates to twist them together; twisting is performed only after tensioning."
     },
     {
       "id": "cutter_clamp",
-      "label": "切線與夾線組",
+      "label": "Wire-Cutting and Clamping Assembly",
       "geometry": "box",
       "position": [
         1.28,
@@ -181,20 +181,20 @@
         0.45
       ],
       "color": "#B74E55",
-      "function": "扭結完成後夾持成品側線段並切斷供線側線材，避免已完成的捆紮鬆脫，並為下一循環留下可供牽引的線頭。"
+      "function": "After twisting is complete, grips the finished-bundle-side wire segment and cuts the supply-side wire, preventing the completed tie from loosening while leaving a wire end that can be pulled in the next cycle."
     }
   ],
   "energyPath": [
-    "外部驅動能量使送線滾輪轉動，從捆線卷盤牽引線材。",
-    "線材經張線導輪校正方向並建立張力，再沿環繞導線架繞過物料束。",
-    "線材回到交會位置後，夾線扭結頭抓住兩端；張力使線環貼緊物料束。",
-    "扭結頭將兩端扭合成結，切線與夾線組隨後夾持並切斷供線側線材，完成一束捆紮。"
+    "External drive power turns the feed rollers, pulling wire from the tying-wire reel.",
+    "The wire passes over the tensioning guide roller to correct its direction and establish tension, then follows the surrounding-wire guide frame around the bundle.",
+    "When the wire returns to the intersection, the twisting head grips both ends; the tension causes the loop to fit tightly around the bundle.",
+    "The twisting head twists the ends together into a knot. The wire-cutting and clamping assembly then grips and cuts the supply-side wire, completing the tie around one bundle."
   ],
-  "principle": "本模型說明環繞式捆線的基本因果：送線滾輪先從卷盤取線，張線導輪使線路轉向並保持張力，導線架則把線材引至物料束周圍。線材兩端回到同一交會區後，扭結頭夾持並旋轉，使兩端互相纏繞；扭結建立固定後才由切線與夾線組夾持成品側並切斷供線側。若先切斷或張力不足，線環可能鬆脫，故先送線、繞束、張緊、扭結，最後切斷的順序不可顛倒。",
+  "principle": "This model explains the basic cause-and-effect sequence of surrounding-wire tying: the feed rollers first draw wire from the reel, the tensioning guide roller redirects the wire and maintains tension, and the guide frame routes it around the bundle. When both wire ends return to the same intersection, the twisting head grips and rotates them so they wind around each other. Only after the twist secures the tie does the wire-cutting and clamping assembly grip the finished-bundle side and cut the supply side. If the wire is cut first or tension is insufficient, the loop may loosen. Therefore, the sequence—feed, loop around the bundle, tension, twist, and finally cut—must not be reversed.",
   "animationStages": [
     {
-      "title": "送線與導入",
-      "explanation": "捆線卷盤供出線材，送線滾輪牽引線材通過張線導輪；此時扭結頭與切線組保持待機，物料束固定在承放台上。",
+      "title": "Feeding and Guiding",
+      "explanation": "The tying-wire reel supplies wire, and the feed rollers pull it through the tensioning guide roller. At this stage, the twisting head and cutting assembly remain on standby, while the bundle is secured on the support table.",
       "activeParts": [
         "wire_spool",
         "feed_rollers",
@@ -202,8 +202,8 @@
       ]
     },
     {
-      "title": "環繞物料束",
-      "explanation": "線材沿環繞導線架的路徑繞過物料束並回到交會區；導線架只負責導引，線材由送線機構推送，不能把導線架表現成主動旋轉的捆帶環。",
+      "title": "Looping Around the Bundle",
+      "explanation": "The wire follows the surrounding-wire guide frame around the bundle and returns to the intersection; the frame only guides the wire, which is pushed by the feed mechanism. Do not depict the guide frame as an actively rotating tying ring.",
       "activeParts": [
         "feed_rollers",
         "tensioner",
@@ -212,8 +212,8 @@
       ]
     },
     {
-      "title": "張緊與扭結",
-      "explanation": "送線停止後建立所需張力，扭結頭夾住回線與供線端並繞轉，使線環收緊貼合物料束，再將兩端扭成固定結。",
+      "title": "Tensioning and Twisting",
+      "explanation": "After feeding stops, the required tension is established. The twisting head grips the returning wire and supply end and rotates, tightening the loop against the bundle before twisting the ends into a secure knot.",
       "activeParts": [
         "tensioner",
         "twist_head",
@@ -221,8 +221,8 @@
       ]
     },
     {
-      "title": "夾持切斷與復位",
-      "explanation": "扭結完成後，切線與夾線組先夾持成品側，再切斷供線側；扭結頭釋放，供線端保留以便下一循環重新送線。",
+      "title": "Clamping, Cutting, and Resetting",
+      "explanation": "After twisting is complete, the wire-cutting and clamping assembly first grips the finished-bundle side, then cuts the supply side. The twisting head releases, leaving the supply end available for feeding in the next cycle.",
       "activeParts": [
         "cutter_clamp",
         "twist_head",
@@ -298,180 +298,180 @@
     "cutter_clamp"
   ],
   "learningObjectives": [
-    "能依線材路徑指出卷盤、送線滾輪、張線導輪與環繞導線架各自的功能及先後關係。",
-    "能解釋張力為何必須在扭結前建立，以及扭結如何把線環固定在物料束外。",
-    "能說明切線組為何要在扭結完成後夾持並切斷供線側，而非在張緊前切斷。"
+    "Can identify the functions of the reel, feed rollers, tensioning guide roller, and surrounding-wire guide frame, and explain their order based on the wire path.",
+    "Can explain why tension must be established before twisting and how twisting secures the loop around the outside of the bundle.",
+    "Can explain why the cutting assembly must grip and cut the supply side after twisting is complete, rather than cutting before tensioning."
   ],
-  "studyQuestion": "若捆線已繞過物料束，但張線導輪未能建立足夠張力，扭結頭即使完成旋轉，成品可能出現什麼問題？請依線材路徑說明原因，並指出正確的修正步驟順序。",
-  "caveat": "此為用於教學的概念工程模型，以常見環繞式線材捆紮原理構造；未指定或宣稱對應某一現售機型、專利機構或歷史實物。實際設備的供線、導線、張緊、扭結與切斷機構可能不同，且此模型不含防護罩、感測器及安全聯鎖，不可作為操作或製造圖。",
+  "studyQuestion": "If the tying wire has looped around the bundle but the tensioning guide roller has not established sufficient tension, what problem might occur in the finished tie even if the twisting head completes its rotation? Explain the cause by tracing the wire path, and identify the correct sequence of corrective steps.",
+  "caveat": "This is a conceptual engineering model for teaching, based on common surrounding-wire tying principles. It is not specified or claimed to correspond to any currently marketed machine, patented mechanism, or historical artifact. Actual equipment may use different wire-feeding, guiding, tensioning, twisting, and cutting mechanisms. This model does not include guards, sensors, or safety interlocks and must not be used as an operating or manufacturing drawing.",
   "mathCourse": {
     "id": "3-8",
-    "title": "捆線機",
+    "title": "Wire tying machine",
     "equations": [
       {
-        "name": "導輪包角的張力比（絞盤方程）",
+        "name": "Tension ratio over a guide-wheel wrap angle (capstan equation)",
         "equation": "T₂ / T₁ = e^(μθ)",
         "variables": [
           {
             "symbol": "T₁",
-            "meaning": "線材進入導輪一側的張力",
+            "meaning": "Tension on the side where the wire enters the guide wheel",
             "unit": "N"
           },
           {
             "symbol": "T₂",
-            "meaning": "線材離開導輪一側的張力",
+            "meaning": "Tension on the side where the wire leaves the guide wheel",
             "unit": "N"
           },
           {
             "symbol": "μ",
-            "meaning": "線材與導輪接觸面的有效摩擦係數（無因次）",
+            "meaning": "Effective coefficient of friction between the wire and guide-wheel contact surface (dimensionless)",
             "unit": "1"
           },
           {
             "symbol": "θ",
-            "meaning": "線材與導輪的接觸包角",
+            "meaning": "Wrap angle of contact between the wire and guide wheel",
             "unit": "rad"
           }
         ],
-        "assumptions": "適用於柔性線材繞過固定圓柱導輪、接觸摩擦均勻且接近滑動臨界的理想模型；捆線機中的實際滾輪可能轉動、具有軸承阻力或夾持作用，故此式不能直接代表其實際張力，也不描述線材彈性或動態振動。",
+        "assumptions": "Applies to an ideal model of a flexible wire wrapped around a fixed cylindrical guide wheel, with uniform contact friction and conditions close to impending slip. Actual rollers in a wire tying machine may rotate, have bearing resistance, or grip the wire, so this equation cannot directly represent their actual tension. It also does not describe wire elasticity or dynamic vibration.",
         "workedExample": {
-          "question": "假設一條教學用線材繞過固定導輪，μ = 0.20、θ = 1.50 rad，低張力側 T₁ = 2.00 N。按理想絞盤模型，高張力側約為多少？",
+          "question": "Suppose a wire used in a teaching example is wrapped around a fixed guide wheel, with μ = 0.20, θ = 1.50 rad, and low-side tension T₁ = 2.00 N. According to the ideal capstan model, what is the approximate high-side tension?",
           "steps": [
-            "代入張力比：T₂ = T₁e^(μθ) = 2.00 N × e^(0.20×1.50)。",
-            "計算指數 0.30，e^0.30 ≈ 1.350；因此 T₂ ≈ 2.00 N × 1.350 = 2.70 N。"
+            "Substitute into the tension-ratio equation: T₂ = T₁e^(μθ) = 2.00 N × e^(0.20×1.50).",
+            "Calculate the exponent as 0.30; e^0.30 ≈ 1.350. Therefore, T₂ ≈ 2.00 N × 1.350 = 2.70 N."
           ],
-          "answer": "理想模型估得 T₂ ≈ 2.70 N；這是自訂教學數值，不代表特定捆線機性能。"
+          "answer": "The ideal model estimates T₂ ≈ 2.70 N. This is an illustrative value chosen for teaching and does not represent the performance of any particular wire tying machine."
         }
       },
       {
-        "name": "線材的線性彈性伸長（胡克定律）",
-        "equation": "F = kΔL；ΔL = FL / (EA)",
+        "name": "Linear elastic extension of a wire (Hooke’s law)",
+        "equation": "F = kΔL;ΔL = FL / (EA)",
         "variables": [
           {
             "symbol": "F",
-            "meaning": "線材軸向拉力",
+            "meaning": "Axial tension in the wire",
             "unit": "N"
           },
           {
             "symbol": "k",
-            "meaning": "指定線段的等效軸向彈簧常數",
+            "meaning": "Equivalent axial spring constant of a specified wire segment",
             "unit": "N/m"
           },
           {
             "symbol": "ΔL",
-            "meaning": "線材相對未受力長度的伸長量",
+            "meaning": "Extension of the wire relative to its unstressed length",
             "unit": "m"
           },
           {
             "symbol": "L",
-            "meaning": "未受力線段長度",
+            "meaning": "Unstressed length of the wire segment",
             "unit": "m"
           },
           {
-            "symbol": "E、A",
-            "meaning": "線材楊氏模數與截面積；在均勻、線彈性桿模型中 k = EA/L",
-            "unit": "Pa；m²"
+            "symbol": "E, A",
+            "meaning": "Young’s modulus and cross-sectional area of the wire; for a uniform, linearly elastic rod model, k = EA/L",
+            "unit": "Pa;m²"
           }
         ],
-        "assumptions": "假設線材均勻、截面不變、軸向小變形且應力低於比例限，忽略彎曲、塑性、接觸滑移與扭結處的局部變形；金屬線在扭結或夾持處可能屈服或受損，不能用此線性式描述。",
+        "assumptions": "Assume the wire is uniform, has a constant cross-section, undergoes small axial deformation, and remains below the proportional limit. Bending, plasticity, contact slip, and local deformation at kinks are ignored. Metal wire may yield or be damaged at kinks or clamping points, so this linear equation cannot describe such behavior.",
         "workedExample": {
-          "question": "一段自訂教學用線材的未受力長度 L = 0.80 m，截面積 A = 1.0×10⁻⁶ m²，楊氏模數 E = 2.0×10¹¹ Pa，若軸向拉力 F = 2.0 N，線性彈性模型預測伸長多少？",
+          "question": "A wire segment in an illustrative teaching example has an unstressed length L = 0.80 m, cross-sectional area A = 1.0×10⁻⁶ m², and Young’s modulus E = 2.0×10¹¹ Pa. If the axial tension is F = 2.0 N, what extension does the linear elastic model predict?",
           "steps": [
-            "先求等效剛度：k = EA/L = (2.0×10¹¹ Pa)(1.0×10⁻⁶ m²)/(0.80 m) = 2.5×10⁵ N/m。",
-            "再求伸長：ΔL = F/k = 2.0 N/(2.5×10⁵ N/m) = 8.0×10⁻⁶ m。"
+            "First calculate the equivalent stiffness: k = EA/L = (2.0×10¹¹ Pa)(1.0×10⁻⁶ m²)/(0.80 m) = 2.5×10⁵ N/m.",
+            "Then calculate the extension: ΔL = F/k = 2.0 N/(2.5×10⁵ N/m) = 8.0×10⁻⁶ m."
           ],
-          "answer": "模型預測 ΔL = 8.0×10⁻⁶ m（8.0 μm）；數值僅為假設材料與尺寸下的教學算例。"
+          "answer": "The model predicts ΔL = 8.0×10⁻⁶ m (8.0 μm). This value is only an illustrative calculation based on assumed material properties and dimensions."
         }
       },
       {
-        "name": "扭結頭的旋轉功（定轉矩近似）",
-        "equation": "W = τΔφ；P̄ = W/Δt",
+        "name": "Rotational work of the twisting head (constant-torque approximation)",
+        "equation": "W = τΔφ;P̄ = W/Δt",
         "variables": [
           {
             "symbol": "W",
-            "meaning": "扭結頭在旋轉過程輸入的機械功",
+            "meaning": "Mechanical work input by the twisting head during rotation",
             "unit": "J"
           },
           {
             "symbol": "τ",
-            "meaning": "作用於扭結頭的平均轉矩",
+            "meaning": "Average torque applied to the twisting head",
             "unit": "N·m"
           },
           {
             "symbol": "Δφ",
-            "meaning": "扭結頭的角位移",
+            "meaning": "Angular displacement of the twisting head",
             "unit": "rad"
           },
           {
             "symbol": "P̄",
-            "meaning": "該段旋轉過程的平均功率",
+            "meaning": "Average power over the rotation interval",
             "unit": "W"
           },
           {
             "symbol": "Δt",
-            "meaning": "旋轉所經時間",
+            "meaning": "Duration of the rotation",
             "unit": "s"
           }
         ],
-        "assumptions": "當轉矩在所考慮角位移內近似恆定時，旋轉功可用 W = τΔφ；若轉矩隨角度改變，應改用 W = ∫τ dφ。此式只描述輸入機械功，不等於全數轉成捆線結的有效固定能量，亦未計摩擦、碰撞、線材塑性耗散及切線階段。",
+        "assumptions": "When torque is approximately constant over the angular displacement considered, rotational work can be calculated using W = τΔφ. If torque varies with angle, use W = ∫τ dφ instead. This equation describes only the mechanical work input; it is not equal to the total energy that effectively secures the wire tie, and it does not account for friction, impact, plastic dissipation in the wire, or the cutting stage.",
         "workedExample": {
-          "question": "假設教學算例中的扭結頭平均轉矩為 0.12 N·m，旋轉角位移為 2π rad，歷時 0.80 s，求輸入功與平均功率。",
+          "question": "Suppose the average torque of the twisting head in a teaching example is 0.12 N·m, its angular displacement is 2π rad, and the rotation takes 0.80 s. Find the work input and average power.",
           "steps": [
-            "以定轉矩近似計功：W = τΔφ = (0.12 N·m)(2π rad) ≈ 0.754 J。",
-            "平均功率 P̄ = W/Δt = 0.754 J/0.80 s ≈ 0.943 W。"
+            "Calculate work using the constant-torque approximation: W = τΔφ = (0.12 N·m)(2π rad) ≈ 0.754 J.",
+            "Average power P̄ = W/Δt = 0.754 J/0.80 s ≈ 0.943 W."
           ],
-          "answer": "輸入功約 0.754 J，平均功率約 0.943 W；這些是假設數值，不是特定實機規格。"
+          "answer": "The work input is approximately 0.754 J, and the average power is approximately 0.943 W. These are assumed values, not specifications for any particular machine."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依序指出捆線卷盤、送線滾輪、張線導輪、環繞導線架、扭結頭與切線夾組的可觀察功能。",
-        "prerequisites": "能辨認線材、物料束及物件移動或轉動的方向。",
-        "lesson": "觀察線材由卷盤放出，經滾輪和導輪繞過承放台上的物料束，再回到扭結頭。導線架只是引路，真正牽線的是送線機構；扭結完成後才夾住並切斷供線側。",
-        "activity": "用不同顏色的繩子沿零件圖走一次路徑，並把送線、繞束、張緊、扭結、切斷卡片排成正確順序。",
-        "challenge": "若線還沒繞完就切斷，或繞好後沒有拉緊，請用圖指出可能發生的結果並說明原因。"
+        "level": "Elementary School",
+        "objective": "Can identify the observable functions of the wire spool, feed rollers, tensioning guide wheel, orbiting wire guide, twisting head, and cutting clamp assembly in sequence.",
+        "prerequisites": "Can identify the directions in which the wire, bundle of material, and objects move or rotate.",
+        "lesson": "Observe the wire unwinding from the spool, passing through rollers and guide wheels, going around the bundle on the support platform, and returning to the twisting head. The wire guide only directs the wire; the feed mechanism actually pulls it. Only after twisting is complete is the supply side clamped and cut.",
+        "activity": "Use different-colored cords to trace the path on a parts diagram, then arrange the cards for feeding, wrapping the bundle, tensioning, twisting, and cutting in the correct order.",
+        "challenge": "If the wire is cut before it has finished wrapping, or is not tightened after wrapping, use a diagram to show what might happen and explain why."
       },
       {
-        "level": "國中",
-        "objective": "能用比例與代入計算理解張力、伸長量及旋轉功如何影響捆線循環。",
-        "prerequisites": "具備基本比例、四則運算、力與長度單位的概念。",
-        "lesson": "將張緊線段先視為彈簧，拉力增加時，在彈性範圍內伸長也增加，並用 F = kΔL 代入簡單數值。知道扭結頭轉動時輸入功與轉矩和角位移相關，也可用 T₂/T₁ = e^(μθ) 探討固定導輪包角與摩擦的理想影響。",
-        "activity": "以課程提供的假設 μ、θ、拉力與線段剛度分組代入三個公式，將答案連同 N、m、J 等單位記錄在表格。",
-        "challenge": "在其他條件相同時，將包角增加或線段剛度減半，預測哪個模型計算值會怎麼改變，並指出這些預測的理想化前提。"
+        "level": "Middle School",
+        "objective": "Can use proportions and substitution in calculations to understand how tension, extension, and rotational work affect the wire-tying cycle.",
+        "prerequisites": "Understands basic proportions, arithmetic operations, and the units of force and length.",
+        "lesson": "First model the tensioned wire segment as a spring: within the elastic range, its extension increases as the tension increases, and simple values can be substituted into F = kΔL. Understand that the work input during twisting is related to the torque and angular displacement, and use T₂/T₁ = e^(μθ) to explore the ideal effects of the wrap angle and friction at a fixed guide wheel.",
+        "activity": "In groups, substitute the assumed μ, θ, tension, and wire-segment stiffness provided in the lesson into the three equations, and record the answers in a table with units such as N, m, and J.",
+        "challenge": "With all other conditions unchanged, predict how the calculated value in each model will change if the wrap angle is increased or the wire-segment stiffness is halved, and identify the idealized assumptions behind these predictions."
       },
       {
-        "level": "高中",
-        "objective": "能以代數推導及圖表比較導輪張力比、彈性伸長和扭結功的變因關係與限制。",
-        "prerequisites": "理解指數函數、直線圖、牛頓與焦耳單位，並能整理實驗數據。",
-        "lesson": "由絞盤方程取對數，可將 ln(T₂/T₁) 對包角 θ 表成斜率為 μ 的直線，條件是摩擦係數近似固定。以 ΔL = FL/(EA) 分析長度、截面及材料剛度，並用 W = τΔφ 計算扭結頭旋轉輸入功；圖表斜率與模型假設都要一併解讀。",
-        "activity": "建立試算表，逐步改變假設包角或拉力，繪出張力比與伸長量圖，並標記固定導輪、均質線材及小變形等假設。",
-        "challenge": "若量到的 ln(T₂/T₁) 對 θ 不呈直線，提出至少兩種可能原因，例如滾輪轉動或摩擦不均，並說明如何區分。"
+        "level": "High School",
+        "objective": "Can use algebraic derivations and graphs to compare the variable relationships and limitations of guide-wheel tension ratio, elastic extension, and twisting work.",
+        "prerequisites": "Understands exponential functions, straight-line graphs, and the units of newtons and joules, and can organize experimental data.",
+        "lesson": "Taking the logarithm of the capstan equation gives a straight-line relationship between ln(T₂/T₁) and wrap angle θ, with slope μ, provided the coefficient of friction is approximately constant. Use ΔL = FL/(EA) to analyze the effects of length, cross-section, and material stiffness, and use W = τΔφ to calculate the twisting head’s rotational work input. Interpret graph slopes alongside the model assumptions.",
+        "activity": "Create a spreadsheet, vary the assumed wrap angle or tension step by step, plot tension ratio and extension, and label assumptions such as a fixed guide wheel, homogeneous wire, and small deformation.",
+        "challenge": "If measured ln(T₂/T₁) plotted against θ is not a straight line, suggest at least two possible causes, such as roller rotation or nonuniform friction, and explain how to distinguish between them."
       },
       {
-        "level": "大學",
-        "objective": "能以微積分、向量與能量觀點建立捆線張緊及扭結的初步工程模型。",
-        "prerequisites": "具備微積分、工程力學、材料力學及基本量綱分析能力。",
-        "lesson": "將導輪的接觸微段作力平衡，可導出張力沿包覆角變化的微分關係；導輪運動、軸承阻力與滑移則需另列邊界條件。將線段視為細長彈性桿時，可由軸向應力—應變關係推得 ΔL = FL/(EA)，而扭結功在變轉矩情況下應寫成沿角位移的積分。",
-        "activity": "繪出送線至扭結的自由體圖與能量路徑，對張力差、線材伸長與扭結頭轉矩分別列方程，並用 SI 單位檢查量綱。",
-        "challenge": "建立一個包含導輪摩擦、線材彈性及轉矩角度歷程的簡化模型，指出哪個參數最可能控制線環是否貼合物料束，並說明判斷依據。"
+        "level": "University",
+        "objective": "Can use calculus, vectors, and energy concepts to develop preliminary engineering models of wire tensioning and twisting.",
+        "prerequisites": "Has a working knowledge of calculus, engineering mechanics, strength of materials, and basic dimensional analysis.",
+        "lesson": "A force balance on an infinitesimal segment of guide-wheel contact can be used to derive a differential relationship for how tension varies with wrap angle. Guide-wheel motion, bearing resistance, and slip require additional boundary conditions. Modeling the wire segment as a slender elastic rod, the axial stress–strain relationship gives ΔL = FL/(EA), while twisting work under variable torque should be expressed as an integral over angular displacement.",
+        "activity": "Draw free-body diagrams and energy pathways from wire feeding through twisting. Write equations for the tension difference, wire extension, and twisting-head torque separately, and check dimensional consistency using SI units.",
+        "challenge": "Develop a simplified model that includes guide-wheel friction, wire elasticity, and the torque–angle history. Identify which parameter is most likely to control whether the wire loop conforms to the bundle, and explain the basis for your judgment."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法及系統辨識探討概念捆線機中耦合的送線、張緊與扭結行為。",
-        "prerequisites": "熟悉連續介質或機械系統建模、數值計算、實驗資料處理及不確定度基本概念。",
-        "lesson": "可用張力比 T₂/T₁、摩擦參數 μθ、相對伸長 ΔL/L 與適當的轉矩尺度建構無因次描述，再比較不同尺度算例的相似性。以數值積分處理變摩擦或變轉矩模型，並透過量測送線位移、線張力及扭結角度辨識等效剛度與耗散；辨識結果受感測器校正及模型選擇影響。",
-        "activity": "設計不涉及實機操作的桌上資料分析：對合成或自行取得的安全低載資料擬合模型，做參數敏感度、殘差檢查及量測不確定度傳遞。",
-        "challenge": "提出能區分「張力不足」與「扭結耗散增加」兩種失效假說的量測方案，說明所需訊號、參數可辨識性與主要誤差來源。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to investigate coupled feeding, tensioning, and twisting behavior in a conceptual wire tying machine.",
+        "prerequisites": "Is familiar with continuum or mechanical-system modeling, numerical computation, experimental data processing, and basic concepts of uncertainty.",
+        "lesson": "Construct a dimensionless description using the tension ratio T₂/T₁, friction parameter μθ, relative extension ΔL/L, and an appropriate torque scale, then compare similarity across examples at different scales. Use numerical integration for variable-friction or variable-torque models, and identify equivalent stiffness and dissipation by measuring wire feed displacement, wire tension, and twisting angle. Identification results are influenced by sensor calibration and model selection.",
+        "activity": "Design a desktop data-analysis activity that does not involve operating real machinery: fit a model to synthetic data or safely obtained low-load data, and perform parameter sensitivity analysis, residual checks, and measurement-uncertainty propagation.",
+        "challenge": "Propose a measurement plan that distinguishes between the failure hypotheses of “insufficient tension” and “increased dissipation due to kinking,” and describe the required signals, parameter identifiability, and main sources of error."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的捆線機研究問題，設計實驗驗證或反證適用模型，並量化不確定度與外推限制。",
-        "prerequisites": "具備機械系統研究、實驗設計、非線性模型及統計推論的進階能力；研究路徑可依問題選擇。",
-        "lesson": "可研究導輪接觸摩擦、線材塑性扭結與供線張力控制如何共同決定結點穩定性，而非假設理想模型已充分描述所有機構。建立可競爭的模型後，以可追溯校正的張力、位移與角度量測驗證，使用不確定度區間呈現參數及預測可信度。延伸方向可包括接觸材料、線材疲勞、感測器融合或循環一致性，選題不必限於單一學習路徑。",
-        "activity": "撰寫一頁研究計畫，定義可否證假說、控制變因、感測量、重複次數、資料分析方式及安全的非臨床教學模型邊界。",
-        "challenge": "提出一項能修正絞盤方程或線性彈性假設的研究問題，說明實驗如何排除替代解釋、如何傳遞量測不確定度，以及模型在哪些條件下不應外推。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions about a wire-tying machine, design experiments to validate or refute applicable models, and quantify uncertainty and limits on extrapolation.",
+        "prerequisites": "Has advanced capabilities in mechanical systems research, experimental design, nonlinear modeling, and statistical inference; the research pathway can be selected according to the problem.",
+        "lesson": "Research may examine how guide-wheel contact friction, plastic kinking of the wire, and feed-tension control jointly determine knot stability, rather than assuming that an ideal model fully describes all mechanisms. After developing competing models, validate them using traceably calibrated measurements of tension, displacement, and angle, and use uncertainty intervals to represent confidence in the parameters and predictions. Potential extensions include contact materials, wire fatigue, sensor fusion, or cycle-to-cycle consistency; the topic need not be limited to a single learning pathway.",
+        "activity": "Write a one-page research plan defining a falsifiable hypothesis, control variables, measured signals, number of repetitions, data-analysis method, and the boundaries of a safe, non-clinical teaching model.",
+        "challenge": "Propose a research question that could revise the capstan equation or the linear-elasticity assumption. Explain how the experiment would rule out alternative explanations, how measurement uncertainty would be propagated, and under what conditions the model should not be extrapolated."
       }
     ]
   }

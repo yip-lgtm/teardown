@@ -1,112 +1,156 @@
 {
   "id": "1-6",
-  "title": "渦輪機",
+  "title": "Turbine",
   "equations": [
     {
-      "name": "穩態流體連續方程（質量守恆）",
+      "name": "Steady-Flow Continuity Equation (Conservation of Mass)",
       "equation": "ṁ = ρAv",
       "variables": [
-        {"symbol": "ṁ", "meaning": "質量流率", "unit": "kg/s"},
-        {"symbol": "ρ", "meaning": "流體密度", "unit": "kg/m³"},
-        {"symbol": "A", "meaning": "垂直於平均流向的流道截面積", "unit": "m²"},
-        {"symbol": "v", "meaning": "截面平均流速", "unit": "m/s"}
+        {
+          "symbol": "ṁ",
+          "meaning": "Mass flow rate",
+          "unit": "kg/s"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Fluid density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Flow passage cross-sectional area perpendicular to the mean flow direction",
+          "unit": "m²"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Cross-sectional mean velocity",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "適用於穩態、單一流道截面且以截面平均速度表示的質量流量；若密度或速度在截面上變化顯著，需改用截面積分。可壓縮流體沿渦輪流道密度改變時，不能假設ρ恆定，但各截面的質量流率仍守恆。",
+      "assumptions": "Applies to steady flow through a single flow passage cross section, using the cross-sectional mean velocity to represent mass flow rate. If density or velocity varies significantly across the section, a cross-sectional integral is required. When density changes along a compressible fluid's turbine passage, ρ cannot be assumed constant, but the mass flow rate remains conserved between sections.",
       "workedExample": {
-        "question": "概念流道某截面積為 0.020 m²，流體密度為 1.2 kg/m³，平均流速為 15 m/s。估算質量流率。",
+        "question": "A conceptual flow passage has a cross-sectional area of 0.020 m², a fluid density of 1.2 kg/m³, and a mean velocity of 15 m/s. Estimate the mass flow rate.",
         "steps": [
-          "使用 ṁ = ρAv，代入 ṁ = (1.2 kg/m³)(0.020 m²)(15 m/s)。",
-          "相乘得 ṁ = 0.36 kg/s；單位相乘為 kg·m²·m/(m³·s) = kg/s。"
+          "Use ṁ = ρAv, substituting ṁ = (1.2 kg/m³)(0.020 m²)(15 m/s).",
+          "Multiplying gives ṁ = 0.36 kg/s; the units multiply to kg·m²·m/(m³·s) = kg/s."
         ],
-        "answer": "質量流率為 0.36 kg/s（僅為教學假設值）。"
+        "answer": "The mass flow rate is 0.36 kg/s (a teaching value based on an illustrative assumption only)."
       }
     },
     {
-      "name": "轉子控制體的角動量方程（扭矩）",
+      "name": "Angular momentum equation (torque) for a rotor control volume",
       "equation": "τ = ṁ(r₁vθ₁ − r₂vθ₂)",
       "variables": [
-        {"symbol": "τ", "meaning": "流體對轉子所傳遞的軸向扭矩大小（依所選正方向）", "unit": "N·m"},
-        {"symbol": "ṁ", "meaning": "通過轉子的質量流率", "unit": "kg/s"},
-        {"symbol": "r₁、r₂", "meaning": "控制體入口、出口的代表半徑", "unit": "m"},
-        {"symbol": "vθ₁、vθ₂", "meaning": "入口、出口絕對速度的切向分量", "unit": "m/s"}
+        {
+          "symbol": "τ",
+          "meaning": "Magnitude of the axial torque transmitted from the fluid to the rotor (according to the chosen positive direction)",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Mass flow rate through the rotor",
+          "unit": "kg/s"
+        },
+        {
+          "symbol": "r₁, r₂",
+          "meaning": "Representative radii at the control volume inlet and outlet",
+          "unit": "m"
+        },
+        {
+          "symbol": "vθ₁, vθ₂",
+          "meaning": "Tangential components of the absolute velocity at the inlet and outlet",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "為穩態、單入口單出口控制體的角動量平衡，採正方向使流體切向角動量減少對應正的轉子輸入扭矩；忽略控制體內角動量累積及其他外加軸向力矩。多維速度、非均勻流場應對截面作質量流率加權積分；符號方向必須一致。",
+      "assumptions": "This is the angular momentum balance for a steady-flow control volume with one inlet and one outlet. The positive direction is chosen so that a decrease in the fluid's tangential angular momentum corresponds to a positive torque input to the rotor. Neglect angular momentum accumulation within the control volume and other externally applied axial torques. For multidimensional velocities or nonuniform flow fields, integrate across the sections using mass-flow-rate weighting; keep the sign convention consistent.",
       "workedExample": {
-        "question": "假設教學用轉子入口 ṁ = 0.50 kg/s、r₁ = 0.20 m、vθ₁ = 30 m/s；出口 r₂ = 0.20 m、vθ₂ = 10 m/s。按公式估算傳遞扭矩。",
+        "question": "Assume a teaching example with rotor inlet ṁ = 0.50 kg/s, r₁ = 0.20 m, vθ₁ = 30 m/s; and outlet r₂ = 0.20 m, vθ₂ = 10 m/s. Estimate the transmitted torque using the formula.",
         "steps": [
-          "代入 τ = ṁ(r₁vθ₁ − r₂vθ₂) = (0.50 kg/s)[(0.20 m)(30 m/s) − (0.20 m)(10 m/s)]。",
-          "括號內為 6 − 2 = 4 m²/s，故 τ = (0.50)(4) kg·m²/s² = 2.0 N·m。"
+          "Substitute τ = ṁ(r₁vθ₁ − r₂vθ₂) = (0.50 kg/s)[(0.20 m)(30 m/s) − (0.20 m)(10 m/s)].",
+          "The bracketed expression is 6 − 2 = 4 m²/s, so τ = (0.50)(4) kg·m²/s² = 2.0 N·m."
         ],
-        "answer": "按所定正方向，轉子扭矩大小為 2.0 N·m（自訂教學值，非特定設備性能）。"
+        "answer": "According to the defined positive direction, the rotor torque magnitude is 2.0 N·m (an illustrative teaching value, not the performance of a specific device)."
       }
     },
     {
-      "name": "旋轉軸機械功率",
+      "name": "Mechanical power of a rotating shaft",
       "equation": "P = τω",
       "variables": [
-        {"symbol": "P", "meaning": "軸傳遞的機械功率", "unit": "W"},
-        {"symbol": "τ", "meaning": "軸扭矩", "unit": "N·m"},
-        {"symbol": "ω", "meaning": "轉軸角速度", "unit": "rad/s"}
+        {
+          "symbol": "P",
+          "meaning": "Mechanical power transmitted by the shaft",
+          "unit": "W"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "Shaft torque",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Shaft angular velocity",
+          "unit": "rad/s"
+        }
       ],
-      "assumptions": "適用於剛性轉軸在所考察時刻或穩態下的扭矩與角速度；採一致的軸向正負號，式中 rad 為無因次。若扭矩或轉速隨時間變化，這是瞬時功率，總能量需對功率隨時間積分；此式不包含軸承摩擦等損失的獨立估算。",
+      "assumptions": "Applies to the torque and angular velocity of a rigid shaft at the instant considered or under steady conditions. Use a consistent axial sign convention; rad in the equation is dimensionless. If torque or rotational speed varies with time, this is instantaneous power, and total energy must be found by integrating power over time. This equation does not separately account for losses such as bearing friction.",
       "workedExample": {
-        "question": "假設一概念轉軸承受 2.0 N·m 扭矩並以 12 rad/s 轉動，軸功率為何？",
+        "question": "Suppose a conceptual shaft is subjected to a torque of 2.0 N·m and rotates at 12 rad/s. What is the shaft power?",
         "steps": [
-          "使用 P = τω，代入 P = (2.0 N·m)(12 rad/s)。",
-          "計算得 P = 24 N·m/s；因 1 N·m/s = 1 W，故為 24 W。"
+          "Use P = τω, substituting P = (2.0 N·m)(12 rad/s).",
+          "The calculation gives P = 24 N·m/s; since 1 N·m/s = 1 W, this is 24 W."
         ],
-        "answer": "軸功率為 24 W（自訂教學值，不代表實機額定輸出）。"
+        "answer": "The shaft power is 24 W (an illustrative teaching value, not the rated output of an actual machine)."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能依外觀指出入口噴嘴、固定導葉、轉子葉片、轉軸、軸承、外殼與出口，並分辨固定件和旋轉件。",
-      "prerequisites": "能觀察物體運動，並理解水或空氣可以流動。",
-      "lesson": "先沿著流道追蹤流體從入口噴嘴進入、經固定導葉轉向、推動轉子葉片，再由出口離開。固定導葉像路標般改變流向，轉子才會轉動；轉軸把轉動傳給輸出輪，軸承支撐轉軸而不負責驅動。",
-      "activity": "用紙條或箭頭卡片排出入口、導葉、轉子、出口的順序，再用可旋轉紙盤代表轉子，標記哪些零件固定、哪些跟著軸轉。",
-      "challenge": "若轉子被固定住，流體仍可能通過流道嗎？指出它無法帶動哪個輸出零件，並用「流向改變—葉片受力—轉動」說明。"
+      "level": "Elementary School",
+      "objective": "Can identify the inlet nozzle, stationary guide vanes, rotor blades, shaft, bearings, casing, and outlet by appearance, and distinguish stationary components from rotating components.",
+      "prerequisites": "Can observe the motion of objects and understand that water or air can flow.",
+      "lesson": "Trace the fluid along the flow passage: it enters through the inlet nozzle, is redirected by the stationary guide vanes, drives the rotor blades, and then exits through the outlet. The stationary guide vanes change the flow direction like signposts, while the rotor is what turns. The shaft transmits the rotation to the output wheel, and the bearings support the shaft but do not drive it.",
+      "activity": "Arrange strips of paper or arrow cards in the order inlet, guide vanes, rotor, outlet. Then use a rotatable paper disk to represent the rotor, and mark which components are fixed and which rotate with the shaft.",
+      "challenge": "If the rotor is held still, can fluid still pass through the flow passage? Identify which output component it can no longer drive, and explain using “change in flow direction—force on blades—rotation.”"
     },
     {
-      "level": "國中",
-      "objective": "能以質量守恆和比例推理說明流道截面、密度與平均流速如何共同決定質量流率。",
-      "prerequisites": "已能辨識渦輪主要零件，並會使用面積、速度及密度的基本單位。",
-      "lesson": "以 ṁ = ρAv 描述穩定流動時每秒通過截面的流體質量，並以示例代入 SI 單位。比較截面面積或速度改變時的比例效果，理解縮小流道不會無條件地讓所有量維持不變。噴嘴可能使流體加速，固定導葉則安排進入轉子的方向。",
-      "activity": "使用第一個公式的自訂示例計算質量流率，接著只把平均速度加倍、其他量保持不變，預測並核對流率的比例變化。",
-      "challenge": "若兩個截面的面積不同且流體密度近似不變，如何用連續方程比較平均速度？說明在哪些條件下不能把密度當成常數。"
+      "level": "Middle School",
+      "objective": "Can use conservation of mass and proportional reasoning to explain how flow-passage cross-sectional area, density, and mean velocity together determine mass flow rate.",
+      "prerequisites": "Can already identify the main turbine components and use the basic units for area, velocity, and density.",
+      "lesson": "Use ṁ = ρAv to describe the mass of fluid passing through a section per second in steady flow, substituting SI units in an example. Compare the proportional effects of changing cross-sectional area or velocity, and understand that narrowing a flow passage does not mean that all quantities remain unchanged unconditionally. A nozzle may accelerate the fluid, while the stationary guide vanes set its direction as it enters the rotor.",
+      "activity": "Calculate the mass flow rate using the illustrative values from the first formula, then double only the mean velocity while keeping all other quantities constant. Predict and check the proportional change in flow rate.",
+      "challenge": "If two sections have different areas and the fluid density is approximately constant, how can the continuity equation be used to compare mean velocities? Explain under what conditions density cannot be treated as constant."
     },
     {
-      "level": "高中",
-      "objective": "能用切向動量變化估算轉子扭矩，並以功率公式連結軸扭矩和角速度。",
-      "prerequisites": "已理解流率、速度分量與比例，並能整理代數式及換算 N·m/s 為 W。",
-      "lesson": "將入口與出口速度分解為切向分量，透過角動量方程 τ = ṁ(r₁vθ₁ − r₂vθ₂) 說明流體切向角動量改變與轉子扭矩的關係。若入口、出口代表半徑相同，扭矩取決於切向速度差及質量流率。再用 P = τω 比較同一扭矩下不同角速度的功率，並以圖表呈現變數關係。",
-      "activity": "用第二個公式的自訂數值重算扭矩，將入口切向速度差設為數個假設值作表，再繪製扭矩對速度差的圖；所有數值只作課堂模型。",
-      "challenge": "說明為何單看流速大小不足以判斷轉子扭矩，並指出速度方向、作用半徑及正方向約定各自扮演的角色。"
+      "level": "High School",
+      "objective": "Can estimate rotor torque from the change in tangential momentum and use the power equation to relate shaft torque to angular velocity.",
+      "prerequisites": "Understands flow rate, velocity components, and proportions, and can rearrange algebraic expressions and convert N·m/s to W.",
+      "lesson": "Resolve the inlet and outlet velocities into tangential components, and use the angular momentum equation τ = ṁ(r₁vθ₁ − r₂vθ₂) to explain the relationship between the change in the fluid's tangential angular momentum and rotor torque. If the representative inlet and outlet radii are equal, torque depends on the difference in tangential velocity and the mass flow rate. Then use P = τω to compare the power at different angular velocities for the same torque, and present the relationships between variables in a graph.",
+      "activity": "Recalculate torque using the illustrative values from the second formula. Set several hypothetical values for the difference in inlet tangential velocity, tabulate the results, and then plot torque against velocity difference. All values are for a classroom model only.",
+      "challenge": "Explain why flow speed alone is insufficient to determine rotor torque, and identify the roles of velocity direction, moment arm, and the sign convention."
     },
     {
-      "level": "大學",
-      "objective": "能由控制體角動量守恆推導轉子扭矩與軸功率的關係，並辨識一維平均流假設的限制。",
-      "prerequisites": "已掌握向量速度分解、牛頓力學、穩態連續方程與基本微積分。",
-      "lesson": "把外殼內的轉子葉道選作控制體，沿軸向建立入口與出口截面，對角動量通量作平衡，得到扭矩模型。以 P = τω 將扭矩和轉軸角速度相乘，連結轉子與共軸負載的機械功率。實際流場若有速度分布、密度變化或非穩態效應，需使用截面積分或時間變化的控制體方程，而不能只套平均值。",
-      "activity": "建立簡化軸流控制體圖，標示半徑與速度向量，推導角動量方程並用量綱分析檢查輸出是否為 N·m；再以參數表比較扭矩對軸功率的影響。",
-      "challenge": "若轉子出口流場不均勻且半徑方向速度分布明顯，寫出需積分的角動量通量形式，並說明取截面平均值可能造成的偏差。"
+      "level": "University",
+      "objective": "Can derive the relationship between rotor torque and shaft power from angular momentum conservation for a control volume, and identify the limitations of the one-dimensional mean-flow assumption.",
+      "prerequisites": "Has mastered vector velocity decomposition, Newtonian mechanics, the steady-flow continuity equation, and basic calculus.",
+      "lesson": "Choose the rotor passage inside the casing as the control volume, define inlet and outlet sections along the axial direction, and balance angular momentum flux to obtain a torque model. Multiply torque by shaft angular velocity using P = τω to relate the rotor's mechanical power to that of a load on the same shaft. For actual flow fields with velocity distributions, density variations, or unsteady effects, use cross-sectional integrals or an unsteady control-volume equation rather than simply applying mean values.",
+      "activity": "Draw a simplified axial-flow control-volume diagram, marking the radii and velocity vectors. Derive the angular momentum equation and check by dimensional analysis that the output is in N·m; then use a parameter table to compare the effect of torque on shaft power.",
+      "challenge": "If the rotor outlet flow field is nonuniform and the velocity distribution varies significantly in the radial direction, write the angular momentum flux in its integral form and explain the potential error from using cross-sectional mean values."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次參數和數值方法分析概念渦輪控制體，並提出可由量測辨識的模型參數。",
-      "prerequisites": "已具備流體力學、旋轉機械、微積分方程與數值計算基礎。",
-      "lesson": "選取代表長度、速度與密度尺度，將連續方程與角動量平衡無因次化，辨別幾何比、速度比及流量尺度如何組織解答。以有限體積或其他守恆型離散方法求解簡化流道，檢查網格與邊界條件敏感度。可將入口／出口流量、轉速與扭矩視為辨識資料，但需將模型誤差與量測誤差分開。",
-      "activity": "建立可重現的低階計算表或程式，逐步改變無因次切向速度與流量參數，檢查質量守恆殘差及扭矩量綱，並規劃可取得入口、出口速度分量的量測位置。",
-      "challenge": "提出一個利用入口／出口速度觀測和軸扭矩量測辨識有效模型參數的流程，說明參數可識別性、網格收斂與量測不確定度如何影響結論。"
+      "level": "Graduate School",
+      "objective": "Can analyze a conceptual turbine control volume using dimensionless parameters and numerical methods, and propose model parameters that can be identified from measurements.",
+      "prerequisites": "Has a foundation in fluid mechanics, rotating machinery, differential equations and calculus, and numerical computation.",
+      "lesson": "Select representative length, velocity, and density scales, and nondimensionalize the continuity equation and angular momentum balance to identify how geometric ratios, velocity ratios, and flow-rate scales organize the solution. Solve a simplified flow passage using a finite-volume or other conservative discretization method, and check sensitivity to the mesh and boundary conditions. Inlet/outlet flow rates, rotational speed, and torque can be treated as identification data, but model error must be distinguished from measurement error.",
+      "activity": "Build a reproducible low-order calculation spreadsheet or program. Vary the dimensionless tangential velocity and flow-rate parameters step by step, check the mass-conservation residual and torque dimensions, and plan measurement locations that can capture inlet and outlet velocity components.",
+      "challenge": "Propose a procedure for identifying effective model parameters using inlet/outlet velocity observations and shaft torque measurements. Explain how parameter identifiability, mesh convergence, and measurement uncertainty affect the conclusions."
     },
     {
-      "level": "博士",
-      "objective": "能界定渦輪模型的研究假設與可檢驗命題，設計實驗或高保真計算驗證，並量化不確定度。",
-      "prerequisites": "已具備進階流體力學、實驗方法、數值建模及不確定度分析能力；研究路徑可依問題領域調整。",
-      "lesson": "從概念模型提出可反駁的研究問題，例如非均勻入口旋流如何改變角動量通量預測，或簡化控制體模型在何種流況下失效。規劃速度場與扭矩的獨立量測或相互驗證的數值模型，使用守恆殘差、網格／時間步收斂和校正資料檢驗模型。報告假設、系統誤差、隨機不確定度與適用範圍，並將研究延伸方向視為多種可選路徑，而非唯一課程終點。",
-      "activity": "撰寫一頁研究計畫，定義入口與出口控制面、待測速度分量、軸扭矩量測、重複次數及誤差傳遞方法，預先設定模型接受或修正的判準。",
-      "challenge": "提出一個可延伸的研究方向，設計能區分「平均流模型誤差」與「量測誤差」的驗證方案，並說明若結果不符預測，如何修訂假設而不將概念模型誤作特定實機性能。"
+      "level": "Doctoral Level",
+      "objective": "Can define research assumptions and testable hypotheses for a turbine model, design experiments or high-fidelity computations for validation, and quantify uncertainty.",
+      "prerequisites": "You have already developed advanced skills in fluid mechanics, experimental methods, numerical modeling, and uncertainty analysis. The research pathway can be adapted to the problem area.",
+      "lesson": "Use a conceptual model to formulate a falsifiable research question, such as how nonuniform inlet swirl changes predictions of angular-momentum flux, or under what flow conditions a simplified control-volume model fails. Plan independent measurements of the velocity field and torque, or a numerical model that can be cross-validated. Test the model using conservation residuals, mesh/time-step convergence, and calibration data. Report assumptions, systematic errors, random uncertainty, and the range of applicability. Treat possible research extensions as alternative pathways, not as a single prescribed endpoint.",
+      "activity": "Write a one-page research plan that defines the inlet and outlet control surfaces, the velocity components to be measured, shaft-torque measurement, number of repetitions, and error-propagation method. Set in advance the criteria for accepting or revising the model.",
+      "challenge": "Propose an extensible research direction and design a validation plan that can distinguish between “mean-flow model error” and “measurement error.” Explain how you would revise the assumptions if the results do not match the predictions, without mistaking the conceptual model for the performance of a specific real machine."
     }
   ]
 }

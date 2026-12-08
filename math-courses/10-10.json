@@ -1,120 +1,196 @@
 {
   "id": "10-10",
-  "title": "省油車比賽",
+  "title": "Fuel-Efficient Vehicle Competition",
   "equations": [
     {
-      "name": "空氣阻力與克服阻力所需功率",
-      "equation": "F_d = ½ρC_dAv²；P_d = F_dv = ½ρC_dAv³",
+      "name": "Aerodynamic Drag and the Power Required to Overcome It",
+      "equation": "F_d = ½ρC_dAv²;P_d = F_dv = ½ρC_dAv³",
       "variables": [
-        { "symbol": "F_d", "meaning": "空氣阻力大小", "unit": "N" },
-        { "symbol": "ρ", "meaning": "空氣密度", "unit": "kg/m³" },
-        { "symbol": "C_d", "meaning": "無因次阻力係數", "unit": "1" },
-        { "symbol": "A", "meaning": "車身迎風面積", "unit": "m²" },
-        { "symbol": "v", "meaning": "車輛相對空氣的速度", "unit": "m/s" },
-        { "symbol": "P_d", "meaning": "維持速度以克服空氣阻力的功率", "unit": "W" }
+        {
+          "symbol": "F_d",
+          "meaning": "Magnitude of aerodynamic drag",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Air density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "C_d",
+          "meaning": "Dimensionless drag coefficient",
+          "unit": "1"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Vehicle frontal area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Vehicle speed relative to the air",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "P_d",
+          "meaning": "Power required to maintain speed against aerodynamic drag",
+          "unit": "W"
+        }
       ],
-      "assumptions": "適用於車身尺寸相對氣流尺度小、空氣密度近似均勻、車速穩定且阻力係數可視為常數的教學估算；忽略側風、地面效應及車身局部流場。低速或強烈分離流、風向變化、車身姿態改變時，簡化模型可能失準；C_d與A不可僅由概念模型外觀推定。",
+      "assumptions": "Suitable for instructional estimates when the vehicle dimensions are small relative to the airflow scale, air density is approximately uniform, vehicle speed is steady, and the drag coefficient can be treated as constant. Crosswinds, ground effects, and local flow around the vehicle are ignored. The simplified model may be inaccurate at low speeds, in strongly separated flow, when wind direction changes, or when vehicle attitude changes; C_d and A cannot be inferred from the appearance of a conceptual model alone.",
       "workedExample": {
-        "question": "假設一輛教學用概念車在靜止空氣中以 v=10 m/s 行駛，取 ρ=1.2 kg/m³、C_d=0.30、A=0.80 m²。估算空氣阻力及其所需功率。",
+        "question": "Assume an instructional concept vehicle travels through still air at v=10 m/s, with ρ=1.2 kg/m³, C_d=0.30, and A=0.80 m². Estimate the aerodynamic drag and the power required to overcome it.",
         "steps": [
-          "代入阻力式：F_d=½×1.2×0.30×0.80×(10)²=14.4 N。",
-          "以 P_d=F_dv 計算：P_d=14.4×10=144 W。"
+          "Substitute into the drag equation: F_d=½×1.2×0.30×0.80×(10)²=14.4 N.",
+          "Calculate using P_d=F_dv: P_d=14.4×10=144 W."
         ],
-        "answer": "此假設情境下空氣阻力約 14.4 N，克服它所需功率約 144 W；數值僅為可重算的教學例，不代表特定實車性能。"
+        "answer": "Under these assumed conditions, the aerodynamic drag is approximately 14.4 N, and the power required to overcome it is approximately 144 W; these values are a reproducible instructional example only and do not represent the performance of any specific real vehicle."
       }
     },
     {
-      "name": "燃料至車輪的串聯能量鏈效率",
-      "equation": "η_chain = η_eη_gη_cη_mη_d；E_w = η_chain E_f",
+      "name": "Fuel-to-wheel series energy-chain efficiency",
+      "equation": "η_chain = η_eη_gη_cη_mη_d;E_w = η_chain E_f",
       "variables": [
-        { "symbol": "η_chain", "meaning": "燃料化學能至車輪機械能的總效率", "unit": "1" },
-        { "symbol": "η_e", "meaning": "引擎將燃料能轉為軸功的效率", "unit": "1" },
-        { "symbol": "η_g", "meaning": "發電機轉換效率", "unit": "1" },
-        { "symbol": "η_c", "meaning": "控制器及電力傳輸效率的簡化合併值", "unit": "1" },
-        { "symbol": "η_m", "meaning": "牽引馬達轉換效率", "unit": "1" },
-        { "symbol": "η_d", "meaning": "齒輪與傳動軸效率", "unit": "1" },
-        { "symbol": "E_f", "meaning": "供應給引擎的燃料化學能", "unit": "J" },
-        { "symbol": "E_w", "meaning": "傳至車輪的機械能", "unit": "J" }
+        {
+          "symbol": "η_chain",
+          "meaning": "Overall efficiency from fuel chemical energy to mechanical energy at the wheels",
+          "unit": "1"
+        },
+        {
+          "symbol": "η_e",
+          "meaning": "Efficiency of the engine in converting fuel energy into shaft work",
+          "unit": "1"
+        },
+        {
+          "symbol": "η_g",
+          "meaning": "Generator conversion efficiency",
+          "unit": "1"
+        },
+        {
+          "symbol": "η_c",
+          "meaning": "Simplified combined efficiency of the controller and electrical power transmission",
+          "unit": "1"
+        },
+        {
+          "symbol": "η_m",
+          "meaning": "Traction motor conversion efficiency",
+          "unit": "1"
+        },
+        {
+          "symbol": "η_d",
+          "meaning": "Gear and drive-shaft efficiency",
+          "unit": "1"
+        },
+        {
+          "symbol": "E_f",
+          "meaning": "Chemical energy in the fuel supplied to the engine",
+          "unit": "J"
+        },
+        {
+          "symbol": "E_w",
+          "meaning": "Mechanical energy delivered to the wheels",
+          "unit": "J"
+        }
       ],
-      "assumptions": "此乘積是串聯式增程配置的穩態能量帳簡化：引擎只帶動發電機，電能經控制與牽引馬達再由傳動送至車輪；各效率須對應同一能量區間，且忽略電池荷電狀態變化、附件耗能及瞬態。真實效率隨轉速、負載、溫度與控制策略改變；有電池充放電時須另列其效率與儲能變化，不能把此值當作固定實機參數。",
+      "assumptions": "This product is a simplified steady-state energy balance for a series range-extender configuration: the engine drives only the generator, and the electrical energy passes through the controller and traction motor, then through the drivetrain to the wheels. The efficiencies must apply to the same energy interval, and changes in battery state of charge, accessory energy use, and transient effects are ignored. Actual efficiency varies with speed, load, temperature, and control strategy. If the battery is charged or discharged, its efficiency and change in stored energy must be accounted for separately; this value should not be treated as a fixed parameter for real equipment.",
       "workedExample": {
-        "question": "僅為演算，假設某一工作區間的引擎、發電機、控制器、馬達、傳動效率依序為 0.30、0.90、0.95、0.88、0.96，輸入燃料能量為 1000 kJ。估算到達車輪的能量。",
+        "question": "For calculation purposes only, assume that over a particular operating range, the engine, generator, controller, motor, and drivetrain efficiencies are 0.30, 0.90, 0.95, 0.88, and 0.96, respectively, and that the input fuel energy is 1000 kJ. Estimate the energy delivered to the wheels.",
         "steps": [
-          "相乘得 η_chain=0.30×0.90×0.95×0.88×0.96=0.2163744，約為 0.216。",
-          "車輪能量 E_w=η_chain E_f=0.2163744×1000 kJ=216.3744 kJ。"
+          "Multiplying gives η_chain=0.30×0.90×0.95×0.88×0.96=0.2163744, or approximately 0.216.",
+          "Wheel energy E_w=η_chain E_f=0.2163744×1000 kJ=216.3744 kJ."
         ],
-        "answer": "此組假設效率下總效率約 21.6%，車輪得到約 216 kJ；假設值只用於教學演算，不是任何特定設備的性能宣稱。"
+        "answer": "With this set of assumed efficiencies, the overall efficiency is approximately 21.6%, and about 216 kJ reaches the wheels. These assumed values are for instructional calculations only and are not performance claims for any specific equipment."
       }
     },
     {
-      "name": "再生煞車的動能回收上限模型",
-      "equation": "E_k = ½mv²；E_rec = η_r E_k",
+      "name": "Kinetic-energy recovery limit model for regenerative braking",
+      "equation": "E_k = ½mv²;E_rec = η_r E_k",
       "variables": [
-        { "symbol": "E_k", "meaning": "減速前車輛平移動能", "unit": "J" },
-        { "symbol": "m", "meaning": "車輛與載荷總質量", "unit": "kg" },
-        { "symbol": "v", "meaning": "減速前車速", "unit": "m/s" },
-        { "symbol": "E_rec", "meaning": "回收到電池端的能量簡化估值", "unit": "J" },
-        { "symbol": "η_r", "meaning": "車輪至電池端的再生回收比例", "unit": "1" }
+        {
+          "symbol": "E_k",
+          "meaning": "Vehicle translational kinetic energy before deceleration",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Total mass of the vehicle and its payload",
+          "unit": "kg"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Vehicle speed before deceleration",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "E_rec",
+          "meaning": "Simplified estimate of energy recovered at the battery",
+          "unit": "J"
+        },
+        {
+          "symbol": "η_r",
+          "meaning": "Regenerative recovery fraction from the wheels to the battery",
+          "unit": "1"
+        }
       ],
-      "assumptions": "假設車輛在平路由速度 v 減至靜止，僅計平移動能，並以單一比例 η_r 表示車輪、馬達、控制器與電池的合併回收損失；旋轉部件動能、坡度、空氣與滾動阻力、摩擦煞車分擔及電池充電限制均忽略。實際回收量會受車速、制動需求、電池狀態與系統限制影響，且必小於可用動能；此式不代表可完全回收。",
+      "assumptions": "Assume the vehicle slows from speed v to rest on a level road, consider only translational kinetic energy, and use a single fraction η_r to represent the combined recovery losses in the wheels, motor, controller, and battery. Ignore rotational component kinetic energy, road gradient, aerodynamic and rolling resistance, the contribution of friction brakes, and battery charging limits. The actual amount recovered depends on vehicle speed, braking demand, battery state, and system limits, and must be less than the available kinetic energy; this equation does not imply that all of it can be recovered.",
       "workedExample": {
-        "question": "假設一輛教學用車總質量 m=120 kg，以 v=5.0 m/s 行駛後減速至靜止；假設全流程只有 0.40 的動能回到電池。估算初始動能與回收能量。",
+        "question": "Assume an instructional vehicle with a total mass of m=120 kg travels at v=5.0 m/s before decelerating to rest; assume that 0.40 of the kinetic energy returns to the battery over the entire process. Estimate the initial kinetic energy and the recovered energy.",
         "steps": [
-          "初始動能 E_k=½×120×(5.0)²=1500 J。",
-          "回收能量 E_rec=0.40×1500=600 J，未回收部分為 1500−600=900 J。"
+          "Initial kinetic energy E_k=½×120×(5.0)²=1500 J.",
+          "Recovered energy E_rec=0.40×1500=600 J; the unrecovered portion is 1500−600=900 J."
         ],
-        "answer": "初始平移動能為 1500 J，假設回收至電池端 600 J，另有 900 J 未回收；數值是自訂教學情境而非實車測值。"
+        "answer": "The initial translational kinetic energy is 1500 J. Assuming 600 J is recovered at the battery, another 900 J is not recovered. These values are from a constructed instructional scenario, not measurements from a real vehicle."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能依序指出燃油引擎帶動發電機、控制器分配電力、馬達帶動車輪，並觀察流線車身與輪胎如何幫助省能。",
-      "prerequisites": "具備推拉物體、車輪轉動及電池供電等生活經驗即可。",
-      "lesson": "觀察模型中引擎沒有直接連到車輪，而是先帶動發電機。電力經控制器送往馬達，馬達再經傳動軸推動車輪。流線外殼減少迎風阻礙，低滾阻輪胎則減少輪胎變形耗能；煞車回收只能取回部分能量。",
-      "activity": "用箭頭卡片排出燃油、引擎、發電機、控制器、馬達、傳動軸和車輪的能量路徑，再以手推模型比較平順推行與反覆停走的差異。",
-      "challenge": "畫出一次減速時車輪、馬達與電池之間的回收箭頭，並說明為何不能把煞車能量全部取回。"
+      "level": "Elementary School",
+      "objective": "Can identify in sequence how the fuel engine drives the generator, the controller distributes electrical power, and the motor drives the wheels, and observe how a streamlined body and tires help save energy.",
+      "prerequisites": "Everyday experience with pushing and pulling objects, wheels turning, and battery-powered devices is sufficient.",
+      "lesson": "Observe that in the model, the engine is not connected directly to the wheels but first drives a generator. Electrical power passes through the controller to the motor, which then drives the wheels through the driveshaft. The streamlined body reduces the obstruction to airflow, while low-rolling-resistance tires reduce energy lost to tire deformation; braking can recover only some of the energy.",
+      "activity": "Arrange arrow cards to show the energy pathway through the fuel, engine, generator, controller, motor, driveshaft, and wheels. Then push the model by hand to compare smooth, continuous movement with repeated stopping and starting.",
+      "challenge": "Draw the recovery arrows between the wheels, motor, and battery during deceleration, and explain why not all braking energy can be recovered."
     },
     {
-      "level": "國中",
-      "objective": "能以比例和公式代入估算空氣阻力、阻力功率與再生煞車可回收的部分動能。",
-      "prerequisites": "理解速度、質量、力、功率及能量的基本概念，能代入簡單公式並標示單位。",
-      "lesson": "使用 F_d=½ρC_dAv² 比較車速或迎風面積改變時的空氣阻力，並由 P_d=F_dv 認識維持高速所需功率增加。使用 E_k=½mv² 計算車輛減速前的平移動能，再乘回收比例估算進入電池的部分。各效率與回收比例是情境假設，不是概念模型的實測規格。",
-      "activity": "選取自訂且有單位的車速、面積與質量，計算兩個速度情境的阻力和動能，將結果整理成表格並比較比例。",
-      "challenge": "假設速度加倍但其他條件不變，分別說明阻力、克服阻力功率與平移動能如何改變，並指出每個比例關係來自哪條公式。"
+      "level": "Middle School",
+      "objective": "Can use ratios and substitute values into formulas to estimate aerodynamic drag, drag power, and the portion of kinetic energy that regenerative braking can recover.",
+      "prerequisites": "Understand the basic concepts of speed, mass, force, power, and energy; can substitute values into simple formulas and label units.",
+      "lesson": "Use F_d=½ρC_dAv² to compare aerodynamic drag when vehicle speed or frontal area changes, and use P_d=F_dv to understand that more power is needed to maintain higher speeds. Use E_k=½mv² to calculate the vehicle's translational kinetic energy before deceleration, then multiply by the recovery fraction to estimate the portion that reaches the battery. Each efficiency and recovery fraction is an assumed scenario value, not a measured specification for the conceptual model.",
+      "activity": "Choose self-selected vehicle speeds, areas, and masses with units; calculate the drag and kinetic energy for two speed scenarios, present the results in a table, and compare the ratios.",
+      "challenge": "Assuming speed doubles while all other conditions remain unchanged, explain how drag, the power required to overcome drag, and translational kinetic energy change, and identify the formula behind each proportional relationship."
     },
     {
-      "level": "高中",
-      "objective": "能以代數、函數圖表及效率乘積分析低風阻車身、低滾阻輪胎與串聯能量鏈對耗能的不同影響。",
-      "prerequisites": "熟悉代數整理、平方函數、基本圖表、功與能量守恆及效率的定義。",
-      "lesson": "將空氣阻力寫成速度的二次函數，將克服空氣阻力的功率寫成速度的三次函數，繪圖辨認高速行駛對能耗的敏感性。串聯配置的總效率可用各級效率相乘理解，任何一級損耗都會降低到達車輪的能量。再生煞車以初始動能乘回收比例估算，未回收能量不可忽略。",
-      "activity": "用試算表繪製 v 對 F_d、P_d 的曲線，另以自訂效率建立引擎至傳動的串聯能量流圖，檢查輸入能量與輸出能量帳。",
-      "challenge": "在總能量輸入固定的假設下，比較改善某一轉換級效率與降低車速對車輪可用能量或阻力功率的影響，並用圖表與代數說明條件。"
+      "level": "High School",
+      "objective": "Can use algebra, function graphs, and products of efficiencies to analyze the different effects of a low-drag body, low-rolling-resistance tires, and a series energy chain on energy consumption.",
+      "prerequisites": "Familiarity with algebraic manipulation, quadratic functions, basic graphs, conservation of work and energy, and the definition of efficiency.",
+      "lesson": "Express aerodynamic drag as a quadratic function of speed and the power required to overcome aerodynamic drag as a cubic function of speed; plot them to identify how sensitive energy consumption is to high-speed travel. The overall efficiency of a series configuration can be understood as the product of the efficiencies at each stage; losses at any stage reduce the energy that reaches the wheels. Estimate regenerative braking using the initial kinetic energy multiplied by the recovery fraction, and do not overlook unrecovered energy.",
+      "activity": "Use a spreadsheet to plot v against F_d and P_d. Also create a series energy-flow diagram from engine to drivetrain using self-selected efficiencies, and check the input and output energy balance.",
+      "challenge": "Assuming a fixed total energy input, compare the effects of improving the efficiency of one conversion stage and reducing vehicle speed on the energy available at the wheels or drag power; explain the conditions using graphs and algebra."
     },
     {
-      "level": "大學",
-      "objective": "能以微積分、向量力學與工程能量平衡建立車輛縱向行駛模型，涵蓋氣動阻力、滾動阻力、傳動與再生制動。",
-      "prerequisites": "具備微積分、牛頓定律、功率與能量守恆、基礎電機或能量轉換概念。",
-      "lesson": "在直線道路座標中建立縱向受力平衡，將空氣阻力方向設為與相對氣流速度相反，並把滾動阻力及坡度項納入車輪需求力。以功率 P=Fv 連接行駛工況與能量需求，再用串聯效率描述燃油引擎—發電機—電控—馬達—傳動路徑。對減速過程積分動能變化，區分再生制動回充與摩擦、氣動等耗散。",
-      "activity": "以簡化縱向模型模擬一段自訂速度歷程，逐時估算阻力功率、牽引能量和回收能量，並以能量守恆檢查數值結果。",
-      "challenge": "推導不同速度區間的氣動能耗比例，並討論電池充電限制或傳動效率隨工況變化時，固定效率乘積何時需要改成狀態相依模型。"
+      "level": "University",
+      "objective": "Can use calculus, vector mechanics, and engineering energy balances to build a longitudinal vehicle dynamics model that includes aerodynamic drag, rolling resistance, drivetrain, and regenerative braking.",
+      "prerequisites": "Background in calculus, Newton's laws, conservation of power and energy, and basic electrical machinery or energy-conversion concepts.",
+      "lesson": "Establish a longitudinal force balance in straight-road coordinates, with aerodynamic drag directed opposite to the relative airflow velocity, and include rolling resistance and grade terms in the required wheel force. Relate driving conditions to energy demand using power P=Fv, then use series efficiencies to describe the fuel engine—generator—power electronics—motor—drivetrain pathway. Integrate the kinetic energy change over deceleration, distinguishing regenerative braking energy returned to the battery from dissipation through friction, aerodynamic drag, and other mechanisms.",
+      "activity": "Simulate a self-selected speed profile with a simplified longitudinal model, estimate drag power, traction energy, and recovered energy over time, and check the numerical results using energy conservation.",
+      "challenge": "Derive the proportion of aerodynamic energy consumption over different speed ranges, and discuss when a fixed product of efficiencies should be replaced by a state-dependent model if battery charging limits apply or drivetrain efficiency varies with operating conditions."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法與系統辨識評估概念車能量模型的適用範圍、參數可辨識性及不確定度。",
-      "prerequisites": "具備車輛動力學、熱力學或電能轉換、數值計算、實驗設計與基本統計推論能力。",
-      "lesson": "可用雷諾數判斷流況尺度並討論阻力係數對車身姿態與流場的相依性，但不能由模型外形直接指定實車 C_d。建立含滾阻係數、速度、質量與分段效率的縱向能量模型，使用數值積分處理變速與回收限制。以滑行減速、功率流或電池能量資料進行系統辨識，檢查參數相關性及輸入激勵是否足以區分阻力與傳動損耗。",
-      "activity": "設計一個以合成或實驗資料為輸入的參數估測流程，對阻力與效率參數進行敏感度分析，並以殘差圖和能量平衡檢查模型。",
-      "challenge": "提出一種可辨識氣動阻力、滾動阻力與電力轉換損失的試驗配置，指出量測雜訊、環境變動及參數不確定度如何傳遞至每公里能耗估值。"
+      "level": "Graduate School",
+      "objective": "Use dimensional analysis, numerical methods, and system identification to assess the applicability, parameter identifiability, and uncertainty of an energy model for a concept car.",
+      "prerequisites": "Proficiency in vehicle dynamics, thermodynamics or electrical energy conversion, numerical computation, experimental design, and basic statistical inference.",
+      "lesson": "Use the Reynolds number to assess the flow regime and discuss how the drag coefficient depends on vehicle attitude and the flow field, but do not assign a real-vehicle C_d directly from a model’s shape. Build a longitudinal energy model incorporating the rolling-resistance coefficient, speed, mass, and piecewise efficiencies, and use numerical integration to account for changing speed and regenerative-braking limits. Perform system identification using coast-down deceleration, power-flow, or battery-energy data, and check parameter correlations and whether the input excitation is sufficient to distinguish aerodynamic drag from drivetrain losses.",
+      "activity": "Design a parameter-estimation workflow using synthetic or experimental data as input, analyze the sensitivity of drag and efficiency parameters, and check the model using residual plots and energy balance.",
+      "challenge": "Propose an experimental setup that can identify aerodynamic drag, rolling resistance, and electrical conversion losses, and explain how measurement noise, environmental variations, and parameter uncertainty propagate to estimates of energy consumption per kilometer."
     },
     {
-      "level": "博士",
-      "objective": "能提出可檢驗的串聯式省油車系統研究問題，建立多尺度模型並設計具不確定度量化的實驗驗證方案。",
-      "prerequisites": "具備車輛與能源系統建模、實驗量測、統計或最佳化方法，以及界定研究假設和邊界的能力。",
-      "lesson": "研究可探討非定常氣動阻力、輪胎損耗、引擎高效工作區調度及電池狀態限制如何共同影響完整賽程能耗，並明確區分概念模型與待驗證假說。以守恆方程連接車身外流、輪胎接地、電力轉換和縱向動態，透過數值方法耦合不同時間尺度。設計風洞、滑行、台架或封閉測試中的可行量測與交叉驗證，報告參數估計、模型偏差與不確定度；研究方向可依問題與資源採不同路徑。",
-      "activity": "撰寫一頁研究計畫，提出一項可反駁的假說、模型邊界、量測量、控制變因、驗證資料及不確定度傳遞方法，並說明何種結果會否定假說。",
-      "challenge": "延伸研究可比較將引擎維持於高效區的能量管理策略與平順行駛策略，在相同路程和安全邊界下評估燃料能量、電池荷電狀態及回收能量；提出避免以單一循環或理想效率過度外推的驗證設計。"
+      "level": "Doctoral Level",
+      "objective": "Formulate testable research questions for a series-hybrid fuel-efficient vehicle, build multiscale models, and design an experimental validation plan that quantifies uncertainty.",
+      "prerequisites": "Proficiency in vehicle and energy-system modeling, experimental measurement, statistical or optimization methods, and defining research assumptions and boundaries.",
+      "lesson": "Research may investigate how unsteady aerodynamic drag, tire losses, scheduling the engine in its high-efficiency operating region, and battery-state constraints jointly affect energy consumption over a complete race, while clearly distinguishing between a conceptual model and hypotheses yet to be validated. Use conservation equations to link external flow around the vehicle body, tire-road contact, electrical energy conversion, and longitudinal dynamics, and couple different time scales using numerical methods. Design feasible measurements and cross-validation using wind-tunnel, coast-down, test-bench, or closed-course testing; report parameter estimates, model bias, and uncertainty. Research directions may follow different paths depending on the question and available resources.",
+      "activity": "Write a one-page research proposal presenting a falsifiable hypothesis, model boundaries, measured quantities, control variables, validation data, and an uncertainty-propagation method, and explain what results would disprove the hypothesis.",
+      "challenge": "Further research could compare an energy-management strategy that keeps the engine in its high-efficiency region with a smooth-driving strategy, evaluating fuel energy, battery state of charge, and recovered energy over the same route and within the same safety constraints. Propose a validation design that avoids over-extrapolating from a single cycle or idealized efficiency."
     }
   ]
 }

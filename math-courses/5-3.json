@@ -1,113 +1,161 @@
 {
   "id": "5-3",
-  "title": "新式交通系統：線性感應馬達磁浮導軌概念工程模型",
+  "title": "A New Transportation System: Conceptual Engineering Model of a Linear Induction Motor Maglev Guideway",
   "equations": [
     {
-      "name": "法拉第電磁感應定律（反作用板感應）",
+      "name": "Faraday’s Law of Electromagnetic Induction (Reaction-Plate Induction)",
       "equation": "ε = −N·ΔΦ/Δt",
       "variables": [
-        {"symbol": "ε", "meaning": "感應電動勢（簡化線圈等效量）", "unit": "V"},
-        {"symbol": "N", "meaning": "等效匝數", "unit": "1"},
-        {"symbol": "Φ", "meaning": "穿過等效回路的磁通量", "unit": "Wb"},
-        {"symbol": "t", "meaning": "時間", "unit": "s"}
+        {
+          "symbol": "ε",
+          "meaning": "Induced electromotive force (simplified equivalent coil quantity)",
+          "unit": "V"
+        },
+        {
+          "symbol": "N",
+          "meaning": "Equivalent number of turns",
+          "unit": "1"
+        },
+        {
+          "symbol": "Φ",
+          "meaning": "Magnetic flux through the equivalent circuit",
+          "unit": "Wb"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Time",
+          "unit": "s"
+        }
       ],
-      "assumptions": "此式以集中參數回路的磁通變化描述感應電壓，符號負號表示楞次定律的反向作用；以平均變化率代替瞬時導數時，需在所取時間區間內合理。實際車載反作用板是分布式導體，渦電流、漏磁、端部效應、頻率與材料特性未由此式完整描述；不得把等效匝數當作模型指定的實機線圈參數。",
+      "assumptions": "This equation describes induced voltage in terms of the change in magnetic flux in a lumped-parameter circuit. The minus sign indicates the opposing action described by Lenz’s law. When the instantaneous derivative is replaced by an average rate of change, the approximation must be reasonable over the chosen time interval. The actual vehicle-mounted reaction plate is a distributed conductor; eddy currents, flux leakage, end effects, frequency, and material properties are not fully described by this equation. Do not treat the equivalent number of turns as a real coil parameter specified by the model.",
       "workedExample": {
-        "question": "教學假設一個等效回路有 2 匝，穿越磁通在 0.10 s 內由 0.030 Wb 降至 0.010 Wb，平均感應電動勢的大小為何？",
+        "question": "In a teaching example, assume an equivalent circuit has 2 turns and the magnetic flux through it decreases from 0.030 Wb to 0.010 Wb in 0.10 s. What is the magnitude of the average induced electromotive force?",
         "steps": [
-          "計算磁通變化率：ΔΦ/Δt = (0.010 − 0.030) Wb / 0.10 s = −0.20 Wb/s。",
-          "代入 ε = −N·ΔΦ/Δt：ε = −2 × (−0.20) V = 0.40 V；負號方向依選定回路方向而定。"
+          "Calculate the rate of change of magnetic flux: ΔΦ/Δt = (0.010 − 0.030) Wb / 0.10 s = −0.20 Wb/s.",
+          "Substitute into ε = −N·ΔΦ/Δt: ε = −2 × (−0.20) V = 0.40 V; the direction associated with the sign depends on the chosen circuit direction."
         ],
-        "answer": "感應電動勢大小為 0.40 V。這是自訂的等效教學數值，不代表特定磁浮設備性能。"
+        "answer": "The magnitude of the induced electromotive force is 0.40 V. This is an illustrative equivalent value chosen for teaching and does not represent the performance of a specific maglev system."
       }
     },
     {
-      "name": "沿軌方向牛頓第二定律（推進與阻力）",
+      "name": "Newton’s Second Law Along the Track (Propulsion and Resistance)",
       "equation": "m·a = Fₜ − Fᵣ",
       "variables": [
-        {"symbol": "m", "meaning": "車體等效質量", "unit": "kg"},
-        {"symbol": "a", "meaning": "沿導軌方向加速度", "unit": "m/s²"},
-        {"symbol": "Fₜ", "meaning": "定子移動磁場與反作用板作用所形成的沿軌推力", "unit": "N"},
-        {"symbol": "Fᵣ", "meaning": "沿軌方向合阻力（取與運動方向相反為正值）", "unit": "N"}
+        {
+          "symbol": "m",
+          "meaning": "Equivalent mass of the vehicle body",
+          "unit": "kg"
+        },
+        {
+          "symbol": "a",
+          "meaning": "Acceleration along the guideway",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "Fₜ",
+          "meaning": "Propulsive force along the guideway produced by the interaction of the stator’s moving magnetic field with the reaction plate",
+          "unit": "N"
+        },
+        {
+          "symbol": "Fᵣ",
+          "meaning": "Total resistance along the guideway (taken as positive when opposite to the direction of motion)",
+          "unit": "N"
+        }
       ],
-      "assumptions": "以單一沿軌方向、固定等效質量的質點模型描述瞬時運動，並將複雜電磁推力及各種阻力合併為兩個合力項。若有顯著坡度、轉彎、振動、質量變化或推力隨速度與氣隙變化，須增列相應力項並建立耦合模型；式子不提供任何實際車輛推力或性能規格。",
+      "assumptions": "This model describes instantaneous motion using a point-mass model in a single direction along the guideway, with a fixed equivalent mass, and combines the complex electromagnetic thrust and various resistances into two resultant-force terms. If there are significant gradients, turns, vibrations, mass changes, or thrust variations with speed and air gap, the corresponding force terms must be added and a coupled model developed. The equation does not specify the thrust or performance of any actual vehicle.",
       "workedExample": {
-        "question": "自訂教學情境中，等效質量為 800 kg，沿軌推力為 1,200 N，阻力為 400 N，求沿軌加速度。",
+        "question": "In an illustrative teaching scenario, the equivalent mass is 800 kg, the propulsive force along the guideway is 1,200 N, and the resistance is 400 N. Find the acceleration along the guideway.",
         "steps": [
-          "求合力：F合 = Fₜ − Fᵣ = 1,200 N − 400 N = 800 N。",
-          "由 a = F合/m，得 a = 800 N / 800 kg = 1.0 m/s²。"
+          "Find the net force: Fnet = Fₜ − Fᵣ = 1,200 N − 400 N = 800 N.",
+          "From a = Fnet/m, a = 800 N / 800 kg = 1.0 m/s²."
         ],
-        "answer": "沿軌加速度為 1.0 m/s²，方向與淨推力相同；數值僅供教學計算。"
+        "answer": "The acceleration along the guideway is 1.0 m/s², in the same direction as the net propulsive force; this value is for instructional calculations only."
       }
     },
     {
-      "name": "垂直方向承載平衡（懸浮氣隙的靜態基準）",
-      "equation": "Fₗ − m·g = m·aᵧ；靜態平衡時 Fₗ = m·g",
+      "name": "Vertical Load-Bearing Equilibrium (Static Reference for the Levitation Gap)",
+      "equation": "Fₗ − m·g = m·aᵧ;at static equilibrium Fₗ = m·g",
       "variables": [
-        {"symbol": "Fₗ", "meaning": "承載懸浮電磁鐵提供的向上合力", "unit": "N"},
-        {"symbol": "m", "meaning": "車體等效質量", "unit": "kg"},
-        {"symbol": "g", "meaning": "重力加速度（本例採用的教學近似值）", "unit": "m/s²"},
-        {"symbol": "aᵧ", "meaning": "垂直向上加速度", "unit": "m/s²"}
+        {
+          "symbol": "Fₗ",
+          "meaning": "Resultant upward force provided by the load-bearing levitation electromagnets",
+          "unit": "N"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Equivalent mass of the vehicle body",
+          "unit": "kg"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Acceleration due to gravity (teaching approximation used in this example)",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "aᵧ",
+          "meaning": "Upward vertical acceleration",
+          "unit": "m/s²"
+        }
       ],
-      "assumptions": "取垂直向上為正，僅列承載磁力與重力；靜態懸浮基準下垂直加速度為零，故承載力等於重量。此力平衡不代表磁力可自行穩定，也不決定氣隙大小；模型中的氣隙／位置感測器與控制器調節磁鐵電流以維持狀態。動態垂直運動、導軌振動、磁力非線性與控制延遲都須另行建模。",
+      "assumptions": "Taking upward as positive, include only the magnetic load-bearing force and gravity. At the static levitation reference, vertical acceleration is zero, so the load-bearing force equals the weight. This force balance does not mean the magnetic force is inherently stable, nor does it determine the air gap. In the model, the air-gap/position sensor and controller regulate the magnet current to maintain the state. Dynamic vertical motion, guideway vibration, magnetic-force nonlinearities, and control delays must be modeled separately.",
       "workedExample": {
-        "question": "自訂教學情境中，車體等效質量為 600 kg，採用 g = 9.8 m/s²，求靜態平衡所需的向上承載合力。",
+        "question": "In an illustrative teaching scenario, the equivalent mass of the vehicle body is 600 kg, and g = 9.8 m/s² is used. Find the upward resultant load-bearing force required for static equilibrium.",
         "steps": [
-          "靜態平衡時 aᵧ = 0，因此 Fₗ = m·g。",
-          "代入得 Fₗ = 600 kg × 9.8 m/s² = 5,880 kg·m/s² = 5,880 N。"
+          "At static equilibrium, aᵧ = 0, so Fₗ = m·g.",
+          "Substituting gives Fₗ = 600 kg × 9.8 m/s² = 5,880 kg·m/s² = 5,880 N."
         ],
-        "answer": "理想靜態模型所需的向上承載合力為 5,880 N；此教學數值不是特定設備的磁力或額定值。"
+        "answer": "The ideal static model requires an upward resultant load-bearing force of 5,880 N; this teaching value is not the magnetic force or rating of any specific equipment."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能從模型辨認導向梁、分段定子、反作用板、承載懸浮磁鐵、側向導向磁鐵及氣隙感測器，並用日常語言區分推進、承載與導向。",
-      "prerequisites": "能觀察物體移動方向，並理解推、托與左右偏移等基本概念。",
-      "lesson": "沿導軌排列的定子像一排依序亮起的電磁站，形成向前移動的磁場。車底反作用板受到變化磁場影響而產生感應作用，幫助車體前進；這和承載磁鐵托住車體、側向磁鐵限制左右偏移是不同工作。感測器把氣隙狀態回報控制單元，讓懸浮不是沒有控制的自行穩定。",
-      "activity": "用積木搭出導向梁與車底零件，依「感測—調節懸浮—定子切換—車體前進」順序移動紙片，並指出每一個部件的任務。",
-      "challenge": "假設定子停止依序切換、承載磁鐵仍受控制，畫圖說明為何車體仍可被承載但前進推力會減少。"
+      "level": "Elementary School",
+      "objective": "Can identify the guide beam, segmented stator, reaction plate, load-bearing levitation magnets, lateral guidance magnets, and air-gap sensors in the model, and describe the distinct functions of propulsion, load support, and guidance in everyday language.",
+      "prerequisites": "Can observe the direction in which an object moves and understand basic concepts such as pushing, supporting, and sideways displacement.",
+      "lesson": "The stators arranged along the guideway are like a row of electromagnetic stations lighting up in sequence, creating a magnetic field that moves forward. The changing magnetic field affects the reaction plate under the vehicle, inducing an effect that helps move the vehicle forward. This is different from the load-bearing magnets that support the vehicle and the lateral magnets that limit side-to-side displacement. Sensors report the air-gap state to the control unit, so levitation is not inherently stable without control.",
+      "activity": "Use building blocks to assemble a guide beam and the components under the vehicle. Move a paper cutout in the sequence “sense—adjust levitation—switch stators—move the vehicle forward,” and identify the task of each component.",
+      "challenge": "Assume the stators stop switching in sequence while the load-bearing magnets remain controlled. Draw and explain why the vehicle can still be supported, while its forward propulsive force decreases."
     },
     {
-      "level": "國中",
-      "objective": "能以方向箭頭和簡單比例推理磁通變化造成感應電壓，以及推力、阻力差異如何影響沿軌運動。",
-      "prerequisites": "已理解速度、力、質量、時間與比例，並能使用基本單位。",
-      "lesson": "法拉第定律 ε = −N·ΔΦ/Δt 表示磁通改變越快，等效感應電動勢通常越大，負號反映感應作用會反抗磁通變化。沿軌方向可用 m·a = Fₜ − Fᵣ 描述推力與阻力的差；若推力等於阻力，這個簡化模型的加速度為零。靜態懸浮則以 Fₗ = m·g 作為垂直承載的基準，不能與沿軌推進混為一談。",
-      "activity": "使用三組自訂的質量、推力與阻力數值代入牛頓第二定律，列出單位並比較淨力增加時加速度如何改變。",
-      "challenge": "解釋為何只增加承載電磁鐵的向上力量，不足以推論沿軌加速度也增加，並分別標示縱向與垂直方向的力。"
+      "level": "Middle School",
+      "objective": "Can use directional arrows and simple proportional reasoning to explain how changes in magnetic flux produce induced voltage, and how differences between thrust and resistance affect motion along the guideway.",
+      "prerequisites": "Understands speed, force, mass, time, and proportions, and can use basic units.",
+      "lesson": "Faraday’s law, ε = −N·ΔΦ/Δt, indicates that the faster the magnetic flux changes, the greater the equivalent induced electromotive force is generally; the minus sign reflects the fact that the induced effect opposes the change in magnetic flux. Along the guideway, m·a = Fₜ − Fᵣ describes the difference between thrust and resistance; if thrust equals resistance, acceleration in this simplified model is zero. Static levitation uses Fₗ = m·g as the reference for vertical load support and must not be confused with propulsion along the guideway.",
+      "activity": "Substitute three sets of illustrative mass, thrust, and resistance values into Newton’s second law, show the units, and compare how acceleration changes as the net force increases.",
+      "challenge": "Explain why increasing only the upward force from the load-bearing electromagnets is not enough to infer that acceleration along the guideway also increases. Label the forces in the longitudinal and vertical directions separately."
     },
     {
-      "level": "高中",
-      "objective": "能整理三個方程的變數、單位與適用條件，並繪製簡化的磁通變化率或淨力對加速度圖。",
-      "prerequisites": "已學會代數移項、向量方向、牛頓運動定律與基本電磁感應概念。",
-      "lesson": "將 ΔΦ/Δt 視為平均變化率，可由磁通—時間圖的斜率估算等效感應電動勢，並理解極性取決於回路方向約定。對固定質量的車體，縱向加速度與淨推力成正比，縱向力平衡則不表示懸浮方向也平衡。垂直靜態平衡給出承載力基準，但實際氣隙須由電流控制與位置回授維持。",
-      "activity": "自訂數據繪製磁通對時間的直線圖與淨沿軌力對加速度圖，再從斜率或截距說明各模型的預測。",
-      "challenge": "指出將定子—反作用板簡化成集中參數感應回路時，哪些電磁現象被省略，並提出至少一項可能改變預測的因素。"
+      "level": "High School",
+      "objective": "Can organize the variables, units, and conditions of applicability for the three equations, and plot a simplified rate-of-change-of-magnetic-flux or net-force-versus-acceleration graph.",
+      "prerequisites": "Has learned to rearrange algebraic equations, work with vector directions, use Newton’s laws of motion, and understand basic electromagnetic induction concepts.",
+      "lesson": "Treating ΔΦ/Δt as an average rate of change allows the equivalent induced electromotive force to be estimated from the slope of a magnetic-flux-versus-time graph. The polarity depends on the chosen circuit-direction convention. For a vehicle of fixed mass, longitudinal acceleration is proportional to the net propulsive force, while longitudinal force equilibrium does not mean the levitation direction is also in equilibrium. Vertical static equilibrium gives a reference for the load-bearing force, but the actual air gap must be maintained through current control and position feedback.",
+      "activity": "Plot straight-line magnetic-flux-versus-time and net longitudinal-force-versus-acceleration graphs using illustrative data, then explain each model’s predictions from the slope or intercept.",
+      "challenge": "Identify which electromagnetic phenomena are omitted when the stator–reaction-plate system is simplified as a lumped-parameter induction circuit, and propose at least one factor that could change the prediction."
     },
     {
-      "level": "大學",
-      "objective": "能把感應、沿軌動力學與懸浮承載寫成耦合但功能分明的工程模型，並以微積分和向量描述動態狀態。",
-      "prerequisites": "具備微積分、向量力學、電磁感應與常微分方程入門知識。",
-      "lesson": "以 ε = −N·dΦ/dt 取代有限差分，可把磁通時變與等效感應電壓直接連結；分布式反作用板仍須以場量或等效電路補充。將車體運動寫成 m·dv/dt = Fₜ − Fᵣ，並另設垂直方向方程，使推進與承載不被錯誤合併。氣隙感測回授、承載磁力與電流形成閉迴路系統，定子分段切相則提供縱向電磁輸入。",
-      "activity": "建立以縱向速度、垂直位置與氣隙為狀態的簡化方塊圖，標出定子控制輸入、反作用板感應、承載磁力、感測輸出及主要擾動。",
-      "challenge": "在線性化假設下討論氣隙微小變化如何透過磁力與控制器影響垂直動態，並指出何時必須回到非線性模型。"
+      "level": "University",
+      "objective": "Can formulate induction, longitudinal dynamics, and levitation load support as coupled but functionally distinct engineering models, and describe dynamic states using calculus and vectors.",
+      "prerequisites": "Has introductory knowledge of calculus, vector mechanics, electromagnetic induction, and ordinary differential equations.",
+      "lesson": "Replacing the finite difference with ε = −N·dΦ/dt directly relates time-varying magnetic flux to equivalent induced voltage; the distributed reaction plate still requires a field-based or equivalent-circuit model for a fuller description. Write the vehicle motion as m·dv/dt = Fₜ − Fᵣ and establish a separate equation for the vertical direction so that propulsion and load support are not incorrectly combined. Air-gap sensor feedback, load-bearing magnetic force, and current form a closed-loop system, while phase switching in the segmented stator provides the longitudinal electromagnetic input.",
+      "activity": "Develop a simplified block diagram with longitudinal velocity, vertical position, and air gap as states. Show the stator control input, reaction-plate induction, load-bearing magnetic force, sensor output, and main disturbances.",
+      "challenge": "Under a linearization assumption, discuss how small changes in the air gap affect vertical dynamics through magnetic force and the controller, and identify when it is necessary to return to a nonlinear model."
     },
     {
-      "level": "研究所",
-      "objective": "能評估集中參數模型的尺度與適用範圍，設計可重現的數值研究，並辨識推進與懸浮回授的關鍵參數。",
-      "prerequisites": "具備電磁場、控制理論、數值計算與工程實驗設計基礎。",
-      "lesson": "可用無因次化比較電磁變化時間尺度、車體運動時間尺度與控制回授延遲，判斷準靜態近似是否合理。將定子相序、車速、反作用板導電特性及氣隙納入耦合模型時，須明確聲明材料與幾何參數來源；此概念模型未提供實機參數。數值方法可由簡化集中模型逐步擴展至場—路—控制耦合，並檢查網格、時間步長與能量收支的影響。",
-      "activity": "以自訂無因次參數建立敏感度分析計畫，分別改變磁通變化率、等效阻力和回授延遲，記錄輸出量及數值收斂性。",
-      "challenge": "提出一種只使用可取得的感測輸出來辨識簡化模型參數的方法，說明可辨識性限制及可能的參數混淆。"
+      "level": "Graduate School",
+      "objective": "Can evaluate the scale and applicability of a lumped-parameter model, design reproducible numerical studies, and identify key parameters in the propulsion and levitation feedback systems.",
+      "prerequisites": "Has a foundation in electromagnetic fields, control theory, numerical computation, and engineering experimental design.",
+      "lesson": "Nondimensionalization can be used to compare electromagnetic-change timescales, vehicle-motion timescales, and control-feedback delays to determine whether a quasi-static approximation is reasonable. When incorporating stator phase sequence, vehicle speed, reaction-plate conductivity, and air gap into a coupled model, the sources of material and geometric parameters must be stated explicitly; this conceptual model does not provide real-system parameters. Numerical methods can be expanded step by step from a simplified lumped model to coupled field–circuit–control models, while checking the effects of mesh, time-step size, and energy balance.",
+      "activity": "Develop a sensitivity-analysis plan using illustrative dimensionless parameters. Vary the magnetic-flux rate of change, equivalent resistance, and feedback delay separately, and record the outputs and numerical convergence.",
+      "challenge": "Propose a method for identifying simplified model parameters using only available sensor outputs, and explain identifiability limits and possible parameter confounding."
     },
     {
-      "level": "博士",
-      "objective": "能界定模型未涵蓋的研究問題，規劃可驗證的實驗或高保真模擬，並以不確定度與模型比較檢驗結論。",
-      "prerequisites": "具備電磁—機械耦合建模、系統辨識、實驗方法及不確定度分析能力；研究方向可依專長調整。",
-      "lesson": "可延伸探討分段定子端部效應、導電反作用板渦電流分布、氣隙變動與控制延遲之間的耦合，並比較場模型、等效電路與降階模型的預測差異。研究須區分可直接量測的感應電壓、電流、位置或加速度與不可直接觀測的內部場量，對參數估計及模型誤差給出不確定度。這些方向是開放的研究選項，不構成唯一學習路徑，也不應將概念模型結果宣稱為實際交通系統性能。",
-      "activity": "撰寫一頁研究設計，定義可檢驗假設、受控變因、量測量、重複試驗、基準模型與誤差傳播，並規劃實驗數據和數值模型交叉驗證。",
-      "challenge": "提出一個能區分「推進電磁耦合改變」與「懸浮回授變化」的研究問題，說明所需觀測、識別策略、失效條件及可能的不確定度來源。"
+      "level": "Doctoral Level",
+      "objective": "Define research questions not addressed by the model, plan verifiable experiments or high-fidelity simulations, and evaluate conclusions using uncertainty analysis and model comparison.",
+      "prerequisites": "Develop skills in electromagnetic–mechanical coupled modeling, system identification, experimental methods, and uncertainty analysis; research directions may be adapted to individual areas of expertise.",
+      "lesson": "Further investigate the coupling among segmented-stator end effects, eddy-current distribution in conductive reaction plates, air-gap variation, and control delay; compare the predictions of field models, equivalent circuits, and reduced-order models. Distinguish directly measurable quantities—induced voltage, current, position, or acceleration—from internal field quantities that cannot be observed directly, and quantify uncertainty in parameter estimates and model errors. These are open research options, not a single prescribed learning path, and results from conceptual models should not be presented as the performance of actual transportation systems.",
+      "activity": "Write a one-page research plan that defines testable hypotheses, controlled variables, measured quantities, repeated trials, a baseline model, and error propagation, and outlines cross-validation between experimental data and numerical models.",
+      "challenge": "Propose a research question that can distinguish between a change in propulsion electromagnetic coupling and a change in levitation feedback. Explain the required observations, identification strategy, failure conditions, and potential sources of uncertainty."
     }
   ]
 }

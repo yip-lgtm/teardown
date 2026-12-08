@@ -1,112 +1,156 @@
 {
   "id": "10-11",
-  "title": "資源回收",
+  "title": "Resource Recovery",
   "equations": [
     {
-      "name": "輸送帶物料質量通量",
+      "name": "Conveyor material mass flux",
       "equation": "ṁ = λv",
       "variables": [
-        {"symbol": "ṁ", "meaning": "通過輸送帶某截面的物料質量流率", "unit": "kg·s⁻¹"},
-        {"symbol": "λ", "meaning": "輸送帶單位長度所承載的物料質量", "unit": "kg·m⁻¹"},
-        {"symbol": "v", "meaning": "輸送帶及物料沿帶方向的平均速度", "unit": "m·s⁻¹"}
+        {
+          "symbol": "ṁ",
+          "meaning": "Mass flow rate of material passing through a cross-section of the conveyor",
+          "unit": "kg·s⁻¹"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "Mass of material carried per unit length of the conveyor",
+          "unit": "kg·m⁻¹"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Average velocity of the conveyor and material along the belt",
+          "unit": "m·s⁻¹"
+        }
       ],
-      "assumptions": "適用於物料沿帶方向平均速度近似一致、載料量在所考察區段大致均勻且穩定的情況；若定量閘板週期開合造成明顯脈動、物料滑動或堆積改變 λ，應使用隨時間變化的 λ(t) 與 v(t) 或逐批計量。",
+      "assumptions": "This applies when the average velocity of the material along the belt is approximately uniform and the load is generally uniform and steady over the section being considered. If periodic opening and closing of the metering gate causes significant pulsation, or if material slippage or accumulation changes λ, use time-varying λ(t) and v(t), or measure each batch separately.",
       "workedExample": {
-        "question": "某概念輸送帶每米承載 1.8 kg 物料，物料平均速度為 0.25 m·s⁻¹，估算穩態質量流率。",
+        "question": "A conceptual conveyor carries 1.8 kg of material per meter, and the average material velocity is 0.25 m·s⁻¹. Estimate the steady-state mass flow rate.",
         "steps": [
-          "辨認 λ = 1.8 kg·m⁻¹、v = 0.25 m·s⁻¹，使用 ṁ = λv。",
-          "代入得 ṁ = (1.8 kg·m⁻¹)(0.25 m·s⁻¹) = 0.45 kg·s⁻¹；米單位相消，留下 kg·s⁻¹。"
+          "Identify λ = 1.8 kg·m⁻¹ and v = 0.25 m·s⁻¹, then use ṁ = λv.",
+          "Substituting gives ṁ = (1.8 kg·m⁻¹)(0.25 m·s⁻¹) = 0.45 kg·s⁻¹; the meter units cancel, leaving kg·s⁻¹."
         ],
-        "answer": "估算質量流率為 0.45 kg·s⁻¹。這是自訂教學數值，不代表特定回收設備性能。"
+        "answer": "The estimated mass flow rate is 0.45 kg·s⁻¹. This is an illustrative teaching value and does not represent the performance of any specific recycling equipment."
       }
     },
     {
-      "name": "弱磁化材料的磁力近似",
-      "equation": "Fₘ ≈ (χV／(2μ₀))∇(B²)",
+      "name": "Approximate magnetic force on a weakly magnetized material",
+      "equation": "Fₘ ≈ (χV/(2μ₀))∇(B²)",
       "variables": [
-        {"symbol": "Fₘ", "meaning": "材料所受近似磁力向量", "unit": "N"},
-        {"symbol": "χ", "meaning": "材料體積磁化率（SI制，無因次）", "unit": "1"},
-        {"symbol": "V", "meaning": "受考察材料的體積", "unit": "m³"},
-        {"symbol": "μ₀", "meaning": "真空磁導率", "unit": "H·m⁻¹"},
-        {"symbol": "B", "meaning": "磁通密度大小", "unit": "T"}
+        {
+          "symbol": "Fₘ",
+          "meaning": "Approximate magnetic force vector on the material",
+          "unit": "N"
+        },
+        {
+          "symbol": "χ",
+          "meaning": "Volume magnetic susceptibility of the material (SI, dimensionless)",
+          "unit": "1"
+        },
+        {
+          "symbol": "V",
+          "meaning": "Volume of the material being considered",
+          "unit": "m³"
+        },
+        {
+          "symbol": "μ₀",
+          "meaning": "Vacuum permeability",
+          "unit": "H·m⁻¹"
+        },
+        {
+          "symbol": "B",
+          "meaning": "Magnitude of the magnetic flux density",
+          "unit": "T"
+        }
       ],
-      "assumptions": "此式是均勻、線性、各向同性且弱磁化材料在緩變磁場中的近似，適合說明磁場梯度會造成磁力，不是磁選滾筒的性能預測式。鐵磁材料可能非線性、磁滯或飽和，形狀與磁場邊界效應也可能重要；此時需用材料磁化曲線及實際磁場分布求解。",
+      "assumptions": "This equation is an approximation for uniform, linear, isotropic, weakly magnetized materials in a slowly varying magnetic field. It is suitable for illustrating that a magnetic-field gradient produces a magnetic force; it is not a performance-prediction equation for a magnetic separator drum. Ferromagnetic materials may be nonlinear, exhibit hysteresis, or saturate, and shape and magnetic-field boundary effects may also be important. In such cases, solve using the material’s magnetization curve and the actual magnetic-field distribution.",
       "workedExample": {
-        "question": "以一個假想弱磁化材料小體積作教學估算：χ = 0.020、V = 1.0×10⁻⁶ m³，某方向上 B² 的變化率為 4.0×10⁴ T²·m⁻¹。取 μ₀ = 4π×10⁻⁷ H·m⁻¹，估算該方向磁力分量。",
+        "question": "For a teaching estimate, consider a hypothetical small volume of weakly magnetized material: χ = 0.020, V = 1.0×10⁻⁶ m³, and the rate of change of B² in a certain direction is 4.0×10⁴ T²·m⁻¹. Taking μ₀ = 4π×10⁻⁷ H·m⁻¹, estimate the magnetic-force component in that direction.",
         "steps": [
-          "在磁場梯度方向使用 Fₘ ≈ χV(∂B²／∂x)／(2μ₀)。",
-          "代入得 Fₘ ≈ (0.020)(1.0×10⁻⁶ m³)(4.0×10⁴ T²·m⁻¹)／[2(4π×10⁻⁷ H·m⁻¹)] ≈ 0.318 N；量綱化簡為牛頓。"
+          "In the direction of the magnetic-field gradient, use Fₘ ≈ χV(∂B²/∂x)/(2μ₀).",
+          "Substituting gives Fₘ ≈ (0.020)(1.0×10⁻⁶ m³)(4.0×10⁴ T²·m⁻¹)/[2(4π×10⁻⁷ H·m⁻¹)] ≈ 0.318 N; the dimensions simplify to newtons."
         ],
-        "answer": "磁力分量約為 0.32 N，方向沿 B² 增加較快的方向；數值為自訂弱磁化材料示例，並非回收線實機參數。"
+        "answer": "The magnetic-force component is approximately 0.32 N, directed toward the direction in which B² increases more rapidly. This value is a hypothetical example for a weakly magnetized material, not a parameter for an operating recycling line."
       }
     },
     {
-      "name": "目標物料回收率（質量基準）",
-      "equation": "η = m₍捕獲₎／m₍投入₎ × 100%",
+      "name": "Target-material recovery rate (mass basis)",
+      "equation": "η = m_captured/m_input × 100%",
       "variables": [
-        {"symbol": "η", "meaning": "目標類別物料的質量回收率", "unit": "%"},
-        {"symbol": "m₍捕獲₎", "meaning": "收集箱中經確認屬於目標類別的物料質量", "unit": "kg"},
-        {"symbol": "m₍投入₎", "meaning": "進料中目標類別物料的總質量", "unit": "kg"}
+        {
+          "symbol": "η",
+          "meaning": "Mass recovery rate of the target-category material",
+          "unit": "%"
+        },
+        {
+          "symbol": "m_captured",
+          "meaning": "Mass of material in the collection bin confirmed to belong to the target category",
+          "unit": "kg"
+        },
+        {
+          "symbol": "m_input",
+          "meaning": "Total mass of target-category material in the feed",
+          "unit": "kg"
+        }
       ],
-      "assumptions": "適用於在相同抽樣期間以一致方式量測並確認目標類別質量，且投入量非零的質量平衡評估；它衡量目標物被回收的比例，不單獨反映收集箱內混入非目標物的純度，也不等同光學辨識器準確率。",
+      "assumptions": "This applies to a mass-balance assessment in which the target-category mass is measured and confirmed consistently over the same sampling period, and the input quantity is nonzero. It measures the proportion of the target material that is recovered; it does not by itself indicate the purity of the material in the collection bin, nor is it equivalent to the accuracy of the optical detector.",
       "workedExample": {
-        "question": "某次教學抽樣投入目標類別物料 2.4 kg，分流收集箱中確認捕獲該類物料 1.8 kg，求質量回收率。",
+        "question": "In a teaching sample, 2.4 kg of target-category material is fed, and 1.8 kg of that material is confirmed captured in the sorting collection bin. Find the mass recovery rate.",
         "steps": [
-          "依相同抽樣期間的質量資料，η = m₍捕獲₎／m₍投入₎ × 100%。",
-          "代入 η = (1.8 kg／2.4 kg)×100% = 0.75×100% = 75%。"
+          "Using mass data from the same sampling period, η = m₍captured₎/m₍input₎ × 100%.",
+          "Substituting gives η = (1.8 kg/2.4 kg)×100% = 0.75×100% = 75%."
         ],
-        "answer": "該次抽樣的目標物質量回收率為 75%；此為自訂例題結果，不能推定真實設備表現。"
+        "answer": "The target-material mass recovery rate for this sample is 75%. This is the result of a hypothetical exercise and cannot be used to infer the performance of real equipment."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能按物料移動順序指出料斗、定量閘板、輸送帶、磁選滾筒、光學辨識器、分流擋板和兩個收集箱的工作。",
-      "prerequisites": "能觀察物體移動，並知道磁鐵會吸引某些含鐵物品、不同物品可按特徵分類。",
-      "lesson": "先觀察混合物從料斗落到輸送帶，閘板像控制水流的門，讓物料分批而不過度堆疊。磁選滾筒把會受磁力吸引的物料帶往金屬箱，其他物料繼續前進。光學辨識器發出目標訊號後，擋板才把目標物導向另一個箱子。",
-      "activity": "用紙片或積木扮演不同回收物，依序經過閘板、磁選區和訊號擋板，畫出每種物料最後到達的收集箱。",
-      "challenge": "若光學辨識器沒有送出目標訊號，請說明擋板會如何動作、物料會沿哪條路徑前進，以及磁性物料仍可能在哪一步被分離。"
+      "level": "Elementary School",
+      "objective": "Can identify the function of the hopper, metering gate, conveyor, magnetic separator drum, optical detector, diverter flap, and two collection bins in the order materials move through them.",
+      "prerequisites": "Can observe objects in motion and understand that magnets attract some iron-containing items and that different objects can be sorted by their characteristics.",
+      "lesson": "First observe the mixture falling from the hopper onto the conveyor. The gate acts like a water-control valve, releasing material in batches without allowing it to pile up too much. The magnetic separator drum carries magnetically attracted material toward the metal bin, while the other material continues forward. Only after the optical detector sends a target signal does the flap direct the target material into another bin.",
+      "activity": "Use paper cutouts or building blocks to represent different recyclable items. Move them through the gate, magnetic separation area, and signal-controlled flap in sequence, then draw which collection bin each type of material ends up in.",
+      "challenge": "If the optical detector does not send a target signal, explain how the flap will operate, which path the material will follow, and at which step magnetic material may still be separated."
     },
     {
-      "level": "國中",
-      "objective": "能以比例解釋輸送速度、單位長度載料量和質量流率的關係，並用例題估算質量回收率。",
-      "prerequisites": "具備質量、時間、速度、比例及百分率的基本概念，並能辨認 kg、m、s 等單位。",
-      "lesson": "把輸送帶想成每秒送過固定長度的料流；當每米載料量 λ 不變時，速度 v 加倍會使質量流率 ṁ = λv 加倍。定量閘板改變落料節奏，若料流不均勻，單一穩態值就只是平均描述。回收率 η 比較捕獲目標物質量和投入目標物質量，與收集物純度是不同問題。",
-      "activity": "以自訂的 λ 與 v 組合計算不同輸送情況的質量流率，再用假想投入及捕獲質量計算回收率，並檢查單位與百分率。",
-      "challenge": "若閘板每隔一段時間才放下一批物料，說明為何瞬間流率可能改變，並提出用整段觀測時間的總質量除以總時間估算平均流率的方法。"
+      "level": "Middle School",
+      "objective": "Can use proportional reasoning to explain the relationship between conveyor speed, load per unit length, and mass flow rate, and use an example to estimate mass recovery rate.",
+      "prerequisites": "Has a basic understanding of mass, time, velocity, ratios, and percentages, and can identify units such as kg, m, and s.",
+      "lesson": "Think of the conveyor as a flow of material passing a fixed length each second. When the load per meter λ is unchanged, doubling the speed v doubles the mass flow rate ṁ = λv. The metering gate changes the feed timing; if the material flow is uneven, a single steady-state value is only an average description. Recovery rate η compares the captured target-material mass with the input target-material mass; this is a different question from the purity of the collected material.",
+      "activity": "Use hypothetical combinations of λ and v to calculate mass flow rates for different conveyor conditions, then calculate recovery rate using hypothetical input and captured masses, and check the units and percentage.",
+      "challenge": "If the gate releases a batch of material only at intervals, explain why the instantaneous flow rate may change, and suggest estimating the average flow rate by dividing the total mass by the total observation time."
     },
     {
-      "level": "高中",
-      "objective": "能代數操作質量通量與回收率模型，並以表格或圖表分析供料變化對分類流程的影響。",
-      "prerequisites": "能整理公式、處理科學記號、繪製座標圖，並理解平均值與實驗變因。",
-      "lesson": "由 ṁ = λv 可推得在 λ 固定時，質量流率對速度呈線性關係；以圖表呈現不同設定能辨識偏離線性的資料。弱磁化材料的磁力近似指出力與磁化率、體積及磁場平方的空間梯度相關，而非只看磁場大小。回收率是質量平衡指標，需明確區分投入目標質量和捕獲目標質量，並注意漏失與混料造成的量測誤差。",
-      "activity": "建立一組自訂輸送速度與載料量資料，畫出預測及觀測質量流率圖；另以分流前後稱重資料計算回收率並標註可能的誤差來源。",
-      "challenge": "假設感測器辨識延遲固定，從輸送速度改變推論物料到達擋板時的訊號對位風險，提出一個可用圖表或時間紀錄檢驗的假說。"
+      "level": "High School",
+      "objective": "Can manipulate mass-flux and recovery-rate models algebraically and analyze how changes in feed affect the sorting process using tables or graphs.",
+      "prerequisites": "Can rearrange equations, work with scientific notation, plot coordinate graphs, and understand averages and experimental variables.",
+      "lesson": "From ṁ = λv, it follows that when λ is fixed, mass flow rate varies linearly with speed. A graph of different settings can reveal data that deviate from linearity. The approximate magnetic-force relation for weakly magnetized materials indicates that force is related to susceptibility, volume, and the spatial gradient of the square of the magnetic field—not just its magnitude. Recovery rate is a mass-balance metric: the input target-material mass and captured target-material mass must be clearly distinguished, and measurement errors due to losses and mixing must be considered.",
+      "activity": "Create a hypothetical dataset of conveyor speeds and loads, and graph predicted and observed mass flow rates. Also calculate recovery rate using mass measurements before and after sorting, and note possible sources of error.",
+      "challenge": "Assuming the sensor recognition delay is fixed, infer how a change in conveyor speed affects the risk of signal misalignment when material reaches the flap, and propose a hypothesis that can be tested using a graph or time log."
     },
     {
-      "level": "大學",
-      "objective": "能以向量力學與微積分描述局部磁力及物料輸送，並建立包含辨識訊號和擋板動作的分類流程模型。",
-      "prerequisites": "具備微積分、向量、牛頓力學、基本電磁學、實驗量測及誤差傳遞概念。",
-      "lesson": "磁力近似 Fₘ ≈ (χV／(2μ₀))∇(B²) 是向量關係，只有存在磁場平方梯度時，弱磁化物體才有相應的淨力；將其與重力及運動慣性比較，可討論物料是否可能偏離主料流，但不能直接據此宣稱實機分離效果。沿帶運動可用位置隨時間的模型連結感測器與擋板，固定延遲 τ 對應位移 vτ。質量回收率則以控制體積質量平衡界定，並須另行追蹤非目標物污染。",
-      "activity": "繪製分類線控制體積圖，記錄進料、磁選箱、辨識分流箱及主線殘料的質量；另用假想速度與延遲計算訊號傳遞期間物料前進距離。",
-      "challenge": "指出弱磁化近似用於鐵磁物料時可能失效的原因，並設計一個不依賴未量測設備參數、能比較模型與觀測趨勢的實驗方案。"
+      "level": "University",
+      "objective": "Can use vector mechanics and calculus to describe local magnetic forces and material transport, and develop a sorting-process model that includes detection signals and flap operation.",
+      "prerequisites": "Has a foundation in calculus, vectors, Newtonian mechanics, basic electromagnetism, experimental measurement, and error propagation.",
+      "lesson": "The magnetic-force approximation Fₘ ≈ (χV/(2μ₀))∇(B²) is a vector relation: a weakly magnetized object experiences a corresponding net force only when there is a gradient in the square of the magnetic field. Comparing this with gravity and inertial effects can help assess whether material might deviate from the main flow, but it does not by itself justify claims about real equipment’s separation performance. Motion along the belt can be modeled by position as a function of time to link the sensor and flap; a fixed delay τ corresponds to a displacement vτ. Mass recovery rate is defined by a control-volume mass balance, and contamination by non-target material must be tracked separately.",
+      "activity": "Draw a control-volume diagram of the sorting line and record the masses of the feed, magnetic-separation bin, detector-directed bin, and residual material in the main line. Also, use hypothetical speed and delay values to calculate the distance the material travels during signal transmission.",
+      "challenge": "Identify why the weak-magnetization approximation may fail for ferromagnetic materials, and design an experiment that compares model and observed trends without relying on unmeasured equipment parameters."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法與系統辨識，探討供料均勻性、磁場梯度、感測延遲及分流結果之間的耦合。",
-      "prerequisites": "具備連續介質或顆粒流基礎、數值計算、統計建模及感測控制系統概念。",
-      "lesson": "可用無因次比值比較磁力、重力及慣性作用的相對重要性，但須先定義代表長度、速度及材料尺度，不能把概念模型幾何當作真實設備規格。當閘板造成脈動載料，將 ṁ = λv 推廣為時間序列並以數值積分計算區間質量，通常比套用穩態平均式更合適。系統辨識可用輸送速度、感測器輸出時間、擋板響應與各收集箱質量資料估算延遲及回收率，並檢查樣本與量測不確定度。",
-      "activity": "以模擬或小型安全教學資料建立非穩態進料與感測—擋板延遲模型，使用守恆檢查及參數敏感度分析比較不同假設。",
-      "challenge": "提出一套可區分「磁場梯度不足」與「供料堆疊遮蔽」兩種分類失效原因的系統辨識策略，說明所需觀測量及模型可識別性的限制。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to investigate the coupling among feed uniformity, magnetic-field gradient, sensor delay, and sorting outcomes.",
+      "prerequisites": "Has a foundation in continuum mechanics or granular-flow concepts, numerical computation, statistical modeling, and sensing and control systems.",
+      "lesson": "Dimensionless ratios can be used to compare the relative importance of magnetic, gravitational, and inertial effects, but representative length, velocity, and material scales must first be defined; the geometry of a conceptual model must not be treated as an actual equipment specification. When the gate causes pulsating loads, extending ṁ = λv to a time series and using numerical integration to calculate the mass over an interval is usually more appropriate than applying a steady-state average equation. System identification can use conveyor speed, sensor-output timing, flap response, and mass data from each collection bin to estimate delay and recovery rate, while checking the sample size and measurement uncertainty.",
+      "activity": "Use simulation or small-scale, safe teaching data to develop a model of unsteady feed and sensor-to-flap delay, and compare different assumptions using conservation checks and parameter sensitivity analysis.",
+      "challenge": "Propose a system-identification strategy that can distinguish between two causes of classification failure—insufficient magnetic-field gradient and shielding by stacked feed material—and explain the required observables and the limits of model identifiability."
     },
     {
-      "level": "博士",
-      "objective": "能提出並驗證回收分類系統中材料異質性、非穩態供料、感測不確定度與控制策略交互作用的原創研究問題。",
-      "prerequisites": "具備相關領域研究訓練，能進行模型選擇、實驗設計、不確定度量化及可重現分析。",
-      "lesson": "研究可從磁性物料的非線性磁化、顆粒間碰撞與遮蔽、光學分類混淆，或擋板延遲造成的錯分等方向延伸，並不必沿單一路徑進行。應先界定系統邊界與可觀測量，再決定弱磁化近似、顆粒模型或資料驅動辨識是否適當。透過獨立驗證資料、質量守恆與不確定度傳播，判斷改良是否真實提升目標回收率，而非只改變抽樣或分類定義。",
-      "activity": "制定一份可延伸的研究計畫，明列可檢驗假說、基準模型、必要量測、重複試驗、統計不確定度及失效判準，並以概念或教學尺度資料先行驗證分析流程。",
-      "challenge": "提出一個有別於單純提升回收率的研究問題，例如回收率與純度的權衡或分布漂移下的穩健性；說明如何以實驗驗證因果主張、量化不確定度，並界定模型外推至真實設備時仍未知的限制。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate and validate original research questions about the interactions among material heterogeneity, non-steady feed, sensing uncertainty, and control strategies in recycling classification systems.",
+      "prerequisites": "Has research training in a relevant field and can perform model selection, experimental design, uncertainty quantification, and reproducible analysis.",
+      "lesson": "Research may extend in directions such as nonlinear magnetization of magnetic materials, interparticle collisions and shielding, optical classification ambiguities, or misclassification caused by baffle delays; it need not follow a single path. First define the system boundaries and observables, then determine whether a weak-magnetization approximation, a particle model, or data-driven identification is appropriate. Use independent validation data, mass conservation, and uncertainty propagation to determine whether an improvement genuinely increases the target recovery rate, rather than merely changing the sampling or classification definitions.",
+      "activity": "Develop an extensible research plan that clearly specifies testable hypotheses, baseline models, required measurements, repeated trials, statistical uncertainty, and failure criteria, and first validate the analysis workflow using conceptual or instructional-scale data.",
+      "challenge": "Propose a research question that goes beyond simply increasing recovery rate, such as the trade-off between recovery rate and purity or robustness under distribution shift. Explain how to experimentally validate causal claims, quantify uncertainty, and define the limitations that remain unknown when extrapolating the model to real equipment."
     }
   ]
 }

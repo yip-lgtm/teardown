@@ -1,114 +1,166 @@
 {
   "id": "10-13",
-  "title": "熱電半導體",
+  "title": "Thermoelectric semiconductor",
   "equations": [
     {
-      "name": "Seebeck 開路電壓近似",
+      "name": "Seebeck open-circuit voltage approximation",
       "equation": "V_oc = N·α_pair·(T_h − T_c)",
       "variables": [
-        {"symbol": "V_oc", "meaning": "串聯模組的開路電壓", "unit": "V"},
-        {"symbol": "N", "meaning": "串接的 p-n 熱電偶對數", "unit": "1"},
-        {"symbol": "α_pair", "meaning": "每一對 p、n 柱的有效 Seebeck 係數差", "unit": "V·K⁻¹"},
-        {"symbol": "T_h − T_c", "meaning": "熱端與冷端的溫度差", "unit": "K"}
+        {
+          "symbol": "V_oc",
+          "meaning": "Open-circuit voltage of a series-connected module",
+          "unit": "V"
+        },
+        {
+          "symbol": "N",
+          "meaning": "Number of series-connected p–n thermocouple pairs",
+          "unit": "1"
+        },
+        {
+          "symbol": "α_pair",
+          "meaning": "Effective Seebeck coefficient difference for each p- and n-type leg pair",
+          "unit": "V·K⁻¹"
+        },
+        {
+          "symbol": "T_h − T_c",
+          "meaning": "Temperature difference between the hot and cold sides",
+          "unit": "K"
+        }
       ],
-      "assumptions": "假設各熱電偶對相同且串聯極性相加，材料係數在所考慮溫度範圍近似不變，並採均勻端點溫度；內部電阻造成的負載壓降不包含在開路電壓中。溫差很大、係數隨溫度顯著變化、熱端與冷端不均勻或存在接點效應時，應對溫度依賴的 Seebeck 係數沿溫度積分並考慮實際熱電路。",
+      "assumptions": "Assume that all thermocouple pairs are identical and connected in series with additive polarities, that the material coefficient is approximately constant over the temperature range considered, and that the endpoint temperatures are uniform. The load-induced voltage drop due to internal resistance is not included in the open-circuit voltage. For large temperature differences, significant temperature dependence of the coefficient, nonuniform hot- and cold-side temperatures, or contact effects, integrate the temperature-dependent Seebeck coefficient over temperature and account for the actual thermoelectric circuit.",
       "workedExample": {
-        "question": "一個純教學假設的模組有 4 對串聯熱電偶，每對有效係數差為 0.00020 V·K⁻¹，熱端 330 K、冷端 300 K；估算開路電壓。",
+        "question": "A purely hypothetical teaching module has 4 thermocouple pairs connected in series, with an effective coefficient difference of 0.00020 V·K⁻¹ per pair, a hot-side temperature of 330 K, and a cold-side temperature of 300 K. Estimate the open-circuit voltage.",
         "steps": [
-          "先求溫差：ΔT = 330 K − 300 K = 30 K。",
-          "代入近似式：V_oc = 4 × 0.00020 V·K⁻¹ × 30 K = 0.024 V。"
+          "First, calculate the temperature difference: ΔT = 330 K − 300 K = 30 K.",
+          "Substitute into the approximation: V_oc = 4 × 0.00020 V·K⁻¹ × 30 K = 0.024 V."
         ],
-        "answer": "估算開路電壓為 0.024 V；這是自訂教學數值，不代表實際產品性能。"
+        "answer": "The estimated open-circuit voltage is 0.024 V; these are custom teaching values and do not represent actual product performance."
       }
     },
     {
-      "name": "熱電柱一維穩態導熱",
+      "name": "One-dimensional steady-state heat conduction through a thermoelectric leg",
       "equation": "Q̇_cond = k·A·(T_h − T_c)/L",
       "variables": [
-        {"symbol": "Q̇_cond", "meaning": "沿柱體傳導的熱功率", "unit": "W"},
-        {"symbol": "k", "meaning": "柱體材料的熱導率", "unit": "W·m⁻¹·K⁻¹"},
-        {"symbol": "A", "meaning": "熱流方向垂直截面積", "unit": "m²"},
-        {"symbol": "T_h − T_c", "meaning": "柱體兩端溫差", "unit": "K"},
-        {"symbol": "L", "meaning": "柱體沿熱流方向長度", "unit": "m"}
+        {
+          "symbol": "Q̇_cond",
+          "meaning": "Rate of heat transfer by conduction along the leg",
+          "unit": "W"
+        },
+        {
+          "symbol": "k",
+          "meaning": "Thermal conductivity of the leg material",
+          "unit": "W·m⁻¹·K⁻¹"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Cross-sectional area perpendicular to the direction of heat flow",
+          "unit": "m²"
+        },
+        {
+          "symbol": "T_h − T_c",
+          "meaning": "Temperature difference between the ends of the leg",
+          "unit": "K"
+        },
+        {
+          "symbol": "L",
+          "meaning": "Length of the leg in the direction of heat flow",
+          "unit": "m"
+        }
       ],
-      "assumptions": "假設柱體均質、截面與熱導率固定、一維穩態導熱，且側面絕熱、端面溫度已知；此式只計算傅立葉導熱分量，不包含熱電效應伴隨的熱輸運、接觸熱阻及向周圍散熱。存在顯著三維熱流、材料參數隨溫度變化或瞬態升溫時，需改用相應熱傳模型。",
+      "assumptions": "Assume that the leg is homogeneous, has a constant cross section and thermal conductivity, and undergoes one-dimensional steady-state heat conduction, with adiabatic sides and known end-face temperatures. This equation calculates only the Fourier conduction component; it does not include heat transport associated with thermoelectric effects, contact thermal resistance, or heat loss to the surroundings. If there is significant three-dimensional heat flow, material properties vary with temperature, or the system is undergoing transient heating, use an appropriate heat-transfer model instead.",
       "workedExample": {
-        "question": "一根教學用假設熱電柱取 k = 1.5 W·m⁻¹·K⁻¹、A = 0.000020 m²、L = 0.010 m，兩端溫差 25 K；估算穩態導熱功率。",
+        "question": "For a hypothetical teaching example, a thermoelectric leg has k = 1.5 W·m⁻¹·K⁻¹, A = 0.000020 m², and L = 0.010 m, with a temperature difference of 25 K between its ends. Estimate the steady-state conductive heat-transfer rate.",
         "steps": [
-          "代入 Q̇_cond = kAΔT/L，分子為 1.5 × 0.000020 × 25 = 0.00075 W·m。",
-          "除以 0.010 m，得 Q̇_cond = 0.075 W。"
+          "Substitute into Q̇_cond = kAΔT/L; the numerator is 1.5 × 0.000020 × 25 = 0.00075 W·m.",
+          "Dividing by 0.010 m gives Q̇_cond = 0.075 W."
         ],
-        "answer": "一維穩態傅立葉導熱功率估算為 0.075 W；數值僅為自訂教學例題。"
+        "answer": "The estimated one-dimensional steady-state Fourier conduction rate is 0.075 W; this value is from a custom teaching example only."
       }
     },
     {
-      "name": "熱電源內阻與外接負載電流",
+      "name": "Thermoelectric source internal resistance and external load current",
       "equation": "I = V_oc/(R_int + R_L)",
       "variables": [
-        {"symbol": "I", "meaning": "閉合外部迴路的電流", "unit": "A"},
-        {"symbol": "V_oc", "meaning": "等效熱電源的開路電動勢", "unit": "V"},
-        {"symbol": "R_int", "meaning": "模組及其串接導橋的等效內電阻", "unit": "Ω"},
-        {"symbol": "R_L", "meaning": "外接負載電阻", "unit": "Ω"}
+        {
+          "symbol": "I",
+          "meaning": "Current in the closed external circuit",
+          "unit": "A"
+        },
+        {
+          "symbol": "V_oc",
+          "meaning": "Open-circuit electromotive force of the equivalent thermoelectric source",
+          "unit": "V"
+        },
+        {
+          "symbol": "R_int",
+          "meaning": "Equivalent internal resistance of the module and its series-connected interconnects",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R_L",
+          "meaning": "External load resistance",
+          "unit": "Ω"
+        }
       ],
-      "assumptions": "假設溫差在計算期間固定、模組可視為理想電動勢串聯線性內電阻，負載為純電阻且迴路閉合；熱電源的溫差會受負載熱電耦合影響時，電動勢與內阻未必固定。開路時 R_L 趨於無限大，電流趨近零；非線性負載、接觸電阻或溫度動態需另行建模。",
+      "assumptions": "Assume that the temperature difference remains constant during the calculation, the module can be modeled as an ideal electromotive force in series with a linear internal resistance, the load is purely resistive, and the circuit is closed. If the source temperature difference is affected by thermal coupling to the load, the electromotive force and internal resistance may not remain constant. Under open-circuit conditions, R_L tends to infinity and the current approaches zero. Nonlinear loads, contact resistance, or temperature dynamics require separate modeling.",
       "workedExample": {
-        "question": "假設一個教學等效熱電模組開路電動勢為 0.024 V、內電阻 1.2 Ω，接上 2.8 Ω 純電阻負載；求穩態電流。",
+        "question": "Suppose a hypothetical equivalent thermoelectric teaching module has an open-circuit electromotive force of 0.024 V and an internal resistance of 1.2 Ω, and is connected to a 2.8 Ω purely resistive load. Find the steady-state current.",
         "steps": [
-          "迴路總電阻為 R_int + R_L = 1.2 Ω + 2.8 Ω = 4.0 Ω。",
-          "依歐姆定律 I = 0.024 V/4.0 Ω = 0.006 A。"
+          "The total circuit resistance is R_int + R_L = 1.2 Ω + 2.8 Ω = 4.0 Ω.",
+          "By Ohm’s law, I = 0.024 V/4.0 Ω = 0.006 A."
         ],
-        "answer": "在假設參數下，負載電流為 0.006 A（6 mA）；不是特定實機的性能數值。"
+        "answer": "With the assumed parameters, the load current is 0.006 A (6 mA); this is not a performance value for any specific real device."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出熱源接觸面、熱端板、p 型與 n 型熱電柱、導電橋、冷端板、散熱片和負載，並觀察熱端與冷端不同溫度才有發電現象。",
-      "prerequisites": "知道溫度可用溫度計比較，並能分辨電池、導線與小燈泡等簡單電路元件。",
-      "lesson": "熱源把熱送到熱端導熱板，熱量穿過 p 型與 n 型柱後由冷端板和散熱片排向空氣。兩種柱透過導電橋接成電路，溫差能建立電動勢；若冷端也變得和熱端一樣熱，電動勢就會減弱。",
-      "activity": "用兩個溫度計觀察一個僅供教學的熱端與冷端示意，畫箭頭標出熱量由熱端流向冷端及端子到負載的電路路徑。",
-      "challenge": "說明為什麼只把整個模組放在溫暖環境中，卻沒有冷端散熱，不能保證負載持續有電流。"
+      "level": "Elementary School",
+      "objective": "Can identify the heat-source contact surface, hot-side plate, p-type and n-type thermoelectric legs, conductive interconnects, cold-side plate, heat sink, and load, and observe that power generation occurs only when the hot and cold sides are at different temperatures.",
+      "prerequisites": "Knows that temperatures can be compared using thermometers and can distinguish simple circuit components such as a battery, wires, and a small light bulb.",
+      "lesson": "The heat source transfers heat to the hot-side conducting plate. Heat passes through the p-type and n-type legs, then flows from the cold-side plate and heat sink into the air. The two types of legs are connected into a circuit through conductive interconnects, and the temperature difference can establish an electromotive force. If the cold side also becomes as hot as the hot side, the electromotive force weakens.",
+      "activity": "Use two thermometers to observe a hot-side and cold-side diagram intended for teaching only. Draw arrows showing heat flowing from the hot side to the cold side, and the circuit path from the terminals to the load.",
+      "challenge": "Explain why placing the entire module in a warm environment, without cooling the cold side, cannot guarantee a sustained current through the load."
     },
     {
-      "level": "國中",
-      "objective": "能以溫差與串聯對數的比例關係估算開路電壓，並用簡單電阻計算閉合負載電流。",
-      "prerequisites": "理解溫差、比例、串聯電路及歐姆定律，會使用 V、A、Ω 等單位。",
-      "lesson": "在材料係數近似固定時，Seebeck 模型表示開路電壓隨熱端與冷端溫差增加，也隨串聯熱電偶對數增加。閉合負載後，模組的等效內電阻與負載電阻共同限制電流；開路則沒有負載電流。",
-      "activity": "使用自訂係數與端點溫度，逐項代入 V_oc = N·α_pair·ΔT，再以 I = V_oc/(R_int + R_L) 比較兩個負載值下的電流。",
-      "challenge": "保持材料係數與電阻不變，將溫差減半並增加一倍串聯對數，推算開路電壓如何改變，並說出模型假設。"
+      "level": "Middle School",
+      "objective": "Can estimate open-circuit voltage using the proportional relationship with temperature difference and the number of pairs in series, and calculate the closed-circuit load current using simple resistance calculations.",
+      "prerequisites": "Understands temperature difference, proportions, series circuits, and Ohm’s law, and can use units such as V, A, and Ω.",
+      "lesson": "When the material coefficient is approximately constant, the Seebeck model indicates that open-circuit voltage increases with the temperature difference between the hot and cold sides and with the number of thermocouple pairs connected in series. When a load is connected to close the circuit, the module’s equivalent internal resistance and the load resistance together limit the current; under open-circuit conditions, there is no load current.",
+      "activity": "Use custom coefficients and endpoint temperatures, substitute each quantity into V_oc = N·α_pair·ΔT, then compare the current for two load values using I = V_oc/(R_int + R_L).",
+      "challenge": "Keeping the material coefficient and resistance constant, halve the temperature difference and double the number of pairs in series. Predict how the open-circuit voltage changes and state the model assumptions."
     },
     {
-      "level": "高中",
-      "objective": "能整理 Seebeck 電壓、柱體導熱與負載電流的代數關係，並以圖表分辨熱路與電路。",
-      "prerequisites": "具備代數式變形、一次函數圖表、功率與熱傳導的基本概念，以及量綱檢查能力。",
-      "lesson": "將 V_oc = N·α_pair·ΔT 視為固定係數下的線性模型，可由斜率理解溫差對輸出的影響。傅立葉一維導熱式 Q̇_cond = kAΔT/L 描述柱體傳熱，與導電橋構成的電路路徑不同。再把開路電壓與內阻串聯負載模型連接，可分析溫差消失或迴路斷開的結果。",
-      "activity": "用自訂的 ΔT 取值繪製 V_oc 對 ΔT 圖，另以柱體幾何資料計算 Q̇_cond，並在剖面圖上分別標示熱流箭頭與電流迴路。",
-      "challenge": "在給定自訂 V_oc、R_int 與 R_L 下計算負載電流，並用量綱及極端情形檢查答案是否合理。"
+      "level": "High School",
+      "objective": "Can organize the algebraic relationships for Seebeck voltage, heat conduction through a leg, and load current, and distinguish the heat-flow path from the electrical circuit using diagrams.",
+      "prerequisites": "Has a basic understanding of algebraic manipulation, linear-function graphs, power, and heat conduction, and can check dimensional consistency.",
+      "lesson": "Treat V_oc = N·α_pair·ΔT as a linear model with fixed coefficients; the slope shows how the temperature difference affects the output. The one-dimensional Fourier conduction equation Q̇_cond = kAΔT/L describes heat transfer through the leg and is distinct from the electrical path formed by the conductive interconnects. Connecting the open-circuit voltage to the series internal-resistance and load model allows analysis of what happens when the temperature difference disappears or the circuit is opened.",
+      "activity": "Plot V_oc against ΔT using custom values of ΔT, separately calculate Q̇_cond using the leg geometry, and mark heat-flow arrows and the current loop separately on a cross-sectional diagram.",
+      "challenge": "Calculate the load current for given custom values of V_oc, R_int, and R_L, and check whether the answer is reasonable using dimensional analysis and limiting cases."
     },
     {
-      "level": "大學",
-      "objective": "能從熱電模組的熱端、半導體柱、冷端與外電路建立耦合的向量及微積分模型，辨識穩態公式的邊界。",
-      "prerequisites": "具備微積分、向量場、熱力學第一定律、傅立葉定律及基本電路分析。",
-      "lesson": "Seebeck 電壓更一般地寫成沿溫度變化的材料係數積分；只有係數近似常數、端點明確時才化為 αΔT。柱體熱流可由傅立葉定律的向量形式描述，並須留意熱電輸運與接觸熱阻會改變單純導熱估算。端子接負載後，電流、焦耳熱、熱流及端點溫度互相影響，應以電路方程與能量守恆聯立。",
-      "activity": "建立一個一維柱體控制體，分別畫出熱端輸入、冷端排熱、電功率與內部耗散，然後以自訂常係數參數求解簡化穩態方程。",
-      "challenge": "推導材料係數隨溫度變化時的開路電壓積分式，並討論何時不能把冷端溫度當作固定邊界。"
+      "level": "University",
+      "objective": "Can develop coupled vector and calculus models of the hot side, semiconductor legs, cold side, and external circuit of a thermoelectric module, and identify the limits of steady-state formulas.",
+      "prerequisites": "Has a background in calculus, vector fields, the first law of thermodynamics, Fourier’s law, and basic circuit analysis.",
+      "lesson": "More generally, the Seebeck voltage is written as an integral of the material coefficient as it varies with temperature; it reduces to αΔT only when the coefficient is approximately constant and the endpoints are well defined. Heat flow through a leg can be described using the vector form of Fourier’s law, while noting that thermoelectric transport and contact thermal resistance affect simple conduction estimates. Once a load is connected to the terminals, current, Joule heating, heat flow, and endpoint temperatures affect one another, so the circuit equations and energy conservation should be solved together.",
+      "activity": "Set up a one-dimensional control volume for a leg, separately diagram the heat input at the hot side, heat rejection at the cold side, electrical power, and internal dissipation, then solve simplified steady-state equations using custom constant-coefficient parameters.",
+      "challenge": "Derive the open-circuit voltage integral when the material coefficient varies with temperature, and discuss when the cold-side temperature cannot be treated as a fixed boundary."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次尺度、數值方法和系統辨識分析熱電柱、散熱界面與負載共同決定的動態行為。",
-      "prerequisites": "具備傳熱與電磁學基礎、常微分方程、數值計算及實驗資料回歸概念。",
-      "lesson": "可用熱擴散時間與電路時間尺度比較，判斷端點溫度及電流能否採準穩態近似，並以適當無因次群描述幾何與熱阻效應。將熱端板、p/n 柱、冷端板和散熱片離散成熱阻—熱容網路，再與 Seebeck 電壓源及內阻方程耦合。數值解應檢查能量平衡、網格或時間步長收斂，並將模型參數辨識的不確定度納入結果。",
-      "activity": "以自行設定而非實機宣稱的熱阻、熱容與等效電阻建立低階動態模型，對熱端施加階躍輸入，模擬冷端升溫與輸出電流變化並做參數敏感度分析。",
-      "challenge": "設計一個可辨識接觸熱阻與材料等效 Seebeck 係數的量測方案，說明哪些參數可能互相混淆以及如何改善可辨識性。"
+      "level": "Graduate School",
+      "objective": "Can analyze the dynamic behavior jointly determined by thermoelectric legs, heat-dissipation interfaces, and the load using dimensionless scales, numerical methods, and system identification.",
+      "prerequisites": "Has a background in heat transfer and electromagnetism, ordinary differential equations, numerical computation, and regression of experimental data.",
+      "lesson": "Compare thermal diffusion and electrical-circuit time scales to determine whether endpoint temperatures and current can be approximated as quasi-steady, and use appropriate dimensionless groups to describe geometric and thermal-resistance effects. Discretize the hot-side plate, p/n legs, cold-side plate, and heat sink into a thermal resistance–capacitance network, then couple it to the Seebeck voltage source and internal-resistance equations. Check numerical solutions for energy balance and grid or time-step convergence, and include parameter-identification uncertainty in the results.",
+      "activity": "Build a low-order dynamic model using self-selected thermal resistances, thermal capacitances, and equivalent resistances, without claiming they represent a real device. Apply a step input at the hot side, simulate the cold-side temperature rise and output-current variation, and perform a parameter sensitivity analysis.",
+      "challenge": "Design a measurement protocol to identify contact thermal resistance and the effective Seebeck coefficient of a material. Explain which parameters may be confounded and how identifiability can be improved."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證的熱電轉換研究問題，將微觀載子輸運、宏觀熱網路與量測不確定度連結，而非預設唯一研究路徑。",
-      "prerequisites": "具備熱電輸運、連續介質熱傳、實驗設計及統計不確定度分析的進階能力，並能批判模型假設。",
-      "lesson": "可從不同尺度研究 p/n 柱與金屬導電橋的界面傳輸、材料係數溫度依賴，或散熱片邊界條件如何改變有效溫差。研究模型可採耦合傳輸方程或經驗降階形式，須明確交代參數來源、邊界條件、假設和適用範圍。實驗驗證應以獨立量測熱端與冷端溫度、開路電壓及負載電流，傳播感測器與幾何量測不確定度，並檢查能量守恆。",
-      "activity": "選擇一個可行方向，例如接觸熱阻辨識或溫度依賴 Seebeck 係數，提出可重複的控制變因、對照條件、校正程序及模型殘差分析計畫。",
-      "challenge": "提出一項能區分兩種競爭熱電模組模型的研究問題，說明所需觀測量、數值方法、實驗驗證步驟與不確定度報告方式；研究方向可依材料、界面或系統尺度另行發展。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate testable research questions on thermoelectric conversion that connect microscopic carrier transport, macroscopic thermal networks, and measurement uncertainty, without presupposing a single research path.",
+      "prerequisites": "Demonstrates advanced capabilities in thermoelectric transport, continuum heat transfer, experimental design, and statistical uncertainty analysis, and can critically assess model assumptions.",
+      "lesson": "Research can examine, across different scales, interfacial transport between p/n legs and metallic interconnects, the temperature dependence of material coefficients, or how heat-sink boundary conditions alter the effective temperature difference. The research model may use coupled transport equations or an empirical reduced-order formulation, but must clearly state parameter sources, boundary conditions, assumptions, and range of applicability. Experimental validation should independently measure hot-side and cold-side temperatures, open-circuit voltage, and load current; propagate uncertainties in sensor readings and geometric measurements; and check energy conservation.",
+      "activity": "Choose a feasible direction, such as identifying contact thermal resistance or a temperature-dependent Seebeck coefficient, and propose a reproducible plan for controlled variables, comparison conditions, calibration procedures, and model residual analysis.",
+      "challenge": "Propose a research question that can distinguish between two competing thermoelectric module models. Explain the required observables, numerical methods, experimental validation steps, and uncertainty reporting approach; the research direction may be developed independently at the material, interface, or system scale."
     }
   ]
 }

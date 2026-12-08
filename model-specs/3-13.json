@@ -1,15 +1,15 @@
 {
   "id": "3-13",
   "chapter": 3,
-  "chapterTitle": "工廠生產機械",
-  "name": "綜合收割機",
-  "detail": "以現代自走式穀物綜合收割機為對象，呈現前端割台切割與撥送、喂入、脫粒、分離清選，以及穀粒暫存與卸糧的連續流程。採可拆解的教學剖視配置，部件位置與連接關係用於說明原理，不代表特定廠牌或型號。",
-  "modelFamily": "自走式穀物綜合收割機（割台—喂入—軸流脫粒—清選—集糧）",
-  "designStatus": "機械原理模型",
+  "chapterTitle": "Factory Production Machinery",
+  "name": "Combine Harvester",
+  "detail": "Using a modern self-propelled grain combine harvester as the subject, this presents the continuous process of cutting and conveying by the header, feeding, threshing, separation and cleaning, and temporary grain storage and unloading. The teaching cutaway layout is designed for disassembly; component positions and connections explain the principles and do not represent a specific brand or model.",
+  "modelFamily": "Self-propelled grain combine harvester (header—feeding—axial-flow threshing—cleaning—grain collection)",
+  "designStatus": "Mechanical Principles Model",
   "parts": [
     {
       "id": "header_reel",
-      "label": "割台撥禾輪",
+      "label": "Header reel",
       "geometry": "cylinder",
       "position": [
         -2.25,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#D9A321",
-      "function": "位於機身最前端割台上方，旋轉的輪臂與撥杆將作物向後引導至切割區及喂入口；它是撥送部件，不負責切斷莖稈。"
+      "function": "Located above the header at the very front of the machine, the rotating arms and bats guide the crop rearward toward the cutting area and feeder opening. It is a conveying component and does not cut the stalks."
     },
     {
       "id": "cutter_bar",
-      "label": "往復式切割器",
+      "label": "Reciprocating cutterbar",
       "geometry": "rod",
       "position": [
         -2.35,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#AAB4BE",
-      "function": "橫置於割台前緣，以固定護刃與往復刀片的剪切作用切斷作物莖稈；切下的作物隨撥禾輪和割台底板向後輸送。"
+      "function": "Mounted across the front edge of the header, it cuts crop stalks by the shearing action between fixed guards and reciprocating knife sections. The cut crop is conveyed rearward by the reel and header floor."
     },
     {
       "id": "feeder_conveyor",
-      "label": "喂入輸送器",
+      "label": "Feeder conveyor",
       "geometry": "belt",
       "position": [
         -1.15,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#536B7A",
-      "function": "連接割台與脫粒室，底部鏈板／輸送機構將切下的作物均勻送入脫粒轉子；其流向是由前端向機身內部，不是把穀粒送回割台。"
+      "function": "Connecting the header to the threshing chamber, the bottom chain-and-slat conveyor mechanism feeds the cut crop evenly to the threshing rotor. Material flows from the front into the machine, not back to the header as grain."
     },
     {
       "id": "threshing_rotor",
-      "label": "脫粒轉子",
+      "label": "Threshing rotor",
       "geometry": "cylinder",
       "position": [
         0.15,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#C66A32",
-      "function": "位於脫粒室內沿機身縱向旋轉，藉轉子與作物的摩擦、拍擊及輸送使穀粒從穗部脫離，並推動秸稈混合物流向後方分離區。"
+      "function": "Located inside the threshing chamber and rotating longitudinally along the machine, it uses friction, impact, and conveying action between the rotor and crop to detach grain from the heads, while moving the straw mixture toward the rear separation area."
     },
     {
       "id": "concave_grate",
-      "label": "凹板篩",
+      "label": "Concave",
       "geometry": "panel",
       "position": [
         0.18,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#758A63",
-      "function": "包覆脫粒轉子下方的弧形篩面；提供作物受力與摩擦的反作用面，讓已脫離的穀粒及細小雜物穿過篩孔落至清選部，較長秸稈則繼續向後。"
+      "function": "A curved screen enclosing the underside of the threshing rotor. It provides a reaction surface for crop forces and friction, allowing detached grain and small debris to pass through its openings and fall to the cleaning section, while longer straw continues rearward."
     },
     {
       "id": "cleaning_shoe",
-      "label": "風扇與清選篩",
+      "label": "Fan and cleaning sieves",
       "geometry": "panel",
       "position": [
         0.95,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#4B9A9B",
-      "function": "承接凹板落下的穀粒—碎屑混合物；振動篩床分級並向後移動物料，風扇氣流帶走較輕的殼屑與糠，較重穀粒落入下方回收通道。"
+      "function": "They receive the grain-and-chaff mixture falling from the concave. The vibrating sieve bed separates and moves the material rearward; airflow from the fan carries away lighter hull fragments and chaff, while heavier grain falls into the recovery channel below."
     },
     {
       "id": "grain_tank_auger",
-      "label": "穀粒箱與卸糧螺旋",
+      "label": "Grain tank and unloading auger",
       "geometry": "box",
       "position": [
         1.15,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#D8B34A",
-      "function": "穀粒箱位於機身上部，暫存由清選回收的乾淨穀粒；箱內底部螺旋將穀粒推向卸糧螺旋出口，供轉運車接糧。此組件不參與脫粒。"
+      "function": "The grain tank is located in the upper part of the machine and temporarily stores clean grain recovered by the cleaning system. A floor auger inside the tank moves the grain toward the unloading auger outlet, where a transport vehicle can receive it. This assembly does not participate in threshing."
     },
     {
       "id": "engine_drive",
-      "label": "柴油引擎與傳動系統",
+      "label": "Diesel engine and drivetrain",
       "geometry": "box",
       "position": [
         1.65,
@@ -181,30 +181,30 @@
         0.65
       ],
       "color": "#526273",
-      "function": "提供整機機械功率，經皮帶、齒輪箱與傳動軸分配至行走系統、割台、喂入器、脫粒轉子、清選風扇與卸糧螺旋；示意引擎本體及傳動來源，非特定引擎剖面。"
+      "function": "Supplies mechanical power to the entire machine, distributing it through belts, gearboxes, and drive shafts to the traction system, header, feeder, threshing rotor, cleaning fan, and unloading auger. The illustration shows the engine itself and the source of power, not a cutaway of a specific engine."
     }
   ],
   "energyPath": [
-    "柴油燃燒在引擎內轉為曲軸旋轉的機械功率。",
-    "傳動軸、皮帶與齒輪機構將功率分配至撥禾輪、往復切割器、喂入器、脫粒轉子、清選機構及卸糧螺旋；控制訊號調節作業與行走。",
-    "撥禾輪引導作物，切割器剪斷莖稈，喂入輸送器將作物送至脫粒室。",
-    "轉子與凹板使穀粒脫離穗部，穀粒及細料穿過凹板落至清選篩。",
-    "篩床振動分級、風扇氣流移除輕質雜物，乾淨穀粒落入回收通道並送入穀粒箱。",
-    "秸稈及較重殘餘物向機尾排出；需要卸糧時，螺旋輸送器將穀粒由箱內送至外部接糧車。"
+    "Diesel fuel combustion in the engine is converted into mechanical power in the form of crankshaft rotation.",
+    "Drive shafts, belts, and gear mechanisms distribute power to the reel, reciprocating cutterbar, feeder, threshing rotor, cleaning mechanism, and unloading auger; control signals regulate operation and travel.",
+    "The reel guides the crop, the cutterbar severs the stalks, and the feeder conveyor moves the crop to the threshing chamber.",
+    "The rotor and concave detach grain from the heads; grain and fine material pass through the concave and fall onto the cleaning sieves.",
+    "The sieve bed vibrates to separate the material, while fan airflow removes light debris. Clean grain falls into the recovery channel and is conveyed to the grain tank.",
+    "Straw and heavier residue are discharged from the rear of the machine. When unloading is required, the auger conveyor moves grain from the tank to an external receiving vehicle."
   ],
-  "principle": "綜合收割機把收割、脫粒、分離與清選串接在同一台自走機械上。引擎輸出的機械功率驅動割台與內部處理機構：撥禾輪把作物導向往復刀刃，刀刃剪斷莖稈；喂入器將作物送入旋轉脫粒轉子與凹板之間，碰撞及摩擦使穀粒脫離穗部。脫落穀粒和細料穿過凹板落在清選篩上，篩床振動推送物料，風扇氣流將較輕糠屑吹離，較重穀粒被篩選回收並送入穀粒箱。長秸稈則沿脫粒室後段排出。卸糧時，箱內螺旋把穀粒送往卸糧出口。各流程有先後與物料分流關係，風扇不能取代脫粒、凹板也不是儲糧部件。",
+  "principle": "A combine harvester integrates harvesting, threshing, separation, and cleaning in a single self-propelled machine. Mechanical power from the engine drives the header and internal processing mechanisms: the reel guides the crop toward the reciprocating knife, which shears the stalks; the feeder moves the crop between the rotating threshing rotor and concave, where impact and friction detach the grain from the heads. Detached grain and fine material pass through the concave and fall onto the cleaning sieves. The sieve bed vibrates to move the material, while fan airflow blows away lighter chaff and debris; heavier grain is separated, recovered, and conveyed to the grain tank. Long straw is discharged from the rear section of the threshing chamber. During unloading, an auger inside the tank conveys grain to the unloading outlet. These processes occur in sequence and divide the material into different flows: the fan cannot replace threshing, and the concave is not a grain-storage component.",
   "animationStages": [
     {
-      "title": "引導並切斷作物",
-      "explanation": "撥禾輪旋轉將作物往後撥向割台；往復刀片剪斷莖稈，作物落在割台並準備進入喂入口。",
+      "title": "Guide and cut the crop",
+      "explanation": "The rotating reel sweeps the crop rearward toward the header; the reciprocating knife shears the stalks, and the crop falls onto the header, ready to enter the feeder opening.",
       "activeParts": [
         "header_reel",
         "cutter_bar"
       ]
     },
     {
-      "title": "喂入與脫粒分離",
-      "explanation": "喂入輸送器把整束作物送入脫粒室；轉子旋轉使穀粒從穗部脫落，凹板讓穀粒及細料向下通過、秸稈繼續向後。",
+      "title": "Feed and thresh for separation",
+      "explanation": "The feeder conveyor moves the crop as a bundle into the threshing chamber. The rotating rotor detaches grain from the heads; the concave allows grain and fine material to pass downward while the straw continues rearward.",
       "activeParts": [
         "feeder_conveyor",
         "threshing_rotor",
@@ -212,16 +212,16 @@
       ]
     },
     {
-      "title": "清選並收集穀粒",
-      "explanation": "穿過凹板的混合物落至清選篩，篩床振動推送並分級物料，氣流帶走較輕雜屑；回收的穀粒送入穀粒箱，秸稈與輕雜物分流排出。",
+      "title": "Clean and collect the grain",
+      "explanation": "The mixture passing through the concave falls onto the cleaning sieves. The sieve bed vibrates to move and separate the material, while airflow carries away lighter debris. Recovered grain is conveyed to the grain tank, while straw and light debris are discharged separately.",
       "activeParts": [
         "cleaning_shoe",
         "grain_tank_auger"
       ]
     },
     {
-      "title": "卸糧與動力供應",
-      "explanation": "引擎持續供應各工作機構所需功率；田間作業後啟動卸糧螺旋，將穀粒箱內已清選的穀粒輸送至接糧車。",
+      "title": "Unload grain and supply power",
+      "explanation": "The engine continuously supplies the power required by the working mechanisms. After field operations, the unloading auger is activated to convey cleaned grain from the grain tank to a receiving vehicle.",
       "activeParts": [
         "engine_drive",
         "grain_tank_auger"
@@ -307,165 +307,165 @@
     "engine_drive"
   ],
   "learningObjectives": [
-    "依物料流向辨認割台、喂入器、脫粒室、清選部與穀粒箱的功能及前後順序。",
-    "說明轉子與凹板如何使穀粒脫粒並分流，以及振動篩和風扇如何清除不同質量的雜物。",
-    "追蹤引擎功率如何驅動作業機構，並解釋乾淨穀粒如何暫存及由螺旋卸出。"
+    "Identify the functions and sequence of the header, feeder, threshing chamber, cleaning section, and grain tank by following the material flow.",
+    "Explain how the rotor and concave thresh and separate the grain, and how the vibrating sieves and fan remove debris of different weights.",
+    "Trace how engine power drives the working mechanisms, and explain how clean grain is temporarily stored and unloaded by auger."
   ],
-  "studyQuestion": "請按作物從割台到穀粒箱的順序，指出切割、喂入、脫粒、清選各由哪個部件完成；再解釋凹板落下的混合物為何需要振動篩與風扇，以及秸稈、輕質糠屑和乾淨穀粒各自的去向。",
-  "caveat": "本規格呈現常見自走式穀物綜合收割機的教學原理與典型功能關係；不同廠牌、作物與機型可能採用不同割台、橫流／軸流脫粒配置、清選結構及卸糧設計。幾何為簡化示意，不作為特定實機外形、尺度、性能或操作安全指引。",
+  "studyQuestion": "Following the crop from the header to the grain tank, identify which component performs each operation: cutting, feeding, threshing, and cleaning. Then explain why the mixture falling from the concave needs vibrating sieves and a fan, and where the straw, light chaff, and clean grain each go.",
+  "caveat": "This specification presents the teaching principles and typical functional relationships of a common self-propelled grain combine harvester. Different brands, crops, and models may use different headers, cross-flow or axial-flow threshing configurations, cleaning structures, and unloading designs. The geometry is a simplified illustration and is not intended to represent the appearance, dimensions, performance, or operating safety guidance of any specific machine.",
   "mathCourse": {
     "id": "3-13",
-    "title": "綜合收割機",
+    "title": "Combine harvester",
     "equations": [
       {
-        "name": "脫粒轉子圓周速度",
+        "name": "Threshing rotor circumferential speed",
         "equation": "vₜ = ωr",
         "variables": [
           {
             "symbol": "vₜ",
-            "meaning": "轉子表面（齒／桿端）的切向速度",
+            "meaning": "Tangential speed of the rotor surface (tooth/bar tip)",
             "unit": "m/s"
           },
           {
             "symbol": "ω",
-            "meaning": "轉子角速度",
+            "meaning": "Rotor angular velocity",
             "unit": "rad/s"
           },
           {
             "symbol": "r",
-            "meaning": "由轉軸至所考察轉子表面的半徑",
+            "meaning": "Radius from the shaft axis to the rotor surface being considered",
             "unit": "m"
           }
         ],
-        "assumptions": "假設轉子為剛體且以固定半徑繞固定軸旋轉；此式只給出表面運動學速度，不直接預測穀粒脫離率或損傷。接觸中的作物會滑動、變形，局部速度與受力不能單由此式得知。",
+        "assumptions": "Assume the rotor is a rigid body rotating about a fixed axis at a fixed radius; this equation gives only the surface kinematic speed and does not directly predict grain detachment rate or damage. Crops in contact may slip and deform, so local velocities and forces cannot be determined from this equation alone.",
         "workedExample": {
-          "question": "一個概念模型的脫粒轉子半徑為 0.24 m，角速度為 18 rad/s。其外緣切向速度為多少？",
+          "question": "A conceptual threshing rotor has a radius of 0.24 m and an angular velocity of 18 rad/s. What is its tangential speed at the outer edge?",
           "steps": [
-            "使用 vₜ = ωr，代入 ω = 18 rad/s、r = 0.24 m。",
-            "計算 vₜ = 18 × 0.24 = 4.32 m/s；rad 為無因次角度單位。"
+            "Use vₜ = ωr, substituting ω = 18 rad/s and r = 0.24 m.",
+            "Calculate vₜ = 18 × 0.24 = 4.32 m/s; rad is a dimensionless unit of angle."
           ],
-          "answer": "外緣切向速度為 4.32 m/s。"
+          "answer": "The tangential speed at the outer edge is 4.32 m/s."
         }
       },
       {
-        "name": "旋轉軸功率與轉矩",
+        "name": "Rotating shaft power and torque",
         "equation": "P = τω",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "傳至旋轉軸的機械功率",
+            "meaning": "Mechanical power transmitted to the rotating shaft",
             "unit": "W"
           },
           {
             "symbol": "τ",
-            "meaning": "軸上轉矩",
+            "meaning": "Torque on the shaft",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "旋轉軸角速度",
+            "meaning": "Angular velocity of the rotating shaft",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "適用於同一旋轉軸上、角速度與轉矩可定義的瞬時功率；穩態計算可使用平均值。傳動損失、皮帶打滑及引擎輸出隨負載變化時，不能把引擎功率視為全部到達脫粒轉子的功率。",
+        "assumptions": "Applicable to instantaneous power when angular velocity and torque can be defined on the same rotating shaft; average values can be used for steady-state calculations. When accounting for transmission losses, belt slippage, and engine output varying with load, engine power cannot be treated as the power delivered entirely to the threshing rotor.",
         "workedExample": {
-          "question": "假設一個教學用旋轉軸在某一工況輸出轉矩 32 N·m、角速度 15 rad/s，軸功率是多少？",
+          "question": "Suppose a teaching example shaft delivers a torque of 32 N·m and an angular velocity of 15 rad/s under a particular operating condition. What is the shaft power?",
           "steps": [
-            "由 P = τω，將 32 N·m 與 15 rad/s 相乘。",
-            "P = 32 × 15 = 480 N·m/s，而 1 N·m/s = 1 W。"
+            "From P = τω, multiply 32 N·m by 15 rad/s.",
+            "P = 32 × 15 = 480 N·m/s, and 1 N·m/s = 1 W."
           ],
-          "answer": "該軸的機械功率為 480 W。"
+          "answer": "The mechanical power of the shaft is 480 W."
         }
       },
       {
-        "name": "清選風流中的阻力估算",
+        "name": "Estimating drag in the cleaning airflow",
         "equation": "Fᴅ = ½ρCᴅAv²",
         "variables": [
           {
             "symbol": "Fᴅ",
-            "meaning": "氣流作用於顆粒的阻力大小",
+            "meaning": "Magnitude of the drag force exerted by airflow on a particle",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "空氣密度",
+            "meaning": "Air density",
             "unit": "kg/m³"
           },
           {
             "symbol": "Cᴅ",
-            "meaning": "顆粒在指定流況下的阻力係數",
-            "unit": "無因次"
+            "meaning": "Drag coefficient of the particle under the specified flow conditions",
+            "unit": "dimensionless"
           },
           {
             "symbol": "A",
-            "meaning": "迎風投影面積",
+            "meaning": "Projected area facing the airflow",
             "unit": "m²"
           },
           {
             "symbol": "v",
-            "meaning": "顆粒與周圍空氣的相對速度大小",
+            "meaning": "Magnitude of the relative velocity between the particle and the surrounding air",
             "unit": "m/s"
           }
         ],
-        "assumptions": "此為阻力係數近似固定時的準穩態阻力模型，適合用來理解清選氣流對不同顆粒的作用趨勢；顆粒形狀、姿態、雷諾數及湍流會改變 Cᴅ。它不單獨決定顆粒是否被吹走，因為還需考慮重力、篩床振動、碰撞與氣流分布；不可據此推定實機清選設定。",
+        "assumptions": "This is a quasi-steady drag model that assumes the drag coefficient is approximately constant. It is suitable for understanding trends in how cleaning airflow affects different particles; particle shape, orientation, Reynolds number, and turbulence can change Cᴅ. It does not by itself determine whether a particle will be blown away, since gravity, sieve oscillation, collisions, and airflow distribution must also be considered; do not use it to infer cleaning settings for an actual machine.",
         "workedExample": {
-          "question": "在一個假設的清選教學算例中，取 ρ = 1.2 kg/m³、Cᴅ = 0.8、A = 0.00020 m²，顆粒相對氣流速度 v = 4.0 m/s。估算阻力。",
+          "question": "In a hypothetical cleaning teaching example, take ρ = 1.2 kg/m³, Cᴅ = 0.8, A = 0.00020 m², and particle velocity relative to the airflow v = 4.0 m/s. Estimate the drag force.",
           "steps": [
-            "代入 Fᴅ = ½ρCᴅAv²：Fᴅ = 0.5 × 1.2 × 0.8 × 0.00020 × (4.0)²。",
-            "先算 v² = 16 m²/s²，故 Fᴅ = 0.000001536 kg·m/s² = 1.536 × 10⁻⁶ N。"
+            "Substitute into Fᴅ = ½ρCᴅAv²: Fᴅ = 0.5 × 1.2 × 0.8 × 0.00020 × (4.0)².",
+            "First calculate v² = 16 m²/s², so Fᴅ = 0.000001536 kg·m/s² = 1.536 × 10⁻⁶ N."
           ],
-          "answer": "估算阻力為 1.536 × 10⁻⁶ N（約 1.54 μN）。"
+          "answer": "The estimated drag force is 1.536 × 10⁻⁶ N (approximately 1.54 μN)."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "依照作物從割台進入機身的順序，辨認撥禾輪、切割器、喂入器、脫粒轉子、凹板、清選篩與穀粒箱各自做什麼。",
-        "prerequisites": "能觀察物體運動方向，並理解穀粒、秸稈與糠屑是不同大小或輕重的物料。",
-        "lesson": "撥禾輪把作物往後引導，往復切割器才負責切斷莖稈。喂入器將作物送進轉子與凹板之間，穀粒脫落後穿過凹板，秸稈則繼續往後。清選篩和風扇再把較重穀粒與較輕雜屑分開，穀粒暫存在穀粒箱。",
-        "activity": "用紙條、豆粒與小紙片代表秸稈、穀粒和糠屑，在流程圖上依序移動並標出各類物料的去向。",
-        "challenge": "若把風扇畫在切割器的位置，流程圖會錯在哪裡？請用物料先後順序說明風扇不能代替哪個部件。"
+        "level": "Elementary School",
+        "objective": "Identify the function of the reel, cutter bar, feeder, threshing rotor, concave, cleaning sieves, and grain tank in the order that the crop moves from the header into the machine body.",
+        "prerequisites": "Can observe the direction of object motion and understand that grain, straw, and chaff are materials of different sizes or weights.",
+        "lesson": "The reel guides the crop backward, while the reciprocating cutter bar cuts the stems. The feeder carries the crop between the rotor and concave. After grain is detached, it passes through the concave, while the straw continues backward. The cleaning sieves and fan then separate the heavier grain from lighter debris, and the grain is temporarily stored in the grain tank.",
+        "activity": "Use paper strips, beans, and small pieces of paper to represent straw, grain, and chaff. Move them in sequence along a process diagram and mark where each material goes.",
+        "challenge": "If the fan is drawn in the cutter bar's position, what is wrong with the process diagram? Explain, using the order of material flow, which component the fan cannot replace."
       },
       {
-        "level": "國中",
-        "objective": "以比例與代入計算轉子表面速度、旋轉軸功率及清選氣流阻力，並解釋它們各自在收割機流程中的意義。",
-        "prerequisites": "能辨認半徑、速度、力與功率，並進行含單位的乘法及平方運算。",
-        "lesson": "轉子角速度或半徑增加時，依 vₜ = ωr，外緣速度按比例增加。軸功率可用 P = τω 理解為轉矩與轉速共同決定的傳動能力，而非直接等同於脫粒效果。清選阻力隨相對風速平方增加，因此風速加倍時，在模型條件不變下阻力變為四倍。",
-        "activity": "自行選取合理的概念算例，計算兩種轉子半徑的外緣速度，並以表格列出氣流速度加倍前後的阻力比。",
-        "challenge": "若兩種物料迎風面積不同，僅知道它們質量大小能否判斷哪一種較容易被氣流帶走？請指出還需知道的量或現象。"
+        "level": "Middle School",
+        "objective": "Use ratios and substitution to calculate rotor surface speed, rotating shaft power, and cleaning airflow drag, and explain the significance of each in the combine-harvester process.",
+        "prerequisites": "Can identify radius, speed, force, and power, and perform multiplication and squaring with units.",
+        "lesson": "As rotor angular velocity or radius increases, the outer-edge speed increases proportionally according to vₜ = ωr. Shaft power can be understood using P = τω as the transmission capacity determined jointly by torque and rotational speed, rather than as directly equivalent to threshing effectiveness. Cleaning drag increases with the square of relative air speed, so doubling the air speed makes the drag four times greater, assuming the model conditions are unchanged.",
+        "activity": "Choose a reasonable conceptual example, calculate the outer-edge speeds for two rotor radii, and use a table to show the drag ratio before and after doubling the airflow speed.",
+        "challenge": "If two materials have different areas facing the airflow, can you determine which is more easily carried away by the airflow from their masses alone? Identify other quantities or phenomena that must be known."
       },
       {
-        "level": "高中",
-        "objective": "整理公式變數與單位，繪製線性或平方關係圖，並用受力與能量觀點分析脫粒及清選的限制。",
-        "prerequisites": "能重排代數式、繪製座標圖，並使用牛頓第二定律和功率的基本概念。",
-        "lesson": "在半徑固定時，vₜ 對 ω 為線性關係；在 τ 固定時，P 對 ω 亦呈線性關係。清選阻力對相對速度呈平方關係，可用 Fᴅ 對 v² 的圖線檢查理想模型是否合理。轉子與凹板的碰撞摩擦促成脫粒，但實際分離還受作物狀態、接觸時間及物流影響，不能把速度公式當作脫粒率公式。",
-        "activity": "建立三組含單位的概念數據，分別作 vₜ–ω、P–ω 與 Fᴅ–v² 圖，說明圖線斜率代表什麼。",
-        "challenge": "若阻力實測值對 v² 圖呈系統性彎曲，列出至少兩個可能原因，並判斷哪些偏差可能來自模型假設而非計算錯誤。"
+        "level": "High School",
+        "objective": "Organize formula variables and units, plot linear or quadratic relationships, and analyze the limitations of threshing and cleaning from force and energy perspectives.",
+        "prerequisites": "Can rearrange algebraic equations, plot coordinate graphs, and apply the basic concepts of Newton's second law and power.",
+        "lesson": "At fixed radius, vₜ varies linearly with ω; at fixed τ, P also varies linearly with ω. Cleaning drag varies quadratically with relative speed, so a plot of Fᴅ against v² can be used to check whether the ideal model is reasonable. Collisions and friction between the rotor and concave promote threshing, but actual separation also depends on crop condition, contact time, and material flow. The speed equation must not be treated as a threshing-rate equation.",
+        "activity": "Create three sets of conceptual data with units, plot vₜ–ω, P–ω, and Fᴅ–v² graphs, and explain what each graph's slope represents.",
+        "challenge": "If measured drag values show a systematic curve when plotted against v², list at least two possible causes and determine which deviations might arise from model assumptions rather than calculation errors."
       },
       {
-        "level": "大學",
-        "objective": "以向量運動、旋轉功率與顆粒受力建立收割機子系統模型，並明確界定模型輸入、輸出及忽略項。",
-        "prerequisites": "具備微積分、向量力學、剛體轉動、量綱與基本流體阻力概念。",
-        "lesson": "剛體轉子上位置向量 r⃗ 的速度可寫為 v⃗ = ω⃗ × r⃗，所選半徑的切向速率即為公式中的 ωr。旋轉軸瞬時功率是轉矩與角速度的內積；單軸同向轉動時化為 P = τω，傳動效率可另以功率流量表示。清選顆粒可先以阻力與重力建立受力平衡，再加入振動篩加速度、顆粒形狀及相對運動，避免把單一阻力式誤作分離判準。",
-        "activity": "畫出由引擎、傳動、轉子到作物的功率與力學邊界圖，並對每個箭頭標示功率、轉矩或物料流率的量綱。",
-        "challenge": "提出一個將轉子功率與作物質量流率連結的控制體模型，說明需要量測哪些量才能估算單位作物質量的能量輸入。"
+        "level": "University",
+        "objective": "Develop a model of combine-harvester subsystems using vector motion, rotational power, and particle forces, and explicitly define the model inputs, outputs, and neglected terms.",
+        "prerequisites": "Knowledge of calculus, vector mechanics, rigid-body rotation, dimensional analysis, and basic fluid drag concepts.",
+        "lesson": "The velocity of a position vector r⃗ on a rigid rotor can be written as v⃗ = ω⃗ × r⃗; the tangential speed at the selected radius is the ωr in the formula. Instantaneous rotating-shaft power is the dot product of torque and angular velocity; for single-axis rotation in the same direction, this reduces to P = τω. Transmission efficiency can be represented separately using power flow. For cleaning particles, first establish a force balance using drag and gravity, then add sieve acceleration, particle shape, and relative motion to avoid mistaking a single drag equation for a separation criterion.",
+        "activity": "Draw a power and mechanics boundary diagram from the engine through the transmission and rotor to the crop, and label each arrow with the dimensions of power, torque, or material flow rate.",
+        "challenge": "Propose a control-volume model linking rotor power to crop mass flow rate, and explain which quantities need to be measured to estimate the energy input per unit mass of crop."
       },
       {
-        "level": "研究所",
-        "objective": "以無因次分析、數值方法與系統辨識評估轉子—物料—清選子系統模型的適用範圍及可辨識性。",
-        "prerequisites": "熟悉流體力學、數值計算、實驗設計與參數估計，並能區分輸入、狀態與量測輸出。",
-        "lesson": "清選阻力可由雷諾數與幾何比例等無因次量整理，檢視固定 Cᴅ 近似在不同粒徑與風速下是否成立。轉子接觸可用離散顆粒或等效連續物料模型數值求解，但模型應保留物料流率、轉速與功率的守恆關係。系統辨識可用可控的概念台架輸入與量測輸出估計參數，並以殘差及交叉驗證檢查模型，而不將結果外推為特定機型性能。",
-        "activity": "規劃一個小型非臨床、非實機性能宣稱的台架研究：選擇風速與代表性顆粒特徵作輸入，記錄顆粒軌跡或分流結果，並設計參數估計與驗證資料集。",
-        "challenge": "分析阻力係數、投影面積與相對速度量測誤差是否能被同一組分流資料分別辨識，提出改善可辨識性的額外量測。"
+        "level": "Graduate School",
+        "objective": "Use dimensional analysis, numerical methods, and system identification to assess the applicability and identifiability of a rotor–material–cleaning subsystem model.",
+        "prerequisites": "Familiarity with fluid mechanics, numerical computation, experimental design, and parameter estimation, and the ability to distinguish inputs, states, and measured outputs.",
+        "lesson": "Cleaning drag can be organized using dimensionless quantities such as Reynolds number and geometric ratios to examine whether the constant Cᴅ approximation holds across different particle sizes and air speeds. Rotor contact can be solved numerically using a discrete-particle or equivalent continuum-material model, but the model should preserve the conservation relationships among material flow rate, rotational speed, and power. System identification can estimate parameters using controllable conceptual test-rig inputs and measured outputs, with residuals and cross-validation used to check the model, without extrapolating the results as performance claims for a specific machine model.",
+        "activity": "Plan a small-scale test-rig study that is nonclinical and makes no claims about actual machine performance: select air speed and representative particle characteristics as inputs, record particle trajectories or separation outcomes, and design datasets for parameter estimation and validation.",
+        "challenge": "Analyze whether drag coefficient, projected area, and relative-velocity measurement error can be separately identified from the same set of separation data, and propose additional measurements to improve identifiability."
       },
       {
-        "level": "博士",
-        "objective": "形成可驗證且可被反駁的收割機物料處理研究問題，量化不確定度，並評估模型在不同條件下的外推限制。",
-        "prerequisites": "具備工程建模、實驗統計、量測不確定度分析及研究倫理與安全規劃能力。",
-        "lesson": "可將切割、喂入、脫粒、清選與集糧視為相互耦合但具不同時間尺度的子系統，研究其物料與能量流如何傳遞。可延伸探討顆粒非球形與湍流對氣動分選的影響、轉子—凹板接觸模型的尺度效應，或振動篩床的多相物流辨識。研究需報告感測器校正、重複性、參數信賴區間及模型失配，並以獨立實驗驗證；這些是可選研究方向，並非唯一學習或研究路徑。",
-        "activity": "撰寫一頁研究計畫，提出一個可檢驗假說，描述控制變因、量測鏈、重複次數的決定依據、誤差傳播方式與預先設定的模型否證條件。",
-        "challenge": "設計跨作物狀態或尺度的外部驗證方案，說明何種結果會迫使你修正固定阻力係數或等效物料模型，並量化不確定度如何限制結論。"
+        "level": "Doctoral Level",
+        "objective": "Formulate a verifiable and falsifiable research question about combine-harvester material handling, quantify uncertainty, and assess the limitations of extrapolating the model across different conditions.",
+        "prerequisites": "Ability to develop engineering models, apply experimental statistics, analyze measurement uncertainty, and plan for research ethics and safety.",
+        "lesson": "Cutting, feeding, threshing, cleaning, and grain collection can be treated as coupled subsystems operating on different time scales, allowing investigation of how material and energy flows pass between them. Further research could examine the effects of particle non-sphericity and turbulence on aerodynamic separation, scale effects in rotor–concave contact models, or multiphase flow identification in vibrating screen beds. Studies should report sensor calibration, repeatability, parameter confidence intervals, and model mismatch, and validate findings with independent experiments. These are optional research directions, not the only paths for learning or research.",
+        "activity": "Write a one-page research proposal presenting a testable hypothesis and describing the control variables, measurement chain, rationale for the number of replicates, error-propagation method, and prespecified conditions for falsifying the model.",
+        "challenge": "Design an external validation plan spanning different crop conditions or scales. Explain what results would require you to revise a fixed drag coefficient or equivalent-material model, and quantify how uncertainty limits the conclusions."
       }
     ]
   }

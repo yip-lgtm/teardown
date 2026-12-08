@@ -1,115 +1,171 @@
 {
   "id": "10-15",
-  "title": "核廢料處理",
+  "title": "Nuclear Waste Treatment",
   "equations": [
     {
-      "name": "溶質守恆與濃縮倍數",
-      "equation": "C₁V₁ = C₂V₂；F = C₂/C₁ = V₁/V₂",
+      "name": "Solute Conservation and Concentration Factor",
+      "equation": "C₁V₁ = C₂V₂;F = C₂/C₁ = V₁/V₂",
       "variables": [
-        { "symbol": "C₁", "meaning": "濃縮前液相中可追蹤溶質的質量濃度", "unit": "kg·m⁻³" },
-        { "symbol": "V₁", "meaning": "濃縮前液體體積", "unit": "m³" },
-        { "symbol": "C₂", "meaning": "濃縮後液相中可追蹤溶質的質量濃度", "unit": "kg·m⁻³" },
-        { "symbol": "V₂", "meaning": "濃縮後液體體積", "unit": "m³" },
-        { "symbol": "F", "meaning": "濃縮倍數", "unit": "無因次" }
+        {
+          "symbol": "C₁",
+          "meaning": "Mass concentration of the tracked solute in the liquid phase before concentration",
+          "unit": "kg·m⁻³"
+        },
+        {
+          "symbol": "V₁",
+          "meaning": "Liquid volume before concentration",
+          "unit": "m³"
+        },
+        {
+          "symbol": "C₂",
+          "meaning": "Mass concentration of the tracked solute in the liquid phase after concentration",
+          "unit": "kg·m⁻³"
+        },
+        {
+          "symbol": "V₂",
+          "meaning": "Liquid volume after concentration",
+          "unit": "m³"
+        },
+        {
+          "symbol": "F",
+          "meaning": "Concentration factor",
+          "unit": "dimensionless"
+        }
       ],
-      "assumptions": "假設所追蹤溶質在蒸發過程中不揮發、不沉澱且未經管線損失，並以均勻液體濃度表示；真實廢液中的多種核種、化學反應、夾帶液滴、沉積與二次廢物流會使此簡化守恆模型不完整。濃縮只改變液量與濃度，不消除放射性。",
+      "assumptions": "Assume that the tracked solute is nonvolatile during evaporation, does not precipitate, and is not lost through the piping, and that its concentration is uniform throughout the liquid. Multiple radionuclides, chemical reactions, entrained droplets, deposition, and secondary waste streams in actual waste liquids make this simplified conservation model incomplete. Concentration changes only the liquid volume and concentration; it does not eliminate radioactivity.",
       "workedExample": {
-        "question": "概念計算中，某溶液含有 0.006 kg 可追蹤溶質，濃縮前體積為 0.030 m³，濃縮後體積為 0.012 m³。假設溶質全留在液相，求前後濃度及濃縮倍數。",
+        "question": "In a conceptual calculation, a solution contains 0.006 kg of tracked solute, with an initial volume of 0.030 m³ and a final volume of 0.012 m³. Assuming all the solute remains in the liquid phase, find the initial and final concentrations and the concentration factor.",
         "steps": [
-          "濃縮前濃度 C₁ = 0.006 kg ÷ 0.030 m³ = 0.20 kg·m⁻³。",
-          "溶質守恆，濃縮後濃度 C₂ = 0.006 kg ÷ 0.012 m³ = 0.50 kg·m⁻³；F = C₂/C₁ = 0.50/0.20 = 2.5。"
+          "Initial concentration C₁ = 0.006 kg ÷ 0.030 m³ = 0.20 kg·m⁻³.",
+          "Solute is conserved, so the final concentration is C₂ = 0.006 kg ÷ 0.012 m³ = 0.50 kg·m⁻³; F = C₂/C₁ = 0.50/0.20 = 2.5."
         ],
-        "answer": "C₁ = 0.20 kg·m⁻³，C₂ = 0.50 kg·m⁻³，濃縮倍數 F = 2.5；此為自訂教學數值，不代表任何實際設施或廢液。"
+        "answer": "C₁ = 0.20 kg·m⁻³, C₂ = 0.50 kg·m⁻³, concentration factor F = 2.5; these are illustrative values created for teaching and do not represent any actual facility or waste liquid."
       }
     },
     {
-      "name": "水分汽化的理想熱量估算",
+      "name": "Ideal Heat Estimate for Water Vaporization",
       "equation": "Q = m cₚ (Tᵦ − T₀) + m Lᵥ",
       "variables": [
-        { "symbol": "Q", "meaning": "將水升溫並汽化所需的理想熱量", "unit": "J" },
-        { "symbol": "m", "meaning": "估算中被加熱並汽化的水質量", "unit": "kg" },
-        { "symbol": "cₚ", "meaning": "水的定壓比熱容（教學估算值）", "unit": "J·kg⁻¹·K⁻¹" },
-        { "symbol": "Tᵦ − T₀", "meaning": "初溫至沸點的溫差", "unit": "K" },
-        { "symbol": "Lᵥ", "meaning": "水的汽化潛熱（教學估算值）", "unit": "J·kg⁻¹" }
+        {
+          "symbol": "Q",
+          "meaning": "Ideal heat required to warm and vaporize water",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Mass of water heated and vaporized in the estimate",
+          "unit": "kg"
+        },
+        {
+          "symbol": "cₚ",
+          "meaning": "Specific heat capacity of water at constant pressure (teaching estimate)",
+          "unit": "J·kg⁻¹·K⁻¹"
+        },
+        {
+          "symbol": "Tᵦ − T₀",
+          "meaning": "Temperature difference from the initial temperature to the boiling point",
+          "unit": "K"
+        },
+        {
+          "symbol": "Lᵥ",
+          "meaning": "Latent heat of vaporization of water (teaching estimate)",
+          "unit": "J·kg⁻¹"
+        }
       ],
-      "assumptions": "此式以常壓附近純水、比熱與汽化潛熱固定、初始液體升至沸點後完全汽化為理想化假設，忽略散熱、容器升溫、溶質效應及蒸汽過熱；實際含鹽或多成分廢液的相平衡與熱需求需另行分析。數值僅為通用教學估算，不是設備規格。",
+      "assumptions": "This equation assumes idealized conditions: pure water near atmospheric pressure, constant specific heat and latent heat of vaporization, and complete vaporization after the initial liquid is heated to its boiling point. It neglects heat loss, heating of the container, solute effects, and superheating of the vapor. The phase equilibrium and heat demand of actual saline or multicomponent waste liquids require separate analysis. The values are general teaching estimates, not equipment specifications.",
       "workedExample": {
-        "question": "用自訂教學估值估算汽化 0.20 kg 水的熱量：cₚ = 4.2×10³ J·kg⁻¹·K⁻¹、溫差 80 K、Lᵥ = 2.3×10⁶ J·kg⁻¹。",
+        "question": "Estimate the heat required to vaporize 0.20 kg of water using illustrative teaching values: cₚ = 4.2×10³ J·kg⁻¹·K⁻¹, temperature difference 80 K, and Lᵥ = 2.3×10⁶ J·kg⁻¹.",
         "steps": [
-          "升溫熱量 Q₁ = mcₚΔT = 0.20×4.2×10³×80 = 67,200 J。",
-          "汽化熱量 Q₂ = mLᵥ = 0.20×2.3×10⁶ = 460,000 J；總熱量 Q = 67,200 + 460,000 = 527,200 J。"
+          "Heat for warming: Q₁ = mcₚΔT = 0.20×4.2×10³×80 = 67,200 J.",
+          "Heat for vaporization: Q₂ = mLᵥ = 0.20×2.3×10⁶ = 460,000 J; total heat Q = 67,200 + 460,000 = 527,200 J."
         ],
-        "answer": "理想熱量約為 5.27×10⁵ J（約 0.527 MJ）；未計熱損與設備耗能，不能視為實機需求。"
+        "answer": "The ideal heat is approximately 5.27×10⁵ J (about 0.527 MJ); heat loss and equipment energy consumption are not included, so this should not be taken as the requirement for an actual system."
       }
     },
     {
-      "name": "均勻介質中的指數衰減屏蔽模型",
+      "name": "Exponential Attenuation Shielding Model in a Homogeneous Medium",
       "equation": "I(x) = I₀ e^(−μx)",
       "variables": [
-        { "symbol": "I₀", "meaning": "介質前的理想化輻射強度量度", "unit": "W·m⁻²" },
-        { "symbol": "I(x)", "meaning": "穿過厚度 x 後的理想化強度量度", "unit": "W·m⁻²" },
-        { "symbol": "μ", "meaning": "指定能量與均勻材料下的線性衰減係數", "unit": "m⁻¹" },
-        { "symbol": "x", "meaning": "屏蔽材料厚度", "unit": "m" }
+        {
+          "symbol": "I₀",
+          "meaning": "Idealized radiation intensity measure before the medium",
+          "unit": "W·m⁻²"
+        },
+        {
+          "symbol": "I(x)",
+          "meaning": "Idealized intensity measure after passing through thickness x",
+          "unit": "W·m⁻²"
+        },
+        {
+          "symbol": "μ",
+          "meaning": "Linear attenuation coefficient for a specified energy and homogeneous material",
+          "unit": "m⁻¹"
+        },
+        {
+          "symbol": "x",
+          "meaning": "Shielding material thickness",
+          "unit": "m"
+        }
       ],
-      "assumptions": "適用於單一能量、窄束、均勻材料且忽略散射回灌的指數衰減近似；真實輻射場可能有多種能量與方向、散射、幾何及累積效應，μ須由材料與輻射能量決定，不能由本例推作真實容器性能。屏蔽降低通過的輻射強度，不使核種失去放射性。",
+      "assumptions": "This exponential attenuation approximation applies to a single energy, a narrow beam, and a homogeneous material, and neglects scattered radiation buildup. Real radiation fields may involve multiple energies and directions, scattering, geometry, and buildup effects. μ must be determined based on the material and radiation energy; it cannot be used to infer the performance of a real container from this example. Shielding reduces the intensity of radiation passing through it; it does not make radionuclides nonradioactive.",
       "workedExample": {
-        "question": "假設某純教學情境的屏蔽材料衰減係數 μ = 3.0 m⁻¹、厚度 x = 0.20 m，求穿透強度比例 I(x)/I₀。",
+        "question": "Assume that the shielding material in a purely illustrative scenario has an attenuation coefficient μ = 3.0 m⁻¹ and thickness x = 0.20 m. Find the transmitted intensity ratio I(x)/I₀.",
         "steps": [
-          "計算無因次乘積 μx = 3.0 m⁻¹ × 0.20 m = 0.60。",
-          "代入比例 I(x)/I₀ = e^(−0.60) ≈ 0.549。"
+          "Calculate the dimensionless product μx = 3.0 m⁻¹ × 0.20 m = 0.60.",
+          "Substitute to obtain the ratio I(x)/I₀ = e^(−0.60) ≈ 0.549."
         ],
-        "answer": "理想化穿透強度約為入射值的 0.549（約 54.9%）；μ為自訂示例值，不表示任何特定屏蔽材料或實際曝露量。"
+        "answer": "The idealized transmitted intensity is approximately 0.549 of the incident value (about 54.9%); μ is an illustrative value and does not represent any specific shielding material or actual exposure level."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能依序指出進料槽、加熱器與蒸發器、轉送管線、玻璃固化單元、金屬容器、屏蔽套筒及監測面板在流程中的角色。",
-      "prerequisites": "能觀察物體狀態變化，並理解液體受熱可能變成水蒸氣。",
-      "lesson": "用流程圖追蹤廢液由進料槽到儲存套筒的路徑。蒸發器移走部分水分，因此液體量減少，但留下的物質仍在。玻璃固化、容器包容、外層屏蔽與監測各自負責不同的管理工作，沒有一步代表放射性消失。",
-      "activity": "以彩色水代表液體、珠子代表不揮發溶質，在透明容器圖卡上標出加熱前後液量與溶質位置，再配對各零件功能。",
-      "challenge": "用三句話解釋為何減少液體體積後仍需要固化、封裝與屏蔽，並指出監測面板提供的是管理資訊而非萬能保證。"
+      "level": "Elementary School",
+      "objective": "Can identify in sequence the roles of the feed tank, heater and evaporator, transfer piping, vitrification unit, metal container, shielding sleeve, and monitoring panel in the process.",
+      "prerequisites": "Can observe changes in the state of matter and understand that a liquid may become water vapor when heated.",
+      "lesson": "Use a flow diagram to trace the path of the waste liquid from the feed tank to the storage sleeve. The evaporator removes some water, reducing the liquid volume, but the remaining material is still present. Vitrification, containment in a container, external shielding, and monitoring each serve different management functions; none of these steps means that radioactivity has disappeared.",
+      "activity": "Use colored water to represent the liquid and beads to represent nonvolatile solute. Mark the liquid volume and solute locations before and after heating on transparent-container picture cards, then match each component with its function.",
+      "challenge": "Explain in three sentences why solidification, packaging, and shielding are still needed after the liquid volume is reduced, and point out that the monitoring panel provides management information, not an all-purpose guarantee."
     },
     {
-      "level": "國中",
-      "objective": "能用比例與單位代入溶質守恆式，說明蒸發減少液量時濃度如何改變。",
-      "prerequisites": "具備質量、體積、濃度的基本概念，能做比例計算與單位換算。",
-      "lesson": "把蒸發器視為移除部分水分而保留溶質的簡化系統，使用 C₁V₁ = C₂V₂ 建立前後關係。若液體體積減半且溶質質量不變，濃度便加倍。此比例不涵蓋溶質揮發、沉澱或轉入其他廢物流的情形。",
-      "activity": "使用自訂的溶質質量與前後體積資料，計算 C₁、C₂ 和 F，並用表格比較不同剩餘體積下的濃度。",
-      "challenge": "當蒸發後體積為原來的 40% 時，在溶質完全保留的假設下求濃縮倍數，並說明為何這不等於放射性降低。"
+      "level": "Middle School",
+      "objective": "Can substitute values and units into the solute conservation equation and explain how concentration changes as evaporation reduces the liquid volume.",
+      "prerequisites": "Understands the basic concepts of mass, volume, and concentration, and can perform proportional calculations and unit conversions.",
+      "lesson": "Treat the evaporator as a simplified system that removes some water while retaining the solute, and use C₁V₁ = C₂V₂ to establish the relationship between the initial and final states. If the liquid volume is halved while the solute mass remains unchanged, the concentration doubles. This proportional relationship does not account for solute volatilization, precipitation, or transfer to other waste streams.",
+      "activity": "Using illustrative values for solute mass and initial and final volumes, calculate C₁, C₂, and F, and use a table to compare concentrations at different remaining volumes.",
+      "challenge": "When the volume after evaporation is 40% of the original, find the concentration factor assuming complete solute retention, and explain why this does not mean that radioactivity has decreased."
     },
     {
-      "level": "高中",
-      "objective": "能代數整理蒸發熱量模型，繪製理想熱量對汽化水質量的線性圖，並辨認模型的能量邊界。",
-      "prerequisites": "理解比熱、潛熱、溫差、能量單位及一次函數斜率。",
-      "lesson": "將水升溫與汽化分成顯熱和潛熱兩項，使用 Q = mcₚΔT + mLᵥ 計算理想熱量。固定材料與溫差時，Q 與汽化水質量成正比，圖線斜率代表每單位質量的理想熱需求。實際設備還有散熱與容器升溫，且濃縮液不一定遵循純水近似。",
-      "activity": "以不同的自訂汽化水質量計算 Q 並作圖，分別標出升溫項與汽化項，再檢查 J、kg、K 等單位是否一致。",
-      "challenge": "比較相同質量下提高初溫與增加汽化質量對 Q 的影響，並列出至少兩個造成理想估算與實際熱耗差異的因素。"
+      "level": "High School",
+      "objective": "Can rearrange the evaporation heat model algebraically, plot ideal heat against the mass of water vaporized as a linear graph, and identify the model's energy boundary.",
+      "prerequisites": "Understands specific heat, latent heat, temperature difference, energy units, and the slope of a linear function.",
+      "lesson": "Separate the heating and vaporization of water into sensible-heat and latent-heat terms, and calculate the ideal heat using Q = mcₚΔT + mLᵥ. With fixed material properties and temperature difference, Q is proportional to the mass of water vaporized, and the graph's slope represents the ideal heat required per unit mass. Actual equipment also has heat loss and requires energy to heat the container, and concentrated liquid may not follow the pure-water approximation.",
+      "activity": "Calculate Q for different illustrative masses of water vaporized and plot the results. Mark the heating and vaporization terms separately, then check that units such as J, kg, and K are consistent.",
+      "challenge": "Compare the effects on Q of increasing the initial temperature and increasing the mass vaporized for the same mass, and list at least two factors that cause the ideal estimate to differ from actual heat consumption."
     },
     {
-      "level": "大學",
-      "objective": "能以控制體與能量守恆建模濃縮階段，並以指數衰減方程描述理想屏蔽厚度與強度比例的關係。",
-      "prerequisites": "熟悉微積分、常微分方程、物料與能量平衡，以及指數函數和量綱分析。",
-      "lesson": "對蒸發器建立液相溶質的控制體平衡，明確區分進料、液相累積及可能離開系統的物質。把均勻屏蔽材料視為每一微小厚度造成與當地強度成比例的衰減，可得 dI/dx = −μI，積分後得到 I(x) = I₀e^(−μx)。單能窄束近似不含散射回灌，也不能直接替代輻射防護設計或實際劑量評估。",
-      "activity": "用數值表格與半對數圖檢查 ln(I/I₀) 對 x 是否為直線，從自訂資料回歸估計 μ，並對照溶質守恆表檢查物料平衡。",
-      "challenge": "推導理想衰減方程並指出 μ 的量綱；再說明多能量、散射或非均質屏蔽會如何破壞單一指數模型的適用性。"
+      "level": "University",
+      "objective": "Can model the concentration stage using a control volume and energy conservation, and describe the relationship between ideal shielding thickness and intensity ratio using an exponential attenuation equation.",
+      "prerequisites": "Familiar with calculus, ordinary differential equations, material and energy balances, exponential functions, and dimensional analysis.",
+      "lesson": "Establish a control-volume balance for solute in the evaporator's liquid phase, explicitly distinguishing feed, accumulation in the liquid phase, and any material that may leave the system. Treat a homogeneous shielding material as causing attenuation at each infinitesimal thickness in proportion to the local intensity, giving dI/dx = −μI. Integration yields I(x) = I₀e^(−μx). The monoenergetic narrow-beam approximation excludes scattered radiation buildup and cannot directly replace radiation protection design or actual dose assessment.",
+      "activity": "Use a numerical table and semilog plot to check whether ln(I/I₀) versus x is a straight line, estimate μ by regression from illustrative data, and check the material balance against a solute conservation table.",
+      "challenge": "Derive the ideal attenuation equation and state the dimensions of μ; then explain how multiple energies, scattering, or heterogeneous shielding can limit the applicability of a single-exponential model."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次群、數值誤差與系統辨識觀點評估概念流程模型的適用界線及可觀測性。",
-      "prerequisites": "具備傳熱、分離程序、輻射衰減基礎，並能使用數值計算與參數估計工具。",
-      "lesson": "以 μx 作為屏蔽衰減的無因次厚度，並用能量收支中的顯熱與潛熱比值檢視何者主導熱需求。對有限差分或資料回歸結果進行網格、殘差與單位檢查，避免把數值精度誤當物理確定性。把監測面板視為系統資訊介面，探討感測量、模型狀態與不可直接觀測的物料狀態之間的辨識限制。",
-      "activity": "以一組明確標為合成的濃縮與衰減觀測值進行參數擬合，報告擬合殘差、敏感度與參數相關性，並比較單一衰減係數和分段係數模型。",
-      "challenge": "提出一個可辨識性的反例，說明僅有單一出口濃度或單一強度讀值時，哪些物理參數可能無法彼此區分，並設計額外觀測量。"
+      "level": "Graduate School",
+      "objective": "Can evaluate the applicability limits and observability of conceptual process models from the perspectives of dimensionless groups, numerical error, and system identification.",
+      "prerequisites": "Has a foundation in heat transfer, separation processes, and radiation attenuation, and can use numerical computation and parameter-estimation tools.",
+      "lesson": "Use μx as the dimensionless thickness for shielding attenuation, and use the ratio of sensible and latent heat contributions in the energy balance to determine which dominates the heat demand. Check grid dependence, residuals, and units in finite-difference or regression results, avoiding the mistake of treating numerical precision as physical certainty. Treat the monitoring panel as a system information interface and examine the limits of identifying relationships among measured quantities, model states, and material states that cannot be observed directly.",
+      "activity": "Fit parameters using a clearly labeled set of synthetic concentration and attenuation observations. Report fitting residuals, sensitivities, and parameter correlations, and compare a single attenuation-coefficient model with a piecewise-coefficient model.",
+      "challenge": "Present a counterexample involving identifiability to show which physical parameters may be indistinguishable when only a single outlet concentration or intensity reading is available, and design additional measurements."
     },
     {
-      "level": "博士",
-      "objective": "能提出可檢驗的核廢液處理模型研究問題，規劃安全且可追溯的驗證策略，並量化模型不確定度。",
-      "prerequisites": "具備多物理建模、實驗設計、統計推論及輻射安全與研究倫理的相關訓練。",
-      "lesson": "研究方向可包括多組分濃縮時的溶質分配、熱物性不確定度對能量預測的傳遞，或非窄束幾何下屏蔽模型的偏差。需將概念模型、合成資料與實測資料清楚區分，並以適當的非放射性替代系統或經核准資料驗證可驗證的子模型。以參數區間、模型差異及量測不確定度呈現結論，且不得把教學公式或本模型解讀為設施設計、操作或安全認證依據。",
-      "activity": "撰寫一頁研究計畫，定義可否證假設、控制變因、資料品質需求、基準模型、敏感度分析與不確定度傳播方法，並指出涉及實際放射性材料時所需的核准與專業監督。",
-      "challenge": "比較至少兩種可延伸的模型路徑，例如多組分物料衡算與含散射的屏蔽傳輸模型，論證各自可由何種證據驗證、主要誤差來源為何，以及哪些問題仍需實驗或專業安全分析回答；研究方向不限定唯一方法。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate testable research questions for nuclear waste treatment models, plan safe and traceable validation strategies, and quantify model uncertainty.",
+      "prerequisites": "Has relevant training in multiphysics modeling, experimental design, statistical inference, radiation safety, and research ethics.",
+      "lesson": "Research topics may include solute partitioning during multicomponent concentration, propagation of thermophysical-property uncertainty into energy predictions, or bias in shielding models under non-narrow-beam geometries. Clearly distinguish conceptual models, synthetic data, and measured data, and validate verifiable submodels using appropriate nonradioactive surrogate systems or approved data. Present conclusions in terms of parameter ranges, model differences, and measurement uncertainty, and do not interpret educational equations or this model as a basis for facility design, operation, or safety certification.",
+      "activity": "Write a one-page research plan defining falsifiable hypotheses, controlled variables, data-quality requirements, baseline models, sensitivity analysis, and uncertainty-propagation methods. Identify the approvals and professional oversight required if actual radioactive materials are involved.",
+      "challenge": "Compare at least two extensible modeling approaches, such as multicomponent material balances and shielding transport models that include scattering. Explain what evidence could validate each approach, their main sources of error, and which questions still require experiments or professional safety analyses. The research direction is not limited to a single method."
     }
   ]
 }

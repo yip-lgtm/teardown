@@ -1,112 +1,156 @@
 {
   "id": "4-7",
-  "title": "打地鼠遊戲機",
+  "title": "Whack-a-Mole Arcade Game",
   "equations": [
     {
-      "name": "偏心圓凸輪的理想升程",
+      "name": "Ideal lift of an eccentric circular cam",
       "equation": "y_c(θ) = e(1 − cos θ)",
       "variables": [
-        {"symbol": "y_c", "meaning": "相對低點的凸輪從動端理想升程", "unit": "m"},
-        {"symbol": "e", "meaning": "偏心距，即軸心至凸輪幾何中心的距離", "unit": "m"},
-        {"symbol": "θ", "meaning": "輸入軸相對低點的轉角", "unit": "rad"}
+        {
+          "symbol": "y_c",
+          "meaning": "Ideal follower lift relative to the low point",
+          "unit": "m"
+        },
+        {
+          "symbol": "e",
+          "meaning": "Eccentricity, the distance from the shaft center to the geometric center of the cam",
+          "unit": "m"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Input shaft angle relative to the low point",
+          "unit": "rad"
+        }
       ],
-      "assumptions": "以圓形凸輪、偏心距 e、從動端沿固定方向接觸且不脫離為理想模型；忽略凸輪與連桿的間隙、彈性變形、摩擦及連桿幾何造成的非線性。實際凸輪輪廓或接觸方向不同時，升程曲線不一定符合此式。",
+      "assumptions": "Assume an ideal model with a circular cam of eccentricity e, a follower that contacts it in a fixed direction without losing contact, and ignore clearance, elastic deformation, and friction between the cam and connecting rod, as well as nonlinearities caused by the connecting-rod geometry. If the actual cam profile or contact direction differs, the lift curve may not follow this equation.",
       "workedExample": {
-        "question": "一個教學用假想偏心凸輪的偏心距為 0.012 m，轉角為 60°（π/3 rad），依理想模型求從動端升程。",
+        "question": "A hypothetical eccentric cam for instructional use has an eccentricity of 0.012 m and an angle of 60° (π/3 rad). Find the follower lift using the ideal model.",
         "steps": [
-          "將角度換成弧度：θ = 60° = π/3 rad，且 cos(π/3) = 0.5。",
-          "代入 y_c = 0.012 m × (1 − 0.5) = 0.006 m。"
+          "Convert the angle to radians: θ = 60° = π/3 rad, and cos(π/3) = 0.5.",
+          "Substitute: y_c = 0.012 m × (1 − 0.5) = 0.006 m."
         ],
-        "answer": "理想升程為 0.006 m（6 mm）；這是自訂教學數值，不代表特定機台規格。"
+        "answer": "The ideal lift is 0.006 m (6 mm); this is an illustrative value and does not represent the specifications of any particular machine."
       }
     },
     {
-      "name": "從動連桿的力矩平衡",
+      "name": "Torque balance of the follower connecting rod",
       "equation": "F_in r_in = F_out r_out",
       "variables": [
-        {"symbol": "F_in", "meaning": "凸輪對連桿施加的理想垂直輸入力", "unit": "N"},
-        {"symbol": "r_in", "meaning": "支點至輸入力作用線的垂直力臂", "unit": "m"},
-        {"symbol": "F_out", "meaning": "連桿對地鼠滑動柱施加的理想輸出力", "unit": "N"},
-        {"symbol": "r_out", "meaning": "支點至輸出力作用線的垂直力臂", "unit": "m"}
+        {
+          "symbol": "F_in",
+          "meaning": "Ideal vertical input force exerted by the cam on the connecting rod",
+          "unit": "N"
+        },
+        {
+          "symbol": "r_in",
+          "meaning": "Perpendicular moment arm from the pivot to the line of action of the input force",
+          "unit": "m"
+        },
+        {
+          "symbol": "F_out",
+          "meaning": "Ideal output force exerted by the connecting rod on the Whack-a-Mole slider rod",
+          "unit": "N"
+        },
+        {
+          "symbol": "r_out",
+          "meaning": "Perpendicular moment arm from the pivot to the line of action of the output force",
+          "unit": "m"
+        }
       ],
-      "assumptions": "適用於連桿近似剛體、繞固定樞點作準靜態平衡，且輸入力與輸出力的力臂均已取垂直距離的情形；忽略連桿重量、慣性、樞點摩擦及接觸損失。若有明顯加速度或力的作用方向改變，須使用含力矩與慣性項的動力學模型。",
+      "assumptions": "This applies when the connecting rod is approximated as a rigid body in quasi-static equilibrium about a fixed pivot, and the moment arms for both the input and output forces are measured as perpendicular distances. Ignore the connecting rod's weight and inertia, pivot friction, and contact losses. If acceleration is significant or the force directions change, use a dynamic model that includes torque and inertia terms.",
       "workedExample": {
-        "question": "假想連桿的輸入力為 3.0 N，輸入力臂為 0.040 m，輸出力臂為 0.060 m，求理想輸出力。",
+        "question": "A hypothetical connecting rod has an input force of 3.0 N, an input moment arm of 0.040 m, and an output moment arm of 0.060 m. Find the ideal output force.",
         "steps": [
-          "由力矩平衡解出 F_out = F_in r_in / r_out。",
-          "代入 F_out = (3.0 N × 0.040 m) / 0.060 m = 0.12 N·m / 0.060 m = 2.0 N。"
+          "Solve for F_out using torque balance: F_out = F_in r_in / r_out.",
+          "Substitute: F_out = (3.0 N × 0.040 m) / 0.060 m = 0.12 N·m / 0.060 m = 2.0 N."
         ],
-        "answer": "理想輸出力為 2.0 N；未計入摩擦、重量與動態效應。"
+        "answer": "The ideal output force is 2.0 N; friction, weight, and dynamic effects are not included."
       }
     },
     {
-      "name": "地鼠柱重力位能變化",
+      "name": "Change in gravitational potential energy of the Whack-a-Mole slider rod",
       "equation": "ΔU_g = m g Δh",
       "variables": [
-        {"symbol": "ΔU_g", "meaning": "地鼠柱升高所增加的重力位能", "unit": "J"},
-        {"symbol": "m", "meaning": "隨柱升降的等效總質量（含地鼠頭）", "unit": "kg"},
-        {"symbol": "g", "meaning": "重力場強度", "unit": "m/s²"},
-        {"symbol": "Δh", "meaning": "地鼠柱及靶件的垂直升高量", "unit": "m"}
+        {
+          "symbol": "ΔU_g",
+          "meaning": "Increase in gravitational potential energy as the slider rod rises",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Equivalent total mass moving with the slider rod (including the mole head)",
+          "unit": "kg"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Gravitational field strength",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "Δh",
+          "meaning": "Vertical rise of the slider rod and target",
+          "unit": "m"
+        }
       ],
-      "assumptions": "假設在近地表重力近似均勻、等效質量固定，且升降高度相對地球尺度很小；此式只計重力位能變化，不包含摩擦耗散、連桿與凸輪的動能或碰撞。回落可由重力促成，但實際運動還受凸輪接觸、導向摩擦與機構限制。",
+      "assumptions": "Assume a nearly uniform gravitational field near Earth's surface, a fixed equivalent mass, and a rise that is small compared with Earth's scale. This equation accounts only for the change in gravitational potential energy; it does not include frictional dissipation, the kinetic energy of the connecting rod and cam, or collisions. Gravity can cause the slider rod to descend, but actual motion is also affected by cam contact, guide friction, and mechanism constraints.",
       "workedExample": {
-        "question": "假想的滑動柱與靶件等效質量為 0.18 kg，升高 0.050 m，取 g = 9.81 m/s²，求重力位能增加量。",
+        "question": "A hypothetical slider rod and target have an equivalent mass of 0.18 kg and rise by 0.050 m. Taking g = 9.81 m/s², find the increase in gravitational potential energy.",
         "steps": [
-          "使用 ΔU_g = m g Δh，檢查單位為 kg·m/s²·m = J。",
-          "代入 ΔU_g = 0.18 kg × 9.81 m/s² × 0.050 m = 0.08829 J。"
+          "Use ΔU_g = m g Δh; check the units: kg·m/s²·m = J.",
+          "Substitute: ΔU_g = 0.18 kg × 9.81 m/s² × 0.050 m = 0.08829 J."
         ],
-        "answer": "重力位能增加約 0.0883 J；此為自訂教學估算，不代表實機性能。"
+        "answer": "The increase in gravitational potential energy is approximately 0.0883 J; this is an illustrative estimate and does not represent real machine performance."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出手動輸入軸、偏心凸輪、從動連桿、地鼠滑動柱和導向套，並說明敲擊槌不會讓地鼠柱升起。",
-      "prerequisites": "能觀察物體的位置變化，並理解推、轉、上升與下降等日常動作。",
-      "lesson": "先看凸輪轉動時高低側輪流接觸連桿，連桿再推地鼠柱沿導向套上升。凸輪退讓後，柱在重力作用下回落，地鼠頭與柱一起移動。把機構排成「輸入軸—凸輪—連桿—滑動柱」的因果順序，並與獨立的敲擊槌區分。",
-      "activity": "用紙板圓盤在桌面上慢慢轉動，觀察其偏心位置如何頂起一支可滑動的紙棒，並畫出低位、上升、高位、回落四個狀態。",
-      "challenge": "不拆動任何零件，預測凸輪從高點繼續轉開時地鼠頭會如何移動，並指出導向套與重力各自提供的作用。"
+      "level": "Elementary School",
+      "objective": "Can identify the manual input shaft, eccentric cam, follower connecting rod, Whack-a-Mole slider rod, and guide sleeve, and explain that the mallet does not raise the slider rod.",
+      "prerequisites": "Can observe changes in an object's position and understand everyday actions such as pushing, turning, rising, and descending.",
+      "lesson": "First observe how the high and low sides of the rotating cam alternately contact the connecting rod, which then pushes the slider rod upward along the guide sleeve. When the cam moves away, the rod falls back under gravity, with the mole head moving together with it. Arrange the mechanism in the causal sequence “input shaft—cam—connecting rod—slider rod,” and distinguish it from the separate mallet.",
+      "activity": "Slowly rotate a cardboard disk on a table and observe how its eccentric position lifts a sliding paper rod. Draw four states: low position, rising, high position, and falling.",
+      "challenge": "Without taking any parts apart, predict how the mole head will move as the cam rotates away from its high point, and identify the role of the guide sleeve and gravity in turn."
     },
     {
-      "level": "國中",
-      "objective": "能以偏心距和轉角代入理想凸輪升程式，並用連桿兩側力臂的比例預測輸出力的變化。",
-      "prerequisites": "具備長度與力的基本單位、簡單比例、角度概念及重力使物體下落的經驗。",
-      "lesson": "以 y_c = e(1 − cos θ) 描述理想偏心圓凸輪的升程，並用角度例子比較轉角改變時升程如何變化。連桿繞支點作用時，可用輸入力乘輸入力臂等於輸出力乘輸出力臂理解力的交換。升高的地鼠柱增加重力位能，凸輪失去支撐後則可在重力下回落；摩擦會使實際表現偏離理想值。",
-      "activity": "使用自訂偏心距 e = 0.010 m，計算 θ = 0°、90°、180° 時的理想升程，再以不同輸入與輸出力臂的紙棒模型比較力的方向與大小。",
-      "challenge": "如果連桿輸入力臂縮短而輸出力臂不變，依力矩平衡預測輸出力如何改變，並解釋這不表示機構能無損地創造能量。"
+      "level": "Middle School",
+      "objective": "Can substitute eccentricity and angle into the ideal cam lift equation, and use the ratio of the connecting rod's two moment arms to predict changes in output force.",
+      "prerequisites": "Has a basic understanding of units of length and force, simple ratios, angles, and the experience of gravity causing objects to fall.",
+      "lesson": "Use y_c = e(1 − cos θ) to describe the lift of an ideal eccentric circular cam, and compare how the lift changes with cam angle using example angles. When a connecting rod acts about a pivot, understand the exchange of force using input force multiplied by input moment arm equals output force multiplied by output moment arm. Raising the Whack-a-Mole slider rod increases its gravitational potential energy; after the cam no longer supports it, gravity can make it fall. Friction causes actual behavior to deviate from ideal values.",
+      "activity": "Using an illustrative eccentricity e = 0.010 m, calculate the ideal lift at θ = 0°, 90°, and 180°. Then use a paper-rod model with different input and output moment arms to compare the direction and magnitude of the forces.",
+      "challenge": "If the connecting rod's input moment arm is shortened while its output moment arm remains unchanged, predict how the output force changes according to torque balance, and explain why this does not mean the mechanism can create energy without losses."
     },
     {
-      "level": "高中",
-      "objective": "能將凸輪升程、連桿力矩平衡與重力位能連成定量的簡化模型，並以表格或圖形檢查結果。",
-      "prerequisites": "能操作三角函數、代數式、比例關係與 SI 單位換算，並理解功與能量的基本概念。",
-      "lesson": "從 y_c(θ) = e(1 − cos θ) 繪製轉角對升程圖，辨認低點、高點及週期性。再以兩側力臂的力矩平衡估算連桿輸出力，注意力臂必須是到作用線的垂直距離。最後用 ΔU_g = mgΔh 計算升高所需增加的重力位能，並指出耗散、質量與速度變化尚未納入。",
-      "activity": "以自訂 e、力臂、等效質量和升程建立試算表，逐角度計算凸輪升程及理想位能變化，繪製升程—轉角圖並檢查零點、最大值和量綱。",
-      "challenge": "比較小角度附近的升程與轉角關係，說明何時可以用 cos θ 的近似式，並檢查近似誤差是否足以影響你的圖表解讀。"
+      "level": "High School",
+      "objective": "Can combine cam lift, connecting-rod torque balance, and gravitational potential energy into a quantitative simplified model, and check the results using a table or graph.",
+      "prerequisites": "Can work with trigonometric functions, algebraic expressions, proportional relationships, and SI unit conversions, and understands the basic concepts of work and energy.",
+      "lesson": "Plot angle against lift using y_c(θ) = e(1 − cos θ), and identify the low point, high point, and periodicity. Then estimate the connecting-rod output force using torque balance for the two moment arms, noting that each moment arm must be the perpendicular distance to the line of action. Finally, use ΔU_g = mgΔh to calculate the increase in gravitational potential energy required to raise the slider rod, and point out that dissipation, mass changes, and velocity changes are not included.",
+      "activity": "Create a spreadsheet using illustrative values for e, moment arms, equivalent mass, and lift. Calculate cam lift and ideal potential-energy change at each angle, plot the lift–angle graph, and check the zero point, maximum value, and dimensions.",
+      "challenge": "Compare the relationship between lift and angle near small angles, explain when an approximation for cos θ can be used, and check whether the approximation error is large enough to affect your interpretation of the graph."
     },
     {
-      "level": "大學",
-      "objective": "能用運動學與虛功觀念連結凸輪位移、連桿幾何、輸入力矩和滑動柱能量，並辨析模型邊界。",
-      "prerequisites": "具備微積分、平面剛體運動、力矩、功與能量，以及基本工程單位分析能力。",
-      "lesson": "令凸輪角 θ 隨時間變化，可由升程對 θ 的導數求理想從動速度，再乘角速度得到時間速度；加速度則需再微分並納入角加速度。實際地鼠柱位移還取決於連桿樞點與作用點幾何，故偏心輪升程不必等於柱的升程。以虛功或能量平衡連結輸入轉矩與輸出負載時，須另外加入摩擦、碰撞與零件慣性才能描述動態循環。",
-      "activity": "為一組明確標註為假想的樞點與連桿尺寸建立平面運動草圖，推導小角度下柱位移對凸輪升程的局部比例，並用數值表比較幾何精確解與線性近似。",
-      "challenge": "建立含重力和庫侖摩擦的簡化柱體能量模型，判斷在何種初始條件下重力回落可能受阻，並清楚列出尚未建模的接觸與慣性效應。"
+      "level": "University",
+      "objective": "Can use kinematics and virtual-work concepts to relate cam displacement, connecting-rod geometry, input torque, and slider-rod energy, and distinguish the limits of the model.",
+      "prerequisites": "Has a background in calculus, planar rigid-body motion, torque, work and energy, and basic engineering dimensional analysis.",
+      "lesson": "Let cam angle θ vary with time. The ideal follower velocity can be obtained from the derivative of lift with respect to θ and then multiplied by angular velocity; acceleration requires differentiating again and including angular acceleration. The actual Whack-a-Mole slider-rod displacement also depends on the geometry of the connecting-rod pivot and point of application, so eccentric-cam lift need not equal slider-rod lift. When using virtual work or energy balance to relate input torque to output load, friction, collisions, and component inertia must be added separately to describe the dynamic cycle.",
+      "activity": "Create a planar-motion sketch using pivot and connecting-rod dimensions explicitly labeled as hypothetical. Derive the local ratio of slider displacement to cam lift for small angles, and use a numerical table to compare the exact geometric solution with the linear approximation.",
+      "challenge": "Build a simplified slider energy model that includes gravity and Coulomb friction. Determine the initial conditions under which gravity-driven return might be impeded, and clearly list the contact and inertial effects that have not been modeled."
     },
     {
-      "level": "研究所",
-      "objective": "能用無因次參數與數值方法分析凸輪—連桿—滑柱系統的敏感度、接觸約束及模型可辨識性。",
-      "prerequisites": "具備機構動力學、常微分方程、數值計算、實驗資料處理與不確定度傳播的基礎。",
-      "lesson": "可將行程以偏心距或特徵長度正規化、時間以輸入轉速正規化，藉此區分幾何比例與運轉時間尺度。建立互補的運動學約束及柱體動力方程時，凸輪接觸需處理單側接觸與可能的間隙，不能把從動件永遠貼合視為必然。使用時間積分和參數掃描時，應檢查步長收斂、接觸事件與能量殘差，並用量測不確定度評估估計參數的可信範圍。",
-      "activity": "以自訂幾何與質量生成模擬資料，分別擬合偏心距、連桿比例及等效摩擦參數，進行網格或時間步長收斂測試，並報告哪些參數難以由單一位移量測辨識。",
-      "challenge": "提出一套非臨床、低能量的桌上量測方案，以影像或位移感測記錄柱位移和輸入角度，說明校正、取樣率、誤差傳播與安全防護如何影響模型驗證。"
+      "level": "Graduate School",
+      "objective": "Can use dimensionless parameters and numerical methods to analyze the sensitivity, contact constraints, and model identifiability of a cam–connecting rod–slider system.",
+      "prerequisites": "Has a background in mechanism dynamics, ordinary differential equations, numerical computation, experimental data processing, and uncertainty propagation.",
+      "lesson": "Normalize stroke by eccentricity or a characteristic length, and time by input speed, to distinguish geometric proportions from the operating time scale. When establishing complementary kinematic constraints and a slider dynamic equation, cam contact must account for unilateral contact and possible clearance; permanent follower contact cannot be assumed. When using time integration and parameter sweeps, check step-size convergence, contact events, and energy residuals, and use measurement uncertainty to assess the credible range of estimated parameters.",
+      "activity": "Generate simulated data using illustrative geometry and masses, fit eccentricity, connecting-rod ratio, and equivalent friction parameters separately, perform mesh or time-step convergence tests, and report which parameters are difficult to identify from a single displacement measurement.",
+      "challenge": "Propose a non-clinical, low-energy benchtop measurement setup that records slider displacement and input angle using video or a displacement sensor. Explain how calibration, sampling rate, error propagation, and safety guards affect model validation."
     },
     {
-      "level": "博士",
-      "objective": "能界定一個可檢驗的研究問題，設計能區分競爭模型的驗證實驗，並對結論的不確定度與適用範圍負責。",
-      "prerequisites": "具備機構系統建模、實驗設計、統計推論、數值驗證與學術研究倫理的能力；不同研究方向可採不同先備路徑。",
-      "lesson": "可延伸研究偏心凸輪接觸非線性、導向間隙與摩擦如何共同造成升程遲滯，或比較不同連桿幾何對速度尖峰與回落穩定性的影響。研究應區分概念模型、可量測樣機與特定商用設備，不以未量測的參數宣稱通用性能。博士層次的重點是提出可否證假說、公開不確定度和模型失效條件，並將安全、可重現與資料品質納入實驗設計。",
-      "activity": "從上述方向自選研究題目，製作具版本紀錄的模型與量測流程，預先界定比較指標，對輸入角度、柱位移及摩擦估計作不確定度分析，再以獨立資料驗證。",
-      "challenge": "提出一項後續研究計畫，說明它如何區分至少兩種可能的機構模型、如何避免把相關性誤當因果，以及結果在哪些幾何、速度或接觸條件之外不應外推。"
+      "level": "Doctoral Level",
+      "objective": "Can define a testable research question, design validation experiments that distinguish competing models, and take responsibility for the uncertainty and scope of applicability of the conclusions.",
+      "prerequisites": "Has the ability to model mechanical systems, design experiments, perform statistical inference and numerical validation, and uphold research ethics; different research areas may require different prerequisite pathways.",
+      "lesson": "Research could be extended to investigate how eccentric-cam contact nonlinearity, guide clearance, and friction jointly cause lift hysteresis, or to compare how different linkage geometries affect velocity peaks and return stability. Research should distinguish conceptual models, measurable prototypes, and specific commercial equipment, and should not claim general performance based on unmeasured parameters. At the doctoral level, the focus is on proposing falsifiable hypotheses, reporting uncertainty and model-failure conditions, and incorporating safety, reproducibility, and data quality into experimental design.",
+      "activity": "Select a research topic from the directions above, create models and measurement procedures with version records, define comparison metrics in advance, analyze the uncertainty in input angle, follower displacement, and friction estimates, and then validate the results using independent data.",
+      "challenge": "Propose a follow-up research plan explaining how it will distinguish at least two possible mechanism models, avoid mistaking correlation for causation, and identify the geometric, velocity, or contact conditions beyond which the results should not be extrapolated."
     }
   ]
 }

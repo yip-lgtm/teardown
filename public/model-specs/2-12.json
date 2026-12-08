@@ -1,15 +1,15 @@
 {
   "id": "2-12",
   "chapter": 2,
-  "chapterTitle": "生活中的機械",
-  "name": "結石粉碎機",
-  "detail": "以體外震波碎石（ESWL）的概念工程示意為主題，剖示震波源、聚焦路徑、耦合水囊、患者軀幹與腎結石的相對關係，呈現能量聚焦於結石而非刀具直接切削的原理。此模型是教學用概念剖面，不代表特定廠牌或完整臨床設備。",
-  "modelFamily": "體外震波碎石原理剖面模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Machines in Everyday Life",
+  "name": "Lithotripter",
+  "detail": "An engineering schematic based on the concept of extracorporeal shock wave lithotripsy (ESWL), showing the relative positions of the shock wave source, focusing path, coupling water cushion, patient's torso, and kidney stone. It illustrates the principle of focusing energy on the stone rather than cutting it directly with a tool. This model is a conceptual teaching cross-section and does not represent any specific brand or complete clinical device.",
+  "modelFamily": "Cross-Section Model of the Principles of Extracorporeal Shock Wave Lithotripsy",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "pulse_source",
-      "label": "脈衝震波源",
+      "label": "Pulsed Shock Wave Source",
       "geometry": "cylinder",
       "position": [
         -2.05,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#D65A45",
-      "function": "位於患者體外，代表將電能轉成短時壓力脈衝的震波源；輸出的波束朝向反射聚焦器，不直接接觸或切割結石。"
+      "function": "Located outside the patient, this represents a source that converts electrical energy into brief pressure pulses. Its output wave beam is directed toward the reflector and does not directly contact or cut the stone."
     },
     {
       "id": "reflector",
-      "label": "反射聚焦器",
+      "label": "Reflector-Focuser",
       "geometry": "cone",
       "position": [
         -1.12,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#E6A23C",
-      "function": "以喇叭狀反射面示意把震波導向共同焦點；與震波源同軸，將能量集中到患者體內的目標位置。"
+      "function": "A horn-shaped reflective surface illustrates how shock waves are directed toward a common focal point. Coaxial with the shock wave source, it concentrates energy at a target location inside the patient."
     },
     {
       "id": "coupling_cushion",
-      "label": "耦合水囊",
+      "label": "Coupling Water Cushion",
       "geometry": "capsule",
       "position": [
         -0.28,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#55B9D1",
-      "function": "貼合患者體表並以水或耦合介質填除空氣間隙，降低聲波在界面反射造成的能量損失；不是震波的聚焦元件。"
+      "function": "Conforms to the patient's body surface and is filled with water or another coupling medium to eliminate air gaps and reduce energy loss due to reflection at the interface. It is not a shock wave focusing element."
     },
     {
       "id": "body_section",
-      "label": "患者軀幹剖面",
+      "label": "Cross-Section of the Patient's Torso",
       "geometry": "capsule",
       "position": [
         0.82,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#E9B6A6",
-      "function": "以剖面示意人體組織與體外治療位置；軀幹朝向震波源，使體內腎臟目標位於聚焦軸線上。"
+      "function": "A cross-section illustrating body tissues and the external treatment location. The torso faces the shock wave source so that the kidney target inside the body lies on the focal axis."
     },
     {
       "id": "kidney",
-      "label": "腎臟示意",
+      "label": "Kidney Illustration",
       "geometry": "sphere",
       "position": [
         1.48,
@@ -115,11 +115,11 @@
         0.25
       ],
       "color": "#A94F61",
-      "function": "標示結石所在的腎臟區域；作為體內解剖目標，供對準焦點及理解震波穿過組織的路徑。"
+      "function": "Marks the kidney region where the stone is located. It serves as an anatomical target inside the body for aligning the focal point and understanding the path of the shock waves through the tissue."
     },
     {
       "id": "stone",
-      "label": "腎結石",
+      "label": "Kidney Stone",
       "geometry": "sphere",
       "position": [
         1.55,
@@ -137,11 +137,11 @@
         0.4
       ],
       "color": "#6C6258",
-      "function": "位於腎臟內、聚焦點上的治療目標；反覆受脈衝壓力與拉伸作用後產生裂紋並逐步碎裂，模型以完整小球代表碎裂前狀態。"
+      "function": "The treatment target inside the kidney, located at the focal point. Repeated exposure to pulsed compression and tension causes cracks to form and the stone to gradually fragment. The model uses an intact small sphere to represent the pre-fragmentation state."
     },
     {
       "id": "targeting_sensor",
-      "label": "定位影像探頭",
+      "label": "Imaging Probe for Localization",
       "geometry": "box",
       "position": [
         0.95,
@@ -159,11 +159,11 @@
         0.8
       ],
       "color": "#69A978",
-      "function": "示意用於觀察或定位結石的影像探頭；提供目標位置資訊以協助將焦點對準結石，並非產生震波的部件。"
+      "function": "An illustrative imaging probe used to observe or locate the stone. It provides target position information to help align the focus with the stone; it does not generate shock waves."
     },
     {
       "id": "control_unit",
-      "label": "脈衝控制器",
+      "label": "Pulse Controller",
       "geometry": "panel",
       "position": [
         -2.15,
@@ -181,21 +181,21 @@
         0.25
       ],
       "color": "#596B85",
-      "function": "示意控制與觸發單元，接收操作者的啟動及定位設定，向震波源發出脈衝觸發訊號；不直接傳送機械衝擊至人體。"
+      "function": "An illustrative control and triggering unit that receives the operator's activation and positioning settings and sends pulse-trigger signals to the shock wave source. It does not directly transmit mechanical impacts to the body."
     }
   ],
   "energyPath": [
-    "操作者在脈衝控制器設定並觸發一次治療脈衝，控制訊號送至脈衝震波源。",
-    "脈衝震波源把電能轉為短時壓力波，反射聚焦器將波束導向設定焦點。",
-    "震波經耦合水囊進入患者軀幹，水囊排除空氣間隙以改善聲學耦合。",
-    "波在組織中傳播並於腎結石焦點處造成反覆壓縮、拉伸及應力差，結石逐步裂解成較小碎片。",
-    "定位影像探頭提供結石位置資訊，供操作者調整對準；影像訊號形成定位回饋而非震波能量。"
+    "The operator sets and triggers a treatment pulse using the pulse controller; the control signal is sent to the pulsed shock wave source.",
+    "The pulsed shock wave source converts electrical energy into brief pressure waves, and the reflector-focuser directs the beam toward the set focal point.",
+    "The shock waves enter the patient's torso through the coupling water cushion, which eliminates air gaps to improve acoustic coupling.",
+    "The waves propagate through the tissue and cause repeated compression, tension, and stress differences at the kidney stone's focal point, gradually breaking the stone into smaller fragments.",
+    "The imaging probe for localization provides information about the stone's position for the operator to adjust alignment. The imaging signal provides positioning feedback, not shock wave energy."
   ],
-  "principle": "體外震波碎石的核心是由體外震波源產生短促壓力脈衝，經聚焦後穿過耦合介質與人體軟組織，將較高的局部應力集中在結石。多次脈衝造成結石內部及表面的壓縮、拉伸與剪切應力，裂紋逐漸擴展而使結石變小；後續碎片再由生理途徑排出。這不是以旋轉刀具研磨，也不是把患者體內結石吸入機器。定位影像用於協助對準焦點，治療脈衝則由控制器觸發震波源。",
+  "principle": "The core principle of extracorporeal shock wave lithotripsy is to generate brief pressure pulses with an external shock wave source, focus them, and transmit them through a coupling medium and the body's soft tissues, concentrating relatively high local stress on the stone. Repeated pulses cause compression, tension, and shear stresses inside and on the surface of the stone, gradually extending cracks and making the stone smaller. The fragments are subsequently expelled through physiological pathways. This is not grinding with a rotary tool, nor does it involve sucking a stone out of the patient's body into a machine. Imaging is used to help align the focal point, while the controller triggers the treatment pulses at the shock wave source.",
   "animationStages": [
     {
-      "title": "定位與耦合",
-      "explanation": "定位影像探頭顯示腎結石位置；操作者調整患者與治療頭，使反射聚焦器的焦點對準結石，耦合水囊貼合體表並排除空氣間隙。",
+      "title": "Positioning and Coupling",
+      "explanation": "The imaging probe shows the kidney stone's position. The operator adjusts the patient and treatment head so that the reflector-focuser's focal point is aligned with the stone. The coupling water cushion conforms to the body surface and eliminates air gaps.",
       "activeParts": [
         "targeting_sensor",
         "body_section",
@@ -206,8 +206,8 @@
       ]
     },
     {
-      "title": "觸發脈衝",
-      "explanation": "控制器送出觸發訊號，震波源產生短時壓力脈衝；波束由聚焦器導向焦點，並經水囊耦合進入人體。",
+      "title": "Triggering a Pulse",
+      "explanation": "The controller sends a trigger signal, and the shock wave source generates a brief pressure pulse. The beam is directed toward the focal point by the focuser and coupled into the body through the water cushion.",
       "activeParts": [
         "control_unit",
         "pulse_source",
@@ -216,8 +216,8 @@
       ]
     },
     {
-      "title": "焦點受力與裂解",
-      "explanation": "脈衝穿過軟組織，在結石位置形成較集中的反覆應力；結石逐步出現裂紋並破碎，組織傳播與能量聚焦不代表波只在結石內存在。",
+      "title": "Stress and Fragmentation at the Focal Point",
+      "explanation": "The pulses pass through soft tissue and produce more concentrated, repeated stress at the stone's location. The stone gradually develops cracks and breaks apart. The propagation through tissue and focusing of energy do not mean that the waves exist only inside the stone.",
       "activeParts": [
         "pulse_source",
         "reflector",
@@ -228,8 +228,8 @@
       ]
     },
     {
-      "title": "重新定位並重複治療",
-      "explanation": "影像探頭再次確認結石或碎片位置；操作者依需要修正對準後才觸發下一個脈衝，循環進行至治療目標達成，碎片之後由人體自然排出。",
+      "title": "Repositioning and Repeating Treatment",
+      "explanation": "The imaging probe checks the positions of the stone or fragments again. The operator corrects the alignment as needed before triggering the next pulse. This cycle continues until the treatment goal is achieved, after which the fragments are naturally expelled by the body.",
       "activeParts": [
         "targeting_sensor",
         "control_unit",
@@ -286,176 +286,176 @@
     "targeting_sensor"
   ],
   "learningObjectives": [
-    "指出震波源、反射聚焦器、耦合水囊與結石的相對位置，並說明震波由體外進入體內的路徑。",
-    "區分產生脈衝的震波源、聚焦能量的反射器、改善聲學接觸的水囊，以及提供定位資訊的影像探頭各自功能。",
-    "解釋反覆聚焦壓力波如何使結石裂解，並說明治療需定位、觸發、作用及重新定位的因果循環。"
+    "Identify the relative positions of the shock wave source, reflector-focuser, coupling water cushion, and stone, and explain the path taken by the shock waves as they enter the body from outside.",
+    "Distinguish the respective functions of the shock wave source, which generates pulses; the reflector, which focuses energy; the water cushion, which improves acoustic contact; and the imaging probe, which provides positioning information.",
+    "Explain how repeated focused pressure waves cause the stone to fracture, and describe the causal cycle of positioning, triggering, treatment, and repositioning."
   ],
-  "studyQuestion": "若耦合水囊與患者皮膚之間留有空氣間隙，震波到達結石的效果可能如何改變？請依序說明耦合、波傳播及焦點受力的因果關係，並指出哪個部件負責定位而非產生震波。",
-  "caveat": "本模型是體外震波碎石原理的概念工程模型，為教學而簡化了人體剖面、震波源、聚焦器與定位方式；不同臨床設備的震波產生技術、治療頭幾何及影像配置可能不同。可視脈衝與結石脈動僅為原理動畫，不代表真實波形、尺寸、治療劑量或臨床操作建議；不能據此推定某一具體機型或把示意構造當成實物設計。",
+  "studyQuestion": "If an air gap remains between the coupling water cushion and the patient's skin, how might the effect of the shock waves at the stone change? Explain the causal relationships among coupling, wave propagation, and stress at the focal point in sequence, and identify which component is responsible for positioning rather than generating shock waves.",
+  "caveat": "This model is a conceptual engineering model of the principles of extracorporeal shock wave lithotripsy. It simplifies the cross-section of the body, shock wave source, focuser, and positioning method for teaching purposes. Shock wave generation technologies, treatment head geometry, and imaging configurations may vary among clinical devices. The visible pulses and stone pulsation are only an animation of the principles; they do not represent actual waveforms, dimensions, treatment doses, or clinical operating recommendations. They should not be used to infer a specific device model or to treat the illustrated construction as a real product design.",
   "mathCourse": {
     "id": "2-12",
-    "title": "結石粉碎機（體外震波碎石原理剖面模型）",
+    "title": "Lithotripter (cross-sectional model illustrating the principle of extracorporeal shock wave lithotripsy)",
     "equations": [
       {
-        "name": "聲阻抗界面的能量反射率",
-        "equation": "R = ((Z₂ − Z₁) / (Z₂ + Z₁))²，Z = ρc",
+        "name": "Energy reflectance at an acoustic impedance interface",
+        "equation": "R = ((Z₂ − Z₁) / (Z₂ + Z₁))², Z = ρc",
         "variables": [
           {
             "symbol": "R",
-            "meaning": "正入射聲波的能量反射比例",
-            "unit": "無因次"
+            "meaning": "Fraction of energy reflected by a normally incident sound wave",
+            "unit": "dimensionless"
           },
           {
-            "symbol": "Z₁、Z₂",
-            "meaning": "界面兩側介質的聲阻抗",
+            "symbol": "Z₁, Z₂",
+            "meaning": "Acoustic impedances of the media on either side of the interface",
             "unit": "Pa·s/m"
           },
           {
             "symbol": "ρ",
-            "meaning": "介質密度",
+            "meaning": "Medium density",
             "unit": "kg/m³"
           },
           {
             "symbol": "c",
-            "meaning": "介質中的聲速",
+            "meaning": "Speed of sound in the medium",
             "unit": "m/s"
           }
         ],
-        "assumptions": "適用於兩種均勻、線性介質間的平面波正入射界面，且聲阻抗為實數；斜入射、複合界面、黏滯吸收、非線性震波及有限尺寸曲面需更完整的波動模型。模型僅說明耦合水囊排除空氣層可降低阻抗差造成的反射，不代表特定設備的耦合效率。",
+        "assumptions": "Applies to normal incidence of a plane wave at an interface between two homogeneous, linear media with real-valued acoustic impedances. Oblique incidence, composite interfaces, viscous absorption, nonlinear shock waves, and curved surfaces of finite size require a more complete wave model. This model illustrates only that a coupling water cushion can eliminate an air layer and reduce reflection caused by impedance mismatch; it does not represent the coupling efficiency of any specific device.",
         "workedExample": {
-          "question": "概念計算中，令介質甲 Z₁ = 1.5×10⁶ Pa·s/m、介質乙 Z₂ = 3.0×10⁶ Pa·s/m，正入射界面的反射能量比例為何？",
+          "question": "For a conceptual calculation, let medium A have Z₁ = 1.5×10⁶ Pa·s/m and medium B have Z₂ = 3.0×10⁶ Pa·s/m. What is the energy fraction reflected at a normally incident interface?",
           "steps": [
-            "先求振幅反射係數：(Z₂−Z₁)/(Z₂+Z₁) = (3.0−1.5)/(3.0+1.5) = 1/3。",
-            "平方得能量反射比例 R = (1/3)² = 1/9 ≈ 0.111；換算百分比約為 11.1%。"
+            "First calculate the amplitude reflection coefficient: (Z₂−Z₁)/(Z₂+Z₁) = (3.0−1.5)/(3.0+1.5) = 1/3.",
+            "Squaring gives the energy reflectance R = (1/3)² = 1/9 ≈ 0.111; as a percentage, this is about 11.1%."
           ],
-          "answer": "R ≈ 0.111（無因次），約 11.1%；這是自訂理想界面例題，不是特定真實設備或人體的性能數值。"
+          "answer": "R ≈ 0.111 (dimensionless), or about 11.1%; this is a custom ideal-interface example, not a performance value for any specific real device or human body."
         }
       },
       {
-        "name": "平面行進聲波的平均強度",
+        "name": "Average intensity of a plane traveling sound wave",
         "equation": "I = pᵣₘₛ² / (ρc)",
         "variables": [
           {
             "symbol": "I",
-            "meaning": "時間平均聲能流率密度（聲強）",
+            "meaning": "Time-averaged acoustic energy flux density (sound intensity)",
             "unit": "W/m²"
           },
           {
             "symbol": "pᵣₘₛ",
-            "meaning": "聲壓的均方根值",
+            "meaning": "Root-mean-square value of acoustic pressure",
             "unit": "Pa"
           },
           {
             "symbol": "ρ",
-            "meaning": "傳播介質密度",
+            "meaning": "Density of the propagation medium",
             "unit": "kg/m³"
           },
           {
             "symbol": "c",
-            "meaning": "傳播介質中的聲速",
+            "meaning": "Speed of sound in the propagation medium",
             "unit": "m/s"
           }
         ],
-        "assumptions": "適用於均勻線性介質中的小振幅平面行進波，並以單一聲壓均方根值代表穩態或週期平均；近場、強非線性短脈衝、反射疊加、聚焦場及顯著吸收下不能直接以此式描述完整局部波形或結石受力。",
+        "assumptions": "Applies to small-amplitude plane traveling waves in a homogeneous, linear medium, with a single root-mean-square acoustic pressure representing a steady-state or cycle average. This equation cannot directly describe the complete local waveform or the forces on a stone in the near field, in strongly nonlinear short pulses, with superposed reflections, in a focused field, or under significant absorption.",
         "workedExample": {
-          "question": "一個教學用理想波例取 pᵣₘₛ = 2.0×10⁵ Pa、ρ = 1000 kg/m³、c = 1500 m/s，求平均聲強。",
+          "question": "For an ideal wave used in a teaching example, let pᵣₘₛ = 2.0×10⁵ Pa, ρ = 1000 kg/m³, and c = 1500 m/s. Find the average sound intensity.",
           "steps": [
-            "計算分母 ρc = 1000×1500 = 1.50×10⁶ kg/(m²·s)。",
-            "代入 I = (2.0×10⁵)²/(1.50×10⁶) = 4.0×10¹⁰/1.50×10⁶ = 2.67×10⁴ W/m²。"
+            "Calculate the denominator: ρc = 1000×1500 = 1.50×10⁶ kg/(m²·s).",
+            "Substitute: I = (2.0×10⁵)²/(1.50×10⁶) = 4.0×10¹⁰/1.50×10⁶ = 2.67×10⁴ W/m²."
           ],
-          "answer": "I ≈ 2.67×10⁴ W/m²；輸入數值僅為自訂例題，不是治療設定、劑量或設備參數。"
+          "answer": "I ≈ 2.67×10⁴ W/m²; the input values are for a custom example only and are not treatment settings, doses, or device parameters."
         }
       },
       {
-        "name": "脆性材料裂紋的線彈性斷裂力學判據",
-        "equation": "Kᴵ = Yσ√(πa)，裂紋擴展條件：Kᴵ ≥ Kᴵᶜ",
+        "name": "Linear elastic fracture mechanics criterion for cracks in brittle materials",
+        "equation": "Kᴵ = Yσ√(πa), crack-propagation criterion: Kᴵ ≥ Kᴵᶜ",
         "variables": [
           {
             "symbol": "Kᴵ",
-            "meaning": "第一型（張開型）應力強度因子",
+            "meaning": "Mode I (opening-mode) stress intensity factor",
             "unit": "Pa·√m"
           },
           {
             "symbol": "Y",
-            "meaning": "依試片幾何與裂紋位置而定的無因次修正因子",
-            "unit": "無因次"
+            "meaning": "Dimensionless correction factor determined by specimen geometry and crack location",
+            "unit": "dimensionless"
           },
           {
             "symbol": "σ",
-            "meaning": "裂紋附近的名義拉伸應力",
+            "meaning": "Nominal tensile stress near the crack",
             "unit": "Pa"
           },
           {
             "symbol": "a",
-            "meaning": "裂紋特徵長度",
+            "meaning": "Characteristic crack length",
             "unit": "m"
           },
           {
             "symbol": "Kᴵᶜ",
-            "meaning": "材料第一型斷裂韌性",
+            "meaning": "Mode I fracture toughness of the material",
             "unit": "Pa·√m"
           }
         ],
-        "assumptions": "適用於均質線彈性脆性材料、裂尖小範圍非線性且裂紋幾何可用 Y 表示的模式 I 近似；結石實際異質、多孔、受壓縮與拉伸波交互作用，且裂紋可能動態分支，因此此式僅供說明局部拉應力與既有裂紋促進擴展，不可當作臨床碎裂預測或操作參數。",
+        "assumptions": "Applies as a Mode I approximation to homogeneous, linearly elastic brittle materials, with a small nonlinear zone at the crack tip and crack geometry representable by Y. Actual stones are heterogeneous and porous, are subject to interacting compressive and tensile waves, and may develop dynamically branching cracks. This equation is therefore only for illustrating how local tensile stress and pre-existing cracks promote crack growth; it must not be used as a clinical fragmentation prediction or operating parameter.",
         "workedExample": {
-          "question": "自訂材料力學例題取 Y = 1.0、σ = 8.0 MPa、a = 0.50 mm，若假設 Kᴵᶜ = 0.40 MPa·√m，計算 Kᴵ 並判斷理想判據是否達到。",
+          "question": "For a custom materials-mechanics example, let Y = 1.0, σ = 8.0 MPa, and a = 0.50 mm. Assuming Kᴵᶜ = 0.40 MPa·√m, calculate Kᴵ and determine whether the ideal criterion is met.",
           "steps": [
-            "換算單位：σ = 8.0×10⁶ Pa，a = 0.50×10⁻³ m = 5.0×10⁻⁴ m。",
-            "Kᴵ = 1.0×8.0×10⁶×√(π×5.0×10⁻⁴) ≈ 3.17×10⁵ Pa·√m = 0.317 MPa·√m。",
-            "比較 0.317 MPa·√m < 0.40 MPa·√m，因此此理想靜態判據下尚未達到裂紋擴展門檻。"
+            "Convert the units: σ = 8.0×10⁶ Pa, a = 0.50×10⁻³ m = 5.0×10⁻⁴ m.",
+            "Kᴵ = 1.0×8.0×10⁶×√(π×5.0×10⁻⁴) ≈ 3.17×10⁵ Pa·√m = 0.317 MPa·√m.",
+            "Compare 0.317 MPa·√m < 0.40 MPa·√m. Therefore, under this ideal static criterion, the crack-growth threshold has not yet been reached."
           ],
-          "answer": "Kᴵ ≈ 0.317 MPa·√m，低於假設的 Kᴵᶜ = 0.40 MPa·√m；所有數值皆為自訂教學例題，非實際結石或治療數據。"
+          "answer": "Kᴵ ≈ 0.317 MPa·√m, below the assumed Kᴵᶜ = 0.40 MPa·√m; all values are from a custom teaching example and are not data for actual stones or treatments."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出脈衝震波源、反射聚焦器、耦合水囊、腎結石與定位影像探頭，並用日常觀察說明各部件分工。",
-        "prerequisites": "具備觀察物體、比較聲音與理解簡單因果關係的經驗即可。",
-        "lesson": "震波源像是短暫推動水面的來源，反射聚焦器把波導向共同的目標位置。水囊填去皮膚和治療頭間的空氣隙，幫助波進入身體；影像探頭負責看位置，不負責製造震波。波在結石處反覆造成應力，概念上可使裂紋逐漸增加，但這是非臨床教學示意。",
-        "activity": "用手電筒、曲面反光片與透明水袋做安全的光路類比圖，標出「產生、導向、耦合、定位」四種功能，並說明光與聲波並不相同。",
-        "challenge": "畫出從控制器發出觸發訊號到影像探頭回報位置的流程，指出哪一段是控制資訊、哪一段是機械波能量。"
+        "level": "Elementary School",
+        "objective": "Can identify the pulsed shock-wave source, reflector/focusing device, coupling water cushion, kidney stone, and imaging probe, and explain the role of each component using everyday observations.",
+        "prerequisites": "Experience observing objects, comparing sounds, and understanding simple cause-and-effect relationships is sufficient.",
+        "lesson": "The shock-wave source is like something that briefly pushes the surface of water, and the reflector/focusing device directs the waves toward a common target location. The water cushion fills the air gap between the skin and treatment head, helping the waves enter the body. The imaging probe locates the target; it does not produce shock waves. Conceptually, repeated stress from the waves at the stone can gradually increase cracks, but this is a non-clinical teaching illustration.",
+        "activity": "Create a safe optical-path analogy diagram using a flashlight, a curved reflector, and a transparent water bag. Label the four functions—“generation, direction, coupling, and localization”—and explain that light and sound waves are not the same.",
+        "challenge": "Draw the process from the controller sending a trigger signal to the imaging probe reporting the location. Identify which parts carry control information and which carry mechanical wave energy."
       },
       {
-        "level": "國中",
-        "objective": "能以比例及簡單代入解釋界面阻抗差、波強度與焦點能量集中之間的關係，並辨認理想公式的限制。",
-        "prerequisites": "理解比例、平方、密度、速度與基本單位換算，並知道波可在介質中傳播及反射。",
-        "lesson": "聲阻抗 Z = ρc 描述介質對聲波傳播的特性；兩側阻抗差越大，理想正入射界面的反射比例通常越高。用 R = ((Z₂−Z₁)/(Z₂+Z₁))² 可比較理想界面，而 I = pᵣₘₛ²/(ρc) 顯示聲壓增加時強度按平方增加。實際短脈衝、人體多層組織與聚焦場不等於均勻平面波，因此計算只用來理解趨勢。",
-        "activity": "給定數組自訂 Z₁、Z₂ 值，手算並繪製反射率 R 隨阻抗比 Z₂/Z₁ 改變的表格，另以自訂聲壓值驗算強度平方比例。",
-        "challenge": "用自己的話解釋水囊排除空氣間隙為何有助於聲學耦合，並說明它與反射聚焦器的功能不可混為一談。"
+        "level": "Middle School",
+        "objective": "Can use proportions and simple substitution to explain the relationships among interface impedance mismatch, wave intensity, and energy concentration at the focus, and recognize the limitations of ideal formulas.",
+        "prerequisites": "Understand proportions, squares, density, speed, and basic unit conversions, and know that waves can propagate and reflect in a medium.",
+        "lesson": "Acoustic impedance Z = ρc describes a medium’s properties with respect to sound-wave propagation; the greater the impedance difference between two media, the higher the reflectance at an ideal normally incident interface is generally. The equation R = ((Z₂−Z₁)/(Z₂+Z₁))² can be used to compare ideal interfaces, while I = pᵣₘₛ²/(ρc) shows that intensity increases with the square of acoustic pressure. Actual short pulses, multiple layers of human tissue, and focused fields are not equivalent to uniform plane waves, so calculations are only for understanding trends.",
+        "activity": "Given a set of custom Z₁ and Z₂ values, calculate by hand and plot a table of reflectance R as the impedance ratio Z₂/Z₁ changes; also verify the square-law relationship for intensity using a custom acoustic pressure value.",
+        "challenge": "Explain in your own words why eliminating the air gap with a water cushion helps acoustic coupling, and explain why its function should not be confused with that of the reflector/focusing device."
       },
       {
-        "level": "高中",
-        "objective": "能整理公式變數、進行量綱檢查、繪製簡化聲路圖，並用代數說明定位誤差可能改變焦點與目標的重合程度。",
-        "prerequisites": "具備代數變形、平方根、科學記號、函數圖表與基本波動概念。",
-        "lesson": "由聲學阻抗反射率可見，反射取決於兩介質阻抗的相對差，而非單一阻抗絕對值；把兩側互換不改變此理想能量比例。平均聲強式可由行進波的壓力與粒子速度關係理解，單位化簡為 W/m²。裂紋模型 Kᴵ = Yσ√(πa) 顯示拉應力或裂紋尺度增大會提高應力強度因子；裂紋方向、幾何與實際波形仍會影響適用性。",
-        "activity": "以自訂數值分別改變聲壓、阻抗比和裂紋長度，製作三張圖表；每張圖標出固定不變的條件，並檢查結果的單位及平方或平方根比例。",
-        "challenge": "假設影像定位有一個小偏差，畫出焦點與結石錯位的幾何圖，列出僅靠本章三個公式無法預測的因素。"
+        "level": "High School",
+        "objective": "Can organize formula variables, check dimensions, draw a simplified acoustic-path diagram, and use algebra to explain how localization error may affect the degree of overlap between the focus and target.",
+        "prerequisites": "Knowledge of algebraic manipulation, square roots, scientific notation, function graphs, and basic wave concepts.",
+        "lesson": "The acoustic impedance reflectance shows that reflection depends on the relative difference between the impedances of the two media, not on the absolute value of either impedance alone; swapping the two media does not change this ideal energy fraction. The average sound intensity equation can be understood from the relationship between pressure and particle velocity in a traveling wave, and its units simplify to W/m². The crack model Kᴵ = Yσ√(πa) shows that increasing tensile stress or crack size increases the stress intensity factor; crack orientation, geometry, and the actual waveform still affect the model’s applicability.",
+        "activity": "Using custom values, vary acoustic pressure, impedance ratio, and crack length separately to produce three graphs. Mark the conditions held constant on each graph, and check the units and square or square-root relationships.",
+        "challenge": "Assume there is a small error in image-based localization. Draw a geometric diagram showing the focus misaligned with the stone, and list the factors that cannot be predicted using only the three formulas in this chapter."
       },
       {
-        "level": "大學",
-        "objective": "能從線性聲學與線彈性斷裂力學推導模型關係，運用向量與積分表述波能流，並建立具有邊界條件的簡化工程模型。",
-        "prerequisites": "修過微積分、普通物理、向量、常微分方程初步及材料力學基本概念。",
-        "lesson": "在線性聲學中，聲強是時間平均壓力與粒子速度的乘積；對均勻平面行進波，兩者比例導出 I = pᵣₘₛ²/(ρc)。聚焦器可視作改變波前傳播方向的邊界幾何，焦域能量流需由聲強向量在截面積分，而非把焦點當成能量憑空產生處。結石裂解的教學近似可使用 Kᴵ = Yσ√(πa)，但動態脈衝、混合模態與材料非均勻性需另行建模。",
-        "activity": "建立一個二維聲路幾何模型，追蹤多條射線的反射方向並估算其焦域截面；再用線彈性有限元素或解析裂紋幾何比較 Y 對 Kᴵ 的影響，清楚列出假設。",
-        "challenge": "提出可重現的非臨床材料試驗方案，以已知幾何試片測量裂紋長度與載荷，討論如何把量測映射至簡化 Kᴵ 模型而不外推為醫療建議。"
+        "level": "University",
+        "objective": "Can derive model relationships from linear acoustics and linear elastic fracture mechanics, express wave energy flux using vectors and integrals, and build simplified engineering models with boundary conditions.",
+        "prerequisites": "Background in calculus, general physics, vectors, introductory ordinary differential equations, and basic materials mechanics.",
+        "lesson": "In linear acoustics, sound intensity is the time-averaged product of pressure and particle velocity; for a uniform plane traveling wave, their relationship yields I = pᵣₘₛ²/(ρc). A focusing device can be viewed as boundary geometry that changes the direction of wavefront propagation. Energy flux in the focal region must be calculated by integrating the intensity vector over a cross-section, rather than treating the focus as a place where energy is created from nothing. The teaching approximation for stone fragmentation may use Kᴵ = Yσ√(πa), but dynamic pulses, mixed modes, and material heterogeneity require separate modeling.",
+        "activity": "Build a two-dimensional acoustic-path geometry model, track the reflection directions of multiple rays, and estimate their focal cross-section. Then use linear-elastic finite elements or an analytical crack geometry to compare the effect of Y on Kᴵ, clearly stating the assumptions.",
+        "challenge": "Propose a reproducible, non-clinical materials-testing protocol using specimens with known geometry to measure crack length and applied load. Discuss how to map the measurements to the simplified Kᴵ model without extrapolating them into medical advice."
       },
       {
-        "level": "研究所",
-        "objective": "能評估聚焦、耦合與裂紋模型的適用範圍，採用無因次分析、數值方法及系統辨識規劃模型校驗。",
-        "prerequisites": "具備連續介質力學或聲學、數值分析、實驗量測與基礎統計的不確定度概念。",
-        "lesson": "可用阻抗比 Z₂/Z₁、波長與特徵尺寸比、以及焦域尺寸與脈衝時間尺度等無因次量判斷何時平面波或射線近似失效。數值模型可耦合聲場傳播與材料應力響應，但必須做網格收斂、能量平衡與邊界反射檢查。系統辨識可利用可控的非臨床試片和校正感測器估計等效傳遞特性，並分離定位誤差、耦合差異與材料散布的影響。",
-        "activity": "設計一個參數化數值實驗，逐項改變阻抗比、聚焦偏差及試片裂紋尺寸，報告無因次參數、網格誤差、量測不確定度及模型殘差。",
-        "challenge": "提出能區分「聲學耦合損失」與「材料斷裂韌性變異」的辨識策略，列出至少兩種可能混淆來源及如何用對照試驗處理。"
+        "level": "Graduate School",
+        "objective": "Can evaluate the applicability of focusing, coupling, and crack models, and plan model validation using dimensional analysis, numerical methods, and system identification.",
+        "prerequisites": "Background in continuum mechanics or acoustics, numerical analysis, experimental measurement, and basic concepts of statistical uncertainty.",
+        "lesson": "Dimensionless quantities such as the impedance ratio Z₂/Z₁, the wavelength-to-characteristic-dimension ratio, and the focal-region size relative to the pulse time scale can be used to determine when the plane-wave or ray approximation breaks down. Numerical models can couple acoustic-field propagation with material stress response, but mesh convergence, energy balance, and boundary reflections must be checked. System identification can use controllable, nonclinical test specimens and calibrated sensors to estimate equivalent transfer characteristics, while separating the effects of positioning error, coupling differences, and material variability.",
+        "activity": "Design a parameterized numerical experiment that varies the impedance ratio, focusing offset, and specimen crack size one at a time. Report the dimensionless parameters, mesh error, measurement uncertainty, and model residuals.",
+        "challenge": "Propose an identification strategy that distinguishes “acoustic coupling loss” from “variation in material fracture toughness.” List at least two possible confounding sources and explain how to address them using control experiments."
       },
       {
-        "level": "博士",
-        "objective": "能界定一項可檢驗的跨尺度研究問題，整合聲學傳播、非線性材料破壞與影像定位回饋，並設計具有可追溯不確定度的驗證路徑。",
-        "prerequisites": "具備研究所程度的聲學或固體力學、計算建模、實驗設計及科學論證能力；可依研究方向補充生物材料或影像方法。",
-        "lesson": "研究可探討異質脆性材料中短脈衝的壓縮—拉伸轉換如何促進裂紋萌生與分支，並界定簡化線彈性斷裂準則的可預測範圍。另一方向是把影像定位誤差、耦合界面與波場聚焦連結成不確定度傳遞問題，評估哪些觀測量足以識別各子系統。可行的研究路徑不只一種，需以非臨床模型、透明假設和倫理適切的驗證方式支撐結論，不得把概念模型直接轉成臨床操作建議。",
-        "activity": "撰寫一頁研究計畫，提出可否證假說、非臨床試件、獨立量測方法、預先定義的誤差指標與資料分析流程，並以敏感度分析判定主要不確定度來源。",
-        "challenge": "比較多物理場耦合、相場裂紋模型或資料驅動降階模型等延伸方向，提出一項能用公開、可重現的實驗設計驗證的研究問題，說明其限制與下一步。"
+        "level": "Doctoral Level",
+        "objective": "Can define a testable cross-scale research question that integrates acoustic propagation, nonlinear material failure, and feedback from image-based positioning, and design a validation pathway with traceable uncertainty.",
+        "prerequisites": "Has graduate-level skills in acoustics or solid mechanics, computational modeling, experimental design, and scientific reasoning; biological materials or imaging methods can be added according to the research direction.",
+        "lesson": "Research could investigate how the compression-to-tension transition induced by short pulses in heterogeneous brittle materials promotes crack initiation and branching, and define the predictive range of simplified linear-elastic fracture criteria. Another direction is to link image-positioning error, the coupling interface, and wave-field focusing as an uncertainty-propagation problem, assessing which observables are sufficient to identify each subsystem. There is more than one feasible research pathway; conclusions should be supported by nonclinical models, transparent assumptions, and ethically appropriate validation methods. Conceptual models must not be directly converted into clinical practice recommendations.",
+        "activity": "Write a one-page research proposal that presents a falsifiable hypothesis, nonclinical test specimens, independent measurement methods, predefined error metrics, and a data-analysis workflow, then use sensitivity analysis to determine the main sources of uncertainty.",
+        "challenge": "Compare potential extensions such as multiphysics coupling, phase-field crack models, or data-driven reduced-order models. Propose a research question that can be validated using a publicly available, reproducible experimental design, and explain its limitations and next steps."
       }
     ]
   }

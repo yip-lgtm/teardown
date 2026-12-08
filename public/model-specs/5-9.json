@@ -1,15 +1,15 @@
 {
   "id": "5-9",
   "chapter": 5,
-  "chapterTitle": "交通機械",
-  "name": "快速帆船",
-  "detail": "以單桅雙帆的快速帆船為教學對象，展示船體、桅杆、主帆、帆桁、前帆、龍骨、舵與舵柄的相互關係。船艏朝模型座標 +X，船寬沿 Y 軸，垂直向上為 Z 軸；透明氣流箭頭可由生成器另行呈現，不計入八個可視零件。重點是風對帆的作用如何經帆具傳至船體，以及龍骨與舵如何分別抑制側滑、改變航向。",
-  "modelFamily": "帆船／風帆推進與操舵機構",
-  "designStatus": "機械原理模型",
+  "chapterTitle": "Transportation Machinery",
+  "name": "High-speed sailing vessel",
+  "detail": "Using a fast sailing yacht with one mast and two sails as the teaching subject, this model shows the relationships among the hull, mast, mainsail, boom, headsail, keel, rudder, and tiller. The bow points toward +X in the model coordinates, the beam lies along the Y axis, and vertically upward is the Z axis; transparent airflow arrows may be displayed separately by the generator and are not counted among the eight visible parts. The focus is on how the wind’s action on the sails is transmitted through the rig to the hull, and how the keel and rudder respectively suppress leeway and change heading.",
+  "modelFamily": "Sailboat / Wind Propulsion and Steering Mechanism",
+  "designStatus": "Mechanical Principles Model",
   "parts": [
     {
       "id": "hull",
-      "label": "船體",
+      "label": "Hull",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         -1.15
       ],
       "color": "#1F4E79",
-      "function": "提供浮力並承載桅杆、帆具、龍骨及操舵裝置；受帆具傳來的合力後沿水面前進。船艏朝 +X。"
+      "function": "Provides buoyancy and supports the mast, sails, keel, and steering gear; moves forward across the water under the resultant force transmitted from the sails. The bow points toward +X."
     },
     {
       "id": "mast",
-      "label": "桅杆",
+      "label": "Mast",
       "geometry": "rod",
       "position": [
         -0.25,
@@ -49,11 +49,11 @@
         0.55
       ],
       "color": "#C49A6C",
-      "function": "直立支撐主帆，將帆面承受的風力傳至船體；桅腳固定於船體中央附近。"
+      "function": "Stands upright to support the mainsail and transmit the wind force acting on the sail to the hull; the mast step is fixed near the center of the hull."
     },
     {
       "id": "mainsail",
-      "label": "主帆",
+      "label": "Mainsail",
       "geometry": "wing",
       "position": [
         -0.22,
@@ -71,11 +71,11 @@
         0.5
       ],
       "color": "#F2F0E6",
-      "function": "位於桅杆後方（-X），受風後形成壓差與氣動力；透過桅杆及帆桁把力傳給船體，產生推進分力。"
+      "function": "Located aft of the mast (-X), it develops a pressure difference and aerodynamic force when exposed to the wind; the mast and boom transmit the force to the hull, producing a forward thrust component."
     },
     {
       "id": "boom",
-      "label": "帆桁",
+      "label": "Boom",
       "geometry": "rod",
       "position": [
         -0.82,
@@ -93,11 +93,11 @@
         -0.15
       ],
       "color": "#A87543",
-      "function": "近水平連接主帆下緣與桅杆，使主帆下緣保持形狀並可隨風向調整帆角；不是推進動力來源。"
+      "function": "Connects the lower edge of the mainsail to the mast approximately horizontally, keeping the foot of the sail in shape and allowing the sail angle to be adjusted to the wind direction; it is not a source of propulsive power."
     },
     {
       "id": "jib",
-      "label": "前帆",
+      "label": "Headsail",
       "geometry": "wing",
       "position": [
         0.82,
@@ -115,11 +115,11 @@
         0.45
       ],
       "color": "#E8D8A8",
-      "function": "位於桅杆前方（+X），與主帆共同受風產生氣動力；其前置位置亦影響帆船的轉向平衡。"
+      "function": "Located forward of the mast (+X), it generates aerodynamic force with the mainsail when exposed to the wind; its position forward of the mast also affects the sailboat’s turning balance."
     },
     {
       "id": "keel",
-      "label": "龍骨",
+      "label": "Keel",
       "geometry": "panel",
       "position": [
         -0.12,
@@ -137,11 +137,11 @@
         -1.35
       ],
       "color": "#596B73",
-      "function": "由船底向水下延伸，提供側向水阻以抵抗風帆造成的側滑，並協助船體維持航向；不直接提供向前推力。"
+      "function": "Extends downward from the bottom of the hull and provides lateral water resistance to oppose leeway caused by the sails, helping the hull maintain its heading; it does not directly provide forward thrust."
     },
     {
       "id": "rudder",
-      "label": "舵葉",
+      "label": "Rudder Blade",
       "geometry": "panel",
       "position": [
         -1.22,
@@ -159,11 +159,11 @@
         -0.65
       ],
       "color": "#A84A3A",
-      "function": "安裝於船艉水下並可繞近垂直軸偏轉；船前進時舵葉改變水流方向，形成側向水動力使船艏轉向。"
+      "function": "Mounted underwater at the stern and able to rotate about a near-vertical axis; as the boat moves forward, the rudder blade changes the direction of the water flow, generating lateral hydrodynamic force that turns the bow."
     },
     {
       "id": "tiller",
-      "label": "舵柄",
+      "label": "Tiller",
       "geometry": "rod",
       "position": [
         -1.18,
@@ -181,21 +181,21 @@
         0.35
       ],
       "color": "#D0A16B",
-      "function": "由操作者左右推拉以帶動舵葉繞舵軸偏轉，提供操舵輸入；舵柄本身不產生推進力。"
+      "function": "Pushed or pulled from side to side by the operator to rotate the rudder blade about its rudder axis, providing steering input; the tiller itself does not generate propulsion."
     }
   ],
   "energyPath": [
-    "風的動能形成相對於帆面的氣流；帆船航行時，真風與船速共同決定帆所見的表觀風。",
-    "表觀風流經主帆與前帆，帆面兩側壓力差及氣流偏轉產生氣動力；帆角需配合風向調整。",
-    "氣動力經主帆／前帆的支承傳至桅杆、帆桁與船體，其沿船艏方向的分力推動船前進。",
-    "推進同時伴隨側向分力；龍骨與船體浸水部分以水動力抵抗側滑，使側向力與推進力形成可航行的合力。",
-    "操作者推拉舵柄使舵葉偏轉；船前進的水流作用於舵葉產生轉向力矩，改變航向並改變帆相對風向。"
+    "The kinetic energy of the wind creates airflow relative to the sail; as the sailboat moves, the true wind and boat speed together determine the apparent wind experienced by the sail.",
+    "The apparent wind flows across the mainsail and headsail. A pressure difference across the sails and deflection of the airflow generate aerodynamic force; the sail angle must be adjusted to suit the wind direction.",
+    "The aerodynamic force is transmitted from the mainsail/headsail supports to the mast, boom, and hull; its component along the direction of the bow propels the boat forward.",
+    "Propulsion is accompanied by a lateral force component. The keel and the submerged parts of the hull use hydrodynamic force to resist leeway, allowing the lateral and propulsive forces to combine into a navigable resultant.",
+    "The operator pushes or pulls the tiller to deflect the rudder blade; water flowing over the blade as the boat moves forward creates a turning moment, changing the heading and the sails’ angle relative to the wind."
   ],
-  "principle": "帆不是像螺旋槳那樣把空氣直接向後推的單一推力器。帆面設置合適角度後，氣流繞過帆面並偏轉，帆兩側壓力差形成氣動力；在不同航向下，氣動力可分解為沿船前進方向的推進分力與使船側滑的側向分力。船體、尤其水下龍骨提供與側滑相抗的水動力，將合力限制為可控的前進路徑。舵葉需在船相對水流動時才有效地產生轉向力；舵柄是操作者的控制輸入。帆角、風向、船速與舵角共同影響航行，不能將帆力、龍骨抗側滑或舵的轉向功能混為一談。",
+  "principle": "A sail is not a single thrust device that directly pushes air backward like a propeller. When set at an appropriate angle, the sail deflects the airflow around it, and the pressure difference across the sail creates aerodynamic force. On different headings, this force can be resolved into a forward thrust component and a lateral component that causes the boat to make leeway. The hull, especially the underwater keel, provides hydrodynamic force opposing leeway, constraining the resultant force to a controllable forward path. The rudder blade generates effective turning force only when the boat is moving relative to the water; the tiller is the operator’s control input. Sail angle, wind direction, boat speed, and rudder angle all affect sailing, and the functions of sail force, keel resistance to leeway, and rudder steering must not be conflated.",
   "animationStages": [
     {
-      "title": "表觀風到達帆面",
-      "explanation": "以氣流標記由船艏斜前方掠過主帆與前帆，說明船上看到的表觀風由真風和船速共同決定；船體仍浮於水面。",
+      "title": "Apparent Wind Reaches the Sails",
+      "explanation": "Use airflow markers to show wind passing diagonally from ahead of the bow across the mainsail and headsail, illustrating that the apparent wind observed aboard results from both true wind and boat speed; the hull remains afloat on the water.",
       "activeParts": [
         "hull",
         "mainsail",
@@ -203,8 +203,8 @@
       ]
     },
     {
-      "title": "帆產生氣動力",
-      "explanation": "主帆與前帆受風形成壓差與氣流偏轉；帆面力經桅杆及帆桁傳到船體，分解為向前的推進分力及側向分力。",
+      "title": "Sails Generate Aerodynamic Force",
+      "explanation": "The mainsail and headsail develop a pressure difference and deflect the airflow when exposed to the wind; forces on the sails are transmitted through the mast and boom to the hull, where they resolve into a forward thrust component and a lateral component.",
       "activeParts": [
         "mainsail",
         "jib",
@@ -214,16 +214,16 @@
       ]
     },
     {
-      "title": "龍骨抵抗側滑，船體前進",
-      "explanation": "船體沿 +X 前進，水下龍骨受到水的側向反作用，抵抗風帆造成的側滑；龍骨不會消除所有側向力，也不會自行推船前進。",
+      "title": "Keel Resists Leeway as the Hull Moves Forward",
+      "explanation": "The hull moves forward along +X, while the underwater keel experiences a lateral reaction from the water that resists leeway caused by the sails; the keel does not eliminate all lateral force and does not propel the boat forward by itself.",
       "activeParts": [
         "hull",
         "keel"
       ]
     },
     {
-      "title": "舵柄輸入使船轉向",
-      "explanation": "操作者推拉舵柄，舵葉偏轉；船相對水流經舵葉產生側向力與轉向力矩，船艏改變方向，帆與表觀風的相對角度隨之改變。",
+      "title": "Tiller Input Turns the Boat",
+      "explanation": "The operator pushes or pulls the tiller, deflecting the rudder blade; water flowing relative to the boat acts on the blade to generate lateral force and a turning moment, changing the bow’s direction and thus the sails’ angle relative to the apparent wind.",
       "activeParts": [
         "tiller",
         "rudder",
@@ -301,175 +301,175 @@
     "tiller"
   ],
   "learningObjectives": [
-    "指出主帆、前帆、桅杆與帆桁的支承及受力關係，說明風帆如何把氣動力傳給船體。",
-    "用推進分力與側向分力解釋帆船為何能前進，以及龍骨如何抵抗側滑而非提供動力。",
-    "描述舵柄、舵葉與水流的因果關係，並區分操舵轉向與風帆推進的功能。"
+    "Identify the support and force relationships among the mainsail, headsail, mast, and boom, and explain how the sails transmit aerodynamic force to the hull.",
+    "Use the forward and lateral force components to explain why a sailboat can move forward, and how the keel resists leeway rather than providing propulsion.",
+    "Describe the cause-and-effect relationship among the tiller, rudder blade, and water flow, and distinguish steering by the rudder from propulsion by the sails."
   ],
-  "studyQuestion": "若帆面已受風而船仍在前進，將舵柄向一側推動後，舵葉如何藉由相對水流使船艏轉向？同時，龍骨在風帆推進的過程中抵抗的是哪一個方向的運動，它是否提供向前推力？",
-  "caveat": "此為展示風帆推進與操舵因果關係的機械原理教學模型，採單桅主帆加前帆的簡化配置；比例、帆形與受力均非特定實船的性能設計或實測資料。動畫是定性示意，不代表特定風速、航速或精確流體力學計算。",
+  "studyQuestion": "If the sails are catching the wind and the boat is already moving forward, how does pushing the tiller to one side cause the bow to turn through the water flowing relative to the rudder blade? At the same time, which direction of motion does the keel resist during sail propulsion, and does it provide forward thrust?",
+  "caveat": "This is a mechanical-principles teaching model demonstrating the causal relationships involved in sail propulsion and steering. It uses a simplified configuration with one mast, a mainsail, and a headsail; the proportions, sail shapes, and forces are not a performance design or measured data for any specific real vessel. The animation is a qualitative illustration and does not represent a specific wind speed, sailing speed, or precise fluid-dynamics calculation.",
   "mathCourse": {
     "id": "5-9",
-    "title": "快速帆船",
+    "title": "Fast Sailing Boat",
     "equations": [
       {
-        "name": "表觀風速度向量",
+        "name": "Apparent wind velocity vector",
         "equation": "v⃗_app = v⃗_true − v⃗_boat",
         "variables": [
           {
             "symbol": "v⃗_app",
-            "meaning": "船上觀察到的表觀風速度向量",
+            "meaning": "Apparent wind velocity vector observed on the boat",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "v⃗_true",
-            "meaning": "相對地面的真風速度向量",
+            "meaning": "True wind velocity vector relative to the ground",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "v⃗_boat",
-            "meaning": "船相對地面的速度向量",
+            "meaning": "Boat velocity vector relative to the ground",
             "unit": "m·s⁻¹"
           }
         ],
-        "assumptions": "以同一慣性參考系中的速度向量作伽利略相減，且忽略風場在船體尺度內的空間變化；若風速接近聲速或需考慮非慣性座標效應，此簡化不適用。",
+        "assumptions": "Use Galilean subtraction of velocity vectors in the same inertial reference frame, and ignore spatial variations in the wind field over the scale of the hull. This simplification does not apply if the wind speed approaches the speed of sound or if non-inertial coordinate effects must be considered.",
         "workedExample": {
-          "question": "假設真風向量為 (5.0, 0.0) m·s⁻¹，船速向量為 (3.0, 0.0) m·s⁻¹，求表觀風向量與大小。",
+          "question": "Assume the true wind vector is (5.0, 0.0) m·s⁻¹ and the boat velocity vector is (3.0, 0.0) m·s⁻¹. Find the apparent wind vector and its magnitude.",
           "steps": [
-            "逐分量相減：v⃗_app = (5.0−3.0, 0.0−0.0) = (2.0, 0.0) m·s⁻¹。",
-            "取向量大小：|v⃗_app| = √(2.0²+0.0²) = 2.0 m·s⁻¹。"
+            "Subtract component by component: v⃗_app = (5.0−3.0, 0.0−0.0) = (2.0, 0.0) m·s⁻¹.",
+            "Take the vector magnitude: |v⃗_app| = √(2.0²+0.0²) = 2.0 m·s⁻¹."
           ],
-          "answer": "表觀風向量為 (2.0, 0.0) m·s⁻¹，大小為 2.0 m·s⁻¹。"
+          "answer": "The apparent wind vector is (2.0, 0.0) m·s⁻¹, with a magnitude of 2.0 m·s⁻¹."
         }
       },
       {
-        "name": "帆面氣動力的動壓近似",
+        "name": "Dynamic-pressure approximation for the aerodynamic force on a sail",
         "equation": "F_a ≈ ½ρ_air |v⃗_app|² A C_R",
         "variables": [
           {
             "symbol": "F_a",
-            "meaning": "帆面氣動合力大小",
+            "meaning": "Magnitude of the resultant aerodynamic force on the sail",
             "unit": "N"
           },
           {
             "symbol": "ρ_air",
-            "meaning": "空氣密度",
+            "meaning": "Air density",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "|v⃗_app|",
-            "meaning": "表觀風速大小",
+            "meaning": "Apparent wind speed",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "A",
-            "meaning": "帆面參考面積",
+            "meaning": "Reference area of the sail",
             "unit": "m²"
           },
           {
             "symbol": "C_R",
-            "meaning": "依帆形、帆角與流況而定的合力係數",
-            "unit": "無因次"
+            "meaning": "Resultant force coefficient, depending on sail shape, sail angle, and flow conditions",
+            "unit": "dimensionless"
           }
         ],
-        "assumptions": "將帆面視為準定常受流的參考面，以動壓乘面積與合力係數估算合力大小；係數須由適當模型或量測取得，本例僅為自訂教學值。忽略帆布變形、桅杆干擾與非定常渦流；大幅失速、強烈陣風或流場三維效應下誤差可能顯著。此式不直接給出推進方向，需另將氣動力分解為船艏與側向分量。",
+        "assumptions": "Treat the sail as a reference area in quasi-steady flow and estimate the resultant force magnitude as dynamic pressure multiplied by area and the resultant force coefficient. The coefficient must be obtained from an appropriate model or measurement; the value in this example is an illustrative teaching value only. Ignore sail-cloth deformation, mast interference, and unsteady vortices. Errors may be significant under substantial stall, strong gusts, or three-dimensional flow effects. This equation does not directly give the thrust direction; the aerodynamic force must also be resolved into fore-aft and lateral components.",
         "workedExample": {
-          "question": "以自訂教學數值 ρ_air=1.20 kg·m⁻³、表觀風速 4.0 m·s⁻¹、參考帆面積 2.0 m²、C_R=0.80，估算帆面氣動合力。",
+          "question": "Using illustrative teaching values ρ_air=1.20 kg·m⁻³, apparent wind speed 4.0 m·s⁻¹, reference sail area 2.0 m², and C_R=0.80, estimate the resultant aerodynamic force on the sail.",
           "steps": [
-            "代入動壓近似：F_a ≈ ½×1.20×(4.0)²×2.0×0.80 N。",
-            "依序計算得 F_a ≈ 0.60×16×2.0×0.80 N = 15.36 N。"
+            "Substitute into the dynamic-pressure approximation: F_a ≈ ½×1.20×(4.0)²×2.0×0.80 N.",
+            "Calculating in sequence gives F_a ≈ 0.60×16×2.0×0.80 N = 15.36 N."
           ],
-          "answer": "估算氣動合力約為 15.4 N；所用係數與數值只供示範，不代表特定帆船性能。"
+          "answer": "The estimated aerodynamic resultant force is approximately 15.4 N; the coefficient and values used are for demonstration only and do not represent the performance of any particular sailboat."
         }
       },
       {
-        "name": "舵葉水動力造成的偏航力矩近似",
+        "name": "Approximation of the yaw moment caused by hydrodynamic force on the rudder",
         "equation": "M_z ≈ ℓ · ½ρ_water u² A_r C_r",
         "variables": [
           {
             "symbol": "M_z",
-            "meaning": "舵葉側向力對船體參考點造成的偏航力矩大小",
+            "meaning": "Magnitude of the yaw moment about a hull reference point caused by the rudder's lateral force",
             "unit": "N·m"
           },
           {
             "symbol": "ℓ",
-            "meaning": "舵葉力作用線至船體參考點的垂直力臂",
+            "meaning": "Perpendicular moment arm from the line of action of the rudder force to the hull reference point",
             "unit": "m"
           },
           {
             "symbol": "ρ_water",
-            "meaning": "水的密度",
+            "meaning": "Water density",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "u",
-            "meaning": "舵葉相對水流速度大小",
+            "meaning": "Speed of the water flow relative to the rudder",
             "unit": "m·s⁻¹"
           },
           {
-            "symbol": "A_r、C_r",
-            "meaning": "舵葉參考面積與側向力係數",
-            "unit": "m²；無因次"
+            "symbol": "A_r, C_r",
+            "meaning": "Rudder reference area and lateral force coefficient",
+            "unit": "m²; dimensionless"
           }
         ],
-        "assumptions": "將舵葉側向水動力以動壓模型估算，並假設該力近似垂直於力臂、作用點可用單一位置表示；舵角小、流動附著且速度近似穩定時較合適。若船相對水靜止、舵葉失速、空化或船體與舵的流場干擾明顯，估算不可靠；公式只表示力矩大小，轉向正負須由舵角與座標方向判定。",
+        "assumptions": "Estimate the lateral hydrodynamic force on the rudder using a dynamic-pressure model, and assume that the force is approximately perpendicular to the moment arm and can be represented as acting at a single point. This is most suitable for small rudder angles, attached flow, and nearly steady speed. The estimate is unreliable if the boat is stationary relative to the water, the rudder is stalled, cavitation occurs, or flow interference between the hull and rudder is significant. The formula gives only the moment magnitude; the sign of the turning direction must be determined from the rudder angle and coordinate directions.",
         "workedExample": {
-          "question": "假設自訂教學值 ℓ=1.5 m、ρ_water=1000 kg·m⁻³、舵葉相對水速 u=0.80 m·s⁻¹、A_r=0.030 m²、C_r=0.60，估算偏航力矩大小。",
+          "question": "Assume illustrative teaching values ℓ=1.5 m, ρ_water=1000 kg·m⁻³, water speed relative to the rudder u=0.80 m·s⁻¹, A_r=0.030 m², and C_r=0.60. Estimate the magnitude of the yaw moment.",
           "steps": [
-            "先算側向力：F_r ≈ ½×1000×(0.80)²×0.030×0.60 N = 5.76 N。",
-            "乘上力臂：M_z ≈ 1.5×5.76 N·m = 8.64 N·m。"
+            "First calculate the lateral force: F_r ≈ ½×1000×(0.80)²×0.030×0.60 N = 5.76 N.",
+            "Multiply by the moment arm: M_z ≈ 1.5×5.76 N·m = 8.64 N·m."
           ],
-          "answer": "估算偏航力矩大小為 8.64 N·m；示範值不代表任何實船或模型的實測性能。"
+          "answer": "The estimated yaw moment magnitude is 8.64 N·m; the illustrative values do not represent measured performance of any full-size boat or model."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出船體、主帆、前帆、桅杆、帆桁、龍骨、舵葉與舵柄，並用觀察說明各自作用不同。",
-        "prerequisites": "具備推、拉、快慢、左右及水面浮行等日常觀察經驗即可。",
-        "lesson": "觀察帆面受風時，桅杆和帆桁支撐帆具，將力傳到船體，船因此可能向前移動。帆力也會使船向側方偏移，水下龍骨以水的反作用幫助抵抗側滑，但不是向前推船的動力。推拉舵柄會帶動舵葉，船前進時水流推舵葉而使船艏改變方向。",
-        "activity": "用紙船、紙帆和水盆做定性觀察，分別記錄吹帆與手動偏轉舵片時船的前進和轉向現象；不以結果推論真實船速。",
-        "challenge": "畫箭頭標出帆具傳力到船體、龍骨抵抗側滑、舵葉引起轉向三條不同因果關係，並說明舵柄本身不提供推進力。"
+        "level": "Elementary School",
+        "objective": "Can identify the hull, mainsail, jib, mast, boom, keel, rudder blade, and tiller, and use observations to explain that each has a different function.",
+        "prerequisites": "Everyday experience observing pushing, pulling, fast and slow movement, left and right, and floating on the water is sufficient.",
+        "lesson": "Observe how, when wind acts on the sail, the mast and boom support the rig and transfer force to the hull, so the boat may move forward. Sail force can also push the boat sideways; the submerged keel uses the reaction of the water to help resist sideslip, but it does not propel the boat forward. Pushing or pulling the tiller moves the rudder blade. When the boat is moving forward, water flow pushes on the rudder blade and changes the direction of the bow.",
+        "activity": "Use a paper boat, paper sail, and basin of water for qualitative observations. Separately record the boat's forward motion and turning when blowing on the sail and when manually deflecting the rudder blade; do not use the results to infer real boat speed.",
+        "challenge": "Draw arrows to show three distinct cause-and-effect relationships: force transmitted from the rig to the hull, the keel resisting sideslip, and the rudder blade causing a turn. Explain that the tiller itself does not provide propulsion."
       },
       {
-        "level": "國中",
-        "objective": "能用向量概念解釋真風與船速如何共同決定表觀風，並以比例推理描述帆力、舵力對速度的敏感性。",
-        "prerequisites": "已理解速度、方向、比例、平方與代入數值，並能使用基本單位。",
-        "lesson": "表觀風是空氣速度相對船的結果，可用 v⃗_app = v⃗_true − v⃗_boat 求得；方向不同時必須逐分量相減。動壓近似指出，在其他量固定時，帆面氣動力約與空氣密度、參考面積及表觀風速平方成正比。舵葉水動力也隨相對水速平方改變，因此船靜止或水流很弱時，舵的轉向作用會很小。",
-        "activity": "使用自訂的二維真風與船速數值計算表觀風分量，再將風速加倍，依公式比較估算氣動力的倍數並檢查單位。",
-        "challenge": "說明為何改變航向會改變帆所見的表觀風，並用一個數值例子區分風速變化與船速變化對表觀風的影響。"
+        "level": "Middle School",
+        "objective": "Can use vector concepts to explain how true wind and boat velocity together determine apparent wind, and use proportional reasoning to describe how sail and rudder forces depend on speed.",
+        "prerequisites": "Understands speed, direction, proportion, squares, and substitution of values, and can use basic units.",
+        "lesson": "Apparent wind is the result of air velocity relative to the boat and can be calculated using v⃗_app = v⃗_true − v⃗_boat; when directions differ, subtract the components individually. The dynamic-pressure approximation indicates that, with other quantities fixed, the aerodynamic force on a sail is approximately proportional to air density, reference area, and the square of apparent wind speed. Hydrodynamic force on the rudder also varies with the square of the relative water speed, so the rudder's turning effect is small when the boat is stationary or the water flow is very weak.",
+        "activity": "Use illustrative two-dimensional values for true wind and boat velocity to calculate the apparent wind components. Then double the wind speed, compare the estimated aerodynamic force multiplier using the formula, and check the units.",
+        "challenge": "Explain why changing course changes the apparent wind experienced by the sail, and use a numerical example to distinguish the effects of changes in wind speed from changes in boat speed on apparent wind."
       },
       {
-        "level": "高中",
-        "objective": "能以代數、向量分解與圖表分析帆力的推進／側向分量，並解釋龍骨和舵對船體運動的不同影響。",
-        "prerequisites": "已學向量分量、牛頓運動定律、三角函數、平方比例及科學記號。",
-        "lesson": "將帆面合力投影到船艏方向與橫向，可辨認推進分量和側向分量；龍骨的水動力主要抵抗側滑，而非創造向前推力。用 F_a ≈ ½ρ_air|v⃗_app|²AC_R 可比較表觀風速、面積或係數改變時的估算結果，但 C_R 不是普適常數。舵葉力作用於船體參考點之外，因而形成偏航力矩，舵角方向決定轉向正負。",
-        "activity": "建立試算表，繪製估算帆力對表觀風速的曲線，並用不同帆力方向分解推進與側向分量；將自訂係數清楚標為教學假設。",
-        "challenge": "給定帆力方向與大小，計算其船艏及側向分量，判斷哪一項需要龍骨提供反作用，並指出這種靜態分解不能完整描述船的加速過程。"
+        "level": "High School",
+        "objective": "Can use algebra, vector resolution, and graphs to analyze the propulsive and lateral components of sail force, and explain the different effects of the keel and rudder on boat motion.",
+        "prerequisites": "Has studied vector components, Newton's laws of motion, trigonometric functions, square-law relationships, and scientific notation.",
+        "lesson": "Resolve the resultant force on the sail into fore-aft and lateral components to identify the propulsive and lateral components. The hydrodynamic force on the keel primarily resists sideslip rather than creating forward thrust. Use F_a ≈ ½ρ_air|v⃗_app|²AC_R to compare estimates as apparent wind speed, area, or coefficient changes, but C_R is not a universal constant. The rudder force acts away from the hull reference point and therefore creates a yaw moment; the rudder angle determines the sign of the turning direction.",
+        "activity": "Build a spreadsheet and plot estimated sail force against apparent wind speed, then resolve forces in different sail-force directions into propulsive and lateral components. Clearly label any illustrative coefficients as teaching assumptions.",
+        "challenge": "Given the direction and magnitude of the sail force, calculate its fore-aft and lateral components, determine which component requires a reaction from the keel, and point out that this static resolution cannot fully describe the boat's acceleration."
       },
       {
-        "level": "大學",
-        "objective": "能從向量運動與剛體力矩建立帆船的低階工程模型，辨識其近似假設及適用範圍。",
-        "prerequisites": "具備微積分、向量力學、流體動壓、剛體平面運動與基本微分方程概念。",
-        "lesson": "以 v⃗_app = v⃗_true − v⃗_boat 描述帆所見氣流，再用動壓模型估算帆面與舵葉的力，並以船體座標投影處理推進和側向作用。船體平移可由質量乘加速度等於各力合量描述，偏航則由偏航力矩與轉動慣量描述；龍骨、船體浸水部分和舵葉的水動力需依各自功能建模。這些準定常係數模型忽略帆布彈性、非定常渦流與自由液面細節，不能當作精密設計資料。",
-        "activity": "以自訂參數撰寫二維平面船體模型，對表觀風向量作時間步進，分別加入帆力、側向水動力和舵力矩，並繪製航向與側移量。",
-        "challenge": "比較忽略側向水動力與加入線性側滑阻尼兩種模型，指出守恆、座標、力臂或係數假設中哪些會主導預測差異。"
+        "level": "University",
+        "objective": "Can establish a low-order engineering model of a sailboat using vector motion and rigid-body moments, and identify its simplifying assumptions and range of applicability.",
+        "prerequisites": "Has a background in calculus, vector mechanics, fluid dynamic pressure, planar rigid-body motion, and basic differential equations.",
+        "lesson": "Describe the airflow experienced by the sail using v⃗_app = v⃗_true − v⃗_boat, then estimate forces on the sail and rudder using a dynamic-pressure model and resolve their propulsive and lateral effects in hull coordinates. Hull translation can be described by mass times acceleration equalling the resultant force, while yaw can be described by the yaw moment and moment of inertia. The hydrodynamic forces on the keel, submerged hull, and rudder should be modeled according to their respective functions. These quasi-steady coefficient models ignore sail-cloth elasticity, unsteady vortices, and free-surface details, and must not be treated as precise design data.",
+        "activity": "Write a two-dimensional planar boat model using illustrative parameters, step the apparent wind vector forward in time, add sail force, lateral hydrodynamic force, and rudder moment separately, and plot heading and lateral displacement.",
+        "challenge": "Compare models that omit lateral hydrodynamic force with models that include linear sideslip damping, and identify which assumptions about conservation, coordinates, moment arms, or coefficients dominate the differences in predictions."
       },
       {
-        "level": "研究所",
-        "objective": "能使用無因次分析、數值方法與系統辨識，檢驗簡化帆力／舵力模型在不同流況下的限制。",
-        "prerequisites": "具備流體力學、無因次化、數值積分、實驗設計與參數估計基礎。",
-        "lesson": "可用雷諾數等無因次量描述黏性與慣性效應的相對重要性，並檢查幾何縮尺模型與實際尺度間是否具有動力相似性。將力係數視為表觀風角、帆角、舵角及流況的函數，比固定係數更能表達模型邊界；數值模型須檢查時間步長、穩定性與敏感度。以觀測的風、船速、舵角和航向資料做系統辨識時，需區分參數不確定度與量測誤差。",
-        "activity": "設計一組無危險的水槽或桌上模型量測方案，記錄相對流速、舵偏角與船體角速度，以不同資料子集估計簡化舵力矩係數並做殘差檢查。",
-        "challenge": "提出一個比較準定常與含延遲／非定常效應模型的辨識流程，說明如何用交叉驗證判斷增加參數是否真正改善預測。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to examine the limitations of simplified sail-force and rudder-force models under different flow conditions.",
+        "prerequisites": "Has a foundation in fluid mechanics, nondimensionalization, numerical integration, experimental design, and parameter estimation.",
+        "lesson": "Use dimensionless quantities such as the Reynolds number to describe the relative importance of viscous and inertial effects, and check whether a geometrically scaled model and a full-scale vessel are dynamically similar. Treat force coefficients as functions of apparent wind angle, sail angle, rudder angle, and flow conditions; this expresses model limits better than using fixed coefficients. Numerical models must be checked for time-step effects, stability, and sensitivity. When performing system identification using observed wind, boat speed, rudder angle, and heading data, distinguish parameter uncertainty from measurement error.",
+        "activity": "Design a safe measurement protocol for a water tank or tabletop model. Record relative flow speed, rudder deflection angle, and hull angular velocity; estimate a simplified rudder moment coefficient using different data subsets, and check the residuals.",
+        "challenge": "Propose a model-identification workflow that compares quasi-steady models with models incorporating delay or unsteady effects, and explain how cross-validation can determine whether additional parameters genuinely improve predictive performance."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證的帆船流固耦合或操縱性研究問題，並規劃模型、實驗與不確定度分析。",
-        "prerequisites": "具備高階流體與船舶操縱建模經驗，並能評估量測、模型結構及尺度效應的不確定性。",
-        "lesson": "研究可延伸至主帆與前帆相互干擾、柔性帆形變、龍骨側向力與舵力矩的耦合，以及陣風下的非定常表觀風。可將低階動量模型與計算流體力學、自由液面或流固耦合模型比較，並以可重現的水槽或風洞資料驗證。應對輸入風場、力係數、邊界條件與感測器誤差傳播進行不確定度量化；研究方向可依問題與可用方法選擇，不限單一路徑。",
-        "activity": "撰寫一頁研究計畫，明確界定待驗證假說、量測量、基準模型、網格或時間步長收斂檢查、參數辨識方法及不確定度報告方式。",
-        "challenge": "提出一項可由實驗否證的研究問題，例如帆面非定常變形是否改變側向力與推進力的相位關係，並設計能排除尺度效應及感測器偏差的驗證策略。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions on sailboat fluid–structure interaction or maneuverability, and plan the modeling, experiments, and uncertainty analysis.",
+        "prerequisites": "Has advanced experience in fluid dynamics and ship maneuvering modeling, and can assess uncertainty in measurements, model structure, and scale effects.",
+        "lesson": "Research could extend to interactions between the mainsail and headsail, flexible-sail deformation, coupling between keel side force and rudder moment, and unsteady apparent wind under gusts. Low-order momentum models could be compared with computational fluid dynamics, free-surface, or fluid–structure interaction models, and validated using reproducible water-tank or wind-tunnel data. Uncertainty should be quantified for the propagation of errors in the input wind field, force coefficients, boundary conditions, and sensors. The research direction can be selected based on the question and available methods; it need not follow a single path.",
+        "activity": "Write a one-page research plan that clearly defines the hypothesis to be tested, measured quantities, baseline model, mesh or time-step convergence checks, parameter-identification method, and approach to reporting uncertainty.",
+        "challenge": "Propose an experimentally falsifiable research question—for example, whether unsteady sail deformation changes the phase relationship between side force and propulsive force—and design a validation strategy that rules out scale effects and sensor bias."
       }
     ]
   }

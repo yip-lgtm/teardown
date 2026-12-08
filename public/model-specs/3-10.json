@@ -1,15 +1,15 @@
 {
   "id": "3-10",
   "chapter": 3,
-  "chapterTitle": "工廠生產機械",
-  "name": "推土機",
-  "detail": "以履帶式液壓推土機為對象的結構教學模型。以側前方三分之四視角展示車體、行走系統、前置推土鏟及後置鬆土器；鏟刀略微抬起，另以分解視圖呈現八個功能部件，保留清楚的連接關係與作業方向。履帶繞過前導向輪與後驅動鏈輪形成封閉迴路；鏟刀由前端推臂支承，液壓缸連接車架與推臂；鬆土器位於車尾，由提升連桿與液壓缸支承。不得呈現為鐵路機車或泛用工程車。",
-  "modelFamily": "履帶式土方推土機—鏟土與鬆土作業原理模型",
-  "designStatus": "機械原理模型",
+  "chapterTitle": "Factory Production Machinery",
+  "name": "Bulldozer",
+  "detail": "A structural teaching model of a crawler-type hydraulic bulldozer. Shown in a front three-quarter view, it includes the body, undercarriage, front-mounted dozer blade, and rear-mounted ripper. The blade is slightly raised. An exploded view shows eight functional components while preserving clear connections and the direction of operation. The tracks form closed loops around the front idlers and rear drive sprockets. The blade is supported by front push arms, and hydraulic cylinders connect the frame to the push arms. The ripper is at the rear of the vehicle, supported by lift linkages and hydraulic cylinders. Do not depict it as a railway locomotive or a generic construction vehicle.",
+  "modelFamily": "Crawler Bulldozer—Model of Blading and Ripping Principles",
+  "designStatus": "Mechanical Principles Model",
   "parts": [
     {
       "id": "chassis",
-      "label": "主車架與動力艙",
+      "label": "Main Frame and Power Compartment",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#D99022",
-      "function": "承載發動機、駕駛室及工作裝置，將驅動與作業反力傳至行走系統；此簡化外殼不表示特定廠牌內部配置。"
+      "function": "Supports the engine, cab, and work equipment, and transmits drive and working reaction forces to the undercarriage; this simplified housing does not represent the internal layout of any specific brand."
     },
     {
       "id": "cab",
-      "label": "駕駛室",
+      "label": "Cab",
       "geometry": "box",
       "position": [
         -0.12,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#4F7383",
-      "function": "駕駛操作位置；駕駛透過操縱裝置發出行駛、轉向與液壓工作指令。"
+      "function": "Operator's station; the operator uses the controls to issue travel, steering, and hydraulic work commands."
     },
     {
       "id": "tracks",
-      "label": "左右履帶總成",
+      "label": "Left and Right Track Assemblies",
       "geometry": "belt",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0.72
       ],
       "color": "#41474B",
-      "function": "左右履帶接地承載整機重量，並以較大接地面積提供牽引力；兩側速度差可使車輛轉向。模型以可視履帶帶體表示，另一側對稱配置。"
+      "function": "The left and right tracks support the machine's weight and provide traction through their large contact area; a speed difference between the two sides steers the vehicle. The model shows one visible track belt, with the other side arranged symmetrically."
     },
     {
       "id": "driveSprockets",
-      "label": "驅動鏈輪",
+      "label": "Drive Sprocket",
       "geometry": "gear",
       "position": [
         0.82,
@@ -93,11 +93,11 @@
         0.75
       ],
       "color": "#687178",
-      "function": "與履帶內側嚙合，將終傳動輸出的扭矩轉成履帶循環運動；左右各一，軸線沿車寬方向。"
+      "function": "Meshes with the inner side of the track and converts torque from the final drive into track circulation; one is fitted on each side, with its axis across the vehicle's width."
     },
     {
       "id": "blade",
-      "label": "前置推土鏟刀",
+      "label": "Front Dozer Blade",
       "geometry": "panel",
       "position": [
         -1.65,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#E7B83E",
-      "function": "寬幅弧形鏟面接觸並推移土料；鏟刀姿態由推臂與液壓缸支承調整。此處以板狀幾何簡化鏟面曲率。"
+      "function": "The wide, curved blade contacts and pushes material; its position is adjusted by the push arms and hydraulic cylinders. Here, the blade curvature is simplified as a flat plate."
     },
     {
       "id": "pushArms",
-      "label": "鏟刀推臂",
+      "label": "Blade Push Arms",
       "geometry": "rod",
       "position": [
         -1.05,
@@ -137,11 +137,11 @@
         0.72
       ],
       "color": "#6D7478",
-      "function": "左右推臂將鏟刀連接至車架，承受推土反力並導引鏟刀升降；兩臂分列車體兩側。"
+      "function": "The left and right push arms connect the blade to the frame, withstand the bulldozing reaction force, and guide the blade up and down; one arm is located on each side of the vehicle."
     },
     {
       "id": "hydraulicCylinders",
-      "label": "鏟刀升降液壓缸",
+      "label": "Blade Lift Hydraulic Cylinder",
       "geometry": "cylinder",
       "position": [
         -0.82,
@@ -159,11 +159,11 @@
         0.92
       ],
       "color": "#B7C1C6",
-      "function": "液壓油壓力推動活塞桿伸縮，經連接點抬升或降低推臂與鏟刀；左右配置，缸體以傾斜圓柱簡化表示。"
+      "function": "Pressurized hydraulic fluid moves the piston rod in and out, raising or lowering the push arms and blade through their connection points; cylinders are arranged on both sides and simplified as inclined cylinders."
     },
     {
       "id": "ripper",
-      "label": "後置鬆土器",
+      "label": "Rear-Mounted Ripper",
       "geometry": "rod",
       "position": [
         1.48,
@@ -181,20 +181,20 @@
         0
       ],
       "color": "#815B43",
-      "function": "車尾可升降的齒狀工具，用齒尖插入硬土或破碎路面以降低後續推土阻力；此模型用橫樑與簡化齒形表示，不描繪具體齒數規格。"
+      "function": "A toothed tool at the rear of the vehicle that can be raised or lowered. Its tips penetrate hard soil or break up pavement to reduce resistance during subsequent bulldozing. This model represents it with a crossbeam and simplified teeth, without specifying the number or dimensions of the teeth."
     }
   ],
   "energyPath": [
-    "燃油在發動機內燃燒，將化學能轉為旋轉機械能。",
-    "傳動系統與終傳動把扭矩送至左右驅動鏈輪，鏈輪帶動履帶循環，履帶對地施力產生牽引與行駛。",
-    "駕駛操作指令控制液壓泵閥；泵提供加壓液壓油，閥將流量導向鏟刀升降缸，活塞伸縮改變推臂與鏟刀高度。",
-    "鏟刀將履帶牽引力傳給接觸中的土料，使土料被切入、推移或堆置；需要破碎硬地時，後置鬆土器齒尖先施加集中作用力。"
+    "Fuel burns in the engine, converting chemical energy into rotational mechanical energy.",
+    "The transmission and final drives deliver torque to the left and right drive sprockets. The sprockets circulate the tracks, which apply force to the ground to generate traction and propel the vehicle.",
+    "The operator's commands control the hydraulic pump and valves. The pump supplies pressurized hydraulic fluid, and the valves direct the flow to the blade lift cylinders. The pistons extend or retract to change the height of the push arms and blade.",
+    "The blade transfers the tracks' traction force to the material it contacts, cutting into, pushing, or piling it. When hard ground needs to be broken up, the rear ripper's teeth first apply concentrated force."
   ],
-  "principle": "推土機以履帶承載並提供牽引，前鏟刀則把牽引力轉化為土料的切削與推移作用。發動機輸出經傳動與終傳動驅動鏈輪，鏈輪牽引履帶，履帶與地面間的摩擦反力推動車體前進；鏟刀切入土堆時，土壤反作用力由鏟刀傳至推臂及車架，再由履帶與地面承受。液壓缸不是直接「推土」的動力來源，而是用液壓力調整鏟刀高度與姿態。作業時可先降鏟接觸土面，車輛前進切入並推送土料，接近卸料位置時抬鏟或改變行進方向；若硬地難以切入，可先放下車尾鬆土器破碎土層，再以鏟刀推移。",
+  "principle": "A bulldozer uses its tracks to support the machine and provide traction, while its front blade converts that traction into cutting and pushing action on the material. The engine's output passes through the transmission and final drives to the drive sprockets, which pull the tracks. Friction between the tracks and the ground propels the vehicle forward. When the blade cuts into a pile, the soil's reaction force passes from the blade through the push arms to the frame, then is resisted by the tracks and the ground. The hydraulic cylinders are not the direct source of power for “pushing soil”; they use hydraulic force to adjust the blade's height and position. During operation, the blade can be lowered to contact the ground, and the vehicle can move forward to cut into and push the material. Near the dumping location, the blade can be raised or the direction of travel changed. If hard ground is difficult to cut into, the rear ripper can first be lowered to break up the soil, after which the blade pushes it.",
   "animationStages": [
     {
-      "title": "定位與降鏟",
-      "explanation": "履帶驅動整機低速前進至作業面；液壓缸伸縮帶動推臂，使鏟刀下降至土面並建立切入姿態。",
+      "title": "Positioning and Lowering the Blade",
+      "explanation": "The tracks move the machine forward at low speed to the work area. The hydraulic cylinders extend or retract to move the push arms and lower the blade to the ground in a cutting position.",
       "activeParts": [
         "tracks",
         "driveSprockets",
@@ -204,8 +204,8 @@
       ]
     },
     {
-      "title": "切入與推送土料",
-      "explanation": "驅動鏈輪持續帶動履帶，地面反力推進車體；鏟刀切入鬆土並將土料向前推移，推臂把鏟刀承受的反力傳回車架。",
+      "title": "Cutting into and Pushing Material",
+      "explanation": "The drive sprockets continue to move the tracks, and the ground reaction force propels the vehicle. The blade cuts into loose soil and pushes it forward, while the push arms transmit the reaction force on the blade back to the frame.",
       "activeParts": [
         "driveSprockets",
         "tracks",
@@ -215,8 +215,8 @@
       ]
     },
     {
-      "title": "鬆土（硬地作業示意）",
-      "explanation": "若地層堅硬、鏟刀不易切入，先由液壓機構放下車尾鬆土器，履帶牽引整機使齒尖破碎土層；這是可選的先行工序，不與鏟刀推送同時強行呈現。",
+      "title": "Ripping (Illustration of Work on Hard Ground)",
+      "explanation": "If the ground is hard and the blade cannot easily cut into it, first lower the rear ripper using the hydraulic mechanism. The tracks then pull the machine so the ripper tips break up the soil. This is an optional preliminary operation and should not be shown as occurring simultaneously with bulldozing by the blade.",
       "activeParts": [
         "ripper",
         "tracks",
@@ -225,8 +225,8 @@
       ]
     },
     {
-      "title": "抬鏟與移位",
-      "explanation": "到達卸土或轉場位置後，液壓缸改變伸縮行程，推臂抬起鏟刀；履帶停止或差速運轉以停車、轉向，再前往下一作業位置。",
+      "title": "Raising the Blade and Repositioning",
+      "explanation": "After reaching the dumping or relocation point, the hydraulic cylinders change their stroke to raise the blade using the push arms. The tracks stop or run at different speeds to stop or turn the vehicle before it moves to the next work location.",
       "activeParts": [
         "hydraulicCylinders",
         "pushArms",
@@ -304,165 +304,165 @@
     "ripper"
   ],
   "learningObjectives": [
-    "指出履帶、驅動鏈輪、車架、推臂、液壓缸與鏟刀的相對位置，並說明各自的支承或傳力關係。",
-    "解釋發動機扭矩如何經傳動、驅動鏈輪與履帶轉成對地牽引力，以及土壤反力如何經推臂回傳車架。",
-    "依序描述降鏟切入、履帶推送、必要時以鬆土器破土、抬鏟移位的作業流程，並辨認液壓缸調姿與履帶牽引的不同功能。"
+    "Identify the relative positions of the tracks, drive sprockets, frame, push arms, hydraulic cylinders, and blade, and explain how each is supported or transmits force.",
+    "Explain how engine torque is converted into traction against the ground through the transmission, drive sprockets, and tracks, and how soil reaction forces are transmitted back to the frame through the push arms.",
+    "Describe the work sequence: lower the blade to cut into the soil, use the tracks to push the material, break up the ground with the ripper if necessary, then raise the blade and reposition. Distinguish the hydraulic cylinders' function of adjusting the blade position from the tracks' function of providing traction."
   ],
-  "studyQuestion": "推土機推土時，若鏟刀遇到土堆而液壓缸仍保持鏟刀高度，真正使整機與土料向前作用的力由哪個系統提供？請沿傳力路徑說明土壤反力如何回到地面；若鏟刀太低需要抬起，則是哪個部件改變其位置？",
-  "caveat": "本模型是用基礎幾何呈現通用履帶式推土機原理的教學簡化模型，不對應特定廠牌或機型。實際推土機的發動機、變速與終傳動配置、鏟刀型式、液壓迴路及鬆土器結構因機型而異；動畫為原理示意，未模擬真實土壤變形、牽引打滑、液壓控制細節或安全操作程序。",
+  "studyQuestion": "When a bulldozer is pushing soil and its blade encounters a pile while the hydraulic cylinders hold the blade at a fixed height, which system provides the force that actually propels the machine and acts on the soil? Explain the force path by which the soil reaction returns to the ground. If the blade is too low and needs to be raised, which component changes its position?",
+  "caveat": "This model is a simplified teaching model that uses basic geometry to illustrate the principles of a generic crawler bulldozer; it does not represent any specific brand or model. Actual bulldozers vary in engine, transmission and final-drive arrangements, blade types, hydraulic circuits, and ripper designs. The animation illustrates principles and does not simulate real soil deformation, traction slip, hydraulic control details, or safe operating procedures.",
   "mathCourse": {
     "id": "3-10",
-    "title": "推土機",
+    "title": "Bulldozer",
     "equations": [
       {
-        "name": "液壓缸活塞理想推力",
+        "name": "Ideal hydraulic cylinder piston force",
         "equation": "F = pA",
         "variables": [
           {
             "symbol": "F",
-            "meaning": "液壓壓力作用於活塞所產生的軸向推力",
+            "meaning": "Axial force generated by hydraulic pressure acting on the piston",
             "unit": "N"
           },
           {
             "symbol": "p",
-            "meaning": "活塞有效面積一側相對另一側的壓差",
+            "meaning": "Pressure difference across the effective area of the piston",
             "unit": "Pa"
           },
           {
             "symbol": "A",
-            "meaning": "承受壓差的活塞有效面積",
+            "meaning": "Effective piston area subjected to the pressure difference",
             "unit": "m²"
           }
         ],
-        "assumptions": "假設壓力在活塞有效面積上均勻、忽略密封摩擦與液壓損失，且 p 為兩側壓差；實際缸力會因摩擦、回油背壓、桿側環形面積及連桿幾何而異。此力經推臂連桿改變鏟刀高度或姿態，不等同於推土牽引力。",
+        "assumptions": "Assume the pressure is uniform over the effective piston area, seal friction and hydraulic losses are ignored, and p is the pressure difference across the two sides. Actual cylinder force varies due to friction, return-line back pressure, the annular area on the rod side, and linkage geometry. This force changes the blade height or attitude through the push-arm linkage; it is not the same as bulldozing traction force.",
         "workedExample": {
-          "question": "教學算例中，某液壓缸活塞有效面積為 0.0030 m²，兩側壓差為 8.0×10⁶ Pa。理想軸向推力為多少？",
+          "question": "In a teaching example, a hydraulic cylinder has an effective piston area of 0.0030 m² and a pressure difference across its two sides of 8.0×10⁶ Pa. What is the ideal axial force?",
           "steps": [
-            "使用 F = pA，將數值代入：F = (8.0×10⁶ Pa)(0.0030 m²)。",
-            "計算得 F = 2.4×10⁴ Pa·m²；因 Pa·m² = N，故為 2.4×10⁴ N。"
+            "Use F = pA and substitute the values: F = (8.0×10⁶ Pa)(0.0030 m²).",
+            "The calculation gives F = 2.4×10⁴ Pa·m²; since Pa·m² = N, this is 2.4×10⁴ N."
           ],
-          "answer": "理想軸向推力為 2.4×10⁴ N（24 kN）；此為自訂教學數值，不代表任何特定機型。"
+          "answer": "The ideal axial force is 2.4×10⁴ N (24 kN); these are custom teaching-example values and do not represent any specific model."
         }
       },
       {
-        "name": "履帶平均接地壓力",
+        "name": "Average ground pressure under the tracks",
         "equation": "q = W / Aₜ = mg / Aₜ",
         "variables": [
           {
             "symbol": "q",
-            "meaning": "以總接地面積估算的平均地面正向壓力",
+            "meaning": "Average normal pressure on the ground, estimated using the total contact area",
             "unit": "Pa"
           },
           {
             "symbol": "W",
-            "meaning": "推土機重力",
+            "meaning": "Bulldozer weight",
             "unit": "N"
           },
           {
             "symbol": "m",
-            "meaning": "整機質量",
+            "meaning": "Machine mass",
             "unit": "kg"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Acceleration due to gravity",
             "unit": "m/s²"
           },
           {
             "symbol": "Aₜ",
-            "meaning": "左右履帶與地面接觸面積總和",
+            "meaning": "Total ground-contact area of the left and right tracks",
             "unit": "m²"
           }
         ],
-        "assumptions": "假設整機靜止或垂直加速度可忽略、重量由兩條履帶承受，且接地壓力以總面積平均；實際壓力會隨履帶板、地形、載荷轉移、鏟刀或鬆土器作用及土壤變形而不均勻。",
+        "assumptions": "Assume the machine is stationary or its vertical acceleration is negligible, its weight is supported by both tracks, and ground-contact pressure is averaged over the total area. Actual pressure is nonuniform and varies with the track shoes, terrain, load transfer, blade or ripper operation, and soil deformation.",
         "workedExample": {
-          "question": "自訂教學算例的整機質量為 12 000 kg，左右履帶總接地面積為 3.0 m²，取 g = 9.81 m/s²。平均接地壓力為多少？",
+          "question": "In a custom teaching example, the machine mass is 12 000 kg, the total ground-contact area of the left and right tracks is 3.0 m², and g = 9.81 m/s². What is the average ground-contact pressure?",
           "steps": [
-            "先算重量：W = mg = (12 000 kg)(9.81 m/s²) = 117 720 N。",
-            "代入 q = W/Aₜ：q = 117 720 N / 3.0 m² = 39 240 N/m²。"
+            "First calculate the weight: W = mg = (12 000 kg)(9.81 m/s²) = 117 720 N.",
+            "Substitute into q = W/Aₜ: q = 117 720 N / 3.0 m² = 39 240 N/m²."
           ],
-          "answer": "平均接地壓力約為 3.92×10⁴ Pa（39.2 kPa）；此自訂算例不代表特定機型或土壤承載能力。"
+          "answer": "The average ground-contact pressure is approximately 3.92×10⁴ Pa (39.2 kPa); this custom example does not represent a specific model or the bearing capacity of any soil."
         }
       },
       {
-        "name": "牽引功率與行進速度",
+        "name": "Traction power and travel speed",
         "equation": "P = Fₜv",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "沿行進方向的牽引機械功率",
+            "meaning": "Mechanical power of traction along the direction of travel",
             "unit": "W"
           },
           {
             "symbol": "Fₜ",
-            "meaning": "履帶對地作用所對應的有效牽引力",
+            "meaning": "Effective traction force corresponding to the tracks' interaction with the ground",
             "unit": "N"
           },
           {
             "symbol": "v",
-            "meaning": "推土機沿牽引方向的速度",
+            "meaning": "Bulldozer speed in the direction of traction",
             "unit": "m/s"
           }
         ],
-        "assumptions": "此式是力與速度同向時的瞬時機械功率關係，假設所用 Fₜ 是有效牽引力；若牽引力與速度不平行，需取點積 P = F⃗·v⃗。發動機額定功率不會全數成為牽引功率，傳動損失、履帶滑移、土料阻力與加速均會影響實際值。",
+        "assumptions": "This equation gives the instantaneous mechanical power when force and velocity point in the same direction, assuming Fₜ is the effective traction force. If force and velocity are not parallel, use the dot product P = F⃗·v⃗. Not all of the engine's rated power becomes traction power; transmission losses, track slip, resistance from the soil, and acceleration all affect the actual value.",
         "workedExample": {
-          "question": "在自訂教學情境中，推土機以 1.5 m/s 前進，履帶提供沿行進方向的有效牽引力 18 000 N。牽引功率為多少？",
+          "question": "In a custom teaching scenario, a bulldozer travels at 1.5 m/s, and the tracks provide an effective traction force of 18 000 N in the direction of travel. What is the traction power?",
           "steps": [
-            "使用 P = Fₜv，代入 P = (18 000 N)(1.5 m/s)。",
-            "計算 P = 27 000 N·m/s；因 N·m/s = W，故功率為 27 000 W。"
+            "Use P = Fₜv and substitute: P = (18 000 N)(1.5 m/s).",
+            "The calculation gives P = 27 000 N·m/s; since N·m/s = W, the power is 27 000 W."
           ],
-          "answer": "此情境的牽引功率為 2.7×10⁴ W（27 kW）；數值為自訂算例，未描述任何特定設備性能。"
+          "answer": "The traction power in this scenario is 2.7×10⁴ W (27 kW); this is a custom example and does not describe the performance of any specific equipment."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能在推土機示意圖中指出履帶、驅動鏈輪、前置鏟刀、推臂、液壓缸與後置鬆土器，並說明履帶讓車體前進、液壓缸幫助鏟刀升降。",
-        "prerequisites": "能觀察物體移動方向，並理解推與支撐是不同作用。",
-        "lesson": "觀察履帶繞過驅動鏈輪形成循環，想像履帶向後推地面時地面反作用會使車體向前。再追蹤鏟刀遇到土堆時，反力由鏟刀傳到推臂、車架與履帶；液壓缸負責改變鏟刀高度，而不是直接代替履帶推土。",
-        "activity": "用紙帶繞過兩個圓筒模擬履帶與鏈輪，推動紙帶並觀察支承面如何改變運動；再以連桿模型比較鏟刀升降與車體前進。",
-        "challenge": "依零件圖畫出兩條不同的箭頭路徑：一條表示驅動鏈輪到履帶再到地面的牽引路徑，另一條表示鏟刀反力經推臂回到車架的路徑。"
+        "level": "Elementary School",
+        "objective": "Can identify the tracks, drive sprocket, front-mounted blade, push arms, hydraulic cylinders, and rear-mounted ripper in a bulldozer diagram, and explain that the tracks move the machine forward while the hydraulic cylinders help raise and lower the blade.",
+        "prerequisites": "Can observe the direction in which an object moves and understand that pushing and supporting are different actions.",
+        "lesson": "Observe how the track loops around the drive sprocket, and imagine how pushing the ground backward with the track causes the ground's reaction to move the machine forward. Then trace the reaction force when the blade encounters a pile of soil: it passes from the blade to the push arms, frame, and tracks. The hydraulic cylinders change the blade height; they do not directly replace the tracks in pushing the soil.",
+        "activity": "Use a strip of paper wrapped around two cylinders to model a track and sprockets. Move the paper strip and observe how the supporting surface changes the motion; then use a linkage model to compare blade raising and lowering with the forward motion of the machine.",
+        "challenge": "Using a parts diagram, draw two different paths with arrows: one showing the traction path from the drive sprocket through the track to the ground, and the other showing the blade's reaction force passing through the push arms back to the frame."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與代入計算理解液壓缸面積增大時理想推力的變化，並用重量除以履帶接地面積估算平均接地壓力。",
-        "prerequisites": "會使用面積、質量、重力加速度與基本單位換算，並理解力與壓力的意義。",
-        "lesson": "由 F = pA 認識在壓差不變時，活塞有效面積加倍會使理想推力加倍，並將液壓缸推力與推臂的鏟刀升降功能連結。接著以 q = mg/Aₜ 估算兩條履帶總接地面積上的平均壓力，討論接地面積改變如何影響平均值。",
-        "activity": "使用自訂的壓差、活塞面積、整機質量與履帶面積資料表，逐項代入公式並檢查 Pa、N、m² 等單位。",
-        "challenge": "在總質量固定的假想條件下，把接地面積改為原來的兩倍，計算平均接地壓力的新舊比例，並說明此平均模型未描述哪些局部地面差異。"
+        "level": "Middle School",
+        "objective": "Can use proportions and substitution in calculations to understand how increasing hydraulic cylinder area changes ideal force, and estimate average ground-contact pressure by dividing weight by the track contact area.",
+        "prerequisites": "Can use area, mass, acceleration due to gravity, and basic unit conversions, and understand the meanings of force and pressure.",
+        "lesson": "Use F = pA to understand that, at a constant pressure difference, doubling the effective piston area doubles the ideal force, and connect the hydraulic cylinder force to the push arms' function of raising and lowering the blade. Then use q = mg/Aₜ to estimate the average pressure over the total ground-contact area of both tracks, and discuss how changes in contact area affect the average value.",
+        "activity": "Use tables of custom values for pressure difference, piston area, machine mass, and track area. Substitute each value into the formulas and check units such as Pa, N, and m².",
+        "challenge": "With total mass fixed in a hypothetical scenario, double the contact area and calculate the ratio of the new average ground-contact pressure to the original. Explain which local variations in the ground this average model does not describe."
       },
       {
-        "level": "高中",
-        "objective": "能代數整理液壓推力、平均接地壓力與牽引功率公式，並以表格或圖表分析各變數與結果的關係及理想模型的限制。",
-        "prerequisites": "熟悉比例關係、科學記號、向量方向概念與以 SI 制表示物理量。",
-        "lesson": "將 F = pA、q = mg/Aₜ 與 P = Fₜv 視為不同物理環節：液壓力調整工作裝置、履帶平均壓力描述垂直承載、牽引功率描述沿行進方向的能量傳遞率。繪製固定其他變數下的關係圖，辨認線性正比與反比，並指出土壤變形及滑移會使簡單比例不足以預測實機表現。",
-        "activity": "用試算表建立自訂參數表，分別繪製 p 對 F、Aₜ 對 q、v 對 P 的圖線，並逐一檢查單位與固定條件。",
-        "challenge": "給定一組假設性的牽引力與速度，計算牽引功率；再解釋為何不能只用發動機功率或液壓缸推力直接推斷鏟刀可推動的土量。"
+        "level": "High School",
+        "objective": "Can rearrange the hydraulic force, average ground-contact pressure, and traction power formulas algebraically, and use tables or graphs to analyze the relationships between variables and results, as well as the limitations of ideal models.",
+        "prerequisites": "Familiar with proportional relationships, scientific notation, vector direction, and expressing physical quantities in SI units.",
+        "lesson": "Treat F = pA, q = mg/Aₜ, and P = Fₜv as representing different physical processes: hydraulic force adjusts the work equipment, average track pressure describes vertical load support, and traction power describes the rate of energy transfer along the direction of travel. Plot relationships while holding other variables constant, identify direct and inverse proportionalities, and point out that soil deformation and slip mean simple proportionalities are not enough to predict real-machine performance.",
+        "activity": "Use a spreadsheet to create a table of custom parameters and plot p versus F, Aₜ versus q, and v versus P. Check the units and the conditions held constant for each plot.",
+        "challenge": "Given a hypothetical set of traction force and speed values, calculate traction power. Then explain why engine power or hydraulic cylinder force alone cannot be used to directly infer the volume of soil the blade can push."
       },
       {
-        "level": "大學",
-        "objective": "能以自由體圖、向量與工程能量觀點連結履帶牽引、推土反力和液壓缸作動，並說明三個模型的邊界條件。",
-        "prerequisites": "具備微積分前的力學基礎、向量分解、功率與 SI 單位分析能力。",
-        "lesson": "為車體、推臂與鏟刀分別建立自由體圖，沿車體行進方向與垂直方向分解作用力，辨認土壤反力的結構傳遞路徑。以 P = F⃗·v⃗ 的向量形式一般化牽引功率，並以活塞有效面積和壓差估算理想缸力，再透過連桿力矩平衡討論缸力如何形成鏟刀姿態變化。",
-        "activity": "對一個自訂的平面推臂連桿圖選取支點，列出力與力矩平衡式，另以控制體能量流圖標出發動機、傳動、履帶、地面與液壓缸之間的轉換及損失位置。",
-        "challenge": "在符號層次推導鏟刀受到的土壤反力如何改變推臂支點反力，並說明若履帶發生滑移或土壤呈現非線性變形，哪一項理想平衡／功率假設需重新評估。"
+        "level": "University",
+        "objective": "Can use free-body diagrams, vectors, and engineering energy concepts to connect track traction, bulldozing reaction forces, and hydraulic cylinder actuation, and explain the boundary conditions of the three models.",
+        "prerequisites": "Has a foundation in mechanics, vector decomposition, power, and SI unit analysis.",
+        "lesson": "Draw separate free-body diagrams for the machine, push arms, and blade. Resolve forces along and perpendicular to the direction of machine travel, and identify the structural force-transmission path for soil reactions. Generalize traction power using the vector form P = F⃗·v⃗, estimate ideal cylinder force from the effective piston area and pressure difference, and then use moment equilibrium in the linkage to discuss how cylinder force changes the blade's attitude.",
+        "activity": "Choose a pivot for a custom planar push-arm linkage diagram and write the force and moment equilibrium equations. Also use a control-volume energy-flow diagram to show energy conversions and losses among the engine, transmission, tracks, ground, and hydraulic cylinders.",
+        "challenge": "Symbolically derive how the soil reaction on the blade changes the reaction force at the push-arm pivot, and explain which ideal equilibrium or power assumption needs to be reassessed if the tracks slip or the soil undergoes nonlinear deformation."
       },
       {
-        "level": "研究所",
-        "objective": "能建立含牽引滑移、土壤承載與液壓損失的簡化系統模型，運用無因次分析或數值方法比較不同假設對推土作業預測的影響。",
-        "prerequisites": "具備工程力學、流體或土壤力學基礎，以及數值計算與實驗資料繪圖能力。",
-        "lesson": "由理想式出發，引入牽引效率、有效壓差與非均勻接地等可辨識參數，明確區分實測量、模型參數與邊界條件。可用無因次群整理速度、尺度、重量與土壤特性間的相對影響，並以數值方法求解含連桿幾何或土壤反力的耦合平衡。",
-        "activity": "以自訂的低階模型和合成資料進行參數掃描，對比理想與含損失模型的預測，並用殘差圖與敏感度分析辨認最影響牽引功率或缸力估算的參數。",
-        "challenge": "設計一個不涉及特定機型性能宣稱的系統辨識方案，說明如何由壓力、速度與力的同步量測估計模型參數，並列出滑移及土壤狀態造成的可辨識性限制。"
+        "level": "Graduate School",
+        "objective": "Can develop a simplified system model that includes traction slip, soil bearing, and hydraulic losses, and use dimensional analysis or numerical methods to compare how different assumptions affect predictions of bulldozing operations.",
+        "prerequisites": "Has a foundation in engineering mechanics, fluid mechanics or soil mechanics, and the ability to perform numerical calculations and plot experimental data.",
+        "lesson": "Start with the ideal equations and introduce identifiable parameters such as traction efficiency, effective pressure difference, and nonuniform ground contact. Clearly distinguish measured quantities, model parameters, and boundary conditions. Use dimensionless groups to organize the relative effects of speed, scale, weight, and soil properties, and use numerical methods to solve coupled equilibria involving linkage geometry or soil reaction forces.",
+        "activity": "Use a custom low-order model and synthetic data to perform a parameter sweep, compare predictions from ideal and loss-inclusive models, and use residual plots and sensitivity analysis to identify the parameters that most affect estimates of traction power or cylinder force.",
+        "challenge": "Design a system-identification plan that makes no performance claims about any specific model. Explain how synchronized measurements of pressure, speed, and force could be used to estimate model parameters, and list the identifiability limitations caused by slip and soil conditions."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的推土機牽引—土壤—液壓耦合研究問題，規劃實驗驗證並以不確定度量化模型結論的可信範圍。",
-        "prerequisites": "具備進階工程建模、實驗設計、統計推論與研究倫理及安全規劃能力；可由不同專業路徑補足相關知識。",
-        "lesson": "研究可延伸至履帶接地壓力時空分布、土壤剪切與滑移耦合、鏟刀反力對車體姿態的回饋，或液壓作動與牽引需求的跨系統能量分析。需建立可反駁的假說與尺度適用範圍，並以獨立量測驗證模型，而非把理想關係式當成完整土壤或機械模型。再以校正、重複試驗、誤差傳播與不確定度區間報告推論，並比較替代模型的解釋力。",
-        "activity": "擬定一份研究計畫，列出同步量測的壓差、履帶速度、車體速度、牽引反力及土壤狀態指標，設計校正與重複試驗，並以誤差傳播或蒙地卡羅方法分析主要輸出量的不確定度。",
-        "challenge": "提出至少一項可延伸的研究問題，例如不同土壤條件下平均接地壓力與局部沉陷的關係；說明可能的替代假說、實驗驗證策略、模型失效判據及不確定度如何限制結論。"
+        "level": "Doctoral Level",
+        "objective": "Formulate a testable research question on the coupling between bulldozer traction, soil, and hydraulics; plan experimental validation; and quantify the confidence range of model conclusions using uncertainty analysis.",
+        "prerequisites": "Demonstrate advanced capabilities in engineering modeling, experimental design, statistical inference, research ethics, and safety planning; relevant knowledge can be supplemented through different disciplinary pathways.",
+        "lesson": "Research could extend to the spatiotemporal distribution of track-ground pressure, coupling between soil shear and slip, feedback from blade reaction forces on vehicle-body attitude, or cross-system energy analysis of hydraulic actuation and traction demand. Establish falsifiable hypotheses and the range of scales over which they apply, and validate the model using independent measurements rather than treating idealized relationships as complete soil or mechanical models. Then report inferences using calibration, repeated trials, error propagation, and uncertainty intervals, and compare the explanatory power of alternative models.",
+        "activity": "Draft a research plan that lists the pressure differential, track speed, vehicle speed, traction reaction force, and soil-state indicators to be measured synchronously; design calibration and repeated trials; and analyze the uncertainty in key outputs using error propagation or Monte Carlo methods.",
+        "challenge": "Propose at least one research question that could be pursued further, such as the relationship between average ground pressure and local sinkage under different soil conditions. Describe possible alternative hypotheses, experimental validation strategies, criteria for model failure, and how uncertainty limits the conclusions."
       }
     ]
   }

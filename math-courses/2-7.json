@@ -1,112 +1,152 @@
 {
   "id": "2-7",
-  "title": "縫紛機",
+  "title": "Sewing machine",
   "equations": [
     {
-      "name": "偏心凸輪—連桿的滑塊位置（曲柄滑塊模型）",
-      "equation": "x(θ) = r cos θ + √(l² − r² sin² θ)，y(θ) = x(0) − x(θ)",
+      "name": "Needle-bar slider position of an eccentric cam–connecting-rod mechanism (slider-crank model)",
+      "equation": "x(θ) = r cos θ + √(l² − r² sin² θ), y(θ) = x(0) − x(θ)",
       "variables": [
-        { "symbol": "r", "meaning": "偏心銷相對主軸中心的曲柄半徑", "unit": "m" },
-        { "symbol": "l", "meaning": "偏心銷至針桿滑塊鉸接點的連桿長度", "unit": "m" },
-        { "symbol": "θ", "meaning": "主軸相對上止點的轉角", "unit": "rad" },
-        { "symbol": "y", "meaning": "從上止點起算的針桿向下位移", "unit": "m" }
+        {
+          "symbol": "r",
+          "meaning": "Crank radius from the main-shaft center to the eccentric pin",
+          "unit": "m"
+        },
+        {
+          "symbol": "l",
+          "meaning": "Connecting-rod length from the eccentric pin to the needle-bar slider joint",
+          "unit": "m"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Main-shaft angle measured from top dead center",
+          "unit": "rad"
+        },
+        {
+          "symbol": "y",
+          "meaning": "Needle-bar downward displacement measured from top dead center",
+          "unit": "m"
+        }
       ],
-      "assumptions": "以平面、剛性曲柄與連桿、無間隙鉸接及理想垂直滑軌描述針桿；角度零點定在滑塊最上位置，忽略彈性、摩擦、針線負載與機構間隙。若實機連桿並非此曲柄滑塊幾何、存在柔性或複雜凸輪輪廓，位置關係須另建模型；本式不代表特定機型尺寸。",
+      "assumptions": "Describe the needle bar using a planar model with a rigid crank and connecting rod, clearance-free joints, and an ideal vertical slide; define zero angle at the slider’s highest position. Ignore elasticity, friction, thread loads, and mechanism clearance. If the actual machine does not have this slider-crank geometry, or has flexibility or a complex cam profile, the position relationship requires a different model; this equation does not represent the dimensions of any specific machine.",
       "workedExample": {
-        "question": "假設教學模型的偏心半徑 r = 0.008 m、連桿長度 l = 0.040 m，主軸由上止點轉到 θ = 90°，求針桿向下位移。",
+        "question": "Assume an eccentric radius r = 0.008 m and connecting-rod length l = 0.040 m in a teaching model. The main shaft rotates from top dead center to θ = 90°; find the needle bar’s downward displacement.",
         "steps": [
-          "先將角度換為 θ = π/2 rad；x(0) = r + l = 0.048 m。",
-          "x(π/2) = 0.008 cos(π/2) + √(0.040² − 0.008² sin²(π/2)) = √0.001536 ≈ 0.03919 m。",
-          "因此 y = 0.048 − 0.03919 ≈ 0.00881 m。"
+          "First convert the angle to θ = π/2 rad; x(0) = r + l = 0.048 m.",
+          "x(π/2) = 0.008 cos(π/2) + √(0.040² − 0.008² sin²(π/2)) = √0.001536 ≈ 0.03919 m.",
+          "Therefore, y = 0.048 − 0.03919 ≈ 0.00881 m."
         ],
-        "answer": "針桿向下約 0.00881 m（8.81 mm）。此數值只屬於上述假設示例。"
+        "answer": "The needle bar moves downward by approximately 0.00881 m (8.81 mm). This value applies only to the assumed example above."
       }
     },
     {
-      "name": "手輪輸入的旋轉功率",
+      "name": "Rotational power input at the handwheel",
       "equation": "P = τω",
       "variables": [
-        { "symbol": "P", "meaning": "傳入主軸的瞬時機械功率", "unit": "W" },
-        { "symbol": "τ", "meaning": "手輪施加於主軸的力矩", "unit": "N·m" },
-        { "symbol": "ω", "meaning": "主軸角速度", "unit": "rad/s" }
+        {
+          "symbol": "P",
+          "meaning": "Instantaneous mechanical power transmitted to the main shaft",
+          "unit": "W"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "Torque applied to the main shaft by the handwheel",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Main-shaft angular velocity",
+          "unit": "rad/s"
+        }
       ],
-      "assumptions": "此式描述旋轉軸上力矩與角速度同時作用時的機械功率，力矩方向與轉速方向一致時取正。若手輪力矩隨轉角變化，這是瞬時功率而非整循環平均值；忽略傳動損失時才可視為全數傳到主軸，實際能量仍會耗於摩擦、線材變形及其他負載。",
+      "assumptions": "This equation describes mechanical power when torque and angular velocity act simultaneously on a rotating shaft; take the power as positive when the torque and rotational directions agree. If the handwheel torque varies with shaft angle, this is instantaneous power, not the average over a full cycle. It can be treated as the total power transmitted to the main shaft only when transmission losses are ignored; in practice, energy is also dissipated by friction, thread deformation, and other loads.",
       "workedExample": {
-        "question": "一個假設的手動縫紉機教學情境中，操作者對主軸施加 τ = 0.12 N·m 的力矩，主軸角速度為 ω = 2π rad/s，求瞬時輸入功率。",
+        "question": "In an assumed manual-sewing-machine teaching scenario, an operator applies torque τ = 0.12 N·m to the main shaft, which rotates at an angular velocity of ω = 2π rad/s. Find the instantaneous input power.",
         "steps": [
-          "代入旋轉功率關係：P = τω。",
-          "P = (0.12 N·m)(2π rad/s) ≈ 0.754 W；弧度為無因次量，單位化為 W。"
+          "Substitute into the rotational power relationship: P = τω.",
+          "P = (0.12 N·m)(2π rad/s) ≈ 0.754 W; radians are dimensionless, so the unit reduces to W."
         ],
-        "answer": "瞬時輸入功率約為 0.754 W。這是自訂數值的理想計算，不是特定設備性能。"
+        "answer": "The instantaneous input power is approximately 0.754 W. This is an ideal calculation using illustrative values, not the performance of any specific machine."
       }
     },
     {
-      "name": "送布齒的平均送料速度",
+      "name": "Average feed speed of the feed dog",
       "equation": "v̄_f = p f_s",
       "variables": [
-        { "symbol": "v̄_f", "meaning": "多個縫紉循環上的平均布料前進速度", "unit": "m/s" },
-        { "symbol": "p", "meaning": "每一循環的平均送料距離（針距）", "unit": "m/cycle" },
-        { "symbol": "f_s", "meaning": "縫紉循環頻率", "unit": "cycle/s（Hz）" }
+        {
+          "symbol": "v̄_f",
+          "meaning": "Average forward fabric speed over multiple sewing cycles",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "p",
+          "meaning": "Average feed distance per cycle (stitch length)",
+          "unit": "m/cycle"
+        },
+        {
+          "symbol": "f_s",
+          "meaning": "Sewing-cycle frequency",
+          "unit": "cycle/s(Hz)"
+        }
       ],
-      "assumptions": "假設每一主軸循環對應一個送料循環、每循環針距固定，並以週期平均速度描述；送布齒只在機針離開布料時推進，其餘時段回程。若布料打滑、針距變動、送料與主軸失同步，或把瞬時送料速度誤當平均值，此簡式便不適用；未考慮布料伸縮或送料機構的細節。",
+      "assumptions": "Assume that each main-shaft cycle corresponds to one feed cycle, the stitch length is constant from cycle to cycle, and speed is described as a period average. The feed dog advances the fabric only while the needle is out of the fabric, and returns during the rest of the cycle. This simple equation does not apply if the fabric slips, the stitch length varies, feeding is out of sync with the main shaft, or instantaneous feed speed is mistaken for average speed. It does not account for fabric stretch or details of the feed mechanism.",
       "workedExample": {
-        "question": "假設某教學例中每個循環送料 p = 0.0025 m，縫紉頻率 f_s = 1.5 cycle/s，求長時間平均布料前進速度。",
+        "question": "Assume that each cycle feeds the fabric by p = 0.0025 m in a teaching example, and the sewing frequency is f_s = 1.5 cycle/s. Find the long-term average forward fabric speed.",
         "steps": [
-          "每循環前進 0.0025 m，每秒完成 1.5 個循環，因此 v̄_f = p f_s。",
-          "v̄_f = (0.0025 m/cycle)(1.5 cycle/s) = 0.00375 m/s。"
+          "The fabric advances 0.0025 m per cycle, and 1.5 cycles are completed per second; therefore, v̄_f = p f_s.",
+          "v̄_f = (0.0025 m/cycle)(1.5 cycle/s) = 0.00375 m/s."
         ],
-        "answer": "平均送料速度為 0.00375 m/s（即 3.75 mm/s），僅為假設示例。"
+        "answer": "The average feed speed is 0.00375 m/s (that is, 3.75 mm/s), for this assumed example only."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出手輪、連桿、機針、旋梭與送布齒，並用可觀察的動作順序說明一針如何完成。",
-      "prerequisites": "能辨認圓周轉動與上下、前後移動，並能依先後順序描述事件。",
-      "lesson": "慢慢轉動手輪，可以看到連續轉動經偏心凸輪與連桿變成機針上下移動。機針回升時，旋梭勾住上線形成的線環；機針離開布料時，送布齒才把布向前推一小段。",
-      "activity": "使用紙板手輪、紙連桿與可滑動紙針桿製作不帶尖銳針的觀察模型，逐格記錄手輪、針桿和送布齒的動作。",
-      "challenge": "畫出四格循環圖，標出機針下降、回升、旋梭勾線和送布齒前進，並說明若針仍插在布中為何不宜推布。"
+      "level": "Elementary School",
+      "objective": "Can identify the handwheel, connecting rod, needle, rotary hook, and feed dog, and describe how one stitch is completed using an observable sequence of movements.",
+      "prerequisites": "Can distinguish circular rotation from up-and-down and back-and-forth movement, and describe events in sequence.",
+      "lesson": "Turn the handwheel slowly and observe how continuous rotation is converted by the eccentric cam and connecting rod into the needle’s up-and-down motion. As the needle rises, the rotary hook catches the loop formed by the upper thread. The feed dog pushes the fabric forward a short distance only when the needle is out of the fabric.",
+      "activity": "Build an observation model without a sharp needle, using a cardboard handwheel, paper connecting rod, and sliding paper needle bar. Record the movements of the handwheel, needle bar, and feed dog frame by frame.",
+      "challenge": "Draw a four-frame cycle diagram and label the needle descending, rising, the rotary hook catching the thread, and the feed dog advancing. Explain why the fabric should not be fed while the needle is still inserted in it."
     },
     {
-      "level": "國中",
-      "objective": "能以一轉一循環的簡化假設，運用比例計算針距、縫紉頻率與平均送料速度，並解釋送布時序。",
-      "prerequisites": "理解距離、時間、速度與比例，能代入公式並檢查單位。",
-      "lesson": "若每一主軸循環都完成一次送料，平均送料速度等於每循環針距乘以每秒循環數。以假設針距 2 mm、頻率 2 cycle/s 計算，平均速度為 4 mm/s。這是週期平均值，因為送布齒不是整個循環都向前移動。",
-      "activity": "用紙尺標定模型每次送料距離，手動完成 10 個循環並量測總位移，再除以循環數，比較測量針距與計算平均速度。",
-      "challenge": "若針距維持不變而循環頻率加倍，預測平均送料速度如何改變；再列出布料打滑可能使預測失準的理由。"
+      "level": "Middle School",
+      "objective": "Can use proportional calculations under the simplified assumption of one cycle per revolution to calculate stitch length, sewing frequency, and average feed speed, and explain feed timing.",
+      "prerequisites": "Understands distance, time, speed, and ratios; can substitute values into formulas and check units.",
+      "lesson": "If each main-shaft cycle completes one feed, average feed speed equals the stitch length per cycle multiplied by the number of cycles per second. For an assumed stitch length of 2 mm and a frequency of 2 cycle/s, the average speed is 4 mm/s. This is a cycle average because the feed dog does not move forward throughout the entire cycle.",
+      "activity": "Mark the model’s feed distance per cycle with a paper ruler. Manually complete 10 cycles and measure the total displacement, then divide by the number of cycles. Compare the measured stitch length with the calculated average speed.",
+      "challenge": "Predict how the average feed speed changes if the cycle frequency doubles while the stitch length remains constant. Then list reasons why fabric slippage might make the prediction inaccurate."
     },
     {
-      "level": "高中",
-      "objective": "能以三角函數和曲柄滑塊位置模型描述偏心凸輪角度與針桿位移的非線性關係，並以圖表比較位置與角度。",
-      "prerequisites": "熟悉正弦、餘弦、角度與弧度、座標圖，以及平方根與代數代入。",
-      "lesson": "針桿位置不必假設為均勻上下移動；剛性曲柄—連桿模型給出 x(θ) = r cos θ + √(l² − r² sin² θ)。從上止點量起的位移為 y(θ) = r + l − x(θ)，而連桿長度有限使其運動通常不等同單純正弦波。計算多個主軸角度的 y 值並繪圖，可辨認上下行程與極值。",
-      "activity": "選用明示為假設的 r、l 數值，以表格計算 0°、45°、90°、135°、180° 的針桿位移，繪製角度—位移圖並標出上、下止點。",
-      "challenge": "比較長連桿極限 l ≫ r 時的位移曲線與有限連桿曲線，說明近似簡諧運動在何種條件下較合理，以及在止點附近可能有哪些差異。"
+      "level": "High School",
+      "objective": "Can use trigonometric functions and a slider-crank position model to describe the nonlinear relationship between eccentric-cam angle and needle-bar displacement, and compare position and angle in a graph.",
+      "prerequisites": "Familiar with sine, cosine, degrees and radians, coordinate plots, square roots, and algebraic substitution.",
+      "lesson": "Needle-bar position need not be assumed to vary uniformly up and down. The rigid crank–connecting-rod model gives x(θ) = r cos θ + √(l² − r² sin² θ). Displacement measured from top dead center is y(θ) = r + l − x(θ), and the finite connecting-rod length means its motion is generally not a pure sine wave. Calculate y at several main-shaft angles and plot the results to identify the upward and downward strokes and the extrema.",
+      "activity": "Choose explicitly assumed values for r and l. Use a table to calculate needle-bar displacement at 0°, 45°, 90°, 135°, and 180°, plot an angle–displacement graph, and mark top and bottom dead center.",
+      "challenge": "Compare the displacement curve in the long-connecting-rod limit l ≫ r with the curve for a finite connecting-rod length. Explain under what conditions the simple harmonic motion approximation is more reasonable and what differences may occur near the dead centers."
     },
     {
-      "level": "大學",
-      "objective": "能以向量閉合與微積分分析曲柄滑塊運動，連結位置、速度、加速度、主軸輸入功率與機械負載。",
-      "prerequisites": "具備微積分、平面向量、牛頓力學與功率及單位分析基礎。",
-      "lesson": "將曲柄與連桿的向量閉合投影到滑塊方向，可導出針桿位置式；對 θ 作時間微分並使用 dθ/dt = ω，即可求針桿速度與加速度。手輪輸入瞬時功率可用 P = τω 表示，但工作循環中 τ 會隨針刺布料、勾線及摩擦負載改變。挑線桿與旋梭的協調則應視為同一主軸相位下的多機構運動，而非互不相關的獨立動作。",
-      "activity": "在自訂 r、l、ω 條件下，從位置式數值微分或解析微分取得速度曲線，並與理想正弦近似比較；另繪製一循環的概念相位圖，標示針、挑線桿、旋梭與送布齒的工作區段。",
-      "challenge": "建立包含等效慣性、針桿負載及摩擦的簡化功率平衡，指出哪些力矩或相位資料必須實測，才能由手輪輸入推估循環中的能量流。"
+      "level": "University",
+      "objective": "Can analyze slider-crank motion using vector loop closure and calculus, linking position, velocity, acceleration, main-shaft input power, and mechanical loads.",
+      "prerequisites": "Has a foundation in calculus, planar vectors, Newtonian mechanics, power, and dimensional analysis.",
+      "lesson": "Projecting the vector loop closure of the crank and connecting rod onto the slider direction yields the needle-bar position equation. Differentiating with respect to time and using dθ/dt = ω gives the needle-bar velocity and acceleration. Instantaneous handwheel input power can be expressed as P = τω, but τ varies during the working cycle as the needle pierces the fabric, the thread is taken up, and frictional loads act. The coordination of the take-up lever and rotary hook should be treated as the motion of multiple mechanisms under the same main-shaft phase, rather than as unrelated independent actions.",
+      "activity": "For specified values of r, l, and ω, obtain a velocity curve by numerical or analytical differentiation of the position equation and compare it with an ideal sine approximation. Also plot a conceptual phase diagram for one cycle, indicating the operating intervals of the needle, take-up lever, rotary hook, and feed dog.",
+      "challenge": "Develop a simplified power balance that includes equivalent inertia, needle-bar loads, and friction. Identify which torque or phase data must be measured to estimate energy flow during the cycle from the handwheel input."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次參數、數值方法與系統辨識評估簡化機構模型對實際同步運動的適用範圍。",
-      "prerequisites": "具備機構學、常微分方程、數值分析、量測誤差與基本實驗設計知識。",
-      "lesson": "曲柄滑塊幾何可用連桿比 λ = r/l 無因次化，藉以比較不同尺度模型的運動波形；小 λ 時忽略高階幾何效應較合理，但仍須檢查誤差是否符合研究目的。可用編碼器量測主軸角度、位移感測器量測針桿行程，再以數值微分或狀態空間方法估計運動與相位。真實縫線循環還受線材張力、接觸、間隙及布料滑移影響，單一剛體模型無法完整涵蓋。",
-      "activity": "規劃低速安全台架量測，以角度—位移同步資料擬合 r、l 等幾何參數，將資料分為校準與驗證組，繪製殘差並估算量測不確定度。",
-      "challenge": "設計一套可辨識旋梭勾線相位與針桿位置關係的數值流程，說明取樣頻率、相位基準及間隙造成的參數混淆，並提出敏感度分析。"
+      "level": "Graduate School",
+      "objective": "Can use dimensionless parameters, numerical methods, and system identification to assess the range of applicability of a simplified mechanism model to actual synchronized motion.",
+      "prerequisites": "Has knowledge of mechanism theory, ordinary differential equations, numerical analysis, measurement error, and basic experimental design.",
+      "lesson": "Slider-crank geometry can be nondimensionalized using the connecting-rod ratio λ = r/l to compare motion waveforms across models of different scales. For small λ, neglecting higher-order geometric effects is more reasonable, but the error must still be checked against the research objective. An encoder can measure main-shaft angle and a displacement sensor can measure needle-bar travel; numerical differentiation or state-space methods can then be used to estimate motion and phase. Actual sewing cycles are also affected by thread tension, contact, clearance, and fabric slippage; a single rigid-body model cannot fully capture these effects.",
+      "activity": "Plan a low-speed, safe test-rig measurement. Fit geometric parameters such as r and l to synchronized angle–displacement data, divide the data into calibration and validation sets, plot residuals, and estimate measurement uncertainty.",
+      "challenge": "Design a numerical procedure to identify the relationship between rotary-hook catching phase and needle-bar position. Explain how sampling frequency, phase reference, and clearance can cause parameter confounding, and propose a sensitivity analysis."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證的縫紉機運動學或多體動力學研究問題，並以實驗、模型比較及不確定度分析界定結論。",
-      "prerequisites": "具備機構動力學、系統辨識與研究方法經驗，並能閱讀量測不確定度及模型驗證結果。",
-      "lesson": "可延伸研究方向包括柔性連桿與間隙對針桿相位的影響、線材張力與旋梭勾線事件的耦合，或布料滑移對每循環送料量的影響。研究者可比較剛體曲柄滑塊模型、含接觸的多體模型與同步感測資料，並以可重複的實驗條件檢驗各模型在不同轉速範圍的預測能力。研究結論應報告參數辨識的不確定度、感測器校準、模型偏差及適用邊界，而不把單一示意尺寸當成普遍實機資料。",
-      "activity": "撰寫一頁研究計畫，選擇一個可量測的同步或送料問題，制定角度、位移、送料量的同步採樣方案，並預先規劃模型驗證、重複試驗與不確定度傳播。",
-      "challenge": "提出至少兩種可競爭的機構假說，設計能區分它們的實驗或觀測量，並說明若結果不符預測，如何修正模型而非過度外推。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate a testable research question in sewing-machine kinematics or multibody dynamics, and use experiments, model comparisons, and uncertainty analysis to define the scope of the conclusions.",
+      "prerequisites": "Experience in mechanism dynamics, system identification, and research methods, with the ability to interpret measurement uncertainty and model validation results.",
+      "lesson": "Potential extensions include studying how flexible links and backlash affect needle-bar phase, how thread tension couples with the rotary hook’s thread-catching event, or how fabric slippage affects feed per cycle. Researchers can compare a rigid-body slider-crank model, a multibody model with contact, and synchronized sensor data, then use repeatable experimental conditions to test each model’s predictive capability across different speed ranges. Research findings should report parameter-identification uncertainty, sensor calibration, model bias, and limits of applicability, rather than treating a single illustrative dimension as representative of real machines in general.",
+      "activity": "Write a one-page research proposal on a measurable synchronization or feeding problem. Develop a synchronized sampling plan for angle, displacement, and feed amount, and plan in advance for model validation, repeated trials, and uncertainty propagation.",
+      "challenge": "Propose at least two competing mechanism hypotheses, design experiments or identify observable quantities that can distinguish between them, and explain how you would revise the model if the results do not match the predictions, rather than extrapolating beyond the evidence."
     }
   ]
 }

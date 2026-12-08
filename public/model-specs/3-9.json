@@ -1,15 +1,15 @@
 {
   "id": "3-9",
   "chapter": 3,
-  "chapterTitle": "工廠生產機械",
-  "name": "碎紙機",
-  "detail": "聚焦常見電動辦公碎紙機的橫向切割機構，以可拆解的概念機械原理模型呈現紙張由入口被齒形切刀咬入、剪切並排出碎片的因果流程。外殼以局部剖視呈現，清楚顯示切刀軸、嚙合齒形刀片、傳動齒輪與紙張路徑；不呈現未確認的特定廠牌內部細節。",
-  "modelFamily": "電動雙軸齒形刀片碎紙機（切割機構剖視教學模型）",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Factory Production Machinery",
+  "name": "Paper Shredder",
+  "detail": "Focus on the cross-cutting mechanism of a common electric office paper shredder, presented as a conceptual mechanical-principle model that can be disassembled. Show the causal sequence in which paper is drawn in by toothed cutters at the inlet, sheared, and discharged as shreds. Use a partial cutaway of the housing to clearly show the cutter shafts, intermeshing toothed blades, drive gears, and paper path; do not depict unverified internal details of any specific brand.",
+  "modelFamily": "Electric Dual-Shaft Toothed-Blade Paper Shredder (Cutting-Mechanism Sectional Teaching Model)",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "frame",
-      "label": "機架與入口導槽",
+      "label": "Frame and Inlet Guide",
       "geometry": "panel",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#536273",
-      "function": "承托軸承與切刀組，入口導槽將紙張導向兩根切刀軸的咬合區；以開放剖面避免遮住內部機構。"
+      "function": "Supports the bearings and cutter assembly. The inlet guide directs paper toward the nip between the two cutter shafts; use an open section to avoid obscuring the internal mechanism."
     },
     {
       "id": "upper_shaft",
-      "label": "上切刀軸",
+      "label": "Upper Cutter Shaft",
       "geometry": "rod",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0.7
       ],
       "color": "#8796A5",
-      "function": "承載上排交錯排列的切刀，並由側端齒輪帶動旋轉；軸線沿左右方向，與下切刀軸平行。"
+      "function": "Carries the upper row of staggered cutters and is driven to rotate by a gear at its end; its axis runs left to right, parallel to the lower cutter shaft."
     },
     {
       "id": "lower_shaft",
-      "label": "下切刀軸",
+      "label": "Lower Cutter Shaft",
       "geometry": "rod",
       "position": [
         0,
@@ -71,11 +71,11 @@
         -0.7
       ],
       "color": "#718191",
-      "function": "承載下排切刀，與上軸反向轉動；兩軸間隙及刀片交錯使紙張受剪切而非單純被壓扁。"
+      "function": "Carries the lower row of cutters and rotates in the opposite direction to the upper shaft. The clearance between the shafts and the staggered blades shear the paper rather than simply flattening it."
     },
     {
       "id": "cutters",
-      "label": "交錯齒形切刀組",
+      "label": "Staggered Toothed Cutter Assembly",
       "geometry": "gear",
       "position": [
         0,
@@ -93,11 +93,11 @@
         1.35
       ],
       "color": "#C3CCD4",
-      "function": "代表固定在兩軸上的多片齒形圓盤刀，刀齒沿軸向交錯；旋轉時抓住紙張並在相鄰刀刃間形成剪切。"
+      "function": "Represents multiple toothed disc cutters fixed to the two shafts, with their teeth staggered along the shafts. As they rotate, they grip the paper and create shearing action between adjacent cutting edges."
     },
     {
       "id": "drive_gears",
-      "label": "同步反轉齒輪",
+      "label": "Synchronized Counter-Rotating Gears",
       "geometry": "gear",
       "position": [
         1.82,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#D89A42",
-      "function": "分別連接兩根切刀軸端部並互相嚙合，將驅動轉矩傳給兩軸且使其相向咬紙、反向旋轉。"
+      "function": "Connected to the ends of the two cutter shafts and meshing with each other, they transmit drive torque to both shafts, causing them to draw paper inward at the nip and rotate in opposite directions."
     },
     {
       "id": "motor",
-      "label": "電動馬達",
+      "label": "Electric Motor",
       "geometry": "cylinder",
       "position": [
         -1.78,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#4F86A6",
-      "function": "將電能轉為旋轉機械能，經傳動連接驅動同步反轉齒輪及切刀軸；模型僅示意與刀軸的傳動關係。"
+      "function": "Converts electrical energy into rotational mechanical energy and drives the synchronized counter-rotating gears and cutter shafts through a transmission connection. The model only illustrates the transmission relationship with the cutter shafts."
     },
     {
       "id": "paper",
-      "label": "待切紙張",
+      "label": "Paper to Be Shredded",
       "geometry": "panel",
       "position": [
         0,
@@ -159,11 +159,11 @@
         0.2
       ],
       "color": "#F2E7C9",
-      "function": "沿入口導槽送入兩軸咬合區的物料；在動畫中向下移動並被刀齒牽引，作為物料流的可視化示意。"
+      "function": "Material fed along the inlet guide into the nip between the two shafts. In the animation, it moves downward and is pulled in by the cutter teeth, serving as a visualization of material flow."
     },
     {
       "id": "shreds",
-      "label": "切碎紙條",
+      "label": "Shredded Paper Strips",
       "geometry": "belt",
       "position": [
         0,
@@ -181,29 +181,29 @@
         0.2
       ],
       "color": "#E5D9B9",
-      "function": "表示紙張通過切刀後形成的碎片，沿切割區下方落入收集方向；此簡化形體不代表特定切粒尺寸。"
+      "function": "Represents the shreds produced after the paper passes through the cutters, falling below the cutting zone in the direction of collection. This simplified shape does not represent any specific shred size."
     }
   ],
   "energyPath": [
-    "電能輸入馬達，馬達產生旋轉轉矩。",
-    "馬達的旋轉經傳動連接傳至軸端同步齒輪。",
-    "互相嚙合的齒輪使兩根平行切刀軸相向咬紙並反向旋轉。",
-    "切刀齒抓取紙張，刀刃間的相對運動形成剪切力。",
-    "紙張被切成碎片並在重力及刀片推出作用下向下排出。"
+    "Electrical energy is supplied to the motor, which produces rotational torque.",
+    "The motor's rotation is transmitted through the drive connection to the synchronized gears at the shaft ends.",
+    "The meshing gears cause the two parallel cutter shafts to draw paper inward at the nip and rotate in opposite directions.",
+    "The cutter teeth grip the paper, and relative motion between the cutting edges produces shearing force.",
+    "The paper is cut into shreds, which are discharged downward by gravity and the blades' pushing action."
   ],
-  "principle": "碎紙機將電能轉為馬達的旋轉，再由嚙合齒輪同步驅動兩根平行刀軸反向旋轉。兩軸上的齒形圓盤刀彼此交錯，紙張進入時被刀齒抓住並拉入；相鄰刀刃間的相對運動產生剪切，將連續紙面分割成條狀或更細碎片。刀軸反轉方向必須使入口處的兩側刀面都朝咬合間隙帶紙向內，碎片則由切割區下方離開。",
+  "principle": "A paper shredder converts electrical energy into motor rotation, then uses meshing gears to drive two parallel cutter shafts in synchronization and in opposite directions. The toothed disc cutters on the two shafts are staggered. As paper enters, the cutter teeth grip and pull it in; relative motion between adjacent cutting edges produces shearing action, dividing the continuous sheet into strips or smaller shreds. The shafts must rotate in directions that make the cutter faces on both sides of the inlet carry the paper inward toward the nip, while the shreds exit below the cutting zone.",
   "animationStages": [
     {
-      "title": "待機與紙張對準",
-      "explanation": "馬達與刀軸停止，紙張位於入口導槽上方；示意物料尚未進入切刀咬合區。",
+      "title": "Standby and Paper Alignment",
+      "explanation": "The motor and cutter shafts are stopped, and the paper is positioned above the inlet guide; the material has not yet entered the cutter nip.",
       "activeParts": [
         "frame",
         "paper"
       ]
     },
     {
-      "title": "馬達啟動與同步反轉",
-      "explanation": "馬達輸出旋轉，軸端齒輪嚙合傳動，使上下刀軸以相反方向轉動，入口處刀齒共同將紙張往內牽引。",
+      "title": "Motor Start and Synchronized Counter-Rotation",
+      "explanation": "The motor produces rotation, and the gears at the shaft ends mesh to drive the upper and lower cutter shafts in opposite directions. At the inlet, the cutter teeth work together to pull the paper inward.",
       "activeParts": [
         "motor",
         "drive_gears",
@@ -213,8 +213,8 @@
       ]
     },
     {
-      "title": "刀齒咬入並剪切",
-      "explanation": "紙張進入交錯刀片之間，刀齒抓持物料；兩軸相對運動使紙張在相鄰刃口處受剪切而分離。",
+      "title": "Teeth Grip and Shear the Paper",
+      "explanation": "The paper enters between the staggered blades, whose teeth grip the material. The relative motion of the two shafts shears the paper at adjacent cutting edges, separating it.",
       "activeParts": [
         "paper",
         "upper_shaft",
@@ -224,8 +224,8 @@
       ]
     },
     {
-      "title": "碎片排出並回到待機",
-      "explanation": "已分離的碎片由切刀帶離咬合區並向下排出；停止進紙後，機構可停轉，等待下一張紙。",
+      "title": "Shreds Discharged and System Returns to Standby",
+      "explanation": "The separated shreds are carried away from the nip by the cutters and discharged downward. Once feeding stops, the mechanism can stop rotating and wait for the next sheet.",
       "activeParts": [
         "shreds",
         "cutters",
@@ -292,160 +292,160 @@
     "shreds"
   ],
   "learningObjectives": [
-    "指出入口導槽、平行刀軸、交錯齒形刀片及同步齒輪各自的功能。",
-    "說明馬達如何經齒輪帶動兩刀軸反向旋轉，並解釋入口刀面為何能把紙張帶入。",
-    "描述紙張由導入、刀齒抓取、刃口剪切到碎片向下排出的完整物料流程。"
+    "Identify the function of each of the following: the inlet guide, parallel cutter shafts, staggered toothed blades, and synchronized gears.",
+    "Explain how the motor drives the two cutter shafts in opposite directions through the gears, and why the cutter faces at the inlet can draw the paper in.",
+    "Describe the complete material flow: from feeding the paper in, to the cutter teeth gripping it, the cutting edges shearing it, and the shreds being discharged downward."
   ],
-  "studyQuestion": "若上下刀軸改成同方向旋轉，入口處的紙張牽引與剪切流程會如何改變？請以齒輪傳動方向、刀齒相對運動及紙張受力說明。",
-  "caveat": "此為用於教學的概念工程模型，以常見雙軸交錯齒形刀片碎紙原理呈現，不對應特定品牌或型號的實際內部結構。刀片以基礎幾何簡化，碎紙形態及軸齒細節為示意；不可據此推定實機尺寸、安全防護、馬達規格或製造參數。",
+  "studyQuestion": "If the upper and lower cutter shafts were changed to rotate in the same direction, how would the paper-drawing and shearing process at the inlet change? Explain in terms of the gear-drive directions, relative motion of the cutter teeth, and forces on the paper.",
+  "caveat": "This is a conceptual engineering model for teaching that illustrates the common shredding principle of dual shafts with staggered toothed blades. It does not correspond to the actual internal structure of any specific brand or model. The blades use simplified basic geometry, and the shred shapes and shaft-tooth details are illustrative; do not use this model to infer actual machine dimensions, safety guards, motor specifications, or manufacturing parameters.",
   "mathCourse": {
     "id": "3-9",
-    "title": "碎紙機",
+    "title": "Paper Shredder",
     "equations": [
       {
-        "name": "外嚙合齒輪角速度比",
+        "name": "External Gear Angular Velocity Ratio",
         "equation": "ω₂ / ω₁ = −N₁ / N₂",
         "variables": [
           {
             "symbol": "ω₁",
-            "meaning": "主動齒輪及其所連刀軸的角速度",
+            "meaning": "Angular velocity of the driving gear and its attached cutter shaft",
             "unit": "rad/s"
           },
           {
             "symbol": "ω₂",
-            "meaning": "從動齒輪及其所連刀軸的角速度；負號代表與主動軸方向相反",
+            "meaning": "Angular velocity of the driven gear and its attached cutter shaft; the negative sign indicates a direction opposite to the driving shaft",
             "unit": "rad/s"
           },
           {
             "symbol": "N₁",
-            "meaning": "主動齒輪齒數",
-            "unit": "1（無因次）"
+            "meaning": "Number of teeth on the driving gear",
+            "unit": "1 (dimensionless)"
           },
           {
             "symbol": "N₂",
-            "meaning": "從動齒輪齒數",
-            "unit": "1（無因次）"
+            "meaning": "Number of teeth on the driven gear",
+            "unit": "1 (dimensionless)"
           }
         ],
-        "assumptions": "適用於理想外嚙合、齒形相容且無滑動的齒輪，兩軸角速度比由齒數決定；齒隙、彈性變形、摩擦、負載造成的轉速波動及非齒輪傳動段均未納入。符號方向須以各軸一致定義的正方向表示，實際碎紙機的齒數與速度未由此概念模型指定。",
+        "assumptions": "Applies to ideal external meshing gears with compatible tooth profiles and no slipping. The angular velocity ratio of the two shafts is determined by the numbers of teeth. Gear backlash, elastic deformation, friction, load-induced speed fluctuations, and any non-gear transmission stages are not included. The sign convention must use consistently defined positive directions for each shaft. The actual gear tooth counts and speeds of a paper shredder are not specified by this conceptual model.",
         "workedExample": {
-          "question": "教學假設主動齒輪有 24 齒、從動齒輪有 36 齒，主動軸角速度為 +3.0 rad/s。理想外嚙合下從動軸角速度為何？",
+          "question": "For a teaching example, assume the driving gear has 24 teeth, the driven gear has 36 teeth, and the angular velocity of the driving shaft is +3.0 rad/s. What is the angular velocity of the driven shaft under ideal external meshing?",
           "steps": [
-            "代入齒數比：ω₂ / ω₁ = −24 / 36 = −2/3。",
-            "計算 ω₂ = 3.0 × (−2/3) = −2.0 rad/s；負號表示反向旋轉。"
+            "Substitute the tooth-count ratio: ω₂ / ω₁ = −24 / 36 = −2/3.",
+            "Calculate ω₂ = 3.0 × (−2/3) = −2.0 rad/s; the negative sign indicates rotation in the opposite direction."
           ],
-          "answer": "從動軸角速度為 −2.0 rad/s，即速率 2.0 rad/s 且轉向相反。此為教學假設值，不代表特定設備規格。"
+          "answer": "The angular velocity of the driven shaft is −2.0 rad/s, meaning a speed of 2.0 rad/s in the opposite direction. This is an assumed teaching value and does not represent the specifications of any particular machine."
         }
       },
       {
-        "name": "旋轉機械功率與轉矩",
+        "name": "Power and Torque in Rotating Machinery",
         "equation": "P = τₘ ω",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "軸上傳遞的機械功率",
+            "meaning": "Mechanical power transmitted by the shaft",
             "unit": "W"
           },
           {
             "symbol": "τₘ",
-            "meaning": "馬達或傳動軸輸出的轉矩",
+            "meaning": "Torque output by the motor or transmission shaft",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "角速度大小",
+            "meaning": "Magnitude of angular velocity",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "適用於定軸旋轉，且轉矩與角速度取同一軸、同一時刻；若轉矩或轉速隨時間變化，應逐時分析或求平均功率。這是軸端機械功率，不等於馬達電功率；忽略齒輪、軸承及刀片的損失時才可將輸入功率視為輸出功率，故不可用於推定未提供的實機馬達參數。",
+        "assumptions": "Applies to fixed-axis rotation, with torque and angular velocity referring to the same shaft and instant. If torque or rotational speed varies over time, analyze the power at each instant or calculate the average power. This is mechanical power at the shaft output, not the motor's electrical power. Input power can be treated as output power only when losses in gears, bearings, and blades are ignored; therefore, this equation cannot be used to infer motor parameters that have not been provided for an actual machine.",
         "workedExample": {
-          "question": "某教學用旋轉軸在某一工作點輸出轉矩 0.80 N·m，角速度大小為 5.0 rad/s。軸端機械功率是多少？",
+          "question": "At a particular operating point, a teaching-example rotating shaft outputs a torque of 0.80 N·m and has an angular velocity magnitude of 5.0 rad/s. What is the mechanical power at the shaft?",
           "steps": [
-            "使用 P = τₘω，代入 P = (0.80 N·m)(5.0 rad/s)。",
-            "計算 P = 4.0 N·m·rad/s；弧度為無因次，因此單位為 W。"
+            "Use P = τₘω and substitute P = (0.80 N·m)(5.0 rad/s).",
+            "Calculate P = 4.0 N·m·rad/s; radians are dimensionless, so the unit is W."
           ],
-          "answer": "軸端機械功率為 4.0 W。這組數值僅供公式練習，並非特定碎紙機的性能資料。"
+          "answer": "The mechanical power at the shaft is 4.0 W. These values are for practicing the equation only and are not performance data for any particular paper shredder."
         }
       },
       {
-        "name": "紙材平均剪應力模型",
+        "name": "Average Shear Stress Model for Paper",
         "equation": "τₛ = Fₛ / Aₛ",
         "variables": [
           {
             "symbol": "τₛ",
-            "meaning": "受剪區的平均剪應力",
-            "unit": "Pa（N/m²）"
+            "meaning": "Average shear stress in the sheared region",
+            "unit": "Pa(N/m²)"
           },
           {
             "symbol": "Fₛ",
-            "meaning": "作用於所選剪切面的切向合力",
+            "meaning": "Resultant tangential force acting on the selected shear plane",
             "unit": "N"
           },
           {
             "symbol": "Aₛ",
-            "meaning": "所選剪切面的有效面積",
+            "meaning": "Effective area of the selected shear plane",
             "unit": "m²"
           }
         ],
-        "assumptions": "這是以均勻分布應力近似的材料力學模型，適合說明刀刃附近紙材受剪的基本關係；真實紙張為各向異性、分層且含水率與纖維方向會影響破壞，刀刃接觸亦高度局部化，因此該平均值不等於局部峰值，也不能單獨預測切割力或碎片尺寸。例題的力與面積是自訂教學值，不是設備參數。",
+        "assumptions": "This mechanics-of-materials model approximates the stress as uniformly distributed and is suitable for explaining the basic relationship for paper sheared near a blade. Real paper is anisotropic and layered, and its failure is affected by moisture content and fiber direction. Blade contact is also highly localized, so this average value is not the local peak stress and cannot, by itself, predict cutting force or fragment size. The force and area in the example are assumed teaching values, not equipment parameters.",
         "workedExample": {
-          "question": "假設一個簡化的紙材剪切面上切向力為 12 N，有效受剪面積為 3.0 × 10⁻⁶ m²。平均剪應力是多少？",
+          "question": "Assume a tangential force of 12 N acts on a simplified paper shear plane with an effective sheared area of 3.0 × 10⁻⁶ m². What is the average shear stress?",
           "steps": [
-            "代入 τₛ = Fₛ/Aₛ：τₛ = 12 N ÷ (3.0 × 10⁻⁶ m²)。",
-            "計算 τₛ = 4.0 × 10⁶ N/m²；由 1 Pa = 1 N/m²，換算為 4.0 MPa。"
+            "Substitute into τₛ = Fₛ/Aₛ: τₛ = 12 N ÷ (3.0 × 10⁻⁶ m²).",
+            "Calculate τₛ = 4.0 × 10⁶ N/m²; since 1 Pa = 1 N/m², this converts to 4.0 MPa."
           ],
-          "answer": "簡化模型的平均剪應力為 4.0 × 10⁶ Pa（4.0 MPa）。此結果只對題設的假設受剪面成立，不是特定紙張或碎紙機的實測值。"
+          "answer": "The average shear stress in the simplified model is 4.0 × 10⁶ Pa (4.0 MPa). This result applies only to the assumed shear plane in the problem; it is not a measured value for any particular paper or paper shredder."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出入口導槽、兩根刀軸、交錯刀片、齒輪、馬達與碎紙出口，並用自己的話描述紙張如何被帶入及剪開。",
-        "prerequisites": "能觀察物件的轉動與移動，並分辨紙張進入前和變成碎片後的狀態。",
-        "lesson": "先觀察模型中平行刀軸與交錯刀片，追蹤紙張由入口向下移動的路徑。再觀察兩個嚙合齒輪，發現它們帶動的刀軸方向相反，而入口側刀齒把紙張帶向咬合區。刀刃相對移動時，紙張在局部被剪開，碎片從下方離開。",
-        "activity": "用兩個可旋轉紙盤代表齒輪、兩支平行紙筒代表刀軸，慢慢轉動紙盤並用紙條標示入口處兩軸如何相向帶紙；全程只操作紙模型，不接觸真實刀具。",
-        "challenge": "畫出紙張從入口到碎片出口的三格流程圖，並在圖上標明馬達、齒輪和刀片各自做了什麼。"
+        "level": "Elementary School",
+        "objective": "Can identify the feed chute, two cutter shafts, intermeshing blades, gears, motor, and shred outlet, and describe in their own words how paper is drawn in and sheared.",
+        "prerequisites": "Can observe objects rotating and moving, and distinguish the paper before it enters from the fragments after shredding.",
+        "lesson": "First, observe the parallel cutter shafts and intermeshing blades in the model, and trace the path of the paper as it moves downward from the inlet. Then observe the two meshing gears and notice that they drive the cutter shafts in opposite directions, while the blade teeth on the inlet side draw the paper toward the meshing region. As the blades move relative to one another, the paper is sheared locally, and the fragments exit from below.",
+        "activity": "Use two rotatable paper disks to represent gears and two parallel paper tubes to represent cutter shafts. Slowly turn the disks and use a strip of paper to show how the two shafts draw paper toward each other at the inlet. Operate only the paper model throughout; do not touch real blades.",
+        "challenge": "Draw a three-panel flow diagram showing the paper's path from the inlet to the fragment outlet, and label what the motor, gears, and blades each do."
       },
       {
-        "level": "國中",
-        "objective": "能用外嚙合齒輪齒數比解釋刀軸反向轉動與速度比例，並以功率等於轉矩乘角速度代入簡單數值。",
-        "prerequisites": "具備比例、負號、單位換算及力的基本概念，已能辨識角速度與轉矩是不同物理量。",
-        "lesson": "把一對同步齒輪視為理想外嚙合，齒數較多的一側在同一時間轉過的角度較小，兩軸方向相反。使用 ω₂/ω₁ = −N₁/N₂ 做比例計算，並以 P = τₘω 認識旋轉軸的機械功率。以 τₛ = Fₛ/Aₛ 描述剪切面平均受力密度，注意剪應力不是刀軸轉矩。",
-        "activity": "用不同齒數的紙製齒輪或齒數圖卡，記錄轉動方向與每圈對應關係；另以教師提供的假設轉矩、角速度及受剪面積，分別計算軸功率與平均剪應力並標出 SI 單位。",
-        "challenge": "若齒輪齒數相同與不相同，分別預測兩刀軸的速率比與方向；說明為何只知道轉速比，仍不足以知道紙張所受的剪切力。"
+        "level": "Middle School",
+        "objective": "Can use the tooth-count ratio of external gears to explain the reverse rotation and speed ratio of the cutter shafts, and substitute simple values into power equals torque times angular velocity.",
+        "prerequisites": "Understands ratios, negative signs, unit conversions, and basic force concepts, and can distinguish angular velocity from torque as different physical quantities.",
+        "lesson": "Treat a pair of synchronized gears as ideal external gears: the gear with more teeth rotates through a smaller angle in the same amount of time, and the two shafts turn in opposite directions. Use ω₂/ω₁ = −N₁/N₂ to calculate the ratio, and use P = τₘω to understand the mechanical power of a rotating shaft. Use τₛ = Fₛ/Aₛ to describe the average force per unit area on a shear plane, noting that shear stress is not cutter-shaft torque.",
+        "activity": "Use paper gears with different numbers of teeth or gear-tooth-count cards to record the direction of rotation and the correspondence between rotations. Also use teacher-provided assumed values for torque, angular velocity, and shear-plane area to calculate shaft power and average shear stress separately, and label the SI units.",
+        "challenge": "For gears with equal and unequal tooth counts, respectively, predict the speed ratio and direction of the two cutter shafts. Explain why knowing only the speed ratio is not enough to determine the shearing force on the paper."
       },
       {
-        "level": "高中",
-        "objective": "能整理齒輪運動比、功率與平均剪應力的代數關係，並用表格或圖表分析改變假設參數對碎紙機概念模型的影響。",
-        "prerequisites": "熟悉比例式、代數移項、科學記號、向量正負號及力、功率、面積等量的 SI 單位。",
-        "lesson": "將角速度視為帶方向的量，依齒輪齒數比推得從動軸轉向與速率，並用轉速—齒數比圖表檢查反比關係。以 P = τₘω 比較固定功率假設下轉矩與角速度的變化，但指出此比較不包含效率與負載變化。最後用 τₛ = Fₛ/Aₛ 建立剪切面的平均應力估算，討論接觸面積定義改變時的限制。",
-        "activity": "建立試算表，將齒數比、假設軸速、假設軸轉矩及剪切面積分欄輸入，繪製速率比與從動齒輪齒數的關係圖，並對每一列進行單位檢查。",
-        "challenge": "在固定主動軸轉速的假設下，比較兩種齒數比對從動軸速率的影響；再提出至少兩項未納入的實際因素，說明它們可能如何改變紙張的進料或剪切結果。"
+        "level": "High School",
+        "objective": "Can organize the algebraic relationships for gear motion ratios, power, and average shear stress, and use tables or charts to analyze how changing assumed parameters affects the conceptual paper-shredder model.",
+        "prerequisites": "Familiar with ratios, algebraic rearrangement, scientific notation, vector signs, and SI units for quantities such as force, power, and area.",
+        "lesson": "Treat angular velocity as a directed quantity, derive the driven shaft's direction and speed from the gear tooth-count ratio, and use a speed-versus-tooth-count-ratio chart to check the inverse relationship. Use P = τₘω to compare changes in torque and angular velocity under a fixed-power assumption, while noting that this comparison does not include changes in efficiency or load. Finally, use τₛ = Fₛ/Aₛ to estimate the average stress on a shear plane and discuss the limitations when the definition of contact area changes.",
+        "activity": "Create a spreadsheet with separate columns for the gear ratio, assumed shaft speed, assumed shaft torque, and shear-plane area. Plot the relationship between speed ratio and the number of teeth on the driven gear, and check the units in every row.",
+        "challenge": "Assuming a fixed driving-shaft speed, compare how two gear ratios affect the speed of the driven shaft. Then identify at least two actual factors not included in the model and explain how they might change paper feeding or shearing outcomes."
       },
       {
-        "level": "大學",
-        "objective": "能以向量與微積分描述刀軸旋轉、齒輪功率傳遞及局部剪切，並建立包含效率與物料路徑的初階工程模型。",
-        "prerequisites": "具備微積分、平面剛體運動、工程力學、材料力學及基本能量守恆知識。",
-        "lesson": "以角速度向量描述平行刀軸的反向旋轉，並由理想齒輪約束建立兩軸角位移、角速度的負比例關係。對定軸旋轉使用 P = τₘω，若納入傳動效率 η，則可將輸出功率建模為輸入功率乘以 η，但需明確標示效率為待測參數。以平均剪應力作為紙材局部剪切的粗略指標，並指出真實刀刃的應力場需考慮接觸幾何、材料非均質及破壞演化。",
-        "activity": "繪製電能輸入、馬達軸、齒輪、雙刀軸與紙張物料流的系統方塊圖，為每個界面標出可量測的轉速、轉矩或紙張位移，並用自訂假設值完成量綱一致性檢查。",
-        "challenge": "提出一個可計算的控制體模型，說明如何由軸端機械功率估算切割區可用功率；列出至少三個需實測、不能由概念剖視圖直接推定的參數。"
+        "level": "University",
+        "objective": "Can describe cutter-shaft rotation, gear power transmission, and localized shearing using vectors and calculus, and develop an introductory engineering model that includes efficiency and material flow.",
+        "prerequisites": "Has a foundational understanding of calculus, planar rigid-body motion, engineering mechanics, mechanics of materials, and basic conservation of energy.",
+        "lesson": "Use angular velocity vectors to describe the opposite rotation of parallel cutter shafts, and derive the negative proportional relationship between the angular displacements and angular velocities of the two shafts from the ideal gear constraint. For fixed-axis rotation, use P = τₘω. If transmission efficiency η is included, output power can be modeled as input power multiplied by η, but the efficiency must be clearly identified as a parameter to be measured. Use average shear stress as a rough indicator of localized shearing in paper, noting that the stress field at a real blade must account for contact geometry, material heterogeneity, and the evolution of failure.",
+        "activity": "Draw a system block diagram of electrical energy input, motor shaft, gears, twin cutter shafts, and paper material flow. Label measurable rotational speed, torque, or paper displacement at each interface, and use assumed values to check dimensional consistency.",
+        "challenge": "Propose a calculable control-volume model explaining how to estimate the power available in the cutting zone from shaft mechanical power. List at least three parameters that must be measured and cannot be inferred directly from a conceptual cross-sectional diagram."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析與數值方法連結齒輪運動、瞬態負載和紙材剪切，並規劃從量測資料辨識概念模型參數的流程。",
-        "prerequisites": "具備連續介質或材料力學、數值計算、實驗設計、誤差傳播與系統動態分析基礎。",
-        "lesson": "從齒輪運動比與功率平衡出發，辨識齒隙、轉動慣量和負載波動造成理想定常模型偏差的機制。建立無因次群時，可選角速度比、功率係數或應力比作為比較量，但需先界定特徵尺度與材料性質，避免把不同紙材直接視為等效。以時間序列量測辨識有效效率或等效剪切負載，並用數值方法檢查模型在進紙啟動與切割瞬間的適用性。",
-        "activity": "使用安全的低負載教學平台或既有資料，設計同步記錄軸角速度與輸入／輸出功率的方案；對量測訊號估算平均值、波動與不確定度，並比較理想齒輪比和實測比值。",
-        "challenge": "提出一個能區分傳動損失與切割負載變動的系統辨識方法，說明所需訊號、模型參數、驗證資料及主要不確定度來源。"
+        "level": "Graduate School",
+        "objective": "Can connect gear motion, transient loads, and paper shearing through dimensional analysis and numerical methods, and plan a process for identifying conceptual-model parameters from measurement data.",
+        "prerequisites": "Has a foundation in continuum mechanics or mechanics of materials, numerical computation, experimental design, error propagation, and system dynamics analysis.",
+        "lesson": "Starting from the gear motion ratio and power balance, identify the mechanisms by which gear backlash, rotational inertia, and load fluctuations cause deviations from the ideal steady-state model. In constructing dimensionless groups, angular velocity ratio, power coefficient, or stress ratio may be selected as comparison quantities, but characteristic scales and material properties must first be defined to avoid treating different papers as equivalent. Use time-series measurements to identify effective efficiency or equivalent shearing load, and use numerical methods to check the model's applicability during feed startup and at the instant of cutting.",
+        "activity": "Using a safe, low-load teaching platform or existing data, design a scheme to synchronously record shaft angular velocity and input/output power. Estimate the mean, fluctuations, and uncertainty of the measured signals, and compare the ideal gear ratio with the measured ratio.",
+        "challenge": "Propose a system-identification method that can distinguish transmission losses from variations in cutting load. Explain the required signals, model parameters, validation data, and main sources of uncertainty."
       },
       {
-        "level": "博士",
-        "objective": "能界定碎紙切割機構中齒輪傳動、非定常接觸與紙材破壞之間的研究問題，並設計可重現且具不確定度評估的驗證路徑。",
-        "prerequisites": "具備旋轉機械、接觸力學或紙材力學的研究能力，並能進行實驗設計、模型驗證及不確定度分析。",
-        "lesson": "可從理想齒輪速度約束與功率關係，延伸探討齒隙、彈性扭轉與時變切割負載如何耦合成刀軸速度波動。對紙張則可研究纖維方向、層間結構與含水狀態如何影響有效剪切面及破壞起始，避免將平均剪應力模型誤當完整破壞定律。研究可選擇解析模型、有限元素、資料驅動辨識或混合方法，並以獨立量測資料檢驗可辨識性與外推界限。",
-        "activity": "撰寫一頁研究設計，明確列出可檢驗假說、可觀測量、校準與重複試驗安排、誤差傳播途徑及模型失效判據；研究操作限於合規安全的教學／實驗設備。",
-        "challenge": "提出一個可延伸的研究方向，例如刀刃接觸幾何與紙材各向異性對剪切負載波動的耦合，並說明如何以控制變因、獨立重複試驗及不確定度區間驗證結論；此為研究選項而非唯一學習或研究路徑。"
+        "level": "Doctoral Level",
+        "objective": "Can define research questions concerning the interactions among gear transmission, non-steady contact, and paper failure in a paper shredder cutting mechanism, and design a reproducible validation pathway that includes uncertainty assessment.",
+        "prerequisites": "Has research capabilities in rotating machinery, contact mechanics, or paper mechanics, and can conduct experimental design, model validation, and uncertainty analysis.",
+        "lesson": "Can extend ideal gear-speed constraints and power relationships to investigate how backlash, elastic torsion, and time-varying cutting loads couple to produce cutter-shaft speed fluctuations. For paper, research can examine how fiber orientation, interlayer structure, and moisture condition affect the effective shear plane and failure initiation, avoiding the misinterpretation of an average shear-stress model as a complete failure law. Research may use analytical models, finite element methods, data-driven identification, or hybrid methods, and test identifiability and extrapolation limits using independent measurement data.",
+        "activity": "Write a one-page research design that clearly lists testable hypotheses, observable quantities, calibration and replicate-trial arrangements, error-propagation pathways, and criteria for model failure. Research activities must be limited to compliant, safe instructional or laboratory equipment.",
+        "challenge": "Propose an extensible research direction, such as the coupling between blade-contact geometry and paper anisotropy in shaping shear-load fluctuations, and explain how to validate conclusions through controlled variables, independent replicate trials, and uncertainty intervals. This is a research option, not the only learning or research pathway."
       }
     ]
   }

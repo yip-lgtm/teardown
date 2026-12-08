@@ -1,15 +1,15 @@
 {
   "id": "3-6",
   "chapter": 3,
-  "chapterTitle": "工廠生產機械",
-  "name": "製茶機",
-  "detail": "以可視化的連續式烏龍茶初製概念線展示鮮葉由進料、熱風萎凋、揉捻、滾筒殺菁至出料的物料路徑。以透明化示意外殼呈現內部功能，八個零件各自承擔不同工序或傳動功能；模型側重加工因果，不指定特定廠牌或產線尺寸。",
-  "modelFamily": "連續式茶葉初製概念加工線",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Factory Production Machinery",
+  "name": "Tea Processing Machine",
+  "detail": "Use a visualized concept line for continuous primary oolong tea processing to show the material path of fresh leaves from feeding, hot-air withering, and rolling to drum fixation and discharge. A transparent schematic enclosure reveals the internal functions, with eight components each performing a different process or transmission function. The model focuses on processing cause and effect and does not specify a particular brand or production-line dimensions.",
+  "modelFamily": "Conceptual Continuous Tea Primary-Processing Line",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "feed_hopper",
-      "label": "鮮葉進料斗",
+      "label": "Fresh-Leaf Feed Hopper",
       "geometry": "box",
       "position": [
         -2.25,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#6B8E23",
-      "function": "承接人工或上游輸送來的鮮葉，將葉片集中導入輸送帶；寬口避免把茶葉誤表現成液體進料。"
+      "function": "Receives fresh leaves supplied manually or by upstream conveying equipment and directs them onto the conveyor belt. The wide opening avoids misrepresenting tea leaves as a liquid feed."
     },
     {
       "id": "conveyor",
-      "label": "網帶式萎凋輸送帶",
+      "label": "Mesh-Belt Withering Conveyor",
       "geometry": "belt",
       "position": [
         -1.05,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#596B5D",
-      "function": "以緩慢連續輸送讓薄層鮮葉通過萎凋區；網帶允許下方熱風接觸葉層，輸送方向由進料斗朝揉捻段。"
+      "function": "Slow, continuous conveying moves a thin layer of fresh leaves through the withering zone. The mesh belt allows hot air from below to contact the leaf layer; conveying proceeds from the feed hopper toward the rolling section."
     },
     {
       "id": "hot_air_plenum",
-      "label": "萎凋熱風箱",
+      "label": "Withering Hot-Air Chamber",
       "geometry": "box",
       "position": [
         -1,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#D8793B",
-      "function": "位於網帶下方提供溫和、均勻的熱風，使葉片水分逐步散失並變得柔軟；不是直接燃燒茶葉的火箱。"
+      "function": "Located below the mesh belt, it supplies gentle, even hot air so the leaves gradually lose moisture and become soft. It is not a firebox that directly burns the tea leaves."
     },
     {
       "id": "roller_pair",
-      "label": "揉捻滾筒組",
+      "label": "Rolling Drum Assembly",
       "geometry": "cylinder",
       "position": [
         0.55,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#71808A",
-      "function": "承接萎凋葉並以受控轉動與擠壓促使葉片捲曲、細胞破碎，讓茶汁附著於葉面；示意滾筒揉捻而非磨成粉。"
+      "function": "Receives withered leaves and uses controlled rotation and compression to curl the leaves and break their cells, allowing tea juice to adhere to the leaf surfaces. The illustration depicts drum rolling, not grinding the leaves into powder."
     },
     {
       "id": "drive_motor",
-      "label": "傳動馬達",
+      "label": "Drive Motor",
       "geometry": "cylinder",
       "position": [
         0.45,
@@ -115,11 +115,11 @@
         0.65
       ],
       "color": "#3E5968",
-      "function": "將電能轉為軸的旋轉機械能，經傳動連接帶動揉捻滾筒；不直接接觸或加熱茶葉。"
+      "function": "Converts electrical energy into rotational mechanical energy at the shaft, which is transmitted through a drive connection to turn the rolling drum. It does not directly contact or heat the tea leaves."
     },
     {
       "id": "roaster_drum",
-      "label": "滾筒殺菁機",
+      "label": "Drum Fixation Machine",
       "geometry": "cylinder",
       "position": [
         2,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#B85C38",
-      "function": "接收揉捻後茶葉並在旋轉翻動中受熱，快速鈍化氧化相關酵素以固定製程狀態；與前段萎凋的溫和失水目的不同。"
+      "function": "Receives the rolled tea leaves and heats them as they tumble in rotation, rapidly deactivating oxidation-related enzymes to stabilize the process state. Its purpose differs from the gentle moisture loss of the preceding withering stage."
     },
     {
       "id": "heat_source",
-      "label": "殺菁加熱源",
+      "label": "Fixation Heat Source",
       "geometry": "box",
       "position": [
         2,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#E49B35",
-      "function": "向滾筒提供殺菁所需熱能，熱量傳至筒壁及翻動的茶葉；示意受控熱源，未限定燃氣、電熱或蒸汽等實際配置。"
+      "function": "Supplies the thermal energy required for fixation to the drum; heat is transferred to the drum wall and tumbling tea leaves. The illustration shows a controlled heat source and does not specify an actual configuration such as gas, electric heating, or steam."
     },
     {
       "id": "discharge_chute",
-      "label": "出料導槽",
+      "label": "Discharge Chute",
       "geometry": "panel",
       "position": [
         2.55,
@@ -181,21 +181,21 @@
         0.65
       ],
       "color": "#9C7653",
-      "function": "將完成殺菁的熱茶葉導出至後續攤涼或乾燥工序；呈現固體茶葉的重力出料，不代表本模型包含後段乾燥設備。"
+      "function": "Guides the hot leaves after fixation to subsequent cooling or drying processes. It shows gravity discharge of solid tea leaves and does not imply that the model includes downstream drying equipment."
     }
   ],
   "energyPath": [
-    "外部電源 → 傳動馬達：電能轉為旋轉機械能，驅動揉捻滾筒；本概念配置未指定實際電控細節。",
-    "傳動馬達 → 揉捻滾筒組：軸系傳遞扭矩，使滾筒以轉動擠壓茶葉，而非由熱源帶動。",
-    "熱源 → 滾筒殺菁機 → 茶葉：熱能傳入筒體並作用於翻動茶葉，快速完成殺菁。",
-    "鮮葉進料斗 → 網帶式萎凋輸送帶：物料依序移動；下方熱風箱供熱促進葉片溫和失水與萎凋。",
-    "萎凋葉 → 揉捻滾筒組 → 滾筒殺菁機 → 出料導槽：茶葉依工序前進，完成揉捻及殺菁後排出。"
+    "External power supply → drive motor: electrical energy is converted into rotational mechanical energy to drive the rolling drum; the actual electrical control details are not specified in this conceptual configuration.",
+    "Drive motor → rolling drum assembly: the shaft system transmits torque so the drum rotates and compresses the tea leaves, rather than being driven by the heat source.",
+    "Heat source → drum fixation machine → tea leaves: thermal energy is transferred into the drum and acts on the tumbling leaves to complete fixation rapidly.",
+    "Fresh-leaf feed hopper → mesh-belt withering conveyor: material moves in sequence; the hot-air chamber below supplies heat to promote gentle moisture loss and withering of the leaves.",
+    "Withered leaves → rolling drum assembly → drum fixation machine → discharge chute: the tea leaves proceed through the steps and are discharged after rolling and fixation."
   ],
-  "principle": "製茶初製是依序改變茶葉狀態的加工流程，不是單一機器一次完成。鮮葉先薄層輸送並接受溫和熱風，逐步失水、萎凋而增加柔軟度；之後揉捻滾筒以機械擠壓和翻動使葉片捲曲、細胞受損，利於茶汁釋出；再送入受熱旋轉筒殺菁，藉快速加熱鈍化酵素、抑制後續氧化，最後由導槽排出。熱風萎凋與高溫殺菁的目的、位置及作用不同；物料流向、馬達傳動和熱能傳遞亦須分辨。",
+  "principle": "Primary tea processing is a sequence of operations that changes the state of the tea leaves; it is not completed all at once by a single machine. Fresh leaves are first conveyed in a thin layer and exposed to gentle hot air, gradually losing moisture and withering to become more pliable. Next, mechanical compression and tumbling in the rolling drum curl the leaves and damage their cells, helping release the tea juice. The leaves are then sent into a heated rotating drum for fixation, where rapid heating deactivates enzymes and inhibits subsequent oxidation, before the leaves are discharged through a chute. Hot-air withering and high-temperature fixation differ in purpose, location, and effect. The material flow, motor drive, and heat transfer must also be distinguished.",
   "animationStages": [
     {
-      "title": "進料與薄層萎凋",
-      "explanation": "鮮葉由進料斗落到網帶，沿產線向揉捻段移動；熱風箱向上供熱，使葉片緩慢散失部分水分。",
+      "title": "Feeding and Thin-Layer Withering",
+      "explanation": "Fresh leaves fall from the feed hopper onto the mesh belt and move along the production line toward the rolling section. The hot-air chamber supplies heat upward, allowing the leaves to lose some moisture gradually.",
       "activeParts": [
         "feed_hopper",
         "conveyor",
@@ -203,24 +203,24 @@
       ]
     },
     {
-      "title": "機械揉捻",
-      "explanation": "萎凋後茶葉離開網帶進入揉捻滾筒；馬達輸出旋轉扭矩，滾筒翻動並擠壓茶葉，使其捲曲且細胞受損。",
+      "title": "Mechanical Rolling",
+      "explanation": "After withering, the tea leaves leave the mesh belt and enter the rolling drum. The motor outputs rotational torque, and the drum tumbles and compresses the leaves, causing them to curl and their cells to be damaged.",
       "activeParts": [
         "drive_motor",
         "roller_pair"
       ]
     },
     {
-      "title": "旋轉受熱殺菁",
-      "explanation": "揉捻葉轉入殺菁筒；加熱源供熱，筒體翻動茶葉以增加受熱接觸，快速鈍化酵素。此段不是萎凋的緩慢乾燥。",
+      "title": "Rotary Heated Fixation",
+      "explanation": "The rolled leaves enter the fixation drum. The heat source supplies heat, and the drum tumbles the leaves to increase heat contact and rapidly deactivate enzymes. This stage is not the slow drying of withering.",
       "activeParts": [
         "heat_source",
         "roaster_drum"
       ]
     },
     {
-      "title": "重力出料",
-      "explanation": "完成殺菁的茶葉隨筒體出料端排出並滑入導槽，送往本模型範圍外的攤涼或後續乾燥工序。",
+      "title": "Gravity Discharge",
+      "explanation": "The tea leaves, after fixation, exit through the drum discharge end and slide into the chute, which sends them to cooling or subsequent drying processes outside the scope of this model.",
       "activeParts": [
         "roaster_drum",
         "discharge_chute"
@@ -295,160 +295,160 @@
     "discharge_chute"
   ],
   "learningObjectives": [
-    "依序指出進料、萎凋、揉捻、殺菁與出料，並描述茶葉的物料流向。",
-    "區分萎凋熱風與殺菁熱源的作用目的，說明前者溫和失水、後者快速鈍化酵素。",
-    "解釋馬達如何經機械傳動帶動揉捻滾筒，並區別機械能、熱能與茶葉物料流。"
+    "Identify feeding, withering, rolling, fixation, and discharge in sequence, and describe the material flow of the tea leaves.",
+    "Distinguish the purposes of the withering hot air and the fixation heat source, explaining that the former gently removes moisture while the latter rapidly deactivates enzymes.",
+    "Explain how the motor drives the rolling drum through mechanical transmission, and distinguish mechanical energy, thermal energy, and the tea-leaf material flow."
   ],
-  "studyQuestion": "若熱風箱停止供熱但網帶仍運轉，萎凋段會發生什麼變化？若揉捻滾筒仍由馬達轉動，為何不能因此說茶葉已完成殺菁？請分別以水分變化、機械作用與酵素鈍化解釋。",
-  "caveat": "此為教學用概念工程模型，將常見茶葉初製工序抽象為一條連續加工線；不同茶類、產地與設備會採用不同流程、機型及熱源配置。本模型不宣稱特定八件式整機或此精確排列是已存在的標準商品機，也未表示包含揉切、發酵、乾燥或精製等所有製茶工序；圖中幾何僅供結構與原理辨識，非實機尺寸或製造規格。",
+  "studyQuestion": "If the hot-air chamber stops supplying heat while the mesh belt continues to run, what changes occur in the withering stage? If the rolling drum continues to rotate under motor power, why can we not therefore say that the tea leaves have completed fixation? Explain separately in terms of moisture change, mechanical action, and enzyme deactivation.",
+  "caveat": "This is a conceptual engineering model for teaching that abstracts common primary tea-processing operations into a continuous processing line. Different types of tea, regions, and equipment use different processes, machine types, and heat-source configurations. This model does not claim that a specific eight-piece machine or this exact arrangement is an existing standard commercial machine, nor does it imply that it includes all tea-making operations such as cutting and tearing, fermentation, drying, or refining. The geometry in the illustration is for identifying structure and principles only, not actual machine dimensions or manufacturing specifications.",
   "mathCourse": {
     "id": "3-6",
-    "title": "製茶機",
+    "title": "Tea-processing machine",
     "equations": [
       {
-        "name": "網帶停留時間",
+        "name": "Conveyor-belt residence time",
         "equation": "t = L / v",
         "variables": [
           {
             "symbol": "t",
-            "meaning": "茶葉在網帶上的停留時間",
+            "meaning": "Residence time of tea leaves on the conveyor belt",
             "unit": "s"
           },
           {
             "symbol": "L",
-            "meaning": "萎凋區沿輸送方向的有效長度",
+            "meaning": "Effective length of the withering zone along the conveying direction",
             "unit": "m"
           },
           {
             "symbol": "v",
-            "meaning": "網帶輸送速度",
+            "meaning": "Conveyor-belt speed",
             "unit": "m·s⁻¹"
           }
         ],
-        "assumptions": "假設網帶以固定速度運轉，茶葉隨帶前進且忽略滑移，L 為有效處理區長度；若帶速改變、茶葉堆積滑動或路徑彎曲，需使用實際軌跡與速度積分。停留時間只描述通過時間，不單獨決定萎凋程度。",
+        "assumptions": "Assume the belt runs at a constant speed, the tea leaves move with the belt, and slippage is negligible; L is the effective processing-zone length. If belt speed changes, the leaves slide as they pile up, or the path is curved, use the actual trajectory and integrate over speed. Residence time describes only the time taken to pass through the zone; it does not by itself determine the degree of withering.",
         "workedExample": {
-          "question": "一條假想教學網帶的有效萎凋長度為 2.4 m，輸送速度為 0.030 m·s⁻¹，茶葉約停留多久？",
+          "question": "An imaginary instructional conveyor belt has an effective withering length of 2.4 m and a conveying speed of 0.030 m·s⁻¹. Approximately how long do the tea leaves remain on it?",
           "steps": [
-            "套用 t = L / v，代入 t = 2.4 m / 0.030 m·s⁻¹。",
-            "計算 2.4 / 0.030 = 80；長度除以速度的單位為秒。"
+            "Apply t = L / v and substitute t = 2.4 m / 0.030 m·s⁻¹.",
+            "Calculate 2.4 / 0.030 = 80; length divided by speed has units of seconds."
           ],
-          "answer": "停留時間為 80 s（約 1.33 min）。這是自訂示例，不代表特定設備設定。"
+          "answer": "The residence time is 80 s (about 1.33 min). This is a custom example and does not represent the settings of any specific equipment."
         }
       },
       {
-        "name": "茶葉受熱的顯熱估算",
+        "name": "Sensible-heat estimate for heating tea leaves",
         "equation": "Q = m cₚ ΔT",
         "variables": [
           {
             "symbol": "Q",
-            "meaning": "茶葉吸收的顯熱",
+            "meaning": "Sensible heat absorbed by the tea leaves",
             "unit": "J"
           },
           {
             "symbol": "m",
-            "meaning": "受熱茶葉質量",
+            "meaning": "Mass of the heated tea leaves",
             "unit": "kg"
           },
           {
             "symbol": "cₚ",
-            "meaning": "茶葉的定壓比熱容近似值",
+            "meaning": "Approximate constant-pressure specific heat capacity of the tea leaves",
             "unit": "J·kg⁻¹·K⁻¹"
           },
           {
             "symbol": "ΔT",
-            "meaning": "茶葉溫度變化量",
+            "meaning": "Temperature change of the tea leaves",
             "unit": "K"
           }
         ],
-        "assumptions": "此式估算溫度改變造成的顯熱，假設樣品可用單一平均溫度描述且比熱在該溫度範圍近似不變；忽略蒸發潛熱、筒壁蓄熱、熱風與環境散熱及溫度分布。萎凋或殺菁若有明顯水分蒸發，總熱需求不能只用此式表示；殺菁熱源也不等同萎凋熱風。",
+        "assumptions": "This equation estimates sensible heat resulting from a temperature change. It assumes that the sample can be described by a single average temperature and that its specific heat remains approximately constant over the temperature range. It neglects latent heat of evaporation, heat stored in the drum wall, heat loss from the hot air to the surroundings, and temperature gradients. If significant moisture evaporates during withering or fixation, the total heat requirement cannot be represented by this equation alone; the heat source for fixation is also not the same as the hot air used for withering.",
         "workedExample": {
-          "question": "假設一份 0.20 kg 教學用濕茶葉樣品，比熱近似取 3.5×10³ J·kg⁻¹·K⁻¹，平均升溫 10 K，顯熱估算值是多少？",
+          "question": "Suppose a 0.20 kg sample of wet tea leaves for instructional use has an approximate specific heat of 3.5×10³ J·kg⁻¹·K⁻¹ and an average temperature rise of 10 K. What is the estimated sensible heat?",
           "steps": [
-            "使用 Q = m cₚ ΔT，代入 Q = 0.20 kg × 3.5×10³ J·kg⁻¹·K⁻¹ × 10 K。",
-            "相乘得 Q = 7000 J；kg、kg⁻¹相消，K、K⁻¹相消，剩下 J。"
+            "Use Q = m cₚ ΔT and substitute Q = 0.20 kg × 3.5×10³ J·kg⁻¹·K⁻¹ × 10 K.",
+            "Multiplying gives Q = 7000 J; kg and kg⁻¹ cancel, as do K and K⁻¹, leaving J."
           ],
-          "answer": "顯熱約為 7.0×10³ J（7.0 kJ）。比熱與質量是本示例的假設值，非特定設備或茶葉實測資料。"
+          "answer": "The sensible heat is approximately 7.0×10³ J (7.0 kJ). The specific heat and mass are assumed values for this example, not measurements for specific equipment or tea leaves."
         }
       },
       {
-        "name": "揉捻滾筒旋轉功率關係",
+        "name": "Rotational power relationship for the rolling drum",
         "equation": "P = τ ω",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "軸輸出的機械功率",
+            "meaning": "Mechanical power delivered at the shaft",
             "unit": "W"
           },
           {
             "symbol": "τ",
-            "meaning": "傳至滾筒軸的扭矩",
+            "meaning": "Torque transmitted to the drum shaft",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "滾筒角速度",
+            "meaning": "Drum angular velocity",
             "unit": "rad·s⁻¹"
           }
         ],
-        "assumptions": "適用於軸上扭矩與角速度的瞬時功率；若扭矩和轉速隨時間變化，應逐時評估或取適當平均。此關係不包含馬達與傳動損失，也不能單憑功率推知茶葉受壓、揉捻品質或殺菁狀態。",
+        "assumptions": "This relationship applies to the instantaneous power associated with shaft torque and angular velocity. If torque and rotational speed vary over time, evaluate them over time or use an appropriate average. This relationship does not include motor or transmission losses, and power alone cannot indicate the pressure applied to the tea leaves, rolling quality, or fixation state.",
         "workedExample": {
-          "question": "假設教學模型中的揉捻滾筒軸扭矩為 1.5 N·m、角速度為 4.0 rad·s⁻¹，軸機械功率為何？",
+          "question": "Suppose the rolling-drum shaft in an instructional model has a torque of 1.5 N·m and an angular velocity of 4.0 rad·s⁻¹. What is the shaft's mechanical power?",
           "steps": [
-            "套用 P = τ ω，代入 P = 1.5 N·m × 4.0 rad·s⁻¹。",
-            "數值相乘為 6.0；rad 為無因次角度單位，N·m·s⁻¹ 等於 W。"
+            "Apply P = τ ω and substitute P = 1.5 N·m × 4.0 rad·s⁻¹.",
+            "Multiplying the values gives 6.0; rad is a dimensionless angular unit, and N·m·s⁻¹ is equivalent to W."
           ],
-          "answer": "軸機械功率為 6.0 W。這組數值僅為自訂計算示例，不代表真實製茶機性能。"
+          "answer": "The shaft's mechanical power is 6.0 W. These values are for a custom calculation example only and do not represent the performance of a real tea-processing machine."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能按進料斗、網帶萎凋、揉捻滾筒、殺菁筒和出料導槽的順序指出茶葉路徑，並分辨熱風與轉動的可觀察作用。",
-        "prerequisites": "能觀察物件移動方向，並用先後順序描述簡單流程。",
-        "lesson": "鮮葉由進料斗落到網帶，網帶把葉片送過下方熱風箱。熱風讓葉片逐步失水，揉捻滾筒靠轉動和擠壓改變葉形；後段受熱旋轉的殺菁筒則有不同目的。最後茶葉沿導槽排出，馬達提供揉捻滾筒所需的轉動。",
-        "activity": "用紙片代表茶葉、紙帶代表網帶，沿流程卡片移動紙片，並把熱風、馬達和出料分別配到正確部件。",
-        "challenge": "若網帶仍動但熱風箱停止供熱，描述茶葉仍會發生什麼、少了什麼；再說明揉捻滾筒轉動為何不等於已完成殺菁。"
+        "level": "Elementary School",
+        "objective": "Can identify the tea-leaf path in order through the feed hopper, conveyor-belt withering zone, rolling drum, fixation drum, and discharge chute, and distinguish the observable effects of hot air and rotation.",
+        "prerequisites": "Can observe the direction in which objects move and describe a simple process in sequence.",
+        "lesson": "Fresh leaves fall from the feed hopper onto the conveyor belt, which carries them over the hot-air box below. The hot air gradually removes moisture from the leaves. The rolling drum changes their shape through rotation and compression, while the heated, rotating fixation drum farther along the line serves a different purpose. Finally, the tea leaves exit along the chute, and the motor supplies the rotation required by the rolling drum.",
+        "activity": "Use paper pieces to represent tea leaves and a strip of paper to represent the conveyor belt. Move the paper pieces along process cards, then match hot air, the motor, and the discharge to the correct components.",
+        "challenge": "If the conveyor belt keeps moving but the hot-air box stops heating, describe what will still happen to the tea leaves and what will no longer happen. Then explain why rotation of the rolling drum does not mean fixation has been completed."
       },
       {
-        "level": "國中",
-        "objective": "能用比例與代入計算網帶停留時間，並以質量、比熱和溫升估算茶葉吸收的顯熱。",
-        "prerequisites": "理解距離、速度、時間的關係，能代入公式並處理公制單位。",
-        "lesson": "當有效輸送長度不變時，網帶速度愈快，停留時間愈短，可用 t = L / v 比較。受熱樣品的顯熱可用 Q = m cₚ ΔT 粗估，因此質量或溫升增加會使估算熱量按比例增加。殺菁過程若有水分蒸發，還需要考慮本式未包含的蒸發潛熱。",
-        "activity": "以自訂長度和帶速計算數組停留時間，製作速度對停留時間的表格，再用假設質量、比熱及溫升計算顯熱。",
-        "challenge": "比較將網帶速度加倍與將溫升加倍分別如何影響停留時間和顯熱，並指出哪項計算不能直接代表茶葉品質。"
+        "level": "Middle School",
+        "objective": "Can calculate conveyor-belt residence time using ratios and substitution, and estimate the sensible heat absorbed by tea leaves from their mass, specific heat, and temperature rise.",
+        "prerequisites": "Understands the relationship between distance, speed, and time; can substitute values into formulas and work with metric units.",
+        "lesson": "When the effective conveying length is unchanged, a higher belt speed means a shorter residence time, which can be compared using t = L / v. The sensible heat of a heated sample can be roughly estimated using Q = m cₚ ΔT; therefore, increasing the mass or temperature rise increases the estimated heat in proportion. If moisture evaporates during fixation, the latent heat of evaporation—which is not included in this equation—must also be considered.",
+        "activity": "Use custom lengths and belt speeds to calculate several residence times and create a table showing how speed affects residence time. Then calculate sensible heat using assumed mass, specific heat, and temperature rise.",
+        "challenge": "Compare how doubling the conveyor-belt speed and doubling the temperature rise affect residence time and sensible heat, respectively, and identify which calculation cannot directly represent tea quality."
       },
       {
-        "level": "高中",
-        "objective": "能整理公式變數、單位與比例圖表，並用旋轉功率關係連結馬達傳動與揉捻滾筒的機械作用。",
-        "prerequisites": "能進行代數移項、比例分析、基本單位換算及讀取座標圖。",
-        "lesson": "對固定長度，停留時間與帶速呈反比；把 t 對 1/v 作圖，在理想模型中可得到斜率為 L 的直線。揉捻滾筒軸功率由 P = τω 描述，扭矩或角速度增加時，在另一量不變的條件下功率按比例增加。這些式子分別描述物料通過、熱量估算與旋轉傳能，不能把某一式當成整段製程的品質預測式。",
-        "activity": "建立帶速—停留時間圖，另用數個自訂扭矩與角速度組合計算軸功率，檢查單位及固定變數下的比例關係。",
-        "challenge": "指出停留時間公式的反比假設何時不成立，並列出至少兩項會使實際茶葉受熱偏離均勻顯熱估算的因素。"
+        "level": "High School",
+        "objective": "Can organize formula variables, units, and proportionality plots, and use the rotational power relationship to connect the motor drive with the mechanical action of the rolling drum.",
+        "prerequisites": "Can rearrange algebraic equations, analyze proportional relationships, perform basic unit conversions, and read coordinate plots.",
+        "lesson": "For a fixed length, residence time is inversely proportional to belt speed; plotting t against 1/v gives a straight line with slope L in the ideal model. The rolling-drum shaft power is described by P = τω. If either torque or angular velocity increases while the other remains constant, power increases in proportion. These equations describe material transit, heat estimation, and rotational power transmission, respectively; none should be treated as a quality-prediction equation for the entire process.",
+        "activity": "Create a belt-speed–residence-time plot. Also calculate shaft power for several custom combinations of torque and angular velocity, checking the units and proportional relationships while holding one variable constant.",
+        "challenge": "Identify when the inverse-proportionality assumption in the residence-time formula does not hold, and list at least two factors that can cause actual tea-leaf heating to deviate from a uniform sensible-heat estimate."
       },
       {
-        "level": "大學",
-        "objective": "能以微分形式處理變速輸送及非均勻受熱，並建立包含物料、熱量與轉軸功率的工程控制體模型。",
-        "prerequisites": "具備微積分、向量或基本工程力學概念，理解質量守恆與能量守恆。",
-        "lesson": "若輸送速度沿位置改變，通過長度 L 的停留時間應寫為 t = ∫₀ᴸ dx/v(x)，而非直接取單一速度。若茶葉與筒壁、熱風之間存在溫度差，可用控制體能量平衡追蹤輸入熱、蓄熱、蒸發潛熱與散熱；Q = mcₚΔT 僅是其中的顯熱項。馬達軸的 P = τω 可與傳動效率及負載功率平衡連接，但概念模型沒有提供足以指定效率或實機負載的數據。",
-        "activity": "用分段速度資料數值積分估計網帶停留時間，並畫出含顯熱、蒸發與散熱項的殺菁區控制體能量流程圖。",
-        "challenge": "提出一個能區分萎凋熱風供熱與殺菁筒熱傳效應的量測配置，說明控制體邊界、量測量及主要誤差來源。"
+        "level": "University",
+        "objective": "Can use differential formulations to handle variable-speed conveying and nonuniform heating, and develop an engineering control-volume model incorporating material, heat, and shaft power.",
+        "prerequisites": "Has a background in calculus, vectors or basic engineering mechanics, and understands conservation of mass and energy.",
+        "lesson": "If conveying speed varies with position, the residence time over a length L should be written as t = ∫₀ᴸ dx/v(x), rather than calculated directly using a single speed. If temperature differences exist between the tea leaves, drum wall, and hot air, a control-volume energy balance can track heat input, heat storage, latent heat of evaporation, and heat loss; Q = mcₚΔT is only the sensible-heat term. The motor-shaft relationship P = τω can be connected to transmission efficiency and load-power balances, but the conceptual model does not provide enough data to specify efficiency or real-machine load.",
+        "activity": "Use piecewise speed data to numerically integrate and estimate conveyor-belt residence time, and draw a control-volume energy-flow diagram for the fixation zone that includes sensible heat, evaporation, and heat-loss terms.",
+        "challenge": "Propose a measurement setup that distinguishes the effects of hot-air heating in the withering zone from heat transfer in the fixation drum. Explain the control-volume boundary, measured quantities, and main sources of error."
       },
       {
-        "level": "研究所",
-        "objective": "能運用無因次分析、數值方法與系統辨識檢查簡化模型，並區分量測參數、估計參數和未知設備規格。",
-        "prerequisites": "具備傳熱傳質、數值分析及實驗資料處理基礎，能評估模型假設與量測不確定度。",
-        "lesson": "萎凋或殺菁的熱質傳可依問題建立無因次群，例如以對流與導熱競爭的努塞爾數、質量傳遞的舍伍德數及停留時間尺度比較，判斷集總模型是否足夠；其數值須由幾何、物性和邊界條件取得，不能由概念圖臆定。可用有限體積或有限差分法求解沿網帶位置和時間變化的溫濕度與含水狀態。系統辨識可由輸入熱風條件、帶速和出口觀測估計有效參數，但需檢查參數可辨識性及量測誤差。",
-        "activity": "以自訂合成資料建立一維熱傳—停留時間模型，進行網格敏感度測試，並比較估計參數在不同噪聲假設下的變化。",
-        "challenge": "設計一項參數可辨識性分析，判斷只量出口溫度是否足以同時估計有效傳熱係數與蒸發項，並提出可增加的量測。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to evaluate simplified models, and distinguish measured parameters, estimated parameters, and unknown equipment specifications.",
+        "prerequisites": "Has a foundation in heat and mass transfer, numerical analysis, and experimental data processing, and can assess model assumptions and measurement uncertainty.",
+        "lesson": "For heat and mass transfer during withering or fixation, dimensionless groups can be selected according to the problem—for example, the Nusselt number to compare convection with conduction, the Sherwood number for mass transfer, and residence-time scales. These can help determine whether a lumped model is sufficient. Their values must be obtained from geometry, material properties, and boundary conditions; they cannot be inferred from a conceptual diagram. Finite-volume or finite-difference methods can be used to solve for temperature, humidity, and moisture content as they vary with conveyor position and time. System identification can estimate effective parameters from input hot-air conditions, belt speed, and outlet observations, but parameter identifiability and measurement error must be checked.",
+        "activity": "Use custom synthetic data to build a one-dimensional heat-transfer–residence-time model, perform a grid-sensitivity test, and compare how estimated parameters change under different noise assumptions.",
+        "challenge": "Design a parameter-identifiability analysis to determine whether outlet temperature alone is sufficient to estimate both the effective heat-transfer coefficient and the evaporation term, and propose additional measurements."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的製茶初製機理研究問題，設計實驗或模型驗證策略，並量化不確定度及其對結論的影響。",
-        "prerequisites": "具備熱質傳、旋轉機械或製程建模的進階知識，並能規劃可重現的量測與統計分析。",
-        "lesson": "可延伸研究例如：薄層不均勻、葉片接觸與翻動如何共同影響萎凋失水及殺菁受熱均勻性；或馬達軸扭矩訊號能否作為揉捻負載狀態的非侵入式指標。研究應明確區分萎凋熱風、揉捻機械功與殺菁熱源的因果路徑，並以獨立量測驗證耦合模型。透過重複試驗、感測器校正、參數區間與敏感度分析，報告模型預測及結論的不確定度；研究方向可依問題和可用設備選擇，並無唯一學習或研究路徑。",
-        "activity": "撰寫一頁研究設計，定義可反駁的假說、控制變因、感測位置、重複次數的決定依據、基準模型及外部驗證資料。",
-        "challenge": "提出一個比較不同薄層或翻動條件下受熱均勻性的研究問題，規劃如何驗證模型、傳播量測不確定度，並說明哪些結果只能支持概念模型而不能外推為特定商品機性能。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions about the mechanisms of primary tea processing, design experiments or model-validation strategies, and quantify uncertainty and its impact on conclusions.",
+        "prerequisites": "Has advanced knowledge of heat and mass transfer, rotating machinery, or process modeling, and can plan reproducible measurements and statistical analyses.",
+        "lesson": "Possible extensions for further study include examining how uneven thin-layer distribution, blade contact, and turning jointly affect moisture loss during withering and heating uniformity during fixation; or whether motor-shaft torque signals can serve as a non-invasive indicator of the load state during rolling. The study should clearly distinguish the causal pathways of withering hot air, mechanical work during rolling, and the heat source used for fixation, and validate the coupled model through independent measurements. Using repeated trials, sensor calibration, parameter ranges, and sensitivity analysis, report the uncertainty in model predictions and conclusions. Research directions can be selected based on the question and available equipment; there is no single learning or research pathway.",
+        "activity": "Write a one-page research design that defines a falsifiable hypothesis, control variables, sensor locations, the rationale for determining the number of replicates, a baseline model, and external validation data.",
+        "challenge": "Propose a research question comparing heating uniformity under different thin-layer or turning conditions. Plan how to validate the model and propagate measurement uncertainty, and explain which results can support only a conceptual model rather than be extrapolated to the performance of a specific commercial machine."
       }
     ]
   }

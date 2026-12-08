@@ -1,15 +1,15 @@
 {
   "id": "6-9",
   "chapter": 6,
-  "chapterTitle": "戰爭機械",
-  "name": "無後座力砲",
-  "detail": "非功能性教育示意：以封閉外殼、承載架與抽象安全模組呈現無後座力武器概念的外觀及系統級物理平衡意象；不呈現可運作機構或內部構造。",
-  "modelFamily": "歷史軍事裝備外觀與力學概念示意",
-  "designStatus": "安全示意模型",
+  "chapterTitle": "War machinery",
+  "name": "Recoilless rifle",
+  "detail": "Non-functional educational illustration: presents the appearance and system-level concept of physical balance for a recoilless weapon using a closed casing, support frame, and abstract safety module; does not show operational mechanisms or internal construction.",
+  "modelFamily": "Illustration of the appearance and mechanics concepts of historical military equipment",
+  "designStatus": "Safety Schematic Model",
   "parts": [
     {
       "id": "tube-shell",
-      "label": "封閉管狀外殼",
+      "label": "Closed tubular casing",
       "geometry": "cylinder",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#52616B",
-      "function": "只代表裝備外部輪廓的封閉承載外殼；內部完全不建模，不具任何發射功能。"
+      "function": "A closed load-bearing casing representing only the equipment's external outline; the interior is not modeled at all, and it has no firing function."
     },
     {
       "id": "muzzle-cap",
-      "label": "前端封閉端蓋",
+      "label": "Closed front end cap",
       "geometry": "disc",
       "position": [
         2.3,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#83939B",
-      "function": "明確封閉外殼前端的視覺安全部件，避免模型被誤認為可用裝置。"
+      "function": "A visual safety component that clearly closes the front end of the casing, preventing the model from being mistaken for a usable device."
     },
     {
       "id": "rear-cap",
-      "label": "後端封閉端蓋",
+      "label": "Closed rear end cap",
       "geometry": "disc",
       "position": [
         -2.3,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#83939B",
-      "function": "封閉外殼後端的抽象端面；不表示任何排放、噴流或發射通道。"
+      "function": "An abstract end face closing the rear of the casing; it does not represent any discharge, jet, or firing passage."
     },
     {
       "id": "safety-band",
-      "label": "外部隔離環帶",
+      "label": "External isolation band",
       "geometry": "torus",
       "position": [
         0.15,
@@ -93,11 +93,11 @@
         0.75
       ],
       "color": "#D5A84A",
-      "function": "醒目的外部標記，代表隔離與危險識別管理；不代表內部機能零件。"
+      "function": "A conspicuous external marking representing isolation and hazard identification management; it does not represent an internal functional component."
     },
     {
       "id": "cradle",
-      "label": "承載鞍座",
+      "label": "Load-bearing saddle",
       "geometry": "box",
       "position": [
         0,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#35434C",
-      "function": "以簡化支承面表達裝備重量如何傳遞至支架，不包含可調整或瞄準機構。"
+      "function": "A simplified support surface illustrating how the equipment's weight is transferred to the support; it contains no adjustment or aiming mechanism."
     },
     {
       "id": "support-post",
-      "label": "支承立柱",
+      "label": "Support post",
       "geometry": "cylinder",
       "position": [
         0,
@@ -137,11 +137,11 @@
         0.65
       ],
       "color": "#697A83",
-      "function": "連接承載鞍座與底座，示意結構載荷向下傳遞。"
+      "function": "Connects the load-bearing saddle to the base, illustrating the downward transfer of structural load."
     },
     {
       "id": "base-foot",
-      "label": "穩定底座",
+      "label": "Stable base",
       "geometry": "box",
       "position": [
         0,
@@ -159,11 +159,11 @@
         -0.4
       ],
       "color": "#46545C",
-      "function": "提供靜態支承並將重量分散至地面；不代表可部署或操作的實物底架。"
+      "function": "Provides static support and distributes the weight to the ground; it does not represent a deployable or operable real-world mounting frame."
     },
     {
       "id": "status-panel",
-      "label": "安全狀態識別板",
+      "label": "Safety-status identification panel",
       "geometry": "panel",
       "position": [
         0.95,
@@ -181,19 +181,19 @@
         0.55
       ],
       "color": "#C65B45",
-      "function": "以純視覺面板表示安全標示與狀態資訊，不含感測、控制或操作介面。"
+      "function": "A purely visual panel representing safety labels and status information; it contains no sensing, control, or operation interface."
     }
   ],
   "energyPath": [
-    "本模型不儲存或釋放武器能量，亦沒有可運作的發射或排放路徑。",
-    "外部載荷由封閉管狀外殼傳至承載鞍座，再經支承立柱傳至穩定底座與地面。",
-    "安全狀態識別板只提供抽象的狀態標示概念，沒有訊號控制或瞄準功能。"
+    "This model does not store or release weapon energy, and it has no operational firing or discharge path.",
+    "External loads are transferred from the closed tubular casing to the load-bearing saddle, then through the support post to the stable base and the ground.",
+    "The safety-status identification panel only presents an abstract status-labeling concept; it has no signal control or aiming function."
   ],
-  "principle": "「無後座力」在概念層級指系統透過動量平衡降低傳至支承端的淨反作用，而非違反動量守恆；真實歷史裝備的實現涉及特定內部設計與危險操作，本示意不描述那些內容。此模型只用封閉外殼、承載架與支承底座展示一般載荷傳遞，不能運作，也不呈現可組裝內部結構。",
+  "principle": "At the conceptual level, “recoilless” means that a system reduces the net reaction transmitted to its support through momentum balance; it does not violate conservation of momentum. The implementation of real historical equipment involves specific internal designs and hazardous operation, which this illustration does not describe. This model uses only a closed casing, support frame, and support base to demonstrate general load transfer. It cannot operate and does not show an assemblable internal structure.",
   "animationStages": [
     {
-      "title": "靜態識別",
-      "explanation": "展示封閉外殼及醒目的隔離環帶；模型全程維持不可運作狀態。",
+      "title": "Static identification",
+      "explanation": "Shows the closed casing and conspicuous isolation band; the model remains non-operational at all times.",
       "activeParts": [
         "tube-shell",
         "safety-band",
@@ -201,8 +201,8 @@
       ]
     },
     {
-      "title": "外殼承載示意",
-      "explanation": "以微小非功能性脈動提示外殼作為承載結構的概念，不模擬發射、爆炸或內部作用。",
+      "title": "Casing load-bearing illustration",
+      "explanation": "Uses a slight non-functional pulse to suggest the concept of the casing as a load-bearing structure; it does not simulate firing, an explosion, or internal action.",
       "activeParts": [
         "tube-shell",
         "muzzle-cap",
@@ -210,8 +210,8 @@
       ]
     },
     {
-      "title": "載荷向支承傳遞",
-      "explanation": "視覺焦點由外殼移至承載鞍座與支承立柱，表達重量經支承結構向下傳遞。",
+      "title": "Load transfer to the support",
+      "explanation": "The visual focus shifts from the casing to the load-bearing saddle and support post, illustrating the downward transfer of weight through the support structure.",
       "activeParts": [
         "cradle",
         "support-post",
@@ -219,8 +219,8 @@
       ]
     },
     {
-      "title": "穩定與安全標示",
-      "explanation": "底座保持穩定，識別板顯示安全管理意象；不呈現任何武器操作循環。",
+      "title": "Stability and safety labeling",
+      "explanation": "The base remains stable, and the identification panel presents a safety-management concept; no weapon operating cycle is shown.",
       "activeParts": [
         "base-foot",
         "safety-band",
@@ -274,160 +274,160 @@
     "status-panel"
   ],
   "learningObjectives": [
-    "說明動量守恆的概念，並理解「無後座力」不代表沒有反作用或能量交換。",
-    "辨識外殼、承載鞍座、支承立柱與底座之間的載荷傳遞關係。",
-    "區分歷史武器的真實內部機制與本模型的不可運作安全示意範圍。"
+    "Explain the concept of conservation of momentum and understand that “recoilless” does not mean there is no reaction or energy exchange.",
+    "Identify the load-transfer relationship among the casing, load-bearing saddle, support post, and base.",
+    "Distinguish the actual internal mechanisms of historical weapons from the non-operational safety-illustration scope of this model."
   ],
-  "studyQuestion": "若只觀察本模型的外殼、承載鞍座、支承立柱與底座，載荷如何傳到地面？為何這個外觀示意不足以證明裝置真的「沒有反作用力」？",
-  "caveat": "本件是安全示意模型，封閉且不可運作；不是實物、可組裝設計或操作指南。動畫僅為教學視覺提示，無任何發射、引信、爆炸、導引或瞄準資訊。",
+  "studyQuestion": "If you observe only the casing, load-bearing saddle, support post, and base of this model, how is the load transferred to the ground? Why is this appearance-only illustration insufficient to prove that a device truly has “no reaction force”?",
+  "caveat": "This is a safety demonstration model: it is closed and non-operational; it is not a real object, an assemblable design, or an operating guide. The animation is only a visual teaching aid and contains no information about firing, fuzes, explosions, guidance, or aiming.",
   "mathCourse": {
     "id": "6-9",
-    "title": "無後座力砲（不可運作的外觀與力學概念示意）",
+    "title": "Recoilless gun (nonfunctional appearance and mechanics concept illustration)",
     "equations": [
       {
-        "name": "封閉系統動量守恆（一般物體互動模型）",
-        "equation": "Σpᵢ,初 = Σpᵢ,末；p = mv",
+        "name": "Conservation of momentum in a closed system (general object interaction model)",
+        "equation": "Σp_i,initial = Σp_i,final;p = mv",
         "variables": [
           {
             "symbol": "p",
-            "meaning": "物體的線動量",
+            "meaning": "Linear momentum of an object",
             "unit": "kg·m/s"
           },
           {
             "symbol": "m",
-            "meaning": "物體質量",
+            "meaning": "Mass of an object",
             "unit": "kg"
           },
           {
             "symbol": "v",
-            "meaning": "物體速度（含方向）",
+            "meaning": "Velocity of an object (including direction)",
             "unit": "m/s"
           }
         ],
-        "assumptions": "適用於所選系統在分析期間所受外力合衝量可忽略的情形；有顯著外力時，系統總動量改變。此式僅說明一般動量平衡，不描述任何武器內部機制或運作方式。",
+        "assumptions": "Applies when the net external impulse on the selected system is negligible during the analysis. If significant external forces act, the system’s total momentum changes. This equation illustrates only a general momentum balance; it does not describe any internal mechanism or operating principle of a weapon.",
         "workedExample": {
-          "question": "兩個在一維軌道上運動的教學小車，質量分別為 1.5 kg、2.0 kg，初速分別為 +0.8 m/s、−0.1 m/s。若互動後第一車速度為 +0.2 m/s，且外力衝量可忽略，第二車末速度為何？",
+          "question": "Two instructional carts move along a one-dimensional track. Their masses are 1.5 kg and 2.0 kg, and their initial velocities are +0.8 m/s and −0.1 m/s, respectively. If the first cart’s velocity after the interaction is +0.2 m/s and the external impulse is negligible, what is the second cart’s final velocity?",
           "steps": [
-            "初動量總和 = 1.5×0.8 + 2.0×(−0.1) = 1.0 kg·m/s。",
-            "末動量守恆：1.0 = 1.5×0.2 + 2.0v₂，所以 v₂ = 0.35 m/s。"
+            "Total initial momentum = 1.5×0.8 + 2.0×(−0.1) = 1.0 kg·m/s.",
+            "Momentum is conserved at the end: 1.0 = 1.5×0.2 + 2.0v₂, so v₂ = 0.35 m/s."
           ],
-          "answer": "第二車末速度為 +0.35 m/s；正號表示沿定義的正方向。這是自訂小車例題，並非特定裝備性能。"
+          "answer": "The second cart’s final velocity is +0.35 m/s; the positive sign indicates motion in the defined positive direction. This is a custom cart example, not the performance of any specific equipment."
         }
       },
       {
-        "name": "靜態支承的力平衡",
-        "equation": "ΣF = 0；N = mg（水平面、僅受重力與支承力時）",
+        "name": "Force equilibrium for a static support",
+        "equation": "ΣF = 0;N = mg(on a horizontal plane when acted on only by gravity and the support force)",
         "variables": [
           {
             "symbol": "F",
-            "meaning": "作用於物體的力",
+            "meaning": "Force acting on an object",
             "unit": "N"
           },
           {
             "symbol": "N",
-            "meaning": "支承面對物體的法向力",
+            "meaning": "Normal force exerted by the support surface on the object",
             "unit": "N"
           },
           {
             "symbol": "m",
-            "meaning": "受支承物體的質量",
+            "meaning": "Mass of the supported object",
             "unit": "kg"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度（例題採用的近似值）",
+            "meaning": "Gravitational acceleration (approximate value used in the example)",
             "unit": "m/s²"
           }
         ],
-        "assumptions": "只適用於靜止或加速度可忽略、水平支承且沒有其他垂直外力的簡化情形；斜面、振動、偏心載荷或多個接觸點須另作受力與力矩分析。例題中的 g 是通用教學近似值，不是模型或真實裝備參數。",
+        "assumptions": "Applies only to the simplified case of a stationary object or one with negligible acceleration, on a horizontal support, with no other vertical external forces. Inclined surfaces, vibration, eccentric loads, or multiple contact points require a separate force and moment analysis. The g used in the example is a general instructional approximation, not a parameter of any model or real equipment.",
         "workedExample": {
-          "question": "一個自訂教學示意物件質量為 3.2 kg，靜置於水平承載面；取 g = 9.8 m/s²。其重量及承載面法向力各為多少？",
+          "question": "A custom instructional object with a mass of 3.2 kg rests on a horizontal supporting surface; take g = 9.8 m/s². What are its weight and the normal force exerted by the surface?",
           "steps": [
-            "重量大小 W = mg = 3.2×9.8 = 31.36 N，方向向下。",
-            "靜態垂直力平衡要求 N − W = 0，因此 N = 31.36 N，方向向上。"
+            "Weight magnitude W = mg = 3.2×9.8 = 31.36 N, directed downward.",
+            "Static vertical force equilibrium requires N − W = 0, so N = 31.36 N, directed upward."
           ],
-          "answer": "重量為 31.36 N 向下，法向支承力為 31.36 N 向上；數值是自訂教學例，不代表實際裝備。"
+          "answer": "The weight is 31.36 N downward, and the normal support force is 31.36 N upward. These values are from a custom instructional example and do not represent actual equipment."
         }
       },
       {
-        "name": "平均正向應力（均勻載荷近似）",
+        "name": "Average normal stress (uniform-load approximation)",
         "equation": "σ̄ = F⊥ / A",
         "variables": [
           {
             "symbol": "σ̄",
-            "meaning": "承載截面的平均正向應力",
-            "unit": "Pa（N/m²）"
+            "meaning": "Average normal stress on the load-bearing cross-section",
+            "unit": "Pa(N/m²)"
           },
           {
             "symbol": "F⊥",
-            "meaning": "垂直於截面的合力",
+            "meaning": "Resultant force perpendicular to the cross-section",
             "unit": "N"
           },
           {
             "symbol": "A",
-            "meaning": "承載截面積",
+            "meaning": "Area of the load-bearing cross-section",
             "unit": "m²"
           }
         ],
-        "assumptions": "假設力均勻分布於已知截面，適合初步比較承載面平均應力；局部接觸、彎曲、缺口、材料非均質或動態衝擊會造成非均勻應力，不能由此式單獨判定安全性。",
+        "assumptions": "Assumes the force is uniformly distributed over a known cross-section and is suitable for preliminary comparisons of average stress on a supporting surface. Local contact, bending, notches, material inhomogeneity, or dynamic impact can cause nonuniform stress; this equation alone cannot determine safety.",
         "workedExample": {
-          "question": "自訂的靜態教學支承例中，某平整截面承受垂直力 120 N，截面積為 0.0060 m²。平均正向應力為何？",
+          "question": "In a custom static-support instructional example, a flat cross-section is subjected to a perpendicular force of 120 N and has an area of 0.0060 m². What is the average normal stress?",
           "steps": [
-            "確認單位為 SI：120 N 與 0.0060 m²。",
-            "σ̄ = 120 / 0.0060 = 20,000 Pa = 20 kPa。"
+            "Confirm the SI units: 120 N and 0.0060 m².",
+            "σ̄ = 120 / 0.0060 = 20,000 Pa = 20 kPa."
           ],
-          "answer": "平均正向應力為 2.0×10⁴ Pa（20 kPa）；這是自訂理想化例題，不是模型零件的材料或尺寸資料。"
+          "answer": "The average normal stress is 2.0×10⁴ Pa (20 kPa); this is a custom idealized example, not material or dimensional data for model components."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出封閉管狀外殼、承載鞍座、支承立柱與穩定底座，並用箭頭描述重量往地面傳遞。",
-        "prerequisites": "具備推、拉、重物下落等日常觀察經驗，能辨認上、下方向。",
-        "lesson": "這個模型是封閉且不可運作的外觀示意，端蓋與隔離環帶提醒我們它不是可操作裝置。把載荷想成物件受到的推壓，外殼的重量先由鞍座承接，再經立柱傳到底座與地面。支承力向上抵住重力，因此靜置時物件不會持續向下加速。",
-        "activity": "用紙盒、積木和硬紙板搭成外殼、鞍座、立柱與底座的抽象模型，在圖上以不同顏色箭頭標出重量向下與支承力向上。",
-        "challenge": "若拿掉底座而其他部分不變，指出載荷路徑在哪裡中斷，並說明為何這個外觀模型不能證明任何裝置沒有反作用。"
+        "level": "Elementary School",
+        "objective": "Can identify the enclosed tubular housing, load-bearing saddle, support column, and stable base, and use arrows to describe how the weight is transferred to the ground.",
+        "prerequisites": "Has everyday experience observing pushing, pulling, and falling objects, and can distinguish up from down.",
+        "lesson": "This model is an enclosed, nonfunctional appearance illustration; the end cap and isolation band remind us that it is not an operable device. Think of a load as a pushing force acting on an object: the housing’s weight is first carried by the saddle, then transferred through the column to the base and ground. The support force acts upward against gravity, so the object does not continue accelerating downward while at rest.",
+        "activity": "Build an abstract model of the housing, saddle, column, and base using a cardboard box, blocks, and cardstock. Use arrows in different colors on a diagram to show the weight acting downward and the support force acting upward.",
+        "challenge": "If the base is removed while all other parts remain unchanged, identify where the load path is interrupted and explain why this appearance model cannot prove that any device has no reaction."
       },
       {
-        "level": "國中",
-        "objective": "能以力平衡與比例推算簡化支承的重量及平均受力，並區分動量守恆與「沒有反作用」的誤解。",
-        "prerequisites": "會使用質量、速度、力與面積的 SI 單位，能代入簡單乘除式。",
-        "lesson": "靜止物體的合力為零；在水平面且只考慮重力和支承力時，N = mg。對相同總力而言，承載面積較大，平均應力 σ̄ = F⊥/A 較小。一般封閉系統的動量守恆描述系統整體的初末動量相等，並不表示每個物體都不受力或反作用消失。",
-        "activity": "使用教師提供的自訂質量與接觸面積數據，逐步計算重量、法向力及平均應力，再把結果標在外殼—鞍座—立柱—底座的載荷圖上。",
-        "challenge": "將支承面積加倍而保持同一載荷，計算平均應力如何改變；再用小車例子說明內力可以改變個別速度而不改變近似孤立系統的總動量。"
+        "level": "Middle School",
+        "objective": "Can use force equilibrium and proportional reasoning to estimate the weight and average force on a simplified support, and distinguish conservation of momentum from the misconception that there is “no reaction.”",
+        "prerequisites": "Can use SI units for mass, velocity, force, and area, and substitute values into simple multiplication and division equations.",
+        "lesson": "The net force on a stationary object is zero; on a horizontal surface, when considering only gravity and the support force, N = mg. For the same total force, a larger supporting area gives a smaller average stress, σ̄ = F⊥/A. Conservation of momentum in a general closed system means that the system’s total initial and final momentum are equal; it does not mean that individual objects experience no forces or that reactions disappear.",
+        "activity": "Using custom mass and contact-area data provided by the teacher, calculate the weight, normal force, and average stress step by step, then label the results on a housing–saddle–column–base load-path diagram.",
+        "challenge": "Double the supporting area while keeping the load unchanged, and calculate how the average stress changes. Then use the cart example to explain how internal forces can change individual velocities without changing the total momentum of an approximately isolated system."
       },
       {
-        "level": "高中",
-        "objective": "能建立一維受力與動量帳本，運用代數求未知量，並以圖表比較支承截面積與平均應力。",
-        "prerequisites": "熟悉向量正負號、牛頓第二定律、動量 p = mv 及線性圖表。",
-        "lesson": "先為支承物件畫自由體圖，靜態時令 ΣF = 0，動態時則須保留加速度項。對一般小車系統，將各物體的有向動量相加，只有外力衝量可忽略時才可令初末總動量相等。平均應力模型把截面視為受均勻正向載荷，可用 σ̄ 對 1/A 的直線關係檢查比例，但它不描述局部峰值。",
-        "activity": "以表格設定若干自訂的 F⊥ 與 A，計算 σ̄ 並繪製 σ̄ 對 1/A 圖；另用自由體圖檢查支承力與重量的方向及符號。",
-        "challenge": "設計一組自訂小車初末速度資料，使總動量相符，並說明若軌道摩擦不可忽略，應如何以外力衝量修正守恆式。"
+        "level": "High School",
+        "objective": "Can construct one-dimensional force and momentum accounts, use algebra to solve for unknowns, and compare supporting cross-sectional area with average stress using graphs.",
+        "prerequisites": "Familiar with vector signs, Newton’s second law, momentum p = mv, and linear graphs.",
+        "lesson": "First draw a free-body diagram for the supported object. For a static case, set ΣF = 0; for a dynamic case, retain the acceleration term. For a general cart system, add the signed momentum of each object; initial and final total momentum can be set equal only when the external impulse is negligible. The average-stress model treats the cross-section as subject to a uniform normal load. The linear relationship between σ̄ and 1/A can be used to check proportionality, but it does not describe local peaks.",
+        "activity": "Use a table of several custom values for F⊥ and A to calculate σ̄ and plot σ̄ against 1/A. Also use free-body diagrams to check the direction and sign of the support force and weight.",
+        "challenge": "Design a set of custom cart initial and final velocity data that conserves total momentum, and explain how to modify the conservation equation to account for external impulse if track friction is not negligible."
       },
       {
-        "level": "大學",
-        "objective": "能以向量動量平衡、支承自由體圖及截面應力模型，建構本示意模型載荷路徑的抽象工程分析。",
-        "prerequisites": "具備微積分入門、向量分解、牛頓力學與基本材料力學概念。",
-        "lesson": "把物件與支承拆成系統和子系統，對每個自由體寫出向量形式的 ΣF = ma，並在靜態極限化為 ΣF = 0。連續體的平均應力可視為截面合力除以截面積；若載荷或幾何變化，需改用局部應力場而非單一平均值。模型只呈現外部承載路徑，沒有可供還原內部機制的資訊。",
-        "activity": "在不指定任何真實設備參數的前提下，為抽象外殼、鞍座、立柱及底座各畫自由體圖，逐段標記界面作用力並驗算整體垂直力平衡。",
-        "challenge": "加入自訂的微小偏心載荷，定性指出可能出現的彎矩與非均勻應力，並說明僅用 σ̄ = F/A 為何不足以評估局部狀態。"
+        "level": "University",
+        "objective": "Can develop an abstract engineering analysis of the load path in this illustrative model using vector momentum balance, support free-body diagrams, and a cross-sectional stress model.",
+        "prerequisites": "Has introductory knowledge of calculus, vector decomposition, Newtonian mechanics, and basic mechanics of materials.",
+        "lesson": "Divide the object and support into systems and subsystems. Write the vector form ΣF = ma for each free body, reducing it to ΣF = 0 in the static limit. The average stress in a continuum can be treated as the resultant force on a cross-section divided by its area; if the load or geometry varies, use a local stress field rather than a single average value. The model shows only the external load path and contains no information from which to reconstruct an internal mechanism.",
+        "activity": "Without specifying parameters for any real equipment, draw free-body diagrams for the abstract housing, saddle, column, and base. Mark the interface forces at each segment and verify overall vertical force equilibrium.",
+        "challenge": "Add a small, custom eccentric load, qualitatively identify the possible bending moment and nonuniform stress, and explain why using only σ̄ = F/A is insufficient to evaluate the local state."
       },
       {
-        "level": "研究所",
-        "objective": "能評估理想模型的適用域，使用無因次量與數值方法比較載荷傳遞模型，並辨識參數與量測的不確定性。",
-        "prerequisites": "具備工程力學、材料力學、數值分析基礎，並能理解模型假設與誤差傳播。",
-        "lesson": "可用無因次比例描述幾何尺度、接觸尺度與載荷分布的相對關係，但須先明確定義特徵長度及適用邊界，避免把比例誤當材料定律。對多段支承可建立節點力平衡方程，並以數值求解檢查全系統殘差是否接近零。模型參數若來自量測，應傳遞其不確定度；本安全示意沒有實機材料或尺寸參數可供反推。",
-        "activity": "建立一個完全自訂的二維支承網絡，使用線性方程組求解節點反力，對接觸面積和載荷施加小幅擾動，記錄應力結果的變化及力平衡殘差。",
-        "challenge": "比較均勻應力近似與簡化有限元素網格的差異，提出網格收斂與邊界條件檢查方案，並列出哪類資料不足會使推論失去可信度。"
+        "level": "Graduate School",
+        "objective": "Can assess the applicability of an idealized model, use dimensionless quantities and numerical methods to compare load-transfer models, and identify uncertainty in parameters and measurements.",
+        "prerequisites": "Has a foundation in engineering mechanics, mechanics of materials, and numerical analysis, and can understand model assumptions and error propagation.",
+        "lesson": "Dimensionless ratios can describe the relative relationships among geometric scale, contact scale, and load distribution, but characteristic lengths and applicable boundaries must first be clearly defined to avoid mistaking a ratio for a material law. For a multistage support, nodal force-equilibrium equations can be set up and solved numerically to check whether the residual for the whole system is close to zero. If model parameters come from measurements, their uncertainty should be propagated; this safety illustration provides no real-equipment material or dimensional parameters to infer.",
+        "activity": "Build a fully custom two-dimensional support network and solve for the nodal reactions using a system of linear equations. Apply small perturbations to the contact area and load, then record changes in the stress results and the force-equilibrium residual.",
+        "challenge": "Compare the uniform-stress approximation with a simplified finite-element mesh. Propose mesh-convergence and boundary-condition checks, and list the types of missing data that would make an inference unreliable."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證的載荷傳遞研究問題，設計安全、非武器化的實驗或模擬，並量化模型與量測的不確定度。",
-        "prerequisites": "具備研究方法、工程力學與不確定度分析能力，能區分示意模型、理想模型和經驗證的物理模型。",
-        "lesson": "研究可聚焦於抽象支承結構中接觸柔度、幾何偏心或材料非均質如何改變反力分配，而非推測本模型未呈現的內部功能。先建立可否證的假說與邊界條件，再選擇小尺度非危險載荷、感測配置及數值模型進行交叉驗證。應報告重複性、量測解析度、參數不確定度與模型偏差，並明確限制結論只適用於所研究的抽象結構。",
-        "activity": "選擇一個可延伸方向，例如接觸面粗糙度對反力分布的影響，預先登錄測量量、對照條件及誤差預算，再以低能量靜態載荷實驗和有限元素分析互相比對。",
-        "challenge": "提出一個不依賴武器化或操作資料的研究計畫，說明如何用獨立量測檢驗模型、如何判斷辨識性不足，以及結果可能支持或否定哪些假說；研究方向可依問題與資源調整，並非唯一學習路徑。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate a testable research question about load transfer, design a safe, non-weaponized experiment or simulation, and quantify model and measurement uncertainty.",
+        "prerequisites": "Has expertise in research methods, engineering mechanics, and uncertainty analysis, and can distinguish an illustrative model, an idealized model, and a physically validated model.",
+        "lesson": "Research can focus on how contact compliance, geometric eccentricity, or material heterogeneity in an abstract support structure changes the distribution of reaction forces, rather than speculating about internal functions not represented by this model. First establish falsifiable hypotheses and boundary conditions, then select small-scale, non-hazardous loads, a sensor configuration, and a numerical model for cross-validation. Report repeatability, measurement resolution, parameter uncertainty, and model bias, and clearly limit the conclusions to the abstract structure studied.",
+        "activity": "Choose an avenue for further study, such as the effect of contact-surface roughness on the distribution of reaction forces. Pre-register the measured quantities, control conditions, and error budget, then compare low-energy static load experiments with finite element analysis.",
+        "challenge": "Propose a research plan that does not rely on weaponization or operational data. Explain how independent measurements could be used to test the model, how to determine whether identifiability is insufficient, and which hypotheses the results might support or refute. The research direction can be adapted to the question and available resources; it is not the only learning path."
       }
     ]
   }

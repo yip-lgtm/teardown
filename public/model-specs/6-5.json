@@ -1,15 +1,15 @@
 {
   "id": "6-5",
   "chapter": 6,
-  "chapterTitle": "戰爭機械",
-  "name": "潛水艇",
-  "detail": "以非功能性的潛水艇概念外觀呈現浮力調節、密閉耐壓船體、觀測與推進等一般系統概念。零件採外觀層級抽象，不呈現可組裝內部結構或任何武器系統。",
-  "modelFamily": "水下載具／安全教育概念模型",
-  "designStatus": "安全示意模型",
+  "chapterTitle": "War machinery",
+  "name": "Submarine",
+  "detail": "Presents general system concepts such as buoyancy adjustment, a sealed pressure-resistant hull, observation, and propulsion through the conceptual appearance of a nonfunctional submarine. Parts are abstracted at the exterior level; no assemblable internal structure or weapon systems are shown.",
+  "modelFamily": "Underwater Vehicle / Safety Education Concept Model",
+  "designStatus": "Safety Schematic Model",
   "parts": [
     {
       "id": "pressure_hull",
-      "label": "密閉船體外殼",
+      "label": "Sealed Hull Shell",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#536B78",
-      "function": "以流線外形示意密閉耐壓艙體，保護內部空間並承受周圍水壓；此為外觀概念件，非可製造結構。"
+      "function": "Uses a streamlined form to represent a sealed, pressure-resistant compartment that protects the interior space and withstands surrounding water pressure; this is an exterior conceptual component, not a manufacturable structure."
     },
     {
       "id": "ballast_tank",
-      "label": "浮力調節艙示意",
+      "label": "Buoyancy Adjustment Compartment Illustration",
       "geometry": "capsule",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#4CA6A8",
-      "function": "以外部抽象艙體表示浮力控制概念；僅示意水量與空氣量改變總平均密度，不展示管路、閥件或可操作配置。"
+      "function": "Uses an abstract external compartment to represent the concept of buoyancy control; it only illustrates how changes in water and air volumes alter average overall density, without showing piping, valves, or an operable configuration."
     },
     {
       "id": "bow_dive_plane",
-      "label": "艏部水平操縱面",
+      "label": "Forward Hydroplane",
       "geometry": "wing",
       "position": [
         -1.72,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#D29C53",
-      "function": "示意水平操縱面在載具前進時改變水動力，協助控制俯仰姿態；不含控制機構細節。"
+      "function": "Illustrates how a hydroplane changes hydrodynamic forces as the vehicle moves forward, helping control pitch attitude; control mechanism details are not included."
     },
     {
       "id": "stern_dive_plane",
-      "label": "艉部水平操縱面",
+      "label": "Aft Hydroplane",
       "geometry": "wing",
       "position": [
         1.62,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#C78345",
-      "function": "示意艉部操縱面與艏部配合，產生姿態調整所需的水動力作用。"
+      "function": "Illustrates how the aft control surface works with the forward one to produce the hydrodynamic effects needed for attitude adjustment."
     },
     {
       "id": "rudder",
-      "label": "方向舵",
+      "label": "Rudder",
       "geometry": "panel",
       "position": [
         2.03,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#E3B85C",
-      "function": "以垂直舵面表示方向控制概念；水流作用於舵面可使載具偏航，並非武器瞄準或導引裝置。"
+      "function": "Uses a vertical control surface to represent the concept of directional control; water flow over the surface can cause the vehicle to yaw. It is not a weapon-aiming or guidance device."
     },
     {
       "id": "propulsor",
-      "label": "封閉式推進器外觀",
+      "label": "Enclosed Propulsor Exterior",
       "geometry": "cylinder",
       "position": [
         2.48,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#647D89",
-      "function": "以簡化圓柱表示推進器所在位置，說明推進系統對水施加反作用而使載具前進；不呈現葉片細節或可運作設計。"
+      "function": "Uses a simplified cylinder to indicate the location of the propulsor, explaining that the propulsion system applies force to the water and the resulting reaction moves the vehicle forward; blade details and operable designs are not shown."
     },
     {
       "id": "observation_mast",
-      "label": "觀測桅杆",
+      "label": "Observation Mast",
       "geometry": "rod",
       "position": [
         -0.55,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#8CC0C8",
-      "function": "示意水面附近的觀測／感測設備外形，用於概念性環境觀察；不提供感測器規格或戰術用途。"
+      "function": "Illustrates the exterior form of observation/sensing equipment near the water surface for conceptual environmental observation; no sensor specifications or tactical uses are provided."
     },
     {
       "id": "sensor_dome",
-      "label": "感測罩",
+      "label": "Sensor Dome",
       "geometry": "sphere",
       "position": [
         -0.55,
@@ -181,36 +181,36 @@
         0
       ],
       "color": "#B6DCE0",
-      "function": "以球形罩表示受保護的觀測感測單元外殼，說明防水與隔離的通用概念，不描述內部電子配置。"
+      "function": "Uses a spherical dome to represent the housing of a protected observation sensor unit, illustrating the general concepts of waterproofing and isolation without describing the internal electronic configuration."
     }
   ],
   "energyPath": [
-    "外部能源供應（概念性）→推進系統提供機械能→推進器對水施力，水的反作用形成前進推力。",
-    "浮力調節艙內水量／空氣量的概念變化→改變載具平均密度→浮力與重力的平衡改變→載具上浮或下沉。",
-    "觀測環境→感測罩／觀測桅杆取得一般環境資訊→操作者作出姿態與航行控制決策；本模型不含戰術感測或導引細節。",
-    "載具前進時的水流→水平操縱面與方向舵產生水動力→分別造成俯仰或偏航姿態改變。"
+    "External energy supply (conceptual) → propulsion system provides mechanical energy → propulsor applies force to the water, and the water’s reaction creates forward thrust.",
+    "Conceptual change in the water/air volumes inside the buoyancy adjustment compartment → changes the vehicle’s average density → alters the balance between buoyancy and gravity → the vehicle rises or sinks.",
+    "Observe the environment → the sensor dome/observation mast obtains general environmental information → the operator makes attitude and navigation control decisions; this model does not include tactical sensing or guidance details.",
+    "Water flow as the vehicle moves forward → hydroplanes and rudder generate hydrodynamic forces → resulting in changes in pitch or yaw attitude, respectively."
   ],
-  "principle": "潛水艇的基本運動可由浮力、重力與水動力理解：浮力取決於排開水的重量；概念上調整載具平均密度，可使浮力與重力的相對大小改變，造成上浮或下沉。前進時，推進系統將能量轉成對水的作用力，水的反作用推動載具；水平操縱面與方向舵利用流動中的水產生姿態與方向變化。密閉船體則是維持內部空間與隔絕外部水環境的核心概念。本件刻意不呈現實際內部配置、控制步驟或武器功能。",
+  "principle": "The basic motion of a submarine can be understood in terms of buoyancy, gravity, and hydrodynamic forces: buoyancy depends on the weight of the displaced water. Conceptually adjusting the vehicle’s average density can change the relative magnitudes of buoyancy and gravity, causing it to rise or sink. As it moves forward, the propulsion system converts energy into force applied to the water, and the water’s reaction propels the vehicle; hydroplanes and the rudder use flowing water to change its attitude and direction. The sealed hull is the core concept for maintaining interior space and isolating it from the external water environment. This model deliberately does not show actual internal arrangements, control procedures, or weapon functions.",
   "animationStages": [
     {
-      "title": "浮力狀態改變",
-      "explanation": "以艙體示意水量／空氣量比例變化所造成的平均密度改變；僅用抽象視覺提示，不模擬實際閥門或操作程序。",
+      "title": "Change in Buoyancy State",
+      "explanation": "Uses a compartment to illustrate how changes in the water/air ratio alter average density; only abstract visual cues are used, with no simulation of actual valves or operating procedures.",
       "activeParts": [
         "pressure_hull",
         "ballast_tank"
       ]
     },
     {
-      "title": "上浮或下沉趨勢",
-      "explanation": "當浮力與重力不平衡，載具沿垂直方向呈現上浮或下沉趨勢；展示的是物理因果關係而非操作教學。",
+      "title": "Tendency to Rise or Sink",
+      "explanation": "When buoyancy and gravity are unbalanced, the vehicle tends to rise or sink vertically; this demonstrates a physical cause-and-effect relationship, not operating instructions.",
       "activeParts": [
         "pressure_hull",
         "ballast_tank"
       ]
     },
     {
-      "title": "前進與姿態控制",
-      "explanation": "推進器以低幅度旋轉示意對水施力；載具前進時，水平操縱面與方向舵以小幅偏轉提示水動力如何影響俯仰及偏航。",
+      "title": "Forward Motion and Attitude Control",
+      "explanation": "A low-amplitude rotation of the propulsor illustrates applying force to the water; as the vehicle moves forward, slight deflections of the hydroplanes and rudder indicate how hydrodynamic forces affect pitch and yaw.",
       "activeParts": [
         "propulsor",
         "bow_dive_plane",
@@ -219,8 +219,8 @@
       ]
     },
     {
-      "title": "環境觀察與穩定航行",
-      "explanation": "觀測桅杆與感測罩以柔和脈動表示一般環境資訊取得；資訊供整體航行決策參考，載具回到穩定姿態。",
+      "title": "Environmental Observation and Stable Navigation",
+      "explanation": "A gentle pulse from the observation mast and sensor dome represents the acquisition of general environmental information; this information informs overall navigation decisions, and the vehicle returns to a stable attitude.",
       "activeParts": [
         "observation_mast",
         "sensor_dome",
@@ -307,180 +307,180 @@
     "sensor_dome"
   ],
   "learningObjectives": [
-    "能以浮力與平均密度的關係，解釋潛水艇上浮、下沉及中性浮力的概念。",
-    "能區分推進器提供前進推力，以及操縱面藉水動力改變姿態或方向的功能。",
-    "能指出密閉船體、觀測部件與浮力調節概念在整體載具系統中的不同角色。"
+    "Explain the concepts of a submarine rising, sinking, and achieving neutral buoyancy using the relationship between buoyancy and average density.",
+    "Distinguish the function of a propulsor, which provides forward thrust, from that of control surfaces, which use hydrodynamic forces to change attitude or direction.",
+    "Identify the distinct roles of the sealed hull, observation components, and buoyancy adjustment concept within the overall vehicle system."
   ],
-  "studyQuestion": "若推進器保持停止，單獨改變浮力調節艙的平均密度會如何影響載具垂直運動？若載具已在前進，水平操縱面又透過什麼物理作用改變姿態？",
-  "caveat": "這是非功能性、教育用途的安全示意模型，採概念化潛水艇外觀與一般物理原理，不代表特定現役或歷史實物的精確配置。零件關係刻意保持系統層級抽象；不含可組裝內部設計、製作或操作步驟，也不呈現武器、爆炸物、發射、導引或瞄準資訊。",
+  "studyQuestion": "If the propulsor remains stopped, how would changing only the average density of the buoyancy adjustment compartment affect the vehicle’s vertical motion? If the vehicle is already moving forward, through what physical effect do the hydroplanes change its attitude?",
+  "caveat": "This is a nonfunctional safety demonstration model for educational use, with a conceptual submarine appearance and general physical principles; it does not represent the precise configuration of any specific current or historical real-world vehicle. The relationships between parts are deliberately kept abstract at the system level; it contains no assemblable internal design, fabrication or operating procedures, and no information about weapons, explosives, launching, guidance, or aiming.",
   "mathCourse": {
     "id": "6-5",
-    "title": "潛水艇",
+    "title": "Submarine",
     "equations": [
       {
-        "name": "阿基米德浮力與垂直合力",
+        "name": "Archimedean Buoyancy and Net Vertical Force",
         "equation": "F_net = ρ_water g V_displaced − m g",
         "variables": [
           {
             "symbol": "F_net",
-            "meaning": "向上為正的垂直合力",
+            "meaning": "Net vertical force, positive upward",
             "unit": "N"
           },
           {
             "symbol": "ρ_water",
-            "meaning": "周圍水的密度",
+            "meaning": "Density of the surrounding water",
             "unit": "kg/m³"
           },
           {
             "symbol": "V_displaced",
-            "meaning": "載具排開水的體積",
+            "meaning": "Volume of water displaced by the vehicle",
             "unit": "m³"
           },
           {
             "symbol": "m",
-            "meaning": "載具總質量",
+            "meaning": "Total mass of the vehicle",
             "unit": "kg"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Gravitational acceleration",
             "unit": "m/s²"
           }
         ],
-        "assumptions": "假設水密度均勻、載具完全浸沒且排水體積可視為固定，忽略垂直水流阻力與短時間內的質量變化；部分浸沒時須以實際浸沒體積計算，密度分層或快速運動時此簡式不足。模型用於理解浮力調節艙改變平均密度與浮重平衡，不代表實機操作或性能。",
+        "assumptions": "Assume uniform water density, that the vehicle is fully submerged, and that the displaced volume can be treated as fixed. Neglect vertical water drag and mass changes over short periods. For partial submersion, use the actual submerged volume; this simple expression is inadequate for stratified density or rapid motion. The model is intended to illustrate how a buoyancy-control compartment changes average density and the balance between buoyancy and weight; it does not represent real-vehicle operation or performance.",
         "workedExample": {
-          "question": "某抽象模型排開 0.020 m³ 的水，水密度取 1000 kg/m³，總質量為 19.0 kg，g 取 9.8 m/s²。求垂直合力及初始運動趨勢。",
+          "question": "An abstract model displaces 0.020 m³ of water. Take the water density as 1000 kg/m³, the total mass as 19.0 kg, and g as 9.8 m/s². Find the net vertical force and the initial motion tendency.",
           "steps": [
-            "浮力 B = ρ_water g V_displaced = 1000 × 9.8 × 0.020 = 196 N。",
-            "重量 W = m g = 19.0 × 9.8 = 186.2 N，因此 F_net = 196 − 186.2 = 9.8 N，方向向上。"
+            "Buoyancy B = ρ_water g V_displaced = 1000 × 9.8 × 0.020 = 196 N.",
+            "Weight W = m g = 19.0 × 9.8 = 186.2 N, so F_net = 196 − 186.2 = 9.8 N, directed upward."
           ],
-          "answer": "垂直合力為 9.8 N 向上；若其他垂直作用可忽略，模型呈上升加速趨勢。"
+          "answer": "The net vertical force is 9.8 N upward; if other vertical forces can be neglected, the model tends to accelerate upward."
         }
       },
       {
-        "name": "靜水壓力隨深度變化",
+        "name": "Hydrostatic Pressure Variation with Depth",
         "equation": "Δp = ρ_water g h",
         "variables": [
           {
             "symbol": "Δp",
-            "meaning": "相對於自由液面的表壓",
+            "meaning": "Gauge pressure relative to the free surface",
             "unit": "Pa"
           },
           {
             "symbol": "ρ_water",
-            "meaning": "水的密度",
+            "meaning": "Water density",
             "unit": "kg/m³"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Gravitational acceleration",
             "unit": "m/s²"
           },
           {
             "symbol": "h",
-            "meaning": "水面至觀察位置的垂直深度",
+            "meaning": "Vertical depth from the water surface to the observation point",
             "unit": "m"
           }
         ],
-        "assumptions": "適用於靜止、密度近似均勻的液體，忽略流速造成的壓力變化；Δp 是表壓，不含液面上的大氣壓。此式描述外部水壓如何隨深度增加，不足以判斷船體結構安全或可承受深度，因為材料、形狀、缺陷與安全係數皆未建模。",
+        "assumptions": "Applies to a stationary liquid of approximately uniform density, neglecting pressure changes caused by flow velocity; Δp is gauge pressure and does not include the atmospheric pressure at the liquid surface. This equation describes how external water pressure increases with depth; it is insufficient for determining hull structural safety or allowable depth because material, shape, defects, and safety factors are not modeled.",
         "workedExample": {
-          "question": "為說明壓力與深度的關係，取水密度 1000 kg/m³、深度 3.2 m、g = 9.8 m/s²，求該處表壓。",
+          "question": "To illustrate the relationship between pressure and depth, take a water density of 1000 kg/m³, a depth of 3.2 m, and g = 9.8 m/s². Find the gauge pressure at that point.",
           "steps": [
-            "代入 Δp = ρ_water g h：Δp = 1000 × 9.8 × 3.2 Pa。",
-            "相乘得 Δp = 31,360 Pa；單位可由 kg/(m·s²) 化為 Pa。"
+            "Substitute into Δp = ρ_water g h: Δp = 1000 × 9.8 × 3.2 Pa.",
+            "Multiplying gives Δp = 31,360 Pa; the units reduce from kg/(m·s²) to Pa."
           ],
-          "answer": "表壓為 31,360 Pa（約 31.4 kPa）；此數值僅為自訂教學算例，不表示任何船體耐壓能力。"
+          "answer": "The gauge pressure is 31,360 Pa (about 31.4 kPa); this value is only a constructed teaching example and does not indicate the pressure resistance of any hull."
         }
       },
       {
-        "name": "操縱面水動力的動壓尺度模型",
+        "name": "Dynamic-Pressure-Scale Model for Hydrodynamic Forces on Control Surfaces",
         "equation": "F ≈ ½ ρ_water v² C A",
         "variables": [
           {
             "symbol": "F",
-            "meaning": "流體對表面的力之代表大小",
+            "meaning": "Representative magnitude of the force exerted by the fluid on a surface",
             "unit": "N"
           },
           {
             "symbol": "ρ_water",
-            "meaning": "水的密度",
+            "meaning": "Water density",
             "unit": "kg/m³"
           },
           {
             "symbol": "v",
-            "meaning": "相對來流速度",
+            "meaning": "Relative inflow velocity",
             "unit": "m/s"
           },
           {
             "symbol": "C",
-            "meaning": "概括形狀、方向與流況的無因次係數",
+            "meaning": "Dimensionless coefficient summarizing shape, orientation, and flow conditions",
             "unit": "1"
           },
           {
             "symbol": "A",
-            "meaning": "受流作用的參考面積",
+            "meaning": "Reference area exposed to the flow",
             "unit": "m²"
           }
         ],
-        "assumptions": "這是以動壓乘面積與無因次係數估算力尺度的簡化模型，假設來流可用單一速度代表，且係數 C 已針對指定幾何與流況定義；真實力的方向、俯仰或偏航力矩還需表面姿態、作用點及流場資料。低速黏性效應、分離流、非定常流或幾何未知時，不能把此估算當作精確預測；不據此推算實機操縱能力。",
+        "assumptions": "This is a simplified model for estimating a force scale using dynamic pressure multiplied by area and a dimensionless coefficient. It assumes that the inflow can be represented by a single velocity and that coefficient C is defined for the specified geometry and flow conditions. Determining the direction of the actual force, or the pitching or yawing moment, also requires surface orientation, point of application, and flow-field data. For low-speed viscous effects, separated flow, unsteady flow, or unknown geometry, this estimate should not be treated as an accurate prediction; it should not be used to infer the maneuvering capability of a real vehicle.",
         "workedExample": {
-          "question": "一個自訂的平面操縱面教學算例取 ρ_water = 1000 kg/m³、v = 0.80 m/s、C = 0.60、A = 0.015 m²，估算代表水動力大小。",
+          "question": "For a constructed teaching example involving a planar control surface, take ρ_water = 1000 kg/m³, v = 0.80 m/s, C = 0.60, and A = 0.015 m². Estimate the representative hydrodynamic force magnitude.",
           "steps": [
-            "先算動壓 q = ½ρ_water v² = 0.5 × 1000 × (0.80)² = 320 Pa。",
-            "再算 F ≈ q C A = 320 × 0.60 × 0.015 N = 2.88 N。"
+            "First calculate the dynamic pressure q = ½ρ_water v² = 0.5 × 1000 × (0.80)² = 320 Pa.",
+            "Then calculate F ≈ q C A = 320 × 0.60 × 0.015 N = 2.88 N."
           ],
-          "answer": "代表力大小約為 2.88 N；這是自訂理想化算例，並非特定潛水艇操縱面性能。"
+          "answer": "The representative force magnitude is about 2.88 N; this is a constructed, idealized example, not the control-surface performance of any specific submarine."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能用上浮、下沉或停在水中的觀察，說明浮力和重量會共同影響潛水艇模型的上下運動。",
-        "prerequisites": "具備重量、推與拉及物體在水中沉浮的生活經驗。",
-        "lesson": "密閉船體排開周圍的水，水會向上托住它，這種向上作用稱為浮力。浮力比重量大時有上升趨勢，比重量小時有下沉趨勢，兩者相等時可暫時保持垂直平衡。模型中的浮力調節艙只用來展示水量與空氣量會改變整體平均密度的概念。",
-        "activity": "用不需密封或加壓的透明水盆與安全浮體觀察不同載重時浮沉變化，畫出浮力向上、重量向下的箭頭。",
-        "challenge": "若浮體的重量維持不變但排開水的體積增加，請用箭頭圖預測浮力與垂直運動趨勢如何改變。"
+        "level": "Elementary School",
+        "objective": "Can use observations of floating upward, sinking, or staying in the water to explain how buoyancy and weight jointly affect the vertical motion of a submarine model.",
+        "prerequisites": "Everyday familiarity with weight, pushing and pulling, and objects floating or sinking in water.",
+        "lesson": "A sealed hull displaces the surrounding water, which pushes it upward; this upward force is called buoyancy. If buoyancy is greater than weight, the object tends to rise; if it is less than weight, it tends to sink. When the two are equal, it can temporarily remain in vertical equilibrium. The buoyancy-control compartment in the model is only meant to demonstrate the concept that the amounts of water and air change the overall average density.",
+        "activity": "Use a transparent basin of water and safe floating objects that do not need to be sealed or pressurized to observe how floating and sinking change with different loads. Draw arrows showing buoyancy upward and weight downward.",
+        "challenge": "If the weight of a floating object stays the same but the volume of water it displaces increases, use an arrow diagram to predict how the buoyancy and vertical motion tendency change."
       },
       {
-        "level": "國中",
-        "objective": "能代入阿基米德浮力關係計算浮力與垂直合力，並以比例推論水深增加時表壓的變化。",
-        "prerequisites": "理解質量、重量、體積、密度及 N、kg、m³ 等單位，會做比例與代入計算。",
-        "lesson": "排水浮力 B = ρ_water g V_displaced，重量為 mg，兩者相減可判斷垂直合力的方向。水密度與 g 固定時，排水體積加倍會使浮力加倍。靜水表壓 Δp = ρ_water g h，因此深度加倍時表壓也加倍；它不是船體安全深度公式。",
-        "activity": "用本題算例的數值表建立排水體積與浮力、深度與表壓的對照表，再畫兩張橫軸為體積或深度的直線圖。",
-        "challenge": "選一個自訂排水體積與質量，分別算浮力和重量，並解釋改變水量造成平均密度變化時可能出現的趨勢。"
+        "level": "Middle School",
+        "objective": "Can substitute values into Archimedes' buoyancy relationship to calculate buoyancy and net vertical force, and use proportional reasoning to infer how gauge pressure changes as water depth increases.",
+        "prerequisites": "Understand mass, weight, volume, density, and units such as N, kg, and m³; able to use proportions and substitute values in calculations.",
+        "lesson": "The buoyant force from displaced water is B = ρ_water g V_displaced, and weight is mg. Subtracting the two indicates the direction of the net vertical force. When water density and g are fixed, doubling the displaced volume doubles the buoyancy. Hydrostatic gauge pressure is Δp = ρ_water g h, so doubling the depth also doubles the gauge pressure; this is not a formula for the safe depth of a hull.",
+        "activity": "Use the numerical values in this example to make tables relating displaced volume to buoyancy and depth to gauge pressure, then draw two straight-line graphs with volume or depth on the horizontal axis.",
+        "challenge": "Choose a constructed displaced volume and mass, calculate buoyancy and weight separately, and explain the possible tendency when changing the amount of water changes the average density."
       },
       {
-        "level": "高中",
-        "objective": "能將浮重差視為合力、繪製變數圖，並以動壓模型說明前進水流如何作用於水平操縱面或方向舵。",
-        "prerequisites": "熟悉牛頓第二定律、自由體圖、平方比例、科學記號與基本函數圖形。",
-        "lesson": "垂直方向可寫成 ma_y = ρ_water g V_displaced − mg，在固定排水體積與質量的簡化情況下，合力決定初始加速度方向。操縱面與方向舵只有在相對水流作用下才產生顯著水動力，其尺度可用 F ≈ ½ρ_water v²CA 表示。若其餘條件相同，來流速度加倍會使此模型的力尺度變為四倍，但力的方向和力矩仍取決於幾何與姿態。",
-        "activity": "用試算表改變自訂的 v 值，計算力的模型值並繪製 F 對 v 與 F 對 v² 的圖，觀察哪一種呈線性。",
-        "challenge": "比較兩組自訂的面積與速度，指出何時較大的面積仍可能對應較小的力，並列出係數 C 未知造成的限制。"
+        "level": "High School",
+        "objective": "Can treat the difference between buoyancy and weight as the net force, plot variable relationships, and use a dynamic-pressure model to explain how forward water flow acts on a horizontal control surface or rudder.",
+        "prerequisites": "Familiarity with Newton's second law, free-body diagrams, square-law relationships, scientific notation, and basic function graphs.",
+        "lesson": "In the vertical direction, we can write ma_y = ρ_water g V_displaced − mg. In the simplified case of fixed displaced volume and mass, the net force determines the initial acceleration direction. Control surfaces and rudders produce significant hydrodynamic forces only when relative water flows over them; their force scale can be represented by F ≈ ½ρ_water v²CA. If all other conditions are the same, doubling the inflow velocity makes the force scale in this model four times as large, but the force direction and moment still depend on geometry and orientation.",
+        "activity": "Use a spreadsheet to vary a constructed value of v, calculate the modeled force, and plot F against v and F against v². Observe which relationship is linear.",
+        "challenge": "Compare two constructed sets of area and velocity values. Identify when a larger area might still correspond to a smaller force, and list the limitations caused by an unknown coefficient C."
       },
       {
-        "level": "大學",
-        "objective": "能以向量受力與簡化水動力模型建立垂直運動及姿態變化的工程尺度描述，並辨認模型邊界。",
-        "prerequisites": "具備微積分、牛頓力學、向量分解、基本流體靜力學與量綱概念。",
-        "lesson": "將浮力與重量寫成垂直向量後，可用 m dv/dt = (ρ_water V_displaced − m)g 描述忽略阻力時的瞬時加速度。操縱面水動力的力方向應由來流方向與表面方向共同決定，對質心的力臂則會產生俯仰或偏航力矩。靜水壓模型只給出外部壓力的深度梯度，不能替代船體結構應力分析或實際耐壓設計。",
-        "activity": "建立一個僅供教學的自由體圖或簡單數值積分表，改變自訂的排水體積並追蹤理想化垂直速度；明確標示忽略阻力及結構變形。",
-        "challenge": "提出如何把水動力合力擴展為力矩方程的變數清單，並說明缺少質心、作用點與姿態資料時為何不能求得唯一角加速度。"
+        "level": "University",
+        "objective": "Can use vector forces and simplified hydrodynamic models to develop engineering-scale descriptions of vertical motion and attitude changes, and identify model boundaries.",
+        "prerequisites": "Background in calculus, Newtonian mechanics, vector decomposition, basic fluid statics, and dimensional analysis.",
+        "lesson": "After expressing buoyancy and weight as vertical vectors, the instantaneous acceleration, neglecting drag, can be described by m dv/dt = (ρ_water V_displaced − m)g. The direction of the hydrodynamic force on a control surface should be determined by both the inflow direction and the surface orientation; its moment arm about the center of mass produces a pitching or yawing moment. The hydrostatic pressure model gives only the depth gradient of external pressure and cannot replace hull structural stress analysis or actual pressure-resistance design.",
+        "activity": "Create a teaching-only free-body diagram or simple numerical integration table. Vary a constructed displaced volume and track the idealized vertical velocity; explicitly state that drag and structural deformation are neglected.",
+        "challenge": "List the variables needed to extend the resultant hydrodynamic force into a moment equation, and explain why a unique angular acceleration cannot be calculated without data on the center of mass, point of application, and orientation."
       },
       {
-        "level": "研究所",
-        "objective": "能用無因次化與數值方法檢視浮力、水壓及操縱面力模型的適用範圍，並規劃系統辨識所需觀測量。",
-        "prerequisites": "具備流體力學、常微分方程、數值計算與實驗資料處理基礎。",
-        "lesson": "對操縱面流動可考慮雷諾數 Re = ρ_water vL/μ，以慣性與黏性作用相對尺度檢視不同模型條件；本題未指定尺度 L 或黏度 μ，因此不能宣稱某一流況已成立。可用無因次係數 C 彙整幾何與流況，但要由適當的非武器化教學實驗或可靠資料辨識，而非臆造實機參數。數值模型應檢查網格或時間步長敏感度、量綱一致性及簡化假設造成的誤差。",
-        "activity": "設計桌上型、低能量的普通水流平板實驗方案，列出可量測的流速、面積、力與不確定度，並說明如何由資料估計等效 C。",
-        "challenge": "比較理想動壓模型與含線性阻力項的垂直運動模型，規劃參數敏感度分析，指出哪些量可由輸入輸出時間序列辨識、哪些會彼此混淆。"
+        "level": "Graduate School",
+        "objective": "Can use nondimensionalization and numerical methods to examine the applicability of buoyancy, water-pressure, and control-surface force models, and plan the observations needed for system identification.",
+        "prerequisites": "Background in fluid mechanics, ordinary differential equations, numerical computation, and experimental data processing.",
+        "lesson": "For flow over a control surface, the Reynolds number Re = ρ_water vL/μ can be considered to compare the relative scales of inertial and viscous effects under different model conditions. This problem does not specify the characteristic length L or viscosity μ, so it is not possible to claim that a particular flow regime applies. A dimensionless coefficient C can summarize geometry and flow conditions, but it should be identified from appropriate non-weaponized teaching experiments or reliable data, not invented real-vehicle parameters. Numerical models should be checked for sensitivity to grid or time-step size, dimensional consistency, and errors arising from simplifying assumptions.",
+        "activity": "Design a low-energy, tabletop experiment using ordinary water flow over a flat plate. List the measurable flow speed, area, force, and uncertainty, and explain how to estimate an equivalent C from the data.",
+        "challenge": "Compare the ideal dynamic-pressure model with a vertical-motion model that includes a linear drag term. Plan a parameter-sensitivity analysis and identify which quantities can be distinguished from input–output time series and which are confounded with one another."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的研究問題，設計安全且可重現的驗證方法，並量化模型不確定度及其適用界線。",
-        "prerequisites": "具備流體與系統建模經驗，能進行統計推論、實驗設計及不確定度傳播。",
-        "lesson": "可研究浮力調節、艇體平均密度與姿態耦合在低能量概念模型中的可辨識性，或研究簡化動壓係數跨流況的可遷移程度。以重複實驗、校正後感測量及獨立驗證資料檢驗模型，並將水密度、流速、面積與量測誤差傳播至預測區間。不同研究路徑可聚焦於流體模型、感測不確定度或教學模型驗證，結論須清楚限定於所測模型，不能外推成真實載具性能或操作建議。",
-        "activity": "撰寫一頁研究計畫，設定可否證假說，規劃低能量桌上測試、對照模型、重複次數、量測校正與不確定度報告方式。",
-        "challenge": "提出一項可延伸研究方向，例如以貝葉斯方法比較不同水動力模型，並說明如何避免參數不可辨識、資料偏差及過度外推。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions, design safe and reproducible validation methods, and quantify model uncertainty and its limits of applicability.",
+        "prerequisites": "Experience with fluid mechanics and system modeling, with the ability to perform statistical inference, experimental design, and uncertainty propagation.",
+        "lesson": "Research the identifiability of buoyancy adjustment, mean hull density, and attitude coupling in low-energy conceptual models, or investigate how transferable a simplified dynamic-pressure coefficient is across flow conditions. Test models using repeated experiments, calibrated sensor measurements, and independent validation data, and propagate water density, flow speed, area, and measurement error into prediction intervals. Different research paths may focus on fluid models, sensor uncertainty, or educational model validation. Conclusions must be clearly limited to the models tested and must not be extrapolated into claims about real-vehicle performance or operating recommendations.",
+        "activity": "Write a one-page research proposal that states a falsifiable hypothesis and outlines a low-energy tabletop test, comparison models, number of repetitions, measurement calibration, and uncertainty-reporting methods.",
+        "challenge": "Propose one direction for further research, such as using Bayesian methods to compare different hydrodynamic models, and explain how to avoid parameter non-identifiability, data bias, and over-extrapolation."
       }
     ]
   }

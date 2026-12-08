@@ -1,115 +1,171 @@
 {
   "id": "5-8",
-  "title": "軌道車輛",
+  "title": "Rail Vehicles",
   "equations": [
     {
-      "name": "齒輪傳動與輪軸牽引力",
+      "name": "Gear Drive and Wheelset Traction Force",
       "equation": "Fₜ = η G τₘ / r",
       "variables": [
-        { "symbol": "Fₜ", "meaning": "單一受驅動輪軸在輪軌處的理想縱向牽引力", "unit": "N" },
-        { "symbol": "η", "meaning": "齒輪傳動效率，介於 0 與 1", "unit": "1" },
-        { "symbol": "G", "meaning": "齒輪減速比，定義為馬達角速度除以輪軸角速度", "unit": "1" },
-        { "symbol": "τₘ", "meaning": "牽引馬達輸出軸轉矩", "unit": "N·m" },
-        { "symbol": "r", "meaning": "車輪有效滾動半徑", "unit": "m" }
+        {
+          "symbol": "Fₜ",
+          "meaning": "Ideal longitudinal traction force at the wheel–rail interface for a single driven wheelset",
+          "unit": "N"
+        },
+        {
+          "symbol": "η",
+          "meaning": "Gear transmission efficiency, between 0 and 1",
+          "unit": "1"
+        },
+        {
+          "symbol": "G",
+          "meaning": "Gear reduction ratio, defined as motor angular velocity divided by wheelset angular velocity",
+          "unit": "1"
+        },
+        {
+          "symbol": "τₘ",
+          "meaning": "Traction motor output-shaft torque",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Effective rolling radius of the wheel",
+          "unit": "m"
+        }
       ],
-      "assumptions": "假設齒輪比與效率在所考察工況近似固定、傳動無間隙衝擊，且車輪純滾動；所得力是傳動所要求的牽引力，若超過輪軌黏著上限，實際可傳遞力會受限並可能空轉。此式不把受電弓或變流器當成直接對車體施力的部件。",
+      "assumptions": "Assume that the gear ratio and efficiency are approximately constant under the operating conditions considered, that the transmission has no backlash impacts, and that the wheels roll without slipping. The resulting force is the traction force demanded by the transmission. If it exceeds the wheel–rail adhesion limit, the actual transferable force will be limited and wheel slip may occur. This equation does not treat the pantograph or converter as components that apply force directly to the vehicle body.",
       "workedExample": {
-        "question": "假設一個教學用輪軸的齒輪比 G=4.0、傳動效率 η=0.90、馬達軸轉矩 τₘ=120 N·m、車輪半徑 r=0.40 m，估算此輪軸要求的牽引力。",
+        "question": "Assume a teaching-example wheelset has a gear ratio G=4.0, transmission efficiency η=0.90, motor-shaft torque τₘ=120 N·m, and wheel radius r=0.40 m. Estimate the traction force demanded by this wheelset.",
         "steps": [
-          "先求輪軸轉矩：τw=ηGτₘ=0.90×4.0×120=432 N·m。",
-          "以車輪半徑換算切向力：Fₜ=τw/r=432/0.40=1080 N。"
+          "First calculate the wheelset torque: τw=ηGτₘ=0.90×4.0×120=432 N·m.",
+          "Convert to tangential force using the wheel radius: Fₜ=τw/r=432/0.40=1080 N."
         ],
-        "answer": "此簡化模型估得要求牽引力為 1080 N；這是自訂教學數值，不代表任何實車性能，且仍須檢查輪軌黏著限制。"
+        "answer": "This simplified model estimates a demanded traction force of 1080 N. These are illustrative values selected for teaching, not the performance of any real vehicle, and the wheel–rail adhesion limit must still be checked."
       }
     },
     {
-      "name": "輪軌黏著力上限模型",
+      "name": "Wheel–Rail Adhesion Force Limit Model",
       "equation": "Fₜ ≤ Fₘₐₓ = μN",
       "variables": [
-        { "symbol": "Fₜ", "meaning": "輪軌接觸面實際可傳遞的縱向牽引力大小", "unit": "N" },
-        { "symbol": "Fₘₐₓ", "meaning": "簡化庫侖模型給出的縱向黏著力上限", "unit": "N" },
-        { "symbol": "μ", "meaning": "輪軌接觸的等效黏著係數", "unit": "1" },
-        { "symbol": "N", "meaning": "該接觸處的法向載重", "unit": "N" }
+        {
+          "symbol": "Fₜ",
+          "meaning": "Magnitude of the longitudinal traction force that can actually be transmitted at the wheel–rail contact",
+          "unit": "N"
+        },
+        {
+          "symbol": "Fₘₐₓ",
+          "meaning": "Longitudinal adhesion-force limit given by the simplified Coulomb model",
+          "unit": "N"
+        },
+        {
+          "symbol": "μ",
+          "meaning": "Equivalent adhesion coefficient at the wheel–rail contact",
+          "unit": "1"
+        },
+        {
+          "symbol": "N",
+          "meaning": "Normal load at that contact",
+          "unit": "N"
+        }
       ],
-      "assumptions": "假設接觸區可用單一等效黏著係數表示，法向載重在短時間內近似不變，且忽略輪軌彈性、振動、污染狀態變化與多軸載重轉移。μ不是固定普適常數；超過上限時簡化模型預示滑移或空轉，實際黏著行為會受速度、表面與控制影響。",
+      "assumptions": "Assume the contact region can be represented by a single equivalent adhesion coefficient, the normal load remains approximately constant over a short period, and wheel–rail elasticity, vibration, changes in contamination, and load transfer among multiple axles are ignored. μ is not a fixed universal constant; above the limit, the simplified model predicts sliding or wheel slip, while actual adhesion behavior depends on speed, surface condition, and control.",
       "workedExample": {
-        "question": "某教學用輪軌接觸假設法向載重 N=18000 N、等效黏著係數 μ=0.12，求簡化模型下的牽引力上限，並判斷 2000 N 的要求是否超限。",
+        "question": "For a teaching-example wheel–rail contact, assume a normal load N=18000 N and an equivalent adhesion coefficient μ=0.12. Find the traction-force limit under the simplified model and determine whether a demand of 2000 N exceeds it.",
         "steps": [
-          "計算上限：Fₘₐₓ=μN=0.12×18000=2160 N。",
-          "比較需求與上限：2000 N≤2160 N，因此此模型下尚未超過上限；餘裕為 2160−2000=160 N。"
+          "Calculate the limit: Fₘₐₓ=μN=0.12×18000=2160 N.",
+          "Compare the demand with the limit: 2000 N≤2160 N, so it does not exceed the limit under this model; the margin is 2160−2000=160 N."
         ],
-        "answer": "黏著力上限為 2160 N；2000 N 的要求在本簡化假設下未超限。數值僅作教學例，不是特定列車的黏著參數。"
+        "answer": "The adhesion-force limit is 2160 N; the 2000 N demand does not exceed the limit under these simplified assumptions. These values are for a teaching example only, not the adhesion parameters of a specific train."
       }
     },
     {
-      "name": "輪軸摩擦制動的角減速度與車速減速度",
-      "equation": "α = −τᵦ/I， a = rα",
+      "name": "Wheelset Angular Deceleration and Vehicle Speed Deceleration During Friction Braking",
+      "equation": "α = −τᵦ/I,  a = rα",
       "variables": [
-        { "symbol": "α", "meaning": "輪軸的角加速度；負號表示制動時角速度降低", "unit": "rad/s²" },
-        { "symbol": "τᵦ", "meaning": "制動盤夾鉗對輪軸施加的制動轉矩大小", "unit": "N·m" },
-        { "symbol": "I", "meaning": "折算至輪軸的轉動慣量", "unit": "kg·m²" },
-        { "symbol": "a", "meaning": "純滾動條件下車輛縱向加速度，制動時為負", "unit": "m/s²" },
-        { "symbol": "r", "meaning": "車輪有效滾動半徑", "unit": "m" }
+        {
+          "symbol": "α",
+          "meaning": "Wheelset angular acceleration; the negative sign indicates that angular velocity decreases during braking",
+          "unit": "rad/s²"
+        },
+        {
+          "symbol": "τᵦ",
+          "meaning": "Magnitude of the braking torque applied to the wheelset by the brake disc caliper",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "I",
+          "meaning": "Rotational inertia referred to the wheelset",
+          "unit": "kg·m²"
+        },
+        {
+          "symbol": "a",
+          "meaning": "Vehicle longitudinal acceleration under the pure-rolling condition; negative during braking",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Effective rolling radius of the wheel",
+          "unit": "m"
+        }
       ],
-      "assumptions": "第一式依固定轉動慣量的轉動版牛頓第二定律，假設所列制動轉矩為淨反向轉矩，忽略其他軸端轉矩與轉矩隨時間變化；第二式假設車輪純滾動且半徑固定。真實列車尚受多輪分配、整車質量、空氣阻力、輪軌黏著及控制策略影響，因此單一輪軸的估算不是整車制動性能或停車距離。",
+      "assumptions": "The first equation follows the rotational form of Newton’s second law for a fixed moment of inertia. It assumes that the specified braking torque is the net opposing torque and ignores other torques at the axle ends and time-varying torque. The second equation assumes pure rolling with a fixed radius. A real train is also affected by brake-force distribution among wheels, total vehicle mass, aerodynamic drag, wheel–rail adhesion, and control strategy. Therefore, an estimate for a single wheelset is not a measure of whole-train braking performance or stopping distance.",
       "workedExample": {
-        "question": "一個自訂教學輪軸的制動轉矩大小為 240 N·m，折算轉動慣量 I=12 kg·m²，車輪半徑 r=0.40 m；估算角減速度與純滾動下的縱向加速度。",
+        "question": "A custom teaching-example wheelset has a braking-torque magnitude of 240 N·m, a referred moment of inertia I=12 kg·m², and a wheel radius r=0.40 m. Estimate its angular deceleration and its longitudinal acceleration under pure rolling.",
         "steps": [
-          "由制動方向為負，α=−τᵦ/I=−240/12=−20 rad/s²。",
-          "純滾動時 a=rα=0.40×(−20)=−8.0 m/s²。"
+          "Since the braking direction is negative, α=−τᵦ/I=−240/12=−20 rad/s².",
+          "Under pure rolling, a=rα=0.40×(−20)=−8.0 m/s²."
         ],
-        "answer": "簡化模型得到 α=−20 rad/s²、a=−8.0 m/s²；這是特定自訂小例的瞬時理想化估算，不代表真實列車制動能力。"
+        "answer": "The simplified model gives α=−20 rad/s² and a=−8.0 m/s². This is an instantaneous idealized estimate for a specific, custom example; it does not represent the braking capability of a real train."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能用觀察說出受電弓收集電能、馬達轉動、齒輪帶動輪軸、車輪接觸鋼軌推動車輛，以及制動盤摩擦減速的先後關係。",
-      "prerequisites": "具備推、拉、轉動與快慢等日常經驗，能辨認車輪、齒輪和摩擦現象。",
-      "lesson": "觀察動力車剖面，沿著受電弓、變流器、牽引馬達、齒輪箱、輪軸到車輪追蹤能量與轉動。比較牽引時輪軸受正向轉矩、制動盤夾鉗施力時輪軸受反向轉矩的差異。",
-      "activity": "用手轉動相連齒輪與輪子模型，畫出箭頭標示旋轉方向，再用簡圖把集電、驅動及摩擦制動零件排成因果順序。",
-      "challenge": "若馬達在轉但齒輪箱未把轉動傳給輪軸，指出哪些部件仍可能運作、車輪為何不因此得到有效牽引。"
+      "level": "Elementary School",
+      "objective": "Use observations to describe the sequence: the pantograph collects electrical energy, the motor turns, the gears drive the wheelset, the wheels push against the rails to move the vehicle, and friction from the brake disc slows it down.",
+      "prerequisites": "Have everyday experience with pushing, pulling, turning, and changes in speed, and be able to recognize wheels, gears, and friction.",
+      "lesson": "Observe a cutaway of a powered rail vehicle and trace energy and rotation from the pantograph through the converter, traction motor, gearbox, wheelset, and wheels. Compare the positive torque on the wheelset during traction with the opposing torque when the brake-disc caliper applies force.",
+      "activity": "Turn a model of connected gears and a wheel by hand, draw arrows to show the direction of rotation, and use a simple diagram to arrange the current-collection, drive, and friction-braking components in causal order.",
+      "challenge": "If the motor is turning but the gearbox is not transmitting rotation to the wheelset, identify which components might still be operating and explain why the wheels would not thereby receive effective traction."
     },
     {
-      "level": "國中",
-      "objective": "能以比例理解齒輪減速如何改變轉速與轉矩，並代入黏著力上限式比較要求牽引力是否可能造成空轉。",
-      "prerequisites": "能計算比例與乘除，理解力、轉矩、摩擦及基本能量轉換。",
-      "lesson": "以齒輪比 G 認識馬達轉矩經傳動後增加、轉速相應降低的趨勢，並用 Fₜ=ηGτₘ/r 做帶單位的簡單代入。再用 Fₘₐₓ=μN 說明輪軌黏著是牽引力的上限，而非馬達轉矩本身。",
-      "activity": "使用自訂的效率、齒輪比、轉矩、半徑與法向載重資料計算要求力及上限，將兩者結果以表格和箭頭圖呈現。",
-      "challenge": "保持其他量不變，分別將車輪半徑或黏著係數減半，預測並計算牽引力或黏著上限的變化，解釋模型不能直接代表實車。"
+      "level": "Middle School",
+      "objective": "Understand proportionally how gear reduction changes speed and torque, and substitute values into the adhesion-force limit equation to compare the demanded traction force with the limit and assess whether wheel slip may occur.",
+      "prerequisites": "Be able to calculate ratios, multiply and divide, and understand force, torque, friction, and basic energy conversion.",
+      "lesson": "Use the gear ratio G to understand the general trend that motor torque increases through the transmission while speed decreases correspondingly, and perform a simple substitution with units using Fₜ=ηGτₘ/r. Then use Fₘₐₓ=μN to explain that wheel–rail adhesion is an upper limit on traction force, not the motor torque itself.",
+      "activity": "Use custom values for efficiency, gear ratio, torque, radius, and normal load to calculate the demanded force and the limit, then present both results in a table and arrow diagram.",
+      "challenge": "Keeping all other quantities constant, halve either the wheel radius or the adhesion coefficient. Predict and calculate the resulting change in traction force or adhesion limit, and explain why the model cannot directly represent a real vehicle."
     },
     {
-      "level": "高中",
-      "objective": "能以代數整理傳動與黏著模型，繪製參數關係圖，並以轉動定律說明制動轉矩造成輪軸角減速度。",
-      "prerequisites": "熟悉代數式、比例圖表、牛頓運動定律、轉矩及角加速度概念。",
-      "lesson": "將 Fₜ=ηGτₘ/r 視為多變數模型，分析效率、齒輪比、馬達轉矩與半徑對要求牽引力的影響。用 Fₜ≤μN 建立可行範圍，並由 α=−τᵦ/I 與純滾動關係 a=rα連結制動盤轉矩和車速變化。",
-      "activity": "用自訂數據繪出牽引力對馬達轉矩的直線圖，並以另一條水平黏著上限線標示超限區；另計算不同制動轉矩下的角減速度。",
-      "challenge": "在給定的教學參數中反求不超過黏著上限的最大馬達轉矩，並說明一旦空轉或打滑，哪些理想式的假設不再成立。"
+      "level": "High School",
+      "objective": "Use algebra to manipulate the transmission and adhesion models, plot parameter relationships, and use rotational dynamics to explain how braking torque causes wheelset angular deceleration.",
+      "prerequisites": "Be familiar with algebraic expressions, proportional graphs, Newton’s laws of motion, torque, and angular acceleration.",
+      "lesson": "Treat Fₜ=ηGτₘ/r as a multivariable model and analyze how efficiency, gear ratio, motor torque, and radius affect the demanded traction force. Use Fₜ≤μN to define the feasible range, and link brake-disc torque to changes in vehicle speed using α=−τᵦ/I and the pure-rolling relation a=rα.",
+      "activity": "Use custom data to plot traction force against motor torque, with a separate horizontal line marking the adhesion limit and the region where it is exceeded. Also calculate the angular deceleration for different braking torques.",
+      "challenge": "For given teaching parameters, solve for the maximum motor torque that does not exceed the adhesion limit, and explain which assumptions of the ideal equations no longer hold once wheel slip occurs."
     },
     {
-      "level": "大學",
-      "objective": "能從轉動力學與純滾動運動學推導輪軸牽引和制動關係，並建立含向量方向、功率與能量流的簡化工程模型。",
-      "prerequisites": "具備微積分、向量、剛體轉動、功率及基本電機與機械傳動概念。",
-      "lesson": "以輪軸轉矩平衡與接觸力矩推導輪軌切向力，將齒輪效率、速比和有效半徑納入系統邊界。以角速度和線速度的純滾動約束連結馬達、齒輪、輪軸及車體，並區分電能在馬達轉為機械能與制動盤摩擦耗散為熱的路徑。",
-      "activity": "建立單輪軸自由體圖與能量流程圖，使用表格或簡短程式掃描轉矩、半徑、黏著係數，繪出受黏著限制的力曲線。",
-      "challenge": "比較固定黏著係數的準靜態估算與含載重轉移或時變制動轉矩的模型，指出需要增加哪些狀態變數與邊界條件。"
+      "level": "University",
+      "objective": "Derive wheelset traction and braking relationships from rotational dynamics and pure-rolling kinematics, and build a simplified engineering model that includes vector directions, power, and energy flows.",
+      "prerequisites": "Have a background in calculus, vectors, rigid-body rotation, power, and basic electric motor and mechanical transmission concepts.",
+      "lesson": "Derive the wheel–rail tangential force from wheelset torque balance and the contact-force moment, including gear efficiency, gear ratio, and effective radius within the system boundary. Use the pure-rolling constraint between angular and linear velocities to connect the motor, gears, wheelset, and vehicle body, and distinguish the pathway by which electrical energy is converted to mechanical energy in the motor from the dissipation of energy as heat through friction at the brake disc.",
+      "activity": "Create a free-body diagram for a single wheelset and an energy-flow diagram. Use a table or short program to sweep torque, radius, and adhesion coefficient, and plot the force curve limited by adhesion.",
+      "challenge": "Compare a quasi-static estimate with a fixed adhesion coefficient against a model that includes load transfer or time-varying braking torque, and identify which additional state variables and boundary conditions are needed."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次參數、數值方法及系統辨識檢驗牽引傳動和輪軌黏著模型，評估不同假設造成的預測差異。",
-      "prerequisites": "熟悉動力學、數值計算、基本控制與參數估測，並能解讀實驗資料的量綱與誤差。",
-      "lesson": "把無因次傳動效率、齒輪比及牽引需求相對黏著上限之比作為模型比較指標，分析接觸狀態改變時固定 μ 模型的適用界線。可用常微分方程描述角速度與制動轉矩的時間演化，並以數值積分檢查純滾動約束及能量平衡。",
-      "activity": "以合成且明確標示為教學用途的角速度、轉矩與載重資料，設計參數估測程序，擬合等效效率或黏著係數並比較殘差與模型敏感度。",
-      "challenge": "提出一個含輪軌黏著變化或轉矩控制延遲的模型擴充，預先說明可辨識條件、數值穩定性與哪些量測能區分候選模型。"
+      "level": "Graduate School",
+      "objective": "Use dimensionless parameters, numerical methods, and system identification to test traction-transmission and wheel–rail adhesion models, and evaluate how different assumptions affect their predictions.",
+      "prerequisites": "Be familiar with dynamics, numerical computation, basic control, and parameter estimation, and be able to interpret the dimensions and errors of experimental data.",
+      "lesson": "Use dimensionless transmission efficiency, gear ratio, and the ratio of demanded traction to the adhesion limit as model-comparison metrics, and analyze the validity limits of a fixed-μ model as contact conditions change. Ordinary differential equations can describe the time evolution of angular velocity and braking torque, and numerical integration can be used to check the pure-rolling constraint and energy balance.",
+      "activity": "Using synthetic angular-velocity, torque, and load data clearly labeled for teaching purposes, design a parameter-estimation procedure to fit equivalent efficiency or adhesion coefficient, and compare residuals and model sensitivity.",
+      "challenge": "Propose a model extension that accounts for changes in wheel–rail adhesion or delays in torque control, and state in advance the identifiability conditions, numerical stability considerations, and measurements that can distinguish between candidate models."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證的軌道車輛牽引或摩擦制動研究問題，設計具可重現性的實驗或模擬，量化不確定度並辨析模型限制。",
-      "prerequisites": "具備高階剛體與接觸力學、系統辨識及實驗設計基礎，能批判評估模型與量測證據。",
-      "lesson": "研究可聚焦於輪軌接觸非線性、傳動彈性、載重轉移或制動熱耦合，將簡化公式作為可檢驗的基準模型，而非預設唯一研究路徑。由機構能量鏈界定系統邊界，推導可觀測量與可否證預測，並明確區分模型誤差、參數不確定度及量測不確定度。",
-      "activity": "擬定台架量測或高保真模擬驗證計畫，列出轉矩、角速度、接觸力等可觀測量，建立校正、重複試驗、誤差傳遞與獨立驗證流程。",
-      "challenge": "提出一項可延伸研究方向，例如以資料驅動方法辨識時變黏著並受物理約束；預先登錄可否證假說，分析不確定度如何影響結論，並說明研究的適用範圍。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate testable research questions on rail-vehicle traction or friction braking, design reproducible experiments or simulations, quantify uncertainty, and assess model limitations.",
+      "prerequisites": "Has a strong foundation in advanced rigid-body and contact mechanics, system identification, and experimental design, and can critically evaluate models and measurement evidence.",
+      "lesson": "Research may focus on wheel–rail contact nonlinearity, drivetrain elasticity, load transfer, or braking–thermal coupling, using simplified equations as testable baseline models rather than assuming a single predetermined research path. Define the system boundary based on the mechanical energy chain, derive observable quantities and falsifiable predictions, and clearly distinguish model error, parameter uncertainty, and measurement uncertainty.",
+      "activity": "Develop a validation plan based on test-rig measurements or high-fidelity simulations. List observable quantities such as torque, angular velocity, and contact force, and establish procedures for calibration, repeated trials, error propagation, and independent validation.",
+      "challenge": "Propose an avenue for further research, such as using data-driven methods subject to physical constraints to identify time-varying adhesion. Preregister falsifiable hypotheses, analyze how uncertainty affects conclusions, and explain the scope of applicability of the research."
     }
   ]
 }

@@ -1,114 +1,166 @@
 {
   "id": "5-9",
-  "title": "快速帆船",
+  "title": "Fast Sailing Boat",
   "equations": [
     {
-      "name": "表觀風速度向量",
+      "name": "Apparent wind velocity vector",
       "equation": "v⃗_app = v⃗_true − v⃗_boat",
       "variables": [
-        { "symbol": "v⃗_app", "meaning": "船上觀察到的表觀風速度向量", "unit": "m·s⁻¹" },
-        { "symbol": "v⃗_true", "meaning": "相對地面的真風速度向量", "unit": "m·s⁻¹" },
-        { "symbol": "v⃗_boat", "meaning": "船相對地面的速度向量", "unit": "m·s⁻¹" }
+        {
+          "symbol": "v⃗_app",
+          "meaning": "Apparent wind velocity vector observed on the boat",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "v⃗_true",
+          "meaning": "True wind velocity vector relative to the ground",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "v⃗_boat",
+          "meaning": "Boat velocity vector relative to the ground",
+          "unit": "m·s⁻¹"
+        }
       ],
-      "assumptions": "以同一慣性參考系中的速度向量作伽利略相減，且忽略風場在船體尺度內的空間變化；若風速接近聲速或需考慮非慣性座標效應，此簡化不適用。",
+      "assumptions": "Use Galilean subtraction of velocity vectors in the same inertial reference frame, and ignore spatial variations in the wind field over the scale of the hull. This simplification does not apply if the wind speed approaches the speed of sound or if non-inertial coordinate effects must be considered.",
       "workedExample": {
-        "question": "假設真風向量為 (5.0, 0.0) m·s⁻¹，船速向量為 (3.0, 0.0) m·s⁻¹，求表觀風向量與大小。",
+        "question": "Assume the true wind vector is (5.0, 0.0) m·s⁻¹ and the boat velocity vector is (3.0, 0.0) m·s⁻¹. Find the apparent wind vector and its magnitude.",
         "steps": [
-          "逐分量相減：v⃗_app = (5.0−3.0, 0.0−0.0) = (2.0, 0.0) m·s⁻¹。",
-          "取向量大小：|v⃗_app| = √(2.0²+0.0²) = 2.0 m·s⁻¹。"
+          "Subtract component by component: v⃗_app = (5.0−3.0, 0.0−0.0) = (2.0, 0.0) m·s⁻¹.",
+          "Take the vector magnitude: |v⃗_app| = √(2.0²+0.0²) = 2.0 m·s⁻¹."
         ],
-        "answer": "表觀風向量為 (2.0, 0.0) m·s⁻¹，大小為 2.0 m·s⁻¹。"
+        "answer": "The apparent wind vector is (2.0, 0.0) m·s⁻¹, with a magnitude of 2.0 m·s⁻¹."
       }
     },
     {
-      "name": "帆面氣動力的動壓近似",
+      "name": "Dynamic-pressure approximation for the aerodynamic force on a sail",
       "equation": "F_a ≈ ½ρ_air |v⃗_app|² A C_R",
       "variables": [
-        { "symbol": "F_a", "meaning": "帆面氣動合力大小", "unit": "N" },
-        { "symbol": "ρ_air", "meaning": "空氣密度", "unit": "kg·m⁻³" },
-        { "symbol": "|v⃗_app|", "meaning": "表觀風速大小", "unit": "m·s⁻¹" },
-        { "symbol": "A", "meaning": "帆面參考面積", "unit": "m²" },
-        { "symbol": "C_R", "meaning": "依帆形、帆角與流況而定的合力係數", "unit": "無因次" }
+        {
+          "symbol": "F_a",
+          "meaning": "Magnitude of the resultant aerodynamic force on the sail",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ_air",
+          "meaning": "Air density",
+          "unit": "kg·m⁻³"
+        },
+        {
+          "symbol": "|v⃗_app|",
+          "meaning": "Apparent wind speed",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Reference area of the sail",
+          "unit": "m²"
+        },
+        {
+          "symbol": "C_R",
+          "meaning": "Resultant force coefficient, depending on sail shape, sail angle, and flow conditions",
+          "unit": "dimensionless"
+        }
       ],
-      "assumptions": "將帆面視為準定常受流的參考面，以動壓乘面積與合力係數估算合力大小；係數須由適當模型或量測取得，本例僅為自訂教學值。忽略帆布變形、桅杆干擾與非定常渦流；大幅失速、強烈陣風或流場三維效應下誤差可能顯著。此式不直接給出推進方向，需另將氣動力分解為船艏與側向分量。",
+      "assumptions": "Treat the sail as a reference area in quasi-steady flow and estimate the resultant force magnitude as dynamic pressure multiplied by area and the resultant force coefficient. The coefficient must be obtained from an appropriate model or measurement; the value in this example is an illustrative teaching value only. Ignore sail-cloth deformation, mast interference, and unsteady vortices. Errors may be significant under substantial stall, strong gusts, or three-dimensional flow effects. This equation does not directly give the thrust direction; the aerodynamic force must also be resolved into fore-aft and lateral components.",
       "workedExample": {
-        "question": "以自訂教學數值 ρ_air=1.20 kg·m⁻³、表觀風速 4.0 m·s⁻¹、參考帆面積 2.0 m²、C_R=0.80，估算帆面氣動合力。",
+        "question": "Using illustrative teaching values ρ_air=1.20 kg·m⁻³, apparent wind speed 4.0 m·s⁻¹, reference sail area 2.0 m², and C_R=0.80, estimate the resultant aerodynamic force on the sail.",
         "steps": [
-          "代入動壓近似：F_a ≈ ½×1.20×(4.0)²×2.0×0.80 N。",
-          "依序計算得 F_a ≈ 0.60×16×2.0×0.80 N = 15.36 N。"
+          "Substitute into the dynamic-pressure approximation: F_a ≈ ½×1.20×(4.0)²×2.0×0.80 N.",
+          "Calculating in sequence gives F_a ≈ 0.60×16×2.0×0.80 N = 15.36 N."
         ],
-        "answer": "估算氣動合力約為 15.4 N；所用係數與數值只供示範，不代表特定帆船性能。"
+        "answer": "The estimated aerodynamic resultant force is approximately 15.4 N; the coefficient and values used are for demonstration only and do not represent the performance of any particular sailboat."
       }
     },
     {
-      "name": "舵葉水動力造成的偏航力矩近似",
+      "name": "Approximation of the yaw moment caused by hydrodynamic force on the rudder",
       "equation": "M_z ≈ ℓ · ½ρ_water u² A_r C_r",
       "variables": [
-        { "symbol": "M_z", "meaning": "舵葉側向力對船體參考點造成的偏航力矩大小", "unit": "N·m" },
-        { "symbol": "ℓ", "meaning": "舵葉力作用線至船體參考點的垂直力臂", "unit": "m" },
-        { "symbol": "ρ_water", "meaning": "水的密度", "unit": "kg·m⁻³" },
-        { "symbol": "u", "meaning": "舵葉相對水流速度大小", "unit": "m·s⁻¹" },
-        { "symbol": "A_r、C_r", "meaning": "舵葉參考面積與側向力係數", "unit": "m²；無因次" }
+        {
+          "symbol": "M_z",
+          "meaning": "Magnitude of the yaw moment about a hull reference point caused by the rudder's lateral force",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ℓ",
+          "meaning": "Perpendicular moment arm from the line of action of the rudder force to the hull reference point",
+          "unit": "m"
+        },
+        {
+          "symbol": "ρ_water",
+          "meaning": "Water density",
+          "unit": "kg·m⁻³"
+        },
+        {
+          "symbol": "u",
+          "meaning": "Speed of the water flow relative to the rudder",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "A_r, C_r",
+          "meaning": "Rudder reference area and lateral force coefficient",
+          "unit": "m²; dimensionless"
+        }
       ],
-      "assumptions": "將舵葉側向水動力以動壓模型估算，並假設該力近似垂直於力臂、作用點可用單一位置表示；舵角小、流動附著且速度近似穩定時較合適。若船相對水靜止、舵葉失速、空化或船體與舵的流場干擾明顯，估算不可靠；公式只表示力矩大小，轉向正負須由舵角與座標方向判定。",
+      "assumptions": "Estimate the lateral hydrodynamic force on the rudder using a dynamic-pressure model, and assume that the force is approximately perpendicular to the moment arm and can be represented as acting at a single point. This is most suitable for small rudder angles, attached flow, and nearly steady speed. The estimate is unreliable if the boat is stationary relative to the water, the rudder is stalled, cavitation occurs, or flow interference between the hull and rudder is significant. The formula gives only the moment magnitude; the sign of the turning direction must be determined from the rudder angle and coordinate directions.",
       "workedExample": {
-        "question": "假設自訂教學值 ℓ=1.5 m、ρ_water=1000 kg·m⁻³、舵葉相對水速 u=0.80 m·s⁻¹、A_r=0.030 m²、C_r=0.60，估算偏航力矩大小。",
+        "question": "Assume illustrative teaching values ℓ=1.5 m, ρ_water=1000 kg·m⁻³, water speed relative to the rudder u=0.80 m·s⁻¹, A_r=0.030 m², and C_r=0.60. Estimate the magnitude of the yaw moment.",
         "steps": [
-          "先算側向力：F_r ≈ ½×1000×(0.80)²×0.030×0.60 N = 5.76 N。",
-          "乘上力臂：M_z ≈ 1.5×5.76 N·m = 8.64 N·m。"
+          "First calculate the lateral force: F_r ≈ ½×1000×(0.80)²×0.030×0.60 N = 5.76 N.",
+          "Multiply by the moment arm: M_z ≈ 1.5×5.76 N·m = 8.64 N·m."
         ],
-        "answer": "估算偏航力矩大小為 8.64 N·m；示範值不代表任何實船或模型的實測性能。"
+        "answer": "The estimated yaw moment magnitude is 8.64 N·m; the illustrative values do not represent measured performance of any full-size boat or model."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出船體、主帆、前帆、桅杆、帆桁、龍骨、舵葉與舵柄，並用觀察說明各自作用不同。",
-      "prerequisites": "具備推、拉、快慢、左右及水面浮行等日常觀察經驗即可。",
-      "lesson": "觀察帆面受風時，桅杆和帆桁支撐帆具，將力傳到船體，船因此可能向前移動。帆力也會使船向側方偏移，水下龍骨以水的反作用幫助抵抗側滑，但不是向前推船的動力。推拉舵柄會帶動舵葉，船前進時水流推舵葉而使船艏改變方向。",
-      "activity": "用紙船、紙帆和水盆做定性觀察，分別記錄吹帆與手動偏轉舵片時船的前進和轉向現象；不以結果推論真實船速。",
-      "challenge": "畫箭頭標出帆具傳力到船體、龍骨抵抗側滑、舵葉引起轉向三條不同因果關係，並說明舵柄本身不提供推進力。"
+      "level": "Elementary School",
+      "objective": "Can identify the hull, mainsail, jib, mast, boom, keel, rudder blade, and tiller, and use observations to explain that each has a different function.",
+      "prerequisites": "Everyday experience observing pushing, pulling, fast and slow movement, left and right, and floating on the water is sufficient.",
+      "lesson": "Observe how, when wind acts on the sail, the mast and boom support the rig and transfer force to the hull, so the boat may move forward. Sail force can also push the boat sideways; the submerged keel uses the reaction of the water to help resist sideslip, but it does not propel the boat forward. Pushing or pulling the tiller moves the rudder blade. When the boat is moving forward, water flow pushes on the rudder blade and changes the direction of the bow.",
+      "activity": "Use a paper boat, paper sail, and basin of water for qualitative observations. Separately record the boat's forward motion and turning when blowing on the sail and when manually deflecting the rudder blade; do not use the results to infer real boat speed.",
+      "challenge": "Draw arrows to show three distinct cause-and-effect relationships: force transmitted from the rig to the hull, the keel resisting sideslip, and the rudder blade causing a turn. Explain that the tiller itself does not provide propulsion."
     },
     {
-      "level": "國中",
-      "objective": "能用向量概念解釋真風與船速如何共同決定表觀風，並以比例推理描述帆力、舵力對速度的敏感性。",
-      "prerequisites": "已理解速度、方向、比例、平方與代入數值，並能使用基本單位。",
-      "lesson": "表觀風是空氣速度相對船的結果，可用 v⃗_app = v⃗_true − v⃗_boat 求得；方向不同時必須逐分量相減。動壓近似指出，在其他量固定時，帆面氣動力約與空氣密度、參考面積及表觀風速平方成正比。舵葉水動力也隨相對水速平方改變，因此船靜止或水流很弱時，舵的轉向作用會很小。",
-      "activity": "使用自訂的二維真風與船速數值計算表觀風分量，再將風速加倍，依公式比較估算氣動力的倍數並檢查單位。",
-      "challenge": "說明為何改變航向會改變帆所見的表觀風，並用一個數值例子區分風速變化與船速變化對表觀風的影響。"
+      "level": "Middle School",
+      "objective": "Can use vector concepts to explain how true wind and boat velocity together determine apparent wind, and use proportional reasoning to describe how sail and rudder forces depend on speed.",
+      "prerequisites": "Understands speed, direction, proportion, squares, and substitution of values, and can use basic units.",
+      "lesson": "Apparent wind is the result of air velocity relative to the boat and can be calculated using v⃗_app = v⃗_true − v⃗_boat; when directions differ, subtract the components individually. The dynamic-pressure approximation indicates that, with other quantities fixed, the aerodynamic force on a sail is approximately proportional to air density, reference area, and the square of apparent wind speed. Hydrodynamic force on the rudder also varies with the square of the relative water speed, so the rudder's turning effect is small when the boat is stationary or the water flow is very weak.",
+      "activity": "Use illustrative two-dimensional values for true wind and boat velocity to calculate the apparent wind components. Then double the wind speed, compare the estimated aerodynamic force multiplier using the formula, and check the units.",
+      "challenge": "Explain why changing course changes the apparent wind experienced by the sail, and use a numerical example to distinguish the effects of changes in wind speed from changes in boat speed on apparent wind."
     },
     {
-      "level": "高中",
-      "objective": "能以代數、向量分解與圖表分析帆力的推進／側向分量，並解釋龍骨和舵對船體運動的不同影響。",
-      "prerequisites": "已學向量分量、牛頓運動定律、三角函數、平方比例及科學記號。",
-      "lesson": "將帆面合力投影到船艏方向與橫向，可辨認推進分量和側向分量；龍骨的水動力主要抵抗側滑，而非創造向前推力。用 F_a ≈ ½ρ_air|v⃗_app|²AC_R 可比較表觀風速、面積或係數改變時的估算結果，但 C_R 不是普適常數。舵葉力作用於船體參考點之外，因而形成偏航力矩，舵角方向決定轉向正負。",
-      "activity": "建立試算表，繪製估算帆力對表觀風速的曲線，並用不同帆力方向分解推進與側向分量；將自訂係數清楚標為教學假設。",
-      "challenge": "給定帆力方向與大小，計算其船艏及側向分量，判斷哪一項需要龍骨提供反作用，並指出這種靜態分解不能完整描述船的加速過程。"
+      "level": "High School",
+      "objective": "Can use algebra, vector resolution, and graphs to analyze the propulsive and lateral components of sail force, and explain the different effects of the keel and rudder on boat motion.",
+      "prerequisites": "Has studied vector components, Newton's laws of motion, trigonometric functions, square-law relationships, and scientific notation.",
+      "lesson": "Resolve the resultant force on the sail into fore-aft and lateral components to identify the propulsive and lateral components. The hydrodynamic force on the keel primarily resists sideslip rather than creating forward thrust. Use F_a ≈ ½ρ_air|v⃗_app|²AC_R to compare estimates as apparent wind speed, area, or coefficient changes, but C_R is not a universal constant. The rudder force acts away from the hull reference point and therefore creates a yaw moment; the rudder angle determines the sign of the turning direction.",
+      "activity": "Build a spreadsheet and plot estimated sail force against apparent wind speed, then resolve forces in different sail-force directions into propulsive and lateral components. Clearly label any illustrative coefficients as teaching assumptions.",
+      "challenge": "Given the direction and magnitude of the sail force, calculate its fore-aft and lateral components, determine which component requires a reaction from the keel, and point out that this static resolution cannot fully describe the boat's acceleration."
     },
     {
-      "level": "大學",
-      "objective": "能從向量運動與剛體力矩建立帆船的低階工程模型，辨識其近似假設及適用範圍。",
-      "prerequisites": "具備微積分、向量力學、流體動壓、剛體平面運動與基本微分方程概念。",
-      "lesson": "以 v⃗_app = v⃗_true − v⃗_boat 描述帆所見氣流，再用動壓模型估算帆面與舵葉的力，並以船體座標投影處理推進和側向作用。船體平移可由質量乘加速度等於各力合量描述，偏航則由偏航力矩與轉動慣量描述；龍骨、船體浸水部分和舵葉的水動力需依各自功能建模。這些準定常係數模型忽略帆布彈性、非定常渦流與自由液面細節，不能當作精密設計資料。",
-      "activity": "以自訂參數撰寫二維平面船體模型，對表觀風向量作時間步進，分別加入帆力、側向水動力和舵力矩，並繪製航向與側移量。",
-      "challenge": "比較忽略側向水動力與加入線性側滑阻尼兩種模型，指出守恆、座標、力臂或係數假設中哪些會主導預測差異。"
+      "level": "University",
+      "objective": "Can establish a low-order engineering model of a sailboat using vector motion and rigid-body moments, and identify its simplifying assumptions and range of applicability.",
+      "prerequisites": "Has a background in calculus, vector mechanics, fluid dynamic pressure, planar rigid-body motion, and basic differential equations.",
+      "lesson": "Describe the airflow experienced by the sail using v⃗_app = v⃗_true − v⃗_boat, then estimate forces on the sail and rudder using a dynamic-pressure model and resolve their propulsive and lateral effects in hull coordinates. Hull translation can be described by mass times acceleration equalling the resultant force, while yaw can be described by the yaw moment and moment of inertia. The hydrodynamic forces on the keel, submerged hull, and rudder should be modeled according to their respective functions. These quasi-steady coefficient models ignore sail-cloth elasticity, unsteady vortices, and free-surface details, and must not be treated as precise design data.",
+      "activity": "Write a two-dimensional planar boat model using illustrative parameters, step the apparent wind vector forward in time, add sail force, lateral hydrodynamic force, and rudder moment separately, and plot heading and lateral displacement.",
+      "challenge": "Compare models that omit lateral hydrodynamic force with models that include linear sideslip damping, and identify which assumptions about conservation, coordinates, moment arms, or coefficients dominate the differences in predictions."
     },
     {
-      "level": "研究所",
-      "objective": "能使用無因次分析、數值方法與系統辨識，檢驗簡化帆力／舵力模型在不同流況下的限制。",
-      "prerequisites": "具備流體力學、無因次化、數值積分、實驗設計與參數估計基礎。",
-      "lesson": "可用雷諾數等無因次量描述黏性與慣性效應的相對重要性，並檢查幾何縮尺模型與實際尺度間是否具有動力相似性。將力係數視為表觀風角、帆角、舵角及流況的函數，比固定係數更能表達模型邊界；數值模型須檢查時間步長、穩定性與敏感度。以觀測的風、船速、舵角和航向資料做系統辨識時，需區分參數不確定度與量測誤差。",
-      "activity": "設計一組無危險的水槽或桌上模型量測方案，記錄相對流速、舵偏角與船體角速度，以不同資料子集估計簡化舵力矩係數並做殘差檢查。",
-      "challenge": "提出一個比較準定常與含延遲／非定常效應模型的辨識流程，說明如何用交叉驗證判斷增加參數是否真正改善預測。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to examine the limitations of simplified sail-force and rudder-force models under different flow conditions.",
+      "prerequisites": "Has a foundation in fluid mechanics, nondimensionalization, numerical integration, experimental design, and parameter estimation.",
+      "lesson": "Use dimensionless quantities such as the Reynolds number to describe the relative importance of viscous and inertial effects, and check whether a geometrically scaled model and a full-scale vessel are dynamically similar. Treat force coefficients as functions of apparent wind angle, sail angle, rudder angle, and flow conditions; this expresses model limits better than using fixed coefficients. Numerical models must be checked for time-step effects, stability, and sensitivity. When performing system identification using observed wind, boat speed, rudder angle, and heading data, distinguish parameter uncertainty from measurement error.",
+      "activity": "Design a safe measurement protocol for a water tank or tabletop model. Record relative flow speed, rudder deflection angle, and hull angular velocity; estimate a simplified rudder moment coefficient using different data subsets, and check the residuals.",
+      "challenge": "Propose a model-identification workflow that compares quasi-steady models with models incorporating delay or unsteady effects, and explain how cross-validation can determine whether additional parameters genuinely improve predictive performance."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證的帆船流固耦合或操縱性研究問題，並規劃模型、實驗與不確定度分析。",
-      "prerequisites": "具備高階流體與船舶操縱建模經驗，並能評估量測、模型結構及尺度效應的不確定性。",
-      "lesson": "研究可延伸至主帆與前帆相互干擾、柔性帆形變、龍骨側向力與舵力矩的耦合，以及陣風下的非定常表觀風。可將低階動量模型與計算流體力學、自由液面或流固耦合模型比較，並以可重現的水槽或風洞資料驗證。應對輸入風場、力係數、邊界條件與感測器誤差傳播進行不確定度量化；研究方向可依問題與可用方法選擇，不限單一路徑。",
-      "activity": "撰寫一頁研究計畫，明確界定待驗證假說、量測量、基準模型、網格或時間步長收斂檢查、參數辨識方法及不確定度報告方式。",
-      "challenge": "提出一項可由實驗否證的研究問題，例如帆面非定常變形是否改變側向力與推進力的相位關係，並設計能排除尺度效應及感測器偏差的驗證策略。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate testable research questions on sailboat fluid–structure interaction or maneuverability, and plan the modeling, experiments, and uncertainty analysis.",
+      "prerequisites": "Has advanced experience in fluid dynamics and ship maneuvering modeling, and can assess uncertainty in measurements, model structure, and scale effects.",
+      "lesson": "Research could extend to interactions between the mainsail and headsail, flexible-sail deformation, coupling between keel side force and rudder moment, and unsteady apparent wind under gusts. Low-order momentum models could be compared with computational fluid dynamics, free-surface, or fluid–structure interaction models, and validated using reproducible water-tank or wind-tunnel data. Uncertainty should be quantified for the propagation of errors in the input wind field, force coefficients, boundary conditions, and sensors. The research direction can be selected based on the question and available methods; it need not follow a single path.",
+      "activity": "Write a one-page research plan that clearly defines the hypothesis to be tested, measured quantities, baseline model, mesh or time-step convergence checks, parameter-identification method, and approach to reporting uncertainty.",
+      "challenge": "Propose an experimentally falsifiable research question—for example, whether unsteady sail deformation changes the phase relationship between side force and propulsive force—and design a validation strategy that rules out scale effects and sensor bias."
     }
   ]
 }

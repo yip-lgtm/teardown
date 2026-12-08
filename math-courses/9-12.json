@@ -1,112 +1,156 @@
 {
   "id": "9-12",
-  "title": "浮橋工程",
+  "title": "Pontoon Bridge Engineering",
   "equations": [
     {
-      "name": "阿基米德浮力定律",
-      "equation": "Fᵦ = ρ水 g V排",
+      "name": "Archimedes’ Principle of Buoyancy",
+      "equation": "F_b = ρ_water g V_displaced",
       "variables": [
-        { "symbol": "Fᵦ", "meaning": "水對浮筒的向上浮力", "unit": "N" },
-        { "symbol": "ρ水", "meaning": "水的質量密度", "unit": "kg/m³" },
-        { "symbol": "g", "meaning": "重力加速度", "unit": "m/s²" },
-        { "symbol": "V排", "meaning": "浮筒排開的水體積", "unit": "m³" }
+        {
+          "symbol": "F_b",
+          "meaning": "Upward buoyant force exerted by water on a pontoon",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ_water",
+          "meaning": "Mass density of water",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Gravitational acceleration",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "V_displaced",
+          "meaning": "Volume of water displaced by the pontoon",
+          "unit": "m³"
+        }
       ],
-      "assumptions": "適用於靜止或準靜態、近似均勻密度的液體；浮筒密閉且浸沒部分可定義排水體積。波浪加速度、液體流動、漏水、浮筒姿態變化或接觸河床時，須加入動力與幾何效應，不能只用此式判定整橋安全。",
+      "assumptions": "Applicable to stationary or quasi-static liquids with approximately uniform density; the pontoon must be sealed, and the displaced volume of its submerged portion must be definable. When wave-induced acceleration, liquid flow, leakage, changes in pontoon orientation, or contact with the riverbed occur, dynamic and geometric effects must be included; this equation alone cannot be used to determine the safety of the entire bridge.",
       "workedExample": {
-        "question": "一個概念浮筒排開 0.018 m³ 的水。若取 ρ水=1000 kg/m³、g=9.8 m/s²，浮力是多少？",
+        "question": "A conceptual pontoon displaces 0.018 m³ of water. Taking ρwater=1000 kg/m³ and g=9.8 m/s², what is the buoyant force?",
         "steps": [
-          "代入阿基米德定律：Fᵦ=(1000 kg/m³)(9.8 m/s²)(0.018 m³)。",
-          "計算得 Fᵦ=176.4 kg·m/s²；由 1 N=1 kg·m/s²，單位化為牛頓。"
+          "Substitute into Archimedes’ principle: F_b=(1000 kg/m³)(9.8 m/s²)(0.018 m³).",
+          "Calculating gives F_b=176.4 kg·m/s²; using 1 N=1 kg·m/s², express the result in newtons."
         ],
-        "answer": "浮力為 176.4 N（此為自訂示例，不代表實際浮橋性能）。"
+        "answer": "The buoyant force is 176.4 N (this is a self-created example and does not represent the performance of an actual pontoon bridge)."
       }
     },
     {
-      "name": "浮橋垂直方向靜力平衡",
-      "equation": "Fᵦ,總 = W總 = m總 g（靜水平衡時）",
+      "name": "Vertical static equilibrium of a pontoon bridge",
+      "equation": "F_b,total = W_total = m_total g(at static horizontal equilibrium)",
       "variables": [
-        { "symbol": "Fᵦ,總", "meaning": "左右浮筒提供的總浮力", "unit": "N" },
-        { "symbol": "W總", "meaning": "橋面、浮筒及承載物的總重量", "unit": "N" },
-        { "symbol": "m總", "meaning": "納入模型的總質量", "unit": "kg" },
-        { "symbol": "g", "meaning": "重力加速度", "unit": "m/s²" }
+        {
+          "symbol": "F_b,total",
+          "meaning": "Total buoyant force provided by the left and right pontoons",
+          "unit": "N"
+        },
+        {
+          "symbol": "W_total",
+          "meaning": "Total weight of the deck, pontoons, and payload",
+          "unit": "N"
+        },
+        {
+          "symbol": "m_total",
+          "meaning": "Total mass included in the model",
+          "unit": "kg"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Gravitational acceleration",
+          "unit": "m/s²"
+        }
       ],
-      "assumptions": "此等式描述無垂直加速度且未受河床支承的整體垂直力平衡；它不表示兩側浮筒必然平均分擔重量。偏載、浮筒間距、橋面彎曲、波浪及橋段鉸接處的動態作用會改變各浮筒反力，須另建受力模型。",
+      "assumptions": "This equation describes the overall vertical force balance when there is no vertical acceleration and the structure is not supported by the riverbed; it does not mean that the pontoons on both sides necessarily share the load equally. Eccentric loading, pontoon spacing, deck bending, waves, and dynamic effects at hinged connections between bridge sections change the reactions at individual pontoons and require a separate force model.",
       "workedExample": {
-        "question": "某假想橋段與其載荷合計質量為 32 kg，處於靜水平衡，取 g=9.8 m/s²。所需總浮力是多少？若兩浮筒完全對稱分擔，單一浮筒分擔多少？",
+        "question": "A hypothetical bridge section and its load have a combined mass of 32 kg and are in static equilibrium. Take g=9.8 m/s². What total buoyant force is required? If the two pontoons share the load completely symmetrically, how much does each pontoon support?",
         "steps": [
-          "總重量 W總=m總g=(32 kg)(9.8 m/s²)=313.6 N；靜水平衡要求 Fᵦ,總=W總。",
-          "在題目額外假設的對稱分擔下，每側反力為 313.6 N÷2=156.8 N。"
+          "Total weight Wtotal=mtotalg=(32 kg)(9.8 m/s²)=313.6 N; static equilibrium requires F_b,total=Wtotal.",
+          "Under the additional assumption of symmetric load sharing given in the question, the reaction on each side is 313.6 N÷2=156.8 N."
         ],
-        "answer": "所需總浮力為 313.6 N；假設左右完全對稱時，每個浮筒分擔 156.8 N。這是簡化示例，不是設備額定載荷。"
+        "answer": "The required total buoyant force is 313.6 N; assuming complete left-right symmetry, each pontoon supports 156.8 N. This is a simplified example, not the rated load of any equipment."
       }
     },
     {
-      "name": "手動絞盤卷筒的理想力矩—錨索張力關係",
-      "equation": "τ = T r（等效卷筒半徑固定且忽略損失時）",
+      "name": "Ideal torque–anchor-line tension relationship for a hand winch drum",
+      "equation": "τ = T r(with a fixed effective drum radius and losses neglected)",
       "variables": [
-        { "symbol": "τ", "meaning": "作用於卷筒軸的輸入力矩", "unit": "N·m" },
-        { "symbol": "T", "meaning": "錨索張力", "unit": "N" },
-        { "symbol": "r", "meaning": "錨索作用線至卷筒軸的等效半徑", "unit": "m" }
+        {
+          "symbol": "τ",
+          "meaning": "Input torque applied to the drum shaft",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "T",
+          "meaning": "Anchor-line tension",
+          "unit": "N"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Effective radius from the anchor line’s line of action to the drum shaft",
+          "unit": "m"
+        }
       ],
-      "assumptions": "假設錨索切向離開卷筒、半徑在計算中固定且處於準靜態，忽略齒輪、軸承、摩擦、卷繞層數及繩索彈性；實際絞盤的輸入力矩與索力可能不同。此式只描述收放錨索的力學，不是浮橋推進力或錨固安全校核。",
+      "assumptions": "Assume the anchor line leaves the drum tangentially, the radius remains fixed in the calculation, and conditions are quasi-static; ignore gears, bearings, friction, the number of winding layers, and rope elasticity. The input torque and line tension of an actual winch may differ. This equation describes only the mechanics of paying out or hauling in the anchor line; it is not a measure of pontoon-bridge propulsion force or an anchor-system safety check.",
       "workedExample": {
-        "question": "假想卷筒的等效半徑為 0.08 m，軸上施加 2.4 N·m 力矩；依理想模型，錨索張力是多少？",
+        "question": "A hypothetical drum has an effective radius of 0.08 m, and a torque of 2.4 N·m is applied to its shaft. According to the ideal model, what is the anchor-line tension?",
         "steps": [
-          "由 τ=Tr 整理得 T=τ/r。",
-          "代入 T=(2.4 N·m)/(0.08 m)=30 N，米的單位約去後為牛頓。"
+          "Rearranging τ=Tr gives T=τ/r.",
+          "Substituting gives T=(2.4 N·m)/(0.08 m)=30 N; the meter units cancel, leaving newtons."
         ],
-        "answer": "理想化錨索張力為 30 N；示例數值不代表真實絞盤或錨固系統能力。"
+        "answer": "The idealized anchor-line tension is 30 N; the example value does not represent the capacity of a real winch or anchoring system."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出橋面板、左右浮筒、鉸接接頭、坡板、絞盤、錨索與錨固塊，並用觀察描述水托住浮筒、錨索限制漂移。",
-      "prerequisites": "具備浮沉的日常經驗，能辨認物體受向上與向下作用。",
-      "lesson": "觀察浮筒浸入水中時，水會向上托住它，橋面重量則經浮筒傳給水。兩側浮筒分開支承橋面，鉸接接頭容許相鄰橋段隨水面微幅轉動。錨索連到岸端錨固點，絞盤只收放錨索，不是推動浮橋前進的馬達。",
-      "activity": "用水盆、兩個密封空瓶與輕紙板搭一座桌上模型，依序放上小積木，觀察浮筒浸水深度和橋面傾斜如何改變。",
-      "challenge": "畫出橋面重量傳到水體的路徑，以及漂移拉力傳到岸地的路徑，並說明兩條路徑不同之處。"
+      "level": "Elementary School",
+      "objective": "Can identify the deck panels, left and right pontoons, hinged connections, ramp plate, winch, anchor line, and anchor block, and describe from observation how water supports the pontoons and the anchor line limits drifting.",
+      "prerequisites": "Has everyday experience with floating and sinking and can recognize that objects are acted on by upward and downward forces.",
+      "lesson": "Observe that when a pontoon is immersed in water, the water supports it from below, while the deck’s weight is transferred to the water through the pontoons. The two pontoons support the deck at separate points, and hinged connections allow adjacent bridge sections to rotate slightly as the water surface moves. The anchor line connects to an anchoring point on shore, and the winch only pays out or hauls in the anchor line; it is not a motor that propels the pontoon bridge forward.",
+      "activity": "Use a basin of water, two sealed empty bottles, and a lightweight cardboard sheet to build a tabletop model. Add small blocks one at a time and observe how the pontoons’ immersion depth and the deck’s tilt change.",
+      "challenge": "Draw the path by which the deck’s weight is transferred to the water, as well as the path by which the force from drifting is transferred to the shore, and explain how the two paths differ."
     },
     {
-      "level": "國中",
-      "objective": "能以比例和單位代入浮力公式，並說明靜水平衡時總浮力如何對應總重量。",
-      "prerequisites": "理解質量、重量、力、體積與比例，會使用 F=mg 的基本計算。",
-      "lesson": "浮力隨液體密度、重力加速度與排水體積成正比，可用 Fᵦ=ρ水gV排估算。橋段靜止且不碰河床時，左右浮筒的總浮力需平衡橋段與載荷的總重量。若載荷偏向一側，不能逕自假設左右浮筒各承擔一半。",
-      "activity": "用量杯量出物體排水體積，採用題目給定的水密度與 g 值計算浮力，再與已知重量比較並記錄單位。",
-      "challenge": "自訂一組合理的質量和排水體積，檢查浮力是否足以平衡重量，並指出這個簡化判斷忽略了哪些波浪或偏載因素。"
+      "level": "Middle School",
+      "objective": "Can substitute ratios and units into the buoyancy formula and explain how total buoyancy corresponds to total weight in static equilibrium.",
+      "prerequisites": "Understands mass, weight, force, volume, and proportions, and can perform basic calculations using F=mg.",
+      "lesson": "Buoyant force is proportional to the liquid’s density, gravitational acceleration, and displaced volume, and can be estimated using F_b=ρwatergVdisplaced. When a bridge section is stationary and does not touch the riverbed, the total buoyant force from the left and right pontoons must balance the total weight of the bridge section and its load. If the load is biased to one side, do not simply assume that each pontoon supports half.",
+      "activity": "Use a measuring cup to measure an object’s displaced volume, calculate its buoyant force using the water density and g value provided in the problem, compare it with a known weight, and record the units.",
+      "challenge": "Choose a reasonable mass and displaced volume, check whether the buoyant force is sufficient to balance the weight, and identify which effects of waves or eccentric loading this simplified assessment ignores."
     },
     {
-      "level": "高中",
-      "objective": "能以代數整理浮橋整體垂直力平衡與絞盤力矩關係，並用圖表呈現參數變化。",
-      "prerequisites": "熟悉牛頓第二定律、力矩、比例式、代數移項與座標圖。",
-      "lesson": "將靜水平衡寫成 Fᵦ,總=W總=m總g，可由質量估算所需總浮力，但需把浮筒反力分配視為另一個受力問題。理想卷筒中 τ=Tr，因此固定半徑時，力矩與錨索張力成正比。橋段鉸接會放開相鄰段的相對轉角，與剛性接頭的彎矩傳遞假設不同。",
-      "activity": "以一組自訂卷筒半徑與力矩製作 T 對 τ 的表格和直線圖，並用自由體圖標出橋面重量、浮力與錨索的水平拉力。",
-      "challenge": "改變卷筒半徑兩次，計算同一輸入力矩下的理想張力，並解釋摩擦和多層卷繞會如何使真實結果偏離直線模型。"
+      "level": "High School",
+      "objective": "Can rearrange the equations for overall vertical force equilibrium of a pontoon bridge section and for winch torque algebraically, and present parameter changes in charts.",
+      "prerequisites": "Familiar with Newton’s second law, torque, proportions, algebraic rearrangement, and coordinate plots.",
+      "lesson": "Write static equilibrium as F_b,total=Wtotal=mtotalg. The required total buoyant force can be estimated from the mass, but the distribution of reactions among the pontoons must be treated as a separate force problem. For an ideal drum, τ=Tr, so at a fixed radius, torque is proportional to anchor-line tension. A hinged connection between bridge sections allows relative rotation between adjacent sections, unlike the assumption that a rigid connection transmits bending moments.",
+      "activity": "Use a self-selected drum radius and torque to create a table and straight-line plot of T versus τ, and use a free-body diagram to mark the deck’s weight, buoyant force, and the anchor line’s horizontal pull.",
+      "challenge": "Change the drum radius twice and calculate the ideal tension for the same input torque. Explain how friction and multiple winding layers can cause the actual result to deviate from the linear model."
     },
     {
-      "level": "大學",
-      "objective": "能建立浮橋段的向量受力與力矩平衡模型，並將鉸接邊界、浮力與錨索約束納入工程簡化分析。",
-      "prerequisites": "具備微積分、向量、靜力學、基本流體靜力學與自由體圖能力。",
-      "lesson": "以 ΣF=0 與 ΣM=0 描述準靜態橋段，浮力作用位置應依排水幾何及浮體姿態估計，而非只比較總量。鉸接接頭傳遞力但理想上不傳遞約束彎矩，坡板則提供岸端高程過渡，錨索的張力方向需用向量分解。當波浪造成加速度或浮筒姿態改變時，應改用含慣性項的運動方程及相應邊界條件。",
-      "activity": "建立二維橋段自由體圖，分別分析對稱載荷與偏心載荷下的浮力作用點、接頭反力和錨索水平分量，並註明各項理想化。",
-      "challenge": "提出一個小角度側傾的簡化模型，列出恢復力矩可能依賴的幾何量，並說明缺少浮筒幾何或水深資料時哪些結果不能定量化。"
+      "level": "University",
+      "objective": "Can build a vector force-and-moment equilibrium model for a pontoon bridge section and include hinged boundary conditions, buoyancy, and anchor-line constraints in a simplified engineering analysis.",
+      "prerequisites": "Proficient in calculus, vectors, statics, basic hydrostatics, and free-body diagrams.",
+      "lesson": "Describe a quasi-static bridge section using ΣF=0 and ΣM=0. Estimate the location of the buoyant force based on displaced geometry and the pontoon’s orientation, rather than comparing only total magnitudes. A hinged connection transmits forces but, ideally, does not transmit a constraint moment; a ramp plate provides a transition in elevation at the shore end, and the anchor-line tension must be resolved into vector components. When waves cause acceleration or changes in pontoon orientation, use equations of motion that include inertial terms, together with the corresponding boundary conditions.",
+      "activity": "Develop a two-dimensional free-body diagram of a bridge section. Analyze the buoyancy center, connection reactions, and horizontal component of the anchor-line force under both symmetric and eccentric loading, and state the idealizations made.",
+      "challenge": "Propose a simplified small-angle heel model, list the geometric quantities on which the restoring moment may depend, and explain which results cannot be quantified without data on the pontoon geometry or water depth."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析與數值方法研究橋段、浮筒、鉸接與錨索的耦合反應，並規劃可辨識參數的實驗。",
-      "prerequisites": "具備流體力學、結構動力學、常微分方程、數值計算及量測誤差概念。",
-      "lesson": "建立簡化耦合模型時，可比較波浪週期與橋段固有週期、浮體尺度與水深等比值，判斷準靜態假設何時失效。數值模型可用狀態方程描述浮筒升沉、橋段轉角、錨索伸長及絞盤卷繞，並在鉸接處施加相容的力學條件。模型參數須以可觀測量校準，且要檢查網格或時間步長造成的數值誤差。",
-      "activity": "規劃一個桌上浮橋模型試驗，同步量測橋段位移、鉸接角度與錨索張力，預先指定輸入擾動、採樣頻率和參數辨識方法。",
-      "challenge": "比較線性錨索模型與含鬆弛／單向受拉條件的模型，提出能區分兩者的量測指標，並評估參數可識別性與量測不確定度。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis and numerical methods to study the coupled response of bridge sections, pontoons, hinges, and anchor lines, and plan experiments that allow parameters to be identified.",
+      "prerequisites": "Familiar with fluid mechanics, structural dynamics, ordinary differential equations, numerical computation, and measurement-error concepts.",
+      "lesson": "When developing a simplified coupled model, compare ratios such as wave period to the bridge section’s natural period and pontoon scale to water depth to determine when the quasi-static assumption fails. A numerical model can use state equations to describe pontoon heave, bridge-section rotation, anchor-line elongation, and winch winding, with compatible mechanical conditions imposed at the hinges. Model parameters must be calibrated against observable quantities, and numerical errors caused by the mesh or time-step size must be checked.",
+      "activity": "Plan a tabletop pontoon-bridge model experiment that simultaneously measures bridge-section displacement, hinge angle, and anchor-line tension. Specify the input disturbance, sampling frequency, and parameter-identification method in advance.",
+      "challenge": "Compare a linear anchor-line model with a model that includes slackness and a tension-only constraint. Propose measurement metrics that can distinguish the two, and evaluate parameter identifiability and measurement uncertainty."
     },
     {
-      "level": "博士",
-      "objective": "能界定浮橋多物理耦合研究問題，設計可重現的模型—實驗驗證策略，並量化結論的不確定度與適用範圍。",
-      "prerequisites": "具備研究所程度的流固耦合、結構可靠度、系統辨識或實驗設計背景，並能批判性檢視模型假設。",
-      "lesson": "可將研究問題聚焦於鉸接非線性、浮體間水動力交互作用、錨索鬆弛或岸端約束對橋段運動的影響，而不預設唯一研究路徑。研究模型應明確分離浮力、慣性、阻尼、接頭及錨索子模型，並以獨立資料驗證其預測能力。除了報告最佳估計，也須傳遞幾何、材料、感測與邊界條件的不確定度，說明模型可外推與不可外推的情境。",
-      "activity": "撰寫一頁研究計畫，選定一項耦合機制，提出控制變因的水槽試驗與數值模型，並安排校準、驗證、敏感度分析及不確定度傳播。",
-      "challenge": "評估以資料同化或系統辨識改善模型的研究方向，指出可用觀測、潛在混淆參數、獨立驗證需求，以及模型尺度效應可能造成的限制。"
+      "level": "Doctoral Level",
+      "objective": "Can define a research problem involving multiphysics coupling in pontoon bridges, design a reproducible model–experiment validation strategy, and quantify the uncertainty and scope of applicability of the conclusions.",
+      "prerequisites": "Has graduate-level background in fluid–structure interaction, structural reliability, system identification, or experimental design, and can critically examine model assumptions.",
+      "lesson": "The research question can focus on the effects of hinge nonlinearity, hydrodynamic interactions between floating bodies, mooring-line slack, or shore-side constraints on the motion of the bridge sections, without assuming a single research path. The model should explicitly separate the buoyancy, inertia, damping, joint, and mooring-line submodels, and validate their predictive capability using independent data. In addition to reporting best estimates, uncertainty in geometry, materials, sensors, and boundary conditions should be propagated, with an explanation of the scenarios to which the model can and cannot be extrapolated.",
+      "activity": "Write a one-page research proposal that selects one coupled mechanism, proposes a controlled flume experiment and a numerical model, and plans calibration, validation, sensitivity analysis, and uncertainty propagation.",
+      "challenge": "Assess research directions for improving the model through data assimilation or system identification. Identify available observations, potentially confounding parameters, the need for independent validation, and limitations that may arise from model scale effects."
     }
   ]
 }

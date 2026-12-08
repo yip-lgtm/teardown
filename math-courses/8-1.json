@@ -1,111 +1,151 @@
 {
   "id": "8-1",
-  "title": "雨盾彈射器",
+  "title": "Rain Shield Launcher",
   "equations": [
     {
-      "name": "線性彈性索的彈性勢能",
+      "name": "Elastic potential energy of a linear elastic cord",
       "equation": "U = ½ k x²",
       "variables": [
-        { "symbol": "U", "meaning": "相對未伸長狀態儲存的彈性勢能", "unit": "J" },
-        { "symbol": "k", "meaning": "理想線性彈性索的等效彈性常數", "unit": "N/m" },
-        { "symbol": "x", "meaning": "相對未伸長長度的伸長量", "unit": "m" }
+        {
+          "symbol": "U",
+          "meaning": "Elastic potential energy stored relative to the unstretched state",
+          "unit": "J"
+        },
+        {
+          "symbol": "k",
+          "meaning": "Equivalent spring constant of an ideal linear elastic cord",
+          "unit": "N/m"
+        },
+        {
+          "symbol": "x",
+          "meaning": "Extension relative to the unstretched length",
+          "unit": "m"
+        }
       ],
-      "assumptions": "假設彈性索可用定值 k 的線性彈簧近似、伸長可逆且忽略內耗；材料非線性、永久變形、遲滯、索鬆弛或斷裂時，此式不再充分描述儲能。這是抽象教學模型，不代表本概念裝置的實際材料參數或可操作設計。",
+      "assumptions": "Assume the elastic cord can be approximated by a linear spring with a constant k, its extension is reversible, and internal energy dissipation is negligible. This equation no longer adequately describes energy storage when there is material nonlinearity, permanent deformation, hysteresis, cord slack, or breakage. This is an abstract teaching model and does not represent the actual material properties or an operable design for the conceptual device.",
       "workedExample": {
-        "question": "假設一條教學用理想彈性元件的等效 k = 20 N/m，伸長 x = 0.10 m，估算儲存的彈性勢能。",
+        "question": "Assume an ideal elastic element for teaching has an equivalent k = 20 N/m and an extension x = 0.10 m. Estimate the stored elastic potential energy.",
         "steps": [
-          "代入 U = ½ k x²，得到 U = ½ × 20 N/m × (0.10 m)²。",
-          "先算平方 (0.10 m)² = 0.010 m²，再乘 10 N/m，量綱為 N·m = J。"
+          "Substitute into U = ½ k x² to obtain U = ½ × 20 N/m × (0.10 m)².",
+          "First square the extension: (0.10 m)² = 0.010 m². Then multiply by 10 N/m; the units are N·m = J."
         ],
-        "answer": "U = 0.10 J。這是自訂教學數值的理想估算，並非特定實物性能。"
+        "answer": "U = 0.10 J. This is an ideal estimate using illustrative teaching values, not the performance of a specific physical device."
       }
     },
     {
-      "name": "鉸接軸上的力矩",
+      "name": "Moment about the hinge axis",
       "equation": "τ = r F sin θ",
       "variables": [
-        { "symbol": "τ", "meaning": "作用於傘面鉸接軸的力矩大小", "unit": "N·m" },
-        { "symbol": "r", "meaning": "鉸接軸至連桿施力點的距離", "unit": "m" },
-        { "symbol": "F", "meaning": "連桿施於傘面的力大小", "unit": "N" },
-        { "symbol": "θ", "meaning": "位置向量與施力方向的夾角", "unit": "rad（計算 sin 時視為無因次）" }
+        {
+          "symbol": "τ",
+          "meaning": "Magnitude of the moment acting about the umbrella-panel hinge axis",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Distance from the hinge axis to the linkage force application point",
+          "unit": "m"
+        },
+        {
+          "symbol": "F",
+          "meaning": "Magnitude of the force exerted by the linkage on the umbrella panel",
+          "unit": "N"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Angle between the position vector and the force direction",
+          "unit": "rad (dimensionless when evaluating sin)"
+        }
       ],
-      "assumptions": "此式計算剛體繞固定鉸接軸的瞬時力矩大小；力的方向與作用點須明確，忽略軸承摩擦與構件變形。若要判斷轉動方向須使用帶符號的向量力矩；連桿幾何或施力方向改變時，不能把 r、θ 當作常數。",
+      "assumptions": "This equation calculates the instantaneous magnitude of the moment of a rigid body about a fixed hinge axis; the force direction and point of application must be specified, and bearing friction and component deformation are ignored. To determine the direction of rotation, use the signed vector moment. If the linkage geometry or force direction changes, r and θ cannot be treated as constants.",
       "workedExample": {
-        "question": "在純教學假設中，連桿對傘面施力 F = 4.0 N，作用點距鉸接軸 r = 0.15 m，且 θ = 90°，求力矩大小。",
+        "question": "In a purely instructional hypothetical, a linkage exerts a force F = 4.0 N on the umbrella panel at a point r = 0.15 m from the hinge axis, with θ = 90°. Find the moment magnitude.",
         "steps": [
-          "使用 τ = r F sin θ，並以 sin 90° = 1 代入。",
-          "計算 τ = 0.15 m × 4.0 N × 1，單位 N·m。"
+          "Use τ = r F sin θ, substituting sin 90° = 1.",
+          "Calculate τ = 0.15 m × 4.0 N × 1, with units of N·m."
         ],
-        "answer": "τ = 0.60 N·m。數值僅為自訂的靜力學例題，不描述此概念裝置的實際能力。"
+        "answer": "τ = 0.60 N·m. This value is only for an illustrative statics exercise and does not describe the actual capabilities of this conceptual device."
       }
     },
     {
-      "name": "固定軸剛體的轉動動力學",
+      "name": "Rotational dynamics of a rigid body about a fixed axis",
       "equation": "Στ = I α",
       "variables": [
-        { "symbol": "Στ", "meaning": "繞固定軸的合外力矩", "unit": "N·m" },
-        { "symbol": "I", "meaning": "傘面與隨動部件相對該軸的轉動慣量", "unit": "kg·m²" },
-        { "symbol": "α", "meaning": "相對固定軸的角加速度", "unit": "rad/s²" }
+        {
+          "symbol": "Στ",
+          "meaning": "Net external moment about the fixed axis",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "I",
+          "meaning": "Moment of inertia of the umbrella panel and attached components about that axis",
+          "unit": "kg·m²"
+        },
+        {
+          "symbol": "α",
+          "meaning": "Angular acceleration about the fixed axis",
+          "unit": "rad/s²"
+        }
       ],
-      "assumptions": "適用於相對慣性參考系的固定軸轉動，且 I 可視為常數；若支撐軸移動、部件質量分布改變、存在顯著柔性或需計入摩擦與重力矩，必須把相關效應納入合力矩或改用更完整模型。此式不提供實際部署時間或使用安全性的判定。",
+      "assumptions": "This applies to rotation about a fixed axis relative to an inertial reference frame, with I treated as constant. If the support axis moves, the component mass distribution changes, significant flexibility is present, or friction and gravitational moments must be included, those effects must be incorporated into the net moment or a more complete model must be used. This equation does not determine actual deployment time or safety of use.",
       "workedExample": {
-        "question": "假設一個教學用剛體繞固定軸的轉動慣量 I = 0.030 kg·m²，某瞬間合力矩 Στ = 0.12 N·m，求角加速度。",
+        "question": "Assume a rigid body for teaching rotates about a fixed axis with moment of inertia I = 0.030 kg·m². At a certain instant, the net moment is Στ = 0.12 N·m. Find the angular acceleration.",
         "steps": [
-          "由 Στ = I α 整理得 α = Στ / I。",
-          "代入 α = 0.12 N·m / 0.030 kg·m² = 4.0 s⁻²；以角量表示為 rad/s²。"
+          "Rearranging Στ = I α gives α = Στ / I.",
+          "Substitute α = 0.12 N·m / 0.030 kg·m² = 4.0 s⁻²; expressed as an angular quantity, this is rad/s²."
         ],
-        "answer": "α = 4.0 rad/s²。假設合力矩在該瞬間已包含所有相關力矩；數值是自訂教學例題。"
+        "answer": "α = 4.0 rad/s². Assume the net moment at that instant includes all relevant moments; the value is from an illustrative teaching exercise."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出肩背承載底座、支撐桅杆、鉸接軸、折疊雨盾傘面、彈性索、解除扣柄、導向滑輪與部署連桿的不同角色。",
-      "prerequisites": "能觀察物件位置與方向，並理解拉伸的橡皮筋會有想要縮回的感覺。",
-      "lesson": "先看模型的收攏、蓄能、釋放、轉向部署和到位五個狀態，描述每一步哪些零件在動。人力先拉長彈性索，索儲存能量；解除扣柄只是觸發釋放，滑輪改變拉力方向，連桿帶動傘面轉動。桅杆和底座負責支撐，不是能量來源。",
-      "activity": "用紙片代表傘面、鉛筆代表桅杆、紙扣代表鉸接軸，以手指輕拉一條鬆弛線觀察方向如何改變；只做低能量桌面示意，不拉緊或對人釋放任何彈性物。",
-      "challenge": "假設導向滑輪不能轉動，指出彈性索、連桿或傘面中至少兩者可能出現的變化，並解釋滑輪是否會自己產生能量。"
+      "level": "Elementary School",
+      "objective": "Can identify the distinct roles of the shoulder-and-back support base, support mast, hinge axis, folding umbrella panel, elastic cord, release latch handle, guide pulley, and deployment linkage.",
+      "prerequisites": "Can observe an object's position and orientation, and understand that a stretched rubber band tends to spring back.",
+      "lesson": "First observe the model in five states—folded, energy storage, release, rotation into deployment, and fully deployed—and describe which parts move at each step. A person first stretches the elastic cord, which stores energy; the release latch handle only triggers release, the pulley changes the direction of the pulling force, and the linkage drives the panel to rotate. The mast and base provide support; they are not energy sources.",
+      "activity": "Use a piece of paper to represent the panel, a pencil to represent the mast, and a paper fastener to represent the hinge axis. Gently pull a slack string with your fingers to observe how its direction changes. This is only a low-energy tabletop demonstration; do not stretch or release any elastic object toward a person.",
+      "challenge": "Assume the guide pulley cannot rotate. Identify possible changes to at least two of the elastic cord, linkage, or umbrella panel, and explain whether the pulley can generate energy by itself."
     },
     {
-      "level": "國中",
-      "objective": "能用比例與代入理解理想彈性勢能隨伸長量平方增加，並辨別力臂和施力角度如何影響鉸接力矩。",
-      "prerequisites": "具備長度、力與能量的基本概念，能計算平方、乘法並使用 SI 單位。",
-      "lesson": "在線性彈性近似下，U = ½kx² 表示伸長加倍時勢能變為四倍，而非兩倍。力矩 τ = rF sinθ 說明施力距離較遠或方向更接近垂直力臂時，轉動效果較大。把它們連回本模型：彈性索提供能量，連桿把力傳至鉸接軸，滑輪只改變力的方向。",
-      "activity": "以自訂的 k = 10 N/m，分別計算 x = 0.05 m 與 x = 0.10 m 時的 U，並以表格比較；另畫出施力方向平行與垂直於力臂的簡圖。",
-      "challenge": "用一組自選、合理且標明單位的 r、F、θ 計算鉸接力矩，說明角度改變為何會改變轉動效果，且不可把示例數值宣稱為實機參數。"
+      "level": "Middle School",
+      "objective": "Can use proportional reasoning and substitution to understand that ideal elastic potential energy increases with the square of the extension, and distinguish how the moment arm and force angle affect the hinge moment.",
+      "prerequisites": "Has a basic understanding of length, force, and energy, can calculate squares and products, and can use SI units.",
+      "lesson": "Under the linear elastic approximation, U = ½kx² shows that doubling the extension makes the potential energy four times as large, not twice as large. The moment equation τ = rF sinθ shows that the rotational effect is greater when the force is applied farther from the axis or more nearly perpendicular to the moment arm. Relate these ideas to the model: the elastic cord provides energy, the linkage transmits force to the hinge axis, and the pulley only changes the force direction.",
+      "activity": "Using the illustrative value k = 10 N/m, calculate U for x = 0.05 m and x = 0.10 m, and compare the results in a table. Also draw simple diagrams showing the force direction parallel and perpendicular to the moment arm.",
+      "challenge": "Choose a set of reasonable values for r, F, and θ, with units specified, to calculate the hinge moment. Explain why changing the angle changes the rotational effect, and do not present the example values as parameters of a real device."
     },
     {
-      "level": "高中",
-      "objective": "能代數整理三個模型、檢查量綱，並用圖表說明彈性儲能、連桿力矩與角加速度間的因果關係。",
-      "prerequisites": "能解一元代數式、計算三角函數與基本向量分量，並熟悉 J、N、m 等 SI 單位。",
-      "lesson": "由 U = ½kx² 可知理想線性彈性索的儲能曲線對伸長量呈二次關係；由 τ = rF sinθ 可比較不同幾何姿態的力矩。再用 Στ = Iα 解釋同一合力矩作用在不同轉動慣量上會產生不同角加速度。這些公式分別描述儲能、力的轉動效果和角運動響應，不能單獨保證實際機構到位或穩定。",
-      "activity": "選用一組明確標示為假設值的 k、x、r、F、θ、I，逐項計算 U、τ、α，製作 U 對 x 圖及 α 對 Στ 圖，並在圖旁列出線性彈性與固定軸假設。",
-      "challenge": "當傘面逐漸轉動而連桿施力角度改變時，說明為何 τ 不一定固定；畫出自由體圖並指出摩擦、重力矩或支撐反力中哪些效應未包含於簡化計算。"
+      "level": "High School",
+      "objective": "Can rearrange the three model equations algebraically, check dimensions, and use graphs to explain the causal relationships among elastic energy storage, linkage moment, and angular acceleration.",
+      "prerequisites": "Can solve single-variable algebraic equations, calculate trigonometric functions and basic vector components, and is familiar with SI units such as J, N, and m.",
+      "lesson": "U = ½kx² shows that the stored energy of an ideal linear elastic cord varies quadratically with extension; τ = rF sinθ can be used to compare moments in different geometric configurations. Then use Στ = Iα to explain how the same net moment produces different angular accelerations for different moments of inertia. These equations describe energy storage, the rotational effect of a force, and angular-motion response, respectively; none of them alone guarantees that an actual mechanism will reach its deployed position or remain stable.",
+      "activity": "Choose values for k, x, r, F, θ, and I that are explicitly identified as assumptions. Calculate U, τ, and α step by step, create a graph of U against x and a graph of α against Στ, and list the linear-elastic and fixed-axis assumptions beside the graphs.",
+      "challenge": "Explain why τ is not necessarily constant as the panel rotates and the linkage force angle changes. Draw a free-body diagram and identify which effects—friction, gravitational moment, or support reactions—are not included in the simplified calculation."
     },
     {
-      "level": "大學",
-      "objective": "能以向量力矩、轉動微分方程和能量觀點建立雨盾部署概念機構的簡化工程模型，並辨識模型邊界。",
-      "prerequisites": "具備微積分、向量力學、剛體轉動與基本微分方程知識，並能區分理想模型與實際系統。",
-      "lesson": "把傘面視為繞鉸接軸轉動的剛體，使用向量式 τ⃗ = r⃗ × F⃗ 判斷方向，並在固定軸近似下以 Iθ¨ = Στ 描述角運動。彈性索能量 U = ½kx² 是可供傳遞的能量上限之一，但實際傳遞會受索、導向滑輪、連桿摩擦與構件變形影響。底座與桅杆的反力需在支撐結構的受力分析中處理，不能當作額外能量。",
-      "activity": "建立只含一個傘面轉角 θ(t) 的簡化模型，將彈性索拉力、連桿幾何與鉸接力矩寫成 θ 的函數；以假設參數數值積分，並比較忽略與加入一個黏滯阻尼項時的角速度曲線。",
-      "challenge": "列出使單自由度模型失效的條件，例如桅杆明顯彎曲、滑輪卡滯或連桿間隙，並提出將其擴展為多自由度或含摩擦模型所需的狀態變數。"
+      "level": "University",
+      "objective": "Can develop a simplified engineering model of the conceptual rain-shield deployment mechanism using vector moments, rotational differential equations, and an energy perspective, and identify the model's boundaries.",
+      "prerequisites": "Has knowledge of calculus, vector mechanics, rigid-body rotation, and basic differential equations, and can distinguish ideal models from real systems.",
+      "lesson": "Treat the umbrella panel as a rigid body rotating about a hinge axis, use the vector equation τ⃗ = r⃗ × F⃗ to determine direction, and describe its angular motion under the fixed-axis approximation using Iθ¨ = Στ. The elastic cord energy U = ½kx² is one of the upper bounds on energy available for transfer, but actual transfer is affected by friction in the cord, guide pulley, and linkage, as well as component deformation. Reactions at the base and mast must be addressed in the force analysis of the support structure; they are not additional sources of energy.",
+      "activity": "Build a simplified model with just one panel rotation angle θ(t), expressing the elastic cord tension, linkage geometry, and hinge moment as functions of θ. Numerically integrate the model using assumed parameters, and compare the angular-velocity curves with and without a viscous damping term.",
+      "challenge": "List conditions that invalidate the single-degree-of-freedom model, such as significant mast bending, a jammed pulley, or linkage clearance, and propose the state variables needed to extend it to a multi-degree-of-freedom model or a model that includes friction."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法與系統辨識檢視簡化模型的適用性，並將參數估計與不確定性明確分開。",
-      "prerequisites": "具備常微分方程、數值積分、實驗設計、誤差傳播及基礎系統辨識能力。",
-      "lesson": "對理想彈性索，可用能量尺度 ½kx² 與慣性尺度 ½Iω² 比較，形成無因次能量比，評估儲能與轉動動能量級是否相當。以數值模型加入可辨識的阻尼或庫侖摩擦項，並檢查步長、初始條件及參數敏感度。若用安全、低能量的非穿戴實驗台量測角度與位移，辨識到的參數只適用於該試驗配置，不可直接外推為產品性能。",
-      "activity": "設計一份桌上低能量模型的資料流程：同步記錄彈性元件伸長與傘面角度，以多組試驗擬合簡化阻尼模型；報告殘差、重複性、參數信賴區間及可能的量測偏差。",
-      "challenge": "比較理想線性彈簧和帶遲滯的經驗模型對觀測資料的解釋力，提出交叉驗證方式，並說明哪些參數在現有量測下可能不可辨識。"
+      "level": "Graduate School",
+      "objective": "Can examine the applicability of a simplified model using dimensional analysis, numerical methods, and system identification, and clearly distinguish parameter estimates from uncertainty.",
+      "prerequisites": "Has skills in ordinary differential equations, numerical integration, experimental design, error propagation, and basic system identification.",
+      "lesson": "For an ideal elastic cord, compare the energy scale ½kx² with the inertia scale ½Iω² to form a dimensionless energy ratio and assess whether the stored energy and rotational kinetic energy are of similar order. Add identifiable damping or Coulomb friction terms to a numerical model, and examine the sensitivity to step size, initial conditions, and parameters. If a safe, low-energy, non-wearable test rig is used to measure angle and displacement, the identified parameters apply only to that test configuration and must not be directly extrapolated to product performance.",
+      "activity": "Design a data workflow for a low-energy tabletop model: record elastic-element extension and panel angle synchronously, and fit a simplified damping model to multiple trials. Report residuals, repeatability, parameter confidence intervals, and possible measurement biases.",
+      "challenge": "Compare how well an ideal linear spring model and an empirical hysteresis model explain observed data. Propose a cross-validation method and explain which parameters may not be identifiable from the available measurements."
     },
     {
-      "level": "博士",
-      "objective": "能提出可檢驗的機構建模或量測研究問題，設計能區分競爭假設的實驗，並量化結論的不確定度與外推限制。",
-      "prerequisites": "具備機構動力學、彈性體或柔性結構建模、實驗量測與統計推論的進階背景；可依研究方向補充材料或控制專長。",
-      "lesson": "可研究的方向包括彈性索非線性與循環遲滯如何改變能量傳遞、導向滑輪摩擦與連桿間隙如何影響傘面角運動，以及桅杆柔性如何耦合底座反力。研究者可比較集中參數與柔性多體模型，使用可重現的低能量試驗資料作模型校正與獨立驗證。研究結論應以參數不確定度、模型形式誤差及測試邊界表達，不應把概念模型推論成已驗證的人體防護效能。",
-      "activity": "擬定一個研究計畫，明列可反駁的假設、主要量測量、校正與驗證資料分組、誤差傳播方法，以及不會涉及人體穿戴或高能量釋放的試驗邊界。",
-      "challenge": "選擇一項延伸方向，提出能區分兩種競爭物理模型的實驗設計，並說明如何處理可辨識性、重複試驗、系統性偏差及結論的適用範圍；博士研究可走不同路徑，並無唯一必修研究方向。"
+      "level": "Doctoral Level",
+      "objective": "Formulate testable research questions in mechanism modeling or measurement, design experiments that distinguish competing hypotheses, and quantify the uncertainty and extrapolation limits of the conclusions.",
+      "prerequisites": "Have an advanced background in mechanism dynamics, elastomer or flexible-structure modeling, experimental measurement, and statistical inference; add expertise in materials or control as appropriate to the research direction.",
+      "lesson": "Potential research directions include how nonlinear and cyclic hysteresis in elastic cords alter energy transfer; how guide-pulley friction and linkage clearances affect canopy angular motion; and how mast flexibility couples with base reactions. Researchers can compare lumped-parameter and flexible multibody models, using reproducible low-energy test data for model calibration and independent validation. Research conclusions should state parameter uncertainty, model-form error, and test boundaries; inferences from conceptual models should not be presented as validated human-protection performance.",
+      "activity": "Develop a research plan that clearly states falsifiable hypotheses, primary measured quantities, how calibration and validation data will be separated, the error-propagation method, and test boundaries that do not involve human wear or high-energy release.",
+      "challenge": "Choose one extension direction and propose an experimental design that distinguishes two competing physical models. Explain how you will address identifiability, repeated trials, systematic bias, and the scope of applicability of the conclusions. Doctoral research may follow different paths; there is no single required research direction."
     }
   ]
 }

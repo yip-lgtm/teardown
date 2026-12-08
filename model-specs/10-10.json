@@ -1,15 +1,15 @@
 {
   "id": "10-10",
   "chapter": 10,
-  "chapterTitle": "環保機械",
-  "name": "省油車比賽",
-  "detail": "專為省油車競賽設計的剖析式概念車模型：以小型高效率燃油引擎在高效工作區發電，電力經控制器驅動牽引馬達，並可由再生煞車回收部分動能。低風阻車身、輪胎與傳動件呈分解排列，清楚展示節能不只靠引擎，而是降低行駛阻力、有效轉換能源並減少煞車損失的系統思維。外觀採流線型單人賽車比例，切開車身側面以露出功能零件；零件相對位置表達連接關係，不代表精確尺寸。",
-  "modelFamily": "省油競賽車／串聯式增程電動概念車",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Environmentally friendly machinery",
+  "name": "Fuel economy vehicle competition",
+  "detail": "An exploded conceptual vehicle model designed for fuel-efficient vehicle competitions: a small, high-efficiency combustion engine generates electricity in an efficient operating range, and a controller uses that electricity to drive the traction motor. Regenerative braking can recover some of the vehicle’s kinetic energy. The low-drag body, tires, and drivetrain components are shown in an exploded arrangement to demonstrate that energy efficiency depends not only on the engine, but also on a systems approach that reduces driving resistance, converts energy effectively, and minimizes braking losses. The exterior has the streamlined proportions of a single-seat race car, with one side of the body cut away to reveal functional components. The relative positions of the parts indicate their connections and do not represent precise dimensions.",
+  "modelFamily": "Fuel-Efficient Competition Vehicle / Series-Range-Extended Electric Concept Vehicle",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "body",
-      "label": "低風阻流線車身",
+      "label": "Low-Drag Streamlined Body",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#DDE8EF",
-      "function": "形成流線外殼以引導氣流、降低空氣阻力；局部開口讓內部傳動系統可見。這是概念外形，不宣稱特定賽事車身已經存在。"
+      "function": "Forms a streamlined shell to guide airflow and reduce aerodynamic drag; openings in selected areas reveal the internal drivetrain. This is a conceptual exterior and does not claim to represent an existing body from a specific competition."
     },
     {
       "id": "engine",
-      "label": "小型高效燃油引擎",
+      "label": "Small, High-Efficiency Combustion Engine",
       "geometry": "cylinder",
       "position": [
         -0.72,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#E87532",
-      "function": "燃燒燃料產生機械功，帶動發電機；採增程器概念，主要在適合的轉速與負載區發電，而非直接連接車輪。"
+      "function": "Burns fuel to produce mechanical power and drive a generator. In the range-extender concept, it generates electricity mainly in a suitable speed and load range rather than connecting directly to the wheels."
     },
     {
       "id": "generator",
-      "label": "發電機",
+      "label": "Generator",
       "geometry": "cylinder",
       "position": [
         -0.06,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#E8B844",
-      "function": "由引擎軸端帶動，把引擎輸出的旋轉機械能轉換為電能，經電力連線送往控制器與電池。"
+      "function": "Driven by the engine shaft, it converts the engine’s rotational mechanical energy into electrical energy, which is sent to the controller and battery through electrical connections."
     },
     {
       "id": "battery",
-      "label": "牽引電池組",
+      "label": "Traction Battery Pack",
       "geometry": "box",
       "position": [
         0.55,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#43A982",
-      "function": "儲存發電機供應的電能，也接收再生煞車回收的電能；在加速或引擎暫停發電時供電給牽引馬達。"
+      "function": "Stores electrical energy supplied by the generator and also receives energy recovered through regenerative braking. It supplies power to the traction motor during acceleration or when the engine is not generating electricity."
     },
     {
       "id": "controller",
-      "label": "功率控制器",
+      "label": "Power Controller",
       "geometry": "box",
       "position": [
         0.2,
@@ -115,11 +115,11 @@
         0.8
       ],
       "color": "#507CC3",
-      "function": "依駕駛需求調節電池或發電機到牽引馬達的電力，並管理馬達作為發電機回收煞車能量的電流路徑；不是燃油噴射裝置。"
+      "function": "Regulates the electrical power supplied from the battery or generator to the traction motor according to driver demand, and manages the current path when the motor acts as a generator to recover braking energy. It is not a fuel-injection device."
     },
     {
       "id": "motor",
-      "label": "電動牽引馬達",
+      "label": "Electric Traction Motor",
       "geometry": "cylinder",
       "position": [
         1.1,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#7658B5",
-      "function": "接收控制器供電後輸出旋轉扭矩，經短傳動軸驅動後輪；減速時可反向作為發電機，將部分車輪動能轉回電能。"
+      "function": "Receives power from the controller and produces rotational torque, driving the rear wheels through a short driveshaft. During deceleration, it can operate in reverse as a generator, converting some of the wheels’ kinetic energy back into electrical energy."
     },
     {
       "id": "drive",
-      "label": "後輪傳動軸與減速齒輪",
+      "label": "Rear-Wheel Driveshaft and Reduction Gear",
       "geometry": "rod",
       "position": [
         1.58,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#68727D",
-      "function": "連接牽引馬達與後輪，傳遞並以減速齒輪放大可用扭矩；制動回收時，車輪的旋轉也沿此機械路徑回傳至馬達。"
+      "function": "Connects the traction motor to the rear wheels, transmitting torque and increasing usable torque through a reduction gear. During regenerative braking, wheel rotation also travels back along this mechanical path to the motor."
     },
     {
       "id": "wheels",
-      "label": "低滾阻車輪組",
+      "label": "Low-Rolling-Resistance Wheel Set",
       "geometry": "torus",
       "position": [
         0,
@@ -181,29 +181,29 @@
         1.1
       ],
       "color": "#333A40",
-      "function": "前後車輪承載車身並與路面接觸；低滾動阻力胎面概念可減少輪胎變形造成的能量耗散。單一環形幾何作為車輪組的代表示意。"
+      "function": "The front and rear wheels support the body and contact the road. A low-rolling-resistance tread concept reduces energy dissipation caused by tire deformation. A single ring-shaped geometry serves as a simplified representation of the wheel set."
     }
   ],
   "energyPath": [
-    "燃油的化學能在小型引擎中轉為旋轉機械能。",
-    "引擎帶動發電機，機械能轉成電能；電能可供控制器分配或存入牽引電池。",
-    "控制器依需求調節電力，牽引馬達將電能轉為扭矩，經減速齒輪與傳動軸送至後輪。",
-    "後輪對路面施力使車輛前進；流線車身與低滾阻輪胎降低克服空氣阻力及滾動阻力所需的能量。",
-    "減速時車輪經傳動軸帶動馬達發電，控制器將回收電能送回電池；回收有損耗，不能取回全部動能。"
+    "The chemical energy in the fuel is converted into rotational mechanical energy in the small engine.",
+    "The engine drives the generator, converting mechanical energy into electrical energy. The electricity can be distributed by the controller or stored in the traction battery.",
+    "The controller regulates power according to demand. The traction motor converts electrical energy into torque, which is transmitted to the rear wheels through the reduction gear and driveshaft.",
+    "The rear wheels exert force on the road to move the vehicle forward. The streamlined body and low-rolling-resistance tires reduce the energy required to overcome aerodynamic drag and rolling resistance.",
+    "During deceleration, the wheels drive the motor as a generator through the driveshaft, and the controller sends recovered electrical energy back to the battery. Recovery involves losses, so not all kinetic energy can be recaptured."
   ],
-  "principle": "省油競賽的核心是讓完成同一段路程所需的能量變少，並提高燃料到車輪的有效能量比例。本概念車採串聯式增程配置：燃油引擎只帶動發電機，不以機械軸直接驅動車輪；電能由控制器調度至電池或牽引馬達。馬達扭矩經減速齒輪與傳動軸推動後輪。流線車身減少空氣阻力，低滾阻輪胎減少輪胎形變耗能；平順行駛可降低反覆加速與煞車損失，減速時再生煞車則回收部分而非全部動能。能源轉換各階段均有損耗，因此高效率來自整體系統配合，不代表能量無損或單靠某一零件即可省油。",
+  "principle": "The key to a fuel-efficient competition is reducing the energy required to cover the same distance and increasing the proportion of fuel energy effectively delivered to the wheels. This concept vehicle uses a series range-extender configuration: the combustion engine drives only the generator and does not drive the wheels directly through a mechanical shaft; the controller distributes electrical energy to the battery or traction motor. The motor’s torque drives the rear wheels through a reduction gear and driveshaft. The streamlined body reduces aerodynamic drag, while low-rolling-resistance tires reduce energy lost to tire deformation. Smooth driving can reduce losses from repeated acceleration and braking, while regenerative braking recovers some—but not all—of the kinetic energy during deceleration. Energy is lost at every conversion stage, so high efficiency depends on the system working together; it does not mean energy is converted without loss or that any single component can save fuel on its own.",
   "animationStages": [
     {
-      "title": "燃油供能與引擎發電",
-      "explanation": "燃油化學能在引擎中轉為旋轉功，帶動相鄰發電機；引擎與發電機軸同步旋轉，展示燃料並非直接推動車輪。",
+      "title": "Fuel Supply and Engine-Driven Generation",
+      "explanation": "The fuel’s chemical energy is converted into rotational work in the engine, which drives the adjacent generator. The engine and generator shafts rotate in sync, illustrating that fuel does not directly drive the wheels.",
       "activeParts": [
         "engine",
         "generator"
       ]
     },
     {
-      "title": "電力調度與儲能",
-      "explanation": "發電機輸出電能流向控制器，控制器可將可用電力送往牽引馬達或充入電池；電池在發電不足或需求改變時補充電力。",
+      "title": "Power Distribution and Energy Storage",
+      "explanation": "Electrical energy from the generator flows to the controller. The controller can send available power to the traction motor or charge the battery; the battery supplies additional power when generation is insufficient or demand changes.",
       "activeParts": [
         "generator",
         "controller",
@@ -211,8 +211,8 @@
       ]
     },
     {
-      "title": "馬達輸出扭矩驅動車輪",
-      "explanation": "控制器供電使牽引馬達旋轉，扭矩經減速齒輪與傳動軸傳至後輪，車輪轉動並以路面反作用力推動車身前進。",
+      "title": "Motor Torque Drives the Wheels",
+      "explanation": "Power from the controller rotates the traction motor. Torque is transmitted to the rear wheels through the reduction gear and driveshaft, turning the wheels so that their reaction force against the road propels the body forward.",
       "activeParts": [
         "controller",
         "motor",
@@ -222,8 +222,8 @@
       ]
     },
     {
-      "title": "減速時回收部分動能",
-      "explanation": "鬆開加速或制動減速時，車輪沿傳動軸反拖馬達，使其發電；控制器將部分電能回充電池。摩擦、電阻及其他損耗仍存在，故車輛減速不會完全由回收取代。",
+      "title": "Recovering Some Kinetic Energy During Deceleration",
+      "explanation": "When the accelerator is released or the vehicle slows under braking, the wheels drive the motor as a generator through the driveshaft, and the controller returns some of the electrical energy to the battery. Friction, electrical resistance, and other losses remain, so regenerative braking cannot replace all the energy lost when the vehicle slows down.",
       "activeParts": [
         "wheels",
         "drive",
@@ -301,205 +301,205 @@
     "wheels"
   ],
   "learningObjectives": [
-    "能按能量轉換順序說明燃油引擎、發電機、控制器、電池與牽引馬達的分工，並指出本概念車引擎不直接驅動車輪。",
-    "能解釋流線車身與低滾阻輪胎如何分別降低空氣阻力與滾動阻力，並連結到完成相同路程所需能量下降。",
-    "能描述再生煞車由車輪反拖馬達、控制器回充電池的因果流程，並辨認回收能量不可能百分之百。"
+    "Can explain the roles of the combustion engine, generator, controller, battery, and traction motor in the order of energy conversion, and identify that the engine in this concept vehicle does not drive the wheels directly.",
+    "Can explain how a streamlined body and low-rolling-resistance tires reduce aerodynamic drag and rolling resistance, respectively, and connect this to the reduced energy required to cover the same distance.",
+    "Can describe the cause-and-effect sequence of regenerative braking—from the wheels driving the motor in reverse to the controller recharging the battery—and recognize that energy recovery cannot be 100%."
   ],
-  "studyQuestion": "若此概念車在賽道上不斷急加速、急煞車，即使使用低風阻車身，為什麼仍可能比平順行駛更耗燃油？請依序說明能量轉換、煞車回收的限制，以及低滾阻輪胎所能改善與不能改善的部分。",
-  "caveat": "本模型是用於教學的概念工程模型，描繪串聯式增程電動省油競賽車的合理系統配置，不代表題目所指賽事中的特定實車，也不宣稱此精確組合已投入生產或參賽。幾何外形、零件比例與相對座標僅供 Three.js 視覺化和拆解理解，不是裝配尺寸或製造參數；能量流為原理示意，未呈現燃燒控制、冷卻、排氣與完整電力電子細節。",
+  "studyQuestion": "If this concept vehicle repeatedly accelerates and brakes hard on a track, why might it still use more fuel than when driven smoothly, even with a low-drag body? Explain in sequence the energy conversions, the limitations of regenerative braking, and what low-rolling-resistance tires can and cannot improve.",
+  "caveat": "This model is a conceptual engineering model for teaching purposes. It depicts a plausible system configuration for a series range-extended electric fuel-efficient competition vehicle. It does not represent a specific real vehicle from the competition in question, nor does it claim that this exact configuration has entered production or competition. The geometry, component proportions, and relative coordinates are provided only for Three.js visualization and understanding the exploded view; they are not assembly dimensions or manufacturing parameters. The energy flow is a schematic illustration of the principles and does not show details such as combustion control, cooling, exhaust, or complete power electronics.",
   "mathCourse": {
     "id": "10-10",
-    "title": "省油車比賽",
+    "title": "Fuel-Efficient Vehicle Competition",
     "equations": [
       {
-        "name": "空氣阻力與克服阻力所需功率",
-        "equation": "F_d = ½ρC_dAv²；P_d = F_dv = ½ρC_dAv³",
+        "name": "Aerodynamic Drag and the Power Required to Overcome It",
+        "equation": "F_d = ½ρC_dAv²;P_d = F_dv = ½ρC_dAv³",
         "variables": [
           {
             "symbol": "F_d",
-            "meaning": "空氣阻力大小",
+            "meaning": "Magnitude of aerodynamic drag",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "空氣密度",
+            "meaning": "Air density",
             "unit": "kg/m³"
           },
           {
             "symbol": "C_d",
-            "meaning": "無因次阻力係數",
+            "meaning": "Dimensionless drag coefficient",
             "unit": "1"
           },
           {
             "symbol": "A",
-            "meaning": "車身迎風面積",
+            "meaning": "Vehicle frontal area",
             "unit": "m²"
           },
           {
             "symbol": "v",
-            "meaning": "車輛相對空氣的速度",
+            "meaning": "Vehicle speed relative to the air",
             "unit": "m/s"
           },
           {
             "symbol": "P_d",
-            "meaning": "維持速度以克服空氣阻力的功率",
+            "meaning": "Power required to maintain speed against aerodynamic drag",
             "unit": "W"
           }
         ],
-        "assumptions": "適用於車身尺寸相對氣流尺度小、空氣密度近似均勻、車速穩定且阻力係數可視為常數的教學估算；忽略側風、地面效應及車身局部流場。低速或強烈分離流、風向變化、車身姿態改變時，簡化模型可能失準；C_d與A不可僅由概念模型外觀推定。",
+        "assumptions": "Suitable for instructional estimates when the vehicle dimensions are small relative to the airflow scale, air density is approximately uniform, vehicle speed is steady, and the drag coefficient can be treated as constant. Crosswinds, ground effects, and local flow around the vehicle are ignored. The simplified model may be inaccurate at low speeds, in strongly separated flow, when wind direction changes, or when vehicle attitude changes; C_d and A cannot be inferred from the appearance of a conceptual model alone.",
         "workedExample": {
-          "question": "假設一輛教學用概念車在靜止空氣中以 v=10 m/s 行駛，取 ρ=1.2 kg/m³、C_d=0.30、A=0.80 m²。估算空氣阻力及其所需功率。",
+          "question": "Assume an instructional concept vehicle travels through still air at v=10 m/s, with ρ=1.2 kg/m³, C_d=0.30, and A=0.80 m². Estimate the aerodynamic drag and the power required to overcome it.",
           "steps": [
-            "代入阻力式：F_d=½×1.2×0.30×0.80×(10)²=14.4 N。",
-            "以 P_d=F_dv 計算：P_d=14.4×10=144 W。"
+            "Substitute into the drag equation: F_d=½×1.2×0.30×0.80×(10)²=14.4 N.",
+            "Calculate using P_d=F_dv: P_d=14.4×10=144 W."
           ],
-          "answer": "此假設情境下空氣阻力約 14.4 N，克服它所需功率約 144 W；數值僅為可重算的教學例，不代表特定實車性能。"
+          "answer": "Under these assumed conditions, the aerodynamic drag is approximately 14.4 N, and the power required to overcome it is approximately 144 W; these values are a reproducible instructional example only and do not represent the performance of any specific real vehicle."
         }
       },
       {
-        "name": "燃料至車輪的串聯能量鏈效率",
-        "equation": "η_chain = η_eη_gη_cη_mη_d；E_w = η_chain E_f",
+        "name": "Fuel-to-wheel series energy-chain efficiency",
+        "equation": "η_chain = η_eη_gη_cη_mη_d;E_w = η_chain E_f",
         "variables": [
           {
             "symbol": "η_chain",
-            "meaning": "燃料化學能至車輪機械能的總效率",
+            "meaning": "Overall efficiency from fuel chemical energy to mechanical energy at the wheels",
             "unit": "1"
           },
           {
             "symbol": "η_e",
-            "meaning": "引擎將燃料能轉為軸功的效率",
+            "meaning": "Efficiency of the engine in converting fuel energy into shaft work",
             "unit": "1"
           },
           {
             "symbol": "η_g",
-            "meaning": "發電機轉換效率",
+            "meaning": "Generator conversion efficiency",
             "unit": "1"
           },
           {
             "symbol": "η_c",
-            "meaning": "控制器及電力傳輸效率的簡化合併值",
+            "meaning": "Simplified combined efficiency of the controller and electrical power transmission",
             "unit": "1"
           },
           {
             "symbol": "η_m",
-            "meaning": "牽引馬達轉換效率",
+            "meaning": "Traction motor conversion efficiency",
             "unit": "1"
           },
           {
             "symbol": "η_d",
-            "meaning": "齒輪與傳動軸效率",
+            "meaning": "Gear and drive-shaft efficiency",
             "unit": "1"
           },
           {
             "symbol": "E_f",
-            "meaning": "供應給引擎的燃料化學能",
+            "meaning": "Chemical energy in the fuel supplied to the engine",
             "unit": "J"
           },
           {
             "symbol": "E_w",
-            "meaning": "傳至車輪的機械能",
+            "meaning": "Mechanical energy delivered to the wheels",
             "unit": "J"
           }
         ],
-        "assumptions": "此乘積是串聯式增程配置的穩態能量帳簡化：引擎只帶動發電機，電能經控制與牽引馬達再由傳動送至車輪；各效率須對應同一能量區間，且忽略電池荷電狀態變化、附件耗能及瞬態。真實效率隨轉速、負載、溫度與控制策略改變；有電池充放電時須另列其效率與儲能變化，不能把此值當作固定實機參數。",
+        "assumptions": "This product is a simplified steady-state energy balance for a series range-extender configuration: the engine drives only the generator, and the electrical energy passes through the controller and traction motor, then through the drivetrain to the wheels. The efficiencies must apply to the same energy interval, and changes in battery state of charge, accessory energy use, and transient effects are ignored. Actual efficiency varies with speed, load, temperature, and control strategy. If the battery is charged or discharged, its efficiency and change in stored energy must be accounted for separately; this value should not be treated as a fixed parameter for real equipment.",
         "workedExample": {
-          "question": "僅為演算，假設某一工作區間的引擎、發電機、控制器、馬達、傳動效率依序為 0.30、0.90、0.95、0.88、0.96，輸入燃料能量為 1000 kJ。估算到達車輪的能量。",
+          "question": "For calculation purposes only, assume that over a particular operating range, the engine, generator, controller, motor, and drivetrain efficiencies are 0.30, 0.90, 0.95, 0.88, and 0.96, respectively, and that the input fuel energy is 1000 kJ. Estimate the energy delivered to the wheels.",
           "steps": [
-            "相乘得 η_chain=0.30×0.90×0.95×0.88×0.96=0.2163744，約為 0.216。",
-            "車輪能量 E_w=η_chain E_f=0.2163744×1000 kJ=216.3744 kJ。"
+            "Multiplying gives η_chain=0.30×0.90×0.95×0.88×0.96=0.2163744, or approximately 0.216.",
+            "Wheel energy E_w=η_chain E_f=0.2163744×1000 kJ=216.3744 kJ."
           ],
-          "answer": "此組假設效率下總效率約 21.6%，車輪得到約 216 kJ；假設值只用於教學演算，不是任何特定設備的性能宣稱。"
+          "answer": "With this set of assumed efficiencies, the overall efficiency is approximately 21.6%, and about 216 kJ reaches the wheels. These assumed values are for instructional calculations only and are not performance claims for any specific equipment."
         }
       },
       {
-        "name": "再生煞車的動能回收上限模型",
-        "equation": "E_k = ½mv²；E_rec = η_r E_k",
+        "name": "Kinetic-energy recovery limit model for regenerative braking",
+        "equation": "E_k = ½mv²;E_rec = η_r E_k",
         "variables": [
           {
             "symbol": "E_k",
-            "meaning": "減速前車輛平移動能",
+            "meaning": "Vehicle translational kinetic energy before deceleration",
             "unit": "J"
           },
           {
             "symbol": "m",
-            "meaning": "車輛與載荷總質量",
+            "meaning": "Total mass of the vehicle and its payload",
             "unit": "kg"
           },
           {
             "symbol": "v",
-            "meaning": "減速前車速",
+            "meaning": "Vehicle speed before deceleration",
             "unit": "m/s"
           },
           {
             "symbol": "E_rec",
-            "meaning": "回收到電池端的能量簡化估值",
+            "meaning": "Simplified estimate of energy recovered at the battery",
             "unit": "J"
           },
           {
             "symbol": "η_r",
-            "meaning": "車輪至電池端的再生回收比例",
+            "meaning": "Regenerative recovery fraction from the wheels to the battery",
             "unit": "1"
           }
         ],
-        "assumptions": "假設車輛在平路由速度 v 減至靜止，僅計平移動能，並以單一比例 η_r 表示車輪、馬達、控制器與電池的合併回收損失；旋轉部件動能、坡度、空氣與滾動阻力、摩擦煞車分擔及電池充電限制均忽略。實際回收量會受車速、制動需求、電池狀態與系統限制影響，且必小於可用動能；此式不代表可完全回收。",
+        "assumptions": "Assume the vehicle slows from speed v to rest on a level road, consider only translational kinetic energy, and use a single fraction η_r to represent the combined recovery losses in the wheels, motor, controller, and battery. Ignore rotational component kinetic energy, road gradient, aerodynamic and rolling resistance, the contribution of friction brakes, and battery charging limits. The actual amount recovered depends on vehicle speed, braking demand, battery state, and system limits, and must be less than the available kinetic energy; this equation does not imply that all of it can be recovered.",
         "workedExample": {
-          "question": "假設一輛教學用車總質量 m=120 kg，以 v=5.0 m/s 行駛後減速至靜止；假設全流程只有 0.40 的動能回到電池。估算初始動能與回收能量。",
+          "question": "Assume an instructional vehicle with a total mass of m=120 kg travels at v=5.0 m/s before decelerating to rest; assume that 0.40 of the kinetic energy returns to the battery over the entire process. Estimate the initial kinetic energy and the recovered energy.",
           "steps": [
-            "初始動能 E_k=½×120×(5.0)²=1500 J。",
-            "回收能量 E_rec=0.40×1500=600 J，未回收部分為 1500−600=900 J。"
+            "Initial kinetic energy E_k=½×120×(5.0)²=1500 J.",
+            "Recovered energy E_rec=0.40×1500=600 J; the unrecovered portion is 1500−600=900 J."
           ],
-          "answer": "初始平移動能為 1500 J，假設回收至電池端 600 J，另有 900 J 未回收；數值是自訂教學情境而非實車測值。"
+          "answer": "The initial translational kinetic energy is 1500 J. Assuming 600 J is recovered at the battery, another 900 J is not recovered. These values are from a constructed instructional scenario, not measurements from a real vehicle."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依序指出燃油引擎帶動發電機、控制器分配電力、馬達帶動車輪，並觀察流線車身與輪胎如何幫助省能。",
-        "prerequisites": "具備推拉物體、車輪轉動及電池供電等生活經驗即可。",
-        "lesson": "觀察模型中引擎沒有直接連到車輪，而是先帶動發電機。電力經控制器送往馬達，馬達再經傳動軸推動車輪。流線外殼減少迎風阻礙，低滾阻輪胎則減少輪胎變形耗能；煞車回收只能取回部分能量。",
-        "activity": "用箭頭卡片排出燃油、引擎、發電機、控制器、馬達、傳動軸和車輪的能量路徑，再以手推模型比較平順推行與反覆停走的差異。",
-        "challenge": "畫出一次減速時車輪、馬達與電池之間的回收箭頭，並說明為何不能把煞車能量全部取回。"
+        "level": "Elementary School",
+        "objective": "Can identify in sequence how the fuel engine drives the generator, the controller distributes electrical power, and the motor drives the wheels, and observe how a streamlined body and tires help save energy.",
+        "prerequisites": "Everyday experience with pushing and pulling objects, wheels turning, and battery-powered devices is sufficient.",
+        "lesson": "Observe that in the model, the engine is not connected directly to the wheels but first drives a generator. Electrical power passes through the controller to the motor, which then drives the wheels through the driveshaft. The streamlined body reduces the obstruction to airflow, while low-rolling-resistance tires reduce energy lost to tire deformation; braking can recover only some of the energy.",
+        "activity": "Arrange arrow cards to show the energy pathway through the fuel, engine, generator, controller, motor, driveshaft, and wheels. Then push the model by hand to compare smooth, continuous movement with repeated stopping and starting.",
+        "challenge": "Draw the recovery arrows between the wheels, motor, and battery during deceleration, and explain why not all braking energy can be recovered."
       },
       {
-        "level": "國中",
-        "objective": "能以比例和公式代入估算空氣阻力、阻力功率與再生煞車可回收的部分動能。",
-        "prerequisites": "理解速度、質量、力、功率及能量的基本概念，能代入簡單公式並標示單位。",
-        "lesson": "使用 F_d=½ρC_dAv² 比較車速或迎風面積改變時的空氣阻力，並由 P_d=F_dv 認識維持高速所需功率增加。使用 E_k=½mv² 計算車輛減速前的平移動能，再乘回收比例估算進入電池的部分。各效率與回收比例是情境假設，不是概念模型的實測規格。",
-        "activity": "選取自訂且有單位的車速、面積與質量，計算兩個速度情境的阻力和動能，將結果整理成表格並比較比例。",
-        "challenge": "假設速度加倍但其他條件不變，分別說明阻力、克服阻力功率與平移動能如何改變，並指出每個比例關係來自哪條公式。"
+        "level": "Middle School",
+        "objective": "Can use ratios and substitute values into formulas to estimate aerodynamic drag, drag power, and the portion of kinetic energy that regenerative braking can recover.",
+        "prerequisites": "Understand the basic concepts of speed, mass, force, power, and energy; can substitute values into simple formulas and label units.",
+        "lesson": "Use F_d=½ρC_dAv² to compare aerodynamic drag when vehicle speed or frontal area changes, and use P_d=F_dv to understand that more power is needed to maintain higher speeds. Use E_k=½mv² to calculate the vehicle's translational kinetic energy before deceleration, then multiply by the recovery fraction to estimate the portion that reaches the battery. Each efficiency and recovery fraction is an assumed scenario value, not a measured specification for the conceptual model.",
+        "activity": "Choose self-selected vehicle speeds, areas, and masses with units; calculate the drag and kinetic energy for two speed scenarios, present the results in a table, and compare the ratios.",
+        "challenge": "Assuming speed doubles while all other conditions remain unchanged, explain how drag, the power required to overcome drag, and translational kinetic energy change, and identify the formula behind each proportional relationship."
       },
       {
-        "level": "高中",
-        "objective": "能以代數、函數圖表及效率乘積分析低風阻車身、低滾阻輪胎與串聯能量鏈對耗能的不同影響。",
-        "prerequisites": "熟悉代數整理、平方函數、基本圖表、功與能量守恆及效率的定義。",
-        "lesson": "將空氣阻力寫成速度的二次函數，將克服空氣阻力的功率寫成速度的三次函數，繪圖辨認高速行駛對能耗的敏感性。串聯配置的總效率可用各級效率相乘理解，任何一級損耗都會降低到達車輪的能量。再生煞車以初始動能乘回收比例估算，未回收能量不可忽略。",
-        "activity": "用試算表繪製 v 對 F_d、P_d 的曲線，另以自訂效率建立引擎至傳動的串聯能量流圖，檢查輸入能量與輸出能量帳。",
-        "challenge": "在總能量輸入固定的假設下，比較改善某一轉換級效率與降低車速對車輪可用能量或阻力功率的影響，並用圖表與代數說明條件。"
+        "level": "High School",
+        "objective": "Can use algebra, function graphs, and products of efficiencies to analyze the different effects of a low-drag body, low-rolling-resistance tires, and a series energy chain on energy consumption.",
+        "prerequisites": "Familiarity with algebraic manipulation, quadratic functions, basic graphs, conservation of work and energy, and the definition of efficiency.",
+        "lesson": "Express aerodynamic drag as a quadratic function of speed and the power required to overcome aerodynamic drag as a cubic function of speed; plot them to identify how sensitive energy consumption is to high-speed travel. The overall efficiency of a series configuration can be understood as the product of the efficiencies at each stage; losses at any stage reduce the energy that reaches the wheels. Estimate regenerative braking using the initial kinetic energy multiplied by the recovery fraction, and do not overlook unrecovered energy.",
+        "activity": "Use a spreadsheet to plot v against F_d and P_d. Also create a series energy-flow diagram from engine to drivetrain using self-selected efficiencies, and check the input and output energy balance.",
+        "challenge": "Assuming a fixed total energy input, compare the effects of improving the efficiency of one conversion stage and reducing vehicle speed on the energy available at the wheels or drag power; explain the conditions using graphs and algebra."
       },
       {
-        "level": "大學",
-        "objective": "能以微積分、向量力學與工程能量平衡建立車輛縱向行駛模型，涵蓋氣動阻力、滾動阻力、傳動與再生制動。",
-        "prerequisites": "具備微積分、牛頓定律、功率與能量守恆、基礎電機或能量轉換概念。",
-        "lesson": "在直線道路座標中建立縱向受力平衡，將空氣阻力方向設為與相對氣流速度相反，並把滾動阻力及坡度項納入車輪需求力。以功率 P=Fv 連接行駛工況與能量需求，再用串聯效率描述燃油引擎—發電機—電控—馬達—傳動路徑。對減速過程積分動能變化，區分再生制動回充與摩擦、氣動等耗散。",
-        "activity": "以簡化縱向模型模擬一段自訂速度歷程，逐時估算阻力功率、牽引能量和回收能量，並以能量守恆檢查數值結果。",
-        "challenge": "推導不同速度區間的氣動能耗比例，並討論電池充電限制或傳動效率隨工況變化時，固定效率乘積何時需要改成狀態相依模型。"
+        "level": "University",
+        "objective": "Can use calculus, vector mechanics, and engineering energy balances to build a longitudinal vehicle dynamics model that includes aerodynamic drag, rolling resistance, drivetrain, and regenerative braking.",
+        "prerequisites": "Background in calculus, Newton's laws, conservation of power and energy, and basic electrical machinery or energy-conversion concepts.",
+        "lesson": "Establish a longitudinal force balance in straight-road coordinates, with aerodynamic drag directed opposite to the relative airflow velocity, and include rolling resistance and grade terms in the required wheel force. Relate driving conditions to energy demand using power P=Fv, then use series efficiencies to describe the fuel engine—generator—power electronics—motor—drivetrain pathway. Integrate the kinetic energy change over deceleration, distinguishing regenerative braking energy returned to the battery from dissipation through friction, aerodynamic drag, and other mechanisms.",
+        "activity": "Simulate a self-selected speed profile with a simplified longitudinal model, estimate drag power, traction energy, and recovered energy over time, and check the numerical results using energy conservation.",
+        "challenge": "Derive the proportion of aerodynamic energy consumption over different speed ranges, and discuss when a fixed product of efficiencies should be replaced by a state-dependent model if battery charging limits apply or drivetrain efficiency varies with operating conditions."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法與系統辨識評估概念車能量模型的適用範圍、參數可辨識性及不確定度。",
-        "prerequisites": "具備車輛動力學、熱力學或電能轉換、數值計算、實驗設計與基本統計推論能力。",
-        "lesson": "可用雷諾數判斷流況尺度並討論阻力係數對車身姿態與流場的相依性，但不能由模型外形直接指定實車 C_d。建立含滾阻係數、速度、質量與分段效率的縱向能量模型，使用數值積分處理變速與回收限制。以滑行減速、功率流或電池能量資料進行系統辨識，檢查參數相關性及輸入激勵是否足以區分阻力與傳動損耗。",
-        "activity": "設計一個以合成或實驗資料為輸入的參數估測流程，對阻力與效率參數進行敏感度分析，並以殘差圖和能量平衡檢查模型。",
-        "challenge": "提出一種可辨識氣動阻力、滾動阻力與電力轉換損失的試驗配置，指出量測雜訊、環境變動及參數不確定度如何傳遞至每公里能耗估值。"
+        "level": "Graduate School",
+        "objective": "Use dimensional analysis, numerical methods, and system identification to assess the applicability, parameter identifiability, and uncertainty of an energy model for a concept car.",
+        "prerequisites": "Proficiency in vehicle dynamics, thermodynamics or electrical energy conversion, numerical computation, experimental design, and basic statistical inference.",
+        "lesson": "Use the Reynolds number to assess the flow regime and discuss how the drag coefficient depends on vehicle attitude and the flow field, but do not assign a real-vehicle C_d directly from a model’s shape. Build a longitudinal energy model incorporating the rolling-resistance coefficient, speed, mass, and piecewise efficiencies, and use numerical integration to account for changing speed and regenerative-braking limits. Perform system identification using coast-down deceleration, power-flow, or battery-energy data, and check parameter correlations and whether the input excitation is sufficient to distinguish aerodynamic drag from drivetrain losses.",
+        "activity": "Design a parameter-estimation workflow using synthetic or experimental data as input, analyze the sensitivity of drag and efficiency parameters, and check the model using residual plots and energy balance.",
+        "challenge": "Propose an experimental setup that can identify aerodynamic drag, rolling resistance, and electrical conversion losses, and explain how measurement noise, environmental variations, and parameter uncertainty propagate to estimates of energy consumption per kilometer."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的串聯式省油車系統研究問題，建立多尺度模型並設計具不確定度量化的實驗驗證方案。",
-        "prerequisites": "具備車輛與能源系統建模、實驗量測、統計或最佳化方法，以及界定研究假設和邊界的能力。",
-        "lesson": "研究可探討非定常氣動阻力、輪胎損耗、引擎高效工作區調度及電池狀態限制如何共同影響完整賽程能耗，並明確區分概念模型與待驗證假說。以守恆方程連接車身外流、輪胎接地、電力轉換和縱向動態，透過數值方法耦合不同時間尺度。設計風洞、滑行、台架或封閉測試中的可行量測與交叉驗證，報告參數估計、模型偏差與不確定度；研究方向可依問題與資源採不同路徑。",
-        "activity": "撰寫一頁研究計畫，提出一項可反駁的假說、模型邊界、量測量、控制變因、驗證資料及不確定度傳遞方法，並說明何種結果會否定假說。",
-        "challenge": "延伸研究可比較將引擎維持於高效區的能量管理策略與平順行駛策略，在相同路程和安全邊界下評估燃料能量、電池荷電狀態及回收能量；提出避免以單一循環或理想效率過度外推的驗證設計。"
+        "level": "Doctoral Level",
+        "objective": "Formulate testable research questions for a series-hybrid fuel-efficient vehicle, build multiscale models, and design an experimental validation plan that quantifies uncertainty.",
+        "prerequisites": "Proficiency in vehicle and energy-system modeling, experimental measurement, statistical or optimization methods, and defining research assumptions and boundaries.",
+        "lesson": "Research may investigate how unsteady aerodynamic drag, tire losses, scheduling the engine in its high-efficiency operating region, and battery-state constraints jointly affect energy consumption over a complete race, while clearly distinguishing between a conceptual model and hypotheses yet to be validated. Use conservation equations to link external flow around the vehicle body, tire-road contact, electrical energy conversion, and longitudinal dynamics, and couple different time scales using numerical methods. Design feasible measurements and cross-validation using wind-tunnel, coast-down, test-bench, or closed-course testing; report parameter estimates, model bias, and uncertainty. Research directions may follow different paths depending on the question and available resources.",
+        "activity": "Write a one-page research proposal presenting a falsifiable hypothesis, model boundaries, measured quantities, control variables, validation data, and an uncertainty-propagation method, and explain what results would disprove the hypothesis.",
+        "challenge": "Further research could compare an energy-management strategy that keeps the engine in its high-efficiency region with a smooth-driving strategy, evaluating fuel energy, battery state of charge, and recovered energy over the same route and within the same safety constraints. Propose a validation design that avoids over-extrapolating from a single cycle or idealized efficiency."
       }
     ]
   }

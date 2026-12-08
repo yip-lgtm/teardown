@@ -1,115 +1,171 @@
 {
   "id": "4-3",
-  "title": "火箭模型",
+  "title": "Rocket Model",
   "equations": [
     {
-      "name": "噴流動量推力（含出口壓力修正）",
+      "name": "Jet Momentum Thrust (Including Exit-Pressure Correction)",
       "equation": "F = ṁvₑ + (pₑ − pₐ)Aₑ",
       "variables": [
-        { "symbol": "F", "meaning": "沿噴嘴軸線的推力", "unit": "N" },
-        { "symbol": "ṁ", "meaning": "離開噴嘴的燃氣質量流率", "unit": "kg·s⁻¹" },
-        { "symbol": "vₑ", "meaning": "相對火箭的平均軸向出口速度", "unit": "m·s⁻¹" },
-        { "symbol": "pₑ", "meaning": "噴嘴出口靜壓", "unit": "Pa" },
-        { "symbol": "pₐ、Aₑ", "meaning": "環境壓力、噴嘴出口截面積", "unit": "Pa；m²" }
+        {
+          "symbol": "F",
+          "meaning": "Thrust along the nozzle axis",
+          "unit": "N"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Mass flow rate of the gas leaving the nozzle",
+          "unit": "kg·s⁻¹"
+        },
+        {
+          "symbol": "vₑ",
+          "meaning": "Mean axial exit velocity relative to the rocket",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "pₑ",
+          "meaning": "Static pressure at the nozzle exit",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "pₐ, Aₑ",
+          "meaning": "Ambient pressure; nozzle exit area",
+          "unit": "Pa;m²"
+        }
       ],
-      "assumptions": "視為準穩態的一維軸向噴流，ṁ與vₑ採一致的出口平均值，忽略側向流動與外部壓力分布；若流場高度非定常、出口速度分布不可忽略或有顯著側向力，須改用完整控制體動量平衡。壓力項不可在出口壓力不等於環境壓力時任意省略。",
+      "assumptions": "Treat the flow as a quasi-steady, one-dimensional axial jet, with ṁ and vₑ using consistent mean exit values; neglect lateral flow and external pressure distribution. If the flow is highly unsteady, the exit velocity profile cannot be neglected, or significant lateral forces are present, use the full control-volume momentum balance instead. Do not arbitrarily omit the pressure term when the exit pressure differs from ambient pressure.",
       "workedExample": {
-        "question": "某教學假設噴流的質量流率為 0.12 kg·s⁻¹、出口速度為 850 m·s⁻¹，且出口壓力恰與環境壓力相同，動量推力為多少？",
+        "question": "In a hypothetical teaching example, the jet has a mass flow rate of 0.12 kg·s⁻¹ and an exit velocity of 850 m·s⁻¹, and the exit pressure exactly matches the ambient pressure. What is the momentum thrust?",
         "steps": [
-          "因 pₑ = pₐ，壓力推力項 (pₑ − pₐ)Aₑ = 0，因此 F = ṁvₑ。",
-          "代入 F = 0.12 kg·s⁻¹ × 850 m·s⁻¹ = 102 kg·m·s⁻²。"
+          "Since pₑ = pₐ, the pressure-thrust term (pₑ − pₐ)Aₑ = 0, so F = ṁvₑ.",
+          "Substituting gives F = 0.12 kg·s⁻¹ × 850 m·s⁻¹ = 102 kg·m·s⁻²."
         ],
-        "answer": "動量推力為 102 N；這是自訂教學數值，不代表任何特定設備性能。"
+        "answer": "The momentum thrust is 102 N; these are hypothetical teaching values and do not represent the performance of any specific equipment."
       }
     },
     {
-      "name": "火箭軸向平動的牛頓第二定律",
+      "name": "Newton’s Second Law for Axial Translation of a Rocket",
       "equation": "a = [F − D − mg cos θ] / m",
       "variables": [
-        { "symbol": "a", "meaning": "箭體沿所選向前軸的加速度", "unit": "m·s⁻²" },
-        { "symbol": "F", "meaning": "沿向前軸的推力分量", "unit": "N" },
-        { "symbol": "D", "meaning": "沿軸線反向的阻力大小", "unit": "N" },
-        { "symbol": "m", "meaning": "當下箭體與剩餘推進劑總質量", "unit": "kg" },
-        { "symbol": "g、θ", "meaning": "重力加速度大小、向前軸與鉛直向上方向的夾角", "unit": "m·s⁻²；rad" }
+        {
+          "symbol": "a",
+          "meaning": "Acceleration of the rocket body along the selected forward axis",
+          "unit": "m·s⁻²"
+        },
+        {
+          "symbol": "F",
+          "meaning": "Thrust component along the forward axis",
+          "unit": "N"
+        },
+        {
+          "symbol": "D",
+          "meaning": "Magnitude of drag acting opposite to the axis",
+          "unit": "N"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Current total mass of the rocket body and remaining propellant",
+          "unit": "kg"
+        },
+        {
+          "symbol": "g, θ",
+          "meaning": "Magnitude of gravitational acceleration; angle between the forward axis and the vertically upward direction",
+          "unit": "m·s⁻²;rad"
+        }
       ],
-      "assumptions": "採質點式軸向模型，假設推力與阻力方向如式中定義，忽略側向運動、轉動與風；θ以鉛直向上為零。質量可以隨時間變化，但此式須使用同一時刻的m與力。若推力或軌跡不是軸向，須取向量投影；若重力或阻力有其他軸向分量，須依方向重新列力。",
+      "assumptions": "Use a point-mass axial model, assuming thrust and drag act in the directions defined in the equation; neglect lateral motion, rotation, and wind. θ is zero when the axis points vertically upward. Mass may vary with time, but m and the forces in this equation must refer to the same instant. If thrust or the trajectory is not axial, take vector projections; if gravity or drag has other axial components, reformulate the forces according to their directions.",
       "workedExample": {
-        "question": "一個自訂教學情境中，當下質量為 8.0 kg，向上推力為 110 N、阻力為 6.0 N，取 g = 9.8 m·s⁻²，求向上加速度。",
+        "question": "In a hypothetical teaching scenario, the current mass is 8.0 kg, the upward thrust is 110 N, and drag is 6.0 N. Taking g = 9.8 m·s⁻², find the upward acceleration.",
         "steps": [
-          "垂直向上時 θ = 0，故重力軸向分量為 mg cos θ = 8.0 × 9.8 × 1 = 78.4 N。",
-          "代入 a = (110 − 6.0 − 78.4) N ÷ 8.0 kg = 25.6 N ÷ 8.0 kg。"
+          "For vertically upward motion, θ = 0, so the axial component of gravity is mg cos θ = 8.0 × 9.8 × 1 = 78.4 N.",
+          "Substituting gives a = (110 − 6.0 − 78.4) N ÷ 8.0 kg = 25.6 N ÷ 8.0 kg."
         ],
-        "answer": "向上加速度為 3.2 m·s⁻²。"
+        "answer": "The upward acceleration is 3.2 m·s⁻²."
       }
     },
     {
-      "name": "理想火箭方程（速度增量）",
+      "name": "Ideal Rocket Equation (Velocity Increment)",
       "equation": "Δv = vₑ ln(m₀ / m_f)",
       "variables": [
-        { "symbol": "Δv", "meaning": "理想速度增量", "unit": "m·s⁻¹" },
-        { "symbol": "vₑ", "meaning": "相對火箭的等效排氣速度，視為常數", "unit": "m·s⁻¹" },
-        { "symbol": "m₀", "meaning": "計算區間起始總質量", "unit": "kg" },
-        { "symbol": "m_f", "meaning": "推進劑消耗後的總質量", "unit": "kg" }
+        {
+          "symbol": "Δv",
+          "meaning": "Ideal velocity increment",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "vₑ",
+          "meaning": "Effective exhaust velocity relative to the rocket, assumed constant",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "m₀",
+          "meaning": "Total mass at the start of the calculation interval",
+          "unit": "kg"
+        },
+        {
+          "symbol": "m_f",
+          "meaning": "Total mass after propellant consumption",
+          "unit": "kg"
+        }
       ],
-      "assumptions": "由理想的一維動量守恆模型積分而得，假設等效排氣速度固定、外力衝量可忽略，且m₀與m_f均為正並以同一質量定義計量；不含重力損失、氣動阻力、推力方向改變或推進效率等效應。真實飛行速度變化不能僅憑此式預測，若排氣速度變動則需積分相應模型。",
+      "assumptions": "Derived by integration of an ideal one-dimensional momentum-conservation model, assuming a constant effective exhaust velocity, negligible external impulse, and positive m₀ and m_f measured using the same mass definition. It does not include effects such as gravity losses, aerodynamic drag, changes in thrust direction, or propulsion efficiency. Actual flight velocity changes cannot be predicted from this equation alone; if the exhaust velocity varies, the corresponding model must be integrated.",
       "workedExample": {
-        "question": "自訂理想模型取等效排氣速度 900 m·s⁻¹，起始質量 12 kg、末質量 8 kg，求理想速度增量（取 ln(1.5) ≈ 0.4055）。",
+        "question": "For a hypothetical ideal model, take an effective exhaust velocity of 900 m·s⁻¹, an initial mass of 12 kg, and a final mass of 8 kg. Find the ideal velocity increment (take ln(1.5) ≈ 0.4055).",
         "steps": [
-          "計算質量比 m₀/m_f = 12 kg ÷ 8 kg = 1.5，質量單位相消。",
-          "代入 Δv = 900 m·s⁻¹ × ln(1.5) ≈ 900 × 0.4055 m·s⁻¹ = 364.95 m·s⁻¹。"
+          "Calculate the mass ratio m₀/m_f = 12 kg ÷ 8 kg = 1.5; the mass units cancel.",
+          "Substituting gives Δv = 900 m·s⁻¹ × ln(1.5) ≈ 900 × 0.4055 m·s⁻¹ = 364.95 m·s⁻¹."
         ],
-        "answer": "理想速度增量約為 365 m·s⁻¹；此為忽略外力的自訂教學計算，不是實機性能值。"
+        "answer": "The ideal velocity increment is approximately 365 m·s⁻¹; this is a hypothetical teaching calculation that neglects external forces, not a real-world performance value."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能從剖析模型指出燃料箱、氧化劑箱、供應管路、燃燒室、噴嘴、箭體、頭錐與尾翼，並用前後方向描述排氣與火箭運動相反。",
-      "prerequisites": "能辨認物體移動方向，並理解推、拉會改變物體運動。",
-      "lesson": "觀察模型中燃料與氧化劑分別儲存，經供應管路到燃燒室；這是能量轉變的示意，不代表實際操作方式。燃氣由噴嘴向後排出，箭體受到向前的反作用推力。頭錐與尾翼分別示意整流與穩定，並非推力來源。",
-      "activity": "以紙上箭體圖標出推進劑前往燃燒室的路徑，再用兩支相反方向箭頭表示排氣與箭體受推方向。",
-      "challenge": "不用計算，向同學解釋為何火箭可在沒有大氣的太空中推進，並指出模型中哪個部件使燃氣向後加速。"
+      "level": "Elementary School",
+      "objective": "Can identify the fuel tank, oxidizer tank, feed lines, combustion chamber, nozzle, rocket body, nose cone, and fins in a cutaway model, and describe the exhaust and rocket motion as pointing in opposite forward–backward directions.",
+      "prerequisites": "Can identify the direction an object moves and understand that pushes and pulls change its motion.",
+      "lesson": "Observe that fuel and oxidizer are stored separately in the model and travel through feed lines to the combustion chamber; this illustrates energy conversion and does not represent actual operating procedures. Gas is expelled rearward through the nozzle, and the rocket body experiences a forward reaction thrust. The nose cone and fins illustrate streamlining and stability, respectively; they are not sources of thrust.",
+      "activity": "Mark the path of the propellant to the combustion chamber on a drawing of the rocket body, then use two arrows pointing in opposite directions to show the exhaust and the direction in which the rocket is pushed.",
+      "challenge": "Without calculations, explain to a classmate why a rocket can propel itself in space without an atmosphere, and identify which part of the model accelerates the gas rearward."
     },
     {
-      "level": "國中",
-      "objective": "能以動量流率的比例關係理解推力，並能代入質量流率與出口速度計算壓力匹配時的噴流推力。",
-      "prerequisites": "理解力、質量與速度，能使用乘法及單位換算，並知道動量與運動方向有關。",
-      "lesson": "噴流帶走的軸向動量越多，火箭受到的反作用推力通常越大；在出口壓力與環境壓力相同時，推力可寫成F = ṁvₑ。質量流率表示每秒排出的燃氣質量，乘上出口速度得到動量每秒的變化。若壓力不匹配，完整模型還有(pₑ − pₐ)Aₑ項。",
-      "activity": "使用公式的自訂數值例，分別把ṁ或vₑ加倍，計算推力如何改變，並確認N與kg·m·s⁻²等價。",
-      "challenge": "假設噴流方向反轉但速率大小相同，畫出燃氣動量方向與火箭推力方向，說明方向資訊為何不可省略。"
+      "level": "Middle School",
+      "objective": "Can understand thrust through the proportional relationship with momentum flow rate, and substitute mass flow rate and exit velocity to calculate jet thrust when the pressures are matched.",
+      "prerequisites": "Understand force, mass, and velocity; can multiply and convert units; and know that momentum is related to direction of motion.",
+      "lesson": "The more axial momentum the jet carries away, the greater the reaction thrust on the rocket is usually. When the exit pressure matches the ambient pressure, thrust can be written as F = ṁvₑ. Mass flow rate is the mass of gas expelled per second; multiplying it by exit velocity gives the rate of change of momentum. If the pressures do not match, the full model also includes the term (pₑ − pₐ)Aₑ.",
+      "activity": "Using hypothetical values in the formula, double ṁ or vₑ separately and calculate how the thrust changes; confirm that N is equivalent to kg·m·s⁻².",
+      "challenge": "Suppose the jet direction is reversed but its speed magnitude stays the same. Draw the gas momentum direction and the rocket thrust direction, and explain why the directional information cannot be omitted."
     },
     {
-      "level": "高中",
-      "objective": "能整理軸向受力並代入牛頓第二定律求瞬時加速度，且能用表格或圖表比較推力、阻力與重力變化的影響。",
-      "prerequisites": "能使用牛頓第二定律、向量分量與基本三角函數，並熟悉帶單位的代數計算。",
-      "lesson": "把向前定為正方向，推力為正、阻力與重力軸向分量為負，即得 a = [F − D − mg cos θ]/m。此模型把某一瞬間的質量與力放入計算，推力大於軸向阻力及重力分量時，加速度才沿向前軸為正。可以用表格逐一改變θ或D，並以圖表呈現加速度對參數的敏感性。",
-      "activity": "挑選一組明確標示為假設的m、F、D、θ數值，計算加速度，再用試算表繪製加速度隨推力變化的折線圖。",
-      "challenge": "比較鉛直向上與水平向前兩種軸向的重力分量，並指出模型忽略空氣阻力變化、姿態及轉動可能造成的限制。"
+      "level": "High School",
+      "objective": "Can organize axial forces and use Newton’s second law to find instantaneous acceleration, and compare the effects of changes in thrust, drag, and gravity using a table or graph.",
+      "prerequisites": "Can use Newton’s second law, vector components, and basic trigonometry, and is familiar with algebraic calculations involving units.",
+      "lesson": "Define forward as the positive direction, with thrust positive and drag and the axial component of gravity negative; this gives a = [F − D − mg cos θ]/m. This model uses the mass and forces at a particular instant in the calculation. Acceleration is positive along the forward axis only when thrust exceeds axial drag and the axial component of gravity. Change θ or D one at a time in a table, and use a graph to show acceleration’s sensitivity to the parameters.",
+      "activity": "Choose values of m, F, D, and θ that are clearly labeled as assumptions, calculate the acceleration, then use a spreadsheet to plot acceleration against thrust as a line graph.",
+      "challenge": "Compare the gravity components along vertically upward and horizontally forward axes, and identify limitations that may result from neglecting changes in air resistance, attitude, and rotation."
     },
     {
-      "level": "大學",
-      "objective": "能由開放控制體的動量觀念說明噴流推力，並將變質量火箭的理想速度增量式與軸向受力模型連結。",
-      "prerequisites": "具備微積分、向量力學、動量守恆及常微分方程入門知識。",
-      "lesson": "選取隨火箭移動的控制體，追蹤排氣穿越出口所帶走的軸向動量，便得到含出口壓力修正的推力模型。對無外力的一維理想火箭，質量微分與排氣速度相連，積分後得到Δv = vₑ ln(m₀/m_f)。實際軌跡還須納入重力、阻力、推力方向及質量隨時間變化，可用向量微分方程描述。",
-      "activity": "以簡化數值積分逐小步更新質量、推力與速度，對照理想火箭方程的速度增量，並檢查時間步長縮小時結果是否收斂。",
-      "challenge": "列出理想速度增量與實際速度變化的差異來源，設計一個只加入軸向重力的模型並說明其座標與符號約定。"
+      "level": "University",
+      "objective": "Can explain jet thrust using the momentum concept for an open control volume, and relate the ideal velocity-increment equation for a variable-mass rocket to the axial force model.",
+      "prerequisites": "Has introductory knowledge of calculus, vector mechanics, conservation of momentum, and ordinary differential equations.",
+      "lesson": "Select a control volume moving with the rocket and track the axial momentum carried away by exhaust crossing the exit; this yields a thrust model that includes the exit-pressure correction. For an ideal one-dimensional rocket with no external forces, mass change is related to exhaust velocity; integration gives Δv = vₑ ln(m₀/m_f). An actual trajectory must also account for gravity, drag, thrust direction, and time-varying mass, and can be described using vector differential equations.",
+      "activity": "Use simplified numerical integration to update mass, thrust, and velocity in small steps, compare the resulting velocity increment with the ideal rocket equation, and check whether the result converges as the time step is reduced.",
+      "challenge": "List the sources of differences between ideal velocity increment and actual velocity change, then design a model that adds only axial gravity and explain its coordinate and sign conventions."
     },
     {
-      "level": "研究所",
-      "objective": "能用無因次量、數值方法與系統辨識觀點分析推力模型的適用範圍，並設計可檢驗簡化假設的資料分析流程。",
-      "prerequisites": "具備流體力學、熱力學、數值計算與實驗資料處理基礎，能理解控制體守恆式。",
-      "lesson": "可將噴嘴出口壓力差相對於環境壓力、排氣動量流率及特徵時間尺度無因次化，以辨識壓力推力或非定常效應何時不可忽略。數值模型應說明狀態變數、守恆量、邊界條件與離散誤差，並檢查質量與動量平衡。若從觀測推估等效排氣速度或阻力參數，須處理參數可辨識性與模型結構誤差。",
-      "activity": "用一組自訂的合成質量、速度及壓力觀測資料，建立參數估計流程，比較含壓力項與忽略壓力項的殘差並進行敏感度分析。",
-      "challenge": "提出一種能區分排氣速度變化與阻力變化的額外觀測量，並論證資料取樣頻率及模型假設如何影響參數識別。"
+      "level": "Graduate School",
+      "objective": "Can analyze the applicability of a thrust model using dimensionless quantities, numerical methods, and system identification, and design a data-analysis workflow to test simplified assumptions.",
+      "prerequisites": "Has a foundation in fluid mechanics, thermodynamics, numerical computation, and experimental data processing, and can understand control-volume conservation equations.",
+      "lesson": "Nondimensionalize the nozzle exit pressure difference relative to ambient pressure, exhaust momentum flow rate, and characteristic time scales to identify when pressure thrust or unsteady effects cannot be neglected. A numerical model should specify state variables, conserved quantities, boundary conditions, and discretization error, and check mass and momentum balances. When estimating effective exhaust velocity or drag parameters from observations, account for parameter identifiability and model-structure error.",
+      "activity": "Using a custom set of synthetic mass, velocity, and pressure observations, develop a parameter-estimation workflow, compare residuals with and without the pressure term, and perform a sensitivity analysis.",
+      "challenge": "Propose an additional observable that can distinguish changes in exhaust velocity from changes in drag, and explain how the data sampling frequency and model assumptions affect parameter identifiability."
     },
     {
-      "level": "博士",
-      "objective": "能提出火箭推進簡化模型的可反駁研究問題，設計安全、可重現的理論或非危險教學實驗驗證方法，並量化不確定度。",
-      "prerequisites": "具備研究設計、守恆律建模、統計推論與不確定度傳播能力，並能界定非操作性教學模型的範圍。",
-      "lesson": "研究問題可探討非定常排氣、有限測量解析度或噴流與環境交互作用，如何改變簡化動量推力模型的可預測性；應明確區分理論假設與觀測結論。可用無因次分析選擇尺度、用數值方法量化模型誤差，再以不涉及燃燒或危險推進劑的桌上資料、既有公開教學資料或安全類比實驗檢驗可觀測量。報告需傳播量測不確定度、檢查替代模型，並交代結果不能外推至特定真實設備。研究方向可依可用資料與倫理安全邊界另行選擇，並無唯一學習或研究路徑。",
-      "activity": "撰寫一頁研究計畫，提出可測假說、模型與基準比較、資料品質控制、參數識別方法及不確定度預算，並限定研究不包含推進器製造或操作。",
-      "challenge": "設計一項可重現的模型驗證研究，說明何種結果會否定假說、如何報告信賴區間或誤差界，以及如何避免把教具示意值誤當實機性能。"
+      "level": "Doctoral Level",
+      "objective": "Develop falsifiable research questions about simplified rocket-propulsion models, design safe and reproducible methods for validation using theory or non-hazardous instructional experiments, and quantify uncertainty.",
+      "prerequisites": "Demonstrate capabilities in research design, conservation-law modeling, statistical inference, and uncertainty propagation, and be able to define the scope of non-operational instructional models.",
+      "lesson": "Research questions could explore how unsteady exhaust, finite measurement resolution, or jet–environment interactions affect the predictability of simplified momentum-based thrust models; theoretical assumptions should be clearly distinguished from observational conclusions. Dimensional analysis can be used to select scales, and numerical methods to quantify model error. Observables can then be examined using desktop data that do not involve combustion or hazardous propellants, existing publicly available instructional data, or safe analogue experiments. Reports should propagate measurement uncertainty, assess alternative models, and explain why the results cannot be extrapolated to specific real-world equipment. Research directions may be selected according to available data and ethical and safety boundaries; there is no single required learning or research path.",
+      "activity": "Write a one-page research proposal that presents a testable hypothesis, a model and baseline comparison, data-quality controls, a parameter-identification method, and an uncertainty budget, while stipulating that the research does not include propulsion-device construction or operation.",
+      "challenge": "Design a reproducible model-validation study, explaining what results would falsify the hypothesis, how confidence intervals or error bounds will be reported, and how to avoid mistaking illustrative values from teaching aids for actual equipment performance."
     }
   ]
 }

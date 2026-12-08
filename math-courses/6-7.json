@@ -1,114 +1,166 @@
 {
   "id": "6-7",
-  "title": "成型裝藥彈",
+  "title": "Shaped-charge projectile",
   "equations": [
     {
-      "name": "靜力平衡條件",
-      "equation": "ΣF⃗ = 0；Στ⃗ = 0",
+      "name": "Static equilibrium conditions",
+      "equation": "ΣF⃗ = 0;Στ⃗ = 0",
       "variables": [
-        {"symbol": "F⃗", "meaning": "作用於一般靜止物件的外力向量", "unit": "N"},
-        {"symbol": "τ⃗", "meaning": "外力對任一參考點的力矩向量", "unit": "N·m"},
-        {"symbol": "r⃗", "meaning": "由參考點指向作用點的位置向量", "unit": "m"}
+        {
+          "symbol": "F⃗",
+          "meaning": "External force vector acting on a general stationary object",
+          "unit": "N"
+        },
+        {
+          "symbol": "τ⃗",
+          "meaning": "Moment vector of an external force about any reference point",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "r⃗",
+          "meaning": "Position vector from the reference point to the point of application",
+          "unit": "m"
+        }
       ],
-      "assumptions": "用於宏觀物件近似靜止且加速度可忽略的承載與支承示意；若物件有顯著加速度、振動、衝擊或變形隨時間改變，須改用動力學模型。力矩可由 τ⃗ = r⃗ × F⃗ 求得。本式不表示或估算任何武器部件的實際承載能力。",
+      "assumptions": "A schematic of loads and supports for a macroscopic object that is approximately stationary, with negligible acceleration; if the object has significant acceleration, vibration, impact, or deformation that changes over time, a dynamic model must be used instead. The moment can be found from τ⃗ = r⃗ × F⃗. This equation does not represent or estimate the actual load-bearing capacity of any weapon component.",
       "workedExample": {
-        "question": "一個僅供課堂計算的靜止模型受到向下 12 N 重力，若只有一個垂直支承力平衡它，支承力是多少？",
+        "question": "A stationary model used only for classroom calculations is subject to a downward gravitational force of 12 N. If a single vertical support force balances it, what is the support force?",
         "steps": [
-          "取向上為正方向，套用垂直方向平衡式：ΣFᵧ = 0。",
-          "令 R − 12 N = 0，解得 R = 12 N；若作用線不共線，還須另檢查 Στ⃗ = 0。"
+          "Taking upward as positive, apply the vertical equilibrium equation: ΣFᵧ = 0.",
+          "Set R − 12 N = 0 to obtain R = 12 N; if the lines of action are not collinear, Στ⃗ = 0 must also be checked."
         ],
-        "answer": "教學假設下，支承力為 12 N 向上；這不是實機參數。"
+        "answer": "Under the teaching assumptions, the support force is 12 N upward; this is not a real-device parameter."
       }
     },
     {
-      "name": "線彈性材料的胡克定律與正向應力",
-      "equation": "σ = F/A；ε = ΔL/L₀；σ = Eε",
+      "name": "Hooke’s law and normal stress for linearly elastic materials",
+      "equation": "σ = F/A;ε = ΔL/L₀;σ = Eε",
       "variables": [
-        {"symbol": "σ", "meaning": "平均正向應力", "unit": "Pa"},
-        {"symbol": "F", "meaning": "沿受力方向施加的力", "unit": "N"},
-        {"symbol": "A", "meaning": "受力截面的面積", "unit": "m²"},
-        {"symbol": "ε", "meaning": "工程應變，等於長度變化除以原長", "unit": "1"},
-        {"symbol": "E", "meaning": "線彈性區的楊氏模數", "unit": "Pa"}
+        {
+          "symbol": "σ",
+          "meaning": "Average normal stress",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "F",
+          "meaning": "Force applied along the direction of loading",
+          "unit": "N"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Area of the loaded cross section",
+          "unit": "m²"
+        },
+        {
+          "symbol": "ε",
+          "meaning": "Engineering strain, equal to the change in length divided by the original length",
+          "unit": "1"
+        },
+        {
+          "symbol": "E",
+          "meaning": "Young’s modulus in the linear elastic region",
+          "unit": "Pa"
+        }
       ],
-      "assumptions": "假設均勻、細長構件承受軸向載荷，截面應力可視為均勻，且材料處於小變形、線彈性範圍；接近屈服、局部應力集中、屈曲、裂紋或複合載荷時此簡化模型不足。數值只作一般材料力學教學，不代表模型零件或實物材料性質。",
+      "assumptions": "Assume a uniform, slender member is subjected to an axial load, the cross-sectional stress can be treated as uniform, and the material is in the small-deformation, linear-elastic range; this simplified model is inadequate near yielding or in cases of local stress concentrations, buckling, cracks, or combined loading. The values are for general mechanics-of-materials instruction only and do not represent the properties of model components or real materials.",
       "workedExample": {
-        "question": "一根假想的教學試棒截面積為 2.0 × 10⁻⁴ m²，受軸向拉力 40 N；若假設 E = 2.0 × 10⁹ Pa，求平均應力、應變與 0.20 m 標距的伸長量。",
+        "question": "A hypothetical teaching test rod has a cross-sectional area of 2.0 × 10⁻⁴ m² and is subjected to an axial tensile force of 40 N. Assuming E = 2.0 × 10⁹ Pa, find the average stress, strain, and elongation over a 0.20 m gauge length.",
         "steps": [
-          "σ = F/A = 40 N ÷ (2.0 × 10⁻⁴ m²) = 2.0 × 10⁵ Pa。",
-          "ε = σ/E = (2.0 × 10⁵ Pa) ÷ (2.0 × 10⁹ Pa) = 1.0 × 10⁻⁴；ΔL = εL₀ = (1.0 × 10⁻⁴)(0.20 m) = 2.0 × 10⁻⁵ m。"
+          "σ = F/A = 40 N ÷ (2.0 × 10⁻⁴ m²) = 2.0 × 10⁵ Pa.",
+          "ε = σ/E = (2.0 × 10⁵ Pa) ÷ (2.0 × 10⁹ Pa) = 1.0 × 10⁻⁴;ΔL = εL₀ = (1.0 × 10⁻⁴)(0.20 m) = 2.0 × 10⁻⁵ m."
         ],
-        "answer": "平均應力為 2.0 × 10⁵ Pa，應變為 1.0 × 10⁻⁴，伸長量為 2.0 × 10⁻⁵ m（0.020 mm）；所有數值均為自訂教學假設。"
+        "answer": "The average stress is 2.0 × 10⁵ Pa, the strain is 1.0 × 10⁻⁴, and the elongation is 2.0 × 10⁻⁵ m (0.020 mm); all values are assumed solely for instructional purposes."
       }
     },
     {
-      "name": "一維穩態傅立葉熱傳導",
+      "name": "One-dimensional steady-state Fourier heat conduction",
       "equation": "Q̇ = kA(T₁ − T₂)/L",
       "variables": [
-        {"symbol": "Q̇", "meaning": "穿過平板的熱傳率", "unit": "W"},
-        {"symbol": "k", "meaning": "材料熱導率", "unit": "W/(m·K)"},
-        {"symbol": "A", "meaning": "熱流穿越的面積", "unit": "m²"},
-        {"symbol": "T₁ − T₂", "meaning": "平板兩側的溫差", "unit": "K"},
-        {"symbol": "L", "meaning": "平板厚度或熱流方向長度", "unit": "m"}
+        {
+          "symbol": "Q̇",
+          "meaning": "Heat transfer rate through a flat plate",
+          "unit": "W"
+        },
+        {
+          "symbol": "k",
+          "meaning": "Thermal conductivity of the material",
+          "unit": "W/(m·K)"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Area through which heat flows",
+          "unit": "m²"
+        },
+        {
+          "symbol": "T₁ − T₂",
+          "meaning": "Temperature difference across the two sides of the plate",
+          "unit": "K"
+        },
+        {
+          "symbol": "L",
+          "meaning": "Plate thickness or length in the direction of heat flow",
+          "unit": "m"
+        }
       ],
-      "assumptions": "假設平板均質、熱導率近似不變，熱傳為一維且已達穩態，側向散熱及接觸熱阻可忽略；暫態、輻射、自然對流、多層界面或顯著溫變時需增加相應模型。此處只把隔離襯層作一般隔熱概念，不推定示意模型存在實際熱源或材料參數。",
+      "assumptions": "Assume the plate is homogeneous, its thermal conductivity is approximately constant, heat transfer is one-dimensional and at steady state, and lateral heat loss and contact thermal resistance are negligible; transient effects, radiation, natural convection, multilayer interfaces, or significant temperature variation require corresponding additional models. The insulating liner here is used only as a general insulation concept; no actual heat source or material parameters are inferred for the schematic model.",
       "workedExample": {
-        "question": "一片假想教學平板取 k = 0.50 W/(m·K)、面積 0.020 m²、厚度 0.010 m，兩側溫差 5.0 K；估算穩態導熱率。",
+        "question": "For a hypothetical teaching plate, use k = 0.50 W/(m·K), area 0.020 m², thickness 0.010 m, and a temperature difference of 5.0 K across its sides; estimate the steady-state heat transfer rate.",
         "steps": [
-          "代入 Q̇ = kAΔT/L：Q̇ = (0.50 W/(m·K))(0.020 m²)(5.0 K)/(0.010 m)。",
-          "計算得 Q̇ = 5.0 W；量綱 W/(m·K) × m² × K ÷ m = W。"
+          "Substitute into Q̇ = kAΔT/L: Q̇ = (0.50 W/(m·K))(0.020 m²)(5.0 K)/(0.010 m).",
+          "The calculation gives Q̇ = 5.0 W; the units are W/(m·K) × m² × K ÷ m = W."
         ],
-        "answer": "在上述自訂且理想化的教學條件下，熱傳率為 5.0 W；這不是任何真實裝置的性能數值。"
+        "answer": "Under the assumed and idealized teaching conditions above, the heat transfer rate is 5.0 W; this is not a performance value for any real device."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能以觀察和簡單語句分辨封閉外殼、隔離襯層、支承架及安全標示環各自代表的概念角色。",
-      "prerequisites": "具備推、拉、支撐、冷熱與安全標誌等日常經驗即可。",
-      "lesson": "先觀察安全示意模型的靜止外殼、兩端面板和醒目標示環，指出哪些是邊界、哪些提示隔離。支承架只表示抽象承載，純色核心與導引線是無功能的教學符號，不能據此猜測內部用途。比較不同厚度的普通保溫杯套可如何影響觸感，但不把活動材料套用成模型零件規格。",
-      "activity": "用紙板畫出外殼、隔離區、支承與標示四個區塊，並用箭頭標示「看得見的外觀」與「不能由外觀確定的內容」。",
-      "challenge": "說明為什麼看到封閉外殼或標示環，不代表能判斷物件內部功能；遇到疑似危險物應如何保持距離並告知成人或合資格單位？"
+      "level": "Elementary School",
+      "objective": "Can distinguish, through observation and simple statements, the conceptual roles represented by the enclosed casing, insulating liner, support frame, and safety marking band.",
+      "prerequisites": "Everyday experience with pushing, pulling, supporting, hot and cold objects, and safety signs is sufficient.",
+      "lesson": "First observe the stationary casing, end panels, and conspicuous marking band of the safety schematic model. Identify which features are boundaries and which indicate insulation. The support frame represents abstract load-bearing; the solid-color core and guide lines are nonfunctional teaching symbols and should not be used to guess internal purposes. Compare how ordinary insulating cup sleeves of different thicknesses might affect how something feels to the touch, but do not apply the activity materials as specifications for model components.",
+      "activity": "Draw four sections on cardboard representing the casing, insulation zone, support, and marking, and use arrows to label “visible appearance” and “content that cannot be determined from appearance.”",
+      "challenge": "Explain why seeing an enclosed casing or marking band does not reveal an object's internal function. What should you do to keep your distance and inform an adult or qualified authority if you encounter a potentially dangerous object?"
     },
     {
-      "level": "國中",
-      "objective": "能用比例與代入理解簡單靜力平衡，並說明厚度、面積、溫差如何影響理想平板導熱率。",
-      "prerequisites": "能辨識力的方向、長度與面積，並完成帶單位的比例計算。",
-      "lesson": "以 ΣFᵧ = 0 說明靜止時向上、向下的力須平衡，對應支承架的抽象定位概念。再用 Q̇ = kAΔT/L 觀察，在其他條件不變時面積或溫差加倍會使熱傳率加倍，厚度加倍則使其減半。這些比例只適用於理想穩態平板，不是武器功能模型。",
-      "activity": "用自訂的平板數值代入傅立葉式，分別把面積與厚度改為原來兩倍，列出熱傳率如何變化並檢查單位。",
-      "challenge": "列出至少兩個會使真實隔熱分析偏離單一平板比例的因素，例如接縫熱阻或側向散熱，並解釋為何不能把外觀尺寸當成材料數據。"
+      "level": "Middle School",
+      "objective": "Can use proportional reasoning and substitution to understand simple static equilibrium, and explain how thickness, area, and temperature difference affect the heat transfer rate through an ideal flat plate.",
+      "prerequisites": "Can identify force direction, length, and area, and complete proportional calculations with units.",
+      "lesson": "Use ΣFᵧ = 0 to explain that upward and downward forces must balance for an object at rest, relating this to the abstract positioning concept represented by the support frame. Then use Q̇ = kAΔT/L to observe that, with other conditions unchanged, doubling the area or temperature difference doubles the heat transfer rate, while doubling the thickness halves it. These proportions apply only to an ideal steady-state flat plate and are not a weapon-function model.",
+      "activity": "Substitute chosen values for a flat plate into Fourier’s equation, change the area and thickness to twice their original values in separate cases, state how the heat transfer rate changes, and check the units.",
+      "challenge": "List at least two factors that cause real insulation analyses to depart from the single-plate proportional relationships, such as joint thermal resistance or lateral heat loss, and explain why external dimensions cannot be treated as material data."
     },
     {
-      "level": "高中",
-      "objective": "能代數推導並繪製簡化線彈性應力—應變關係，結合力矩平衡判讀概念支承模型的限制。",
-      "prerequisites": "能解一元方程、使用向量方向與作圖，並理解密度、力、面積等物理量及 SI 單位。",
-      "lesson": "以 σ = F/A、ε = ΔL/L₀ 和 σ = Eε 連結載荷、平均應力、伸長比例與材料剛度。在線彈性假設內，σ 對 ε 的圖線斜率為 E；若有偏心載荷，須同時考慮 Στ⃗ = 0，而非只看力的大小。模型未提供材質、截面或尺寸資料，因此練習值必須明確視為自訂假設。",
-      "activity": "使用課堂提供的假想試棒數據計算 σ、ε 和 ΔL，繪製應力—應變直線，並標出線彈性假設可能失效的區域。",
-      "challenge": "若支承受力不通過參考點，說明為何僅滿足 ΣF⃗ = 0 仍可能轉動；指出還需要哪些幾何與載荷資料才能建立一般靜力模型。"
+      "level": "High School",
+      "objective": "Can derive algebraically and plot a simplified linear-elastic stress–strain relationship, and use moment equilibrium to assess the limitations of a conceptual support model.",
+      "prerequisites": "Can solve single-variable equations, use vector directions and diagrams, and understand physical quantities such as density, force, and area, along with SI units.",
+      "lesson": "Use σ = F/A, ε = ΔL/L₀, and σ = Eε to relate load, average stress, elongation ratio, and material stiffness. Under the linear-elastic assumption, the slope of the σ-versus-ε graph is E; for an eccentric load, Στ⃗ = 0 must also be considered, rather than looking only at the magnitude of the force. The model provides no material, cross-sectional, or dimensional data, so exercise values must be explicitly treated as assumed.",
+      "activity": "Use hypothetical test-rod data provided in class to calculate σ, ε, and ΔL, plot a straight-line stress–strain relationship, and mark the region where the linear-elastic assumption may fail.",
+      "challenge": "If the support force does not pass through the reference point, explain why satisfying ΣF⃗ = 0 alone may still allow rotation; identify what additional geometric and load data are needed to establish a general static model."
     },
     {
-      "level": "大學",
-      "objective": "能以向量、微積分及工程近似建構一般支承與隔熱模型，評估簡化假設對結論的影響。",
-      "prerequisites": "具備微積分、向量力學、材料力學入門與熱傳導基本概念。",
-      "lesson": "將靜力平衡視為分布載荷的合力與合力矩積分為零，並用應力張量或一維桿模型說明 σ = F/A 的均勻截面近似。對非均勻溫度場，傅立葉定律可寫為 q⃗ = −k∇T，課程中的平板式是其一維穩態特例。外殼、隔離襯層和支承架只作一般結構系統的概念對照，不提供任何可操作內部設計。",
-      "activity": "建立一個與題材無關的簡單均質平板及支承桿數值模型，先解析計算，再以網格或有限差分近似溫度場，記錄邊界條件及收斂情況。",
-      "challenge": "提出一組能區分側向熱損、接觸熱阻與一維導熱假設的比較模型，說明測量哪些邊界量才能檢驗模型適用性。"
+      "level": "University",
+      "objective": "Can construct general support and insulation models using vectors, calculus, and engineering approximations, and assess how simplifying assumptions affect conclusions.",
+      "prerequisites": "Background in calculus, vector mechanics, introductory mechanics of materials, and basic heat conduction.",
+      "lesson": "Treat static equilibrium as requiring the integrated resultant force and resultant moment of distributed loads to be zero, and use a stress tensor or one-dimensional rod model to explain the uniform-cross-section approximation σ = F/A. For a nonuniform temperature field, Fourier’s law can be written as q⃗ = −k∇T; the plate equation in the course is its one-dimensional steady-state special case. The casing, insulating liner, and support frame serve only as conceptual analogies for a general structural system and do not provide any actionable internal design.",
+      "activity": "Build a simple numerical model of an unrelated homogeneous flat plate and support rod, calculate it analytically first, then approximate the temperature field using a grid or finite differences, and record the boundary conditions and convergence behavior.",
+      "challenge": "Propose a set of comparative models that can distinguish lateral heat loss, contact thermal resistance, and the one-dimensional conduction assumption; explain which boundary quantities must be measured to test the model's applicability."
     },
     {
-      "level": "研究所",
-      "objective": "能運用無因次分析、數值方法與系統辨識，界定一般材料與隔熱模型可識別的參數及其不確定性。",
-      "prerequisites": "具備連續介質力學或工程力學、熱傳、數值分析及基本統計推論。",
-      "lesson": "以幾何尺度、載荷和材料剛度形成無因次量，例如應力尺度比與長細比，評估小變形桿模型的可比性；對傳熱問題可用傅立葉數判斷暫態效應是否可忽略。建立離散模型時須做網格收斂、邊界條件敏感度和參數可識別性檢查。對本示意題材只研究抽象的承載、隔熱或辨識方法，不反推其不可見功能。",
-      "activity": "使用非敏感的標準試樣或合成資料，對一維導熱模型進行參數擬合，報告殘差、置信區間、網格誤差及至少一項模型偏差來源。",
-      "challenge": "設計一個不涉及危險物件的系統辨識研究，說明哪些觀測可區分材料參數變異與邊界熱損，並討論參數相關性造成的不可識別情況。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to determine which parameters of general material and insulation models are identifiable, and quantify their uncertainty.",
+      "prerequisites": "Background in continuum mechanics or engineering mechanics, heat transfer, numerical analysis, and basic statistical inference.",
+      "lesson": "Form dimensionless quantities from geometric scales, loads, and material stiffness—for example, stress scale ratios and slenderness ratios—to assess the comparability of small-deformation rod models; for heat transfer, use the Fourier number to determine whether transient effects can be neglected. When building a discretized model, check mesh convergence, sensitivity to boundary conditions, and parameter identifiability. For the subject matter of this schematic, study only abstract load-bearing, insulation, or identification methods; do not infer its invisible functions.",
+      "activity": "Use nonsensitive standard specimens or synthetic data to fit parameters for a one-dimensional heat-conduction model, and report residuals, confidence intervals, mesh error, and at least one source of model bias.",
+      "challenge": "Design a system-identification study that does not involve dangerous objects. Explain which observations can distinguish variation in material parameters from boundary heat loss, and discuss cases of non-identifiability caused by parameter correlation."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證且符合安全倫理的研究問題，量化模型與實驗不確定度，並在不同研究路徑間作出有據選擇。",
-      "prerequisites": "具備相關工程或物理研究訓練、實驗設計、誤差傳播與研究倫理能力；可依研究方向補足材料、感測或計算方法。",
-      "lesson": "研究者可延伸探討多尺度材料等效性、接觸熱阻的可識別性、感測器對邊界條件的擾動，或模型降階對不確定度傳播的影響；這些是可選方向而非唯一學習路徑。應預先界定可觀測量、適用範圍、誤差預算與停止準則，並以可重現的非敏感試樣實驗驗證模型。對題目中的歷史武器概念，研究邊界始終限於一般、非操作的力學、材料、隔熱與安全辨識。",
-      "activity": "撰寫一頁研究計畫，使用安全的一般材料樣本或合成資料，列出假設、量測設計、對照組、參數估計方法、誤差傳播與可反駁的預測。",
-      "challenge": "提出一項具有新穎性的研究問題，設計獨立驗證及不確定度分析，並說明如何避免從抽象示意模型推論真實武器的構造或功能。"
+      "level": "Doctoral Level",
+      "objective": "Formulate research questions that are verifiable and consistent with safety and ethics, quantify model and experimental uncertainty, and make evidence-based choices among different research pathways.",
+      "prerequisites": "Have relevant training in engineering or physics research, experimental design, error propagation, and research ethics; supplement this with materials, sensing, or computational methods as appropriate to the research direction.",
+      "lesson": "Researchers may explore topics such as multiscale material equivalence, the identifiability of contact thermal resistance, sensor-induced perturbations to boundary conditions, or the effects of model reduction on uncertainty propagation. These are optional directions, not the only learning pathways. Define observable quantities, the scope of applicability, an error budget, and stopping criteria in advance, and validate the model using reproducible experiments on non-sensitive specimens. For the historical weapon concept in the prompt, the research boundary remains limited to general, non-operational mechanics, materials, thermal insulation, and safety identification.",
+      "activity": "Write a one-page research proposal using safe, ordinary material samples or synthetic data. List the assumptions, measurement design, control groups, parameter-estimation method, error propagation, and falsifiable predictions.",
+      "challenge": "Propose an original research question, design independent validation and uncertainty analysis, and explain how to avoid inferring the construction or function of real weapons from abstract schematic models."
     }
   ]
 }

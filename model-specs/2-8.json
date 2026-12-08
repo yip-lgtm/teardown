@@ -1,15 +1,15 @@
 {
   "id": "2-8",
   "chapter": 2,
-  "chapterTitle": "生活中的機械",
-  "name": "折疊式嬰兒車",
-  "detail": "以常見手動折疊式嬰兒車為教學對象，展示推行承載結構、交叉連桿與折疊鎖扣的關係。模型採左右對稱的簡化工程示意：側架與底架透過樞軸及交叉連桿連接；解除鎖扣後，使用者施力使車架收合。輪組支承車體並隨架體靠攏，不代表特定品牌或單一實車的專利折疊構造。",
-  "modelFamily": "手動連桿折疊嬰兒車",
-  "designStatus": "機械原理模型",
+  "chapterTitle": "Machines in Everyday Life",
+  "name": "Folding Baby Stroller",
+  "detail": "Using a common manually folding stroller as the teaching example, this model illustrates the relationships among the load-bearing push structure, crossed links, and folding latch. It is a simplified, left-right symmetric engineering schematic: the side frames and base frame are connected by pivots and crossed links; after the latch is released, the user applies force to fold the frame. The wheel assemblies support the stroller and move closer together as the frame folds. This does not represent a specific brand or the patented folding structure of any single real stroller.",
+  "modelFamily": "Manually Operated Linkage-Folding Stroller",
+  "designStatus": "Mechanical Principles Model",
   "parts": [
     {
       "id": "push-handle",
-      "label": "推行手把",
+      "label": "Push Handle",
       "geometry": "rod",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#40566B",
-      "function": "供照護者握持並推行；折疊時亦可作為施力輸入端，帶動相連側架轉動。"
+      "function": "Provides a grip for the caregiver to push the stroller; during folding, it can also serve as the force input that turns the connected side frame."
     },
     {
       "id": "side-frame",
-      "label": "左右側架主桿",
+      "label": "Left and Right Side-Frame Main Bars",
       "geometry": "rod",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#687F91",
-      "function": "左右兩側承接手把與座椅區，構成主要承載骨架；其下端連到輪軸區，並以樞軸連接交叉連桿。"
+      "function": "The two side frames support the handle and seat area and form the main load-bearing structure. Their lower ends connect to the wheel-axle area, and pivots connect them to the crossed links."
     },
     {
       "id": "lower-chassis",
-      "label": "底架連接桿",
+      "label": "Base-Frame Connecting Bar",
       "geometry": "rod",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#8297A3",
-      "function": "連接左右底部車架並支承座椅下方；折疊時與側架間距縮小，形成緊湊的車架束。"
+      "function": "Connects the left and right base frames and supports the area beneath the seat. During folding, the spacing between it and the side frames decreases, forming a compact bundle of frame members."
     },
     {
       "id": "cross-link",
-      "label": "交叉折疊連桿",
+      "label": "Crossed Folding Links",
       "geometry": "rod",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#D18A45",
-      "function": "以交叉的一對細長連桿及中央樞接點表示剪刀式機構；限制兩側架相對運動並把折疊位移傳遞成車架收合。"
+      "function": "A pair of crossed slender links and a central pivot represent a scissor mechanism. They constrain the relative motion of the two side frames and transmit the folding displacement to bring the frame together."
     },
     {
       "id": "pivot-joints",
-      "label": "連桿樞軸組",
+      "label": "Linkage Pivot Assembly",
       "geometry": "cylinder",
       "position": [
         0,
@@ -115,11 +115,11 @@
         0.7
       ],
       "color": "#D8DDE1",
-      "function": "表示交叉連桿中心與車架連接處的轉動關節；允許連桿改變夾角而不脫離車架。"
+      "function": "Represents the rotary joints at the center of the crossed links and where they connect to the frame. These joints allow the links to change their included angle without detaching from the frame."
     },
     {
       "id": "fold-lock",
-      "label": "折疊鎖扣",
+      "label": "Folding Latch",
       "geometry": "box",
       "position": [
         0,
@@ -137,11 +137,11 @@
         0.35
       ],
       "color": "#D85B4A",
-      "function": "在展開狀態扣住車架連接處，抑制意外折合；必須由使用者解除，連桿才可進入折疊行程。"
+      "function": "Locks the frame connection in the unfolded state to prevent accidental folding. The user must release it before the links can move through their folding range."
     },
     {
       "id": "rear-wheel-pair",
-      "label": "後輪組",
+      "label": "Rear Wheel Assembly",
       "geometry": "cylinder",
       "position": [
         0,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#30363B",
-      "function": "承受車體後部載荷並提供滾動支承；以左右同軸輪簡化表示，車架折疊時隨底架一同靠攏。"
+      "function": "Supports the load at the rear of the stroller and provides rolling support. The model simplifies this as a pair of wheels on a common axle; as the frame folds, they move closer together with the base frame."
     },
     {
       "id": "front-wheel-pair",
-      "label": "前輪組",
+      "label": "Front Wheel Assembly",
       "geometry": "cylinder",
       "position": [
         0,
@@ -181,20 +181,20 @@
         0.35
       ],
       "color": "#48515A",
-      "function": "支承車架前端並協助轉向；左右前輪及叉架作簡化組件表示，折疊時跟隨前端車架移動。"
+      "function": "Supports the front of the frame and assists with steering. The left and right front wheels and forks are shown as a simplified assembly that moves with the front frame during folding."
     }
   ],
   "energyPath": [
-    "照護者手部施力於推行手把，提供折疊所需的機械能。",
-    "使用者先解除折疊鎖扣，移除限制車架相對運動的保持作用；鎖扣不是動力源。",
-    "手把與側架的運動經車架樞軸傳到交叉折疊連桿，連桿夾角改變並導引兩側架靠攏。",
-    "底架、座椅承載區與輪組隨車架幾何收合，完成折疊；展開後重新扣合鎖扣以保持工作狀態。"
+    "The caregiver applies force to the push handle, supplying the mechanical energy needed for folding.",
+    "The user first releases the folding latch, removing the restraint on the relative motion of the frame. The latch is not a power source.",
+    "Motion of the handle and side frame is transmitted through the frame pivots to the crossed folding links. The angle between the links changes, guiding the two side frames closer together.",
+    "The base frame, seat-support area, and wheel assemblies move with the folding frame geometry to complete the fold. After unfolding, re-engage the latch to hold the stroller in its working state."
   ],
-  "principle": "嬰兒車的折疊核心是由樞軸連接的連桿組成的可動車架。交叉連桿像剪刀般轉動，將使用者施加的手動位移轉換成車架各部分的相對轉動與靠攏；鎖扣在展開時提供定位保持，解除鎖扣只開放自由度，並不會自行產生折疊動力。真實產品的連桿配置、操作按鈕及安全鎖形式因設計而異，本模型表現一般機械因果，不指定品牌結構。",
+  "principle": "The core of stroller folding is a movable frame made up of pivot-connected links. The crossed links rotate like scissors, converting the user's manual displacement into relative rotation and convergence of the frame components. The latch holds the frame in position when unfolded; releasing it merely frees the degrees of freedom and does not generate the force that folds the stroller. The linkage arrangement, operating buttons, and safety-lock designs of real products vary. This model illustrates general mechanical cause and effect and does not specify a branded design.",
   "animationStages": [
     {
-      "title": "展開並鎖定",
-      "explanation": "車架處於工作位置，交叉連桿張開，底架與側架形成承載姿態；折疊鎖扣扣合，限制意外收合。",
+      "title": "Unfolded and Locked",
+      "explanation": "The frame is in its working position, with the crossed links open and the base and side frames forming a load-bearing configuration. The folding latch is engaged to prevent accidental collapse.",
       "activeParts": [
         "side-frame",
         "lower-chassis",
@@ -204,15 +204,15 @@
       ]
     },
     {
-      "title": "解除保持",
-      "explanation": "使用者操作並解除折疊鎖扣。鎖扣釋放後車架才可活動，但此時尚未因鎖扣而自動折疊。",
+      "title": "Release the Restraint",
+      "explanation": "The user operates and releases the folding latch. The frame can move once the latch is released, but it does not fold automatically as a result of releasing the latch.",
       "activeParts": [
         "fold-lock"
       ]
     },
     {
-      "title": "手動驅動連桿收合",
-      "explanation": "使用者向折疊方向推動手把；側架繞樞軸轉動，交叉連桿改變夾角並牽引底架靠攏，前後輪組隨各自支架移向收合位置。",
+      "title": "Manually Drive the Links to Fold",
+      "explanation": "The user pushes the handle in the folding direction. The side frames rotate about their pivots, while the angle between the crossed links changes and draws the base frame closer. The front and rear wheel assemblies move toward their folded positions along with their respective supports.",
       "activeParts": [
         "push-handle",
         "side-frame",
@@ -224,8 +224,8 @@
       ]
     },
     {
-      "title": "折疊完成與收納",
-      "explanation": "車架各段靠攏至示意收納姿態，連桿停止運動；實車通常需再次扣住收納保持機構，本簡化模型不額外假定其具體構造。",
+      "title": "Folding Complete and Ready for Storage",
+      "explanation": "The frame sections move closer together into the illustrated storage configuration, and the links stop moving. Real strollers usually require a storage-retention mechanism to be engaged again; this simplified model does not assume any specific design for that mechanism.",
       "activeParts": [
         "side-frame",
         "cross-link",
@@ -292,155 +292,155 @@
     "front-wheel-pair"
   ],
   "learningObjectives": [
-    "辨認手把、承載側架、底架、交叉連桿、樞軸與鎖扣在嬰兒車折疊機構中的不同功能。",
-    "說明折疊鎖扣解除後，手動輸入如何經連桿與樞軸造成車架靠攏，並指出鎖扣本身不是動力來源。",
-    "比較展開鎖定與折疊收納兩種狀態，描述連桿夾角及輪組相對位置的改變。"
+    "Identify the different functions of the handle, load-bearing side frames, base frame, crossed links, pivots, and latch in the stroller folding mechanism.",
+    "Explain how, after the folding latch is released, manual input is transmitted through the links and pivots to bring the frame together, and point out that the latch itself is not a power source.",
+    "Compare the unfolded, locked state with the folded, stowed state, and describe how the link angle and the relative positions of the wheel assemblies change."
   ],
-  "studyQuestion": "若折疊鎖扣已解除但沒有人推動手把或車架，為何不能說連桿會自行完成折疊？請指出能量來源、傳力路徑，以及交叉連桿與樞軸各自的作用。",
-  "caveat": "這是依一般手動折疊式嬰兒車機械原理製作的教學簡化模型，並非某一實際品牌或型號的精確拆解；零件形狀、連桿連接點及動畫行程為示意，未呈現所有安全裝置，也不應作為操作或安全認證依據。",
+  "studyQuestion": "If the folding latch has been released but no one pushes the handle or frame, why can we not say that the links will fold the stroller by themselves? Identify the energy source and force-transmission path, and explain the respective roles of the crossed links and pivots.",
+  "caveat": "This is a simplified teaching model based on the general mechanical principles of manually folding strollers. It is not an exact teardown of any specific brand or model. Part shapes, linkage connection points, and animation travel are illustrative; not all safety devices are shown. The model should not be used as a guide to operation or as a basis for safety certification.",
   "mathCourse": {
     "id": "2-8",
-    "title": "折疊式嬰兒車",
+    "title": "Folding stroller",
     "equations": [
       {
-        "name": "交叉連桿的幾何跨度關係",
+        "name": "Geometric span relationship for crossed links",
         "equation": "w = 2L cos θ",
         "variables": [
           {
             "symbol": "w",
-            "meaning": "理想對稱剪刀連桿兩端的橫向跨度",
+            "meaning": "Lateral span between the ends of an ideal symmetric scissor linkage",
             "unit": "m"
           },
           {
             "symbol": "L",
-            "meaning": "中央樞軸至端點的連桿半長",
+            "meaning": "Half-length of a link from the central pivot to an endpoint",
             "unit": "m"
           },
           {
             "symbol": "θ",
-            "meaning": "連桿與跨度方向的夾角",
+            "meaning": "Angle between the link and the span direction",
             "unit": "rad"
           }
         ],
-        "assumptions": "假設兩段等長剛性連桿在同一平面、中央以理想樞軸連接，且跨度方向投影為 2L cos θ。實際嬰兒車具有多個連接點、偏置及有限行程，並非所有折疊構造皆可由此單一幾何式完整描述；若角度定義不同須相應改式。",
+        "assumptions": "Assume two equal-length rigid links lie in the same plane and are joined at the center by an ideal pivot, with a projected span of 2L cos θ. Actual strollers have multiple connection points, offsets, and limited travel, so this single geometric equation cannot fully describe every folding mechanism. If the angle is defined differently, the equation must be adjusted accordingly.",
         "workedExample": {
-          "question": "一個教學用對稱連桿模型的半長 L=0.30 m，連桿與跨度方向夾角 θ=60°，求端點跨度 w。",
+          "question": "In a teaching model of a symmetric linkage, the half-length is L=0.30 m and the angle between the link and the span direction is θ=60°. Find the endpoint span w.",
           "steps": [
-            "代入 w=2L cos θ：w=2×0.30 m×cos 60°。",
-            "cos 60°=0.5，因此 w=0.60 m×0.5=0.30 m。"
+            "Substitute into w=2L cos θ: w=2×0.30 m×cos 60°.",
+            "cos 60°=0.5, so w=0.60 m×0.5=0.30 m."
           ],
-          "answer": "端點跨度為 0.30 m。這是理想幾何例題，不代表任何實際嬰兒車尺寸。"
+          "answer": "The endpoint span is 0.30 m. This is an idealized geometry example and does not represent the dimensions of any actual stroller."
         }
       },
       {
-        "name": "手把施力的轉矩平衡",
-        "equation": "τ = F r⊥；靜力平衡時 Στ = 0",
+        "name": "Torque balance for a force applied to the handle",
+        "equation": "τ = F r⊥;at static equilibrium Στ = 0",
         "variables": [
           {
             "symbol": "τ",
-            "meaning": "相對指定樞軸的力矩",
+            "meaning": "Moment about a specified pivot",
             "unit": "N·m"
           },
           {
             "symbol": "F",
-            "meaning": "施加於手把的力",
+            "meaning": "Force applied to the handle",
             "unit": "N"
           },
           {
             "symbol": "r⊥",
-            "meaning": "樞軸至作用力作用線的垂直力臂",
+            "meaning": "Perpendicular moment arm from the pivot to the force’s line of action",
             "unit": "m"
           }
         ],
-        "assumptions": "適用於平面剛體的基本力矩計算；r⊥須為作用線至樞軸的垂直距離。Στ=0 僅描述準靜態平衡或瞬時忽略角加速度的近似；實際折疊會受多連桿幾何、摩擦、構件彈性、重力及動態影響，不能僅靠此式預測所需操作力或安全性能。",
+        "assumptions": "This is a basic moment calculation for a planar rigid body; r⊥ must be the perpendicular distance from the line of action to the pivot. Στ=0 describes only quasi-static equilibrium or an approximation that neglects angular acceleration instantaneously. Actual folding is affected by multi-link geometry, friction, component elasticity, gravity, and dynamics, so this equation alone cannot predict the required operating force or safety performance.",
         "workedExample": {
-          "question": "在純教學的準靜態示例中，手把作用力 F=8.0 N，作用線對某樞軸的垂直力臂 r⊥=0.25 m，求該力矩大小。",
+          "question": "In a purely instructional quasi-static example, a handle force F=8.0 N acts with a perpendicular moment arm r⊥=0.25 m about a pivot. Find the magnitude of the moment.",
           "steps": [
-            "使用 τ=F r⊥，代入 τ=8.0 N×0.25 m。",
-            "相乘得 τ=2.0 N·m；此為單一外力造成的力矩，不是整車操作力規格。"
+            "Use τ=F r⊥ and substitute τ=8.0 N×0.25 m.",
+            "Multiplying gives τ=2.0 N·m. This is the moment caused by a single external force, not an operating-force specification for a complete stroller."
           ],
-          "answer": "力矩大小為 2.0 N·m。"
+          "answer": "The moment magnitude is 2.0 N·m."
         }
       },
       {
-        "name": "輪組純滾動運動學",
+        "name": "Pure-rolling kinematics of a wheel assembly",
         "equation": "v = rω",
         "variables": [
           {
             "symbol": "v",
-            "meaning": "輪心沿地面方向的線速度",
+            "meaning": "Linear velocity of the wheel center along the ground",
             "unit": "m/s"
           },
           {
             "symbol": "r",
-            "meaning": "輪子的有效滾動半徑",
+            "meaning": "Effective rolling radius of the wheel",
             "unit": "m"
           },
           {
             "symbol": "ω",
-            "meaning": "輪子的角速度",
+            "meaning": "Angular velocity of the wheel",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "適用於剛性圓輪在平坦表面無滑動的純滾動條件，且 r 為接觸狀態下有效半徑。轉向時輪向量須沿瞬時滾動方向解讀；滑動、輪胎變形或越過障礙時，簡單標量關係不足以描述運動。此式只描述輪與地面的運動學，不推論嬰兒車折疊機構的動力來源。",
+        "assumptions": "This applies to a rigid circular wheel rolling without slipping on a flat surface, where r is the effective radius under the contact conditions. When turning, interpret the wheel’s velocity vector along the instantaneous rolling direction. This simple scalar relationship is insufficient to describe motion involving slipping, tire deformation, or crossing obstacles. It describes only the kinematics of the wheel and ground; it does not imply anything about the power source of a stroller’s folding mechanism.",
         "workedExample": {
-          "question": "教學模型中的一個理想輪半徑 r=0.12 m，以 ω=2.5 rad/s 在平面上無滑動滾動，求輪心速度。",
+          "question": "In a teaching model, an ideal wheel with radius r=0.12 m rolls without slipping on a flat surface at ω=2.5 rad/s. Find the wheel-center velocity.",
           "steps": [
-            "使用 v=rω，代入 v=0.12 m×2.5 rad/s。",
-            "計算得 v=0.30 m/s；弧度為無因次量，量綱為 m/s。"
+            "Use v=rω and substitute v=0.12 m×2.5 rad/s.",
+            "The result is v=0.30 m/s; radians are dimensionless, so the unit is m/s."
           ],
-          "answer": "輪心速度為 0.30 m/s，前提是純滾動。"
+          "answer": "The wheel-center velocity is 0.30 m/s, assuming pure rolling."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出推行手把、側架、底架、交叉連桿、樞軸、鎖扣和輪組，並以觀察描述展開與收合的差異。",
-        "prerequisites": "具備日常物件觀察經驗，知道推或拉會使物體移動。",
-        "lesson": "先觀察模型展開鎖定、解除鎖扣及手動推動手把後的變化。交叉連桿像剪刀轉動，讓車架靠攏；鎖扣只負責保持，不會自己把車架折起來。",
-        "activity": "在教師提供的安全教學模型或示意圖上，依序標出鎖扣、樞軸與交叉連桿，並畫箭頭表示手把輸入如何傳到車架。",
-        "challenge": "不推手把、只解除鎖扣時，模型會否自行折疊？用能量來源與零件作用說明觀察結果。"
+        "level": "Elementary School",
+        "objective": "Can identify the push handle, side frame, base frame, crossed links, pivots, latch, and wheel assembly, and describe the differences between the unfolded and folded states based on observation.",
+        "prerequisites": "Has experience observing everyday objects and understands that pushing or pulling can make an object move.",
+        "lesson": "First observe what happens when the model is unfolded and locked, the latch is released, and the handle is pushed manually. The crossed links rotate like scissors, bringing the frame together; the latch only holds the frame in place and does not fold it by itself.",
+        "activity": "On a safe teaching model or diagram provided by the teacher, label the latch, pivot, and crossed links in order, then draw arrows to show how input at the handle is transmitted to the frame.",
+        "challenge": "If the handle is not pushed and only the latch is released, will the model fold by itself? Explain what you observe in terms of the energy source and the function of each component."
       },
       {
-        "level": "國中",
-        "objective": "能用長度、角度與比例估算理想交叉連桿跨度，並理解輪半徑與角速度如何決定純滾動速度。",
-        "prerequisites": "了解長度單位、角度、比例及基本三角比，並會代入簡單公式。",
-        "lesson": "把交叉連桿簡化成等長線段，依 w=2L cos θ 比較角度改變時的跨度變化。再以 v=rω 代入自訂半徑和角速度，說明輪組滾動與車架收合是不同的運動問題。",
-        "activity": "用紙條和釘點製作低負載剪刀連桿示意，量測兩個角度下的跨度，與公式估值比較並記錄差異。",
-        "challenge": "若 L 固定而 θ 從 60°變為 45°，不必指定實車尺寸，先預測跨度增加或減少，再以公式計算比例。"
+        "level": "Middle School",
+        "objective": "Can estimate the span of an ideal crossed linkage using length, angle, and proportion, and understand how wheel radius and angular velocity determine pure-rolling speed.",
+        "prerequisites": "Understands units of length, angles, proportions, and basic trigonometric ratios, and can substitute values into simple equations.",
+        "lesson": "Simplify the crossed links as equal-length line segments and use w=2L cos θ to compare how the span changes with angle. Then substitute chosen values of radius and angular velocity into v=rω, explaining that wheel rolling and frame folding are different motion problems.",
+        "activity": "Use strips of paper and a pin joint to make a low-load scissor-linkage model. Measure the span at two angles, compare it with the formula’s estimate, and record the differences.",
+        "challenge": "If L is fixed and θ changes from 60° to 45°, first predict whether the span will increase or decrease without specifying the dimensions of a real stroller, then calculate the ratio using the formula."
       },
       {
-        "level": "高中",
-        "objective": "能以代數、三角函數及圖表分析連桿跨度對角度的非線性變化，並辨識手把力矩的力臂依賴。",
-        "prerequisites": "熟悉三角函數、函數圖形、單位換算及力矩的基本概念。",
-        "lesson": "將 w(θ)=2L cos θ 繪成角度—跨度圖，指出跨度不是隨角度等量改變。運用 τ=Fr⊥ 解釋相同施力在不同力臂下造成的力矩不同，並說明靜力平衡 Στ=0 不能完整描述正在收合的動態車架。",
-        "activity": "選取一組自訂 L 值，以表格計算數個 θ 對應的 w，繪圖並標出模型假設；另以自訂 F 和 r⊥ 比較力矩。",
-        "challenge": "指出接近連桿行程端點時，真實操作感受可能與簡化力矩估算不同的至少兩個原因，例如摩擦、連接幾何或重力。"
+        "level": "High School",
+        "objective": "Can analyze the nonlinear variation of linkage span with angle using algebra, trigonometric functions, and graphs, and identify how the moment arm affects handle torque.",
+        "prerequisites": "Is familiar with trigonometric functions, function graphs, unit conversions, and basic concepts of torque.",
+        "lesson": "Plot w(θ)=2L cos θ as an angle–span graph and point out that the span does not change by equal amounts for equal changes in angle. Use τ=Fr⊥ to explain how the same applied force produces different moments with different moment arms, and explain that static equilibrium Στ=0 cannot fully describe a frame while it is folding dynamically.",
+        "activity": "Choose a value of L, calculate the corresponding w values for several θ values in a table, plot them, and indicate the model assumptions. Also compare moments using chosen values of F and r⊥.",
+        "challenge": "Identify at least two reasons why the feel of actual operation near the ends of the linkage’s travel may differ from a simplified torque estimate, such as friction, connection geometry, or gravity."
       },
       {
-        "level": "大學",
-        "objective": "能以向量與微積分建立平面連桿運動的局部模型，並將力矩、角運動與輪組純滾動運動學區分後耦合。",
-        "prerequisites": "具備微積分、向量力學、剛體運動學及基礎工程圖學知識。",
-        "lesson": "由連桿端點位置向量建立幾何約束，對 w(θ) 微分以求跨度對角度的瞬時靈敏度。再建立樞軸力矩平衡或角動量方程，明確列出忽略慣性、摩擦或構件彈性的條件；輪組只在接觸無滑動時另加 v=rω 約束。",
-        "activity": "以符號或試算表建立一個對稱單自由度剪刀連桿模型，計算跨度及其對角度導數，並比較加入簡單摩擦假設前後的定性差異。",
-        "challenge": "說明鎖扣解除如何改變機構可動性而非提供能量，並繪製從手把輸入、樞軸傳力到車架靠攏的自由體圖或運動約束圖。"
+        "level": "University",
+        "objective": "Can use vectors and calculus to develop a local model of planar linkage motion, and distinguish torque, angular motion, and wheel pure-rolling kinematics before coupling them.",
+        "prerequisites": "Has a background in calculus, vector mechanics, rigid-body kinematics, and basic engineering drawing.",
+        "lesson": "Establish geometric constraints from the position vectors of the link endpoints, then differentiate w(θ) to find the instantaneous sensitivity of span to angle. Next, formulate a moment balance about a pivot or an angular-momentum equation, explicitly stating the conditions under which inertia, friction, or component elasticity are neglected. Add the constraint v=rω for the wheel assembly only when contact occurs without slipping.",
+        "activity": "Build a symmetric, single-degree-of-freedom scissor-linkage model using symbolic tools or a spreadsheet. Calculate the span and its derivative with respect to angle, and compare the qualitative differences before and after adding a simple friction assumption.",
+        "challenge": "Explain how releasing the latch changes the mechanism’s mobility rather than supplying energy, and draw a free-body diagram or motion-constraint diagram showing the path from handle input, through force transmission at the pivots, to the frame coming together."
       },
       {
-        "level": "研究所",
-        "objective": "能透過無因次化、數值方法與系統辨識評估理想連桿模型對實際簡化量測的適用範圍。",
-        "prerequisites": "具備機構學、數值分析、實驗設計與工程測量誤差的基礎。",
-        "lesson": "將連桿跨度按 L 正規化，檢視 w/L=2cos θ 的無因次形式及角度定義對模型的影響。可用數值求解帶有偏置或多連桿約束的示意模型，並以影像追蹤辨識幾何參數；不得把示意量測當作特定產品規格。",
-        "activity": "用低負載教學機構記錄多個折疊位置的角度與跨度，以最小平方擬合簡化模型，保留部分資料作殘差檢查。",
-        "challenge": "提出至少一種可辨識模型偏差的量測指標，並分析樞軸間隙、視角誤差或摩擦如何影響參數估計。"
+        "level": "Graduate School",
+        "objective": "Can use dimensionless analysis, numerical methods, and system identification to assess the applicability of an ideal linkage model to simplified measurements of a real mechanism.",
+        "prerequisites": "Has a background in kinematics of mechanisms, numerical analysis, experimental design, and engineering measurement error.",
+        "lesson": "Normalize the linkage span by L and examine the dimensionless form w/L=2cos θ and the effect of the angle definition on the model. A demonstration model with offsets or multiple linkage constraints can be solved numerically, and geometric parameters can be identified using video tracking; demonstration measurements must not be treated as specifications for a particular product.",
+        "activity": "Use a low-load teaching mechanism to record the angle and span at multiple folding positions, fit a simplified model by least squares, and reserve some data for residual checks.",
+        "challenge": "Propose at least one measurement metric for identifying model bias, and analyze how pivot clearance, viewing-angle error, or friction affects parameter estimates."
       },
       {
-        "level": "博士",
-        "objective": "能界定一項可驗證的連桿機構研究問題，設計實驗或多體模型比較假設，並以不確定度與可重現性報告結論。",
-        "prerequisites": "具備進階機構動力學、實驗方法、統計推論及科學研究倫理知識；研究方向可依興趣調整。",
-        "lesson": "可延伸探討連桿幾何與操作力變化、樞軸摩擦的遲滯、構件柔度對收合路徑的影響，或鎖扣保持作用的非操作性力學表徵。研究須將模型預測與獨立量測比較，報告感測器校正、重複性、參數相關性及不確定度；簡化模型的吻合不等於產品安全認證。",
-        "activity": "撰寫一頁研究計畫，明訂問題、可檢驗假設、幾何或力學模型、非臨床且低負載的量測方案、對照組與不確定度傳播方法。",
-        "challenge": "設計一個能區分幾何模型誤差與摩擦效應的實驗，並說明若兩種效應在資料中不可辨識，應如何修正研究問題或增加獨立量測。"
+        "level": "Doctoral Level",
+        "objective": "Can define a testable research question about a linkage mechanism, design an experiment or multibody model to compare assumptions, and report conclusions with uncertainty and reproducibility in mind.",
+        "prerequisites": "Has knowledge of advanced mechanism dynamics, experimental methods, statistical inference, and research ethics; the research direction can be adjusted to suit individual interests.",
+        "lesson": "Possible extensions include investigating the relationship between linkage geometry and operating force, hysteresis due to pivot friction, the effect of component flexibility on the folding path, or a non-operational mechanical characterization of the latch’s retention function. Research should compare model predictions with independent measurements and report sensor calibration, repeatability, parameter correlation, and uncertainty; agreement with a simplified model does not constitute product safety certification.",
+        "activity": "Write a one-page research proposal that specifies the question, testable hypothesis, geometric or mechanical model, a nonclinical, low-load measurement plan, control group, and method for propagating uncertainty.",
+        "challenge": "Design an experiment that can distinguish geometric model errors from friction effects, and explain how to revise the research question or add independent measurements if the two effects cannot be identified from the data."
       }
     ]
   }

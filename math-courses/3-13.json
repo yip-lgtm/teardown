@@ -1,112 +1,156 @@
 {
   "id": "3-13",
-  "title": "綜合收割機",
+  "title": "Combine harvester",
   "equations": [
     {
-      "name": "脫粒轉子圓周速度",
+      "name": "Threshing rotor circumferential speed",
       "equation": "vₜ = ωr",
       "variables": [
-        { "symbol": "vₜ", "meaning": "轉子表面（齒／桿端）的切向速度", "unit": "m/s" },
-        { "symbol": "ω", "meaning": "轉子角速度", "unit": "rad/s" },
-        { "symbol": "r", "meaning": "由轉軸至所考察轉子表面的半徑", "unit": "m" }
+        {
+          "symbol": "vₜ",
+          "meaning": "Tangential speed of the rotor surface (tooth/bar tip)",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Rotor angular velocity",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Radius from the shaft axis to the rotor surface being considered",
+          "unit": "m"
+        }
       ],
-      "assumptions": "假設轉子為剛體且以固定半徑繞固定軸旋轉；此式只給出表面運動學速度，不直接預測穀粒脫離率或損傷。接觸中的作物會滑動、變形，局部速度與受力不能單由此式得知。",
+      "assumptions": "Assume the rotor is a rigid body rotating about a fixed axis at a fixed radius; this equation gives only the surface kinematic speed and does not directly predict grain detachment rate or damage. Crops in contact may slip and deform, so local velocities and forces cannot be determined from this equation alone.",
       "workedExample": {
-        "question": "一個概念模型的脫粒轉子半徑為 0.24 m，角速度為 18 rad/s。其外緣切向速度為多少？",
+        "question": "A conceptual threshing rotor has a radius of 0.24 m and an angular velocity of 18 rad/s. What is its tangential speed at the outer edge?",
         "steps": [
-          "使用 vₜ = ωr，代入 ω = 18 rad/s、r = 0.24 m。",
-          "計算 vₜ = 18 × 0.24 = 4.32 m/s；rad 為無因次角度單位。"
+          "Use vₜ = ωr, substituting ω = 18 rad/s and r = 0.24 m.",
+          "Calculate vₜ = 18 × 0.24 = 4.32 m/s; rad is a dimensionless unit of angle."
         ],
-        "answer": "外緣切向速度為 4.32 m/s。"
+        "answer": "The tangential speed at the outer edge is 4.32 m/s."
       }
     },
     {
-      "name": "旋轉軸功率與轉矩",
+      "name": "Rotating shaft power and torque",
       "equation": "P = τω",
       "variables": [
-        { "symbol": "P", "meaning": "傳至旋轉軸的機械功率", "unit": "W" },
-        { "symbol": "τ", "meaning": "軸上轉矩", "unit": "N·m" },
-        { "symbol": "ω", "meaning": "旋轉軸角速度", "unit": "rad/s" }
+        {
+          "symbol": "P",
+          "meaning": "Mechanical power transmitted to the rotating shaft",
+          "unit": "W"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "Torque on the shaft",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Angular velocity of the rotating shaft",
+          "unit": "rad/s"
+        }
       ],
-      "assumptions": "適用於同一旋轉軸上、角速度與轉矩可定義的瞬時功率；穩態計算可使用平均值。傳動損失、皮帶打滑及引擎輸出隨負載變化時，不能把引擎功率視為全部到達脫粒轉子的功率。",
+      "assumptions": "Applicable to instantaneous power when angular velocity and torque can be defined on the same rotating shaft; average values can be used for steady-state calculations. When accounting for transmission losses, belt slippage, and engine output varying with load, engine power cannot be treated as the power delivered entirely to the threshing rotor.",
       "workedExample": {
-        "question": "假設一個教學用旋轉軸在某一工況輸出轉矩 32 N·m、角速度 15 rad/s，軸功率是多少？",
+        "question": "Suppose a teaching example shaft delivers a torque of 32 N·m and an angular velocity of 15 rad/s under a particular operating condition. What is the shaft power?",
         "steps": [
-          "由 P = τω，將 32 N·m 與 15 rad/s 相乘。",
-          "P = 32 × 15 = 480 N·m/s，而 1 N·m/s = 1 W。"
+          "From P = τω, multiply 32 N·m by 15 rad/s.",
+          "P = 32 × 15 = 480 N·m/s, and 1 N·m/s = 1 W."
         ],
-        "answer": "該軸的機械功率為 480 W。"
+        "answer": "The mechanical power of the shaft is 480 W."
       }
     },
     {
-      "name": "清選風流中的阻力估算",
+      "name": "Estimating drag in the cleaning airflow",
       "equation": "Fᴅ = ½ρCᴅAv²",
       "variables": [
-        { "symbol": "Fᴅ", "meaning": "氣流作用於顆粒的阻力大小", "unit": "N" },
-        { "symbol": "ρ", "meaning": "空氣密度", "unit": "kg/m³" },
-        { "symbol": "Cᴅ", "meaning": "顆粒在指定流況下的阻力係數", "unit": "無因次" },
-        { "symbol": "A", "meaning": "迎風投影面積", "unit": "m²" },
-        { "symbol": "v", "meaning": "顆粒與周圍空氣的相對速度大小", "unit": "m/s" }
+        {
+          "symbol": "Fᴅ",
+          "meaning": "Magnitude of the drag force exerted by airflow on a particle",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Air density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "Cᴅ",
+          "meaning": "Drag coefficient of the particle under the specified flow conditions",
+          "unit": "dimensionless"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Projected area facing the airflow",
+          "unit": "m²"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Magnitude of the relative velocity between the particle and the surrounding air",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "此為阻力係數近似固定時的準穩態阻力模型，適合用來理解清選氣流對不同顆粒的作用趨勢；顆粒形狀、姿態、雷諾數及湍流會改變 Cᴅ。它不單獨決定顆粒是否被吹走，因為還需考慮重力、篩床振動、碰撞與氣流分布；不可據此推定實機清選設定。",
+      "assumptions": "This is a quasi-steady drag model that assumes the drag coefficient is approximately constant. It is suitable for understanding trends in how cleaning airflow affects different particles; particle shape, orientation, Reynolds number, and turbulence can change Cᴅ. It does not by itself determine whether a particle will be blown away, since gravity, sieve oscillation, collisions, and airflow distribution must also be considered; do not use it to infer cleaning settings for an actual machine.",
       "workedExample": {
-        "question": "在一個假設的清選教學算例中，取 ρ = 1.2 kg/m³、Cᴅ = 0.8、A = 0.00020 m²，顆粒相對氣流速度 v = 4.0 m/s。估算阻力。",
+        "question": "In a hypothetical cleaning teaching example, take ρ = 1.2 kg/m³, Cᴅ = 0.8, A = 0.00020 m², and particle velocity relative to the airflow v = 4.0 m/s. Estimate the drag force.",
         "steps": [
-          "代入 Fᴅ = ½ρCᴅAv²：Fᴅ = 0.5 × 1.2 × 0.8 × 0.00020 × (4.0)²。",
-          "先算 v² = 16 m²/s²，故 Fᴅ = 0.000001536 kg·m/s² = 1.536 × 10⁻⁶ N。"
+          "Substitute into Fᴅ = ½ρCᴅAv²: Fᴅ = 0.5 × 1.2 × 0.8 × 0.00020 × (4.0)².",
+          "First calculate v² = 16 m²/s², so Fᴅ = 0.000001536 kg·m/s² = 1.536 × 10⁻⁶ N."
         ],
-        "answer": "估算阻力為 1.536 × 10⁻⁶ N（約 1.54 μN）。"
+        "answer": "The estimated drag force is 1.536 × 10⁻⁶ N (approximately 1.54 μN)."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "依照作物從割台進入機身的順序，辨認撥禾輪、切割器、喂入器、脫粒轉子、凹板、清選篩與穀粒箱各自做什麼。",
-      "prerequisites": "能觀察物體運動方向，並理解穀粒、秸稈與糠屑是不同大小或輕重的物料。",
-      "lesson": "撥禾輪把作物往後引導，往復切割器才負責切斷莖稈。喂入器將作物送進轉子與凹板之間，穀粒脫落後穿過凹板，秸稈則繼續往後。清選篩和風扇再把較重穀粒與較輕雜屑分開，穀粒暫存在穀粒箱。",
-      "activity": "用紙條、豆粒與小紙片代表秸稈、穀粒和糠屑，在流程圖上依序移動並標出各類物料的去向。",
-      "challenge": "若把風扇畫在切割器的位置，流程圖會錯在哪裡？請用物料先後順序說明風扇不能代替哪個部件。"
+      "level": "Elementary School",
+      "objective": "Identify the function of the reel, cutter bar, feeder, threshing rotor, concave, cleaning sieves, and grain tank in the order that the crop moves from the header into the machine body.",
+      "prerequisites": "Can observe the direction of object motion and understand that grain, straw, and chaff are materials of different sizes or weights.",
+      "lesson": "The reel guides the crop backward, while the reciprocating cutter bar cuts the stems. The feeder carries the crop between the rotor and concave. After grain is detached, it passes through the concave, while the straw continues backward. The cleaning sieves and fan then separate the heavier grain from lighter debris, and the grain is temporarily stored in the grain tank.",
+      "activity": "Use paper strips, beans, and small pieces of paper to represent straw, grain, and chaff. Move them in sequence along a process diagram and mark where each material goes.",
+      "challenge": "If the fan is drawn in the cutter bar's position, what is wrong with the process diagram? Explain, using the order of material flow, which component the fan cannot replace."
     },
     {
-      "level": "國中",
-      "objective": "以比例與代入計算轉子表面速度、旋轉軸功率及清選氣流阻力，並解釋它們各自在收割機流程中的意義。",
-      "prerequisites": "能辨認半徑、速度、力與功率，並進行含單位的乘法及平方運算。",
-      "lesson": "轉子角速度或半徑增加時，依 vₜ = ωr，外緣速度按比例增加。軸功率可用 P = τω 理解為轉矩與轉速共同決定的傳動能力，而非直接等同於脫粒效果。清選阻力隨相對風速平方增加，因此風速加倍時，在模型條件不變下阻力變為四倍。",
-      "activity": "自行選取合理的概念算例，計算兩種轉子半徑的外緣速度，並以表格列出氣流速度加倍前後的阻力比。",
-      "challenge": "若兩種物料迎風面積不同，僅知道它們質量大小能否判斷哪一種較容易被氣流帶走？請指出還需知道的量或現象。"
+      "level": "Middle School",
+      "objective": "Use ratios and substitution to calculate rotor surface speed, rotating shaft power, and cleaning airflow drag, and explain the significance of each in the combine-harvester process.",
+      "prerequisites": "Can identify radius, speed, force, and power, and perform multiplication and squaring with units.",
+      "lesson": "As rotor angular velocity or radius increases, the outer-edge speed increases proportionally according to vₜ = ωr. Shaft power can be understood using P = τω as the transmission capacity determined jointly by torque and rotational speed, rather than as directly equivalent to threshing effectiveness. Cleaning drag increases with the square of relative air speed, so doubling the air speed makes the drag four times greater, assuming the model conditions are unchanged.",
+      "activity": "Choose a reasonable conceptual example, calculate the outer-edge speeds for two rotor radii, and use a table to show the drag ratio before and after doubling the airflow speed.",
+      "challenge": "If two materials have different areas facing the airflow, can you determine which is more easily carried away by the airflow from their masses alone? Identify other quantities or phenomena that must be known."
     },
     {
-      "level": "高中",
-      "objective": "整理公式變數與單位，繪製線性或平方關係圖，並用受力與能量觀點分析脫粒及清選的限制。",
-      "prerequisites": "能重排代數式、繪製座標圖，並使用牛頓第二定律和功率的基本概念。",
-      "lesson": "在半徑固定時，vₜ 對 ω 為線性關係；在 τ 固定時，P 對 ω 亦呈線性關係。清選阻力對相對速度呈平方關係，可用 Fᴅ 對 v² 的圖線檢查理想模型是否合理。轉子與凹板的碰撞摩擦促成脫粒，但實際分離還受作物狀態、接觸時間及物流影響，不能把速度公式當作脫粒率公式。",
-      "activity": "建立三組含單位的概念數據，分別作 vₜ–ω、P–ω 與 Fᴅ–v² 圖，說明圖線斜率代表什麼。",
-      "challenge": "若阻力實測值對 v² 圖呈系統性彎曲，列出至少兩個可能原因，並判斷哪些偏差可能來自模型假設而非計算錯誤。"
+      "level": "High School",
+      "objective": "Organize formula variables and units, plot linear or quadratic relationships, and analyze the limitations of threshing and cleaning from force and energy perspectives.",
+      "prerequisites": "Can rearrange algebraic equations, plot coordinate graphs, and apply the basic concepts of Newton's second law and power.",
+      "lesson": "At fixed radius, vₜ varies linearly with ω; at fixed τ, P also varies linearly with ω. Cleaning drag varies quadratically with relative speed, so a plot of Fᴅ against v² can be used to check whether the ideal model is reasonable. Collisions and friction between the rotor and concave promote threshing, but actual separation also depends on crop condition, contact time, and material flow. The speed equation must not be treated as a threshing-rate equation.",
+      "activity": "Create three sets of conceptual data with units, plot vₜ–ω, P–ω, and Fᴅ–v² graphs, and explain what each graph's slope represents.",
+      "challenge": "If measured drag values show a systematic curve when plotted against v², list at least two possible causes and determine which deviations might arise from model assumptions rather than calculation errors."
     },
     {
-      "level": "大學",
-      "objective": "以向量運動、旋轉功率與顆粒受力建立收割機子系統模型，並明確界定模型輸入、輸出及忽略項。",
-      "prerequisites": "具備微積分、向量力學、剛體轉動、量綱與基本流體阻力概念。",
-      "lesson": "剛體轉子上位置向量 r⃗ 的速度可寫為 v⃗ = ω⃗ × r⃗，所選半徑的切向速率即為公式中的 ωr。旋轉軸瞬時功率是轉矩與角速度的內積；單軸同向轉動時化為 P = τω，傳動效率可另以功率流量表示。清選顆粒可先以阻力與重力建立受力平衡，再加入振動篩加速度、顆粒形狀及相對運動，避免把單一阻力式誤作分離判準。",
-      "activity": "畫出由引擎、傳動、轉子到作物的功率與力學邊界圖，並對每個箭頭標示功率、轉矩或物料流率的量綱。",
-      "challenge": "提出一個將轉子功率與作物質量流率連結的控制體模型，說明需要量測哪些量才能估算單位作物質量的能量輸入。"
+      "level": "University",
+      "objective": "Develop a model of combine-harvester subsystems using vector motion, rotational power, and particle forces, and explicitly define the model inputs, outputs, and neglected terms.",
+      "prerequisites": "Knowledge of calculus, vector mechanics, rigid-body rotation, dimensional analysis, and basic fluid drag concepts.",
+      "lesson": "The velocity of a position vector r⃗ on a rigid rotor can be written as v⃗ = ω⃗ × r⃗; the tangential speed at the selected radius is the ωr in the formula. Instantaneous rotating-shaft power is the dot product of torque and angular velocity; for single-axis rotation in the same direction, this reduces to P = τω. Transmission efficiency can be represented separately using power flow. For cleaning particles, first establish a force balance using drag and gravity, then add sieve acceleration, particle shape, and relative motion to avoid mistaking a single drag equation for a separation criterion.",
+      "activity": "Draw a power and mechanics boundary diagram from the engine through the transmission and rotor to the crop, and label each arrow with the dimensions of power, torque, or material flow rate.",
+      "challenge": "Propose a control-volume model linking rotor power to crop mass flow rate, and explain which quantities need to be measured to estimate the energy input per unit mass of crop."
     },
     {
-      "level": "研究所",
-      "objective": "以無因次分析、數值方法與系統辨識評估轉子—物料—清選子系統模型的適用範圍及可辨識性。",
-      "prerequisites": "熟悉流體力學、數值計算、實驗設計與參數估計，並能區分輸入、狀態與量測輸出。",
-      "lesson": "清選阻力可由雷諾數與幾何比例等無因次量整理，檢視固定 Cᴅ 近似在不同粒徑與風速下是否成立。轉子接觸可用離散顆粒或等效連續物料模型數值求解，但模型應保留物料流率、轉速與功率的守恆關係。系統辨識可用可控的概念台架輸入與量測輸出估計參數，並以殘差及交叉驗證檢查模型，而不將結果外推為特定機型性能。",
-      "activity": "規劃一個小型非臨床、非實機性能宣稱的台架研究：選擇風速與代表性顆粒特徵作輸入，記錄顆粒軌跡或分流結果，並設計參數估計與驗證資料集。",
-      "challenge": "分析阻力係數、投影面積與相對速度量測誤差是否能被同一組分流資料分別辨識，提出改善可辨識性的額外量測。"
+      "level": "Graduate School",
+      "objective": "Use dimensional analysis, numerical methods, and system identification to assess the applicability and identifiability of a rotor–material–cleaning subsystem model.",
+      "prerequisites": "Familiarity with fluid mechanics, numerical computation, experimental design, and parameter estimation, and the ability to distinguish inputs, states, and measured outputs.",
+      "lesson": "Cleaning drag can be organized using dimensionless quantities such as Reynolds number and geometric ratios to examine whether the constant Cᴅ approximation holds across different particle sizes and air speeds. Rotor contact can be solved numerically using a discrete-particle or equivalent continuum-material model, but the model should preserve the conservation relationships among material flow rate, rotational speed, and power. System identification can estimate parameters using controllable conceptual test-rig inputs and measured outputs, with residuals and cross-validation used to check the model, without extrapolating the results as performance claims for a specific machine model.",
+      "activity": "Plan a small-scale test-rig study that is nonclinical and makes no claims about actual machine performance: select air speed and representative particle characteristics as inputs, record particle trajectories or separation outcomes, and design datasets for parameter estimation and validation.",
+      "challenge": "Analyze whether drag coefficient, projected area, and relative-velocity measurement error can be separately identified from the same set of separation data, and propose additional measurements to improve identifiability."
     },
     {
-      "level": "博士",
-      "objective": "形成可驗證且可被反駁的收割機物料處理研究問題，量化不確定度，並評估模型在不同條件下的外推限制。",
-      "prerequisites": "具備工程建模、實驗統計、量測不確定度分析及研究倫理與安全規劃能力。",
-      "lesson": "可將切割、喂入、脫粒、清選與集糧視為相互耦合但具不同時間尺度的子系統，研究其物料與能量流如何傳遞。可延伸探討顆粒非球形與湍流對氣動分選的影響、轉子—凹板接觸模型的尺度效應，或振動篩床的多相物流辨識。研究需報告感測器校正、重複性、參數信賴區間及模型失配，並以獨立實驗驗證；這些是可選研究方向，並非唯一學習或研究路徑。",
-      "activity": "撰寫一頁研究計畫，提出一個可檢驗假說，描述控制變因、量測鏈、重複次數的決定依據、誤差傳播方式與預先設定的模型否證條件。",
-      "challenge": "設計跨作物狀態或尺度的外部驗證方案，說明何種結果會迫使你修正固定阻力係數或等效物料模型，並量化不確定度如何限制結論。"
+      "level": "Doctoral Level",
+      "objective": "Formulate a verifiable and falsifiable research question about combine-harvester material handling, quantify uncertainty, and assess the limitations of extrapolating the model across different conditions.",
+      "prerequisites": "Ability to develop engineering models, apply experimental statistics, analyze measurement uncertainty, and plan for research ethics and safety.",
+      "lesson": "Cutting, feeding, threshing, cleaning, and grain collection can be treated as coupled subsystems operating on different time scales, allowing investigation of how material and energy flows pass between them. Further research could examine the effects of particle non-sphericity and turbulence on aerodynamic separation, scale effects in rotor–concave contact models, or multiphase flow identification in vibrating screen beds. Studies should report sensor calibration, repeatability, parameter confidence intervals, and model mismatch, and validate findings with independent experiments. These are optional research directions, not the only paths for learning or research.",
+      "activity": "Write a one-page research proposal presenting a testable hypothesis and describing the control variables, measurement chain, rationale for the number of replicates, error-propagation method, and prespecified conditions for falsifying the model.",
+      "challenge": "Design an external validation plan spanning different crop conditions or scales. Explain what results would require you to revise a fixed drag coefficient or equivalent-material model, and quantify how uncertainty limits the conclusions."
     }
   ]
 }

@@ -1,166 +1,166 @@
 {
   "id": "5-11",
-  "title": "船的防搖裝置",
+  "title": "Ship Roll-Stabilization Devices",
   "equations": [
     {
-      "name": "減搖鰭準定常升力近似",
+      "name": "Quasi-Steady Lift Approximation for Stabilizer Fins",
       "equation": "F_L = ½ ρ V² S C_L",
       "variables": [
         {
           "symbol": "F_L",
-          "meaning": "鰭片所受水動力升力（本式之力的大小）",
+          "meaning": "Hydrodynamic lift acting on a fin (magnitude of the force in this equation)",
           "unit": "N"
         },
         {
           "symbol": "ρ",
-          "meaning": "水的密度",
+          "meaning": "Density of water",
           "unit": "kg·m⁻³"
         },
         {
           "symbol": "V",
-          "meaning": "水相對鰭片的流速",
+          "meaning": "Velocity of the water relative to the fin",
           "unit": "m·s⁻¹"
         },
         {
           "symbol": "S",
-          "meaning": "鰭片參考面積",
+          "meaning": "Reference area of the fin",
           "unit": "m²"
         },
         {
           "symbol": "C_L",
-          "meaning": "由鰭形與迎角等決定的無因次升力係數",
+          "meaning": "Dimensionless lift coefficient determined by factors such as fin shape and angle of attack",
           "unit": "1"
         }
       ],
-      "assumptions": "適用於流動可近似不可壓縮、流速與鰭角變化相對緩慢且尚未嚴重失速的概念估算；C_L 必須由適用的鰭形與流況取得，這裡不指定實機數值。波浪非定常流、分離渦流、空化、船體干擾或近乎靜止而 V 很小時，簡式不足以描述實際力，尤其 V=0 時此模型預測升力為零。",
+      "assumptions": "This is suitable for conceptual estimates when the flow can be approximated as incompressible, the flow speed and fin angle change relatively slowly, and the fin has not undergone severe stall. C_L must be obtained for the applicable fin shape and flow conditions; no value for an actual vessel is specified here. In unsteady wave flows, separated-vortex flows, cavitation, hull interference, or when the vessel is nearly stationary and V is very small, this simple equation is insufficient to describe the actual force. In particular, when V=0, this model predicts zero lift.",
       "workedExample": {
-        "question": "假設教學用鰭片的水流密度取 1000 kg·m⁻³、相對流速 2.0 m·s⁻¹、參考面積 0.030 m²、升力係數 0.40，依近似式估算升力大小。這些數值僅為算例。",
+        "question": "Assume that, for a teaching example, the water density is 1000 kg·m⁻³, the relative flow speed is 2.0 m·s⁻¹, the reference area is 0.030 m², and the lift coefficient is 0.40. Estimate the lift magnitude using the approximate equation. These values are for illustration only.",
         "steps": [
-          "代入 F_L = ½ρV²SC_L：F_L = 0.5 × 1000 × (2.0)² × 0.030 × 0.40。",
-          "依序計算 0.5×1000=500、(2.0)²=4.0，故 F_L = 500×4.0×0.030×0.40 = 24 N。"
+          "Substitute into F_L = ½ρV²SC_L: F_L = 0.5 × 1000 × (2.0)² × 0.030 × 0.40.",
+          "Calculate in sequence: 0.5×1000=500 and (2.0)²=4.0, so F_L = 500×4.0×0.030×0.40 = 24 N."
         ],
-        "answer": "估算升力大小為 24 N；此值只對上述假設算例成立，不代表特定船舶性能。"
+        "answer": "The estimated lift magnitude is 24 N; this value applies only to the assumed example above and does not represent the performance of any specific vessel."
       }
     },
     {
-      "name": "鰭片水動力對重心的力矩",
+      "name": "Moment of the hydrodynamic force on a fin about the center of gravity",
       "equation": "τ_fin = r⊥ F_L",
       "variables": [
         {
           "symbol": "τ_fin",
-          "meaning": "鰭片水動力對船體參考點（如重心）的力矩大小",
+          "meaning": "Magnitude of the moment of the hydrodynamic force on a fin about a hull reference point (such as the center of gravity)",
           "unit": "N·m"
         },
         {
           "symbol": "r⊥",
-          "meaning": "參考點至作用力作用線的垂直力臂",
+          "meaning": "Perpendicular moment arm from the reference point to the line of action of the force",
           "unit": "m"
         },
         {
           "symbol": "F_L",
-          "meaning": "鰭片水動力的大小",
+          "meaning": "Magnitude of the hydrodynamic force on the fin",
           "unit": "N"
         }
       ],
-      "assumptions": "此式是力矩向量 τ = r × F 的大小形式，適用於以垂直力臂表示單一合力的準靜態幾何估算；力矩正負方向須依選定座標及力的方向另行判定，左右鰭須分別計算後再作向量合成。若力分布不可忽略、作用線或船體參考點隨時間改變，須改用分布力積分與完整剛體轉動模型。",
+      "assumptions": "This equation is the magnitude form of the moment vector τ = r × F, and is suitable for quasi-static geometric estimates of a single resultant force expressed using a perpendicular moment arm. The sign and direction of the moment must be determined separately based on the chosen coordinate system and force direction. Calculate the port and starboard fins separately, then combine them as vectors. If the force distribution cannot be neglected, or the line of action or hull reference point changes over time, use a distributed-force integral and a complete rigid-body rotational model instead.",
       "workedExample": {
-        "question": "假設一片鰭所受合力為 24 N，該力的作用線到船體參考點之垂直距離為 0.80 m，求力矩大小。",
+        "question": "Assume that the resultant force on one fin is 24 N and that the perpendicular distance from its line of action to the hull reference point is 0.80 m. Find the magnitude of the moment.",
         "steps": [
-          "使用 τ_fin = r⊥F_L，代入 0.80 m 與 24 N。",
-          "計算 τ_fin = 0.80×24 = 19.2 N·m；單位 m×N 為 N·m。"
+          "Use τ_fin = r⊥F_L, substituting 0.80 m and 24 N.",
+          "Calculate τ_fin = 0.80×24 = 19.2 N·m; the unit m×N is N·m."
         ],
-        "answer": "力矩大小為 19.2 N·m；實際是否抵抗當下橫搖，仍取決於力矩方向。"
+        "answer": "The moment magnitude is 19.2 N·m; whether it actually opposes the current roll depends on the moment's direction."
       }
     },
     {
-      "name": "液壓致動器推力與鰭軸轉矩近似",
-      "equation": "F_act = Δp A，τ_act = η Δp A ℓ",
+      "name": "Approximation of hydraulic actuator thrust and fin-shaft torque",
+      "equation": "F_act = Δp A, τ_act = η Δp A ℓ",
       "variables": [
         {
           "symbol": "Δp",
-          "meaning": "活塞兩側的液壓壓差",
+          "meaning": "Hydraulic pressure difference across the two sides of the piston",
           "unit": "Pa"
         },
         {
           "symbol": "A",
-          "meaning": "活塞有效受壓面積",
+          "meaning": "Effective pressurized area of the piston",
           "unit": "m²"
         },
         {
           "symbol": "η",
-          "meaning": "無因次機械傳遞效率（0 至 1）",
+          "meaning": "Dimensionless mechanical transmission efficiency (0 to 1)",
           "unit": "1"
         },
         {
           "symbol": "ℓ",
-          "meaning": "致動器推力對鰭軸的有效垂直力臂",
+          "meaning": "Effective perpendicular moment arm of the actuator thrust about the fin shaft",
           "unit": "m"
         },
         {
           "symbol": "τ_act",
-          "meaning": "致動器傳至鰭軸的轉矩近似值",
+          "meaning": "Approximate torque transmitted by the actuator to the fin shaft",
           "unit": "N·m"
         }
       ],
-      "assumptions": "推力式假設壓差均勻作用於活塞有效面積，忽略密封摩擦、管路壓損、流體可壓縮性與動態慣性；轉矩式另假設 η 為無因次機械傳遞效率（0 至 1），ℓ 為有效垂直力臂。實際轉矩受連桿幾何、負載、洩漏及控制／泵供流能力影響，不能由此概念式推定特定設備參數。",
+      "assumptions": "The thrust equation assumes that the pressure difference acts uniformly over the effective piston area and neglects seal friction, pressure losses in the lines, fluid compressibility, and dynamic inertia. The torque equation also assumes that η is a dimensionless mechanical transmission efficiency (0 to 1) and ℓ is the effective perpendicular moment arm. Actual torque depends on linkage geometry, load, leakage, and the flow capacity of the control system/pump; this conceptual equation cannot be used to infer parameters for a specific device.",
       "workedExample": {
-        "question": "假設教學算例的壓差 Δp=2.0×10⁶ Pa、活塞有效面積 A=1.5×10⁻⁴ m²、傳遞效率 η=0.80、有效力臂 ℓ=0.12 m，估算致動器推力與鰭軸轉矩。",
+        "question": "Assume, for a teaching example, a pressure difference of Δp=2.0×10⁶ Pa, an effective piston area of A=1.5×10⁻⁴ m², a transmission efficiency of η=0.80, and an effective moment arm of ℓ=0.12 m. Estimate the actuator thrust and fin-shaft torque.",
         "steps": [
-          "推力 F_act=ΔpA=(2.0×10⁶ Pa)(1.5×10⁻⁴ m²)=300 N，因 Pa·m²=N。",
-          "轉矩 τ_act=ηF_actℓ=0.80×300 N×0.12 m=28.8 N·m。"
+          "Thrust F_act=ΔpA=(2.0×10⁶ Pa)(1.5×10⁻⁴ m²)=300 N, since Pa·m²=N.",
+          "Torque τ_act=ηF_actℓ=0.80×300 N×0.12 m=28.8 N·m."
         ],
-        "answer": "理想推力為 300 N，按所設效率與力臂估算的鰭軸轉矩為 28.8 N·m；數值是自訂教學例，不是實機規格。"
+        "answer": "The ideal thrust is 300 N, and the estimated fin-shaft torque using the specified efficiency and moment arm is 28.8 N·m. These are values for an illustrative teaching example, not equipment specifications."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出船體、左右減搖鰭、橫搖感測器、控制器、液壓泵與致動器，並用因果順序說明裝置如何幫船減少左右搖晃。",
-      "prerequisites": "能觀察物體左右傾斜，並分辨推力、流動的水與感測訊號。",
-      "lesson": "波浪使船左右傾斜時，感測器只負責回報船的動作，不會直接推船。控制器發出命令，液壓泵提供能量、左右致動器轉動鰭片；船前進時水流推鰭，水的反作用力可形成抵抗傾斜的轉動效果。",
-      "activity": "用紙船、可轉動紙鰭和水盆觀察靜止與推動紙船時的差異，畫出感測器到鰭片的箭頭因果圖，不以手接觸運轉中的機械設備。",
-      "challenge": "用自己的話解釋為什麼船幾乎不動時，僅轉動鰭片仍難以得到同樣的減搖效果。"
+      "level": "Elementary School",
+      "objective": "Can identify the hull, port and starboard stabilizer fins, roll sensor, controller, hydraulic pump, and actuators, and explain in causal sequence how the system helps reduce the vessel's side-to-side rolling.",
+      "prerequisites": "Can observe an object tilting from side to side and distinguish between thrust, flowing water, and sensor signals.",
+      "lesson": "When waves make the vessel tilt from side to side, the sensor only reports the vessel's motion; it does not push the vessel directly. The controller sends commands, the hydraulic pump supplies energy, and the port and starboard actuators turn the fins. When the vessel is moving forward, water flows over the fins, and the reaction force from the water can create a turning effect that resists the tilt.",
+      "activity": "Use a paper boat, movable paper fins, and a basin of water to observe the difference between a stationary paper boat and one being pushed. Draw a causal arrow diagram from the sensor to the fins. Do not touch mechanical equipment while it is operating.",
+      "challenge": "Explain in your own words why simply turning the fins is unlikely to provide the same roll-reduction effect when the vessel is barely moving."
     },
     {
-      "level": "國中",
-      "objective": "能以比例和單位代入說明流速、鰭面積與升力近似的關係，並計算力臂造成的力矩大小。",
-      "prerequisites": "理解速度、面積、力、力臂、乘方與基本單位換算。",
-      "lesson": "在簡化模型 F_L=½ρV²SC_L 中，其他條件固定時，流速加倍會使估算升力變為四倍，面積加倍則使升力加倍。力矩大小可用 τ_fin=r⊥F_L 求得，但力矩方向須與當下橫搖方向比較，才知道它是否為反向力矩。",
-      "activity": "使用課程提供的自訂水密度、流速、面積與係數做兩組代入，整理流速平方與面積比例的表格，再用垂直力臂換算力矩。",
-      "challenge": "若水流速度降為原來的一半且其餘假設不變，推導升力比例，並指出這個比例結論在哪些非定常或失速情況可能失準。"
+      "level": "Middle School",
+      "objective": "Can use proportional relationships and units to explain the approximate relationship between flow speed, fin area, and lift, and calculate the moment magnitude produced by a moment arm.",
+      "prerequisites": "Understand speed, area, force, moment arm, exponents, and basic unit conversions.",
+      "lesson": "In the simplified model F_L=½ρV²SC_L, with all other conditions held constant, doubling the flow speed makes the estimated lift four times greater, while doubling the area doubles the lift. The moment magnitude can be found using τ_fin=r⊥F_L, but the moment's direction must be compared with the current roll direction to determine whether it is an opposing moment.",
+      "activity": "Use the custom water density, flow speed, area, and coefficient provided in the lesson to work through two sets of values. Organize the results in a table showing the squared relationship with flow speed and the proportional relationship with area, then use the perpendicular moment arm to calculate the moment.",
+      "challenge": "If the water flow speed is reduced to half its original value and all other assumptions remain unchanged, derive the lift ratio and state in which unsteady-flow or stall conditions this proportional relationship might be inaccurate."
     },
     {
-      "level": "高中",
-      "objective": "能用代數、向量方向與圖表連結鰭片水動力、對船體重心的力矩，以及液壓致動命令的物理意義。",
-      "prerequisites": "理解牛頓力學、力矩、向量方向、比例函數與科學記號。",
-      "lesson": "將 τ=r×F 寫成垂直力臂形式，可看出同一水動力在不同安裝位置造成的滾轉力矩不同。致動器以 F_act=ΔpA 將壓差轉成推力，再經有效力臂轉成鰭軸轉矩；這是致動能量路徑，不能與水流產生的鰭片外力混為一談。",
-      "activity": "以數值表或繪圖工具作 F_L 對 V 的曲線並標示平方關係，再分別計算液壓推力、軸轉矩與水動力力矩，標出假想座標下的正負方向。",
-      "challenge": "繪製感測器角度／角速度、控制器命令、鰭角及反向力矩的時序示意圖，指出感測延遲可能使控制命令未能對準當下橫搖。"
+      "level": "High School",
+      "objective": "Can connect, using algebra, vector direction, and graphs, the hydrodynamic force on a fin, its moment about the hull's center of gravity, and the physical meaning of a hydraulic actuator command.",
+      "prerequisites": "Understand Newtonian mechanics, moments, vector direction, proportional functions, and scientific notation.",
+      "lesson": "Writing τ=r×F in terms of a perpendicular moment arm shows that the same hydrodynamic force produces different roll moments at different installation positions. An actuator converts pressure difference into thrust using F_act=ΔpA, then converts the thrust into fin-shaft torque through an effective moment arm. This is the actuation energy path and must not be confused with the external force on the fin generated by the water flow.",
+      "activity": "Use a numerical table or plotting tool to graph F_L against V and indicate the squared relationship. Then calculate the hydraulic thrust, shaft torque, and hydrodynamic moment separately, marking positive and negative directions for an assumed coordinate system.",
+      "challenge": "Draw a time-sequence schematic of sensor angle/angular velocity, controller command, fin angle, and opposing moment. Indicate how sensor delay may prevent the control command from being aligned with the current roll."
     },
     {
-      "level": "大學",
-      "objective": "能建立船體單自由度橫搖的工程模型，並以微分方程、向量力矩與能量路徑分析減搖鰭回饋作用。",
-      "prerequisites": "具備微積分、常微分方程、剛體轉動、流體力學基本概念及控制系統方塊圖知識。",
-      "lesson": "可將橫搖近似寫成 Iφ̈+cφ̇+kφ=τ_wave+τ_fin，其中 I、c、k 是簡化模型的等效量，τ_fin 的方向由左右鰭水動力合成決定。結合升力近似與幾何力臂，可將鰭角和相對水速映射至外加力矩，但係數會隨迎角、流場和船體運動改變。液壓致動器的延遲與力矩上限也需納入控制模型，感測訊號本身不供應機械能。",
-      "activity": "以自訂參數建立線性橫搖微分方程，對比沒有鰭力矩與加入延遲反向力矩時的角度—時間圖，並註記線性與準定常假設。",
-      "challenge": "在不指定真實船舶規格的前提下，推導小幅橫搖模型的自然頻率量綱，並討論控制延遲相對於波浪週期如何影響減搖方向。"
+      "level": "University",
+      "objective": "Can develop an engineering model of single-degree-of-freedom hull roll and analyze the feedback action of stabilizer fins using differential equations, vector moments, and energy paths.",
+      "prerequisites": "Knowledge of calculus, ordinary differential equations, rigid-body rotation, basic fluid mechanics concepts, and control-system block diagrams.",
+      "lesson": "Roll can be approximated by Iφ̈+cφ̇+kφ=τ_wave+τ_fin, where I, c, and k are equivalent quantities in a simplified model, and the direction of τ_fin is determined by the combined hydrodynamic forces on the port and starboard fins. Combining the lift approximation with the geometric moment arm allows fin angle and relative water speed to be mapped to an applied moment, but the coefficients vary with angle of attack, flow field, and hull motion. Hydraulic actuator delay and torque limits must also be included in the control model; the sensor signal itself does not supply mechanical energy.",
+      "activity": "Build a linear roll differential equation using custom parameters. Compare the angle-versus-time plots with no fin moment and with a delayed opposing moment added, and note the linear and quasi-steady assumptions.",
+      "challenge": "Without specifying real-vessel specifications, derive the dimensions of the natural frequency of a small-angle roll model, and discuss how control delay relative to the wave period affects the direction of roll reduction."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法與系統辨識評估簡化鰭片—船體—致動器模型的適用範圍及參數不確定性。",
-      "prerequisites": "具備流體力學、線性系統、數值積分、實驗資料處理與基本統計估計能力。",
-      "lesson": "可用雷諾數與約化頻率等無因次量描述黏性效應及非定常程度，並檢查準定常升力假設是否合理；模型相似性不保證幾何縮尺後的力完全相同。數值上可把橫搖方程、致動器動態與控制器離散化，並以波浪輸入進行參數掃描。系統辨識應區分感測器雜訊、液壓延遲、水動力係數與外擾，報告估計範圍而非假裝係數已知。",
-      "activity": "用合成或經授權取得的教學資料辨識簡化橫搖阻尼與致動延遲，進行時間步長收斂測試、殘差檢查與參數敏感度圖。",
-      "challenge": "設計一項能區分鰭角效應與船速效應的辨識試驗，說明所需的輸入激振、取樣訊號、混淆因子及無因次相似性限制。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to assess the applicability and parameter uncertainty of a simplified fin–hull–actuator model.",
+      "prerequisites": "Skills in fluid mechanics, linear systems, numerical integration, experimental data processing, and basic statistical estimation.",
+      "lesson": "Dimensionless quantities such as Reynolds number and reduced frequency can be used to describe viscous effects and the degree of unsteadiness, and to assess whether the quasi-steady lift assumption is reasonable. Model similarity does not guarantee that forces will be identical after geometric scaling. Numerically, the roll equation, actuator dynamics, and controller can be discretized, and parameter sweeps can be performed using wave inputs. System identification should distinguish sensor noise, hydraulic delay, hydrodynamic coefficients, and external disturbances, and report estimated ranges rather than treating the coefficients as if they were known.",
+      "activity": "Use synthetic or properly licensed instructional data to identify simplified roll damping and actuator delay, and conduct time-step convergence tests, residual checks, and parameter-sensitivity plots.",
+      "challenge": "Design an identification experiment that distinguishes fin-angle effects from vessel-speed effects. Explain the required input excitation, sampled signals, confounding factors, and constraints on dimensionless similarity."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證的減搖鰭研究問題，建立多物理耦合或不確定性模型，並以實驗證據檢視模型預測與安全邊界。",
-      "prerequisites": "具備船舶水動力、非線性控制、實驗設計、誤差傳播與學術研究方法的進階知識。",
-      "lesson": "研究可探討波浪非定常流、船體—鰭片干擾、致動器飽和與回饋延遲如何共同改變減搖力矩，而不把概念升力係數視為普遍常數。可建立含參數分布與模型誤差的狀態空間或高保真耦合模型，並以不確定度傳播表達預測可信範圍。實驗驗證需明確定義量測鏈、校正、重複性、尺度效應與失效判準；下列研究方向可依資料與設備選擇，並無唯一學習或研究路徑。",
-      "activity": "撰寫一頁研究計畫，提出可反駁的假說、無因次控制參數、波浪水槽或數值—實驗交叉驗證方案，以及預先規劃的不確定度預算。",
-      "challenge": "提出一個能辨別準定常升力模型與非定常水動力模型的研究問題，說明所需感測資料、盲測驗證方法、模型比較指標及尚未能排除的替代解釋。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate a testable research question on roll-stabilizing fins, develop a multiphysics coupled or uncertainty model, and assess model predictions and safety boundaries using experimental evidence.",
+      "prerequisites": "Possesses advanced knowledge of ship hydrodynamics, nonlinear control, experimental design, error propagation, and academic research methods.",
+      "lesson": "Research may investigate how unsteady wave flow, hull–fin interactions, actuator saturation, and feedback delay jointly alter the roll-reducing moment, without treating a conceptual lift coefficient as a universal constant. A state-space or high-fidelity coupled model incorporating parameter distributions and model error can be developed, with uncertainty propagation used to express the range of confidence in predictions. Experimental validation requires clearly defining the measurement chain, calibration, repeatability, scale effects, and failure criteria. The following research directions can be selected according to available data and equipment; there is no single learning or research path.",
+      "activity": "Write a one-page research proposal that presents a falsifiable hypothesis, dimensionless control parameters, a wave-tank or numerical–experimental cross-validation plan, and a preplanned uncertainty budget.",
+      "challenge": "Propose a research question that can distinguish a quasi-steady lift model from an unsteady hydrodynamic model. Explain the required sensor data, blind validation method, model-comparison metrics, and alternative explanations that cannot yet be ruled out."
     }
   ]
 }

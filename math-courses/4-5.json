@@ -1,112 +1,156 @@
 {
   "id": "4-5",
-  "title": "摩天輪",
+  "title": "Ferris wheel",
   "equations": [
     {
-      "name": "剛體轉動的轉矩定律",
+      "name": "Torque law for rigid-body rotation",
       "equation": "τ_net = Iα",
       "variables": [
-        {"symbol": "τ_net", "meaning": "繞中心軸的合外轉矩", "unit": "N·m"},
-        {"symbol": "I", "meaning": "輪圈與輻條等轉動部分對中心軸的轉動慣量", "unit": "kg·m²"},
-        {"symbol": "α", "meaning": "輪體角加速度", "unit": "rad/s²"}
+        {
+          "symbol": "τ_net",
+          "meaning": "Net external torque about the central axis",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "I",
+          "meaning": "Moment of inertia of the rotating parts, such as the rim and spokes, about the central axis",
+          "unit": "kg·m²"
+        },
+        {
+          "symbol": "α",
+          "meaning": "Angular acceleration of the wheel",
+          "unit": "rad/s²"
+        }
       ],
-      "assumptions": "把輪圈、輻條及其連動部分視為繞固定中心軸轉動的剛體，且 I 不隨時間改變；合轉矩包含驅動與阻力。座艙擺動、輪體彈性變形、軸承複雜摩擦或變動質量顯著時，需改用多體或更完整模型。",
+      "assumptions": "Treat the rim, spokes, and their attached components as a rigid body rotating about a fixed central axis, with I constant over time; the net torque includes both driving and resistive torques. If cabin swinging, elastic deformation of the wheel, complex bearing friction, or significant variable mass effects are present, use a multibody or more complete model.",
       "workedExample": {
-        "question": "一個假想的低速輪體對中心軸轉動慣量為 120 kg·m²，某瞬間合轉矩為 18 N·m。求其角加速度。",
+        "question": "A hypothetical low-speed wheel has a moment of inertia of 120 kg·m² about its central axis, and its net torque at a given instant is 18 N·m. Find its angular acceleration.",
         "steps": [
-          "由 τ_net = Iα，整理得 α = τ_net / I。",
-          "代入 α = 18 N·m / 120 kg·m² = 0.15 s⁻²；角加速度單位寫作 rad/s²。"
+          "From τ_net = Iα, rearrange to obtain α = τ_net / I.",
+          "Substituting gives α = 18 N·m / 120 kg·m² = 0.15 s⁻²; angular acceleration is expressed in rad/s²."
         ],
-        "answer": "α = 0.15 rad/s²。這是自訂教學數值，不代表特定摩天輪性能。"
+        "answer": "α = 0.15 rad/s². These are custom instructional values and do not represent the performance of any specific Ferris wheel."
       }
     },
     {
-      "name": "座艙懸吊的重力擺動方程",
+      "name": "Gravitational pendulum equation for the cabin suspension",
       "equation": "θ̈ + (g/L) sinθ = 0",
       "variables": [
-        {"symbol": "θ", "meaning": "座艙懸吊相對鉛直穩定方向的擺角", "unit": "rad"},
-        {"symbol": "θ̈", "meaning": "擺角的角加速度", "unit": "rad/s²"},
-        {"symbol": "g", "meaning": "重力加速度", "unit": "m/s²"},
-        {"symbol": "L", "meaning": "懸吊樞軸至座艙質心的等效距離", "unit": "m"}
+        {
+          "symbol": "θ",
+          "meaning": "Cabin suspension angle relative to the stable vertical direction",
+          "unit": "rad"
+        },
+        {
+          "symbol": "θ̈",
+          "meaning": "Angular acceleration of the swing angle",
+          "unit": "rad/s²"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Gravitational acceleration",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "L",
+          "meaning": "Equivalent distance from the suspension pivot to the cabin’s center of mass",
+          "unit": "m"
+        }
       ],
-      "assumptions": "將座艙視為質點、懸吊視為質量可忽略且長度固定的擺，樞軸近似固定於慣性座標系，忽略阻尼、樞軸摩擦與輪體加速造成的基座慣性力。摩天輪實際運行時吊點沿圓周加速，故此式只能描述簡化的重力回正趨勢，不能單獨預測真實座艙姿態；小角近似另要求 |θ| 遠小於 1 rad。",
+      "assumptions": "Treat the cabin as a point mass and the suspension as a massless pendulum of fixed length, with the pivot approximately fixed in an inertial reference frame. Ignore damping, pivot friction, and inertial forces due to wheel acceleration at the base. During actual Ferris wheel operation, the suspension point accelerates along a circular path, so this equation describes only the simplified tendency to return under gravity and cannot by itself predict the actual cabin orientation. The small-angle approximation also requires |θ| to be much less than 1 rad.",
       "workedExample": {
-        "question": "假想座艙等效懸吊長度 L = 1.6 m，偏離鉛直 θ = 0.10 rad，取 g = 9.8 m/s²。依小角近似估算初始角加速度。",
+        "question": "A hypothetical cabin has an equivalent suspension length L = 1.6 m and is displaced from the vertical by θ = 0.10 rad. Take g = 9.8 m/s². Estimate its initial angular acceleration using the small-angle approximation.",
         "steps": [
-          "小角時 sinθ ≈ θ，方程給出 θ̈ ≈ −(g/L)θ。",
-          "代入 θ̈ ≈ −(9.8 m/s² ÷ 1.6 m) × 0.10 = −0.6125 rad/s²；負號表示朝鉛直方向回復。"
+          "For small angles, sinθ ≈ θ, so the equation gives θ̈ ≈ −(g/L)θ.",
+          "Substituting gives θ̈ ≈ −(9.8 m/s² ÷ 1.6 m) × 0.10 = −0.6125 rad/s²; the negative sign indicates acceleration back toward the vertical."
         ],
-        "answer": "θ̈ ≈ −0.61 rad/s²。數值僅為簡化擺模型的教學示例。"
+        "answer": "θ̈ ≈ −0.61 rad/s². This value is only an instructional example based on a simplified pendulum model."
       }
     },
     {
-      "name": "旋轉輪體的角運動學",
-      "equation": "ω = 2π/T，v = rω",
+      "name": "Angular kinematics of the rotating wheel",
+      "equation": "ω = 2π/T, v = rω",
       "variables": [
-        {"symbol": "ω", "meaning": "輪體角速度", "unit": "rad/s"},
-        {"symbol": "T", "meaning": "輪體完成一周所需週期", "unit": "s"},
-        {"symbol": "r", "meaning": "所考察懸吊點至中心軸的半徑", "unit": "m"},
-        {"symbol": "v", "meaning": "懸吊點沿圓周的切向速率", "unit": "m/s"}
+        {
+          "symbol": "ω",
+          "meaning": "Angular velocity of the wheel",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "T",
+          "meaning": "Period required for the wheel to complete one revolution",
+          "unit": "s"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Radius from the central axis to the suspension point being considered",
+          "unit": "m"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Tangential speed of the suspension point along its circular path",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "假設輪體以恆定角速度繞固定軸作完整圓周運動，且 r 固定；v 是懸吊點的切向速率，不是座艙相對吊點的擺動速度。啟停或速度變動期間，需使用瞬時角速度及角加速度描述。",
+      "assumptions": "Assume the wheel undergoes complete circular motion about a fixed axis at constant angular velocity, with r fixed; v is the tangential speed of the suspension point, not the cabin’s swing speed relative to the suspension point. During startup, shutdown, or changes in speed, use instantaneous angular velocity and angular acceleration to describe the motion.",
       "workedExample": {
-        "question": "假想教學輪體每 80 s 完成一周，懸吊點半徑為 2.0 m。求角速度與懸吊點切向速率。",
+        "question": "A hypothetical instructional wheel completes one revolution every 80 s, and the suspension point is 2.0 m from the center. Find the angular velocity and the tangential speed of the suspension point.",
         "steps": [
-          "ω = 2π/T = 2π/80 s = 0.07854 rad/s。",
-          "v = rω = 2.0 m × 0.07854 rad/s = 0.1571 m/s。"
+          "ω = 2π/T = 2π/80 s = 0.07854 rad/s.",
+          "v = rω = 2.0 m × 0.07854 rad/s = 0.1571 m/s."
         ],
-        "answer": "ω ≈ 0.0785 rad/s，v ≈ 0.157 m/s；兩個輸入數值皆為自訂示例，不代表實機數據。"
+        "answer": "ω ≈ 0.0785 rad/s, v ≈ 0.157 m/s; both input values are custom examples and do not represent real equipment data."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出基礎平台、A形支承架與中心軸保持固定，輪圈和輻條則繞軸轉動，座艙透過懸吊樞軸受重力影響而趨向直立。",
-      "prerequisites": "具備辨認圓形、中心、上下方向與推拉動作的經驗即可。",
-      "lesson": "觀察摩天輪模型，先分辨不動的支承架和轉動的輪圈。輻條把輪圈連到中心軸；電動減速驅動單元提供慢慢轉動的作用。座艙掛在樞軸上，重力讓它不像固定在輪圈上的盒子般一起翻轉。",
-      "activity": "以紙圓盤、中心釘和可自由轉動的小紙盒做示意模型，慢慢轉動圓盤並觀察紙盒方向，再畫箭頭標示重力向下。",
-      "challenge": "若把座艙鎖死在輪圈上，轉到輪頂時座艙會朝哪個方向？說明懸吊樞軸與重力如何造成不同結果。"
+      "level": "Elementary School",
+      "objective": "Can identify that the base platform, A-frame supports, and central axle remain fixed, while the rim and spokes rotate about the axle. The cabin is affected by gravity through its suspension pivot and tends to remain upright.",
+      "prerequisites": "Experience recognizing circles, centers, up and down directions, and pushing and pulling actions is sufficient.",
+      "lesson": "Observe a Ferris wheel model and first distinguish the stationary supports from the rotating rim. The spokes connect the rim to the central axle; an electric geared drive unit provides the slow turning action. The cabin hangs from a pivot, and gravity keeps it from flipping over along with the rim like a box fixed to it.",
+      "activity": "Make a demonstration model using a paper disk, a central pin, and a small paper box that can rotate freely. Slowly turn the disk and observe the box’s orientation, then draw an arrow pointing downward to represent gravity.",
+      "challenge": "If the cabin were locked to the rim, which way would it face when it reached the top of the wheel? Explain how the suspension pivot and gravity lead to a different outcome."
     },
     {
-      "level": "國中",
-      "objective": "能用週期與半徑估算輪體角速度和懸吊點切向速率，並以比例說明週期變化的影響。",
-      "prerequisites": "理解圓周運動、比例、基本代入與 SI 單位。",
-      "lesson": "一周角位移為 2π rad，因此恆速輪體的角速度為 ω = 2π/T。懸吊點距中心軸越遠，同一角速度下線速度越大，符合 v = rω。這些關係描述吊點沿圓周的運動，不等於座艙相對懸吊樞軸的擺動。",
-      "activity": "用兩組自選週期與半徑計算 ω 和 v，整理表格並檢查週期加倍時角速度如何改變。",
-      "challenge": "若週期固定而懸吊點半徑加倍，切向速率如何變化？用公式、單位和文字各說明一次。"
+      "level": "Middle School",
+      "objective": "Can estimate the wheel’s angular velocity and the suspension point’s tangential speed from the period and radius, and use proportional reasoning to explain the effect of changing the period.",
+      "prerequisites": "Understanding of circular motion, proportionality, basic substitution, and SI units.",
+      "lesson": "The angular displacement in one revolution is 2π rad, so the angular velocity of a wheel rotating at constant speed is ω = 2π/T. The farther the suspension point is from the central axis, the greater its linear speed at the same angular velocity, as given by v = rω. These relationships describe the motion of the suspension point along its circular path, not the cabin’s swing relative to the suspension pivot.",
+      "activity": "Choose two sets of periods and radii, calculate ω and v, organize the results in a table, and check how angular velocity changes when the period doubles.",
+      "challenge": "If the period remains constant and the suspension point’s radius doubles, how does its tangential speed change? Explain once using the formula, once using units, and once in words."
     },
     {
-      "level": "高中",
-      "objective": "能以 τ_net = Iα 建立輪體啟動的代數模型，並利用圖表辨識轉矩、慣量與角加速度的關係。",
-      "prerequisites": "熟悉牛頓第二定律、圓周運動、代數變形、圖表斜率及 N·m、kg·m² 等單位。",
-      "lesson": "輪體的角運動版本對應線性形式的合力定律：合轉矩造成角加速度。對固定轉動慣量而言，轉矩增大會按比例提高角加速度；慣量增大則降低同一轉矩下的角加速度。可將懸吊點位置與切向速率視為運動學描述，將座艙擺角視為另一個受重力影響的自由度。",
-      "activity": "以自訂的 I 與 τ 值計算 α，繪製 τ 對 α 散點圖，檢查其斜率是否為 1/I，並列出忽略摩擦的限制。",
-      "challenge": "若輪體穩定等速運轉，角加速度為何？合轉矩為零是否代表驅動單元沒有輸出轉矩？請用阻力轉矩平衡解釋。"
+      "level": "High School",
+      "objective": "Can use τ_net = Iα to build an algebraic model of wheel startup and use graphs to identify the relationships among torque, moment of inertia, and angular acceleration.",
+      "prerequisites": "Familiarity with Newton’s second law, circular motion, algebraic rearrangement, graph slopes, and units such as N·m and kg·m².",
+      "lesson": "The angular version of the wheel’s equation of motion corresponds to the linear net-force law: net torque causes angular acceleration. For a fixed moment of inertia, increasing torque increases angular acceleration proportionally; increasing inertia reduces angular acceleration for the same torque. The suspension point’s position and tangential speed can be treated as a kinematic description, while the cabin’s swing angle is another degree of freedom affected by gravity.",
+      "activity": "Use custom values for I and τ to calculate α, plot a scatter graph of τ versus α, check whether its slope is 1/I, and state the limitations of ignoring friction.",
+      "challenge": "If the wheel operates steadily at constant speed, what is its angular acceleration? Does zero net torque mean the drive unit produces no torque? Explain in terms of balancing resistive torque."
     },
     {
-      "level": "大學",
-      "objective": "能以向量與微積分表達旋轉動力學，並建立座艙懸吊在移動吊點上的工程近似模型。",
-      "prerequisites": "具備微積分、向量、剛體轉動、常微分方程及基本工程單位分析。",
-      "lesson": "固定軸且慣量不變時，角動量 L = Iω 的時間導數給出 τ_net = Iα。座艙可先用 θ̈ + (g/L)sinθ = 0 描述固定樞軸擺動，小角線性化後成為簡諧振盪模型。實際摩天輪的樞軸隨輪圈運動，因此更完整的模型須把吊點加速度、阻尼及輪體角運動耦合納入。",
-      "activity": "建立輪體角位置 φ(t) 與座艙擺角 θ(t) 的座標草圖，寫出簡化運動方程，並比較固定樞軸與移動樞軸假設所漏掉的項。",
-      "challenge": "說明如何由電動驅動轉矩、總轉動慣量及阻力轉矩估算啟動角加速度，並指出哪些量在模型中需要量測而不能由示意圖假定。"
+      "level": "University",
+      "objective": "Can express rotational dynamics using vectors and calculus, and develop an engineering approximation for a cabin suspension attached to a moving suspension point.",
+      "prerequisites": "Background in calculus, vectors, rigid-body rotation, ordinary differential equations, and basic engineering dimensional analysis.",
+      "lesson": "For a fixed axis and constant moment of inertia, the time derivative of angular momentum L = Iω gives τ_net = Iα. The cabin’s motion can initially be described as a fixed-pivot pendulum by θ̈ + (g/L)sinθ = 0; linearizing for small angles gives a simple harmonic oscillator model. In an actual Ferris wheel, the pivot moves with the rim, so a more complete model must include the suspension point’s acceleration, damping, and coupling with the wheel’s angular motion.",
+      "activity": "Draw a coordinate diagram for the wheel’s angular position φ(t) and the cabin’s swing angle θ(t), write simplified equations of motion, and compare the terms omitted by the fixed-pivot and moving-pivot assumptions.",
+      "challenge": "Explain how to estimate startup angular acceleration from the electric drive torque, total moment of inertia, and resistive torque, and identify which quantities must be measured in the model rather than assumed from a schematic."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法與系統辨識檢驗輪體—懸吊座艙耦合模型的有效範圍。",
-      "prerequisites": "具備剛體與多體動力學、數值積分、線性系統、實驗資料處理及誤差分析基礎。",
-      "lesson": "以特徵時間尺度比較輪體轉動週期和座艙擺動時間，可用無因次頻率比判斷準靜態直立近似是否合理。數值模型可納入懸吊阻尼、輪體速度變化與樞軸移動，並用角位置時間序列檢驗預測。系統辨識應區分轉動慣量、等效阻尼和驅動輸入的可辨識性，且明確報告量測不確定度。",
-      "activity": "用模擬資料擬合簡化的阻尼擺模型，改變時間步長做收斂檢查，並比較模型預測與一組安全、低速桌上演示的影像角度量測。",
-      "challenge": "設計一項能區分「重力回正」與「移動樞軸慣性效應」的可否證實驗，指出控制變因、觀測量及主要不確定度來源。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to test the range of validity of a coupled wheel–suspended-cabin model.",
+      "prerequisites": "Background in rigid-body and multibody dynamics, numerical integration, linear systems, experimental data processing, and uncertainty analysis.",
+      "lesson": "Comparing the characteristic timescales of wheel rotation and cabin oscillation allows a dimensionless frequency ratio to be used to assess whether a quasi-static upright approximation is reasonable. A numerical model can include suspension damping, changes in wheel speed, and pivot motion, and its predictions can be tested against time-series data for angular position. System identification should distinguish the identifiability of moment of inertia, equivalent damping, and drive input, and explicitly report measurement uncertainty.",
+      "activity": "Fit a simplified damped-pendulum model to simulated data, check convergence by varying the time step, and compare the model predictions with image-based angle measurements from a safe, low-speed tabletop demonstration.",
+      "challenge": "Design a falsifiable experiment that can distinguish “gravitational restoring” from “moving-pivot inertial effects.” Identify the control variables, observables, and main sources of uncertainty."
     },
     {
-      "level": "博士",
-      "objective": "能提出具可驗證性的摩天輪耦合動力學研究問題，選擇適當模型層級並評估結論的可重現性與不確定度。",
-      "prerequisites": "具備多體系統建模、非線性動力學、實驗設計、參數估計與研究倫理及安全規劃能力。",
-      "lesson": "研究可探討輪體速度調變、懸吊非線性、結構柔度或乘客質量分布如何改變座艙姿態及支承載荷，但須先界定模型與可觀測量。可結合多體數值模擬、敏感度分析和受控的低能量模型實驗，並以獨立資料驗證而非只擬合單一軌跡。報告應傳遞參數與量測不確定度，並說明教學簡化模型與實際大型設施之間不可直接外推的界線。",
-      "activity": "提出一份研究計畫，預先註冊座艙角度或支承反力的預測、量測方法與誤差預算，再以不同模型階次進行驗證比較。",
-      "challenge": "延伸研究可比較移動樞軸非線性模型與準靜態近似的適用區域，或研究結構柔度如何影響參數可辨識性；提出能被實驗推翻的假說與替代解釋。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate a testable research question in coupled Ferris wheel dynamics, select an appropriate level of modeling, and assess the reproducibility and uncertainty of the conclusions.",
+      "prerequisites": "Skills in multibody system modeling, nonlinear dynamics, experimental design, parameter estimation, and research ethics and safety planning.",
+      "lesson": "Research may investigate how wheel-speed modulation, suspension nonlinearities, structural compliance, or passenger mass distribution affect cabin orientation and support loads, but the model and observable quantities must first be defined. Multibody numerical simulation, sensitivity analysis, and controlled, low-energy model experiments can be combined, with validation against independent data rather than fitting a single trajectory alone. Reports should propagate parameter and measurement uncertainties and explain the limits on directly extrapolating from simplified teaching models to actual large-scale installations.",
+      "activity": "Propose a research plan that preregisters predictions for cabin angle or support reactions, measurement methods, and an error budget, then validates and compares models of different orders.",
+      "challenge": "Further research could compare the applicability ranges of a nonlinear moving-pivot model and a quasi-static approximation, or examine how structural compliance affects parameter identifiability. Propose hypotheses that can be falsified by experiment, along with alternative explanations."
     }
   ]
 }

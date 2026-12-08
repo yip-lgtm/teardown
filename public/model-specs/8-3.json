@@ -1,15 +1,15 @@
 {
   "id": "8-3",
   "chapter": 8,
-  "chapterTitle": "奇想機械",
-  "name": "人工太陽",
-  "detail": "以概念融合反應爐構想，展示如何把受磁場約束的高溫電漿能量轉成熱、機械功與電力，並由反射器形成可見的人工日光。模型為教學用剖解組件，不代表已建成的人工太陽裝置。",
-  "modelFamily": "磁約束融合式人工日光與發電概念系統",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Whimsical Machines",
+  "name": "Artificial Sun",
+  "detail": "Using a concept-fusion-reactor design, this model demonstrates how energy from high-temperature plasma confined by a magnetic field can be converted into heat, mechanical work, and electricity, while reflectors produce visible artificial daylight. This is a teaching model with cutaway components and does not represent a built artificial-sun device.",
+  "modelFamily": "Magnetic-Confinement Fusion Concept System for Artificial Daylight and Power Generation",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "plasma-core",
-      "label": "融合電漿核心",
+      "label": "Fusion Plasma Core",
       "geometry": "sphere",
       "position": [
         0,
@@ -27,11 +27,11 @@
         1.5
       ],
       "color": "#FF6B35",
-      "function": "以發光球狀電漿象徵氘氚融合反應區；能量在此以粒子與輻射形式釋出，這是系統能量源而非普通燃燒火焰。"
+      "function": "A glowing spherical plasma symbolizes the deuterium-tritium fusion reaction zone. Energy is released here in the form of particles and radiation; this is the system’s energy source, not an ordinary combustion flame."
     },
     {
       "id": "magnetic-coils",
-      "label": "環形磁約束線圈",
+      "label": "Toroidal Magnetic-Confinement Coils",
       "geometry": "torus",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#3977D5",
-      "function": "環繞電漿核心的磁場線圈，以磁力約束帶電電漿並降低其接觸器壁的機會；不直接輸出熱功。"
+      "function": "Magnetic-field coils surrounding the plasma core confine the charged plasma magnetically and reduce the likelihood of contact with the vessel wall; they do not directly produce heat or work."
     },
     {
       "id": "blanket-vessel",
-      "label": "吸能增殖包層與反應腔",
+      "label": "Energy-Absorbing Blanket and Reaction Chamber",
       "geometry": "cylinder",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#D9A441",
-      "function": "包覆反應區的概念性腔體與吸能包層，承接中子等反應能量並轉為材料熱；包層也可概念性含鋰增殖區，但其細節未在此模型中主張為定案設計。"
+      "function": "A conceptual chamber and energy-absorbing blanket surrounding the reaction zone receive reaction energy, including neutrons, and convert it into heat in the materials. The blanket may conceptually include a lithium-breeding region, but this model does not present its details as a finalized design."
     },
     {
       "id": "coolant-loop",
-      "label": "冷卻劑循環管路",
+      "label": "Coolant Circulation Piping",
       "geometry": "pipe",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#38BFC2",
-      "function": "把包層吸收的熱量帶往熱交換器，再將降溫後的冷卻劑循環送回；箭頭應呈閉合流路，避免誤解為燃料流。"
+      "function": "Carries heat absorbed by the blanket to the heat exchanger, then circulates the cooled coolant back. Arrows should indicate a closed flow path to avoid the misconception that this is a fuel flow."
     },
     {
       "id": "heat-exchanger",
-      "label": "熱交換器",
+      "label": "Heat Exchanger",
       "geometry": "box",
       "position": [
         1.65,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#E8873B",
-      "function": "使一次側冷卻劑把熱傳給二次側工作流體；兩股流體隔壁換熱而不混合，二次側蒸汽或熱流體再驅動渦輪。"
+      "function": "Transfers heat from the primary-side coolant to the secondary-side working fluid. The two fluids exchange heat across a separating wall without mixing; steam or another hot fluid on the secondary side then drives the turbine."
     },
     {
       "id": "turbine-rotor",
-      "label": "蒸汽渦輪轉子",
+      "label": "Steam Turbine Rotor",
       "geometry": "propeller",
       "position": [
         2.25,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#7C91A8",
-      "function": "由熱交換器產生的高壓工作流體推動葉片旋轉，把流體熱能轉成軸的機械功；渦輪不由融合電漿直接推動。"
+      "function": "High-pressure working fluid produced by the heat exchanger drives the blades to rotate, converting the fluid’s thermal energy into mechanical shaft work; the turbine is not driven directly by the fusion plasma."
     },
     {
       "id": "generator",
-      "label": "發電機",
+      "label": "Generator",
       "geometry": "cylinder",
       "position": [
         2.25,
@@ -159,11 +159,11 @@
         -1.2
       ],
       "color": "#596C83",
-      "function": "與渦輪軸相連，將旋轉機械功轉為電能；電力可供線圈、控制系統等負載使用，概念圖不表示淨輸出必然為正。"
+      "function": "Connected to the turbine shaft, it converts rotational mechanical work into electrical energy. The electricity may supply loads such as the coils and control systems; the concept diagram does not indicate that net output is necessarily positive."
     },
     {
       "id": "light-reflector",
-      "label": "日光整形反射器",
+      "label": "Daylight-Shaping Reflector",
       "geometry": "panel",
       "position": [
         0,
@@ -181,29 +181,29 @@
         0
       ],
       "color": "#F4D65E",
-      "function": "以環繞反應腔的反射面示意受控光源將可見光整理成向外照射的光束；它是示意光學輸出，不把電廠熱能誤稱為陽光，也不表示包層內的融合反應可直接安全地向外照射。"
+      "function": "Reflective surfaces surrounding the reaction chamber illustrate how a controlled light source can shape visible light into an outward-directed beam. This represents an illustrative optical output; it does not mislabel power-plant heat as sunlight or imply that fusion reactions inside the blanket can be directed outward safely."
     }
   ],
   "energyPath": [
-    "融合電漿核心釋出粒子與輻射能；磁約束線圈提供約束磁場，不是能量來源。",
-    "反應腔吸能包層攔截反應能量並升溫，熱傳入一次側冷卻劑。",
-    "冷卻劑在熱交換器把熱交給分隔的二次側工作流體，形成可推動渦輪的熱流／蒸汽。",
-    "工作流體推動渦輪轉子，機械軸功帶動發電機轉成電能；部分電力可回供系統。",
-    "反射器只負責示意整形可見光輸出；本概念的發電熱路與光學輸出是不同能量支路，不能把熱能等同於可見日光。"
+    "The fusion plasma core releases particle and radiation energy; the magnetic-confinement coils provide the confining magnetic field and are not an energy source.",
+    "The reaction-chamber energy-absorbing blanket intercepts reaction energy and heats up, transferring heat to the primary-side coolant.",
+    "In the heat exchanger, the coolant transfers heat to the separated secondary-side working fluid, producing a hot flow or steam that can drive the turbine.",
+    "The working fluid drives the turbine rotor; mechanical shaft power turns the generator to produce electricity. Some of the electricity may be fed back to the system.",
+    "The reflector only illustrates the shaping of visible-light output. In this concept, the heat-to-power pathway and the optical output are separate energy branches; thermal energy must not be equated with visible daylight."
   ],
-  "principle": "本模型把「人工太陽」拆成融合能量源、磁約束、吸能轉熱、熱機發電與光學整形五個功能層次。假想的融合反應在電漿核心釋能，帶電電漿由環形磁場約束；反應產物能量由包層吸收，經冷卻劑及熱交換器傳到二次工作流體，再使渦輪帶動發電機。反射器則代表另一個受控光輸出概念，並非把反應腔直接當燈泡。任何實際系統都需解決電漿穩定、材料耐熱與中子損傷、氚循環、熱交換、安全屏蔽及淨能量等重大工程問題；本圖只用於理解能量轉換因果，不是可建造設計。",
+  "principle": "This model divides the “artificial sun” into five functional layers: a fusion energy source, magnetic confinement, energy absorption and conversion to heat, heat-engine power generation, and optical shaping. In the hypothetical fusion reaction, energy is released in the plasma core, and the charged plasma is confined by a toroidal magnetic field. The blanket absorbs the energy of the reaction products, which is transferred through the coolant and heat exchanger to a secondary working fluid, then drives a turbine connected to a generator. The reflector represents a separate concept for controlled light output; it does not mean that the reaction chamber itself is a light bulb. Any actual system would have to address major engineering challenges, including plasma stability, material resistance to heat and neutron damage, tritium cycling, heat exchange, safety shielding, and net energy output. This diagram is only for understanding the cause-and-effect relationships in energy conversion; it is not a buildable design.",
   "animationStages": [
     {
-      "title": "一、建立磁約束並加熱電漿",
-      "explanation": "磁約束線圈先呈現環形磁場，電漿核心逐漸脈動發亮，表示受約束的高溫電漿進入反應狀態；線圈不旋轉，也不把電漿當成固體活塞。",
+      "title": "I. Establish Magnetic Confinement and Heat the Plasma",
+      "explanation": "The magnetic-confinement coils first show a toroidal magnetic field, while the plasma core gradually pulses and glows to indicate that the confined high-temperature plasma has entered a reaction state. The coils do not rotate, and the plasma is not treated as a solid piston.",
       "activeParts": [
         "magnetic-coils",
         "plasma-core"
       ]
     },
     {
-      "title": "二、反應能量被包層吸收成熱",
-      "explanation": "由核心向包層顯示粒子／能量流，包層升溫發亮；能量再傳入冷卻劑，流動由反應腔側指向熱交換器側。",
+      "title": "II. Reaction Energy Is Absorbed by the Blanket and Converted to Heat",
+      "explanation": "Show particles or energy flowing from the core toward the blanket, which heats up and glows. The energy then transfers to the coolant, which flows from the reaction-chamber side toward the heat-exchanger side.",
       "activeParts": [
         "plasma-core",
         "blanket-vessel",
@@ -211,8 +211,8 @@
       ]
     },
     {
-      "title": "三、熱交換與渦輪作功",
-      "explanation": "熱交換器顯示一次側降溫、二次側升溫但流體不混合；二次工作流體推動渦輪轉子連續旋轉，並非冷卻劑管本身驅動渦輪。",
+      "title": "III. Heat Exchange and Turbine Work",
+      "explanation": "The heat exchanger shows the primary-side fluid cooling and the secondary-side fluid heating, without the fluids mixing. The secondary working fluid drives the turbine rotor continuously; the coolant pipes themselves do not drive the turbine.",
       "activeParts": [
         "coolant-loop",
         "heat-exchanger",
@@ -220,8 +220,8 @@
       ]
     },
     {
-      "title": "四、發電與受控光輸出",
-      "explanation": "渦輪軸帶動發電機旋轉並顯示電能沿線路供給負載；反射器同步呈現可見光束整形，與熱—渦輪—發電的轉換鏈分開標示。",
+      "title": "IV. Power Generation and Controlled Light Output",
+      "explanation": "The turbine shaft drives the generator, which rotates and shows electrical energy supplied to loads along the circuit. At the same time, the reflector shows the shaping of a visible-light beam, labeled separately from the heat–turbine–power-generation conversion chain.",
       "activeParts": [
         "turbine-rotor",
         "generator",
@@ -286,170 +286,170 @@
     "light-reflector"
   ],
   "learningObjectives": [
-    "能指出電漿核心、磁約束線圈與吸能包層的不同功能，並說明線圈約束電漿而非提供融合能量。",
-    "能依序解釋反應能量如何經包層、冷卻劑、熱交換器、渦輪與發電機轉換，並指出兩側流體隔離。",
-    "能區分發電熱路與反射器示意的可見光路，並說出此裝置是概念工程模型而非已存在實物。"
+    "Can identify the different functions of the plasma core, magnetic-confinement coils, and energy-absorbing blanket, and explain that the coils confine the plasma rather than provide fusion energy.",
+    "Can explain in sequence how reaction energy is converted through the blanket, coolant, heat exchanger, turbine, and generator, and point out that the fluids on the two sides are isolated from each other.",
+    "Can distinguish the heat pathway for power generation from the visible-light pathway illustrated by the reflector, and state that this device is a conceptual engineering model rather than an existing physical device."
   ],
-  "studyQuestion": "若熱交換器兩側流體隔離，包層吸收的熱如何仍能使渦輪轉動並帶動發電機？請按能量流順序說明，並指出磁約束線圈與反射器各自不負責哪一種能量轉換。",
-  "caveat": "「人工太陽」在此是融合能量與人工光源的概念性教學模型，不是已建成、可驗證運轉的實物，也不代表現有融合裝置已能商業供電。結構、能量路徑與可見光整形均為教學簡化；特別是直接由融合反應提供可用日光的構想仍涉及重大未解工程、安全與材料問題。模型不可作為製造、操作或安全設計依據。",
+  "studyQuestion": "If the fluids on the two sides of the heat exchanger are isolated from each other, how can heat absorbed by the blanket still make the turbine turn and drive the generator? Explain the energy flow in sequence, and identify which energy conversion the magnetic-confinement coils and the reflector are each not responsible for.",
+  "caveat": "Here, “artificial sun” refers to a conceptual teaching model of fusion energy and an artificial light source. It is not a built physical device with verifiable operation, and it does not mean that existing fusion devices can already supply commercial electricity. The structure, energy pathways, and visible-light shaping are all simplified for teaching. In particular, the idea of directly using a fusion reaction to provide usable daylight still involves major unresolved engineering, safety, and materials challenges. This model must not be used as a basis for manufacturing, operation, or safety design.",
   "mathCourse": {
     "id": "8-3",
-    "title": "人工太陽",
+    "title": "Artificial Sun",
     "equations": [
       {
-        "name": "熱交換器穩態熱量率平衡",
+        "name": "Steady-State Heat-Rate Balance for a Heat Exchanger",
         "equation": "Q̇ = ṁ₁ cₚ₁ (T₁,in − T₁,out) ≈ ṁ₂ cₚ₂ (T₂,out − T₂,in)",
         "variables": [
           {
             "symbol": "Q̇",
-            "meaning": "由一次側傳至二次側的熱功率",
+            "meaning": "Rate of heat transfer from the primary side to the secondary side",
             "unit": "W"
           },
           {
-            "symbol": "ṁ₁、ṁ₂",
-            "meaning": "一次側、二次側質量流率",
+            "symbol": "ṁ₁, ṁ₂",
+            "meaning": "Mass flow rates on the primary and secondary sides",
             "unit": "kg·s⁻¹"
           },
           {
-            "symbol": "cₚ₁、cₚ₂",
-            "meaning": "兩側流體定壓比熱容",
+            "symbol": "cₚ₁, cₚ₂",
+            "meaning": "Specific heat capacities at constant pressure of the fluids on both sides",
             "unit": "J·kg⁻¹·K⁻¹"
           },
           {
             "symbol": "T",
-            "meaning": "各入口或出口的流體溫度",
+            "meaning": "Fluid temperature at each inlet or outlet",
             "unit": "K"
           }
         ],
-        "assumptions": "適用於穩態、流體不混合、比熱近似固定且忽略管路散熱與動能位能變化的熱交換器能量平衡；等號近似在熱損失不可忽略、蓄熱或相變未納入時失效，發生相變應改以焓差計算。",
+        "assumptions": "This heat-exchanger energy balance applies under steady-state conditions when the fluids do not mix, specific heat is approximately constant, and heat loss from piping and changes in kinetic and potential energy are neglected. The equality is only approximate and fails when heat loss is significant, heat storage is involved, or phase change is not accounted for. When phase change occurs, calculate using enthalpy differences instead.",
         "workedExample": {
-          "question": "教學假想熱交換器中，一次側質量流率為 0.40 kg·s⁻¹，比熱為 4200 J·kg⁻¹·K⁻¹，溫度由 360 K 降至 340 K。若忽略損失，熱功率及二次側流率（比熱 2100 J·kg⁻¹·K⁻¹、升溫 40 K）各為多少？",
+          "question": "In a hypothetical instructional heat exchanger, the primary-side mass flow rate is 0.40 kg·s⁻¹, its specific heat is 4200 J·kg⁻¹·K⁻¹, and its temperature drops from 360 K to 340 K. Neglecting losses, what are the heat-transfer rate and the secondary-side flow rate (specific heat 2100 J·kg⁻¹·K⁻¹, temperature rise 40 K)?",
           "steps": [
-            "一次側放熱率 Q̇ = 0.40 × 4200 × (360 − 340) = 33,600 W。",
-            "令二次側吸熱率等於 33,600 W，則 ṁ₂ = 33,600 ÷ [2100 × 40] = 0.40 kg·s⁻¹。"
+            "The primary-side heat-release rate is Q̇ = 0.40 × 4200 × (360 − 340) = 33,600 W.",
+            "Setting the secondary-side heat-absorption rate equal to 33,600 W gives ṁ₂ = 33,600 ÷ [2100 × 40] = 0.40 kg·s⁻¹."
           ],
-          "answer": "理想化熱交換器熱功率為 33.6 kW，二次側質量流率為 0.40 kg·s⁻¹；這是教學算例，不代表特定裝置性能。"
+          "answer": "The idealized heat exchanger has a heat-transfer rate of 33.6 kW and a secondary-side mass flow rate of 0.40 kg·s⁻¹. This is an instructional example and does not represent the performance of a specific device."
         }
       },
       {
-        "name": "渦輪流體焓降與軸功率模型",
+        "name": "Turbine Fluid Enthalpy-Drop and Shaft-Power Model",
         "equation": "Pₜ ≈ ηₜ ṁ (h_in − h_out)",
         "variables": [
           {
             "symbol": "Pₜ",
-            "meaning": "渦輪輸出的軸功率",
+            "meaning": "Shaft power output of the turbine",
             "unit": "W"
           },
           {
             "symbol": "ηₜ",
-            "meaning": "渦輪等熵或有效效率（0 至 1）",
-            "unit": "無因次"
+            "meaning": "Turbine isentropic or effective efficiency (0 to 1)",
+            "unit": "dimensionless"
           },
           {
             "symbol": "ṁ",
-            "meaning": "通過渦輪的工作流體質量流率",
+            "meaning": "Mass flow rate of the working fluid through the turbine",
             "unit": "kg·s⁻¹"
           },
           {
-            "symbol": "h_in、h_out",
-            "meaning": "工作流體入口、出口比焓",
+            "symbol": "h_in, h_out",
+            "meaning": "Specific enthalpy of the working fluid at the inlet and outlet",
             "unit": "J·kg⁻¹"
           }
         ],
-        "assumptions": "適用於穩態渦輪，且入口至出口的焓降主要轉為軸功；效率以理想焓降作基準。若熱損失、流速與高度變化顯著，或工質狀態與相變未正確納入，須使用完整穩流能量方程與適當物性，不能將公式當成渦輪設計依據。",
+        "assumptions": "Applies to a steady-state turbine in which the enthalpy drop from inlet to outlet is converted primarily into shaft work; efficiency is referenced to the ideal enthalpy drop. If heat loss or changes in velocity or elevation are significant, or the working-fluid state and phase change are not properly accounted for, use the full steady-flow energy equation and appropriate fluid properties. Do not use this formula as a basis for turbine design.",
         "workedExample": {
-          "question": "假想二次側工作流體以 0.25 kg·s⁻¹ 通過渦輪，比焓由 2.8×10⁶ J·kg⁻¹ 降至 2.4×10⁶ J·kg⁻¹，渦輪效率取 0.75。模型估算的軸功率為何？",
+          "question": "A hypothetical secondary-side working fluid flows through a turbine at 0.25 kg·s⁻¹. Its specific enthalpy drops from 2.8×10⁶ J·kg⁻¹ to 2.4×10⁶ J·kg⁻¹, and the turbine efficiency is 0.75. What shaft power does the model estimate?",
           "steps": [
-            "比焓降 Δh = 2.8×10⁶ − 2.4×10⁶ = 4.0×10⁵ J·kg⁻¹。",
-            "Pₜ ≈ 0.75 × 0.25 kg·s⁻¹ × 4.0×10⁵ J·kg⁻¹ = 75,000 W。"
+            "The specific enthalpy drop is Δh = 2.8×10⁶ − 2.4×10⁶ = 4.0×10⁵ J·kg⁻¹.",
+            "Pₜ ≈ 0.75 × 0.25 kg·s⁻¹ × 4.0×10⁵ J·kg⁻¹ = 75,000 W."
           ],
-          "answer": "估算軸功率為 75 kW；流率、焓值與效率都是自訂教學數值，並非實機參數。"
+          "answer": "The estimated shaft power is 75 kW. The flow rate, enthalpy values, and efficiency are instructional values selected for this example, not parameters of an actual machine."
         }
       },
       {
-        "name": "發電機旋轉功率轉換",
+        "name": "Generator Conversion of Rotational Power",
         "equation": "Pₑ = ηg τ ω",
         "variables": [
           {
             "symbol": "Pₑ",
-            "meaning": "發電機輸出的電功率",
+            "meaning": "Electrical power output of the generator",
             "unit": "W"
           },
           {
             "symbol": "ηg",
-            "meaning": "機械至電能轉換效率（0 至 1）",
-            "unit": "無因次"
+            "meaning": "Mechanical-to-electrical conversion efficiency (0 to 1)",
+            "unit": "dimensionless"
           },
           {
             "symbol": "τ",
-            "meaning": "傳入發電機軸的轉矩",
+            "meaning": "Torque transmitted to the generator shaft",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "發電機軸角速度",
-            "unit": "rad·s⁻¹（弧度為無因次）"
+            "meaning": "Angular velocity of the generator shaft",
+            "unit": "rad·s⁻¹ (radians are dimensionless)"
           }
         ],
-        "assumptions": "適用於角速度與轉矩在所考察時段近似穩定，且忽略啟動暫態；τ ω 是軸的機械功率，乘效率後才是電輸出。若轉速或負載快速變化，或電能需扣除線圈、控制與輔機耗電，須作動態及全系統能量分析；本式不保證淨電輸出為正。",
+        "assumptions": "Applies when angular velocity and torque are approximately constant over the period considered, with startup transients neglected; τ ω is the shaft's mechanical power, and multiplying by the efficiency gives the electrical output. If rotational speed or load changes rapidly, or if electrical output must be reduced by power consumed by the coils, controls, and auxiliary equipment, a dynamic and whole-system energy analysis is required. This equation does not guarantee positive net electrical output.",
         "workedExample": {
-          "question": "假想發電機在轉矩 12 N·m、角速度 100 rad·s⁻¹ 時運轉，轉換效率為 0.90。其電輸出功率模型值為何？",
+          "question": "A hypothetical generator operates at a torque of 12 N·m and an angular velocity of 100 rad·s⁻¹, with a conversion efficiency of 0.90. What electrical output power does the model predict?",
           "steps": [
-            "軸機械功率為 τω = 12 × 100 = 1200 W。",
-            "電功率 Pₑ = 0.90 × 1200 W = 1080 W。"
+            "Shaft mechanical power is τω = 12 × 100 = 1200 W.",
+            "Electrical power is Pₑ = 0.90 × 1200 W = 1080 W."
           ],
-          "answer": "模型估算電輸出為 1.08 kW；未扣除任何系統輔機耗電，數值不代表特定設備性能。"
+          "answer": "The model estimates an electrical output of 1.08 kW. No power consumed by system auxiliary equipment has been deducted, and the value does not represent the performance of a specific device."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能用觀察說出電漿核心、磁線圈、吸能包層、冷卻管、熱交換器、渦輪、發電機與反射器的不同角色。",
-        "prerequisites": "能辨認熱會使物體變暖，並知道流體可以沿管路移動。",
-        "lesson": "把核心想成能量來源，包層像接熱的外衣，冷卻劑把熱帶走。熱交換器讓熱穿過隔壁傳遞但不讓兩側流體混在一起，熱流再推動渦輪和發電機。反射器整理可見光，並不是發電熱路的一部分。",
-        "activity": "用箭頭卡片排出「核心釋能—包層吸熱—冷卻劑—熱交換器—渦輪—發電機」順序，另用不同顏色標示反射器的光路。",
-        "challenge": "指出磁線圈是約束帶電電漿而非熱源，並解釋為什麼熱交換器兩側流體不必混合也能傳熱。"
+        "level": "Elementary School",
+        "objective": "Can use observations to describe the different roles of the plasma core, magnetic coils, heat-absorbing blanket, cooling pipes, heat exchanger, turbine, generator, and reflector.",
+        "prerequisites": "Can recognize that heat warms objects and know that fluids can flow through pipes.",
+        "lesson": "Think of the core as the energy source, the blanket as an outer layer that absorbs heat, and the coolant as carrying heat away. The heat exchanger transfers heat across a separating wall without mixing the fluids on either side, and the heat flow then drives the turbine and generator. The reflector directs visible light and is not part of the heat-to-electricity pathway.",
+        "activity": "Arrange arrow cards in the sequence “core releases energy—blanket absorbs heat—coolant—heat exchanger—turbine—generator,” and use a different color to show the reflector's light path.",
+        "challenge": "Identify the magnetic coils as constraining charged plasma rather than serving as a heat source, and explain why the fluids on either side of a heat exchanger can transfer heat without mixing."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與數值代入熱交換器熱量率平衡，並追蹤從熱功率到渦輪軸功的能量變化。",
-        "prerequisites": "理解質量流率、溫差、比熱與功率的基本意義，能處理乘除及單位。",
-        "lesson": "在比熱近似固定時，流體熱功率可用 Q̇ = ṁcₚΔT 估算，流率或溫差增加會使熱功率成比例增加。熱交換器理想狀態下，一側放出的熱約等於另一側吸收的熱。工作流體進入渦輪後以焓降供出軸功，但實際轉換受到效率限制。",
-        "activity": "改變第一公式算例中的一次側溫差，逐次計算熱功率，再以熱平衡反推二次側流率，並標註 kg、K、J、W 單位。",
-        "challenge": "若二次側量得熱功率小於一次側放熱率，提出兩個可能的熱損失或量測原因，且不把差值誤認為流體混合。"
+        "level": "Middle School",
+        "objective": "Can substitute values and use proportional reasoning in the heat-exchanger heat-rate balance, and trace energy changes from heat-transfer rate to turbine shaft power.",
+        "prerequisites": "Understand the basic meanings of mass flow rate, temperature difference, specific heat, and power, and can perform multiplication and division with units.",
+        "lesson": "When specific heat is approximately constant, a fluid's heat-transfer rate can be estimated using Q̇ = ṁcₚΔT; increasing the flow rate or temperature difference increases the heat-transfer rate proportionally. Under ideal conditions, the heat released on one side of a heat exchanger is approximately equal to the heat absorbed on the other side. The working fluid supplies shaft work through its enthalpy drop as it passes through a turbine, but actual conversion is limited by efficiency.",
+        "activity": "Change the primary-side temperature difference in the first formula example, calculate the heat-transfer rate each time, then use the heat balance to determine the secondary-side flow rate. Label units of kg, K, J, and W.",
+        "challenge": "If the measured heat-transfer rate on the secondary side is less than the heat-release rate on the primary side, propose two possible causes related to heat loss or measurement, without mistaking the difference for fluid mixing."
       },
       {
-        "level": "高中",
-        "objective": "能整理焓降渦輪及轉矩—角速度發電公式，分析效率如何影響連續能量轉換。",
-        "prerequisites": "已熟悉熱功率平衡、功率單位、代數式移項，以及能量守恆概念。",
-        "lesson": "渦輪功率可由質量流率乘上有效焓降估算，效率把理想可用焓降與實際軸功聯繫起來。發電機的軸功率為 τω，輸出電功率再乘發電效率。串接各階段時，前段提供的功率是後段的能量上限；可用表格或圖表比較各段功率與損失。",
-        "activity": "使用自訂流率、焓降、轉矩與角速度建立兩組情境表，分別計算渦輪軸功和發電機電功率，畫出功率流向圖並核對單位。",
-        "challenge": "說明概念圖即使顯示發電機輸出，也不能據此宣稱系統淨發電；列出還需扣除或確認的耗能項目。"
+        "level": "High School",
+        "objective": "Can organize the enthalpy-drop turbine and torque–angular-velocity generator equations, and analyze how efficiency affects continuous energy conversion.",
+        "prerequisites": "Already familiar with heat-rate balances, units of power, rearranging algebraic expressions, and the concept of energy conservation.",
+        "lesson": "Turbine power can be estimated by multiplying mass flow rate by the effective enthalpy drop; efficiency relates the ideal available enthalpy drop to actual shaft power. Generator shaft power is τω, and electrical output power is then multiplied by generator efficiency. When stages are connected in sequence, the power supplied by an upstream stage sets an upper limit on the energy available to the next stage. Use a table or chart to compare power and losses at each stage.",
+        "activity": "Create two scenario tables using selected values for flow rate, enthalpy drop, torque, and angular velocity. Calculate the turbine shaft power and generator electrical power for each, draw a power-flow diagram, and check the units.",
+        "challenge": "Explain why a conceptual diagram showing generator output does not justify claiming that the system generates net power; list the energy-consuming items that still need to be accounted for or verified."
       },
       {
-        "level": "大學",
-        "objective": "能以穩流能量方程、向量化熱流概念及效率鏈建立簡化熱—功—電工程模型，並辨明模型邊界。",
-        "prerequisites": "具備熱力學第一定律、流體比焓、定常控制體與旋轉機械功率的基礎。",
-        "lesson": "以控制體分析包層—冷卻劑、熱交換器、渦輪及發電機，可將各段能量流寫成相容的功率平衡。熱交換器簡化式隱含無蓄熱、近似定比熱及小散熱；渦輪若流速或位能項不可忽略，需將其納入穩流能量方程。磁場約束、材料受熱與可見光反射屬不同物理子系統，不能把反射器的光學輸出併作渦輪熱功。",
-        "activity": "建立參數化控制體方程，沿熱功率鏈逐段計算輸出；以能量流向圖及效率乘積呈現結果，對比忽略散熱與加入損失項的情境。",
-        "challenge": "為一個假想熱交換器選擇控制體，說明邊界條件、穩態假設及焓差處理方式，並指出哪些未知量會使淨電功率無法由現有資料決定。"
+        "level": "University",
+        "objective": "Can use the steady-flow energy equation, vectorized heat-flow concepts, and an efficiency chain to build a simplified thermal–mechanical–electrical engineering model and identify its boundaries.",
+        "prerequisites": "Has a foundation in the first law of thermodynamics, fluid specific enthalpy, steady-state control volumes, and rotating-machine power.",
+        "lesson": "Using control-volume analysis of the blanket–coolant system, heat exchanger, turbine, and generator, the energy flows at each stage can be expressed as compatible power balances. The simplified heat-exchanger equation assumes no heat storage, approximately constant specific heat, and small heat loss. If velocity or potential-energy terms for the turbine cannot be neglected, include them in the steady-flow energy equation. Magnetic confinement, material heating, and visible-light reflection belong to different physical subsystems; the reflector's optical output must not be counted as turbine thermal power.",
+        "activity": "Build parameterized control-volume equations and calculate outputs stage by stage along the heat-power chain. Present the results with an energy-flow diagram and the product of efficiencies, and compare cases that neglect heat loss with cases that include loss terms.",
+        "challenge": "Choose a control volume for a hypothetical heat exchanger, explain its boundary conditions, steady-state assumptions, and treatment of enthalpy differences, and identify which unknowns prevent the net electrical power from being determined from the available data."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法與系統辨識思考概念能量鏈模型的尺度效應、參數敏感度及可觀測性。",
-        "prerequisites": "熟悉傳熱與熱力學控制體，並能使用微分方程、數值計算及基本統計估計。",
-        "lesson": "可用能量守恆殘差、效率與無因次溫差等量組織不同尺度的模型比較，但必須先界定參考尺度和邊界條件。非穩態熱容、流量變化與渦輪轉動慣量可形成耦合常微分方程，再以數值積分探索暫態。系統辨識需以可觀測輸入輸出資料估計參數，不能把教學概念模型中的假設值當成實測特性。",
-        "activity": "對一個明確標示為合成資料的簡化熱交換器—渦輪模型執行參數掃描，計算能量平衡殘差，並檢查不同參數組是否產生近似相同輸出。",
-        "challenge": "提出一種能區分熱交換器散熱與渦輪效率變化的量測配置，討論參數可辨識條件與模型失配風險。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system-identification concepts to examine scale effects, parameter sensitivity, and observability in a conceptual energy-chain model.",
+        "prerequisites": "Familiar with heat transfer and thermodynamic control volumes, and able to use differential equations, numerical computation, and basic statistical estimation.",
+        "lesson": "Energy-conservation residuals, efficiency, and dimensionless temperature differences can be used to organize comparisons between models at different scales, but the reference scale and boundary conditions must first be defined. Transient heat capacity, flow-rate changes, and turbine rotational inertia can form coupled ordinary differential equations, which can then be numerically integrated to explore transient behavior. System identification requires observable input-output data to estimate parameters; assumed values in an instructional conceptual model must not be treated as measured characteristics.",
+        "activity": "Perform a parameter sweep on a simplified heat-exchanger–turbine model explicitly labeled as using synthetic data, calculate the energy-balance residual, and check whether different parameter sets produce approximately the same outputs.",
+        "challenge": "Propose a measurement configuration that can distinguish heat loss from the heat exchanger from changes in turbine efficiency, and discuss parameter identifiability conditions and the risk of model mismatch."
       },
       {
-        "level": "博士",
-        "objective": "能界定人工太陽概念模型中可檢驗的研究問題，設計可重現的實驗或模擬驗證，並量化不確定度及外推限制。",
-        "prerequisites": "具備多物理能量系統建模、實驗設計、參數估計與不確定度傳播的研究能力。",
-        "lesson": "研究方向可包括熱交換器非穩態耦合、材料熱負荷與模型階層化、磁約束系統輔機耗電如何影響淨能量平衡，或反射器光學支路如何獨立量測。可將熱量率與渦輪／發電模型作為可檢驗子模型，預先界定觀測量、控制條件及能量閉合標準。應以校準、重複試驗、敏感度與不確定度傳播呈現結果，並清楚說明教學模型不可直接外推為可建造裝置或商業性能。",
-        "activity": "自行選定一項子系統研究問題，撰寫假設與可否證預測，設計合成或安全的桌上級驗證資料流程，並建立含量測誤差的能量平衡及不確定度預算。",
-        "challenge": "比較至少兩種合理模型結構或實驗辨識策略，提出如何處理結構不確定性、參數相關性與負結果，並指出可能延伸的新研究問題；研究路徑可依問題選擇，不限單一方向。"
+        "level": "Doctoral Level",
+        "objective": "Can define testable research questions for a conceptual Artificial Sun model, design reproducible experimental or simulation validation, and quantify uncertainty and the limits of extrapolation.",
+        "prerequisites": "Research capability in multiphysics energy-system modeling, experimental design, parameter estimation, and uncertainty propagation.",
+        "lesson": "Research directions may include transient coupling in heat exchangers, material thermal loads and model hierarchies, how auxiliary power consumption in magnetic-confinement systems affects the net energy balance, or how a reflector optical branch can be measured independently. Heat-transfer rates and turbine/generator models can be treated as testable submodels, with observables, control conditions, and energy-closure criteria defined in advance. Present results using calibration, repeated trials, sensitivity analysis, and uncertainty propagation, and clearly explain that a teaching model cannot be directly extrapolated to a buildable device or commercial performance.",
+        "activity": "Select a subsystem research question independently, formulate hypotheses and falsifiable predictions, design a synthetic or safe benchtop validation data workflow, and establish an energy balance that includes measurement errors and an uncertainty budget.",
+        "challenge": "Compare at least two plausible model structures or experimental identification strategies, propose how to address structural uncertainty, parameter correlations, and negative results, and identify potential new research questions to pursue. The research path may be chosen according to the question and is not limited to a single direction."
       }
     ]
   }

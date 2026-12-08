@@ -1,15 +1,15 @@
 {
   "id": "6-11",
   "chapter": 6,
-  "chapterTitle": "戰爭機械",
-  "name": "無人飛行載具",
-  "detail": "以抽象、非功能性的概念工程外觀，展示無人飛行載具的機身、升力面、推進外罩、感測器外殼、通訊天線、能源艙、起落支架與安全隔離艙。模型僅說明一般飛行、感測、通訊與承載概念，不含可操作的控制或武器系統。",
-  "modelFamily": "固定翼無人飛行載具—安全系統示意",
-  "designStatus": "安全示意模型",
+  "chapterTitle": "War machinery",
+  "name": "Unmanned aerial vehicle",
+  "detail": "An abstract, nonfunctional conceptual engineering model showing the fuselage, lifting surfaces, propulsion housing, sensor enclosure, communication antenna, energy compartment, landing supports, and safety isolation compartment of an unmanned aerial vehicle. The model illustrates only general concepts of flight, sensing, communication, and payload support; it contains no operable control or weapon systems.",
+  "modelFamily": "Fixed-Wing Unmanned Aerial Vehicle—Safety Systems Schematic",
+  "designStatus": "Safety Schematic Model",
   "parts": [
     {
       "id": "fuselage",
-      "label": "中央機身",
+      "label": "Central Fuselage",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#596B78",
-      "function": "承載各外部模組並提供整體結構連接；以封閉外殼表示，不呈現可組裝的內部機構。"
+      "function": "Supports the external modules and provides overall structural connections; represented by a sealed shell, with no buildable internal mechanisms shown."
     },
     {
       "id": "wing",
-      "label": "固定翼升力面",
+      "label": "Fixed-Wing Lifting Surface",
       "geometry": "wing",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#78909C",
-      "function": "前進時以翼面與氣流作用產生主要升力；左右翼面對稱連接於機身。"
+      "function": "During forward motion, the wing surface interacts with the airflow to generate the primary lift; the left and right wings are symmetrically attached to the fuselage."
     },
     {
       "id": "propulsion",
-      "label": "推進外罩",
+      "label": "Propulsion Housing",
       "geometry": "cylinder",
       "position": [
         1.5,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#D38B46",
-      "function": "以封閉外罩表示提供前進推力的推進單元；不顯示內部構造或可操作細節。"
+      "function": "A sealed housing representing a propulsion unit that provides forward thrust; no internal construction or operable details are shown."
     },
     {
       "id": "sensor",
-      "label": "環境感測外殼",
+      "label": "Environmental Sensor Enclosure",
       "geometry": "sphere",
       "position": [
         -0.95,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#5BA7A7",
-      "function": "抽象表示非武器性環境感測器，接收周遭狀態資訊供系統監測；不涉及瞄準或目標追蹤。"
+      "function": "An abstract representation of non-weapon environmental sensors that receive information about surrounding conditions for system monitoring; it does not involve aiming or target tracking."
     },
     {
       "id": "antenna",
-      "label": "通訊天線罩",
+      "label": "Communication Antenna Cover",
       "geometry": "rod",
       "position": [
         0.15,
@@ -115,11 +115,11 @@
         0.8
       ],
       "color": "#E6C85C",
-      "function": "表示載具與外部站點交換一般狀態資料的通訊介面；不指定頻率、鏈路參數或控制方法。"
+      "function": "Represents a communication interface for exchanging general status data between the vehicle and external stations; no frequencies, link parameters, or control methods are specified."
     },
     {
       "id": "energy",
-      "label": "能源艙外殼",
+      "label": "Energy Compartment Shell",
       "geometry": "box",
       "position": [
         -0.15,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#68A878",
-      "function": "以封閉艙體抽象表示能源儲存模組，為推進與感測通訊等一般負載提供能量；不呈現電路或接線。"
+      "function": "An abstract representation of an energy storage module in a sealed compartment, supplying energy to general loads such as propulsion, sensing, and communication; no circuits or wiring are shown."
     },
     {
       "id": "landing",
-      "label": "起落支架",
+      "label": "Landing Supports",
       "geometry": "rod",
       "position": [
         0,
@@ -159,11 +159,11 @@
         0.75
       ],
       "color": "#A6A6A6",
-      "function": "支撐機身並在地面停放或接觸時承受載荷；以簡化支架表示，不作尺寸或承載規格承諾。"
+      "function": "Support the fuselage and bear loads when the vehicle is parked or contacts the ground; represented by simplified supports, with no dimensions or load ratings implied."
     },
     {
       "id": "safetyPod",
-      "label": "隔離承載艙",
+      "label": "Isolation and Payload Compartment",
       "geometry": "capsule",
       "position": [
         0.75,
@@ -181,21 +181,21 @@
         -0.65
       ],
       "color": "#C87575",
-      "function": "以中性封閉艙體表示一般設備的隔離與承載概念；不可運作，不代表任何武器、彈藥或爆炸物模組。"
+      "function": "A neutral, sealed compartment representing the general concept of isolating and carrying equipment; it is non-operational and does not represent any weapon, ammunition, or explosive module."
     }
   ],
   "energyPath": [
-    "能源艙以抽象能量供應關係支援推進單元及一般感測、通訊負載。",
-    "推進單元對周遭空氣施加作用，形成前進推力；載具前進後，固定翼與氣流作用產生升力。",
-    "感測器接收一般環境狀態，形成非武器性狀態資訊。",
-    "通訊天線罩表示狀態資訊可與外部站點交換；此處不描述操控鏈路或導引功能。",
-    "機身承載各外部模組，起落支架將停放或接地時的載荷傳至地面；隔離承載艙僅表示安全隔離概念。"
+    "The energy compartment supports the propulsion unit and general sensing and communication loads through an abstract energy-supply relationship.",
+    "The propulsion unit acts on the surrounding air to generate forward thrust; as the vehicle moves forward, the fixed wings interact with the airflow to generate lift.",
+    "Sensors receive general environmental conditions and produce non-weapon status information.",
+    "The communication antenna cover represents the exchange of status information with external stations; control links or guidance functions are not described here.",
+    "The fuselage supports the external modules, and the landing supports transmit loads to the ground when the vehicle is parked or on the ground; the isolation and payload compartment represents only the concept of safety isolation."
   ],
-  "principle": "固定翼載具的飛行依賴推力與升力的因果配合：推進單元提供前進推力，使翼面相對氣流運動；翼面與氣流的壓力分布及動量改變形成升力，機身則承載並連接外部模組。能源供應支持推進與一般感測、通訊負載；感測器取得環境狀態，通訊介面用抽象訊號交換表示資訊流。接地時起落支架承受並傳遞載荷。本模型是安全示意，不代表特定實際機型，也不包含武器功能、導引、瞄準或可組裝內部設計。",
+  "principle": "Flight of a fixed-wing vehicle depends on the causal interplay of thrust and lift: the propulsion unit provides forward thrust, moving the wing surfaces relative to the airflow; the pressure distribution and momentum change resulting from the interaction between the wing surfaces and airflow generate lift, while the fuselage supports and connects the external modules. The energy supply supports propulsion and general sensing and communication loads; sensors obtain environmental conditions, and the communication interface uses abstract signals to represent information flow. On the ground, the landing supports bear and transmit loads. This is a safety schematic, not a representation of a specific real aircraft, and it includes no weapon functions, guidance, aiming, or buildable internal design.",
   "animationStages": [
     {
-      "title": "能源與系統待命",
-      "explanation": "以能源艙作為能量來源示意；一般感測器開始取得環境狀態，通訊介面呈現狀態訊號交換。",
+      "title": "Energy and System Standby",
+      "explanation": "The energy compartment is shown as the energy source; general sensors begin obtaining environmental conditions, and the communication interface displays status-signal exchange.",
       "activeParts": [
         "energy",
         "sensor",
@@ -204,8 +204,8 @@
       ]
     },
     {
-      "title": "推力建立與前進",
-      "explanation": "推進外罩以低幅度旋轉提示推力來源；載具沿機身縱向前進，表示推力促成相對氣流。",
+      "title": "Thrust Buildup and Forward Motion",
+      "explanation": "Low-amplitude rotation of the propulsion housing indicates the source of thrust; the vehicle moves forward along the fuselage's longitudinal axis, illustrating how thrust produces relative airflow.",
       "activeParts": [
         "propulsion",
         "fuselage",
@@ -213,8 +213,8 @@
       ]
     },
     {
-      "title": "翼面產生升力",
-      "explanation": "前進氣流作用於固定翼，升力方向向上；機身保持承載，各外部模組隨載具共同運動。",
+      "title": "Lift Generated by the Wing Surfaces",
+      "explanation": "Forward airflow acts on the fixed wings, with lift directed upward; the fuselage continues to support the modules, and all external modules move together with the vehicle.",
       "activeParts": [
         "wing",
         "fuselage",
@@ -222,8 +222,8 @@
       ]
     },
     {
-      "title": "狀態回報與地面承載",
-      "explanation": "感測狀態經通訊介面作抽象回報；載具停止示意後由起落支架承載，隔離承載艙保持封閉且不可運作。",
+      "title": "Status Reporting and Ground Support",
+      "explanation": "Sensor status is reported abstractly through the communication interface; after the vehicle is shown stopping, the landing supports bear its load, while the isolation and payload compartment remains sealed and non-operational.",
       "activeParts": [
         "sensor",
         "antenna",
@@ -301,170 +301,170 @@
     "safetyPod"
   ],
   "learningObjectives": [
-    "辨認機身、固定翼、推進外罩、感測器、通訊介面、能源艙與起落支架各自的系統級功能。",
-    "說明能源供應、推力形成、相對氣流與翼面升力之間的因果關係。",
-    "區分環境感測與一般通訊的資訊流，並理解封閉隔離艙在本模型中僅為非功能性安全示意。"
+    "Identify the system-level functions of the fuselage, fixed wings, propulsion housing, sensors, communication interface, energy compartment, and landing supports.",
+    "Explain the causal relationship between energy supply, thrust generation, relative airflow, and lift from the wing surfaces.",
+    "Distinguish the information flows for environmental sensing and general communication, and understand that the sealed isolation compartment is only a nonfunctional safety schematic in this model."
   ],
-  "studyQuestion": "若載具具有能源供應但沒有前進推力，固定翼為何不能僅憑靜止狀態維持此模型所示的前進飛行？請依序說明推力、相對氣流與升力的因果關係，並指出感測器與通訊天線在資訊流中的不同角色。",
-  "caveat": "此模型為非功能性安全示意，依一般固定翼飛行與系統概念抽象建構，不代表特定已存在的無人飛行載具或經驗證設計。推進外罩、能源艙、感測器與通訊介面均不含可操作內部細節；隔離承載艙不可運作，且不代表武器、彈藥或爆炸物。不得由此模型推定製造、組裝或操作方式。",
+  "studyQuestion": "If a vehicle has an energy supply but no forward thrust, why can its fixed wings not maintain the forward flight shown in this model while it is stationary? Explain the causal relationship between thrust, relative airflow, and lift in sequence, and identify the different roles of the sensors and communication antenna in the information flow.",
+  "caveat": "This model is a nonfunctional safety schematic, constructed abstractly based on general fixed-wing flight and systems concepts. It does not represent a specific existing unmanned aerial vehicle or a validated design. The propulsion housing, energy compartment, sensors, and communication interface contain no operable internal details; the isolation and payload compartment is non-operational and does not represent weapons, ammunition, or explosives. Do not infer manufacturing, assembly, or operating methods from this model.",
   "mathCourse": {
     "id": "6-11",
-    "title": "無人飛行載具",
+    "title": "Unmanned aerial vehicle",
     "equations": [
       {
-        "name": "固定翼升力的簡化模型",
+        "name": "A simplified model of fixed-wing lift",
         "equation": "L = ½ ρv²SC_L",
         "variables": [
           {
             "symbol": "L",
-            "meaning": "翼面合成升力",
+            "meaning": "Resultant lift on the wing surface",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "空氣密度",
+            "meaning": "Air density",
             "unit": "kg/m³"
           },
           {
             "symbol": "v",
-            "meaning": "翼面相對氣流速度",
+            "meaning": "Air velocity relative to the wing surface",
             "unit": "m/s"
           },
           {
             "symbol": "S",
-            "meaning": "參考翼面積",
+            "meaning": "Reference wing area",
             "unit": "m²"
           },
           {
             "symbol": "C_L",
-            "meaning": "升力係數，依翼型與流況而變的無因次量",
+            "meaning": "Lift coefficient, a dimensionless quantity that varies with airfoil shape and flow conditions",
             "unit": "1"
           }
         ],
-        "assumptions": "將氣流視為連續且近似均勻，採用準定常、低速且未失速的簡化氣動模型；升力係數視為給定。紊流、顯著可壓縮效應、失速、地面效應或快速非定常運動時，此式不足以精確描述。此處只作一般物理教學，不能據此推定任何實機性能。",
+        "assumptions": "Treat the airflow as continuous and approximately uniform, and use a simplified aerodynamic model that is quasi-steady, low-speed, and below stall; take the lift coefficient as given. This equation is not sufficient to describe the flow accurately in cases of turbulence, significant compressibility effects, stall, ground effect, or rapid unsteady motion. This is for general physics education only and cannot be used to infer the performance of any real vehicle.",
         "workedExample": {
-          "question": "假設一個抽象翼面在均勻氣流中有 ρ = 1.20 kg/m³、v = 10.0 m/s、S = 0.20 m²、C_L = 0.50，簡化模型估算的升力是多少？",
+          "question": "Suppose an abstract wing surface in a uniform airflow has ρ = 1.20 kg/m³, v = 10.0 m/s, S = 0.20 m², and C_L = 0.50. What lift does the simplified model estimate?",
           "steps": [
-            "先計算動壓：½ρv² = 0.5 × 1.20 × (10.0)² = 60.0 N/m²。",
-            "代入翼面積與係數：L = 60.0 × 0.20 × 0.50 = 6.00 N。"
+            "First calculate the dynamic pressure: ½ρv² = 0.5 × 1.20 × (10.0)² = 60.0 N/m².",
+            "Substitute the wing area and coefficient: L = 60.0 × 0.20 × 0.50 = 6.00 N."
           ],
-          "answer": "升力估算為 6.00 N；這是自訂教學例題，不代表特定載具數值。"
+          "answer": "The estimated lift is 6.00 N; this is a constructed teaching example and does not represent the value for any specific vehicle."
         }
       },
       {
-        "name": "垂直方向的牛頓第二定律",
+        "name": "Newton’s second law in the vertical direction",
         "equation": "L − mg = ma_z",
         "variables": [
           {
             "symbol": "L",
-            "meaning": "向上的氣動升力",
+            "meaning": "Upward aerodynamic lift",
             "unit": "N"
           },
           {
             "symbol": "m",
-            "meaning": "載具總質量",
+            "meaning": "Total mass of the vehicle",
             "unit": "kg"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Gravitational acceleration",
             "unit": "m/s²"
           },
           {
             "symbol": "a_z",
-            "meaning": "垂直向上為正的加速度",
+            "meaning": "Acceleration, positive in the vertically upward direction",
             "unit": "m/s²"
           }
         ],
-        "assumptions": "將載具視為質點或只考慮整體垂直平移，向上取正，並把升力與重量視為主要垂直外力；地面接觸、垂直氣流、其他垂直作用力或姿態與升力方向顯著不一致時，需加入相應力項或改用向量模型。",
+        "assumptions": "Treat the vehicle as a point mass, or consider only its overall vertical translation, with upward defined as positive and lift and weight treated as the primary external forces in the vertical direction. If there is ground contact, vertical airflow, other vertical forces, or a significant mismatch between the vehicle’s attitude and the direction of lift, include the relevant force terms or use a vector model.",
         "workedExample": {
-          "question": "一個抽象模型的質量為 0.80 kg，某瞬間升力為 8.80 N，取 g = 9.80 m/s²，求垂直加速度。",
+          "question": "An abstract model has a mass of 0.80 kg and a lift of 8.80 N at a particular instant. Using g = 9.80 m/s², find the vertical acceleration.",
           "steps": [
-            "重量為 mg = 0.80 × 9.80 = 7.84 N。",
-            "由 a_z = (L − mg)/m，得到 a_z = (8.80 − 7.84)/0.80 = 1.20 m/s²。"
+            "The weight is mg = 0.80 × 9.80 = 7.84 N.",
+            "From a_z = (L − mg)/m, we obtain a_z = (8.80 − 7.84)/0.80 = 1.20 m/s²."
           ],
-          "answer": "垂直加速度為 1.20 m/s²，方向向上；數值僅為自訂教學例題。"
+          "answer": "The vertical acceleration is 1.20 m/s², directed upward; this value is only for a constructed teaching example."
         }
       },
       {
-        "name": "能源消耗的功率—時間關係",
+        "name": "The power–time relationship for energy consumption",
         "equation": "E = PΔt",
         "variables": [
           {
             "symbol": "E",
-            "meaning": "所消耗或供應的能量",
+            "meaning": "Energy consumed or supplied",
             "unit": "J"
           },
           {
             "symbol": "P",
-            "meaning": "平均功率",
+            "meaning": "Average power",
             "unit": "W"
           },
           {
             "symbol": "Δt",
-            "meaning": "能量供應的時間間隔",
+            "meaning": "Time interval over which energy is supplied",
             "unit": "s"
           }
         ],
-        "assumptions": "假設時間區間內平均功率可視為常數，並忽略能源轉換損耗、儲能裝置放電特性及各負載功率變化；若功率隨時間改變，應使用 E = ∫P(t)dt，亦不能把理想計算直接當作實際續航時間。",
+        "assumptions": "Assume that average power can be treated as constant over the time interval, and ignore energy-conversion losses, the discharge characteristics of energy-storage devices, and changes in the power drawn by different loads. If power varies with time, use E = ∫P(t)dt instead; ideal calculations also cannot be taken directly as actual operating time.",
         "workedExample": {
-          "question": "一個假想的感測與通訊負載在 12 s 內平均消耗 3.0 W，估算這段時間使用的能量。",
+          "question": "A hypothetical sensing and communications load consumes an average of 3.0 W over 12 s. Estimate the energy used during this period.",
           "steps": [
-            "確認單位：1 W = 1 J/s，因此用 E = PΔt。",
-            "計算 E = 3.0 J/s × 12 s = 36 J。"
+            "Check the units: 1 W = 1 J/s, so use E = PΔt.",
+            "Calculate E = 3.0 J/s × 12 s = 36 J."
           ],
-          "answer": "能量為 36 J；此例只說明抽象負載的能量帳，不代表設備規格。"
+          "answer": "The energy is 36 J; this example illustrates the energy accounting for an abstract load only and does not represent equipment specifications."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依模型辨認機身、固定翼、推進外罩、感測器、通訊天線罩、能源艙與起落支架，並用日常語言說明它們各自的概念功能。",
-        "prerequisites": "能觀察物體受力與移動，並理解上、下、前、後等方向。",
-        "lesson": "先觀察固定翼、機身與推進外罩，說明推進造成前進、前進氣流作用於翼面而產生向上升力。再比較能源艙提供能量、感測器取得環境狀態、天線罩表示一般資訊交換；起落支架則在接地時支撐機身。隔離承載艙只代表封閉隔離概念，不是可運作裝置。",
-        "activity": "用紙卡標出示意模型各部件，並以箭頭畫出能源供應、感測資訊、一般通訊與推力—氣流—升力的不同關係。",
-        "challenge": "假設模型只有能源艙而沒有前進推力，口頭說明為何固定翼不能只靠靜止翼面維持此處所示的前進飛行，並指出感測器與天線罩的角色差異。"
+        "level": "Elementary School",
+        "objective": "Can identify the fuselage, fixed wings, propulsion shroud, sensors, communications antenna cover, energy compartment, and landing supports in a model, and explain their conceptual functions in everyday language.",
+        "prerequisites": "Can observe forces acting on objects and their motion, and understand directions such as up, down, forward, and backward.",
+        "lesson": "First observe the fixed wings, fuselage, and propulsion shroud, and explain that propulsion causes forward motion, while airflow from that motion acts on the wing surfaces to generate upward lift. Then compare the functions of the energy compartment, which supplies energy; the sensors, which obtain information about the environment; and the antenna cover, which represents general information exchange. The landing supports support the fuselage when it is on the ground. The isolated payload compartment represents only the concept of isolation; it is not a functional device.",
+        "activity": "Use paper cards to label each part of the schematic model, and draw arrows to show the different relationships for energy supply, sensing information, general communications, and thrust–airflow–lift.",
+        "challenge": "Suppose the model has an energy compartment but no forward thrust. Explain verbally why a fixed wing cannot maintain the forward flight shown here using only a stationary wing surface, and identify the difference between the roles of the sensors and the antenna cover."
       },
       {
-        "level": "國中",
-        "objective": "能以比例關係解釋簡化升力式中速度、翼面積與升力係數的影響，並代入數值計算升力及能量。",
-        "prerequisites": "理解質量、力、速度、面積與功率的基本概念，能使用平方運算及 SI 單位。",
-        "lesson": "認識 L = ½ρv²SC_L，當其他量固定時，升力與空氣密度、翼面積及升力係數成正比，與速度平方成正比。用 L − mg = ma_z 連結升力與整體垂直運動，並用 E = PΔt 記錄能源艙支援負載的能量帳。這些式子是有條件的簡化模型，不是實機規格或操作指南。",
-        "activity": "使用題目提供的自訂數值分別將 v 加倍、S 加倍，比較模型升力的比例變化，並為每個計算標上單位。",
-        "challenge": "在不改動其他量的前提下，解釋速度加倍為何使簡化升力變為四倍，並指出真實氣流不一定能維持相同升力係數。"
+        "level": "Middle School",
+        "objective": "Can explain the effects of velocity, wing area, and lift coefficient in the simplified lift equation using proportional relationships, and substitute values to calculate lift and energy.",
+        "prerequisites": "Understands the basic concepts of mass, force, velocity, area, and power, and can use squaring operations and SI units.",
+        "lesson": "Learn L = ½ρv²SC_L: with other quantities held constant, lift is directly proportional to air density, wing area, and lift coefficient, and proportional to the square of velocity. Use L − mg = ma_z to connect lift with overall vertical motion, and use E = PΔt to account for the energy supplied by the energy compartment to the loads. These equations are conditional simplified models, not real-world specifications or operating instructions.",
+        "activity": "Using the constructed values provided in the problem, separately double v and S, compare the proportional changes in model lift, and label the units for each calculation.",
+        "challenge": "Assuming all other quantities remain unchanged, explain why doubling the velocity makes simplified-model lift four times as large, and note that real airflow may not maintain the same lift coefficient."
       },
       {
-        "level": "高中",
-        "objective": "能以代數整理升力與垂直力平衡模型，繪製變數關係圖，並從圖表解讀模型假設的限制。",
-        "prerequisites": "能操作比例、平方函數與一次方程，具備向量方向和牛頓第二定律的基本認識。",
-        "lesson": "將升力式寫成 L 對 v² 的線性關係，若 ρ、S、C_L 固定，圖線斜率為 ½ρSC_L。再以 L − mg = ma_z 判讀升力小於、等於或大於重量時的垂直加速度方向。能源帳 E = PΔt 則可用於比較不同平均負載下的能量需求，不能直接等同實際續航表現。",
-        "activity": "用一組自訂的速度資料計算 v² 與模型升力，繪製 L 對 v² 圖，並以直線斜率討論翼面參數在假設不變時的合併影響。",
-        "challenge": "若觀測圖線在較大速度區間不再呈線性，提出至少兩個可能原因，例如升力係數變動或流況偏離準定常假設，並說明需要哪些額外觀測。"
+        "level": "High School",
+        "objective": "Can rearrange the lift and vertical force-balance models algebraically, plot relationships between variables, and interpret the limitations of the model assumptions from graphs.",
+        "prerequisites": "Can work with proportions, quadratic functions, and linear equations, and has a basic understanding of vector direction and Newton’s second law.",
+        "lesson": "Write the lift equation as a linear relationship between L and v². If ρ, S, and C_L are fixed, the slope of the line is ½ρSC_L. Then use L − mg = ma_z to determine the direction of vertical acceleration when lift is less than, equal to, or greater than weight. The energy accounting equation E = PΔt can be used to compare energy requirements under different average loads, but cannot be equated directly with actual endurance.",
+        "activity": "Use a set of constructed velocity data to calculate v² and model lift, plot L against v², and use the slope of the straight line to discuss the combined effect of the wing parameters when the assumptions remain unchanged.",
+        "challenge": "If the observed graph is no longer linear at higher velocities, propose at least two possible reasons, such as a change in lift coefficient or flow conditions departing from the quasi-steady assumption, and explain what additional observations would be needed."
       },
       {
-        "level": "大學",
-        "objective": "能將升力、重力與加速度視為向量化的工程模型，理解準定常近似，並以能量守恆觀點整理系統負載。",
-        "prerequisites": "熟悉微積分入門、向量、牛頓定律、功率與能量單位，並能進行量綱檢查。",
-        "lesson": "將垂直方向方程視為牛頓第二定律在選定座標軸上的投影；若載具姿態改變，應把升力投影到垂直軸，而不能一律假設升力垂直向上。升力關係源於流場與翼面作用的合成效應，準定常係數模型省略了流場細節。當功率隨時間改變時，以 E = ∫P(t)dt 描述能源艙對推進與一般感測、通訊負載的能量供應。",
-        "activity": "建立一份抽象系統方塊圖，把能源供應、推進、翼面受流、感測與通訊分開；針對各方程進行量綱檢查並標示被忽略的作用。",
-        "challenge": "提出一個簡化的垂直動力學模型，說明若升力方向傾斜或出現垂直氣流，原本的 L − mg = ma_z 需如何修正，並界定可用的觀測量。"
+        "level": "University",
+        "objective": "Can treat lift, gravity, and acceleration as vector-based engineering models, understand the quasi-steady approximation, and account for system loads from an energy-conservation perspective.",
+        "prerequisites": "Is familiar with introductory calculus, vectors, Newton’s laws, and power and energy units, and can perform dimensional checks.",
+        "lesson": "Treat the vertical equation as the projection of Newton’s second law onto a chosen coordinate axis. If the vehicle’s attitude changes, project lift onto the vertical axis rather than always assuming that lift acts vertically upward. The lift relationship arises from the combined effects of the flow field and the wing surface; the quasi-steady coefficient model omits details of the flow field. When power varies with time, use E = ∫P(t)dt to describe the energy supplied by the energy compartment to propulsion and general sensing and communications loads.",
+        "activity": "Create an abstract system block diagram that separates energy supply, propulsion, airflow over the wing, sensing, and communications. Perform dimensional checks on each equation and identify the effects that have been neglected.",
+        "challenge": "Propose a simplified vertical dynamics model, explain how L − mg = ma_z needs to be modified if the lift direction is tilted or vertical airflow is present, and define the observable quantities that can be used."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法與系統辨識檢驗簡化氣動及能源模型在明確範圍內的適用性。",
-        "prerequisites": "具備流體力學、微分方程、數值分析與基礎實驗設計知識，能理解模型參數與測量誤差。",
-        "lesson": "比較不同流況的雷諾數 Re = ρvℓ/μ，理解幾何尺度與黏滯效應可能影響升力係數，因而限制單一 C_L 假設。可用數值積分處理隨時間變化的升力、垂直加速度與功率，但需檢查步長、邊界條件及參數敏感度。系統辨識應明確區分由資料估計的參數與預先假設的模型結構，並以殘差檢查失配。",
-        "activity": "對一組明確標示為合成的升力—速度資料，擬合簡化 L 對 v² 模型，檢查殘差、參數相關性及不同區段的模型穩健性。",
-        "challenge": "設計一項非特定設備的模型驗證研究，說明如何控制或記錄流況、翼面尺度與量測誤差，並比較準定常模型與包含時間變化項的候選模型。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to assess the applicability of simplified aerodynamic and energy models within a clearly defined range.",
+        "prerequisites": "Has knowledge of fluid mechanics, differential equations, numerical analysis, and basic experimental design, and understands model parameters and measurement error.",
+        "lesson": "Compare Reynolds numbers for different flow conditions using Re = ρvℓ/μ, and understand that geometric scale and viscous effects may influence the lift coefficient, thereby limiting the assumption of a single C_L. Numerical integration can be used to handle lift, vertical acceleration, and power that vary with time, but the step size, boundary conditions, and parameter sensitivity must be checked. System identification should clearly distinguish parameters estimated from data from the assumed model structure, and use residuals to check for model mismatch.",
+        "activity": "Fit the simplified L-versus-v² model to a set of clearly labeled synthetic lift–velocity data, and check the residuals, parameter correlations, and model robustness across different ranges.",
+        "challenge": "Design a model-validation study that does not involve any specific equipment. Explain how to control or record flow conditions, wing dimensions, and measurement error, and compare the quasi-steady model with candidate models that include time-varying terms."
       },
       {
-        "level": "博士",
-        "objective": "能界定固定翼升力、整體載荷與能源模型尚未解決的研究問題，提出可反駁的假設及透明的驗證方法。",
-        "prerequisites": "具備高階流體力學、統計推論、實驗方法與不確定度傳播背景，並能批判性評估模型適用範圍。",
-        "lesson": "研究可從準定常升力係數在非定常流況下的失效機制切入，或分析結構彈性、流場與整體運動耦合後，簡化垂直力平衡何時不足。對能源系統則可研究負載變化與轉換損耗如何影響以平均功率估算能量的偏差。博士研究可延伸至上述任一方向或其他可檢驗議題，並非唯一學習或研究路徑。",
-        "activity": "撰寫一頁研究計畫摘要，列出研究問題、可反駁假設、觀測量、候選模型、基準模型、驗證資料與不確定度預算。",
-        "challenge": "提出一套能區分係數變化、非定常效應與量測偏差的實驗或資料分析方案；交代重複測量、校正、誤差傳播、模型選擇準則與外推限制，且不宣稱研究結果可直接代表特定實機。"
+        "level": "Doctoral Level",
+        "objective": "Can define unresolved research questions in fixed-wing lift, overall loads, and energy models, and propose falsifiable hypotheses and transparent validation methods.",
+        "prerequisites": "Has a background in advanced fluid mechanics, statistical inference, experimental methods, and uncertainty propagation, and can critically assess the scope of model applicability.",
+        "lesson": "Research could begin by examining the failure mechanisms of quasi-steady lift coefficients under unsteady flow conditions, or by analyzing when simplified vertical force balance is inadequate after coupling structural elasticity, the flow field, and overall motion. For energy systems, research could examine how load variations and conversion losses affect the bias in estimating energy from average power. Doctoral research may extend in any of these directions or address other testable questions; these are not the only paths for learning or research.",
+        "activity": "Write a one-page research proposal abstract listing the research question, falsifiable hypothesis, observables, candidate models, baseline model, validation data, and uncertainty budget.",
+        "challenge": "Propose an experimental or data-analysis plan that can distinguish changes in coefficients, unsteady effects, and measurement bias. Explain repeated measurements, calibration, error propagation, model-selection criteria, and extrapolation limits, without claiming that the research results can directly represent a particular full-scale aircraft."
       }
     ]
   }

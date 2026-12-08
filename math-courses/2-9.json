@@ -1,113 +1,161 @@
 {
   "id": "2-9",
-  "title": "計步器",
+  "title": "Pedometer",
   "equations": [
     {
-      "name": "外殼加速度激勵的相對位移模型",
+      "name": "Relative-Displacement Model with Casing Acceleration Excitation",
       "equation": "m ẍ + c ẋ + k x = −m a₍case₎(t)",
       "variables": [
-        { "symbol": "m", "meaning": "擺錘等效質量", "unit": "kg" },
-        { "symbol": "x", "meaning": "擺錘相對外殼的位移", "unit": "m" },
-        { "symbol": "c", "meaning": "等效黏滯阻尼係數", "unit": "N·s/m" },
-        { "symbol": "k", "meaning": "等效回復剛度", "unit": "N/m" },
-        { "symbol": "a₍case₎", "meaning": "外殼沿擺錘主要運動方向的加速度", "unit": "m/s²" }
+        {
+          "symbol": "m",
+          "meaning": "Equivalent Pendulum Mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "x",
+          "meaning": "Displacement of the Pendulum Relative to the Casing",
+          "unit": "m"
+        },
+        {
+          "symbol": "c",
+          "meaning": "Equivalent Viscous Damping Coefficient",
+          "unit": "N·s/m"
+        },
+        {
+          "symbol": "k",
+          "meaning": "Equivalent Restoring Stiffness",
+          "unit": "N/m"
+        },
+        {
+          "symbol": "a₍case₎",
+          "meaning": "Acceleration of the Casing Along the Pendulum’s Primary Direction of Motion",
+          "unit": "m/s²"
+        }
       ],
-      "assumptions": "將擺錘在平衡位置附近的運動等效為單一方向、線性質量—彈簧—阻尼系統，並以外殼加速度作為慣性激勵；實際擺錘是繞支軸轉動，幾何非線性、摩擦、間隙、衝擊、姿態變化或大振幅明顯時，此線性等效模型會失準。參數是教學模型量，不代表任何實機規格。",
+      "assumptions": "The pendulum’s motion near its equilibrium position is modeled as a single-direction, linear mass–spring–damper system, with casing acceleration as the inertial excitation. This linear equivalent model becomes inaccurate when geometric nonlinearity, friction, clearance, impact, changes in orientation, or large amplitudes are significant, since the actual pendulum rotates about a pivot. The parameters are quantities for a teaching model and do not represent any real-device specifications.",
       "workedExample": {
-        "question": "某教學等效模型取 m=0.012 kg、k=3.0 N/m。在外殼以 a₍case₎=0.60 m/s² 作緩慢且近似恆定加速時，忽略阻尼及瞬態後，求擺錘相對外殼的平衡位移。",
+        "question": "A teaching equivalent model uses m=0.012 kg and k=3.0 N/m. If the casing undergoes slow, approximately constant acceleration at a₍case₎=0.60 m/s², find the equilibrium displacement of the pendulum relative to the casing, neglecting damping and transients.",
         "steps": [
-          "緩慢加速的平衡近似令 ẋ 與 ẍ 為 0，方程化為 kx=−m a₍case₎。",
-          "代入得 x=−(0.012 kg)(0.60 m/s²)/(3.0 N/m)=−0.0024 m；負號表示位移方向與外殼加速度相反。"
+          "For the slow-acceleration equilibrium approximation, set ẋ and ẍ to 0, reducing the equation to kx=−m a₍case₎.",
+          "Substitution gives x=−(0.012 kg)(0.60 m/s²)/(3.0 N/m)=−0.0024 m; the negative sign indicates that the displacement is opposite the direction of the casing acceleration."
         ],
-        "answer": "相對平衡位移為 −0.0024 m，即沿所定正方向的反方向 2.4 mm。"
+        "answer": "The relative equilibrium displacement is −0.0024 m, or 2.4 mm in the direction opposite the defined positive direction."
       }
     },
     {
-      "name": "線性回復機構的固有週期",
+      "name": "Natural Period of a Linear Restoring Mechanism",
       "equation": "T₀ = 2π√(m/k)",
       "variables": [
-        { "symbol": "T₀", "meaning": "無阻尼自由振盪的固有週期", "unit": "s" },
-        { "symbol": "m", "meaning": "等效擺錘質量", "unit": "kg" },
-        { "symbol": "k", "meaning": "等效回復剛度", "unit": "N/m" }
+        {
+          "symbol": "T₀",
+          "meaning": "Natural Period of Undamped Free Oscillation",
+          "unit": "s"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Equivalent Pendulum Mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "k",
+          "meaning": "Equivalent Restoring Stiffness",
+          "unit": "N/m"
+        }
       ],
-      "assumptions": "適用於平衡點附近的線性、單自由度、無阻尼自由振盪，或作為阻尼很小時的週期近似；真實機構的旋轉慣量、彈簧幾何、摩擦及步行激勵都可能改變週期，此式不直接給出每一步的計數校準。",
+      "assumptions": "Applicable to linear, single-degree-of-freedom, undamped free oscillation near the equilibrium point, or as an approximation of the period when damping is very small. The period may differ in a real mechanism due to rotational inertia, spring geometry, friction, and walking excitation. This equation does not directly provide a step-count calibration.",
       "workedExample": {
-        "question": "以教學用等效值 m=0.012 kg、k=3.0 N/m 估算固有週期，不將這些數值視為實機參數。",
+        "question": "Estimate the natural period using the teaching-model equivalent values m=0.012 kg and k=3.0 N/m; do not treat these values as real-device parameters.",
         "steps": [
-          "代入 T₀=2π√(m/k)=2π√(0.012/3.0) s。",
-          "m/k=0.0040 s²，√(0.0040 s²)=0.0632 s，故 T₀≈2π×0.0632 s≈0.397 s。"
+          "Substitute to obtain T₀=2π√(m/k)=2π√(0.012/3.0) s.",
+          "m/k=0.0040 s², and √(0.0040 s²)=0.0632 s, so T₀≈2π×0.0632 s≈0.397 s."
         ],
-        "answer": "此線性無阻尼等效模型的固有週期約為 0.397 s。"
+        "answer": "The natural period of this linear undamped equivalent model is approximately 0.397 s."
       }
     },
     {
-      "name": "棘爪有效事件的離散步數累加",
-      "equation": "Sₙ = S₀ + q Σᵢ₌₁ⁿ eᵢ；eᵢ∈{0,1}",
+      "name": "Discrete Step Accumulation from Effective Pawl Events",
+      "equation": "Sₙ = S₀ + q Σᵢ₌₁ⁿ eᵢ;eᵢ∈{0,1}",
       "variables": [
-        { "symbol": "Sₙ", "meaning": "經 n 次候選擺動後的累積計數", "unit": "步（計數）" },
-        { "symbol": "S₀", "meaning": "初始計數讀值", "unit": "步（計數）" },
-        { "symbol": "q", "meaning": "每次有效棘爪事件增加的計數量", "unit": "步（計數）/事件" },
-        { "symbol": "eᵢ", "meaning": "第 i 次候選擺動是否達到有效棘合條件；有效為 1，否則為 0", "unit": "無因次" }
+        {
+          "symbol": "Sₙ",
+          "meaning": "Accumulated count after n candidate oscillations",
+          "unit": "steps (count)"
+        },
+        {
+          "symbol": "S₀",
+          "meaning": "Initial count reading",
+          "unit": "steps (count)"
+        },
+        {
+          "symbol": "q",
+          "meaning": "Count increment for each effective pawl event",
+          "unit": "steps (count)/event"
+        },
+        {
+          "symbol": "eᵢ",
+          "meaning": "Whether the i-th candidate oscillation meets the effective pawl-engagement condition; 1 if effective, otherwise 0",
+          "unit": "dimensionless"
+        }
       ],
-      "assumptions": "此離散模型描述棘爪在有效行程才推進、回程滑過而不倒轉的理想累加；q 僅是模型所設定的計數規則，不宣稱所有實機每個方向、週期或擺動都對應同一讀數。若存在漏計、重複觸發、齒輪傳動比、數字輪進位或機械故障，須另建事件判定與顯示模型。",
+      "assumptions": "This discrete model describes ideal accumulation in which the pawl advances the ratchet only on the effective stroke and slides over it on the return stroke without reversing it. q is only the counting rule defined by the model; it does not claim that every direction, cycle, or oscillation corresponds to the same reading in all real devices. If missed counts, repeated triggering, gear ratios, digit-wheel carry, or mechanical failures are present, separate event-detection and display models are needed.",
       "workedExample": {
-        "question": "某抽象教學計數器初值 S₀=14；六次候選擺動中，有效事件序列為 (1,0,1,1,0,1)，並設定每次有效事件 q=1。求最後計數。",
+        "question": "An abstract teaching counter has an initial value of S₀=14. Among six candidate oscillations, the sequence of effective events is (1,0,1,1,0,1), and each effective event is assigned q=1. Find the final count.",
         "steps": [
-          "將有效事件相加：Σeᵢ=1+0+1+1+0+1=4 次。",
-          "代入 Sₙ=S₀+qΣeᵢ=14+1×4=18。"
+          "Add the effective events: Σeᵢ=1+0+1+1+0+1=4 events.",
+          "Substitute into Sₙ=S₀+qΣeᵢ=14+1×4=18."
         ],
-        "answer": "累積計數為 18 步（計數）；此例是離散機構模型的示範，不代表特定產品校準。"
+        "answer": "The accumulated count is 18 steps (counts). This example demonstrates a discrete mechanism model and does not represent the calibration of any particular product."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能用觀察說出外殼移動時擺錘會因慣性相對偏移，並辨認彈簧、棘爪、棘輪和讀數面板各自的用途。",
-      "prerequisites": "能觀察物體的位置改變，並理解推、拉與回到原位等日常經驗。",
-      "lesson": "先讓學生觀察計步器剖面模型，追蹤外殼加速、擺錘相對擺動、棘爪推動棘輪、數字輪更新的先後次序。回位彈簧協助擺錘回到平衡附近，棘爪回程滑過齒面，所以往返不會互相抵消。讀數面板只顯示結果，不是傳動零件。",
-      "activity": "以手持模型或紙板擺錘緩慢往返，讓一支紙棘爪只在一個方向推動紙棘輪，記錄正向推進與回程滑過的差別。",
-      "challenge": "畫出從外殼移動到數字輪讀數的四格因果圖，並說明若棘爪回程也把棘輪拉回，計數會有何變化。"
+      "level": "Elementary School",
+      "objective": "Use observations to explain that the pendulum shifts relative to the casing due to inertia when the casing moves, and identify the function of the spring, pawl, ratchet, and display panel.",
+      "prerequisites": "Understand changes in an object’s position and relate them to everyday experiences such as pushing, pulling, and returning to the original position.",
+      "lesson": "First, have students observe a cross-sectional pedometer model and trace the sequence: the casing accelerates, the pendulum swings relative to it, the pawl advances the ratchet, and the digit wheel updates. The return spring helps the pendulum return to near equilibrium, while the pawl slides over the teeth on the return stroke, so the outward and return motions do not cancel each other. The display panel only shows the result; it is not a transmission component.",
+      "activity": "Use a handheld model or a cardboard pendulum to move slowly back and forth. Have a paper pawl advance a paper ratchet in only one direction, and record the difference between advancing on the forward stroke and sliding over the teeth on the return stroke.",
+      "challenge": "Draw a four-panel cause-and-effect diagram from casing motion to the digit-wheel reading, and explain what would happen to the count if the pawl also pulled the ratchet back on the return stroke."
     },
     {
-      "level": "國中",
-      "objective": "能以比例與代入理解外殼加速度、等效質量及回復剛度如何影響相對位移，並用有效事件累加解釋步數讀值。",
-      "prerequisites": "具備長度、時間、質量與加速度的基本概念，能代入簡單公式並判讀正負方向。",
-      "lesson": "在緩慢加速且近似平衡的簡化情況，使用 x≈−ma₍case₎/k 估算相對位移，辨認負號表示與外殼加速度反向。以 T₀=2π√(m/k) 比較等效質量或剛度改變時振盪快慢的趨勢。最後用 Sₙ=S₀+qΣeᵢ 將有效棘爪事件和計數讀值連起來。",
-      "activity": "使用自訂的 m、k、a 值完成位移代入表，再以一串 0 與 1 表示有效／無效事件並計算累積讀值；比較改變單一變數的結果。",
-      "challenge": "提出一個可能造成漏計的情境，指出它會使事件序列中的哪個 eᵢ 改變，並說明此簡化模型尚未描述的機械因素。"
+      "level": "Middle School",
+      "objective": "Use proportional reasoning and substitution to understand how casing acceleration, equivalent mass, and restoring stiffness affect relative displacement, and explain step readings by accumulating effective events.",
+      "prerequisites": "Understand the basic concepts of length, time, mass, and acceleration; substitute values into simple formulas and interpret positive and negative directions.",
+      "lesson": "For a simplified case of slow acceleration and approximate equilibrium, use x≈−ma₍case₎/k to estimate relative displacement and recognize that the negative sign indicates a direction opposite to the casing acceleration. Use T₀=2π√(m/k) to compare how changes in equivalent mass or stiffness affect the trend in oscillation speed. Finally, connect effective pawl events to the count reading using Sₙ=S₀+qΣeᵢ.",
+      "activity": "Complete a displacement substitution table using chosen values of m, k, and a. Then represent effective/ineffective events as a sequence of 1s and 0s and calculate the accumulated reading; compare the results when changing one variable at a time.",
+      "challenge": "Describe a situation that could cause a missed count, identify which eᵢ in the event sequence would change, and explain which mechanical factors are not represented in this simplified model."
     },
     {
-      "level": "高中",
-      "objective": "能整理線性受迫振子的微分方程、分析固有週期與輸入頻率的關係，並以圖表比較連續擺動和離散計數。",
-      "prerequisites": "熟悉牛頓第二定律、彈簧回復力、阻尼概念、函數圖形與基本代數操作。",
-      "lesson": "將擺錘在平衡附近等效為 m ẍ+c ẋ+kx=−ma₍case₎(t)，說明外殼加速度是輸入，而擺錘相對位移是響應。由 T₀=2π√(m/k) 討論參數改變如何影響時間尺度，並用位移—時間圖辨認相位與振幅。再把超過有效行程的擺動轉成 0/1 事件序列，理解連續運動如何經棘爪、棘輪變成離散讀值。",
-      "activity": "以試算表生成一個簡化週期位移序列，設定假想有效行程門檻，標示每次是否推進棘輪，繪製位移曲線及累積計數階梯圖。",
-      "challenge": "比較輸入頻率遠低於、接近及高於等效固有頻率時，為何計數器可能呈現不同擺幅或漏計風險；以模型限制而非未經驗證的實機結論作答。"
+      "level": "High School",
+      "objective": "Organize the differential equation for a linear forced oscillator, analyze the relationship between natural period and input frequency, and use graphs to compare continuous oscillation with discrete counting.",
+      "prerequisites": "Be familiar with Newton’s second law, spring restoring force, damping, function graphs, and basic algebraic operations.",
+      "lesson": "Model the pendulum near equilibrium as m ẍ+c ẋ+kx=−ma₍case₎(t), explaining that casing acceleration is the input and the pendulum’s relative displacement is the response. Use T₀=2π√(m/k) to discuss how parameter changes affect the time scale, and use displacement–time graphs to identify phase and amplitude. Then convert oscillations that exceed the effective-stroke threshold into a 0/1 event sequence, understanding how continuous motion becomes a discrete reading through the pawl and ratchet.",
+      "activity": "Use a spreadsheet to generate a simplified periodic displacement sequence, set a hypothetical effective-stroke threshold, mark whether each oscillation advances the ratchet, and plot the displacement curve and accumulated-count staircase.",
+      "challenge": "Compare why the counter may show different amplitudes or risks of missed counts when the input frequency is far below, near, or above the equivalent natural frequency. Base the answer on model limitations rather than unverified conclusions about real devices."
     },
     {
-      "level": "大學",
-      "objective": "能以向量／廣義座標建立擺錘的等效動力模型，辨析能量輸入、彈簧回復、阻尼耗散與棘輪整流的分工。",
-      "prerequisites": "具備微積分、常微分方程、牛頓力學，以及基本的轉動慣量和振動概念。",
-      "lesson": "由平移等效式 m ẍ+c ẋ+kx=−ma₍case₎(t) 出發，說明實際擺錘以角度為座標時須使用轉動慣量、力矩與幾何映射，不能直接把外殼尺寸當成等效參數。將回位彈簧視為回復作用、阻尼視為耗能，並指出步行加速度提供激勵，彈簧並非步數能量來源。把棘爪接觸和齒越過視為含間隙與單向約束的混合連續—離散系統。",
-      "activity": "建立一個明示假設的單自由度數值模型，輸入自訂的外殼加速度，積分得到相對位移，再以設定的有效行程條件產生棘輪事件及累積輸出。",
-      "challenge": "比較線性等效模型與一個含角度幾何或單向棘爪約束的模型，指出哪種現象會令兩者預測不同，並設計可檢查差異的圖表。"
+      "level": "University",
+      "objective": "Use vectors/generalized coordinates to construct an equivalent dynamic model of a pendulum and distinguish the roles of energy input, spring restoration, damping dissipation, and ratchet rectification.",
+      "prerequisites": "Have a background in calculus, ordinary differential equations, Newtonian mechanics, and basic concepts of rotational inertia and vibration.",
+      "lesson": "Starting from the translational equivalent equation m ẍ+c ẋ+kx=−ma₍case₎(t), explain that an actual pendulum using angle as its coordinate requires rotational inertia, torque, and geometric mapping; casing dimensions cannot be directly treated as equivalent parameters. Treat the return spring as the restoring action and damping as energy dissipation, and note that walking acceleration provides the excitation—the spring is not the source of the energy for step counting. Model pawl contact and tooth engagement as a hybrid continuous–discrete system with clearance and a one-way constraint.",
+      "activity": "Build a single-degree-of-freedom numerical model with explicitly stated assumptions. Apply a chosen casing acceleration, integrate to obtain relative displacement, and then generate ratchet events and accumulated output using a specified effective-stroke condition.",
+      "challenge": "Compare the linear equivalent model with a model that includes angular geometry or a one-way pawl constraint. Identify which phenomena would lead to different predictions and design plots that can reveal the differences."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次參數、數值方法與系統辨識分析擺錘—棘爪計步鏈，並評估模型簡化及參數不確定度。",
-      "prerequisites": "具備振動學、數值積分、訊號分析與實驗資料處理的基礎，並能區分模型輸入、狀態和輸出。",
-      "lesson": "將振子方程無因次化，使用阻尼比 ζ=c/(2√(mk))、頻率比及無因次位移描述不同尺度下的響應。以數值積分處理代表性輸入，再明確定義棘爪有效行程門檻及事件判斷，以避免把連續擺動直接等同步數。利用擺錘位移和計數輸出的合成或實測序列辨識等效參數，並檢查摩擦、間隙、佩戴方向及感測／讀數誤差的影響。",
-      "activity": "對一組自訂的外殼加速度與擺錘位移資料進行參數估計，改變時間步長和事件門檻做敏感度分析，報告參數區間及計數差異。",
-      "challenge": "設計一個能區分「振子週期改變」與「棘爪有效門檻改變」的辨識實驗，說明所需量測訊號、控制條件與主要不確定度來源。"
+      "level": "Graduate School",
+      "objective": "Analyze the pendulum–pawl step-counting chain using dimensionless parameters, numerical methods, and system identification, and evaluate model simplifications and parameter uncertainty.",
+      "prerequisites": "Have a background in vibration theory, numerical integration, signal analysis, and experimental data processing, and be able to distinguish model inputs, states, and outputs.",
+      "lesson": "Nondimensionalize the oscillator equation and use the damping ratio ζ=c/(2√(mk)), frequency ratio, and dimensionless displacement to describe responses at different scales. Use numerical integration with representative inputs, then explicitly define the pawl’s effective-stroke threshold and event-detection rule to avoid treating continuous oscillation as directly equivalent to step count. Use synthetic or measured sequences of pendulum displacement and count output to identify equivalent parameters, and examine the effects of friction, clearance, wearing orientation, and sensing/reading errors.",
+      "activity": "Estimate parameters from a chosen set of casing-acceleration and pendulum-displacement data. Vary the time step and event threshold for sensitivity analysis, and report parameter intervals and differences in the count.",
+      "challenge": "Design a discrimination experiment that can distinguish a change in oscillator period from a change in the effective pawl threshold. Describe the measurement signals, control conditions, and main sources of uncertainty."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證的計步器機構研究問題，建立連續動力學與離散事件相耦合的模型，並以不確定度和可重現實驗檢驗其適用範圍。",
-      "prerequisites": "具備機械振動、混合系統建模、實驗設計與統計推論能力，並能批判評估模型可識別性及外部效度。",
-      "lesson": "研究可聚焦於外殼多軸加速度與擺錘相對運動的耦合、棘爪碰撞／摩擦的事件模型，或不同步態輸入下有效事件判定的穩健性；這些是可選方向而非唯一課程路徑。建立含參數分布、接觸條件及計數輸出的模型，辨析結構不確定度與量測不確定度。以可重現的台架輸入或受控運動資料驗證預測，預先界定比較指標、校準資料與獨立驗證資料。",
-      "activity": "提出一份研究計畫，明列假設、模型方程、參數可識別性檢查、量測同步方法、重複試驗設計及計數誤差的不確定度傳播方式。",
-      "challenge": "提出一個能被反證的研究問題，說明預期何種資料會支持或否定模型，並討論如何將結論限制在所驗證的結構與輸入範圍內，避免推論為所有計步器的通則。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate testable research questions about pedometer mechanisms, build models that couple continuous dynamics with discrete events, and use uncertainty analysis and reproducible experiments to test the models’ range of applicability.",
+      "prerequisites": "Has expertise in mechanical vibrations, hybrid-system modeling, experimental design, and statistical inference, and can critically assess model identifiability and external validity.",
+      "lesson": "Research may focus on coupling between multi-axis acceleration of the casing and the pendulum’s relative motion, event models for pawl impact and friction, or the robustness of effective-event detection under different gait inputs. These are optional directions, not the only course pathways. Build a model that includes parameter distributions, contact conditions, and count outputs, and distinguish structural uncertainty from measurement uncertainty. Validate predictions using reproducible bench inputs or controlled-motion data, defining comparison metrics, calibration data, and independent validation data in advance.",
+      "activity": "Propose a research plan that explicitly states the assumptions, model equations, parameter-identifiability checks, measurement-synchronization method, repeated-trial design, and method for propagating uncertainty in counting error.",
+      "challenge": "Formulate a falsifiable research question, describe what data would support or refute the model, and discuss how to limit conclusions to the validated structures and input ranges, avoiding generalizations to all pedometers."
     }
   ]
 }

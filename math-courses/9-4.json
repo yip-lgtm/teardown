@@ -1,114 +1,166 @@
 {
   "id": "9-4",
-  "title": "葉體飛機",
+  "title": "Leaf-shaped aircraft",
   "equations": [
     {
-      "name": "主翼準定常升力模型",
+      "name": "Quasi-steady main-wing lift model",
       "equation": "L = ½ ρ V² S C_L",
       "variables": [
-        { "symbol": "L", "meaning": "主翼氣動升力大小", "unit": "N" },
-        { "symbol": "ρ", "meaning": "來流空氣密度", "unit": "kg/m³" },
-        { "symbol": "V", "meaning": "主翼相對來流速度", "unit": "m/s" },
-        { "symbol": "S", "meaning": "主翼參考面積", "unit": "m²" },
-        { "symbol": "C_L", "meaning": "由翼型、迎角及流況決定的升力係數", "unit": "無因次" }
+        {
+          "symbol": "L",
+          "meaning": "Magnitude of the main wing's aerodynamic lift",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Density of the oncoming air",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "V",
+          "meaning": "Main wing's velocity relative to the oncoming air",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "S",
+          "meaning": "Main wing reference area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "Lift coefficient determined by the airfoil, angle of attack, and flow conditions",
+          "unit": "dimensionless"
+        }
       ],
-      "assumptions": "適用於以參考面積和升力係數描述的準定常氣動估算；需有定義明確的相對來流與係數。翼型分離、失速、強烈非定常流、地面效應或壓縮性顯著時，單一固定係數模型會失準。假想葉形剖面的 C_L 不由外形名稱決定，須由適當資料或實驗取得。",
+      "assumptions": "Applicable to quasi-steady aerodynamic estimates described using a reference area and lift coefficient; the relative airflow and coefficient must be clearly defined. A single fixed-coefficient model becomes inaccurate when there is airfoil separation, stall, strongly unsteady flow, ground effect, or significant compressibility. The C_L of a hypothetical leaf-shaped airfoil is not determined by its shape name; it must be obtained from appropriate data or experiments.",
       "workedExample": {
-        "question": "作教學估算，取 ρ=1.20 kg/m³、V=12.0 m/s、S=0.80 m²、C_L=0.60，求主翼升力。這些數值是自訂示例，不代表特定飛機性能。",
+        "question": "For a teaching estimate, take ρ=1.20 kg/m³, V=12.0 m/s, S=0.80 m², and C_L=0.60. Find the main-wing lift. These values are a made-up example and do not represent the performance of any particular aircraft.",
         "steps": [
-          "先算動壓：q=½ρV²=0.5×1.20×(12.0)²=86.4 Pa。",
-          "代入升力式：L=qSC_L=86.4×0.80×0.60=41.472 N。"
+          "First calculate the dynamic pressure: q=½ρV²=0.5×1.20×(12.0)²=86.4 Pa.",
+          "Substitute into the lift equation: L=qSC_L=86.4×0.80×0.60=41.472 N."
         ],
-        "answer": "升力約為 41.5 N（依示例條件）。"
+        "answer": "The lift is approximately 41.5 N (under the example conditions)."
       }
     },
     {
-      "name": "螺旋槳氣流動量變化推力模型",
+      "name": "Propeller slipstream thrust model based on change in air momentum",
       "equation": "T ≈ ṁ (V_out − V_in)",
       "variables": [
-        { "symbol": "T", "meaning": "推進器對飛機的軸向推力大小", "unit": "N" },
-        { "symbol": "ṁ", "meaning": "穿越所選控制面的空氣質量流率", "unit": "kg/s" },
-        { "symbol": "V_in", "meaning": "控制體入口空氣軸向速度", "unit": "m/s" },
-        { "symbol": "V_out", "meaning": "控制體出口空氣軸向速度", "unit": "m/s" }
+        {
+          "symbol": "T",
+          "meaning": "Magnitude of the axial thrust exerted on the aircraft by the propulsor",
+          "unit": "N"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Air mass flow rate through the selected control surface",
+          "unit": "kg/s"
+        },
+        {
+          "symbol": "V_in",
+          "meaning": "Axial velocity of the air at the control-volume inlet",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "V_out",
+          "meaning": "Axial velocity of the air at the control-volume outlet",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "此為一維、穩態、軸向動量通量的簡化估算，取空氣通過推進器後的速度增加；推力方向與空氣動量增加方向相反。忽略壓力推力項、旁流與非均勻速度剖面等影響；實際螺旋槳流場複雜，不能據此推出本概念模型的實際推力或效率。",
+      "assumptions": "This is a simplified estimate of one-dimensional, steady axial momentum flux, assuming the air speeds up after passing through the propulsor; the thrust direction is opposite to the direction of the increase in air momentum. Effects such as the pressure-thrust term, bypass flow, and nonuniform velocity profiles are neglected. Actual propeller flow fields are complex, so this cannot be used to infer the actual thrust or efficiency of a real-world system from this conceptual model.",
       "workedExample": {
-        "question": "假設某教學控制體的空氣質量流率為 0.75 kg/s，空氣軸向速度由 4.0 m/s 增至 10.0 m/s，估算推力量值。此為自訂示例。",
+        "question": "Suppose the air mass flow rate through a teaching control volume is 0.75 kg/s, and the axial air velocity increases from 4.0 m/s to 10.0 m/s. Estimate the thrust magnitude. This is a made-up example.",
         "steps": [
-          "求速度變化：ΔV=V_out−V_in=10.0−4.0=6.0 m/s。",
-          "代入動量式：T≈ṁΔV=0.75 kg/s×6.0 m/s=4.5 kg·m/s²。"
+          "Find the change in velocity: ΔV=V_out−V_in=10.0−4.0=6.0 m/s.",
+          "Substitute into the momentum equation: T≈ṁΔV=0.75 kg/s×6.0 m/s=4.5 kg·m/s²."
         ],
-        "answer": "估算推力量值為 4.5 N；空氣動量向後增加，飛機受向前反作用力。"
+        "answer": "The estimated thrust magnitude is 4.5 N; the air's momentum increases rearward, and the aircraft experiences a forward reaction force."
       }
     },
     {
-      "name": "操縱面氣動力對參考點的力矩",
-      "equation": "𝐌 = 𝐫 × 𝐅；|M| = r F sin θ",
+      "name": "Moment of the control-surface aerodynamic force about a reference point",
+      "equation": "𝐌 = 𝐫 × 𝐅;|M| = r F sin θ",
       "variables": [
-        { "symbol": "𝐌", "meaning": "操縱面氣動力對所選參考點產生的力矩向量", "unit": "N·m" },
-        { "symbol": "𝐫", "meaning": "由參考點指向氣動力作用點的位置向量", "unit": "m" },
-        { "symbol": "𝐅", "meaning": "升降副翼或方向舵翼造成的氣動力向量", "unit": "N" },
-        { "symbol": "θ", "meaning": "位置向量與力向量的夾角", "unit": "rad" }
+        {
+          "symbol": "𝐌",
+          "meaning": "Moment vector produced by the control-surface aerodynamic force about the selected reference point",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "𝐫",
+          "meaning": "Position vector from the reference point to the point of application of the aerodynamic force",
+          "unit": "m"
+        },
+        {
+          "symbol": "𝐅",
+          "meaning": "Aerodynamic force vector produced by the elevon or rudder",
+          "unit": "N"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Angle between the position and force vectors",
+          "unit": "rad"
+        }
       ],
-      "assumptions": "適用於剛體力學中已知作用點與合力時，計算該力對指定參考點的力矩；向量方向依右手定則。真實操縱面氣動力會隨速度、偏角、迎角及流場改變，此式本身不預測力的大小，也不包含多處氣動力、結構彈性或動態穩定性。",
+      "assumptions": "Applicable in rigid-body mechanics when the point of application and resultant force are known, to calculate the moment of that force about a specified reference point; the vector direction follows the right-hand rule. The actual aerodynamic force on a control surface varies with speed, deflection angle, angle of attack, and flow field. This equation itself does not predict the force magnitude and does not account for multiple aerodynamic forces, structural flexibility, or dynamic stability.",
       "workedExample": {
-        "question": "示意計算中，升降副翼造成的合力大小為 2.0 N，作用線距參考點 0.30 m，且力與位置向量垂直，求力矩大小。這些值僅供教學。",
+        "question": "In an illustrative calculation, an elevon produces a resultant force with magnitude 2.0 N, its line of action is 0.30 m from the reference point, and the force is perpendicular to the position vector. Find the moment magnitude. These values are for teaching purposes only.",
         "steps": [
-          "因 θ=90°，sin θ=1，垂直力的力臂等於 r=0.30 m。",
-          "使用 |M|=rF sinθ=0.30 m×2.0 N×1=0.60 N·m。"
+          "Since θ=90°, sin θ=1, and the moment arm for the perpendicular force is r=0.30 m.",
+          "Use |M|=rF sinθ=0.30 m×2.0 N×1=0.60 N·m."
         ],
-        "answer": "力矩大小為 0.60 N·m；轉動方向須依實際力向量及右手定則判定。"
+        "answer": "The moment magnitude is 0.60 N·m; determine the direction of rotation from the actual force vector and the right-hand rule."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出葉形主翼負責主要升力、機鼻螺旋槳負責推進，並分辨尾翼、升降副翼、方向舵翼與著陸滑橇的用途。",
-      "prerequisites": "具備推、拉、快慢與上下左右等日常觀察經驗即可。",
-      "lesson": "觀察紙翼或紙片在氣流中的受力方向，認識飛機前進時空氣相對流過葉形主翼。主翼周圍的氣流與壓力分布共同形成向上的氣動力，而螺旋槳向後推空氣以促使機身向前。水平尾翼協助俯仰穩定，升降副翼與方向舵翼改變姿態，滑橇只在地面接觸時承載。",
-      "activity": "用紙製機身和可拆紙翼標出動力艙、螺旋槳、主翼、尾翼、操縱面與滑橇，再以手持扇製造微風觀察紙翼受力方向。",
-      "challenge": "假設動力艙停止供能但飛機仍向前滑行，說明為何主翼仍可能有升力，並指出滑橇此時是否承擔飛行中的主要升力。"
+      "level": "Elementary School",
+      "objective": "Can identify that the leaf-shaped main wing provides most of the lift and the nose-mounted propeller provides propulsion, and distinguish the purposes of the tail, elevons, rudder, and landing skids.",
+      "prerequisites": "Everyday experience observing pushing, pulling, moving faster or slower, and moving up, down, left, or right is sufficient.",
+      "lesson": "Observe the direction of forces on a paper wing or sheet of paper in an airflow, and learn that as an aircraft moves forward, air flows relative to its leaf-shaped main wing. The airflow and pressure distribution around the main wing combine to produce an upward aerodynamic force, while the propeller pushes air backward to move the fuselage forward. The horizontal tail helps with pitch stability, the elevons and rudder change the aircraft's attitude, and the skids support the aircraft only when in contact with the ground.",
+      "activity": "Use a paper fuselage and removable paper wings to label the power pod, propeller, main wing, tail, control surfaces, and skids. Then create a light breeze with a handheld fan and observe the direction of the force on the paper wing.",
+      "challenge": "Suppose the power pod stops supplying power while the aircraft continues to glide forward. Explain why the main wing may still produce lift, and indicate whether the skids support the aircraft's primary lift during flight."
     },
     {
-      "level": "國中",
-      "objective": "能用升力模型的比例關係解釋速度、翼面積與升力係數改變時升力如何變化，並區分推力與升力。",
-      "prerequisites": "理解面積、速度、密度的基本物理量與單位，會平方、乘法及代入數值。",
-      "lesson": "由 L=½ρV²SC_L 看出，在其他量不變時升力與空氣密度、翼面積及升力係數成正比，與速度平方成正比。速度加倍時，這個簡化模型預測升力變為四倍，但實際 C_L 可能隨迎角與流況改變。螺旋槳推力來自空氣動量改變，不等同主翼升力。",
-      "activity": "以自訂的密度、速度、參考翼面積與升力係數填表計算升力，分別比較速度加倍與面積加倍的預測，並保留單位。",
-      "challenge": "若某一估算中速度由 8 m/s 變為 12 m/s，其他參數暫視為固定，求升力比並解釋為何這不保證真實葉體飛機的升力也按此比例增加。"
+      "level": "Middle School",
+      "objective": "Can use the proportional relationships in the lift model to explain how lift changes when speed, wing area, and lift coefficient change, and distinguish thrust from lift.",
+      "prerequisites": "Understand the basic physical quantities and units for area, speed, and density, and be able to square, multiply, and substitute values.",
+      "lesson": "From L=½ρV²SC_L, see that, with all other quantities unchanged, lift is directly proportional to air density, wing area, and lift coefficient, and proportional to the square of velocity. If speed doubles, this simplified model predicts that lift becomes four times as large, but the actual C_L may change with angle of attack and flow conditions. Propeller thrust comes from a change in air momentum and is not the same as main-wing lift.",
+      "activity": "Fill in a table using made-up values for density, speed, reference wing area, and lift coefficient to calculate lift. Compare the predictions for doubling speed and doubling area, and retain the units.",
+      "challenge": "If speed increases from 8 m/s to 12 m/s in an estimate, with the other parameters temporarily treated as constant, find the lift ratio and explain why this does not guarantee that the lift of a real leaf-shaped aircraft will increase by the same ratio."
     },
     {
-      "level": "高中",
-      "objective": "能代數整理升力與動量推力模型、檢核 SI 單位，並以表格或圖表表達操縱力臂對力矩的影響。",
-      "prerequisites": "能處理比例式、平方關係、科學記號及牛頓第二定律的基本單位推導。",
-      "lesson": "將升力式中的 ½ρV² 視為動壓，再乘以參考面積與升力係數，檢查結果單位為 N。以 T≈ṁ(V_out−V_in)估算軸向氣流動量變化所對應的推力量值，質量流率乘速度的單位為 N。對操縱面則用 M=rF sinθ，說明相同力在較長力臂下可產生較大力矩，並須區分力矩大小與方向。",
-      "activity": "使用自訂參數計算三組不同速度的升力並繪製 L 對 V² 圖，再用位置向量與力向量的簡單示意圖計算升降副翼或方向舵翼的力矩。",
-      "challenge": "建立一個帶單位的簡化情境，分別估算主翼升力、推進器推力與某操縱面力矩，指出每個模型的輸入量中哪些不是僅憑零件外形就能知道。"
+      "level": "High School",
+      "objective": "Can rearrange the lift and momentum-thrust models algebraically, check SI units, and use a table or graph to show how the control-surface moment arm affects moment.",
+      "prerequisites": "Can work with proportional relationships, squared relationships, scientific notation, and basic unit derivations from Newton's second law.",
+      "lesson": "Treat ½ρV² in the lift equation as dynamic pressure, then multiply by the reference area and lift coefficient, and check that the resulting unit is N. Use T≈ṁ(V_out−V_in) to estimate the thrust magnitude associated with a change in axial airflow momentum; mass flow rate multiplied by velocity has units of N. For a control surface, use M=rF sinθ to explain that the same force can produce a larger moment with a longer moment arm, and distinguish moment magnitude from direction.",
+      "activity": "Use made-up parameters to calculate lift at three different speeds and plot L against V². Then use a simple diagram of the position and force vectors to calculate the moment of an elevon or rudder.",
+      "challenge": "Set up a simplified scenario with units to estimate main-wing lift, propulsor thrust, and the moment of a control surface. Identify which inputs to each model cannot be determined from the shape of the component alone."
     },
     {
-      "level": "大學",
-      "objective": "能以向量力矩和準定常氣動模型建立飛機縱向受力的初步工程模型，辨識假設並討論模型失效。",
-      "prerequisites": "具備微積分、向量、牛頓力學、流體密度與自由體圖的基礎。",
-      "lesson": "把主翼升力模型視為氣動係數法的準定常近似，將速度方向、翼面參考面積及升力方向置於座標系中解讀。用控制體動量觀念理解螺旋槳使空氣向後加速、飛機獲得反向推力，並說明完整推進器分析還可能需要壓力項及更精細的流場。將尾翼與升降副翼的氣動合力對質心取叉積，可分析俯仰力矩；方向舵翼的側向力則可造成偏航力矩。",
-      "activity": "在二維縱向自由體圖中加入重量、主翼升力、尾翼力與推力，寫出平動與質心力矩平衡式，對自訂參數比較配平條件及操縱面作用方向。",
-      "challenge": "用符號推導固定 C_L 時 L 對 V 的敏感度，並提出如何由非定常或失速資料修正準定常模型；清楚標出所用假設及尚未識別的氣動係數。"
+      "level": "University",
+      "objective": "Can use vector moments and quasi-steady aerodynamic models to develop a preliminary engineering model of aircraft longitudinal forces, identify assumptions, and discuss model failure.",
+      "prerequisites": "A foundation in calculus, vectors, Newtonian mechanics, fluid density, and free-body diagrams.",
+      "lesson": "Treat the main-wing lift model as a quasi-steady approximation using the aerodynamic-coefficient method, and interpret the velocity direction, reference wing area, and lift direction in a coordinate system. Use control-volume momentum concepts to understand how a propeller accelerates air rearward and the aircraft receives an opposite thrust, and explain why a complete propulsor analysis may also require a pressure term and a more detailed flow field. Analyze pitch moment by taking the cross product of the aerodynamic resultant forces on the tail and elevons with the position vector from the center of mass; the lateral force on the rudder can produce yaw moment.",
+      "activity": "Add weight, main-wing lift, tail force, and thrust to a two-dimensional longitudinal free-body diagram. Write the translational and center-of-mass moment-balance equations, and compare trim conditions and control-surface effect directions for made-up parameters.",
+      "challenge": "Derive the sensitivity of L to V symbolically for fixed C_L, and propose how data from unsteady flow or stall could be used to correct the quasi-steady model. Clearly identify the assumptions and any aerodynamic coefficients that have not yet been identified."
     },
     {
-      "level": "研究所",
-      "objective": "能用無因次參數、數值方法與系統辨識規劃概念葉體翼型及操縱耦合的可檢驗模型，而不把教學幾何當作已驗證設計。",
-      "prerequisites": "具備流體力學、數值分析、量測誤差、基本飛行力學與線性系統概念。",
-      "lesson": "以雷諾數 Re=ρVc/μ 與馬赫數等無因次尺度檢查升力係數是否可在不同尺寸或速度間比較，並理解幾何相似不足以保證流況相似。數值分析可對翼型周圍流場求解，但網格、邊界條件、湍流與分離模型均會影響結果。可將升力係數、操縱面導數及力矩係數視為待辨識量，利用受控量測擬合，再以殘差和不確定度檢驗適用範圍。",
-      "activity": "為一個非臨界、低速模型翼型設計風洞量測矩陣，記錄迎角、速度與力，估計升力係數曲線；另列出流速、秤重與角度量測的不確定度來源。",
-      "challenge": "提出一套比較葉形翼與基準翼的研究計畫，說明需控制的無因次條件、參數辨識策略、驗證資料及模型不確定度傳遞方式。"
+      "level": "Graduate School",
+      "objective": "Can use dimensionless parameters, numerical methods, and system identification to develop testable models of conceptual leaf-shaped airfoils and control coupling, without treating teaching geometries as validated designs.",
+      "prerequisites": "A foundation in fluid mechanics, numerical analysis, measurement error, basic flight mechanics, and linear systems.",
+      "lesson": "Use dimensionless quantities such as Reynolds number Re=ρVc/μ and Mach number to check whether lift coefficients can be compared across different sizes or speeds, and understand that geometric similarity alone does not guarantee flow similarity. Numerical analysis can solve the flow field around an airfoil, but the mesh, boundary conditions, turbulence model, and separation model all affect the results. Treat the lift coefficient, control-surface derivatives, and moment coefficients as quantities to be identified, fit them using controlled measurements, and test their range of applicability using residuals and uncertainty.",
+      "activity": "Design a wind-tunnel measurement matrix for a noncritical, low-speed model airfoil. Record angle of attack, speed, and force to estimate the lift-coefficient curve; also list sources of uncertainty in flow speed, force measurement, and angle measurement.",
+      "challenge": "Propose a research plan comparing a leaf-shaped wing with a baseline wing. Explain the dimensionless conditions to control, the parameter-identification strategy, the validation data, and how model uncertainty will be propagated."
     },
     {
-      "level": "博士",
-      "objective": "能提出可反駁、可重現的葉形主翼氣動或操縱耦合研究問題，選擇適當理論與實驗方法，並量化證據限制。",
-      "prerequisites": "具備進階空氣動力學、實驗設計、數值模擬驗證與不確定度分析能力；可依研究方向補充柔性結構或飛行動力學。",
-      "lesson": "研究問題可聚焦於概念葉形平面與剖面在有限雷諾數下的分離、渦結構、升力非線性，或升降副翼與尾翼之間的配平與控制耦合。可結合高保真計算、風洞流場量測及系統辨識，先明確定義觀測量與可否證假說，再以網格／模型敏感度、校正誤差及重複試驗評估證據強度。研究結論應限定於測試幾何與流況，不能由教學性假想模型推稱特定實機的飛行性能。",
-      "activity": "擬定一份小型研究提案，將研究假說、無因次參數範圍、量測或計算方法、模型驗證資料、統計與不確定度傳播及可重現資料紀錄列成檢核表。",
-      "challenge": "探索不同方向之一：葉形翼的非定常流場辨識、柔性翼與氣動負載耦合、或操縱面控制效能的尺度效應；論證各方向中哪些觀測足以區分競爭模型，並指出仍無法由單一研究消除的外推限制。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate falsifiable, reproducible research questions about the aerodynamics or control coupling of a leaf-shaped main wing, select appropriate theoretical and experimental methods, and quantify the limitations of the evidence.",
+      "prerequisites": "Has advanced capabilities in aerodynamics, experimental design, numerical simulation validation, and uncertainty analysis; can supplement these with flexible structures or flight dynamics as appropriate to the research direction.",
+      "lesson": "Research questions may focus on separation, vortex structures, or nonlinear lift for conceptual leaf-shaped planforms and airfoils at finite Reynolds numbers, or on trim and control coupling between elevons and the tail. High-fidelity computations, wind-tunnel flow-field measurements, and system identification can be combined. First define the observables and falsifiable hypotheses clearly, then assess the strength of the evidence using mesh/model sensitivity, calibration errors, and repeated tests. Conclusions should be limited to the tested geometry and flow conditions; the flight performance of a specific real aircraft must not be inferred from a hypothetical model intended for instructional purposes.",
+      "activity": "Prepare a short research proposal that lists the research hypothesis, range of dimensionless parameters, measurement or computational methods, model-validation data, statistical analysis and uncertainty propagation, and reproducible data records as a checklist.",
+      "challenge": "Explore one of several directions: identification of unsteady flow fields around a leaf-shaped wing, coupling between a flexible wing and aerodynamic loads, or scale effects on control-surface effectiveness. For each direction, explain which observations are sufficient to distinguish competing models and identify the extrapolation limits that a single study cannot eliminate."
     }
   ]
 }

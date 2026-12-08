@@ -1,15 +1,15 @@
 {
   "id": "1-7",
   "chapter": 1,
-  "chapterTitle": "劃時代的機械",
-  "name": "柴油引擎",
-  "detail": "四行程壓燃式柴油內燃機的剖解教學模型：以單缸、直列氣缸的簡化概念配置呈現空氣吸入、壓縮升溫、噴油自燃作功及排氣。零件以分層剖解方式排列，保留活塞—連桿—曲軸的運動關係，以及進排氣閥與噴油器在汽缸頂部的相對位置。",
-  "modelFamily": "往復活塞式四行程壓燃內燃機（單缸教學剖解）",
-  "designStatus": "機械原理模型",
+  "chapterTitle": "Revolutionary Machines",
+  "name": "Diesel Engine",
+  "detail": "A cutaway teaching model of a four-stroke, compression-ignition diesel internal-combustion engine. It uses a simplified single-cylinder, inline-cylinder concept layout to show air intake, compression heating, fuel injection and autoignition for power, and exhaust. The parts are arranged in a layered cutaway while preserving the motion relationship among the piston, connecting rod, and crankshaft, as well as the relative positions of the intake and exhaust valves and the injector at the top of the cylinder.",
+  "modelFamily": "Reciprocating-piston, four-stroke compression-ignition internal-combustion engine (single-cylinder teaching cutaway)",
+  "designStatus": "Mechanical Principles Model",
   "parts": [
     {
       "id": "cylinder-block",
-      "label": "汽缸體與汽缸套",
+      "label": "Cylinder Block and Cylinder Liner",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#657786",
-      "function": "形成活塞往復的汽缸工作空間，承受燃燒壓力並將熱量傳至冷卻系統；以局部剖開外殼呈現內部汽缸位置。"
+      "function": "Forms the cylinder working space in which the piston reciprocates, withstands combustion pressure, and transfers heat to the cooling system. A partial cutaway of the housing reveals the cylinder inside."
     },
     {
       "id": "piston",
-      "label": "活塞",
+      "label": "Piston",
       "geometry": "cylinder",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#C5CDD3",
-      "function": "在汽缸內上下往復；壓縮空氣並接受燃燒氣體的膨脹推力，將直線力傳給連桿。"
+      "function": "Reciprocates up and down in the cylinder, compressing the air and receiving the expansion force of the combustion gases, then transmitting the linear force to the connecting rod."
     },
     {
       "id": "connecting-rod",
-      "label": "連桿",
+      "label": "Connecting Rod",
       "geometry": "rod",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#B07D48",
-      "function": "以小端連接活塞、 大端連接曲柄銷，把活塞往復力傳至曲軸，並與曲軸共同轉換運動形式。"
+      "function": "Its small end connects to the piston and its large end to the crankpin, transmitting the piston’s reciprocating force to the crankshaft and working with the crankshaft to convert the motion."
     },
     {
       "id": "crankshaft",
-      "label": "曲軸與曲柄銷",
+      "label": "Crankshaft and Crankpin",
       "geometry": "rod",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#D48A3A",
-      "function": "受連桿推拉而繞軸旋轉，將活塞的往復運動轉為可輸出的旋轉運動；曲柄銷相對主軸偏心。"
+      "function": "Pushed and pulled by the connecting rod, it rotates about the shaft axis to convert the piston’s reciprocating motion into output rotation. The crankpin is offset from the main shaft axis."
     },
     {
       "id": "intake-valve",
-      "label": "進氣閥",
+      "label": "Intake Valve",
       "geometry": "cylinder",
       "position": [
         -0.42,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#42A5A5",
-      "function": "在進氣行程開啟、其餘主要行程關閉，讓新鮮空氣進入汽缸；柴油機吸入的是空氣，不是預混燃油。"
+      "function": "Opens during the intake stroke and remains closed during the other main strokes, allowing fresh air into the cylinder. A diesel engine draws in air, not a premixed fuel-air mixture."
     },
     {
       "id": "exhaust-valve",
-      "label": "排氣閥",
+      "label": "Exhaust Valve",
       "geometry": "cylinder",
       "position": [
         0.42,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#E8754F",
-      "function": "在排氣行程開啟，使燃燒後的廢氣排出；壓縮與作功時關閉以密封汽缸。"
+      "function": "Opens during the exhaust stroke to discharge combustion gases. It remains closed during compression and power strokes to seal the cylinder."
     },
     {
       "id": "fuel-injector",
-      "label": "燃油噴射器",
+      "label": "Fuel Injector",
       "geometry": "cone",
       "position": [
         0,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#E1B94F",
-      "function": "在壓縮行程末期將柴油以霧化噴霧直接噴入高溫高壓空氣；此處只表現噴油器與噴霧方向，不呈現未指定的泵浦或供油系統。"
+      "function": "Near the end of the compression stroke, it sprays atomized diesel fuel directly into the hot, high-pressure air. Only the injector and spray direction are shown here; no unspecified pump or fuel-supply system is depicted."
     },
     {
       "id": "flywheel",
-      "label": "飛輪",
+      "label": "Flywheel",
       "geometry": "disc",
       "position": [
         0,
@@ -181,21 +181,21 @@
         0
       ],
       "color": "#53636F",
-      "function": "連接曲軸端，以轉動慣量平順單缸作功脈動並協助曲軸越過非作功行程；不是產生燃燒能量的零件。"
+      "function": "Connected to the end of the crankshaft, it uses rotational inertia to smooth the power pulsations of a single-cylinder engine and help the crankshaft pass through non-power strokes. It does not generate combustion energy."
     }
   ],
   "energyPath": [
-    "進氣閥開啟，活塞下行，空氣由進氣通道進入汽缸。",
-    "兩閥關閉，活塞上行壓縮空氣；壓縮使空氣溫度與壓力升高。",
-    "壓縮末期噴油器將柴油霧化噴入高溫空氣，燃油自燃，化學能轉為熱能與高壓燃氣膨脹能。",
-    "膨脹燃氣推動活塞下行，經連桿傳力使曲軸旋轉，部分轉矩由飛輪平順輸出。",
-    "排氣閥開啟，活塞上行將廢氣推出；曲軸慣性帶動機構進入下一循環。"
+    "The intake valve opens and the piston moves downward, drawing air through the intake passage into the cylinder.",
+    "Both valves are closed as the piston moves upward and compresses the air; compression raises the air temperature and pressure.",
+    "Near the end of compression, the injector sprays atomized diesel fuel into the hot air. The fuel autoignites, converting chemical energy into heat and the expansion energy of high-pressure gases.",
+    "The expanding gases push the piston downward. Force is transmitted through the connecting rod to rotate the crankshaft, with some torque delivered smoothly by the flywheel.",
+    "The exhaust valve opens, and the piston moves upward to push out the exhaust gases. The crankshaft’s inertia drives the mechanism into the next cycle."
   ],
-  "principle": "柴油引擎是壓燃式內燃機。它在進氣行程吸入空氣，接著在兩閥關閉時將空氣壓縮，使其升至足以點燃柴油的高溫高壓狀態；接近上止點時噴油，燃油在汽缸內自燃。燃燒氣體膨脹推動活塞，連桿把力傳給曲軸而輸出旋轉功。排氣行程排出廢氣，隨後循環重複。四行程依序為進氣、壓縮、作功、排氣；作功主要發生於膨脹行程，飛輪只儲存並釋放旋轉動能以平順轉速。",
+  "principle": "A diesel engine is a compression-ignition internal-combustion engine. During the intake stroke, it draws in air. Then, with both valves closed, it compresses the air, raising it to a high temperature and pressure sufficient to ignite diesel fuel. Fuel is injected near top dead center and autoignites inside the cylinder. The expanding combustion gases push the piston, and the connecting rod transmits the force to the crankshaft to produce rotational work. The exhaust stroke expels the gases, after which the cycle repeats. The four strokes are intake, compression, power, and exhaust; power is produced mainly during the expansion stroke. The flywheel only stores and releases rotational kinetic energy to smooth the engine speed.",
   "animationStages": [
     {
-      "title": "一、進氣",
-      "explanation": "曲軸帶動活塞下行；進氣閥開啟、排氣閥關閉，空氣流入汽缸。",
+      "title": "I. Intake",
+      "explanation": "The crankshaft drives the piston downward; the intake valve opens and the exhaust valve closes, allowing air to flow into the cylinder.",
       "activeParts": [
         "crankshaft",
         "piston",
@@ -205,8 +205,8 @@
       ]
     },
     {
-      "title": "二、壓縮與噴油",
-      "explanation": "曲軸繼續轉動使活塞上行，兩閥關閉，汽缸內空氣被壓縮升溫；行程末期噴油器噴入柴油，霧化燃油接觸高溫空氣後自燃。",
+      "title": "II. Compression and Fuel Injection",
+      "explanation": "The crankshaft continues to rotate, moving the piston upward. Both valves are closed, and the air in the cylinder is compressed and heated. Near the end of the stroke, the injector sprays diesel fuel into the cylinder; the atomized fuel autoignites on contact with the hot air.",
       "activeParts": [
         "crankshaft",
         "piston",
@@ -216,8 +216,8 @@
       ]
     },
     {
-      "title": "三、作功",
-      "explanation": "燃燒造成高溫高壓氣體膨脹，推動活塞下行；連桿使曲軸轉動，飛輪吸收部分轉動能量以平順輸出。兩閥關閉。",
+      "title": "III. Power",
+      "explanation": "Combustion produces high-temperature, high-pressure gas that expands and pushes the piston downward. The connecting rod turns the crankshaft, while the flywheel absorbs some rotational energy to smooth the output. Both valves are closed.",
       "activeParts": [
         "piston",
         "connecting-rod",
@@ -226,8 +226,8 @@
       ]
     },
     {
-      "title": "四、排氣",
-      "explanation": "曲軸慣性帶動活塞上行；排氣閥開啟、進氣閥關閉，廢氣被推出汽缸，完成循環。",
+      "title": "IV. Exhaust",
+      "explanation": "The crankshaft’s inertia drives the piston upward. The exhaust valve opens and the intake valve closes, pushing the exhaust gases out of the cylinder and completing the cycle.",
       "activeParts": [
         "crankshaft",
         "piston",
@@ -305,165 +305,165 @@
     "flywheel"
   ],
   "learningObjectives": [
-    "依序說明柴油引擎四行程，並辨認每一行程中進氣閥與排氣閥的狀態。",
-    "解釋柴油引擎如何藉由壓縮空氣升溫、噴油及自燃作功，並區別其與火花點火的差異。",
-    "追蹤活塞、連桿、曲軸與飛輪的力和運動傳遞，說明往復運動如何轉為旋轉輸出。"
+    "Describe the four strokes of a diesel engine in sequence and identify the intake and exhaust valve states during each stroke.",
+    "Explain how a diesel engine uses air compression heating, fuel injection, and autoignition to produce power, and distinguish this process from spark ignition.",
+    "Trace the transmission of force and motion through the piston, connecting rod, crankshaft, and flywheel, and explain how reciprocating motion is converted into rotational output."
   ],
-  "studyQuestion": "在壓縮行程末期，為什麼柴油能在沒有火星塞點火的情況下燃燒？請沿著活塞—連桿—曲軸說明燃燒後的力如何成為旋轉輸出，並指出排氣行程時兩個氣閥各自的狀態。",
-  "caveat": "此規格是用基礎幾何呈現柴油引擎核心原理的單缸教學剖解模型，不代表某一特定量產引擎，也未按真實尺寸比例繪製。氣門致動機構、噴油泵／共軌、冷卻與潤滑系統及控制系統為簡化或省略；不可據此推定任何特定機型的零件配置或性能。",
+  "studyQuestion": "Near the end of the compression stroke, why can diesel fuel combust without ignition by a spark plug? Trace how the force after combustion becomes rotational output through the piston, connecting rod, and crankshaft, and state the condition of each of the two valves during the exhaust stroke.",
+  "caveat": "This specification describes a single-cylinder teaching cutaway model that uses basic geometry to illustrate the core principles of a diesel engine. It does not represent any specific production engine and is not drawn to actual scale. The valve-actuation mechanism, injection pump/common rail, cooling and lubrication systems, and control system are simplified or omitted. Do not use this model to infer the component layout or performance of any specific engine.",
   "mathCourse": {
     "id": "1-7",
-    "title": "柴油引擎",
+    "title": "Diesel Engine",
     "equations": [
       {
-        "name": "等熵壓縮的理想氣體溫度關係",
+        "name": "Ideal-Gas Temperature Relation for Isentropic Compression",
         "equation": "T₂ = T₁ × (V₁ / V₂)^(γ − 1)",
         "variables": [
           {
             "symbol": "T₁",
-            "meaning": "壓縮前空氣的絕對溫度",
+            "meaning": "Absolute temperature of the air before compression",
             "unit": "K"
           },
           {
             "symbol": "T₂",
-            "meaning": "壓縮後空氣的絕對溫度",
+            "meaning": "Absolute temperature of the air after compression",
             "unit": "K"
           },
           {
-            "symbol": "V₁、V₂",
-            "meaning": "壓縮前、後汽缸內空氣體積",
+            "symbol": "V₁, V₂",
+            "meaning": "Air volume in the cylinder before and after compression",
             "unit": "m³"
           },
           {
             "symbol": "γ",
-            "meaning": "定壓比熱與定容比熱之比",
-            "unit": "無因次"
+            "meaning": "Ratio of specific heat at constant pressure to specific heat at constant volume",
+            "unit": "dimensionless"
           }
         ],
-        "assumptions": "假設空氣可視為理想氣體、壓縮近似絕熱且可逆，且 γ 在過程中近似常數；實際引擎有熱傳、漏氣、比熱隨溫度改變與殘餘氣體，故此式只估算壓縮升溫趨勢，不能當作特定機型溫度。",
+        "assumptions": "Assume air can be treated as an ideal gas, compression is approximately adiabatic and reversible, and γ is approximately constant during the process. Real engines involve heat transfer, leakage, temperature-dependent specific heats, and residual gases, so this equation only estimates the trend in compression heating; it cannot be used as the temperature for a specific engine model.",
         "workedExample": {
-          "question": "教學假設空氣初溫為 300 K，體積由 0.80 L 壓至 0.10 L，取 γ = 1.40。依理想等熵模型估算末溫。",
+          "question": "For this instructional example, assume an initial air temperature of 300 K and a volume compressed from 0.80 L to 0.10 L, with γ = 1.40. Estimate the final temperature using the ideal isentropic model.",
           "steps": [
-            "體積比 V₁/V₂ = 0.80/0.10 = 8；公升比值與立方公尺比值相同。",
-            "代入得 T₂ = 300 × 8^(1.40−1) = 300 × 8^0.40 ≈ 300 × 2.297 = 689 K。"
+            "Volume ratio V₁/V₂ = 0.80/0.10 = 8; the ratio is the same whether volumes are expressed in liters or cubic meters.",
+            "Substituting gives T₂ = 300 × 8^(1.40−1) = 300 × 8^0.40 ≈ 300 × 2.297 = 689 K."
           ],
-          "answer": "理想化估算末溫約為 689 K（約 416 °C）；這是自訂教學例題，不代表實機性能。"
+          "answer": "The idealized estimate for the final temperature is about 689 K (about 416 °C); this is a made-up instructional example and does not represent real engine performance."
         }
       },
       {
-        "name": "曲柄對曲軸的瞬時力矩",
+        "name": "Instantaneous torque of the crank on the crankshaft",
         "equation": "τ = r F sinθ",
         "variables": [
           {
             "symbol": "τ",
-            "meaning": "曲軸軸心的瞬時力矩",
+            "meaning": "Instantaneous torque about the crankshaft axis",
             "unit": "N·m"
           },
           {
             "symbol": "r",
-            "meaning": "曲柄銷至曲軸軸心的距離",
+            "meaning": "Distance from the crank pin to the crankshaft axis",
             "unit": "m"
           },
           {
             "symbol": "F",
-            "meaning": "連桿傳至曲柄銷的力大小",
+            "meaning": "Magnitude of the force transmitted by the connecting rod to the crank pin",
             "unit": "N"
           },
           {
             "symbol": "θ",
-            "meaning": "曲柄半徑向量與作用力方向的夾角",
-            "unit": "rad（代入三角函數時以角度或弧度一致計算）"
+            "meaning": "Angle between the crank-radius vector and the direction of the applied force",
+            "unit": "rad (use degrees or radians consistently in trigonometric functions)"
           }
         ],
-        "assumptions": "此式是力對固定軸的力矩大小，將連桿作用簡化為曲柄銷上的單一力；忽略摩擦、曲軸彈性、往復慣性力及多缸相位。力與曲柄共線時力矩為零；實際力矩隨曲軸角度與氣缸壓力改變。",
+        "assumptions": "This equation gives the magnitude of the moment of a force about a fixed axis, simplifying the connecting-rod action as a single force applied at the crank pin. It neglects friction, crankshaft elasticity, reciprocating inertial forces, and multicylinder phasing. Torque is zero when the force is collinear with the crank; actual torque varies with crank angle and cylinder pressure.",
         "workedExample": {
-          "question": "一個自訂示意情境中，連桿沿與曲柄半徑垂直方向施力 120 N，曲柄半徑為 0.040 m。瞬時力矩是多少？",
+          "question": "In a made-up illustrative scenario, a connecting rod applies a force of 120 N perpendicular to the crank radius, which is 0.040 m long. What is the instantaneous torque?",
           "steps": [
-            "垂直時 θ = 90°，因此 sinθ = 1。",
-            "τ = 0.040 m × 120 N × 1 = 4.8 N·m。"
+            "When perpendicular, θ = 90°, so sinθ = 1.",
+            "τ = 0.040 m × 120 N × 1 = 4.8 N·m."
           ],
-          "answer": "瞬時力矩為 4.8 N·m；數值僅供力矩關係教學。"
+          "answer": "The instantaneous torque is 4.8 N·m; this value is for teaching the torque relationship only."
         }
       },
       {
-        "name": "飛輪轉動動能變化",
+        "name": "Change in Flywheel Rotational Kinetic Energy",
         "equation": "ΔE = ½ I (ω₂² − ω₁²)",
         "variables": [
           {
             "symbol": "ΔE",
-            "meaning": "飛輪轉動動能的改變量",
+            "meaning": "Change in the flywheel's rotational kinetic energy",
             "unit": "J"
           },
           {
             "symbol": "I",
-            "meaning": "飛輪相對旋轉軸的轉動慣量",
+            "meaning": "Moment of inertia of the flywheel about its axis of rotation",
             "unit": "kg·m²"
           },
           {
-            "symbol": "ω₁、ω₂",
-            "meaning": "初始與最後角速度",
+            "symbol": "ω₁, ω₂",
+            "meaning": "Initial and final angular velocities",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "假設飛輪可視為繞固定軸轉動、轉動慣量不變，並以剛體轉動能量描述；忽略軸承摩擦、扭振及其他旋轉件能量。正的 ΔE 表示飛輪加速時儲能增加，飛輪只緩衝能量，不是燃燒能量來源。",
+        "assumptions": "Assume the flywheel rotates about a fixed axis, has constant moment of inertia, and can be described using rigid-body rotational energy; neglect bearing friction, torsional vibration, and the energy of other rotating components. A positive ΔE means the flywheel stores more energy as it accelerates. The flywheel only buffers energy; it is not a source of combustion energy.",
         "workedExample": {
-          "question": "一個自訂教學飛輪的轉動慣量取 0.12 kg·m²，角速度由 20 rad/s 增至 24 rad/s，轉動動能改變多少？",
+          "question": "For a made-up instructional flywheel with a moment of inertia of 0.12 kg·m², the angular velocity increases from 20 rad/s to 24 rad/s. How much does its rotational kinetic energy change?",
           "steps": [
-            "計算角速度平方差：24² − 20² = 576 − 400 = 176 (rad/s)²。",
-            "ΔE = ½ × 0.12 kg·m² × 176 (rad/s)² = 10.56 kg·m²/s² = 10.56 J。"
+            "Calculate the difference in squared angular velocities: 24² − 20² = 576 − 400 = 176 (rad/s)².",
+            "ΔE = ½ × 0.12 kg·m² × 176 (rad/s)² = 10.56 kg·m²/s² = 10.56 J."
           ],
-          "answer": "飛輪動能增加 10.56 J；此為自訂數值的理想剛體計算。"
+          "answer": "The flywheel's kinetic energy increases by 10.56 J; this is an ideal rigid-body calculation using made-up values."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依序指出進氣、壓縮、作功、排氣四行程，並觀察活塞往復如何帶動連桿與曲軸轉動。",
-        "prerequisites": "能辨認推、拉、轉動與空氣進出等日常現象。",
-        "lesson": "用剖解模型觀察汽缸、活塞、連桿、曲軸和飛輪，先追蹤零件如何連動。進氣時進氣閥開、空氣進入；壓縮時兩閥關閉；作功時氣體膨脹推活塞；排氣時排氣閥開、廢氣離開。柴油引擎壓縮的是空氣，噴油後靠高溫空氣使燃油自燃，飛輪則讓轉動較平順。",
-        "activity": "用手緩慢轉動安全的教學曲柄模型，每轉過一段便記錄活塞方向、閥門狀態及空氣流向，完成四格循環圖。",
-        "challenge": "說明若飛輪轉得較平順，為什麼仍不能說飛輪是引擎燃燒能量的來源。"
+        "level": "Elementary School",
+        "objective": "Can identify the intake, compression, power, and exhaust strokes in sequence, and observe how the piston reciprocates to drive the connecting rod and crankshaft.",
+        "prerequisites": "Can recognize everyday examples of pushing, pulling, rotation, and air flowing in and out.",
+        "lesson": "Use a cutaway model to observe the cylinder, piston, connecting rod, crankshaft, and flywheel, first tracing how the parts move together. During intake, the intake valve opens and air enters; during compression, both valves are closed; during the power stroke, expanding gas pushes the piston; during exhaust, the exhaust valve opens and exhaust gas leaves. A diesel engine compresses air; after fuel is injected, the hot air causes the fuel to ignite spontaneously. The flywheel makes the rotation smoother.",
+        "activity": "Slowly turn a safe instructional crank model by hand. After each partial turn, record the piston direction, valve states, and airflow, then complete a four-panel cycle diagram.",
+        "challenge": "Explain why, even if a flywheel makes rotation smoother, it is still incorrect to say that the flywheel is the source of the engine's combustion energy."
       },
       {
-        "level": "國中",
-        "objective": "能以體積比、力臂和角速度的簡單代入，解釋壓縮升溫、曲軸力矩及飛輪儲能的定量趨勢。",
-        "prerequisites": "理解比例、基本代數、溫度單位 K、力的單位 N 與能量單位 J。",
-        "lesson": "比較壓縮前後氣體體積，使用等熵理想氣體式觀察體積比增加時估算溫度如何上升，並認識它是近似模型。以 τ = rF sinθ 說明同一推力在不同曲柄角度產生的轉動效果不同。再用 ΔE = ½I(ω₂²−ω₁²) 計算飛輪轉速改變時的儲能差，連結作功行程與非作功行程的脈動。",
-        "activity": "以題目提供的自訂數值分組代入三個公式，保留單位並檢查體積比、角度方向與能量正負號。",
-        "challenge": "若曲柄半徑不變，解釋為何連桿力方向改變會令瞬時力矩改變，並指出哪個角度情形力矩為零。"
+        "level": "Middle School",
+        "objective": "Can use simple substitutions involving volume ratio, lever arm, and angular velocity to explain quantitative trends in compression heating, crankshaft torque, and flywheel energy storage.",
+        "prerequisites": "Understand ratios, basic algebra, the temperature unit K, the force unit N, and the energy unit J.",
+        "lesson": "Compare gas volumes before and after compression, and use the ideal isentropic-gas equation to observe how the estimated temperature rises as the volume ratio increases, recognizing that this is an approximate model. Use τ = rF sinθ to explain how the same thrust produces different rotational effects at different crank angles. Then use ΔE = ½I(ω₂²−ω₁²) to calculate the change in stored energy as flywheel speed changes, connecting this to the pulsation between the power stroke and non-power strokes.",
+        "activity": "In groups, substitute the made-up values provided in the problem into the three equations, retain the units, and check the volume ratio, angle direction, and sign of the energy.",
+        "challenge": "If the crank radius remains constant, explain why changing the direction of the connecting-rod force changes the instantaneous torque, and identify the angle at which torque is zero."
       },
       {
-        "level": "高中",
-        "objective": "能建立四行程狀態圖，以代數與圖表分析氣體壓縮、曲柄力矩及飛輪能量在循環中的變化。",
-        "prerequisites": "熟悉指數、三角函數、理想氣體概念、功與能量守恆的基礎。",
-        "lesson": "以汽缸體積為狀態量，將理想等熵壓縮關係與壓力—體積變化相連，清楚區別模型假設與真實熱損失。把連桿力分解為相對曲柄的切向分量，繪出 τ 隨曲軸角度改變的示意圖，理解同一氣缸壓力不會在所有角度產生相同轉矩。以飛輪動能差畫出角速度變化與儲能的關係，說明能量在作功行程輸入、其他行程間釋放的概念。",
-        "activity": "用試算表製作自訂體積比對末溫、曲柄角對力矩、角速度對飛輪能量三張圖，標出各圖適用條件與單位。",
-        "challenge": "提出一個由圖表判斷飛輪平滑轉速效果的指標，並說明僅靠此簡化模型仍無法推知哪些實機性能。"
+        "level": "High School",
+        "objective": "Can construct a four-stroke state diagram and use algebra and graphs to analyze changes in gas compression, crank torque, and flywheel energy over the cycle.",
+        "prerequisites": "Be familiar with exponents, trigonometric functions, ideal-gas concepts, and the basics of work and energy conservation.",
+        "lesson": "Use cylinder volume as a state variable to connect the ideal isentropic-compression relation with pressure–volume changes, clearly distinguishing model assumptions from actual heat losses. Resolve the connecting-rod force into a component tangential to the crank and plot a schematic of τ as a function of crank angle, understanding that the same cylinder pressure does not produce the same torque at every angle. Use the change in flywheel kinetic energy to plot the relationship between angular-velocity changes and stored energy, and explain the concept of energy input during the power stroke and release during the other strokes.",
+        "activity": "Use a spreadsheet to create three plots using made-up values: volume ratio versus final temperature, crank angle versus torque, and angular velocity versus flywheel energy. Label the applicable conditions and units on each plot.",
+        "challenge": "Propose an indicator, based on the plots, for evaluating the flywheel's effect on smoothing rotational speed, and explain which real-engine performance characteristics still cannot be inferred from this simplified model alone."
       },
       {
-        "level": "大學",
-        "objective": "能以熱力學狀態變化、向量力矩及轉動能量建立單缸柴油引擎的簡化工程模型。",
-        "prerequisites": "具備微積分、向量、熱力學第一定律、剛體轉動與基本工程單位分析知識。",
-        "lesson": "從 pV^γ = 常數的理想等熵關係推導溫度—體積式，並討論比熱比、熱傳及漏氣偏離對結果的影響。以向量式 τ⃗ = r⃗ × F⃗ 分析活塞經連桿將力矩傳至曲軸，並指出往復慣性及氣體壓力都會貢獻曲柄銷合力。將飛輪視為轉動慣量 I 的儲能元件，使用能量平衡說明單缸作功脈動如何造成角速度起伏，而非憑空供能。",
-        "activity": "用微分方程或逐角度數值計算建立概念性曲柄—連桿運動模型，輸入明確標示為假設的幾何與負載值，再比較忽略及納入慣性項的力矩曲線。",
-        "challenge": "為模型列出邊界條件與簡化假設，並設計一項可檢查壓縮模型或轉矩模型的實驗量測方案。"
+        "level": "University",
+        "objective": "Can use thermodynamic state changes, vector torque, and rotational energy to build a simplified engineering model of a single-cylinder diesel engine.",
+        "prerequisites": "Have knowledge of calculus, vectors, the first law of thermodynamics, rigid-body rotation, and basic engineering dimensional analysis.",
+        "lesson": "Derive the temperature–volume equation from the ideal isentropic relation pV^γ = constant, and discuss how the specific heat ratio, heat transfer, and leakage cause deviations from the result. Use the vector equation τ⃗ = r⃗ × F⃗ to analyze how force is transmitted from the piston through the connecting rod to the crankshaft as torque, and note that both reciprocating inertia and gas pressure contribute to the resultant force at the crank pin. Treat the flywheel as an energy-storage component with moment of inertia I, and use an energy balance to explain how single-cylinder power pulsations cause variations in angular velocity rather than energy being generated from nothing.",
+        "activity": "Build a conceptual crank–connecting-rod motion model using differential equations or calculations at discrete crank angles. Use geometry and load values explicitly labeled as assumptions, then compare torque curves with and without the inertia term.",
+        "challenge": "List the boundary conditions and simplifying assumptions for the model, and design an experimental measurement plan to check either the compression model or the torque model."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法與系統辨識，評估簡化壓燃循環模型在非理想條件下的可用範圍。",
-        "prerequisites": "具備熱流、內燃機循環、數值計算、量測誤差與參數估計的基礎。",
-        "lesson": "以壓縮比及 γ 等無因次量比較理想壓縮的溫度趨勢，並分析熱損失、有限燃燒時間與氣體性質變化造成的模型落差。建立曲柄角為自變數的缸壓、連桿力、瞬時力矩及飛輪角速度耦合模型，透過數值積分檢視能量在循環中的流動。利用可取得的安全教學量測資料進行參數辨識，區分模型結構誤差、感測器偏差與隨機噪聲，不將估計值冒充未提供的引擎規格。",
-        "activity": "以合成或經授權的非操作教學資料擬合熱損失係數或等效轉動慣量，執行敏感度分析並以殘差圖檢查模型假設。",
-        "challenge": "比較兩種壓縮或轉矩模型的參數可辨識性，提出如何避免不同物理效應互相補償而造成錯誤推論。"
+        "level": "Graduate School",
+        "objective": "Can use dimensionless analysis, numerical methods, and system identification to assess the range of applicability of simplified compression-ignition cycle models under non-ideal conditions.",
+        "prerequisites": "Have a foundation in thermofluids, internal-combustion engine cycles, numerical computation, measurement error, and parameter estimation.",
+        "lesson": "Use dimensionless quantities such as compression ratio and γ to compare temperature trends in ideal compression, and analyze model deviations caused by heat loss, finite combustion duration, and changing gas properties. Build a coupled model of cylinder pressure, connecting-rod force, instantaneous torque, and flywheel angular velocity as functions of crank angle, and use numerical integration to examine energy flow over the cycle. Use available safe instructional measurement data for parameter identification, distinguishing model-structure error, sensor bias, and random noise. Do not misrepresent estimated values as engine specifications that were not provided.",
+        "activity": "Fit a heat-loss coefficient or equivalent moment of inertia using synthetic or authorized non-operational instructional data, perform sensitivity analysis, and use residual plots to check the model assumptions.",
+        "challenge": "Compare the parameter identifiability of two compression or torque models, and propose ways to avoid incorrect inferences caused by different physical effects compensating for one another."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證且界定範圍的柴油引擎熱—機械模型研究問題，並以實驗設計和不確定度分析支持結論。",
-        "prerequisites": "具備熱力學、非線性動力學、實驗方法、數值建模及學術研究倫理的進階能力。",
-        "lesson": "可從循環模型的熱傳閉合、燃燒放熱與曲軸扭振耦合，或單缸飛輪能量緩衝效果等方向提出研究問題，並說明各方向可獨立發展。制定可重現的狀態方程、邊界條件與參數範圍，採用多尺度或高階數值方法檢查簡化等熵與剛體假設的失效界線。以獨立量測驗證模型，量化感測器校正、取樣、參數協方差及模型形式的不確定度，報告信賴範圍而非單一看似精確的數值。",
-        "activity": "撰寫一頁研究計畫，提出可檢驗假說、非臨床且安全的教學實驗或資料驗證策略、誤差傳播方法及可重現分析流程。",
-        "challenge": "選定一個研究延伸方向，設計能區分競爭模型的驗證實驗，並說明若結果不支持原假說，如何更新模型與界定其適用性。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate a verifiable, well-scoped research question about a diesel-engine thermal–mechanical model, and support conclusions with experimental design and uncertainty analysis.",
+        "prerequisites": "Have advanced competencies in thermodynamics, nonlinear dynamics, experimental methods, numerical modeling, and research ethics.",
+        "lesson": "Research questions may be developed around topics such as heat-transfer closure in the cycle model, coupling between combustion heat release and crankshaft torsional vibration, or the flywheel’s energy-buffering effect in a single-cylinder engine. Explain that each topic can be developed independently. Define reproducible equations of state, boundary conditions, and parameter ranges, and use multiscale or higher-order numerical methods to examine the limits beyond which the simplifying isentropic and rigid-body assumptions fail. Validate the model using independent measurements, quantify uncertainty from sensor calibration, sampling, parameter covariance, and model form, and report confidence intervals rather than a single seemingly precise value.",
+        "activity": "Write a one-page research proposal that presents a testable hypothesis, a safe, non-clinical teaching experiment or data-validation strategy, an error-propagation method, and a reproducible analysis workflow.",
+        "challenge": "Select one research extension topic and design a validation experiment that can distinguish between competing models. Explain how you would update the model and define its applicability if the results do not support the original hypothesis."
       }
     ]
   }

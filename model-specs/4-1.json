@@ -1,15 +1,15 @@
 {
   "id": "4-1",
   "chapter": 4,
-  "chapterTitle": "休閒機械",
-  "name": "回力鏢",
-  "detail": "以可拆解、可視化的概念工程模型呈現典型雙翼回力鏢：兩片向外延伸並帶有前緣、後緣與翼型截面的翼臂，於中央交會形成剛性本體。模型以氣流相對速度、翼型升力、旋轉自轉與進動造成的力矩差，說明適當投擲條件下的彎曲返回軌跡；不將此簡化模型描述為特定商品或可保證返回的實物。",
-  "modelFamily": "雙翼翼型回力鏢空氣動力學剖析模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Recreational Machinery",
+  "name": "Boomerang",
+  "detail": "A typical two-wing boomerang is presented as a disassemblable, visual conceptual engineering model: two outward-extending arms with leading edges, trailing edges, and airfoil cross-sections meet at the center to form a rigid body. The model explains the curved return trajectory under suitable throwing conditions through relative airflow, airfoil lift, spin, and the torque difference that causes precession. This simplified model is not presented as a specific commercial product or as a physical object guaranteed to return.",
+  "modelFamily": "Aerodynamic Analysis Model of a Two-Wing Airfoil Boomerang",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "wing_a",
-      "label": "A 翼臂翼型",
+      "label": "A Wing Airfoil",
       "geometry": "wing",
       "position": [
         -0.78,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#D97736",
-      "function": "由中央向左外伸的承力翼臂，翼型截面使其在相對氣流中產生升力；與另一翼臂共同形成旋轉翼面。"
+      "function": "A load-bearing wing arm extending outward to the left from the center. Its airfoil cross-section generates lift in relative airflow; together with the other arm, it forms a rotating lifting surface."
     },
     {
       "id": "wing_b",
-      "label": "B 翼臂翼型",
+      "label": "B Wing Airfoil",
       "geometry": "wing",
       "position": [
         0.78,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#E9A23B",
-      "function": "由中央向右外伸的承力翼臂，與 A 翼臂構成近似對稱的雙翼平面；旋轉時其升力亦參與產生整體氣動力矩。"
+      "function": "A load-bearing wing arm extending outward to the right from the center. Together with Wing A, it forms an approximately symmetrical two-wing planform; its lift also contributes to the overall aerodynamic moment during rotation."
     },
     {
       "id": "hub",
-      "label": "中央交會本體",
+      "label": "Central Junction Body",
       "geometry": "disc",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0.72
       ],
       "color": "#6B4F3A",
-      "function": "連接兩翼臂並傳遞彎矩與旋轉；提供容易辨識的中心位置，不代表獨立轉軸或機構。"
+      "function": "Connects the two wing arms and transmits bending moments and rotation. It provides an easily identifiable center point and does not represent a separate shaft or mechanism."
     },
     {
       "id": "leading_edge_a",
-      "label": "A 翼前緣",
+      "label": "A Wing Leading Edge",
       "geometry": "rod",
       "position": [
         -0.78,
@@ -93,11 +93,11 @@
         0.48
       ],
       "color": "#B94332",
-      "function": "沿 A 翼臂迎風側標示翼型前緣；界定氣流首先接觸的位置，協助辨識翼型方向及迎角。"
+      "function": "Marks the leading edge of the airfoil along the windward side of Wing A. It defines where the airflow first makes contact and helps identify the airfoil orientation and angle of attack."
     },
     {
       "id": "trailing_edge_a",
-      "label": "A 翼後緣",
+      "label": "A Wing Trailing Edge",
       "geometry": "rod",
       "position": [
         -0.78,
@@ -115,11 +115,11 @@
         0.48
       ],
       "color": "#4A7C59",
-      "function": "標示 A 翼臂翼型後緣，與前緣共同表達翼面截面的方向；不是活動舵面。"
+      "function": "Marks the trailing edge of Wing A's airfoil, indicating the orientation of the airfoil cross-section together with the leading edge; it is not a movable control surface."
     },
     {
       "id": "leading_edge_b",
-      "label": "B 翼前緣",
+      "label": "B Wing Leading Edge",
       "geometry": "rod",
       "position": [
         0.78,
@@ -137,11 +137,11 @@
         0.48
       ],
       "color": "#B94332",
-      "function": "沿 B 翼臂迎風側標示翼型前緣；顯示翼臂兩側翼型方向一致且迎角會依飛行姿態改變。"
+      "function": "Marks the leading edge of the airfoil along the windward side of Wing B. It shows that the airfoil orientations on both arms are consistent and that the angle of attack changes with the flight attitude."
     },
     {
       "id": "trailing_edge_b",
-      "label": "B 翼後緣",
+      "label": "B Wing Trailing Edge",
       "geometry": "rod",
       "position": [
         0.78,
@@ -159,11 +159,11 @@
         0.48
       ],
       "color": "#4A7C59",
-      "function": "標示 B 翼臂翼型後緣，配合前緣呈現升力翼面的截面邊界；不作為可動控制面。"
+      "function": "Marks the trailing edge of Wing B's airfoil, showing the boundaries of the lifting-surface cross-section together with the leading edge; it is not a movable control surface."
     },
     {
       "id": "airflow",
-      "label": "相對氣流示意",
+      "label": "Relative Airflow Indicator",
       "geometry": "panel",
       "position": [
         0,
@@ -181,21 +181,21 @@
         -0.78
       ],
       "color": "#49A6C8",
-      "function": "以獨立的細長示意片標出一瞬間的相對氣流方向，供解說迎角與升力；僅為視覺標記，不是回力鏢上的零件，也不代表固定於整段飛行的風向。"
+      "function": "A separate, slender indicator marks the direction of the relative airflow at a particular instant to explain angle of attack and lift. It is a visual marker only, not a part of the boomerang, and does not represent a wind direction fixed throughout the flight."
     }
   ],
   "energyPath": [
-    "投擲者施加的手部力與力矩，使回力鏢取得向前速度及自轉角動量。",
-    "翼臂相對周圍空氣運動形成相對氣流；前進速度與旋轉疊加，使兩翼沿旋轉方向各處的局部相對風速不同。",
-    "翼型在適當迎角下產生升力與阻力；兩翼局部氣動力分布不均，形成作用於旋轉本體的氣動力矩。",
-    "快速自轉的角動量使力矩主要造成軸向進動，改變升力方向；升力持續偏轉飛行速度，遂形成彎曲軌跡。",
-    "在合宜翼型、旋轉、投擲方向與風況下，彎曲軌跡可返回投擲者附近；回返並非只由自轉造成，且非所有回力鏢或投擲都會返回。"
+    "The force and moment applied by the thrower's hand give the boomerang forward velocity and angular momentum from spin.",
+    "The wing arms move relative to the surrounding air, creating relative airflow. The forward velocity and rotation combine, making the local relative airspeed vary at different positions along the wings in the direction of rotation.",
+    "At a suitable angle of attack, the airfoils generate lift and drag. Uneven distributions of local aerodynamic forces across the two wings create an aerodynamic moment acting on the rotating body.",
+    "The angular momentum of the rapidly spinning body causes the moment to produce primarily axial precession, changing the direction of lift. Lift continuously deflects the flight velocity, thereby creating a curved trajectory.",
+    "With a suitable airfoil, spin, throwing direction, and wind conditions, the curved trajectory may return to the vicinity of the thrower. Return is not caused by spin alone, and not every boomerang or throw will return."
   ],
-  "principle": "回力鏢不是靠兩翼像螺旋槳一樣把自己拉回，而是以翼型在相對氣流中產生升力。向前移動與自轉疊加後，旋轉中的兩翼局部相對風速及氣動力分布不同，因而產生氣動力矩。由於本體具有角動量，力矩會使旋轉軸進動，升力方向隨之轉動並逐步偏轉飛行速度，形成彎曲軌跡。要返回附近，還需適當設計、投擲姿態與風況；簡化模型不保證每次返回。",
+  "principle": "A boomerang does not pull itself back by having its two wings act like a propeller; instead, its airfoils generate lift in relative airflow. The combination of forward motion and spin causes the local relative airspeed and aerodynamic force distribution to differ across the rotating wings, thereby generating an aerodynamic moment. Because the body has angular momentum, the moment causes the spin axis to precess. The lift direction then rotates and gradually deflects the flight velocity, producing a curved trajectory. Returning nearby also requires a suitable design, throwing attitude, and wind conditions; the simplified model does not guarantee a return every time.",
   "animationStages": [
     {
-      "title": "投擲：建立平移與自轉",
-      "explanation": "手部施力將回力鏢向前送出並使其快速自轉；本體離手後不再由手部推動，保有初始速度與角動量。",
+      "title": "Throwing: Establishing Translation and Spin",
+      "explanation": "The hand applies force to send the boomerang forward and make it spin rapidly. After leaving the hand, the body is no longer propelled by the hand and retains its initial velocity and angular momentum.",
       "activeParts": [
         "wing_a",
         "wing_b",
@@ -203,8 +203,8 @@
       ]
     },
     {
-      "title": "翼面迎風：產生升力與氣動力矩",
-      "explanation": "相對氣流掠過兩翼的前緣和翼面；前進與自轉造成局部相對風速差異，翼型升力及其分布差異對本體施加氣動力矩。",
+      "title": "Airflow over the Wings: Generating Lift and an Aerodynamic Moment",
+      "explanation": "Relative airflow passes over the leading edges and surfaces of both wings. Forward motion and spin create differences in local relative airspeed, and the airfoil lift and its uneven distribution apply an aerodynamic moment to the body.",
       "activeParts": [
         "wing_a",
         "wing_b",
@@ -216,8 +216,8 @@
       ]
     },
     {
-      "title": "自轉進動：升力方向逐漸轉動",
-      "explanation": "氣動力矩作用於具有角動量的旋轉本體，使其旋轉軸進動；升力方向因此改變，逐步偏轉原本的飛行方向。",
+      "title": "Spin and Precession: The Lift Direction Gradually Rotates",
+      "explanation": "The aerodynamic moment acts on the rotating body with angular momentum, causing its spin axis to precess. This changes the lift direction and gradually deflects the original flight direction.",
       "activeParts": [
         "wing_a",
         "wing_b",
@@ -226,8 +226,8 @@
       ]
     },
     {
-      "title": "彎曲滑翔：條件合宜時返回附近",
-      "explanation": "升力持續偏轉速度，飛行路徑形成弧線；特定設計及適當投擲與風況下可返回投擲者附近，模型只示意可能的因果流程，不暗示必然閉合返回。",
+      "title": "Curved Glide: Returning Nearby Under Suitable Conditions",
+      "explanation": "Lift continuously deflects the velocity, creating an arcing flight path. With a particular design and suitable throwing and wind conditions, the boomerang may return to the vicinity of the thrower. The model illustrates only a possible causal sequence and does not imply that the path will necessarily close into a return.",
       "activeParts": [
         "wing_a",
         "wing_b",
@@ -293,185 +293,185 @@
     "airflow"
   ],
   "learningObjectives": [
-    "辨認雙翼回力鏢的翼臂、中央交會本體、翼型前緣與後緣，並說明各自如何構成承力翼面。",
-    "解釋向前速度與自轉如何造成翼臂局部相對風速及氣動力分布差異，進而產生氣動力矩。",
-    "描述角動量、力矩與進動如何改變升力方向並彎曲飛行軌跡，且指出返回需要合宜條件而非必然發生。"
+    "Identify the wing arms, central junction body, and airfoil leading and trailing edges of a two-wing boomerang, and explain how each contributes to forming the load-bearing lifting surfaces.",
+    "Explain how forward velocity and spin cause differences in local relative airspeed and aerodynamic force distribution along the wing arms, thereby generating an aerodynamic moment.",
+    "Describe how angular momentum, moment, and precession change the lift direction and curve the flight trajectory, and note that a return requires suitable conditions and is not guaranteed."
   ],
-  "studyQuestion": "回力鏢向前飛行且快速自轉時，為什麼兩翼會承受不同的局部氣動力？請依序說明氣動力矩如何作用於角動量、造成進動，再如何使飛行軌跡彎曲；為什麼不能因此斷言每次投擲都會返回？",
-  "caveat": "此為空氣動力學教學用概念工程模型，採簡化雙翼回力鏢與相對氣流示意；並非特定已知商品、經驗證的尺寸設計或可直接製造的工程圖。實際回返行為受翼型、質量分布、投擲角度與自轉、風況等因素影響；動畫與軌跡只表達因果概念，不保證返回。藍色相對氣流片為外加解說標記，並非回力鏢本體零件。",
+  "studyQuestion": "When a boomerang is flying forward and spinning rapidly, why do the two wings experience different local aerodynamic forces? Explain in sequence how the aerodynamic moment acts on angular momentum and causes precession, and then how this curves the flight trajectory. Why does this not mean that every throw will return?",
+  "caveat": "This is a conceptual engineering model for aerodynamics instruction, using a simplified two-wing boomerang and a relative-airflow indicator. It is not a specific known commercial product, a validated dimensional design, or an engineering drawing ready for manufacture. Actual return behavior depends on factors such as airfoil shape, mass distribution, throwing angle and spin, and wind conditions. The animation and trajectory illustrate causal concepts only and do not guarantee a return. The blue relative-airflow indicator is an added explanatory marker, not a component of the boomerang body.",
   "mathCourse": {
     "id": "4-1",
-    "title": "回力鏢",
+    "title": "Boomerang",
     "equations": [
       {
-        "name": "翼型升力近似",
+        "name": "Airfoil lift approximation",
         "equation": "L = ½ ρ v² S C_L",
         "variables": [
           {
             "symbol": "L",
-            "meaning": "翼面升力大小",
+            "meaning": "Magnitude of lift on the wing surface",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "空氣密度",
+            "meaning": "Air density",
             "unit": "kg/m³"
           },
           {
             "symbol": "v",
-            "meaning": "翼面相對空氣的局部速度大小",
+            "meaning": "Magnitude of the local velocity of the wing surface relative to the air",
             "unit": "m/s"
           },
           {
             "symbol": "S",
-            "meaning": "所考察翼面參考面積",
+            "meaning": "Reference area of the wing surface under consideration",
             "unit": "m²"
           },
           {
             "symbol": "C_L",
-            "meaning": "由翼型與迎角等決定的升力係數",
-            "unit": "無因次"
+            "meaning": "Lift coefficient determined by factors such as the airfoil and angle of attack",
+            "unit": "dimensionless"
           }
         ],
-        "assumptions": "用於定常或準定常、低速且可近似不可壓縮的氣流，並假設升力係數在所考察迎角範圍可定義；失速、強烈非定常旋轉流、顯著翼尖效應或未知迎角下，單一係數模型不足。回力鏢兩翼各處局部速度與迎角不同，不能不加區分地把整體飛行速度當作每處的 v。",
+        "assumptions": "For steady or quasi-steady, low-speed airflow that can be approximated as incompressible, and assuming the lift coefficient is defined over the angle-of-attack range being considered. A single-coefficient model is insufficient in cases of stall, strongly unsteady rotational flow, significant tip effects, or unknown angle of attack. Local velocity and angle of attack vary across the two boomerang arms, so the overall flight speed cannot be used indiscriminately as v at every location.",
         "workedExample": {
-          "question": "假設一小段翼面的局部相對風速為 8.0 m/s、參考面積為 0.012 m²、空氣密度取教學假設值 1.20 kg/m³，並假設該迎角的升力係數為 0.60，估算升力。",
+          "question": "Assume that the local relative wind speed at a small section of the wing is 8.0 m/s, the reference area is 0.012 m², the air density is taken as the instructional assumed value of 1.20 kg/m³, and the lift coefficient at that angle of attack is 0.60. Estimate the lift.",
           "steps": [
-            "代入升力式：L = ½ × 1.20 kg/m³ × (8.0 m/s)² × 0.012 m² × 0.60。",
-            "先算動壓 ½ρv² = 38.4 N/m²，再乘 S 與 C_L：L = 38.4 × 0.012 × 0.60 N。"
+            "Substitute into the lift equation: L = ½ × 1.20 kg/m³ × (8.0 m/s)² × 0.012 m² × 0.60.",
+            "First calculate the dynamic pressure, ½ρv² = 38.4 N/m², then multiply by S and C_L: L = 38.4 × 0.012 × 0.60 N."
           ],
-          "answer": "L = 0.27648 N，約為 0.28 N；這是自訂教學數值的估算，不代表特定實物性能。"
+          "answer": "L = 0.27648 N, or approximately 0.28 N; this is an estimate using made-up instructional values and does not represent the performance of a specific real object."
         }
       },
       {
-        "name": "剛體局部相對風速",
+        "name": "Local relative wind speed of a rigid body",
         "equation": "v_rel(r) = V_CM + ω × r − u_air",
         "variables": [
           {
             "symbol": "v_rel",
-            "meaning": "翼面位置相對空氣的速度向量",
+            "meaning": "Velocity vector of the wing surface position relative to the air",
             "unit": "m/s"
           },
           {
             "symbol": "V_CM",
-            "meaning": "回力鏢質心相對地面的平移速度向量",
+            "meaning": "Translational velocity vector of the boomerang’s center of mass relative to the ground",
             "unit": "m/s"
           },
           {
             "symbol": "ω",
-            "meaning": "本體角速度向量",
+            "meaning": "Angular velocity vector of the body",
             "unit": "rad/s"
           },
           {
             "symbol": "r",
-            "meaning": "由質心指向所考察翼面位置的向量",
+            "meaning": "Vector from the center of mass to the wing surface position under consideration",
             "unit": "m"
           },
           {
             "symbol": "u_air",
-            "meaning": "該處空氣相對地面的速度向量",
+            "meaning": "Velocity vector of the air relative to the ground at that location",
             "unit": "m/s"
           }
         ],
-        "assumptions": "將回力鏢視為剛體，採用非相對論速度相加，且所考察時間內可用單一質心速度與角速度描述；變形、強烈陣風造成的空間非均勻風場或流體黏滯邊界層細節不由此式描述。此式給出局部來流運動學，不直接給升力或阻力。",
+        "assumptions": "Treat the boomerang as a rigid body and use nonrelativistic velocity addition. Assume that a single center-of-mass velocity and angular velocity can describe it during the time interval considered; deformation, spatially nonuniform wind fields caused by strong gusts, and details of viscous boundary layers are not described by this equation. The equation gives the kinematics of local oncoming flow; it does not directly give lift or drag.",
         "workedExample": {
-          "question": "在一瞬間，令平移速度 V_CM = (6.0, 0) m/s、角速度 ω = (0, 0, 10) rad/s、翼面位置 r = (0.20, 0, 0) m，且空氣靜止。求該點相對空氣速度。",
+          "question": "At an instant, let the translational velocity be V_CM = (6.0, 0) m/s, the angular velocity be ω = (0, 0, 10) rad/s, the wing surface position be r = (0.20, 0, 0) m, and the air be stationary. Find the velocity of that point relative to the air.",
           "steps": [
-            "計算旋轉項：ω × r = (0, 0, 10) × (0.20, 0, 0) = (0, 2.0, 0) m/s。",
-            "代入 v_rel = V_CM + ω × r − u_air，得 (6.0, 0) + (0, 2.0) − (0, 0) = (6.0, 2.0) m/s。"
+            "Calculate the rotational term: ω × r = (0, 0, 10) × (0.20, 0, 0) = (0, 2.0, 0) m/s.",
+            "Substitute into v_rel = V_CM + ω × r − u_air to obtain (6.0, 0) + (0, 2.0) − (0, 0) = (6.0, 2.0) m/s."
           ],
-          "answer": "v_rel = (6.0, 2.0, 0) m/s，大小為 √(6.0² + 2.0²) = √40 ≈ 6.32 m/s。"
+          "answer": "v_rel = (6.0, 2.0, 0) m/s, with magnitude √(6.0² + 2.0²) = √40 ≈ 6.32 m/s."
         }
       },
       {
-        "name": "自轉角動量的進動近似",
-        "equation": "Ω_p ≈ τ_⊥ / |H|，且 |H| = Iω_s",
+        "name": "Precession approximation for spin angular momentum",
+        "equation": "Ω_p ≈ τ_⊥ / |H|, and |H| = Iω_s",
         "variables": [
           {
             "symbol": "Ω_p",
-            "meaning": "角動量方向的進動角速度大小",
+            "meaning": "Magnitude of the precession angular velocity of the angular momentum direction",
             "unit": "rad/s"
           },
           {
             "symbol": "τ_⊥",
-            "meaning": "垂直於自轉角動量方向的外力矩分量大小",
+            "meaning": "Magnitude of the external torque component perpendicular to the spin angular momentum direction",
             "unit": "N·m"
           },
           {
             "symbol": "H",
-            "meaning": "自轉角動量大小",
+            "meaning": "Magnitude of the spin angular momentum",
             "unit": "kg·m²/s"
           },
           {
             "symbol": "I",
-            "meaning": "繞自轉軸的轉動慣量",
+            "meaning": "Moment of inertia about the spin axis",
             "unit": "kg·m²"
           },
           {
             "symbol": "ω_s",
-            "meaning": "繞自轉軸的自轉角速度",
+            "meaning": "Spin angular velocity about the spin axis",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "由 dH/dt = τ 推得的穩態陀螺近似：自轉角動量遠大於其短時間變化，力矩主要垂直於 H，且其大小與方向在估算時段內近似不變，因此進動率約為 τ_⊥/|H|。若力矩含顯著平行分量、快速變化或引起大幅章動，須解完整轉動方程；回力鏢的氣動力矩方向和大小亦會隨姿態改變。",
+        "assumptions": "A steady-state gyroscopic approximation derived from dH/dt = τ: the spin angular momentum is much greater than its short-term change, the torque is mainly perpendicular to H, and its magnitude and direction are approximately constant over the estimation interval. Therefore, the precession rate is approximately τ_⊥/|H|. If the torque has a significant parallel component, changes rapidly, or causes large-amplitude nutation, the full rotational equations must be solved; the direction and magnitude of the boomerang’s aerodynamic torque also change with its orientation.",
         "workedExample": {
-          "question": "假設教學用剛體的自轉轉動慣量 I = 0.0020 kg·m²、自轉角速度 ω_s = 40 rad/s，並受垂直於角動量的力矩 τ_⊥ = 0.016 N·m；估算進動角速度。",
+          "question": "Assume a teaching rigid body has a spin moment of inertia I = 0.0020 kg·m², a spin angular velocity ω_s = 40 rad/s, and is subject to a torque perpendicular to the angular momentum of τ_⊥ = 0.016 N·m. Estimate the precession angular velocity.",
           "steps": [
-            "角動量大小 |H| = Iω_s = 0.0020 × 40 = 0.080 kg·m²/s。",
-            "進動率 Ω_p ≈ τ_⊥/|H| = 0.016/(0.080) = 0.20 s⁻¹。"
+            "Magnitude of angular momentum |H| = Iω_s = 0.0020 × 40 = 0.080 kg·m²/s.",
+            "Precession rate Ω_p ≈ τ_⊥/|H| = 0.016/(0.080) = 0.20 s⁻¹."
           ],
-          "answer": "Ω_p ≈ 0.20 rad/s；數值為自訂教學假設，不是任何特定回力鏢的量測值。"
+          "answer": "Ω_p ≈ 0.20 rad/s; this value is based on made-up instructional assumptions and is not a measured value for any specific boomerang."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出 A、B 翼臂、中央交會本體、前緣與後緣，並觀察回力鏢旋轉時翼面迎風。",
-        "prerequisites": "具備辨認物體方向、快慢與推拉作用的生活經驗即可。",
-        "lesson": "中央本體把兩支翼臂連在一起，翼臂的前緣是翼型迎風的一側，後緣則是另一側。回力鏢向前移動又自轉時，翼臂不同位置感受到的相對氣流不完全相同；翼面受到的空氣作用可使路徑彎曲。返回附近需要合適條件，並非每次都會發生。",
-        "activity": "觀察模型或紙上示意圖，先標出兩翼前緣、後緣與中央，再用箭頭畫出前進、旋轉和一瞬間的相對氣流方向。",
-        "challenge": "用自己的話比較單純向前移動和同時自轉時，翼臂各處迎風情況有何不同。"
+        "level": "Elementary School",
+        "objective": "Can identify arms A and B, the central junction/body, the leading edge, and the trailing edge, and observe the wing surfaces facing into the wind as the boomerang rotates.",
+        "prerequisites": "Everyday experience with identifying an object’s direction, speed, and pushing and pulling actions is sufficient.",
+        "lesson": "The central body joins the two arms. The leading edge of an arm is the side of the airfoil that faces into the wind, and the trailing edge is the other side. When a boomerang moves forward while spinning, different locations along the arms experience somewhat different relative airflow; the air’s effect on the wing surfaces can make the path curve. Returning nearby requires suitable conditions and does not happen every time.",
+        "activity": "Observe a model or a diagram on paper. First mark the leading and trailing edges of both wings and the center, then use arrows to show the forward motion, rotation, and direction of the relative airflow at an instant.",
+        "challenge": "In your own words, compare how the arms face into the wind during simple forward motion and during simultaneous forward motion and spin."
       },
       {
-        "level": "國中",
-        "objective": "能以比例關係理解局部風速如何影響升力估算，並說明升力會隨相對速度平方改變。",
-        "prerequisites": "理解速度、面積、力與比例，能代入簡單公式並保持單位一致。",
-        "lesson": "翼型升力近似式 L = ½ρv²SC_L 顯示，在其他條件固定時，速度加倍會使估算升力變為四倍。回力鏢自轉使旋轉速度與前進速度向量相加或相減，所以兩翼各處的局部相對風速可能不同。此估算需要指定局部速度和升力係數，不能把它當成整段飛行的精確預測。",
-        "activity": "使用公式中的自訂數字計算兩個不同局部風速下的升力，再以表格記錄速度與升力，檢查風速加倍時的比例。",
-        "challenge": "若某處翼面的相對風速從 5 m/s 增至 10 m/s，其他條件不變，說明估算升力倍率及此推論的假設。"
+        "level": "Middle School",
+        "objective": "Can understand through proportional relationships how local wind speed affects lift estimates, and explain that lift varies with the square of the relative speed.",
+        "prerequisites": "Understand speed, area, force, and proportionality; can substitute values into a simple formula while keeping units consistent.",
+        "lesson": "The airfoil lift approximation L = ½ρv²SC_L shows that, with all other conditions fixed, doubling the speed makes the estimated lift four times as large. The boomerang’s spin causes rotational velocity to add to or subtract from the forward velocity, so the local relative wind speed may differ at different locations on the two arms. This estimate requires specifying the local speed and lift coefficient; it cannot be treated as an exact prediction for the entire flight.",
+        "activity": "Use the made-up values in the formula to calculate lift at two different local wind speeds, then record speed and lift in a table and check the proportional change when the wind speed doubles.",
+        "challenge": "If the relative wind speed at a location on the wing increases from 5 m/s to 10 m/s, explain the factor by which the estimated lift changes, assuming all other conditions remain unchanged, and state the assumptions behind this inference."
       },
       {
-        "level": "高中",
-        "objective": "能以向量描述平移與自轉造成的局部相對風速，並由力矩與角動量關係解釋進動及彎曲路徑。",
-        "prerequisites": "理解向量加法、叉積的方向、牛頓力學、角速度及力矩概念。",
-        "lesson": "剛體上一點的相對風速可由 v_rel = V_CM + ω × r − u_air 求得，旋轉項隨位置改變方向與大小。兩翼升力分布差異可能形成外力矩；在快速自轉且力矩主要垂直角動量的近似下，Ω_p ≈ τ_⊥/|H|。進動改變本體方向，升力方向隨之轉動並偏轉平移速度，因此路徑可能彎曲，但不保證閉合返回。",
-        "activity": "在平面座標圖上選兩個相反翼臂位置，分別計算 ω × r，將其與同一平移速度向量相加，對照局部風速方向。",
-        "challenge": "畫出角動量 H、垂直力矩 τ 與進動方向的向量示意，並指出若力矩有平行分量，簡化進動解釋會改變何處。"
+        "level": "High School",
+        "objective": "Can describe the local relative wind speed caused by translation and spin using vectors, and explain precession and a curved path in terms of torque and angular momentum.",
+        "prerequisites": "Understand vector addition, the direction of a cross product, Newtonian mechanics, angular velocity, and torque.",
+        "lesson": "The relative wind speed at a point on a rigid body can be found from v_rel = V_CM + ω × r − u_air; the rotational term changes direction and magnitude with position. Differences in lift distribution across the two arms may produce an external torque. Under the approximation of rapid spin and torque mainly perpendicular to the angular momentum, Ω_p ≈ τ_⊥/|H|. Precession changes the body’s orientation, which in turn rotates the lift direction and deflects the translational velocity, so the path may curve, but a closed return is not guaranteed.",
+        "activity": "Choose two positions on opposite arms in a plane-coordinate diagram, calculate ω × r for each, add each to the same translational velocity vector, and compare the directions of the local wind speeds.",
+        "challenge": "Draw a vector diagram showing angular momentum H, perpendicular torque τ, and the precession direction. Indicate how the simplified explanation of precession would change if the torque had a parallel component."
       },
       {
-        "level": "大學",
-        "objective": "能以微分與向量方程連結翼面氣動力、力矩、角動量演化與質心軌跡，辨認模型近似範圍。",
-        "prerequisites": "具備微積分、向量微積分、剛體轉動與基礎流體力學知識。",
-        "lesson": "可把升力式視為局部準定常閉合模型，並將翼面分布力積分成合力 F_a 與力矩 τ = ∫r × dF。剛體轉動滿足 dH/dt = τ，而質心運動滿足 m dV_CM/dt = F_a + mg 等外力；姿態變化又會改變局部 r、相對風與力係數。要預測曲線須耦合平移、轉動及氣動模型，簡單陀螺近似只適用於自轉角動量主導的時段。",
-        "activity": "建立平面概念模型，以兩個代表性翼面位置估算局部相對風速與升力，再求合力矩方向，繪製不同時間步的質心速度與位置。",
-        "challenge": "比較假設固定升力係數與隨迎角變化的係數曲線，說明哪種情況會使準定常模型較不可靠。"
+        "level": "University",
+        "objective": "Can use differential and vector equations to link aerodynamic forces on the wing surfaces, torque, angular-momentum evolution, and the center-of-mass trajectory, and identify the scope of model approximations.",
+        "prerequisites": "Knowledge of calculus, vector calculus, rigid-body rotation, and basic fluid mechanics.",
+        "lesson": "The lift equation can be treated as a local quasi-steady closure model, and distributed forces over the wing surface can be integrated to obtain the resultant force F_a and torque τ = ∫r × dF. Rigid-body rotation satisfies dH/dt = τ, while center-of-mass motion satisfies m dV_CM/dt = F_a + mg and other external forces; changes in orientation also alter local r, relative wind, and force coefficients. Predicting a curved trajectory requires coupling translational, rotational, and aerodynamic models. The simple gyroscopic approximation applies only during intervals when spin angular momentum dominates.",
+        "activity": "Build a conceptual planar model. Estimate local relative wind speeds and lift at two representative wing-surface locations, then find the direction of the resultant torque and plot the center-of-mass velocity and position at different time steps.",
+        "challenge": "Compare the assumptions of a fixed lift coefficient and a coefficient curve that varies with angle of attack. Explain which case makes the quasi-steady model less reliable."
       },
       {
-        "level": "研究所",
-        "objective": "能用無因次量、數值積分與參數辨識分析簡化回力鏢模型的敏感度及可識別性。",
-        "prerequisites": "具備剛體動力學、流體力學、常微分方程數值解與基本實驗資料分析能力。",
-        "lesson": "可用雷諾數 Re = ρvℓ/μ 與自轉比 |ω|ℓ/|V_CM| 比較黏性尺度與平移、旋轉的相對重要性，並檢查準定常升力近似是否合理。數值上可聯立質心平移與姿態／角動量方程，對局部氣動力逐步求和，並以時間步收斂測試排除數值假象。若只觀察軌跡，翼型係數、力矩臂與初始姿態可能互相補償，須設計能分離參數影響的量測。",
-        "activity": "以無量綱化模型做步長收斂與參數掃描，記錄升力係數假設、自轉比對進動率及軌跡曲率的影響，並標示模型適用區域。",
-        "challenge": "提出一種可辨識氣動力矩與初始自轉影響的非臨床、非特定器材教學量測設計，說明可能的混淆變因。"
+        "level": "Graduate School",
+        "objective": "Can use dimensionless quantities, numerical integration, and parameter identification to analyze the sensitivity and identifiability of a simplified boomerang model.",
+        "prerequisites": "Knowledge of rigid-body dynamics, fluid mechanics, numerical solutions of ordinary differential equations, and basic experimental data analysis.",
+        "lesson": "Use the Reynolds number Re = ρvℓ/μ and the spin ratio |ω|ℓ/|V_CM| to compare the relative importance of viscous effects, translation, and rotation, and assess whether the quasi-steady lift approximation is reasonable. Numerically, the center-of-mass translation and attitude/angular-momentum equations can be solved simultaneously, summing local aerodynamic forces step by step and using a time-step convergence test to rule out numerical artifacts. If only the trajectory is observed, airfoil coefficients, moment arms, and initial attitude may compensate for one another, so measurements should be designed to separate the effects of these parameters.",
+        "activity": "Use a nondimensionalized model for time-step convergence and parameter sweeps. Record how assumptions about the lift coefficient and the spin ratio affect the precession rate and trajectory curvature, and indicate the model’s range of applicability.",
+        "challenge": "Propose a nonclinical, equipment-unspecific instructional measurement design that can distinguish the effects of aerodynamic moments from those of initial spin, and explain possible confounding variables."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的回力鏢非定常氣動與陀螺耦合研究問題，規劃實驗驗證並量化不確定度。",
-        "prerequisites": "具備進階非定常流體力學、剛體姿態動力學、實驗設計及不確定度傳播知識。",
-        "lesson": "研究可檢驗局部準定常升力係數在快速旋轉、有限翼展與姿態變化下的失效機制，並比較非定常氣動模型與量測結果。可將力矩、角動量與軌跡以狀態空間或流固耦合框架建模，透過靈敏度分析、可識別性檢查及交叉驗證區分模型誤差與參數不確定度。不同研究路徑可聚焦風洞量測、自由飛行追蹤或數值流場，均應明確界定條件，不把特定返回軌跡當成必然目標。",
-        "activity": "設計可重複的參數化驗證方案，預先界定自轉、姿態、氣流與軌跡量測，建立不確定度預算並比較模型預測與獨立驗證資料。",
-        "challenge": "提出一個可延伸的研究問題，例如有限翼展非定常效應如何改變力矩相位，並說明反證條件、主要不確定度來源及何種結果會要求修正模型。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions about unsteady aerodynamics and gyroscopic coupling in boomerangs, plan experimental validation, and quantify uncertainty.",
+        "prerequisites": "Has advanced knowledge of unsteady fluid mechanics, rigid-body attitude dynamics, experimental design, and uncertainty propagation.",
+        "lesson": "Research can test the failure mechanisms of the local quasi-steady lift-coefficient approximation under rapid rotation, finite-span effects, and changing attitude, and compare unsteady aerodynamic models with measurements. Moments, angular momentum, and trajectories can be modeled using a state-space or fluid–structure interaction framework. Sensitivity analysis, identifiability checks, and cross-validation can be used to distinguish model error from parameter uncertainty. Different research approaches may focus on wind-tunnel measurements, free-flight tracking, or numerical flow fields; in all cases, conditions should be clearly defined, without treating a specific return trajectory as an inevitable goal.",
+        "activity": "Design a repeatable, parameterized validation plan. Define in advance how spin, attitude, airflow, and trajectory will be measured, establish an uncertainty budget, and compare model predictions with independent validation data.",
+        "challenge": "Propose an extensible research question, such as how finite-span unsteady effects alter the phase of the moment, and explain the falsification criteria, main sources of uncertainty, and what results would require the model to be revised."
       }
     ]
   }

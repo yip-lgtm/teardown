@@ -1,114 +1,166 @@
 {
   "id": "10-8",
-  "title": "仿生機器人",
+  "title": "Biomimetic Robots",
   "equations": [
     {
-      "name": "趾墊平均剪應力需求（垂直壁面靜態負載模型）",
+      "name": "Average shear stress requirement for toe pads (static vertical-wall load model)",
       "equation": "τ_req = S m g / (n A_pad)",
       "variables": [
-        { "symbol": "τ_req", "meaning": "每個承載趾墊所需的平均剪應力", "unit": "Pa（N/m²）" },
-        { "symbol": "S", "meaning": "無因次負載安全係數（教學假設）", "unit": "1" },
-        { "symbol": "m", "meaning": "機體總質量", "unit": "kg" },
-        { "symbol": "g", "meaning": "重力加速度", "unit": "m/s²" },
-        { "symbol": "n、A_pad", "meaning": "同時承載的趾墊數、每個趾墊的有效接觸面積", "unit": "1、m²" }
+        {
+          "symbol": "τ_req",
+          "meaning": "Average shear stress required per load-bearing toe pad",
+          "unit": "Pa(N/m²)"
+        },
+        {
+          "symbol": "S",
+          "meaning": "Dimensionless load safety factor (educational assumption)",
+          "unit": "1"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Total robot body mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Gravitational acceleration",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "n, A_pad",
+          "meaning": "Number of simultaneously load-bearing toe pads; effective contact area of each toe pad",
+          "unit": "1, m²"
+        }
       ],
-      "assumptions": "假設機體在垂直平面上靜止、重力沿壁面向下、n 個趾墊平均分擔剪力，且各趾墊有效面積相同；S 僅是計算時選定的教學安全係數。此式只估算平均需求，不代表趾墊實際可提供此附著力。加速、負載不均、剝離力、表面粗糙或污染、材料變形及接觸失效都會使簡化模型不足。",
+      "assumptions": "Assume the robot is stationary on a vertical plane, gravity acts downward along the wall, n toe pads share the shear force equally, and all toe pads have the same effective area; S is only an educational safety factor selected for the calculation. This equation estimates only the average requirement and does not indicate that the toe pads can actually provide this adhesion. Acceleration, uneven load distribution, peeling forces, surface roughness or contamination, material deformation, and contact failure can all make the simplified model inadequate.",
       "workedExample": {
-        "question": "假設一台概念機體質量為 0.80 kg，四個趾墊平均承載，每墊有效面積 0.0020 m²；取 g = 9.81 m/s²、教學安全係數 S = 2.0。估算每墊所需平均剪應力。",
+        "question": "For a custom example, assume a conceptual robot with a mass of 0.80 kg, four toe pads sharing the load equally, and an effective area of 0.0020 m² per pad; use g = 9.81 m/s² and an educational safety factor S = 2.0. Estimate the average shear stress required per pad.",
         "steps": [
-          "機體重量為 mg = 0.80 kg × 9.81 m/s² = 7.848 N。",
-          "代入 τ_req = 2.0 × 7.848 N ÷ (4 × 0.0020 m²) = 1,962 N/m²。"
+          "The robot's weight is mg = 0.80 kg × 9.81 m/s² = 7.848 N.",
+          "Substitute into τ_req = 2.0 × 7.848 N ÷ (4 × 0.0020 m²) = 1,962 N/m²."
         ],
-        "answer": "每個承載趾墊所需平均剪應力約為 1.96 × 10³ Pa（1.96 kPa）。這是自訂教學算例的需求估算，不是任何實際趾墊性能數據。"
+        "answer": "The average shear stress required per load-bearing toe pad is approximately 1.96 × 10³ Pa (1.96 kPa). This is a requirement estimate for a custom educational example, not performance data for any actual toe pad."
       }
     },
     {
-      "name": "太陽能板入射光電功率估算",
+      "name": "Estimate of incident solar power on a solar panel",
       "equation": "P_el = G A η cos θ",
       "variables": [
-        { "symbol": "P_el", "meaning": "轉換後的電功率估算值", "unit": "W" },
-        { "symbol": "G", "meaning": "板面法向入射時的光照功率密度", "unit": "W/m²" },
-        { "symbol": "A", "meaning": "太陽能板有效面積", "unit": "m²" },
-        { "symbol": "η", "meaning": "光電轉換效率（比例）", "unit": "1" },
-        { "symbol": "θ", "meaning": "板面法線與入射光方向的夾角", "unit": "rad" }
+        {
+          "symbol": "P_el",
+          "meaning": "Estimated electrical power after conversion",
+          "unit": "W"
+        },
+        {
+          "symbol": "G",
+          "meaning": "Incident irradiance normal to the panel surface",
+          "unit": "W/m²"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Effective area of the solar panel",
+          "unit": "m²"
+        },
+        {
+          "symbol": "η",
+          "meaning": "Photovoltaic conversion efficiency (fraction)",
+          "unit": "1"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Angle between the panel's surface normal and the direction of incident light",
+          "unit": "rad"
+        }
       ],
-      "assumptions": "假設板面受光均勻、入射角以平面投影因子 cos θ 表示，且轉換效率在該照度與溫度下可視為常數；忽略電源管理損失、遮蔽、反射、光譜差異及電池充電限制。若光照快速變化、板面部分遮蔽或效率隨工作點改變，需使用時間與空間變化模型。",
+      "assumptions": "Assume the panel is illuminated uniformly, the incidence angle is represented by the plane-projection factor cos θ, and conversion efficiency can be treated as constant at the given irradiance and temperature; ignore power-management losses, shading, reflection, spectral differences, and battery-charging limits. If illumination changes rapidly, the panel is partially shaded, or efficiency varies with the operating point, a model that varies over time and space is required.",
       "workedExample": {
-        "question": "自訂算例中，假設板面有效面積 A = 0.080 m²、光照功率密度 G = 500 W/m²、轉換效率 η = 0.20，且光線垂直入射（θ = 0 rad）。估算電功率。",
+        "question": "In a custom example, assume the panel's effective area is A = 0.080 m², irradiance is G = 500 W/m², conversion efficiency is η = 0.20, and the light is incident normally (θ = 0 rad). Estimate the electrical power.",
         "steps": [
-          "垂直入射時 cos 0 = 1，因此投影後的受光功率為 500 W/m² × 0.080 m² = 40 W。",
-          "乘上效率：P_el = 40 W × 0.20 × 1 = 8.0 W。"
+          "For normal incidence, cos 0 = 1, so the incident power after projection is 500 W/m² × 0.080 m² = 40 W.",
+          "Multiply by the efficiency: P_el = 40 W × 0.20 × 1 = 8.0 W."
         ],
-        "answer": "理想化估算的電功率為 8.0 W；實際輸出還會受遮蔽、電路與工作條件影響，數值不代表特定設備性能。"
+        "answer": "The idealized estimate of electrical power is 8.0 W; actual output is also affected by shading, circuitry, and operating conditions, and this value does not represent the performance of a specific device."
       }
     },
     {
-      "name": "電池可用能量與平均負載的理想續航估算",
+      "name": "Ideal runtime estimate based on usable battery energy and average load",
       "equation": "t = E_use / P_avg",
       "variables": [
-        { "symbol": "t", "meaning": "理想化可供電時間", "unit": "s" },
-        { "symbol": "E_use", "meaning": "可供負載使用的電池能量", "unit": "J" },
-        { "symbol": "P_avg", "meaning": "控制器與致動器等負載的平均電功率", "unit": "W（J/s）" }
+        {
+          "symbol": "t",
+          "meaning": "Idealized power-supply duration",
+          "unit": "s"
+        },
+        {
+          "symbol": "E_use",
+          "meaning": "Battery energy available to the load",
+          "unit": "J"
+        },
+        {
+          "symbol": "P_avg",
+          "meaning": "Average electrical power of loads such as the controller and actuators",
+          "unit": "W(J/s)"
+        }
       ],
-      "assumptions": "假設電池可用能量已知且放電期間平均負載功率固定，忽略電池與轉換器損失、放電倍率效應、電壓變化、待機功耗變動及溫度影響。若太陽能板同時供電，須另以能量收支處理輸入功率隨時間的變化；本式本身不是保證的實際續航時間。",
+      "assumptions": "Assume the usable battery energy is known and the average load power remains constant during discharge. Ignore battery and converter losses, discharge-rate effects, voltage changes, variations in standby power consumption, and temperature effects. If a solar panel supplies power at the same time, its time-varying input power must be handled separately through an energy balance; this equation alone does not guarantee the actual runtime.",
       "workedExample": {
-        "question": "假設自訂教學電池可用能量為 12 Wh，攀爬期間的平均電負載為 6.0 W；在不計損失且沒有太陽能即時補入時，估算供電時間。",
+        "question": "Assume a custom educational battery has 12 Wh of usable energy and the average electrical load while climbing is 6.0 W. Estimate the power-supply duration, neglecting losses and with no real-time solar input.",
         "steps": [
-          "將能量換成 SI 單位：12 Wh × 3,600 J/Wh = 43,200 J。",
-          "計算 t = 43,200 J ÷ 6.0 W = 7,200 s；換算為小時是 7,200 s ÷ 3,600 s/h = 2.0 h。"
+          "Convert the energy to SI units: 12 Wh × 3,600 J/Wh = 43,200 J.",
+          "Calculate t = 43,200 J ÷ 6.0 W = 7,200 s; converted to hours, 7,200 s ÷ 3,600 s/h = 2.0 h."
         ],
-        "answer": "理想化供電時間為 7,200 s（2.0 h）。此為自訂算例，實際供電時間會因負載循環與能量轉換損失而不同。"
+        "answer": "The idealized power-supply duration is 7,200 s (2.0 h). This is a custom example; actual runtime will differ due to the load cycle and energy-conversion losses."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出背部太陽能板、電池、感測頭、控制器、前後肢與趾墊，並用觀察說明它們怎樣合作攀爬。",
-      "prerequisites": "能辨認光、電、推拉、接觸與上下方向等日常現象。",
-      "lesson": "觀察光照到太陽能板、電池供電，以及控制器安排前後肢交替動作的因果順序。前肢趾墊先接觸並支撐時，後肢才推移軀幹；趾墊是否能抓穩會受壁面影響。",
-      "activity": "用紙卡代表軀幹、四個圓片代表趾墊，輪流扮演前肢支撐與後肢推進，記錄哪一組腳移動時另一組必須保持接觸。",
-      "challenge": "若前肢趾墊沒有貼穩，說出控制器、後肢與趾墊接下來應如何配合，並解釋為何不能直接推進。"
+      "level": "Elementary School",
+      "objective": "Can identify the solar panel on the back, battery, sensor head, controller, front and rear limbs, and toe pads, and use observations to explain how they work together during climbing.",
+      "prerequisites": "Can recognize everyday phenomena such as light, electricity, pushing and pulling, contact, and the directions up and down.",
+      "lesson": "Observe the causal sequence in which light shines on the solar panel, the battery supplies power, and the controller coordinates alternating movements of the front and rear limbs. The rear limbs move the body only after the front toe pads make contact and provide support; whether the toe pads can grip securely depends on the wall surface.",
+      "activity": "Use a paper card to represent the body and four discs to represent the toe pads. Take turns acting out front-limb support and rear-limb propulsion, and record which group of feet must remain in contact while the other group moves.",
+      "challenge": "If the front toe pads are not firmly attached, describe how the controller, rear limbs, and toe pads should coordinate next, and explain why the robot cannot propel itself forward immediately."
     },
     {
-      "level": "國中",
-      "objective": "能以比例和代入理解趾墊分攤負載、光照轉換功率與電池能量對供電時間的影響。",
-      "prerequisites": "能使用質量、力、面積、功率與能量的基本單位，並進行比例計算。",
-      "lesson": "把機體重量視為由目前承載的趾墊共同分擔，接觸面積越大，平均剪應力需求通常越小。使用 P_el = G A η cos θ 觀察受光面積、光照與入射角的影響，再用 t = E_use / P_avg 比較電池能量與平均負載。",
-      "activity": "以自訂數字計算不同承載趾墊數的平均需求剪應力，並比較光線垂直與斜射時的理想化板面輸入功率。",
-      "challenge": "在總機體質量不變時，若可承載趾墊數減半，依簡化模型說明每墊平均剪應力需求如何改變，並指出真實接觸未必平均分配。"
+      "level": "Middle School",
+      "objective": "Can use proportional reasoning and substitution to understand how toe pads share the load, how illumination is converted to power, and how battery energy affects power-supply duration.",
+      "prerequisites": "Can use basic units for mass, force, area, power, and energy, and perform proportional calculations.",
+      "lesson": "Treat the robot's weight as shared by the toe pads currently bearing the load: the larger the contact area, the smaller the average shear stress requirement is usually. Use P_el = G A η cos θ to examine how illuminated area, irradiance, and angle of incidence affect power, then use t = E_use / P_avg to compare battery energy with average load.",
+      "activity": "Use custom values to calculate the average shear stress requirement for different numbers of load-bearing toe pads, and compare idealized panel input power for normal and oblique incidence.",
+      "challenge": "With the total robot mass unchanged, explain using the simplified model how the average shear stress requirement per pad changes if the number of load-bearing toe pads is halved, and note that actual contact may not distribute the load equally."
     },
     {
-      "level": "高中",
-      "objective": "能以代數整理三個模型，繪製變數關係圖，並辨認模型假設與失效條件。",
-      "prerequisites": "具備代數變形、三角函數、函數圖表與 SI 單位換算能力。",
-      "lesson": "由 τ_req = S m g / (n A_pad) 推導質量、趾墊數與面積的比例關係，並以圖表呈現理想負載需求。以 cos θ 解釋斜射光造成的投影變化，再用電池能量除以平均功率估算理想供電時間。比較估算值與機器人交替步態、接觸不均及轉換損失之間的差距。",
-      "activity": "用試算表建立 τ_req 對 A_pad 的曲線，以及 P_el 對 θ 的曲線；對每個曲線標出固定不變的參數與公式不再適用的情況。",
-      "challenge": "設計一個自訂情境，使降低光照與增加致動負載同時發生，分別計算瞬時輸入功率和不計損失的電池供電時間，再說明兩者不能直接混為同一結果。"
+      "level": "High School",
+      "objective": "Can rearrange the three models algebraically, plot relationships between variables, and identify model assumptions and conditions under which the models fail.",
+      "prerequisites": "Has the ability to manipulate algebraic expressions, use trigonometric functions and function graphs, and convert SI units.",
+      "lesson": "Derive the proportional relationships among mass, number of toe pads, and area from τ_req = S m g / (n A_pad), and represent the idealized load requirement graphically. Use cos θ to explain the projection change caused by oblique light, then estimate the idealized power-supply duration by dividing battery energy by average power. Compare the estimates with the effects of the robot's alternating gait, uneven contact, and conversion losses.",
+      "activity": "Use a spreadsheet to plot τ_req against A_pad and P_el against θ; for each curve, indicate which parameters are held constant and the conditions under which the formula no longer applies.",
+      "challenge": "Design a custom scenario in which reduced irradiance and increased actuator load occur simultaneously. Calculate the instantaneous input power and the battery power-supply duration assuming no losses separately, then explain why these two results cannot be treated as the same quantity."
     },
     {
-      "level": "大學",
-      "objective": "能以自由體圖、向量力平衡與能量流建構攀爬步態的工程模型，並理解三個公式的尺度與界限。",
-      "prerequisites": "具備微積分、向量力學、基本電路功率與能量守恆知識。",
-      "lesson": "以軀幹自由體圖把重力分解為壁面法向與切向分量，說明本題垂直壁面靜態模型只把切向負載納入趾墊平均剪應力需求。將太陽能入射與電池能量收支視為系統輸入、儲存及負載輸出的部分模型，並指出變動光照需對功率隨時間積分。延伸至步態週期時，需表示前後肢接觸狀態隨時間切換，而不能假定所有趾墊同時平均承載。",
-      "activity": "建立二維簡化自由體圖，列出準靜態支撐階段的力平衡，並用數值工具計算分段光照與負載下的能量收支。",
-      "challenge": "提出一個讓單一平均剪應力公式失準的非均勻負載情境，描述需要增加哪些接觸力、關節力矩或時間變化狀態變數。"
+      "level": "University",
+      "objective": "Can build an engineering model of a climbing gait using free-body diagrams, vector force balance, and energy flows, and understand the scale and limits of the three equations.",
+      "prerequisites": "Has knowledge of calculus, vector mechanics, basic electrical power, and conservation of energy.",
+      "lesson": "Use a free-body diagram of the body to resolve gravity into wall-normal and tangential components, and explain that the static vertical-wall model in this problem includes only the tangential load in the average shear stress requirement for the toe pads. Treat solar incidence and the battery energy balance as partial models of system input, storage, and load output, and note that time-varying irradiance requires integrating power over time. When extending the model to a gait cycle, represent the front and rear limb contact states as switching over time rather than assuming all toe pads share the load equally at the same time.",
+      "activity": "Construct a simplified two-dimensional free-body diagram, state the force balance during the quasi-static support phase, and use numerical tools to calculate the energy balance under piecewise-varying irradiance and load.",
+      "challenge": "Propose a non-uniform loading scenario in which a single average shear stress equation is inadequate, and describe which additional contact forces, joint torques, or time-varying state variables are needed."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法與系統辨識檢驗趾墊接觸、能源轉換及步態控制的耦合假設。",
-      "prerequisites": "具備連續力學或機器人學基礎、數值計算、實驗設計與誤差分析能力。",
-      "lesson": "可用正規化負載比、入射角與相對供需功率等無因次組合整理不同尺度的概念機器人條件，但需明確定義參考量。把接觸力分配、電池狀態與致動週期寫成分段動態模型，並以數值方法處理接觸切換及能量累積。透過系統辨識比較簡化模型與量測資料，檢查表面狀態、遮蔽和負載轉移如何改變模型參數。",
-      "activity": "規劃一個不涉及高風險攀爬的桌上接觸與供電測試，記錄多次量測、感測器校正資訊及不確定度，再估算模型參數的可信範圍。",
-      "challenge": "提出一套分離趾墊附著變異與電池供電變異的辨識方案，說明觀測量、控制變因、重複次數與數值模型驗證方式。"
+      "level": "Graduate School",
+      "objective": "Can use dimensionless analysis, numerical methods, and system identification to examine assumptions about the coupling of toe-pad contact, energy conversion, and gait control.",
+      "prerequisites": "Has a foundation in continuum mechanics or robotics, numerical computation, experimental design, and error analysis.",
+      "lesson": "Dimensionless groups such as normalized load ratio, incidence angle, and relative power supply-to-demand can be used to organize conditions for conceptual robots of different scales, but the reference quantities must be clearly defined. Formulate contact-force distribution, battery state, and actuator cycles as a piecewise dynamic model, and use numerical methods to handle contact switching and energy accumulation. Use system identification to compare the simplified model with measurement data and examine how surface condition, shading, and load transfer change the model parameters.",
+      "activity": "Plan a benchtop contact and power-supply test that does not involve high-risk climbing. Record multiple measurements, sensor calibration information, and uncertainty, then estimate a confidence range for the model parameters.",
+      "challenge": "Propose an identification strategy that separates variation in toe-pad adhesion from variation in battery power. Specify the observables, controlled variables, number of repetitions, and numerical-model validation method."
     },
     {
-      "level": "博士",
-      "objective": "能形成可驗證的研究問題，批判評估壁虎啟發接觸模型與能源—感測—控制耦合，並提出不確定度量化方法。",
-      "prerequisites": "具備機器人系統建模、實驗方法、統計推論與跨領域文獻判讀能力；研究方向可依專長調整。",
-      "lesson": "可研究方向包括趾墊微結構與表面粗糙度的多尺度接觸模型、感測不確定下的支撐狀態估計，或光照波動下的步態與能量協同控制。研究需區分可觀測量與隱含參數，設計對照實驗，並以重複量測、參數敏感度或機率方法報告不確定度。公式中的平均剪應力、固定效率與平均負載皆是可被實驗推翻的近似，不應外推為任意表面上的附著保證。",
-      "activity": "撰寫一頁研究計畫，界定可否證假說、可控表面與光照條件、感測與接觸量測方法、基準模型，以及誤差與安全界線。",
-      "challenge": "選擇一個延伸方向，提出能分辨至少兩種競爭機制的實驗或數值研究，並說明可能的反證結果、不確定度傳播與模型適用範圍；此為可選研究路徑而非唯一進階方向。"
+      "level": "Doctoral Level",
+      "objective": "Able to formulate verifiable research questions, critically evaluate gecko-inspired contact models and energy–sensing–control coupling, and propose methods for quantifying uncertainty.",
+      "prerequisites": "Capable of modeling robotic systems, designing experiments, conducting statistical inference, and interpreting interdisciplinary literature; the research direction can be adjusted to suit individual expertise.",
+      "lesson": "Possible research directions include multiscale contact models of toe-pad microstructures and surface roughness, support-state estimation under sensing uncertainty, or coordinated gait and energy control under fluctuating illumination. Research should distinguish observables from latent parameters, design controlled experiments, and report uncertainty using repeated measurements, parameter sensitivity, or probabilistic methods. The mean shear stress, fixed efficiency, and mean load in the equations are all approximations that can be falsified experimentally; they should not be extrapolated as guarantees of adhesion on arbitrary surfaces.",
+      "activity": "Write a one-page research proposal defining a falsifiable hypothesis, controllable surface and illumination conditions, sensing and contact measurement methods, a baseline model, and error and safety limits.",
+      "challenge": "Choose an extension direction and propose an experimental or numerical study that can distinguish at least two competing mechanisms. Explain possible falsifying results, uncertainty propagation, and the model’s scope of applicability. This is an optional research path, not the only advanced direction."
     }
   ]
 }

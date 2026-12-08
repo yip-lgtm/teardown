@@ -1,112 +1,156 @@
 {
   "id": "10-14",
-  "title": "大規模地下開發",
+  "title": "Large-Scale Underground Development",
   "equations": [
     {
-      "name": "刀盤旋轉機械功率",
+      "name": "Cutterhead Rotational Mechanical Power",
       "equation": "P = τω",
       "variables": [
-        {"symbol": "P", "meaning": "傳至刀盤的旋轉機械功率", "unit": "W"},
-        {"symbol": "τ", "meaning": "作用於刀盤軸的扭矩", "unit": "N·m"},
-        {"symbol": "ω", "meaning": "刀盤角速度", "unit": "rad/s"}
+        {
+          "symbol": "P",
+          "meaning": "Rotational Mechanical Power Transmitted to the Cutterhead",
+          "unit": "W"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "Torque Acting on the Cutterhead Shaft",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Cutterhead Angular Velocity",
+          "unit": "rad/s"
+        }
       ],
-      "assumptions": "適用於扭矩與角速度在所考察時段近似穩定的旋轉軸；此式描述軸端機械功率，不等同電網輸入功率，若需考慮電動機、變頻器及傳動損失，須另納入效率，啟停或脈動負載時應使用隨時間變化的量。",
+      "assumptions": "Applicable to a rotating shaft for which torque and angular velocity are approximately steady over the period being considered; this equation describes mechanical power at the shaft end and is not equivalent to electrical power drawn from the grid. If motor, variable-frequency drive, and transmission losses are to be considered, their efficiencies must be included separately. For start-up, shutdown, or pulsating loads, time-varying quantities should be used.",
       "workedExample": {
-        "question": "一個假想教學情境中，刀盤軸扭矩為 1.25×10⁴ N·m，角速度為 0.80 rad/s，軸端機械功率是多少？",
+        "question": "In a hypothetical instructional scenario, the cutterhead shaft torque is 1.25×10⁴ N·m and its angular velocity is 0.80 rad/s. What is the mechanical power at the shaft end?",
         "steps": [
-          "使用穩態關係 P = τω，將數值代入：P = (1.25×10⁴ N·m)(0.80 rad/s)。",
-          "計算得 P = 1.00×10⁴ N·m/s；因 1 W = 1 N·m/s，故功率為 1.00×10⁴ W。"
+          "Use the steady-state relation P = τω and substitute the values: P = (1.25×10⁴ N·m)(0.80 rad/s).",
+          "The calculation gives P = 1.00×10⁴ N·m/s; since 1 W = 1 N·m/s, the power is 1.00×10⁴ W."
         ],
-        "answer": "軸端機械功率為 1.00×10⁴ W，即 10.0 kW。這是自訂教學數值，不代表特定隧道掘進機性能。"
+        "answer": "The mechanical power at the shaft end is 1.00×10⁴ W, or 10.0 kW. These are custom instructional values and do not represent the performance of a specific tunnel boring machine."
       }
     },
     {
-      "name": "推進油壓缸理想推力",
+      "name": "Ideal Thrust of a Hydraulic Propulsion Cylinder",
       "equation": "F = pA",
       "variables": [
-        {"symbol": "F", "meaning": "油壓缸對機體的理想軸向推力", "unit": "N"},
-        {"symbol": "p", "meaning": "活塞兩側的有效壓力差", "unit": "Pa"},
-        {"symbol": "A", "meaning": "受壓活塞的有效面積", "unit": "m²"}
+        {
+          "symbol": "F",
+          "meaning": "Ideal axial thrust exerted by the hydraulic cylinder on the machine",
+          "unit": "N"
+        },
+        {
+          "symbol": "p",
+          "meaning": "Effective pressure difference across the two sides of the piston",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Effective area of the pressurized piston",
+          "unit": "m²"
+        }
       ],
-      "assumptions": "假設壓力在活塞有效面積上均勻、作用方向與活塞軸線一致，且忽略密封摩擦、洩漏、構件彈性及其他損失；多支油壓缸的合力還須考慮各缸負載分配與方向。實際推進的反力由已完成襯砌環及其支承條件承受，本式不判定襯砌承載安全。",
+      "assumptions": "Assume that pressure is uniform over the piston’s effective area, acts in the direction of the piston axis, and that seal friction, leakage, component elasticity, and other losses are neglected. The resultant force from multiple hydraulic cylinders also depends on the load distribution and direction of each cylinder. The reaction force from actual propulsion is borne by the completed lining rings and their support conditions; this equation does not determine lining load-bearing safety.",
       "workedExample": {
-        "question": "假想單支教學油壓缸的有效壓力差為 8.0×10⁶ Pa、活塞有效面積為 0.015 m²，理想推力為何？",
+        "question": "A hypothetical instructional hydraulic cylinder has an effective pressure difference of 8.0×10⁶ Pa and a piston effective area of 0.015 m². What is its ideal thrust?",
         "steps": [
-          "將壓力與面積代入 F = pA：F = (8.0×10⁶ Pa)(0.015 m²)。",
-          "計算得 F = 1.20×10⁵ Pa·m²；由 Pa·m² = N，結果為 1.20×10⁵ N。"
+          "Substitute the pressure and area into F = pA: F = (8.0×10⁶ Pa)(0.015 m²).",
+          "The calculation gives F = 1.20×10⁵ Pa·m²; because Pa·m² = N, the result is 1.20×10⁵ N."
         ],
-        "answer": "理想軸向推力為 1.20×10⁵ N。此為自訂示例，不是實機規格或襯砌設計建議。"
+        "answer": "The ideal axial thrust is 1.20×10⁵ N. This is a custom example, not an actual machine specification or a recommendation for lining design."
       }
     },
     {
-      "name": "平均破岩比能（體積能量指標）",
+      "name": "Average Specific Energy of Rock Breaking (Volumetric Energy Indicator)",
       "equation": "E_s = P_c / (A_f v) = P_c / Q",
       "variables": [
-        {"symbol": "E_s", "meaning": "按掘進體積平均的破岩機械能指標", "unit": "J/m³"},
-        {"symbol": "P_c", "meaning": "在所選時段用於切削的平均機械功率", "unit": "W"},
-        {"symbol": "A_f", "meaning": "隧道開挖面的截面積", "unit": "m²"},
-        {"symbol": "v", "meaning": "平均軸向掘進速度", "unit": "m/s"},
-        {"symbol": "Q", "meaning": "平均開挖體積流率，Q = A_f v", "unit": "m³/s"}
+        {
+          "symbol": "E_s",
+          "meaning": "Mechanical energy indicator for rock breaking averaged over the excavated volume",
+          "unit": "J/m³"
+        },
+        {
+          "symbol": "P_c",
+          "meaning": "Average mechanical power used for cutting during the selected time period",
+          "unit": "W"
+        },
+        {
+          "symbol": "A_f",
+          "meaning": "Cross-sectional area of the tunnel excavation face",
+          "unit": "m²"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Average axial advance speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "Average excavation volumetric flow rate, Q = A_f v",
+          "unit": "m³/s"
+        }
       ],
-      "assumptions": "此平均指標將切削功率除以同一時段的開挖體積流率，適合用作簡化能量帳或比較明確定義的教學案例；假設截面與速度在該時段近似穩定，且 P_c 僅代表切削機械功率。若將空轉、輸送、泵浦或停機功率混入，所得值不再是純切削指標；岩性、刀具磨耗、破碎岩膨脹及未完全破碎等亦會限制其解讀。",
+      "assumptions": "This average indicator divides cutting power by the excavation volumetric flow rate over the same period, making it suitable for a simplified energy account or for comparing clearly defined instructional cases. It assumes that the cross section and speed are approximately steady during that period, and that P_c represents cutting mechanical power only. If idling, muck transport, pumping, or shutdown power is included, the resulting value is no longer a pure cutting indicator. Rock type, tool wear, bulking of broken rock, and incomplete breakage also limit how it can be interpreted.",
       "workedExample": {
-        "question": "假想一段穩定掘進的切削機械功率為 2.4×10⁵ W，開挖截面積為 20 m²，平均掘進速度為 1.0×10⁻³ m/s，平均破岩比能是多少？",
+        "question": "In a hypothetical period of steady advance, the cutting mechanical power is 2.4×10⁵ W, the excavation cross-sectional area is 20 m², and the average advance speed is 1.0×10⁻³ m/s. What is the average specific energy of rock breaking?",
         "steps": [
-          "先算體積流率：Q = A_f v = (20 m²)(1.0×10⁻³ m/s) = 0.020 m³/s。",
-          "代入 E_s = P_c/Q：E_s = (2.4×10⁵ J/s)/(0.020 m³/s) = 1.2×10⁷ J/m³。"
+          "First calculate the volumetric flow rate: Q = A_f v = (20 m²)(1.0×10⁻³ m/s) = 0.020 m³/s.",
+          "Substitute into E_s = P_c/Q: E_s = (2.4×10⁵ J/s)/(0.020 m³/s) = 1.2×10⁷ J/m³."
         ],
-        "answer": "平均破岩比能為 1.2×10⁷ J/m³。此為便於重算的自訂案例，不是任何特定地層或設備的實測值。"
+        "answer": "The average specific energy of rock breaking is 1.2×10⁷ J/m³. This is a custom case designed to be easy to recalculate, not a measured value for any specific formation or equipment."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出旋轉刀盤負責接觸岩面、輸送帶把碎石往洞口方向送走、噴霧協助粉塵沉降，並說明襯砌環既支撐洞壁又讓推進缸有反力可用。",
-      "prerequisites": "具備觀察物體移動、推拉與簡單因果關係的經驗即可。",
-      "lesson": "先看剖面模型辨認刀盤、盾殼、推進油壓缸、封閉式輸送帶、安裝機與襯砌環。用箭頭追蹤電力帶動刀盤旋轉、岩屑被送出、襯砌環完成後機體再前進的循環。把抑塵噴霧視為粉塵控制的一環，而不是刀盤的切削動力。",
-      "activity": "以紙片標出各部件，再用積木排出「切削—出土—裝環—推進」四站，口述每站如何接續。",
-      "challenge": "假設尚未安裝新的襯砌環，指出推進油壓缸缺少什麼支點，並解釋輸送帶和噴霧各自處理哪一種問題。"
+      "level": "Elementary School",
+      "objective": "Can identify that the rotating cutterhead contacts the rock face, the conveyor carries broken rock toward the tunnel entrance, and the spray helps settle dust; can also explain that the lining ring both supports the tunnel wall and provides a reaction point for the propulsion cylinders.",
+      "prerequisites": "Experience observing objects move, pushing and pulling, and understanding simple cause-and-effect relationships is sufficient.",
+      "lesson": "First, use a cross-section model to identify the cutterhead, shield, hydraulic propulsion cylinders, enclosed conveyor, erector, and lining ring. Use arrows to trace the cycle: electricity drives the cutterhead rotation, rock fragments are carried out, and the machine advances after a lining ring is completed. Treat the dust-suppression spray as part of dust control, not as the cutterhead’s cutting power.",
+      "activity": "Use paper labels to mark each component, then arrange building blocks into four stations—“cutting—muck removal—ring installation—propulsion”—and describe aloud how each station leads to the next.",
+      "challenge": "Assume that a new lining ring has not yet been installed. Identify what support point the propulsion cylinders are missing, and explain which problem the conveyor addresses and which problem the spray addresses."
     },
     {
-      "level": "國中",
-      "objective": "能用比例與單位代入計算刀盤軸的旋轉功率、單支理想油壓缸推力，以及簡化掘進體積流率，並解釋輸入數值加倍時結果如何變化。",
-      "prerequisites": "理解力、面積、速度、功率的基本概念，並能使用 W、N、Pa、m² 等單位。",
-      "lesson": "在穩定旋轉時以 P = τω 說明扭矩或角速度增加會使軸端功率按比例增加。以 F = pA 計算理想油壓推力，並辨認推力必須透過已完成襯砌環取得反力。再由 Q = A_f v 估算開挖體積流率，為比能的體積尺度概念作準備。",
-      "activity": "使用自訂的扭矩、角速度、壓力、活塞面積、隧道截面與掘進速度表格逐題代入，對每一答案進行量綱檢查。",
-      "challenge": "保持角速度不變而將扭矩加倍，計算功率變化；再保持油壓不變而將活塞面積減半，說明理想推力如何改變及實機中可能偏離的原因。"
+      "level": "Middle School",
+      "objective": "Can use proportional relationships and units to calculate cutterhead shaft rotational power, the ideal thrust of a single hydraulic cylinder, and a simplified excavation volumetric flow rate; can explain how results change when an input value is doubled.",
+      "prerequisites": "Understand the basic concepts of force, area, speed, and power, and be able to use units such as W, N, Pa, and m².",
+      "lesson": "For steady rotation, use P = τω to explain that increasing torque or angular velocity increases shaft-end power proportionally. Calculate ideal hydraulic thrust using F = pA, and recognize that the thrust must obtain a reaction force through the completed lining ring. Then estimate the excavation volumetric flow rate using Q = A_f v, preparing to understand the volumetric basis of specific energy.",
+      "activity": "Use tables of custom values for torque, angular velocity, pressure, piston area, tunnel cross section, and advance speed, substitute values in each problem, and check the dimensions of every answer.",
+      "challenge": "Keep angular velocity constant and double the torque, then calculate the change in power. Next, keep hydraulic pressure constant and halve the piston area; explain how ideal thrust changes and why actual machines may deviate."
     },
     {
-      "level": "高中",
-      "objective": "能以代數整理三個模型，繪製輸入量與輸出量的關係圖，並區分軸端功率、理想油壓推力與平均破岩比能的物理意義。",
-      "prerequisites": "能操作比例式、科學記號與直角座標圖，並熟悉功率、壓力、體積流率及 SI 單位。",
-      "lesson": "將 P = τω 視為 τ 或 ω 固定時的線性關係，並由圖形斜率解讀固定角速度下功率對扭矩的敏感度。將 E_s = P_c/(A_f v) 代入不同的截面與掘進速度，觀察在功率固定時比能與體積流率成反比。比較理想式與實際施工差異，討論損失、地質變化、停機和粉塵或渣土管理如何影響系統表現，但不把簡式當作設備保證值。",
-      "activity": "以試算表建立扭矩—功率圖及掘進速度—比能圖，使用同一組明確標註為教學假設的切削功率和截面積，檢查每列的單位。",
-      "challenge": "給定一組自訂功率、截面與速度，反解達到指定平均比能所需的掘進速度，並用圖表指出速度測量誤差會如何影響比能估算。"
+      "level": "High School",
+      "objective": "Can rearrange the three models algebraically, plot the relationships between inputs and outputs, and distinguish the physical meanings of shaft-end power, ideal hydraulic thrust, and average specific energy of rock breaking.",
+      "prerequisites": "Can work with proportional relationships, scientific notation, and Cartesian plots, and is familiar with power, pressure, volumetric flow rate, and SI units.",
+      "lesson": "Treat P = τω as a linear relationship when τ or ω is held constant, and interpret the graph’s slope as the sensitivity of power to torque at fixed angular velocity. Substitute different cross sections and advance speeds into E_s = P_c/(A_f v), and observe that, at fixed power, specific energy is inversely proportional to volumetric flow rate. Compare the ideal equations with actual construction, discussing how losses, geological changes, shutdowns, and dust or muck management affect system performance, without treating the simple equations as guaranteed equipment values.",
+      "activity": "Use a spreadsheet to create a torque–power graph and an advance speed–specific energy graph. Use the same cutting power and cross-sectional area, both explicitly labeled as instructional assumptions, and check the units in every row.",
+      "challenge": "Given custom values for power, cross section, and speed, solve for the advance speed needed to achieve a specified average specific energy, then use a graph to show how speed measurement error affects the specific energy estimate."
     },
     {
-      "level": "大學",
-      "objective": "能以能量守恆、向量受力與微積分觀點建立簡化 TBM 子系統模型，說明刀盤切削、油壓推進與襯砌反力之間的耦合和邊界條件。",
-      "prerequisites": "修習基礎力學與微積分，能理解功率是力矩對角速度的瞬時作用率，並能處理向量、積分和基本微分方程。",
-      "lesson": "由微小轉角的功 dW = τ dθ 推得瞬時功率 P = τω，並指出變扭矩時需對時間積分求機械能。以活塞面的壓力合力推得 F = pA，再以作用—反作用和受力平衡描述油壓缸、盾殼與已完成襯砌環的力流。把開挖量率寫成 Q = A_f v，並以 E_s = P_c/Q 作平均尺度的能量帳，同時標明體積流量、切削功率與控制體的選取。",
-      "activity": "建立一個單步掘進控制體圖，標示電能輸入、刀盤軸功率、碎石輸出、缸體推力與襯砌反力；以假設數值計算能量指標並檢查量綱與邊界。",
-      "challenge": "若掘進速度和切削功率皆隨時間變化，寫出一段時窗內總切削能量與開挖體積的積分比，並討論何種狀況下它會不同於瞬時比能的平均值。"
+      "level": "University",
+      "objective": "Can develop simplified TBM subsystem models using energy conservation, vector forces, and calculus, and explain the coupling and boundary conditions among cutterhead cutting, hydraulic propulsion, and lining reaction.",
+      "prerequisites": "Have studied introductory mechanics and calculus, understand that power is the instantaneous rate of work done by torque through angular velocity, and can work with vectors, integrals, and basic differential equations.",
+      "lesson": "Derive instantaneous power P = τω from the infinitesimal angular displacement work dW = τ dθ, and note that mechanical energy must be found by integrating over time when torque varies. Derive F = pA from the resultant pressure force on the piston face, then use action–reaction and force equilibrium to describe the force path among the hydraulic cylinder, shield, and completed lining ring. Express the excavation rate as Q = A_f v and use E_s = P_c/Q as an average-scale energy account, while specifying the volumetric flow rate, cutting power, and control volume being used.",
+      "activity": "Create a control-volume diagram for one advance step, labeling electrical energy input, cutterhead shaft power, broken-rock output, cylinder thrust, and lining reaction. Calculate an energy indicator using assumed values and check dimensions and boundaries.",
+      "challenge": "If advance speed and cutting power both vary with time, write the ratio of total cutting energy to excavated volume over a time window using integrals, and discuss under what conditions it will differ from the average of instantaneous specific energy."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次尺度、數值敏感度與系統辨識方法評估簡化模型適用範圍，並將驅動、推進、襯砌、出土及抑塵子系統放入可驗證的工程模型。",
-      "prerequisites": "具備工程力學、流體或能源系統基礎，能使用數值運算、資料擬合與誤差傳播概念。",
-      "lesson": "從 E_s 建立能量與體積尺度的比較量，並以明確的特徵功率、特徵體積流率或尺度組合形成無因次比值；選用特徵量時須聲明其物理意義，不把跨地質數值直接視為普遍常數。以簡化動態狀態描述刀盤轉速、扭矩、缸壓、掘進速度及出土率，辨認負載延遲和量測限制會如何破壞穩態公式假設。使用數值方法計算時窗平均值與參數敏感度，並將封閉輸送及循環水抑塵的環境效益列為需另行量測的指標。",
-      "activity": "以合成的時間序列資料進行參數擾動與系統辨識，對照穩態公式及含變動項的能量帳，報告參數單位、殘差與假設限制。",
-      "challenge": "設計一個不依賴未知實機參數的比較方案，說明如何在控制地質與操作狀態差異後，辨識切削能量、推進反力與出土連續性之間的關聯。"
+      "level": "Graduate School",
+      "objective": "Can use dimensionless scaling, numerical sensitivity analysis, and system identification to evaluate the applicability of simplified models, and incorporate the drive, propulsion, lining, muck removal, and dust suppression subsystems into a verifiable engineering model.",
+      "prerequisites": "Have a background in engineering mechanics, fluid systems, or energy systems, and can use numerical computation, data fitting, and error propagation concepts.",
+      "lesson": "Use E_s to establish a comparison quantity for energy and volume scales, and form dimensionless ratios using clearly specified characteristic power, characteristic volumetric flow rate, or combinations of scales. State the physical meaning of the chosen characteristic quantities; do not treat values across different geological conditions as universal constants. Use a simplified dynamic state description for cutterhead speed, torque, cylinder pressure, advance speed, and muck output rate, and identify how load delays and measurement limitations may violate steady-state equation assumptions. Use numerical methods to calculate time-window averages and parameter sensitivities, and treat the environmental benefits of enclosed conveying and water-recirculation dust suppression as indicators requiring separate measurement.",
+      "activity": "Use synthetic time-series data for parameter perturbation and system identification. Compare steady-state formulas with an energy balance that includes transient terms, and report parameter units, residuals, and limitations of the assumptions.",
+      "challenge": "Design a comparison approach that does not depend on unknown parameters of an actual machine. Explain how to identify relationships among cutting energy, thrust reaction, and mucking continuity after controlling for differences in geology and operating conditions."
     },
     {
-      "level": "博士",
-      "objective": "能提出可由實驗或現場資料檢驗的隧道掘進研究問題，建立含不確定度的多物理子模型，並界定結論適用範圍及後續研究方向。",
-      "prerequisites": "具備進階工程建模與實驗設計經驗，能評估量測校準、參數可識別性、統計不確定度和模型驗證策略。",
-      "lesson": "可從破岩比能與功率—速度資料的尺度關係出發，研究地質異質性、刀具狀態或操作循環對穩態模型偏差的影響；研究假說需明確區分相關性與因果性。以經校準的扭矩、角速度、缸壓、掘進位移及渣土流率建立可重現的能量與受力帳，透過獨立資料驗證，並傳播感測器與幾何量測的不確定度。研究延伸可包括襯砌反力路徑的結構模型、封閉輸送與循環水抑塵的物料平衡，或不同供電來源的生命週期評估；各方向需分別界定系統邊界，且不由概念模型推斷實機性能。",
-      "activity": "撰寫一頁研究計畫，列出可檢驗假說、最少必要感測量、對照條件、誤差來源、模型失效判準及獨立驗證資料需求。",
-      "challenge": "提出一項可延伸研究問題，說明如何以實驗或現場觀測檢驗、如何處理地質與操作變異造成的不確定度，以及何種結果會推翻原模型；可選擇模型降階、感測融合或環境物料平衡等不同路徑。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate tunnel-boring research questions that can be tested using experimental or field data, develop multiphysics submodels that account for uncertainty, and define the scope of applicability of the conclusions and directions for future research.",
+      "prerequisites": "Has experience in advanced engineering modeling and experimental design, and can assess measurement calibration, parameter identifiability, statistical uncertainty, and model validation strategies.",
+      "lesson": "Starting from scaling relationships between specific energy of rock breaking and power–velocity data, investigate how geological heterogeneity, cutter condition, or operating cycles affect deviations from steady-state models. Research hypotheses must clearly distinguish correlation from causation. Use calibrated torque, angular velocity, cylinder pressure, advance displacement, and muck flow-rate measurements to establish reproducible energy and force balances; validate them using independent data and propagate uncertainties in sensors and geometric measurements. Research extensions could include a structural model of the lining reaction path, a material balance for enclosed muck transport and dust suppression using recirculated water, or a life-cycle assessment of different power sources. Each direction must define its system boundary separately, and actual machine performance must not be inferred from conceptual models.",
+      "activity": "Write a one-page research proposal listing testable hypotheses, the minimum necessary measurements, comparison conditions, sources of error, criteria for model failure, and requirements for independent validation data.",
+      "challenge": "Propose an extensible research question. Explain how it could be tested through experiments or field observations, how to account for uncertainty caused by geological and operational variability, and what results would falsify the original model. Possible approaches include model reduction, sensor fusion, or environmental material balances."
     }
   ]
 }

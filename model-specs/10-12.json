@@ -1,15 +1,15 @@
 {
   "id": "10-12",
   "chapter": 10,
-  "chapterTitle": "環保機械",
-  "name": "真空垃圾收集系統",
-  "detail": "以概念性集中式真空垃圾收集系統展示垃圾由投入口進入地下管網、在氣流推動下送至中央收集端的因果流程。結構拆解包含投入口、選擇閥、輸送管、中央抽氣機、氣固分離器、濾塵器、收集容器與排氣管；以明確的方向提示及循環動畫說明壓差如何造成空氣與垃圾的定向流動。所有形體為教學示意，突出功能關係而非尺寸或施工細節。",
-  "modelFamily": "集中式真空垃圾收集與氣力輸送系統",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Environmentally friendly machinery",
+  "name": "Vacuum Waste Collection System",
+  "detail": "Use a conceptual centralized vacuum waste collection system to demonstrate the causal process by which waste enters the underground pipe network through an inlet and is carried by airflow to a central collection point. The structural breakdown includes the inlet, selector valve, transport pipe, central exhaust fan, air–solid separator, dust filter, collection container, and exhaust pipe. Clear directional cues and a looping animation explain how a pressure difference causes air and waste to flow in a defined direction. All shapes are illustrative teaching aids that emphasize functional relationships rather than dimensions or construction details.",
+  "modelFamily": "Centralized Vacuum Waste Collection and Pneumatic Conveying System",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "inlet",
-      "label": "垃圾投入口",
+      "label": "Waste Inlet",
       "geometry": "box",
       "position": [
         -2.25,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#4CAF50",
-      "function": "地面端投入垃圾的入口；開啟時使垃圾可進入管網，關閉後由系統建立輸送所需的氣流條件。"
+      "function": "An inlet at ground level for introducing waste. When open, it allows waste to enter the pipe network; when closed, the system establishes the airflow conditions required for conveying."
     },
     {
       "id": "selector",
-      "label": "支線選擇閥",
+      "label": "Branch Selector Valve",
       "geometry": "cylinder",
       "position": [
         -1.25,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#F4A340",
-      "function": "連接投入口與主管的閥件；在控制訊號到達時開啟指定支線，讓垃圾與氣流併入輸送管。"
+      "function": "A valve connecting an inlet to the main pipe. When a control signal is received, it opens the designated branch, allowing waste and airflow to join the transport pipe."
     },
     {
       "id": "mainpipe",
-      "label": "地下輸送主管",
+      "label": "Underground Main Transport Pipe",
       "geometry": "pipe",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#4A90C2",
-      "function": "形成連續封閉的氣力輸送通道；壓力較高處的空氣流向抽氣端，並拖曳管內垃圾前進。"
+      "function": "Forms a continuous, enclosed pneumatic conveying passage. Air flows from the higher-pressure region toward the exhaust end, carrying the waste inside the pipe along with it."
     },
     {
       "id": "separator",
-      "label": "氣固分離器",
+      "label": "Air–Solid Separator",
       "geometry": "cylinder",
       "position": [
         1.65,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#A879C7",
-      "function": "使含垃圾氣流進入較大的分離腔，降低流速並分開固體垃圾與輸送空氣；固體落向下方收集端，空氣續往濾塵器。"
+      "function": "Directs the waste-laden airflow into a larger separation chamber, reducing its velocity and separating solid waste from the conveying air. The solids fall into the collection unit below, while the air continues to the dust filter."
     },
     {
       "id": "collector",
-      "label": "垃圾收集容器",
+      "label": "Waste Collection Container",
       "geometry": "box",
       "position": [
         1.65,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#6B7C3B",
-      "function": "承接並暫存分離出的垃圾，讓固體物料離開氣流主路徑。"
+      "function": "Receives and temporarily stores the separated waste, removing solid material from the main airflow path."
     },
     {
       "id": "filter",
-      "label": "末端濾塵器",
+      "label": "Final Dust Filter",
       "geometry": "cylinder",
       "position": [
         2.45,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#E6C84F",
-      "function": "攔截分離後空氣中殘留的細小粉塵，避免其直接進入抽氣機與排氣端。"
+      "function": "Captures fine dust remaining in the separated air, preventing it from entering the exhaust fan and exhaust outlet directly."
     },
     {
       "id": "blower",
-      "label": "中央抽氣機",
+      "label": "Central Exhaust Fan",
       "geometry": "cylinder",
       "position": [
         1.9,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#D65A4A",
-      "function": "由外部電力驅動，抽走系統空氣以降低管網端壓力；建立壓差，使空氣由投入口一側流向中央處理端。"
+      "function": "Driven by external electrical power, it draws air out of the system to reduce the pressure at the pipe-network end. This creates a pressure difference that causes air to flow from the inlet side toward the central processing end."
     },
     {
       "id": "exhaust",
-      "label": "潔淨空氣排氣管",
+      "label": "Clean-Air Exhaust Pipe",
       "geometry": "pipe",
       "position": [
         0.85,
@@ -181,21 +181,21 @@
         0
       ],
       "color": "#72C7C1",
-      "function": "將經過濾的空氣從抽氣機出口導向排放端；表示空氣離開輸送循環而垃圾留在收集容器。"
+      "function": "Carries filtered air from the exhaust fan outlet to the discharge point. It shows that air leaves the conveying cycle while the waste remains in the collection container."
     }
   ],
   "energyPath": [
-    "外部電力供給中央抽氣機的馬達，轉換為軸功與抽吸作用。",
-    "抽氣機降低分離與管網側的空氣壓力，形成由投入口端通往中央端的壓差。",
-    "控制訊號使指定支線選擇閥開啟；較高壓側空氣沿主管流向低壓端，夾帶垃圾移動。",
-    "氣固混合物流入分離器，垃圾因流速降低而落入收集容器，空氣則續流。",
-    "空氣經末端濾塵器去除殘塵，再由抽氣機與排氣管導出。"
+    "External electrical power supplies the motor driving the central exhaust fan and is converted into shaft work and suction.",
+    "The exhaust fan lowers the air pressure on the separator and pipe-network side, creating a pressure difference from the inlet end to the central end.",
+    "A control signal opens the designated branch selector valve. Air on the higher-pressure side flows through the main pipe toward the lower-pressure end, carrying the waste along.",
+    "The air–solid mixture flows into the separator. As the flow slows, the waste falls into the collection container while the air continues onward.",
+    "Air passes through the final dust filter to remove residual dust, then exits through the exhaust fan and exhaust pipe."
   ],
-  "principle": "氣力輸送不靠管內螺旋或輸送帶推送垃圾，而是靠壓差造成的空氣流。中央抽氣機抽走末端空氣，使輸送管內壓力低於投入口周圍；閥門依控制訊號開啟後，空氣由較高壓的入口端流向較低壓的收集端。垃圾被氣流拖曳沿管道前進。到達分離器後，截面擴大使流速降低，固體與空氣分離並落入容器；空氣經濾塵後排出。抽氣機提供能量，閥門決定物料路徑，分離器與濾器分別處理固體和殘留粉塵。",
+  "principle": "Pneumatic conveying does not push waste through the pipe with a screw or conveyor belt; it relies on airflow created by a pressure difference. The central exhaust fan draws air out of the terminal end, making the pressure inside the transport pipe lower than that around the inlet. Once the valve opens in response to a control signal, air flows from the higher-pressure inlet end toward the lower-pressure collection end. The airflow carries the waste along the pipe. At the separator, the larger cross-section reduces the flow velocity, separating the solids from the air so they fall into the container; the air is discharged after filtration. The exhaust fan supplies energy, the valve determines the material path, and the separator and filter handle the solids and residual dust, respectively.",
   "animationStages": [
     {
-      "title": "待命與建立負壓",
-      "explanation": "中央抽氣機運轉並抽走末端空氣，管網端壓力下降；投入口保持可控，尚未顯示垃圾移動。",
+      "title": "Standby and Establishing Negative Pressure",
+      "explanation": "The central exhaust fan runs and draws air out of the terminal end, lowering the pressure at the pipe network. The inlet remains under control, and no waste movement is shown yet.",
       "activeParts": [
         "blower",
         "filter",
@@ -203,8 +203,8 @@
       ]
     },
     {
-      "title": "選路並吸入垃圾",
-      "explanation": "控制訊號令指定支線選擇閥開啟。入口空氣因壓差流入主管，垃圾進入氣流並朝中央端移動。",
+      "title": "Select a Route and Draw in Waste",
+      "explanation": "A control signal opens the designated branch selector valve. Due to the pressure difference, inlet air flows into the main pipe, and waste enters the airflow and moves toward the central end.",
       "activeParts": [
         "inlet",
         "selector",
@@ -213,8 +213,8 @@
       ]
     },
     {
-      "title": "氣固分離與收集",
-      "explanation": "含垃圾氣流進入分離器後減速，固體離開氣流並落入收集容器；空氣繼續流向濾塵器。",
+      "title": "Air–Solid Separation and Collection",
+      "explanation": "The waste-laden airflow slows after entering the separator. The solids leave the airflow and fall into the collection container, while the air continues to the dust filter.",
       "activeParts": [
         "mainpipe",
         "separator",
@@ -223,8 +223,8 @@
       ]
     },
     {
-      "title": "過濾排氣並回到待命",
-      "explanation": "濾塵器攔截殘留粉塵，抽氣機將潔淨空氣送入排氣管；閥門關閉後，系統停止該支線輸送並等待下一次控制訊號。",
+      "title": "Filter the Exhaust Air and Return to Standby",
+      "explanation": "The dust filter captures residual dust, and the exhaust fan sends clean air into the exhaust pipe. Once the valve closes, the system stops conveying waste along that branch and waits for the next control signal.",
       "activeParts": [
         "selector",
         "filter",
@@ -302,170 +302,170 @@
     "exhaust"
   ],
   "learningObjectives": [
-    "能指出抽氣機、閥門、輸送主管、分離器、收集容器與濾器各自的功能，並說明其在系統中的相對位置。",
-    "能以壓力差解釋空氣為何由入口流向抽氣端，以及氣流如何帶動垃圾沿管道輸送。",
-    "能描述垃圾在分離器落入容器、空氣經濾塵後排出的連續流程，並分辨物料流與空氣流的去向。"
+    "Can identify the functions of the exhaust fan, valves, main transport pipe, separator, collection container, and filter, and explain their relative positions in the system.",
+    "Can explain, in terms of pressure difference, why air flows from the inlet toward the exhaust end and how the airflow carries waste through the pipe.",
+    "Can describe the continuous process in which waste falls into the container at the separator and air is discharged after filtration, and distinguish the paths taken by the material flow and the airflow."
   ],
-  "studyQuestion": "若中央抽氣機停止運轉，但支線選擇閥仍開啟，入口到收集端的輸送會如何改變？請用壓差、氣流與垃圾運動的因果關係解釋，並指出垃圾與空氣在正常運作時各自離開主氣流的位置。",
-  "caveat": "此模型為用於解說氣力輸送原理的概念工程模型，不代表特定廠牌、城市或已核實存在的實際設備配置。真實系統會依工程設計採用不同管網、閥件、分離及除塵配置；本示意不提供設計尺寸、性能保證或施工指引。",
+  "studyQuestion": "If the central exhaust fan stops running while the branch selector valve remains open, how will conveying from the inlet to the collection end change? Explain the causal relationship between pressure difference, airflow, and waste movement, and identify where the waste and air each leave the main airflow during normal operation.",
+  "caveat": "This model is a conceptual engineering model for explaining the principles of pneumatic conveying. It does not represent a specific brand, city, or verified real-world equipment configuration. Actual systems use different pipe networks, valves, separation arrangements, and dust-collection configurations depending on the engineering design. This illustration does not provide design dimensions, performance guarantees, or construction instructions.",
   "mathCourse": {
     "id": "10-12",
-    "title": "真空垃圾收集系統",
+    "title": "Vacuum Waste Collection System",
     "equations": [
       {
-        "name": "管道體積流率連續關係",
+        "name": "Pipe Volumetric Flow Rate Continuity Relation",
         "equation": "Q = A v",
         "variables": [
           {
             "symbol": "Q",
-            "meaning": "空氣體積流率",
+            "meaning": "Air volumetric flow rate",
             "unit": "m³/s"
           },
           {
             "symbol": "A",
-            "meaning": "管道內部截面積",
+            "meaning": "Internal cross-sectional area of the pipe",
             "unit": "m²"
           },
           {
             "symbol": "v",
-            "meaning": "截面平均空氣流速",
+            "meaning": "Cross-sectional average air velocity",
             "unit": "m/s"
           }
         ],
-        "assumptions": "適用於同一截面、以平均速度描述的管內流動；若截面不規則須使用有效面積與截面平均速度。可壓縮性顯著、流量隨時間快速變動或含固體造成流場強烈不均時，須改用局部流場或可壓縮混相模型。此式描述空氣流，不直接代表垃圾速度。",
+        "assumptions": "Applies to flow in a pipe at the same cross-section, described using average velocity; for an irregular cross-section, use the effective area and cross-sectional average velocity. If compressibility is significant, the flow rate changes rapidly over time, or solids cause strong flow nonuniformity, a local flow-field or compressible multiphase model must be used instead. This equation describes airflow and does not directly represent waste velocity.",
         "workedExample": {
-          "question": "假設某概念輸送管的內截面積為 0.020 m²，空氣平均流速為 8.0 m/s，依連續關係求空氣體積流率。",
+          "question": "Suppose a conceptual conveying pipe has an internal cross-sectional area of 0.020 m² and an average air velocity of 8.0 m/s. Use the continuity relation to find the air volumetric flow rate.",
           "steps": [
-            "使用 Q = A v，將數值代入：Q = 0.020 m² × 8.0 m/s。",
-            "相乘得到 Q = 0.160 m³/s；單位 m²·m/s 化為 m³/s。"
+            "Use Q = A v and substitute the values: Q = 0.020 m² × 8.0 m/s.",
+            "Multiplying gives Q = 0.160 m³/s; the units m²·m/s simplify to m³/s."
           ],
-          "answer": "空氣體積流率為 0.160 m³/s。這是示例值，不代表任何特定設備性能。"
+          "answer": "The air volumetric flow rate is 0.160 m³/s. This is an example value and does not represent the performance of any particular equipment."
         }
       },
       {
-        "name": "達西－魏斯巴赫沿程壓力損失",
+        "name": "Darcy–Weisbach Pressure Loss Along a Pipe",
         "equation": "Δp_f = f (L/D) (ρ v²/2)",
         "variables": [
           {
             "symbol": "Δp_f",
-            "meaning": "直管沿程壓力損失",
+            "meaning": "Pressure loss along a straight pipe",
             "unit": "Pa"
           },
           {
             "symbol": "f",
-            "meaning": "達西摩擦因子（無因次）",
+            "meaning": "Darcy friction factor (dimensionless)",
             "unit": "1"
           },
           {
             "symbol": "L",
-            "meaning": "直管長度",
+            "meaning": "Straight-pipe length",
             "unit": "m"
           },
           {
             "symbol": "D",
-            "meaning": "管道內徑",
+            "meaning": "Pipe internal diameter",
             "unit": "m"
           },
           {
             "symbol": "ρ",
-            "meaning": "空氣密度",
+            "meaning": "Air density",
             "unit": "kg/m³"
           }
         ],
-        "assumptions": "適用於定常、充分發展的管內流，並須由雷諾數與相對粗糙度等條件選取適當達西摩擦因子；式中 v 為管內平均速度。它只估算直管沿程損失，不含選擇閥、彎頭、分離器、濾塵器等局部或設備壓損；垃圾造成的兩相流、明顯可壓縮效應或瞬態流動需另行建模。",
+        "assumptions": "Applies to steady, fully developed pipe flow. An appropriate Darcy friction factor must be selected based on conditions such as Reynolds number and relative roughness; v in the equation is the average velocity inside the pipe. It estimates only the pressure loss along a straight pipe and does not include local or equipment pressure losses from diverter valves, elbows, separators, dust filters, and similar components. Two-phase flow caused by waste, significant compressibility effects, or transient flow requires separate modeling.",
         "workedExample": {
-          "question": "以自訂教學條件估算一段直管的沿程壓損：f = 0.025、L = 12 m、D = 0.10 m、ρ = 1.2 kg/m³、v = 6.0 m/s。",
+          "question": "Estimate the pressure loss along a straight pipe using the following hypothetical teaching conditions: f = 0.025, L = 12 m, D = 0.10 m, ρ = 1.2 kg/m³, v = 6.0 m/s.",
           "steps": [
-            "計算幾何比與動壓：L/D = 12/0.10 = 120；ρv²/2 = 1.2 × (6.0)² / 2 = 21.6 Pa。",
-            "代入公式：Δp_f = 0.025 × 120 × 21.6 Pa = 64.8 Pa。"
+            "Calculate the geometric ratio and dynamic pressure: L/D = 12/0.10 = 120;ρv²/2 = 1.2 × (6.0)² / 2 = 21.6 Pa.",
+            "Substitute into the equation: Δp_f = 0.025 × 120 × 21.6 Pa = 64.8 Pa."
           ],
-          "answer": "此假設直管段的沿程壓力損失為 64.8 Pa；沒有計入閥門、彎管、固體垃圾或濾器造成的損失。"
+          "answer": "The pressure loss along this hypothetical straight pipe section is 64.8 Pa; losses caused by valves, bends, solid waste, or filters are not included."
         }
       },
       {
-        "name": "抽氣機流體功率與效率關係",
+        "name": "Relationship Between Exhauster Fluid Power and Efficiency",
         "equation": "P_shaft = Δp Q / η",
         "variables": [
           {
             "symbol": "P_shaft",
-            "meaning": "抽氣機所需軸功率",
+            "meaning": "Required shaft power of the exhauster",
             "unit": "W"
           },
           {
             "symbol": "Δp",
-            "meaning": "抽氣機提供的壓差幅值",
+            "meaning": "Magnitude of the pressure difference provided by the exhauster",
             "unit": "Pa"
           },
           {
             "symbol": "Q",
-            "meaning": "通過抽氣機的空氣體積流率",
+            "meaning": "Air volumetric flow rate through the exhauster",
             "unit": "m³/s"
           },
           {
             "symbol": "η",
-            "meaning": "流體功率至軸功率的總效率（0 至 1）",
+            "meaning": "Overall efficiency from fluid power to shaft power (0 to 1)",
             "unit": "1"
           }
         ],
-        "assumptions": "這是以不可壓縮近似計算流體功率並以單一效率估算軸功率的簡化能量關係，假設 Δp 與 Q 為同一運作狀態的代表值且 η > 0。真實抽氣機性能會受氣體可壓縮性、轉速、工作點、馬達效率、洩漏及管網阻力影響；電力輸入還須考慮馬達與驅動效率，因此本式不等同電功率，也不是設備選型保證。",
+        "assumptions": "This is a simplified energy relationship that calculates fluid power using an incompressible approximation and estimates shaft power using a single efficiency. It assumes that Δp and Q are representative values for the same operating state and that η > 0. Actual exhauster performance is affected by gas compressibility, rotational speed, operating point, motor efficiency, leakage, and network resistance. Electrical power input also requires accounting for motor and drive efficiencies; therefore, this equation is not equivalent to electrical power and does not guarantee equipment selection.",
         "workedExample": {
-          "question": "某純教學假設的工作點具有壓差 900 Pa、空氣流率 0.12 m³/s，總效率取 0.60，求估算軸功率。",
+          "question": "At a purely hypothetical teaching operating point, the pressure difference is 900 Pa, the air flow rate is 0.12 m³/s, and the overall efficiency is 0.60. Find the estimated shaft power.",
           "steps": [
-            "先算流體功率：ΔpQ = 900 Pa × 0.12 m³/s = 108 W，因 Pa·m³/s = W。",
-            "除以效率：P_shaft = 108 W / 0.60 = 180 W。"
+            "First calculate the fluid power: ΔpQ = 900 Pa × 0.12 m³/s = 108 W, since Pa·m³/s = W.",
+            "Divide by the efficiency: P_shaft = 108 W / 0.60 = 180 W."
           ],
-          "answer": "依簡化模型估得軸功率為 180 W；這組數值僅為可重算的示例，並非特定抽氣機規格。"
+          "answer": "The simplified model estimates a shaft power of 180 W. These values are provided solely as a reproducible example and are not specifications for any particular exhauster."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能觀察並說出中央抽氣機建立氣流、選擇閥決定垃圾走哪條支線，以及分離器和收集容器留下固體的功能。",
-        "prerequisites": "具備推、拉、空氣流動與固體物移動等日常經驗，能依箭頭辨認方向。",
-        "lesson": "用透明管道或紙條示範空氣由較高壓的一側流向抽氣端，並指出抽氣機不是直接抓取垃圾。觀察閥門開啟時氣流帶動輕質示範物前進，關閉或停止抽氣後流動減弱。最後追蹤垃圾落入收集容器、空氣經濾塵器排出的不同去向。",
-        "activity": "用箭頭卡片排列投入口、選擇閥、主管、分離器、濾塵器、抽氣機及排氣管，並以不同顏色標出垃圾與空氣的路徑。",
-        "challenge": "若抽氣機停止而選擇閥仍開啟，畫出你預期的氣流與垃圾變化，並用壓差消失來解釋。"
+        "level": "Elementary School",
+        "objective": "Can observe and describe how the central exhauster creates airflow, how the diverter valve determines which branch the waste follows, and how the separator and collection container retain the solids.",
+        "prerequisites": "Has everyday experience with pushing, pulling, moving air, and moving solid objects, and can identify directions using arrows.",
+        "lesson": "Use a transparent pipe or paper strips to demonstrate air flowing from the higher-pressure side toward the suction end, and point out that the exhauster does not directly grab the waste. Observe how airflow carries a lightweight demonstration object forward when the valve is open, and how the flow weakens when suction is stopped or the valve is closed. Finally, trace the different paths: waste falls into the collection container, while air exits through the dust filter.",
+        "activity": "Arrange arrow cards showing the inlet, diverter valve, main pipe, separator, dust filter, exhauster, and exhaust pipe, and use different colors to mark the paths of the waste and air.",
+        "challenge": "If the exhauster stops while the diverter valve remains open, draw what you expect to happen to the airflow and waste, and explain it in terms of the pressure difference disappearing."
       },
       {
-        "level": "國中",
-        "objective": "能以比例關係和代入計算說明管道截面、平均流速與空氣流率的關係，並區分空氣流率與固體輸送量。",
-        "prerequisites": "理解面積、速度、乘法比例及基本 SI 單位換算，能讀取簡單流程圖。",
-        "lesson": "由 Q = Av 認識同一管道截面上，截面積或平均流速增加會使體積流率按比例增加。帶入簡單數值並檢查 m² × m/s = m³/s 的單位。說明垃圾雖由氣流拖曳，不能直接把空氣速度當成每一件垃圾的速度。",
-        "activity": "使用不同直徑的透明管模型和流量示例表，計算 Q 並比較面積改變時，在固定平均流速假設下流率如何改變。",
-        "challenge": "若在相同流率的理想比較中管道截面積減半，計算平均速度會如何變化，並說明真實含垃圾系統未必完全符合該假設的原因。"
+        "level": "Middle School",
+        "objective": "Can explain the relationship between pipe cross-section, average velocity, and air flow rate using proportional relationships and substitution calculations, and distinguish air flow rate from the solids conveying rate.",
+        "prerequisites": "Understands area, velocity, multiplicative proportionality, and basic SI unit conversions, and can read simple flow diagrams.",
+        "lesson": "Use Q = Av to understand that, at the same pipe cross-section, increasing the cross-sectional area or average velocity increases the volumetric flow rate proportionally. Substitute simple values and check the units: m² × m/s = m³/s. Explain that although the airflow drags the waste, air velocity cannot be treated directly as the velocity of each waste item.",
+        "activity": "Use transparent pipe models with different diameters and a sample flow-rate table to calculate Q and compare how the flow rate changes with area, assuming a fixed average velocity.",
+        "challenge": "In an ideal comparison with the same flow rate, calculate how the average velocity changes if the pipe cross-sectional area is halved, and explain why a real system containing waste may not fully satisfy this assumption."
       },
       {
-        "level": "高中",
-        "objective": "能用代數與圖表比較管長、管徑、流速對直管沿程壓損的影響，並辨認該模型未包括的部件損失。",
-        "prerequisites": "熟悉平方、比例、代數代入、函數圖表及 Pa、m、kg/m³ 等單位。",
-        "lesson": "運用 Δp_f = f(L/D)(ρv²/2) 分析壓損對長度、摩擦因子和速度的依賴，其中速度以平方進入模型。固定其他變數繪圖，觀察壓損隨流速平方增加的曲線，而不是線性直線。把閥門、彎頭、分離器及濾塵器標為需另加考慮的阻力來源，避免把直管公式當成整套管網結果。",
-        "activity": "以提供的假設參數表計算數組 Δp_f，繪出壓損對流速圖，並以單位分析與量綱檢查找出錯誤代入。",
-        "challenge": "比較兩種假想管徑在相同體積流率下的流速與壓損趨勢，列出保持摩擦因子固定等簡化條件，指出真實摩擦因子可能隨流況改變。"
+        "level": "High School",
+        "objective": "Can use algebra and graphs to compare the effects of pipe length, pipe diameter, and flow velocity on straight-pipe pressure loss, and identify component losses not included in the model.",
+        "prerequisites": "Familiar with squares, proportionality, algebraic substitution, function graphs, and units such as Pa, m, and kg/m³.",
+        "lesson": "Use Δp_f = f(L/D)(ρv²/2) to analyze the dependence of pressure loss on length, friction factor, and velocity, with velocity entering the model as a square. Plot the relationship with other variables held constant and observe that pressure loss increases with the square of velocity, producing a curve rather than a straight line. Mark valves, elbows, separators, and dust filters as additional sources of resistance to be considered, avoiding the mistake of treating the straight-pipe equation as the result for the entire pipe network.",
+        "activity": "Use a provided table of hypothetical parameters to calculate several values of Δp_f, plot pressure loss against velocity, and use unit analysis and dimensional checks to find substitution errors.",
+        "challenge": "Compare the trends in velocity and pressure loss for two hypothetical pipe diameters at the same volumetric flow rate. List simplifying conditions, such as keeping the friction factor fixed, and point out that the actual friction factor may change with the flow conditions."
       },
       {
-        "level": "大學",
-        "objective": "能以控制體、能量守恆與向量流場觀點建立集中式氣力輸送系統的基本模型，並連結壓差、流量與抽氣機功率。",
-        "prerequisites": "具備微積分、流體靜力與動力學、質量守恆及基本工程單位分析能力。",
-        "lesson": "從控制體質量守恆推導穩態連續關係，並以截面平均速度將速度場積分簡化為 Q = Av。結合管路能量損失與抽氣機提供的壓差，使用 P_shaft = ΔpQ/η 估算特定假設工作點的軸功率。討論三式的邊界：沿程壓損不含局部構件，單相空氣近似也不能完整描述垃圾與空氣的動量交換。",
-        "activity": "建立一個簡化管網的控制體圖，對入口、主管、分離器及抽氣機逐段列出流量與能量項，並以表格記錄模型假設和未計項目。",
-        "challenge": "在保持指定流率的概念比較中，估算不同直管長度造成的沿程壓差變化，再討論如何把閥門與濾塵器的局部阻力納入擴充模型而不重複計算。"
+        "level": "University",
+        "objective": "Can develop a basic model of a centralized pneumatic conveying system using control volumes, energy conservation, and vector flow-field concepts, and relate pressure difference, flow rate, and exhauster power.",
+        "prerequisites": "Has skills in calculus, fluid statics and dynamics, mass conservation, and basic engineering unit analysis.",
+        "lesson": "Derive the steady-flow continuity relation from control-volume mass conservation, and simplify the integral of the velocity field to Q = Av using cross-sectional average velocity. Combine pipeline energy losses with the pressure difference provided by the exhauster, and use P_shaft = ΔpQ/η to estimate shaft power at a specified hypothetical operating point. Discuss the limitations of the three equations: straight-pipe pressure loss excludes local components, and a single-phase air approximation cannot fully describe momentum exchange between waste and air.",
+        "activity": "Create a control-volume diagram of a simplified pipe network. List flow and energy terms for the inlet, main pipe, separator, and exhauster in sequence, and use a table to record model assumptions and excluded items.",
+        "challenge": "In a conceptual comparison that maintains a specified flow rate, estimate how the pressure difference due to straight-pipe length changes, then discuss how to incorporate the local resistance of valves and dust filters into an expanded model without double-counting."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法與系統辨識檢視單相管流近似對含固體真空輸送系統的適用範圍。",
-        "prerequisites": "具備流體力學、常微分方程、數值計算、實驗資料處理及基本誤差傳播知識。",
-        "lesson": "以雷諾數和相對粗糙度理解摩擦因子的適用區域，並將壓損方程轉成便於參數掃描的無因次形式。用數值模型串接直管、閥件、分離器和濾器的壓力節點，同時將固氣負載效應視作待校準而非已知常數。以流率與壓差量測資料辨識等效阻力，檢查模型在不同閥位與負載下的殘差及穩定性。",
-        "activity": "以合成而非設備實測的教學資料進行等效阻力參數辨識，繪製預測與觀測壓差圖，並比較不同無因次流況區間的擬合誤差。",
-        "challenge": "提出一個將濾塵器阻力隨累積粉塵而變化的低階模型，說明所需觀測量、參數可辨識條件，以及模型可能失效的工況。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to examine the applicability of single-phase pipe-flow approximations to vacuum conveying systems containing solids.",
+        "prerequisites": "Has knowledge of fluid mechanics, ordinary differential equations, numerical computation, experimental data processing, and basic error propagation.",
+        "lesson": "Use Reynolds number and relative roughness to understand the applicable range of friction factors, and convert the pressure-loss equation into a dimensionless form suitable for parameter sweeps. Use a numerical model to connect pressure nodes for straight pipes, valves, separators, and filters, treating the effects of solid loading as requiring calibration rather than as known constants. Use flow-rate and pressure-difference measurements to identify equivalent resistance, and check model residuals and stability under different valve positions and loading conditions.",
+        "activity": "Use synthetic teaching data rather than measurements from actual equipment to identify equivalent resistance parameters. Plot predicted versus observed pressure differences and compare fitting errors across different dimensionless flow regimes.",
+        "challenge": "Propose a low-order model in which dust-filter resistance varies with accumulated dust, and explain the required observations, parameter identifiability conditions, and operating conditions under which the model may fail."
       },
       {
-        "level": "博士",
-        "objective": "能提出具可檢驗性的研究問題，設計驗證真空垃圾輸送之多相流或過濾耦合模型的方法，並量化結論的不確定度。",
-        "prerequisites": "具備高階流體力學、統計推論、實驗設計及多相流或系統工程的進階訓練；可依研究方向補充其他領域。",
-        "lesson": "研究可聚焦於氣固耦合、分離器效率、濾塵器負載演化或管網瞬態控制，並不要求採取唯一研究路徑。從守恆方程與可觀測量建立模型層級，透過獨立資料驗證而非僅以同一資料校準。以參數後驗分布、量測不確定度與模型形式誤差界定預測可信範圍，明確標示外推限制。",
-        "activity": "撰寫一頁研究方案，定義可否證假設、測點配置、對照條件、資料分析方法及安全的非臨床／非施工教學範圍，並預先規劃不確定度傳播。",
-        "challenge": "比較以等效壓損為主的低階模型與可描述顆粒相互作用的高階模型，提出能區分兩者預測的實驗觀測，並討論可重現性、尺度效應與後續研究方向。"
+        "level": "Doctoral Level",
+        "objective": "Formulate testable research questions, design methods to validate multiphase-flow or filtration-coupled models of vacuum waste conveyance, and quantify the uncertainty in the conclusions.",
+        "prerequisites": "Advanced training in fluid mechanics, statistical inference, experimental design, and multiphase flow or systems engineering; additional fields may be pursued depending on the research direction.",
+        "lesson": "Research may focus on gas–solid coupling, separator efficiency, dust-filter loading evolution, or transient control of pipe networks; no single research path is required. Establish model hierarchies from conservation equations and observable quantities, and validate them using independent data rather than calibrating against the same data alone. Define prediction confidence ranges using parameter posterior distributions, measurement uncertainty, and bounds on model-form error, and clearly state the limitations of extrapolation.",
+        "activity": "Write a one-page research proposal defining a falsifiable hypothesis, sensor-point layout, control conditions, data-analysis methods, and a safe, non-clinical/non-construction teaching scope; plan uncertainty propagation in advance.",
+        "challenge": "Compare a low-order model based primarily on equivalent pressure loss with a higher-order model capable of describing particle interactions. Propose experimental observations that can distinguish their predictions, and discuss reproducibility, scale effects, and directions for future research."
       }
     ]
   }

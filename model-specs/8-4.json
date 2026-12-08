@@ -1,15 +1,15 @@
 {
   "id": "8-4",
   "chapter": 8,
-  "chapterTitle": "奇想機械",
-  "name": "太空電梯",
-  "detail": "以地球赤道錨定、延伸至地球同步軌道以上並由配重維持張力的太空電梯概念工程模型。模型拆解呈現地面錨站、長繫帶、爬升器、貨艙、軌道節點、末端配重與能量供應，說明如何沿繫帶運送貨物；此為原理教學示意，並非已建成的運輸設施。",
-  "modelFamily": "赤道錨定式太空電梯軌道運輸概念",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Whimsical Machines",
+  "name": "Space Elevator",
+  "detail": "A conceptual engineering model of a space elevator anchored at Earth’s equator, extending beyond geostationary orbit and kept in tension by a counterweight. The exploded view shows the ground anchor station, long tether, climber, cargo module, orbital node, terminal counterweight, and energy supply, illustrating how cargo could be transported along the tether. This is a teaching illustration of the principle, not a built transportation facility.",
+  "modelFamily": "Concept for an Equator-Anchored Space Elevator Transportation System",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "earth",
-      "label": "地球",
+      "label": "Earth",
       "geometry": "sphere",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#2878B8",
-      "function": "作為旋轉中的行星背景與赤道參考；錨站設於赤道附近，繫帶從此處向外延伸。"
+      "function": "Serves as the rotating-planet backdrop and equatorial reference; the anchor station is located near the equator, and the tether extends outward from there."
     },
     {
       "id": "anchor_station",
-      "label": "赤道錨站",
+      "label": "Equatorial Anchor Station",
       "geometry": "panel",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#D6A84F",
-      "function": "固定繫帶的地面端並作為裝卸、監測與爬升器出發的基礎設施；模型中位於地球赤道表面。"
+      "function": "The ground end that secures the tether and provides infrastructure for loading and unloading, monitoring, and climber departure; in the model, it is located on Earth’s equatorial surface."
     },
     {
       "id": "tether",
-      "label": "高強度繫帶",
+      "label": "High-Strength Tether",
       "geometry": "rod",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#E7E2D5",
-      "function": "連接地面錨站、軌道節點與末端配重，提供爬升器移動的路徑，並承受配重造成的張力。"
+      "function": "Connects the ground anchor station, orbital node, and terminal counterweight, provides a path for the climber, and bears the tension created by the counterweight."
     },
     {
       "id": "climber",
-      "label": "繫帶爬升器",
+      "label": "Tether Climber",
       "geometry": "capsule",
       "position": [
         0.22,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#E45A3C",
-      "function": "以牽引與導向機構夾持繫帶並沿其向上或向下行進；概念上由外部供能，不以火箭推力作為沿繫帶爬升的動力。"
+      "function": "Uses traction and guidance mechanisms to grip the tether and travel upward or downward along it; conceptually, it is powered externally and does not use rocket thrust to climb the tether."
     },
     {
       "id": "cargo_pod",
-      "label": "可卸式貨艙",
+      "label": "Detachable Cargo Module",
       "geometry": "box",
       "position": [
         0.48,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#67B7A5",
-      "function": "承載待送往軌道的貨物，與爬升器連接並隨爬升器沿繫帶移動；抵達目的地後可卸載。"
+      "function": "Carries cargo destined for orbit, connects to the climber, and moves along the tether with it; the cargo can be unloaded upon reaching its destination."
     },
     {
       "id": "geo_node",
-      "label": "同步軌道節點",
+      "label": "Geostationary-Orbit Node",
       "geometry": "torus",
       "position": [
         0,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#8D79C6",
-      "function": "標示繫帶通過地球同步軌道高度的參考位置，供模型解說地球自轉同步與軌道運輸交接；不是繫帶的獨立支柱。"
+      "function": "Marks the reference point where the tether passes through geostationary-orbit altitude, illustrating Earth’s synchronous rotation and the orbital-transfer handoff; it is not a separate support for the tether."
     },
     {
       "id": "counterweight",
-      "label": "末端配重／延伸段",
+      "label": "Terminal Counterweight / Extension",
       "geometry": "sphere",
       "position": [
         0,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#71869A",
-      "function": "位於同步軌道高度之外，藉旋轉系統中的離心效應對繫帶施加向外張力；維持系統伸展，並非地面端的配重。"
+      "function": "Located beyond geostationary-orbit altitude, it applies outward tension to the tether through the centrifugal effect in the rotating system. It keeps the system extended and is not a counterweight at the ground end."
     },
     {
       "id": "power_beacon",
-      "label": "地面能量發射站",
+      "label": "Ground-Based Energy Transmitter",
       "geometry": "panel",
       "position": [
         -1.35,
@@ -181,20 +181,20 @@
         0
       ],
       "color": "#F2D64B",
-      "function": "代表概念性的地面供能端，將能量以定向光束傳給爬升器接收系統；光束傳輸方式僅作示意，非已驗證的營運方案。"
+      "function": "Represents a conceptual ground-based power source that transmits energy to the climber’s receiving system using a directed beam; the beam transmission method is illustrative only and is not a validated operating plan."
     }
   ],
   "energyPath": [
-    "地面能量發射站將外部輸入的電能轉成定向能量束，朝向爬升器傳送。",
-    "爬升器接收能量並驅動牽引機構，夾持繫帶、克服重力與運動阻力而向上爬升；繫帶提供路徑與張力，不是能源來源。",
-    "貨艙由爬升器承載，貨物的位能隨高度增加；爬升器沿繫帶通過同步軌道節點。",
-    "末端配重在同步軌道之外維持繫帶張緊，地面錨站則固定下端並承接地面作業與繫帶載荷。"
+    "The ground-based energy transmitter converts externally supplied electrical power into a directed energy beam and sends it toward the climber.",
+    "The climber receives energy and drives its traction mechanism, gripping the tether and climbing upward against gravity and motion resistance; the tether provides the path and tension, not the energy source.",
+    "The climber carries the cargo module, and the cargo’s potential energy increases with altitude; the climber travels along the tether past the geostationary-orbit node.",
+    "The terminal counterweight keeps the tether taut beyond geostationary orbit, while the ground anchor station secures the lower end and bears the ground operations and tether loads."
   ],
-  "principle": "太空電梯構想以一條由地球赤道錨站向外延伸、越過地球同步軌道並連至末端配重的長繫帶作為運輸路徑。地球自轉使同步軌道以上部分具有向外的離心效應；在適當質量分布與系統平衡的概念下，外側配重維持繫帶張力。爬升器以牽引機構沿繫帶攀升，將貨物由地面送往高空或軌道交接位置，所需能量可設想由地面定向傳能等方式供應。地球同步軌道是繫帶經過的參考高度，不是繫帶的終點；繫帶須延伸至其外側才能由配重維持張力。",
+  "principle": "The space elevator concept uses a long tether extending outward from an equatorial anchor station on Earth, passing beyond geostationary orbit and connecting to a terminal counterweight as a transportation route. Earth’s rotation creates an outward centrifugal effect in the section above geostationary orbit; in the conceptual case of an appropriate mass distribution and system balance, the outer counterweight keeps the tether under tension. A climber ascends along the tether using a traction mechanism, carrying cargo from the ground to high altitude or an orbital-transfer point. The required energy could, in principle, be supplied by methods such as directed power transmission from the ground. Geostationary orbit is a reference altitude that the tether passes through, not the tether’s endpoint; the tether must extend beyond it so the counterweight can maintain tension.",
   "animationStages": [
     {
-      "title": "地面裝載與供能準備",
-      "explanation": "貨物裝入貨艙並連接爬升器；地面能量發射站對準爬升器。錨站固定繫帶下端，末端配重使整條繫帶維持張緊。",
+      "title": "Ground Loading and Power Preparation",
+      "explanation": "Cargo is loaded into the cargo module and connected to the climber; the ground-based energy transmitter is aligned with the climber. The anchor station secures the lower end of the tether, while the terminal counterweight keeps the entire tether taut.",
       "activeParts": [
         "anchor_station",
         "cargo_pod",
@@ -205,8 +205,8 @@
       ]
     },
     {
-      "title": "爬升器沿繫帶上行",
-      "explanation": "能量束供能後，爬升器的牽引機構沿繫帶向上移動，貨艙隨之升高；繫帶承受爬升器與貨物載荷，配重維持外側張力。",
+      "title": "Climber Ascends Along the Tether",
+      "explanation": "Once powered by the energy beam, the climber’s traction mechanism moves upward along the tether, raising the cargo module with it. The tether bears the loads from the climber and cargo, while the counterweight maintains outward tension.",
       "activeParts": [
         "climber",
         "cargo_pod",
@@ -216,8 +216,8 @@
       ]
     },
     {
-      "title": "通過同步軌道高度",
-      "explanation": "爬升器與貨艙通過同步軌道節點。該節點標示重要高度而非終點，繫帶繼續延伸至其外側配重。",
+      "title": "Passing Through Geostationary-Orbit Altitude",
+      "explanation": "The climber and cargo module pass the geostationary-orbit node. This node marks an important altitude, not the endpoint; the tether continues outward to the counterweight.",
       "activeParts": [
         "climber",
         "cargo_pod",
@@ -227,8 +227,8 @@
       ]
     },
     {
-      "title": "軌道交接與爬升器返程",
-      "explanation": "貨物在預定交接高度卸載至軌道運輸端；空載爬升器可沿繫帶返回地面。動畫表現概念上的卸載與返回，不暗示具體軌道交會或再入方案已解決。",
+      "title": "Orbital Handoff and Climber Return",
+      "explanation": "The cargo is unloaded to the orbital transportation system at a planned transfer altitude; the unloaded climber can return to the ground along the tether. The animation depicts conceptual unloading and return and does not imply that a specific orbital rendezvous or reentry plan has been resolved.",
       "activeParts": [
         "climber",
         "cargo_pod",
@@ -295,180 +295,180 @@
     "power_beacon"
   ],
   "learningObjectives": [
-    "辨認地面錨站、繫帶、爬升器、貨艙、同步軌道節點與末端配重的不同功能及連接關係。",
-    "說明地球同步軌道只是繫帶經過的高度，並解釋同步軌道之外的配重如何在旋轉系統中協助維持繫帶張力。",
-    "依序描述外部供能、爬升器牽引、貨物升高與軌道交接的能量及物料因果流程。"
+    "Identify the distinct functions and connections of the ground anchor station, tether, climber, cargo module, geostationary-orbit node, and terminal counterweight.",
+    "Explain that geostationary orbit is only an altitude the tether passes through, and how a counterweight beyond geostationary orbit helps maintain tether tension in the rotating system.",
+    "Describe, in sequence, the energy and material flow from external power supply through climber traction and cargo ascent to orbital handoff."
   ],
-  "studyQuestion": "為什麼太空電梯的繫帶必須延伸到地球同步軌道之外並配置末端配重？若繫帶只到同步軌道高度，張力與爬升器運輸會受到什麼影響？",
-  "caveat": "太空電梯目前是概念工程構想，並非已建成或已投入營運的實物。此模型簡化地球、繫帶、錨站、傳能方式與軌道交接；材料強度、繫帶建造與部署、太空碎片與天候風險、供能效率、載荷運轉及安全性等仍有重大工程與技術挑戰。地面定向傳能只是概念示意，不代表已確立的實際設計。",
+  "studyQuestion": "Why must a space elevator’s tether extend beyond geostationary orbit and have a terminal counterweight? If the tether ended at geostationary-orbit altitude, how would this affect tension and climber transportation?",
+  "caveat": "A space elevator is currently a conceptual engineering proposal, not a built or operational facility. This model simplifies Earth, the tether, anchor station, power transmission method, and orbital handoff. Major engineering and technical challenges remain, including material strength, tether construction and deployment, risks from space debris and weather, power transmission efficiency, payload operations, and safety. Ground-based directed power transmission is shown only as a conceptual illustration and does not represent an established practical design.",
   "mathCourse": {
     "id": "8-4",
-    "title": "太空電梯",
+    "title": "Space Elevator",
     "equations": [
       {
-        "name": "旋轉參考系中的徑向有效加速度",
+        "name": "Radial Effective Acceleration in a Rotating Reference Frame",
         "equation": "a_eff(r) = ω²r − μ/r²",
         "variables": [
           {
             "symbol": "a_eff",
-            "meaning": "隨地球共同旋轉的參考系中向外為正的徑向有效加速度",
+            "meaning": "Outward-Positive Radial Effective Acceleration in a Reference Frame Rotating with Earth",
             "unit": "m/s²"
           },
           {
             "symbol": "ω",
-            "meaning": "地球自轉角速度",
+            "meaning": "Earth’s rotational angular velocity",
             "unit": "rad/s"
           },
           {
             "symbol": "r",
-            "meaning": "距地心的徑向距離",
+            "meaning": "Radial distance from Earth’s center",
             "unit": "m"
           },
           {
             "symbol": "μ",
-            "meaning": "地球標準重力參數（本例採用的教學輸入值）",
+            "meaning": "Earth’s standard gravitational parameter (instructional input value used in this example)",
             "unit": "m³/s²"
           }
         ],
-        "assumptions": "假設地球為球對稱質量、忽略大氣與第三體攝動，且物體與地球以角速度 ω 共轉；在同步軌道半徑附近兩項相抵。非共轉運動或精密軌道分析時須用完整運動方程，不能把此有效加速度當作任意軌道的重力。",
+        "assumptions": "Assume Earth is a spherically symmetric mass, neglect the atmosphere and third-body perturbations, and assume the object co-rotates with Earth at angular velocity ω; the two terms cancel near the synchronous-orbit radius. For non-co-rotating motion or precise orbit analysis, the full equations of motion must be used; this effective acceleration must not be treated as gravity for an arbitrary orbit.",
         "workedExample": {
-          "question": "以自訂教學值 μ = 3.99×10¹⁴ m³/s²、ω = 7.29×10⁻⁵ rad/s，估算 r = 4.22×10⁷ m 處的向外有效加速度。",
+          "question": "Using the custom instructional values μ = 3.99×10¹⁴ m³/s² and ω = 7.29×10⁻⁵ rad/s, estimate the outward effective acceleration at r = 4.22×10⁷ m.",
           "steps": [
-            "計算向外項：ω²r = (7.29×10⁻⁵ s⁻¹)²(4.22×10⁷ m) ≈ 0.224 m/s²。",
-            "計算向內項：μ/r² = (3.99×10¹⁴ m³/s²)/(4.22×10⁷ m)² ≈ 0.224 m/s²；相減得 a_eff ≈ 0.000 m/s²（兩位有效數字下近似抵消）。"
+            "Calculate the outward term: ω²r = (7.29×10⁻⁵ s⁻¹)²(4.22×10⁷ m) ≈ 0.224 m/s².",
+            "Calculate the inward term: μ/r² = (3.99×10¹⁴ m³/s²)/(4.22×10⁷ m)² ≈ 0.224 m/s²; subtracting gives a_eff ≈ 0.000 m/s² (approximately canceled to two significant figures)."
           ],
-          "answer": "該教學取值下 a_eff 約為 0 m/s²，表示共轉徑向平衡近似；這不是特定設備性能數值。"
+          "answer": "With these instructional values, a_eff is approximately 0 m/s², indicating approximate co-rotating radial equilibrium; this is not a performance value for any specific equipment."
         }
       },
       {
-        "name": "沿共轉繫帶的重力與旋轉位能變化",
+        "name": "Gravitational and rotational potential changes along a co-rotating tether",
         "equation": "Δu = μ(1/r₁ − 1/r₂) − ½ω²(r₂² − r₁²)",
         "variables": [
           {
             "symbol": "Δu",
-            "meaning": "單位質量由半徑 r₁ 移至 r₂ 的有效位能變化",
+            "meaning": "Change in effective potential energy per unit mass moved from radius r₁ to r₂",
             "unit": "J/kg"
           },
           {
             "symbol": "μ",
-            "meaning": "地球標準重力參數（教學模型輸入）",
+            "meaning": "Earth’s standard gravitational parameter (instructional model input)",
             "unit": "m³/s²"
           },
           {
             "symbol": "r₁",
-            "meaning": "起點距地心半徑",
+            "meaning": "Starting radius from Earth’s center",
             "unit": "m"
           },
           {
             "symbol": "r₂",
-            "meaning": "終點距地心半徑",
+            "meaning": "Ending radius from Earth’s center",
             "unit": "m"
           },
           {
             "symbol": "ω",
-            "meaning": "共轉角速度",
+            "meaning": "Co-rotating angular velocity",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "此式是球對稱重力與固定角速度旋轉參考系的有效位能差，適用於準靜態沿徑向共轉移動的概念估算；未計入繫帶彈性、爬升器損耗、空氣阻力、傳能效率、載荷端點運動或軌道交接。",
+        "assumptions": "This equation gives the effective potential difference for spherically symmetric gravity in a rotating reference frame with fixed angular velocity. It applies to conceptual estimates of quasi-static, radial, co-rotating motion; it does not account for tether elasticity, climber losses, air resistance, energy-transfer efficiency, motion of the payload endpoints, or orbital transfers.",
         "workedExample": {
-          "question": "以自訂值 μ = 3.99×10¹⁴ m³/s²、ω = 7.29×10⁻⁵ rad/s，將 1 kg 教學載荷由 r₁ = 6.40×10⁶ m 移至 r₂ = 4.22×10⁷ m，估算有效位能變化。",
+          "question": "Using the custom values μ = 3.99×10¹⁴ m³/s² and ω = 7.29×10⁻⁵ rad/s, estimate the change in effective potential energy when a 1 kg instructional payload is moved from r₁ = 6.40×10⁶ m to r₂ = 4.22×10⁷ m.",
           "steps": [
-            "重力項為 μ(1/r₁ − 1/r₂) ≈ (3.99×10¹⁴)(1/6.40×10⁶ − 1/4.22×10⁷) ≈ 5.56×10⁷ J/kg。",
-            "旋轉項為 ½ω²(r₂² − r₁²) ≈ 4.71×10⁷ J/kg；相減得 Δu ≈ 8.5×10⁶ J/kg。"
+            "The gravitational term is μ(1/r₁ − 1/r₂) ≈ (3.99×10¹⁴)(1/6.40×10⁶ − 1/4.22×10⁷) ≈ 5.56×10⁷ J/kg.",
+            "The rotational term is ½ω²(r₂² − r₁²) ≈ 4.71×10⁷ J/kg; subtracting gives Δu ≈ 8.5×10⁶ J/kg."
           ],
-          "answer": "有效位能增加約 8.5×10⁶ J/kg；1 kg 的模型載荷對應約 8.5×10⁶ J。此估算不包含實際爬升系統效率或任何特定設備參數。"
+          "answer": "The effective potential energy increases by approximately 8.5×10⁶ J/kg; for a 1 kg model payload, this corresponds to approximately 8.5×10⁶ J. This estimate does not include the efficiency of an actual climbing system or any parameters for specific equipment."
         }
       },
       {
-        "name": "繫帶軸向彈性伸長（線性彈性模型）",
+        "name": "Tether Axial Elastic Elongation (Linear Elastic Model)",
         "equation": "ΔL = FL/(EA)",
         "variables": [
           {
             "symbol": "ΔL",
-            "meaning": "均勻軸向拉力造成的伸長量",
+            "meaning": "Elongation caused by a uniform axial tensile force",
             "unit": "m"
           },
           {
             "symbol": "F",
-            "meaning": "繫帶軸向拉力",
+            "meaning": "Tether axial tensile force",
             "unit": "N"
           },
           {
             "symbol": "L",
-            "meaning": "繫帶段長度",
+            "meaning": "Length of tether segment",
             "unit": "m"
           },
           {
             "symbol": "E",
-            "meaning": "材料楊氏模數",
+            "meaning": "Young’s modulus of the material",
             "unit": "Pa"
           },
           {
             "symbol": "A",
-            "meaning": "繫帶承載截面積",
+            "meaning": "Tether load-bearing cross-sectional area",
             "unit": "m²"
           }
         ],
-        "assumptions": "假設直桿段均勻、材料均質且線性彈性、截面與軸力固定、小變形並忽略自重分布、接頭、溫度、疲勞及振動；實際長繫帶的張力沿程變化時應積分局部伸長，不能以此均勻桿公式代表整條繫帶。",
+        "assumptions": "Assume a uniform straight segment, homogeneous and linearly elastic material, constant cross-section and axial force, small deformation, and neglect distributed self-weight, joints, temperature, fatigue, and vibration. If tension varies along an actual long tether, the local elongation should be integrated; this uniform-rod equation cannot represent the entire tether.",
         "workedExample": {
-          "question": "對一段自訂教學繫帶，取 F = 120 N、L = 2.0 m、E = 1.5×10¹¹ Pa、A = 4.0×10⁻⁶ m²，計算線性彈性伸長。",
+          "question": "For a custom instructional tether segment, use F = 120 N, L = 2.0 m, E = 1.5×10¹¹ Pa, and A = 4.0×10⁻⁶ m² to calculate the linear elastic elongation.",
           "steps": [
-            "截面軸向剛度 EA = (1.5×10¹¹ N/m²)(4.0×10⁻⁶ m²) = 6.0×10⁵ N。",
-            "代入 ΔL = FL/(EA) = (120 N)(2.0 m)/(6.0×10⁵ N) = 4.0×10⁻⁴ m。"
+            "The axial stiffness of the cross-section is EA = (1.5×10¹¹ N/m²)(4.0×10⁻⁶ m²) = 6.0×10⁵ N.",
+            "Substitute into ΔL = FL/(EA) = (120 N)(2.0 m)/(6.0×10⁵ N) = 4.0×10⁻⁴ m."
           ],
-          "answer": "伸長量為 4.0×10⁻⁴ m，即 0.40 mm。輸入均為小型教學算例，並非太空電梯實際材料或尺寸。"
+          "answer": "The elongation is 4.0×10⁻⁴ m, or 0.40 mm. All inputs are from a small instructional example and are not actual materials or dimensions for a space elevator."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出赤道錨站固定下端、繫帶提供路徑、爬升器帶著貨艙上行，以及外側配重協助拉緊繫帶。",
-        "prerequisites": "能辨認地球、上與下，並理解拉緊的繩子會形成較穩定的路徑。",
-        "lesson": "觀察模型中繫帶從赤道錨站向外延伸，並越過同步軌道節點直到末端配重。爬升器沿繫帶移動，貨艙隨它升高；能量由概念性的地面能量發射站供應，不是繫帶自己產生。同步軌道節點是路過的高度標記，不是繫帶終點。",
-        "activity": "用繩子、紙盒與小夾子做桌面示意，讓同學分別扮演錨站、爬升器、貨艙和配重，並口述各零件的功能。",
-        "challenge": "畫出繫帶只到同步軌道便停止的圖，說明為什麼模型所描述的外側張緊機制會不完整。"
+        "level": "Elementary School",
+        "objective": "Can identify the equatorial anchor station as the fixed lower end, the tether as the path, the climber as carrying the cargo pod upward, and the outer counterweight as helping keep the tether taut.",
+        "prerequisites": "Can identify Earth, up and down, and understand that a taut rope forms a more stable path.",
+        "lesson": "Observe how the tether in the model extends outward from the equatorial anchor station, passing the synchronous-orbit marker and reaching the end counterweight. The climber moves along the tether, carrying the cargo pod higher; energy is supplied by a conceptual ground-based energy transmission station, not generated by the tether itself. The synchronous-orbit marker indicates a passing altitude, not the end of the tether.",
+        "activity": "Use string, a paper box, and small clips to make a tabletop demonstration. Have classmates take the roles of the anchor station, climber, cargo pod, and counterweight, and explain the function of each part.",
+        "challenge": "Draw a diagram in which the tether stops at synchronous orbit, and explain why this leaves the model’s described outer tensioning mechanism incomplete."
       },
       {
-        "level": "國中",
-        "objective": "能用簡單比例與代入，描述共轉時重力與向外旋轉效應隨半徑改變，並估算貨物提升所需的理想能量尺度。",
-        "prerequisites": "理解速度、力、質量、能量及基本代數代入，並能使用 SI 單位。",
-        "lesson": "在共轉參考系，向外項 ω²r 隨半徑成正比，地球重力項 μ/r² 隨半徑增加而減小。課堂以公式估算不同半徑的有效加速度，並辨認兩者相抵是同步半徑的概念條件。單位質量的有效位能差可乘上貨物質量，得到理想化能量量級，但尚未涵蓋損耗。",
-        "activity": "以提供的自訂參數計算兩個半徑的 a_eff，將半徑和加速度畫成表格，檢查靠近同步條件時差值如何改變。",
-        "challenge": "比較將同一質量從低半徑與高半徑再升高相同距離時，公式預測的有效位能差，並用正負號解釋結果。"
+        "level": "Middle School",
+        "objective": "Can use simple proportions and substitution to describe how gravity and the outward rotational effect vary with radius during co-rotation, and estimate the ideal energy scale required to raise cargo.",
+        "prerequisites": "Understand velocity, force, mass, energy, and basic algebraic substitution, and be able to use SI units.",
+        "lesson": "In a co-rotating reference frame, the outward term ω²r is proportional to radius, while Earth’s gravitational term μ/r² decreases as radius increases. In class, use the equation to estimate effective acceleration at different radii and recognize that cancellation of the two terms is the conceptual condition at the synchronous radius. The effective potential difference per unit mass can be multiplied by the cargo mass to obtain an idealized energy scale, but this does not yet account for losses.",
+        "activity": "Using the supplied custom parameters, calculate a_eff at two radii, put the radii and accelerations in a table, and examine how the difference changes near the synchronous condition.",
+        "challenge": "Compare the equation’s predicted effective potential differences when the same mass is raised the same distance from a low radius and from a high radius, and explain the results using the signs."
       },
       {
-        "level": "高中",
-        "objective": "能整理有效加速度與有效位能公式的代數關係，繪製半徑圖表，並說明模型中張力與能量估算的限制。",
-        "prerequisites": "具備平方、倒數、函數圖形、向心加速度與重力位能的基礎知識，能處理科學記號。",
-        "lesson": "令共轉徑向有效加速度為零，可得旋轉項與萬有引力項平衡的條件，解釋同步軌道的參考意義。對有效加速度沿半徑積分可得到位能差式，其中重力項增加、旋轉項降低有效位能。繫帶伸長式則顯示拉力與長度增加伸長、截面與楊氏模數增加則降低伸長。",
-        "activity": "用試算表依不同 r 計算 a_eff，繪製曲線並標記零點；另以自訂 E、A、L、F 比較伸長量，逐項改變變數。",
-        "challenge": "提出一個足以讓均勻桿伸長估算失準的長繫帶情況，並指出需增加哪一種分段或分布模型。"
+        "level": "High School",
+        "objective": "Can organize the algebraic relationships between the effective acceleration and effective potential equations, plot radius-based graphs, and explain the limitations of tension and energy estimates in the model.",
+        "prerequisites": "Have a basic understanding of squares, reciprocals, function graphs, centripetal acceleration, and gravitational potential energy, and be able to work with scientific notation.",
+        "lesson": "Setting the co-rotating radial effective acceleration to zero gives the condition for balancing the rotational and gravitational terms, explaining the reference significance of synchronous orbit. Integrating effective acceleration with respect to radius gives the potential-difference equation, in which the gravitational term increases potential energy while the rotational term lowers effective potential energy. The tether elongation equation shows that greater tensile force and length increase elongation, while greater cross-sectional area and Young’s modulus reduce it.",
+        "activity": "Use a spreadsheet to calculate a_eff for different values of r, plot the curve, and mark its zero; then compare elongation using custom values of E, A, L, and F, changing one variable at a time.",
+        "challenge": "Describe a long-tether situation in which the uniform-rod elongation estimate would be inaccurate, and identify what kind of segmented or distributed model would be needed."
       },
       {
-        "level": "大學",
-        "objective": "能以向量與微積分建立共轉徑向力學及繫帶彈性近似，將能量、張力和伸長放入概念工程模型。",
-        "prerequisites": "修習微積分、普通力學及材料力學入門，熟悉向量、積分與量綱。",
-        "lesson": "從萬有引力與旋轉座標中的離心項建立徑向有效加速度，並對徑向位置積分取得有效位能差。對非均勻繫帶，將伸長寫成沿程應變積分 ΔL = ∫F(r)/[E(r)A(r)]dr，指出需知道張力和截面分布。系統能量估算應區分載荷位能、爬升器牽引功與傳能及機械損失，不能把理想值當作營運耗能。",
-        "activity": "建立只含徑向位置的數值小模型，掃描共轉半徑並計算位能；再用分段常數的 E、A、F 對繫帶伸長做數值積分。",
-        "challenge": "在明列假設下加入一個簡化的爬升器阻力項，推導外部供能功率與爬升速度的關係，並說明仍缺少哪些實機資料。"
+        "level": "University",
+        "objective": "Can use vectors and calculus to formulate co-rotating radial mechanics and a tether-elasticity approximation, incorporating energy, tension, and elongation into a conceptual engineering model.",
+        "prerequisites": "Have introductory coursework in calculus, general mechanics, and mechanics of materials, and be familiar with vectors, integration, and dimensional analysis.",
+        "lesson": "Derive radial effective acceleration from gravitational attraction and the centrifugal term in rotating coordinates, then integrate with respect to radial position to obtain the effective potential difference. For a non-uniform tether, express elongation as the integral of strain along its length, ΔL = ∫F(r)/[E(r)A(r)]dr, noting that the tension and cross-sectional-area distributions must be known. System energy estimates should distinguish payload potential energy, climber traction work, and energy-transfer and mechanical losses; an ideal value must not be treated as operational energy consumption.",
+        "activity": "Build a small numerical model that includes only radial position, scan co-rotating radii, and calculate potential energy; then numerically integrate tether elongation using piecewise-constant E, A, and F.",
+        "challenge": "Under explicitly stated assumptions, add a simplified climber drag term, derive the relationship between external power supply and climbing speed, and explain what real-system data are still missing."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法及系統辨識觀點，檢視繫帶共轉平衡、軸向變形和爬升負載之間的耦合。",
-        "prerequisites": "具備連續介質力學、數值分析及工程數學基礎，能理解邊界條件與參數估計。",
-        "lesson": "可用 r/r_sync、局部應力與材料容許尺度等無因次量比較不同教學模型，而不把模型參數冒充真實設備值。以離散繫帶有限元素或一維張力方程求解時，必須明確處理錨端、配重端、質量分布及共轉慣性項。若只有有限的振動或伸長觀測，系統辨識需檢查參數可辨識性，並將模型結構誤差與量測誤差分開。",
-        "activity": "對簡化分段繫帶模型執行網格加密與參數敏感度分析，記錄解對邊界條件、截面分布及外載的反應。",
-        "challenge": "設計一個能區分材料剛度變化與端點張力變化的合成觀測方案，列出可辨識的參數及可能的混淆來源。"
+        "level": "Graduate School",
+        "objective": "Can examine the coupling among tether co-rotating equilibrium, axial deformation, and climbing loads using dimensional analysis, numerical methods, and a system-identification perspective.",
+        "prerequisites": "Have a background in continuum mechanics, numerical analysis, and engineering mathematics, and be able to understand boundary conditions and parameter estimation.",
+        "lesson": "Different instructional models can be compared using dimensionless quantities such as r/r_sync, local stress, and material allowable scales, without treating model parameters as values for real equipment. When solving with a discrete tether finite-element model or a one-dimensional tension equation, the anchor end, counterweight end, mass distribution, and co-rotating inertia terms must be handled explicitly. If only a limited number of vibration or extension observations are available, system identification must assess parameter identifiability and distinguish model-structure error from measurement error.",
+        "activity": "Perform mesh refinement and parameter sensitivity analyses on a simplified segmented tether model, and record how the solution responds to boundary conditions, cross-sectional distribution, and external loads.",
+        "challenge": "Design a synthetic observation scheme that can distinguish changes in material stiffness from changes in endpoint tension, and list the identifiable parameters and possible sources of confounding."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的太空電梯概念力學研究問題，選擇適切多物理模型與實驗／觀測驗證方法，並量化不確定度。",
-        "prerequisites": "具備進階軌道力學、結構動力學或相關研究方法；可依研究方向補足材料、控制或傳能背景。",
-        "lesson": "可延伸探討分布質量繫帶的共轉張力平衡、爬升器移動載荷引發的橫向耦合振動，或供能中斷與熱載荷對結構響應的影響。研究者需說明理想球對稱重力、線性材料及定常旋轉假設的適用範圍，並以收斂測試、基準算例或可控縮尺試驗驗證模型。參數估計應傳遞材料、幾何與量測不確定度，報告可信區間與模型偏差；不同研究路徑可依問題而異。",
-        "activity": "撰寫一頁研究計畫，定義一個可觀測假說、控制變因、結構或數值模型、驗證資料需求，以及不確定度傳播方法。",
-        "challenge": "提出一個不依賴未證實設備性能數字的研究問題，說明何種實驗或高保真模擬結果會支持或否證假說，並討論模型尺度化的限制。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions in the conceptual mechanics of space elevators, select appropriate multiphysics models and experimental/observational validation methods, and quantify uncertainty.",
+        "prerequisites": "Background in advanced orbital mechanics, structural dynamics, or related research methods; material science, controls, or power transmission knowledge may be supplemented according to the research direction.",
+        "lesson": "Possible extensions include investigating the co-rotating tension balance of a distributed-mass tether, transverse coupled vibrations induced by a moving climber load, or the effects of power interruptions and thermal loads on structural response. Researchers must state the applicability of assumptions such as ideal spherical-symmetry gravity, linear material behavior, and steady rotation, and validate the model using convergence tests, benchmark cases, or controlled scale-model experiments. Parameter estimation should propagate uncertainties in materials, geometry, and measurements, and report confidence intervals and model bias; different research paths may vary according to the question.",
+        "activity": "Write a one-page research plan defining an observable hypothesis, control variables, a structural or numerical model, validation data requirements, and an uncertainty propagation method.",
+        "challenge": "Propose a research question that does not rely on unverified equipment performance figures, explain what experimental or high-fidelity simulation results would support or refute the hypothesis, and discuss the limitations of model scaling."
       }
     ]
   }

@@ -1,15 +1,15 @@
 {
   "id": "10-2",
   "chapter": 10,
-  "chapterTitle": "環保機械",
-  "name": "電動汽車",
-  "detail": "以簡化底盤剖視配置展示純電汽車的牽引動力鏈：駕駛需求訊號控制逆變器，電池供電給牽引馬達，再經減速齒輪、差速器與半軸傳至驅動輪。各部件以明確間距呈現，既保留實際連接順序，也方便逐件拆解觀察。",
-  "modelFamily": "純電動汽車牽引系統剖視教學模型",
-  "designStatus": "機械原理模型",
+  "chapterTitle": "Environmentally friendly machinery",
+  "name": "Electric vehicle",
+  "detail": "A simplified chassis cutaway shows the traction powertrain of a battery-electric vehicle: the accelerator demand signal controls the inverter, the battery supplies the traction motor, and power is transmitted through the reduction gear, differential, and half-shafts to the drive wheels. The components are shown with clear spacing, preserving their actual connection sequence while making each part easy to examine individually.",
+  "modelFamily": "Cutaway Teaching Model of a Battery-Electric Vehicle Traction System",
+  "designStatus": "Mechanical Principles Model",
   "parts": [
     {
       "id": "traction_battery",
-      "label": "高壓牽引電池組",
+      "label": "High-Voltage Traction Battery Pack",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#2878B8",
-      "function": "儲存直流電能，經高壓線路供應牽引逆變器；此模型以電池組表示能量來源，不描繪單一電芯內部化學反應。"
+      "function": "Stores electrical energy as direct current and supplies it to the traction inverter through high-voltage wiring. In this model, the battery pack represents the energy source; the internal chemical reactions of individual cells are not shown."
     },
     {
       "id": "inverter",
-      "label": "牽引逆變器",
+      "label": "Traction Inverter",
       "geometry": "box",
       "position": [
         1.12,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#E9A23B",
-      "function": "依控制訊號切換電池直流電，提供馬達所需的可控多相交流電；減速或回生制動時亦可整流回送電能。"
+      "function": "Switches the battery’s direct current according to control signals to provide the controllable multiphase alternating current required by the motor. During deceleration or regenerative braking, it can also rectify and return electrical energy."
     },
     {
       "id": "traction_motor",
-      "label": "牽引電動馬達",
+      "label": "Traction Motor",
       "geometry": "cylinder",
       "position": [
         1.05,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#C64F45",
-      "function": "受逆變器供電後產生旋轉磁場與電磁轉矩，將電能轉為旋轉機械能；馬達輸出軸連到減速齒輪。"
+      "function": "When supplied by the inverter, it produces a rotating magnetic field and electromagnetic torque, converting electrical energy into rotational mechanical energy. The motor output shaft is connected to the reduction gear."
     },
     {
       "id": "reduction_gear",
-      "label": "單速減速齒輪組",
+      "label": "Single-Speed Reduction Gearset",
       "geometry": "gear",
       "position": [
         0.36,
@@ -93,11 +93,11 @@
         0.72
       ],
       "color": "#7C65A8",
-      "function": "以固定傳動比降低馬達轉速並提高輸出轉矩，將馬達旋轉傳至差速器；此處以齒輪圖元簡化齒輪組。"
+      "function": "Reduces motor speed and increases output torque at a fixed gear ratio, transmitting motor rotation to the differential. A simplified gear symbol represents the gearset here."
     },
     {
       "id": "differential",
-      "label": "差速器",
+      "label": "Differential",
       "geometry": "box",
       "position": [
         -0.18,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#66727D",
-      "function": "接收減速齒輪輸出的轉矩並分配至左右半軸；轉彎時允許左右驅動輪以不同轉速旋轉。"
+      "function": "Receives torque from the reduction gear and distributes it to the left and right half-shafts. When cornering, it allows the left and right drive wheels to rotate at different speeds."
     },
     {
       "id": "half_shaft",
-      "label": "驅動半軸",
+      "label": "Drive Half-Shaft",
       "geometry": "rod",
       "position": [
         -0.62,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#A9B2B9",
-      "function": "連接差速器側齒輪與驅動輪輪轂，將旋轉轉矩傳到車輪；圖中用一根可見半軸代表左右對稱傳動中的一側。"
+      "function": "Connects the differential side gear to the drive-wheel hub and transmits rotational torque to the wheel. The illustration shows one visible half-shaft to represent one side of the symmetrical left-right drivetrain."
     },
     {
       "id": "drive_wheel",
-      "label": "驅動車輪",
+      "label": "Drive Wheel",
       "geometry": "cylinder",
       "position": [
         -1.25,
@@ -159,11 +159,11 @@
         0.7
       ],
       "color": "#30363B",
-      "function": "由半軸帶動旋轉，輪胎與路面接觸並產生牽引力，使車輛前進；車輪旋轉軸沿車寬方向。"
+      "function": "Driven by the half-shaft, the wheel rotates. The tire contacts the road and generates traction, moving the vehicle forward. The wheel’s axis of rotation runs across the vehicle’s width."
     },
     {
       "id": "accelerator_sensor",
-      "label": "加速踏板位置感測器",
+      "label": "Accelerator Pedal Position Sensor",
       "geometry": "panel",
       "position": [
         1.78,
@@ -181,36 +181,36 @@
         0.65
       ],
       "color": "#4EAA79",
-      "function": "將駕駛踩踏需求轉成控制訊號送往馬達控制系統；它不直接供應牽引能量，也不與馬達軸作機械連接。"
+      "function": "Converts the driver’s pedal input into a control signal for the motor control system. It does not directly supply traction energy or connect mechanically to the motor shaft."
     }
   ],
   "energyPath": [
-    "駕駛踩下加速踏板，踏板位置感測器輸出需求訊號至控制系統與逆變器。",
-    "牽引電池組提供直流電能，經高壓電路送入逆變器；踏板訊號決定輸出電流與馬達轉矩需求。",
-    "逆變器將直流電轉換為受控多相交流電，驅動牽引馬達產生旋轉轉矩。",
-    "馬達轉矩依序經單速減速齒輪、差速器與半軸傳至驅動輪。",
-    "驅動輪與路面間的摩擦牽引力推動車輛；減速或制動時，馬達可作發電機，能量經逆變器回充電池。"
+    "The driver presses the accelerator pedal, and the pedal position sensor sends a demand signal to the control system and inverter.",
+    "The traction battery supplies direct-current electrical energy to the inverter through the high-voltage circuit. The pedal signal determines the output current and requested motor torque.",
+    "The inverter converts direct current into controlled multiphase alternating current, driving the traction motor to produce rotational torque.",
+    "Motor torque is transmitted in sequence through the single-speed reduction gear, differential, and half-shafts to the drive wheels.",
+    "Frictional traction between the drive wheels and the road propels the vehicle. During deceleration or braking, the motor can act as a generator, with energy returned to the battery through the inverter."
   ],
-  "principle": "純電汽車以電池儲存的直流電作為牽引能源。駕駛踏板只產生需求訊號，不直接驅動車輪；控制系統據此命令逆變器，逆變器切換電池電流以形成馬達所需的多相交流電。牽引馬達透過電磁作用產生轉矩，固定減速齒輪降低轉速並提高輪端轉矩，差速器再將轉矩分配至半軸與驅動輪。輪胎對路面的向後作用力依作用與反作用，使車輛獲得向前牽引力。能量轉換並非無損，且在減速回生時部分車輛動能可由馬達轉為電能回存電池。",
+  "principle": "A battery-electric vehicle uses the direct current stored in its battery as its traction energy source. The driver’s pedal produces only a demand signal; it does not directly drive the wheels. Based on this signal, the control system commands the inverter, which switches the battery current to produce the multiphase alternating current required by the motor. Through electromagnetic action, the traction motor produces torque. The fixed reduction gear reduces speed and increases torque at the wheels, and the differential then distributes torque to the half-shafts and drive wheels. The tire’s backward force on the road results, through action and reaction, in a forward traction force on the vehicle. Energy conversion is not lossless, and during regenerative deceleration some of the vehicle’s kinetic energy can be converted by the motor into electrical energy and stored back in the battery.",
   "animationStages": [
     {
-      "title": "提出牽引需求",
-      "explanation": "駕駛踩下加速踏板，踏板位置感測器產生代表需求大小的訊號；此階段是控制訊號傳遞，不是機械力由踏板傳到車輪。",
+      "title": "Request Traction",
+      "explanation": "The driver presses the accelerator pedal, and the pedal position sensor generates a signal representing the requested level. At this stage, a control signal is being transmitted; mechanical force is not being transmitted from the pedal to the wheels.",
       "activeParts": [
         "accelerator_sensor"
       ]
     },
     {
-      "title": "電池供電與逆變控制",
-      "explanation": "牽引電池供應直流電，逆變器依踏板需求調節電流並轉換為馬達所需的多相交流電，建立可控電磁轉矩。",
+      "title": "Battery Power and Inverter Control",
+      "explanation": "The traction battery supplies direct current. The inverter adjusts the current according to the pedal demand and converts it into the multiphase alternating current required by the motor, establishing controllable electromagnetic torque.",
       "activeParts": [
         "traction_battery",
         "inverter"
       ]
     },
     {
-      "title": "馬達轉矩傳遞",
-      "explanation": "牽引馬達軸開始旋轉，轉矩經單速減速齒輪降速增矩，再由差速器分配到半軸。",
+      "title": "Motor Torque Transmission",
+      "explanation": "The traction motor shaft begins to rotate. Torque passes through the single-speed reduction gear, which reduces speed and increases torque, and is then distributed to the half-shafts by the differential.",
       "activeParts": [
         "traction_motor",
         "reduction_gear",
@@ -219,8 +219,8 @@
       ]
     },
     {
-      "title": "車輪牽引與回生示意",
-      "explanation": "半軸帶動驅動輪，輪胎與路面的摩擦力推動車輛；若進入減速回生，能量流向反轉為車輪帶動馬達發電，再經逆變器回送電池。",
+      "title": "Illustration of Wheel Traction and Regeneration",
+      "explanation": "The half-shafts drive the wheels, and friction between the tires and the road propels the vehicle. During regenerative deceleration, the energy flow reverses: the wheels drive the motor as a generator, and energy is returned to the battery through the inverter.",
       "activeParts": [
         "drive_wheel",
         "half_shaft",
@@ -298,175 +298,175 @@
     "drive_wheel"
   ],
   "learningObjectives": [
-    "能依序指出牽引電池、逆變器、牽引馬達、減速齒輪、差速器、半軸與驅動輪在純電動力鏈中的功能。",
-    "能解釋加速踏板提供控制需求訊號，而逆變器才負責調節電池電能以驅動馬達。",
-    "能描述轉矩由馬達到車輪的傳遞順序，並說明減速增矩、差速及回生制動的基本因果。"
+    "Can identify, in sequence, the functions of the traction battery, inverter, traction motor, reduction gear, differential, half-shafts, and drive wheels in a battery-electric vehicle’s powertrain.",
+    "Can explain that the accelerator pedal provides a control demand signal, while the inverter is responsible for regulating the battery’s electrical energy to drive the motor.",
+    "Can describe the sequence of torque transmission from the motor to the wheels and explain the basic cause-and-effect relationships involved in speed reduction and torque increase, differential action, and regenerative braking."
   ],
-  "studyQuestion": "若加速踏板感測器已送出增加牽引需求的訊號，但牽引電池沒有向逆變器供電，為何驅動輪仍不會因此加速？請按能量與轉矩傳遞順序指出缺少的環節，並說明減速齒輪與差速器各自的作用。",
-  "caveat": "此為依現代純電汽車共通牽引原理製作的簡化機械原理模型，不代表特定品牌或車型的實際底盤配置。高壓電池、逆變器及馬達內部結構、控制演算法、冷卻系統與完整左右對稱傳動均未展開；圖中單側半軸是便於教學的代表。回生制動只以原理說明，不表示所有行駛條件下均可回收全部動能。",
+  "studyQuestion": "If the accelerator pedal sensor has sent a signal requesting increased traction but the traction battery is not supplying power to the inverter, why will the drive wheels still not accelerate? Identify the missing links in the energy and torque transmission sequence, and explain the respective functions of the reduction gear and differential.",
+  "caveat": "This is a simplified mechanical-principles model based on traction principles common to modern battery-electric vehicles; it does not represent the actual chassis configuration of any specific brand or model. The internal structures of the high-voltage battery, inverter, and motor; control algorithms; cooling system; and complete symmetrical left-right drivetrain are not shown. The single half-shaft in the illustration is a teaching aid. Regenerative braking is explained only in principle; this does not mean that all vehicle kinetic energy can be recovered under every driving condition.",
   "mathCourse": {
     "id": "10-2",
-    "title": "電動汽車",
+    "title": "Electric vehicles",
     "equations": [
       {
-        "name": "牽引馬達旋轉機械功率",
+        "name": "Traction motor rotational mechanical power",
         "equation": "Pₘ = τₘωₘ",
         "variables": [
           {
             "symbol": "Pₘ",
-            "meaning": "馬達軸輸出的機械功率",
+            "meaning": "Mechanical power at the motor shaft output",
             "unit": "W"
           },
           {
             "symbol": "τₘ",
-            "meaning": "馬達軸轉矩",
+            "meaning": "Motor shaft torque",
             "unit": "N·m"
           },
           {
             "symbol": "ωₘ",
-            "meaning": "馬達軸角速度",
+            "meaning": "Motor shaft angular velocity",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "適用於所考察瞬間的旋轉軸機械功率，並假設轉矩與角速度可視為同一軸、同一時刻的量；不包含逆變器與馬達損耗，也不等同電池輸入功率。零角速度時，即使有靜止轉矩，軸輸出機械功率仍為零；動態暫態或量測平均值需另行處理。",
+        "assumptions": "Rotational shaft mechanical power for the instant under consideration, assuming torque and angular velocity can be treated as quantities on the same shaft at the same time; it excludes inverter and motor losses and is not equivalent to battery input power. At zero angular velocity, shaft mechanical output power is zero even if static torque is present; dynamic transients or measurement averages require separate treatment.",
         "workedExample": {
-          "question": "某教學計算假設馬達軸轉矩為 24 N·m、角速度為 50 rad/s，軸機械功率是多少？",
+          "question": "In a hypothetical instructional calculation, the motor shaft torque is 24 N·m and the angular velocity is 50 rad/s. What is the shaft mechanical power?",
           "steps": [
-            "使用 Pₘ = τₘωₘ，代入同一軸的數值：Pₘ = 24 N·m × 50 rad/s。",
-            "計算得 Pₘ = 1200 N·m·rad/s；弧度為無因次量，因此功率單位為 W。"
+            "Use Pₘ = τₘωₘ and substitute the values for the same shaft: Pₘ = 24 N·m × 50 rad/s.",
+            "The calculation gives Pₘ = 1200 N·m·rad/s; radians are dimensionless, so the power unit is W."
           ],
-          "answer": "馬達軸機械功率為 1200 W（1.2 kW）。這是自訂教學數值，不代表特定車輛性能。"
+          "answer": "The motor shaft mechanical power is 1200 W (1.2 kW). These are made-up instructional values and do not represent the performance of any particular vehicle."
         }
       },
       {
-        "name": "固定減速齒輪的理想轉速與轉矩關係",
-        "equation": "i = ωₘ/ω_w；τ_w ≈ i τₘ（理想齒輪）",
+        "name": "Ideal speed–torque relationship for a fixed reduction gear",
+        "equation": "i = ωₘ/ω_w;τ_w ≈ i τₘ(ideal gear)",
         "variables": [
           {
             "symbol": "i",
-            "meaning": "減速比，定義為輸入馬達角速度除以輸出輪端角速度",
-            "unit": "1（無因次）"
+            "meaning": "Gear ratio, defined as input motor angular velocity divided by output wheel-end angular velocity",
+            "unit": "1 (dimensionless)"
           },
           {
             "symbol": "ωₘ",
-            "meaning": "減速齒輪輸入端馬達角速度",
+            "meaning": "Motor angular velocity at the reduction gear input",
             "unit": "rad/s"
           },
           {
             "symbol": "ω_w",
-            "meaning": "減速齒輪輸出端角速度",
+            "meaning": "Angular velocity at the reduction gear output",
             "unit": "rad/s"
           },
           {
             "symbol": "τₘ",
-            "meaning": "齒輪輸入端轉矩",
+            "meaning": "Torque at the gear input",
             "unit": "N·m"
           },
           {
             "symbol": "τ_w",
-            "meaning": "齒輪輸出端轉矩",
+            "meaning": "Torque at the gear output",
             "unit": "N·m"
           }
         ],
-        "assumptions": "以固定傳動比、忽略齒隙與彈性變形的穩態理想齒輪模型描述單速減速齒輪，假設傳動效率為 1，故輸入與輸出機械功率相等。實際效率低於 1 且會隨負載、轉速、潤滑及溫度改變，此時 τ_w 約為 η_g i τₘ，須另加入效率參數；此式不描述差速器內部左右輪運動，也不涵蓋換向或瞬態。",
+        "assumptions": "A steady-state ideal gear model with a fixed ratio, neglecting backlash and elastic deformation, is used to describe a single-speed reduction gear. Assume a transmission efficiency of 1, so input and output mechanical power are equal. Actual efficiency is less than 1 and varies with load, speed, lubrication, and temperature; in that case, τ_w is approximately η_g i τₘ, and an efficiency parameter must be included. This equation does not describe the motion of the left and right wheels inside a differential, nor does it cover reversing or transients.",
         "workedExample": {
-          "question": "自訂一組理想齒輪教學條件：固定減速比 i = 4.0，馬達角速度 80 rad/s、轉矩 20 N·m。求輸出角速度與轉矩。",
+          "question": "Use a made-up set of instructional conditions for an ideal gear: fixed reduction ratio i = 4.0, motor angular velocity 80 rad/s, and torque 20 N·m. Find the output angular velocity and torque.",
           "steps": [
-            "由 i = ωₘ/ω_w，得 ω_w = ωₘ/i = 80/4.0 = 20 rad/s。",
-            "理想齒輪假設功率守恆，故 τ_w ≈ iτₘ = 4.0 × 20 = 80 N·m。"
+            "From i = ωₘ/ω_w, we get ω_w = ωₘ/i = 80/4.0 = 20 rad/s.",
+            "Under the ideal gear assumption, power is conserved, so τ_w ≈ iτₘ = 4.0 × 20 = 80 N·m."
           ],
-          "answer": "輸出角速度為 20 rad/s，輸出轉矩約為 80 N·m。這些數值只供公式練習，不是任何實機參數。"
+          "answer": "The output angular velocity is 20 rad/s, and the output torque is approximately 80 N·m. These values are for formula practice only and are not parameters of any actual machine."
         }
       },
       {
-        "name": "車輪牽引力與縱向加速度的牛頓第二定律模型",
+        "name": "Newton's second-law model of wheel traction force and longitudinal acceleration",
         "equation": "a = (τ_w/r_w − Fᵣ)/m",
         "variables": [
           {
             "symbol": "τ_w",
-            "meaning": "傳至車輪的驅動轉矩",
+            "meaning": "Drive torque transmitted to the wheels",
             "unit": "N·m"
           },
           {
             "symbol": "r_w",
-            "meaning": "車輪有效滾動半徑",
+            "meaning": "Effective rolling radius of the wheel",
             "unit": "m"
           },
           {
             "symbol": "Fᵣ",
-            "meaning": "行駛方向的合阻力（例如滾動阻力與空氣阻力的合併量）",
+            "meaning": "Net resistance in the direction of travel (for example, the combined rolling resistance and aerodynamic drag)",
             "unit": "N"
           },
           {
             "symbol": "m",
-            "meaning": "車輛等效平移質量",
+            "meaning": "Equivalent translational mass of the vehicle",
             "unit": "kg"
           },
           {
             "symbol": "a",
-            "meaning": "車輛縱向加速度",
+            "meaning": "Longitudinal acceleration of the vehicle",
             "unit": "m/s²"
           }
         ],
-        "assumptions": "將輪端轉矩除以有效滾動半徑估算接地牽引力，假設車輪無明顯打滑、半徑固定；車身視為一維質點，Fᵣ 代表與行進方向相反的合阻力。忽略車輪與傳動系旋轉慣量、坡度、俯仰、輪胎非線性及左右輪差異；若輪胎可用抓地力不足，τ_w/r_w 不再能直接視為實際路面牽引力。",
+        "assumptions": "Estimate the ground traction force by dividing wheel-end torque by the effective rolling radius, assuming no significant wheel slip and a fixed radius; model the vehicle body as a one-dimensional point mass, with Fᵣ representing the net resistance opposing the direction of travel. Neglect wheel and drivetrain rotational inertia, grade, pitch, tire nonlinearity, and differences between the left and right wheels. If available tire grip is insufficient, τ_w/r_w can no longer be treated directly as the actual road traction force.",
         "workedExample": {
-          "question": "一個自訂教學情境中，輪端轉矩為 90 N·m、有效半徑 0.30 m、車輛等效質量 1200 kg，合阻力為 300 N。估算牽引力與加速度。",
+          "question": "In a made-up instructional scenario, wheel-end torque is 90 N·m, the effective radius is 0.30 m, the vehicle's equivalent mass is 1200 kg, and net resistance is 300 N. Estimate the traction force and acceleration.",
           "steps": [
-            "輪端轉矩除以有效半徑，得到牽引力估算 90/0.30 = 300 N。",
-            "代入加速度模型 a = (τ_w/r_w − Fᵣ)/m = (300 − 300)/1200 = 0 m/s²。"
+            "Dividing wheel-end torque by the effective radius gives an estimated traction force of 90/0.30 = 300 N.",
+            "Substitute into the acceleration model: a = (τ_w/r_w − Fᵣ)/m = (300 − 300)/1200 = 0 m/s²."
           ],
-          "answer": "模型估算牽引力為 300 N、縱向加速度為 0 m/s²；此自訂例子表示牽引力恰與合阻力平衡，不代表特定車輛性能。"
+          "answer": "The model estimates a traction force of 300 N and a longitudinal acceleration of 0 m/s². This made-up example shows the traction force exactly balancing net resistance; it does not represent the performance of any particular vehicle."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依序指出電池、逆變器、馬達、減速齒輪、差速器、半軸和驅動輪，並分辨踏板感測器傳遞的是需求訊號而非推動車輪的能量。",
-        "prerequisites": "具備觀察物件用途、辨認前後順序及理解推、拉與轉動等日常經驗即可。",
-        "lesson": "用剖視模型觀察電池供電後，逆變器控制馬達轉動，轉動再沿齒輪、差速器與半軸傳到車輪。踏板感測器像傳話者，表示駕駛想要多少牽引力，並不直接連著車輪。以轉動手輪和查看車輪的方式，先建立能量來源與動作結果的直覺。",
-        "activity": "沿模型逐件指出能量與訊號路徑，分別用箭頭標記電能流、控制訊號和轉動傳遞，並口述各零件的可觀察作用。",
-        "challenge": "假設感測器送出加速需求但電池沒有供電，請用零件順序說明為什麼車輪不會因此自行加速。"
+        "level": "Elementary School",
+        "objective": "Can identify the battery, inverter, motor, reduction gear, differential, half-shafts, and drive wheels in sequence, and distinguish that the pedal sensor transmits a demand signal rather than the energy that drives the wheels.",
+        "prerequisites": "Can observe what objects are used for, recognize their order, and understand everyday experiences such as pushing, pulling, and turning.",
+        "lesson": "Use a cutaway model to observe how, after the battery supplies power, the inverter controls the motor's rotation, which is then transmitted through the gears, differential, and half-shafts to the wheels. The pedal sensor is like a messenger: it indicates how much traction the driver wants, but is not directly connected to the wheels. Begin building an intuitive understanding of the energy source and the resulting motion by turning a handwheel and observing the wheels.",
+        "activity": "Trace the energy and signal paths by pointing to each part of the model in sequence. Use separate arrows to mark electrical power flow, control signals, and rotational transmission, and describe aloud the observable function of each component.",
+        "challenge": "Suppose the sensor sends an acceleration demand but the battery supplies no power. Use the component sequence to explain why the wheels will not accelerate on their own as a result."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與數值代入解釋齒輪減速增矩及輪端轉矩如何形成牽引力，並能檢查量與單位。",
-        "prerequisites": "已理解速度、力、轉動及簡單比例，並能進行乘除與單位換算。",
-        "lesson": "固定減速比讓輸出轉速相對降低，理想情況下轉矩相對增加；考慮效率時，輸出轉矩還要乘上小於一的效率因子。車輪半徑把輪端轉矩換算為牽引力，阻力則會減少淨推力。使用三個公式的代入例子，辨認每一步描述的是馬達軸、齒輪輸出或車身運動。",
-        "activity": "使用自訂的 i、馬達轉矩、齒輪效率和車輪半徑，逐步計算輪端轉速、輪端轉矩及牽引力，並為每步標出 SI 單位。",
-        "challenge": "保持齒輪比不變，將效率由 1.00 改為 0.85，定量比較輸出轉矩，並說明能量不會因齒輪而增加。"
+        "level": "Middle School",
+        "objective": "Can explain gear speed reduction and torque multiplication, and how wheel-end torque produces traction force, using ratios and numerical substitution; can also check quantities and units.",
+        "prerequisites": "Understands speed, force, rotation, and simple ratios, and can perform multiplication, division, and unit conversions.",
+        "lesson": "A fixed reduction ratio lowers output speed relative to input speed and, ideally, increases torque by the corresponding ratio; when efficiency is considered, output torque must also be multiplied by an efficiency factor less than one. The wheel radius converts wheel-end torque into traction force, while resistance reduces the net propulsive force. Use substitution examples with the three equations and identify at each step whether it describes the motor shaft, gear output, or vehicle motion.",
+        "activity": "Using made-up values for i, motor torque, gear efficiency, and wheel radius, calculate wheel-end speed, wheel-end torque, and traction force step by step, labeling each step with SI units.",
+        "challenge": "Keep the gear ratio unchanged, change the efficiency from 1.00 to 0.85, quantitatively compare the output torque, and explain why gears do not increase energy."
       },
       {
-        "level": "高中",
-        "objective": "能整理馬達功率、減速齒輪與車輛縱向力學的代數關係，並以表格或圖表呈現轉速、轉矩和加速度的依存性。",
-        "prerequisites": "已會代數變形、比例圖表、向量方向與牛頓第二定律的基本應用。",
-        "lesson": "由 Pₘ = τₘωₘ 可見，在功率相同的理想比較下，角速度與轉矩呈反向變化；齒輪則以降速換取增矩，但傳動損失限制實際輸出。把輪端轉矩換成牽引力後，再扣除阻力並除以質量，可估算一維加速度。繪製加速度對阻力或齒輪效率的圖表，可觀察模型預測如何隨條件改變。",
-        "activity": "建立一張試算表，逐列改變自訂的馬達角速度、轉矩或合阻力，計算功率、輪端轉矩及加速度，並繪製其中一個輸入量對加速度的圖。",
-        "challenge": "用代數說明在固定效率和減速比下，增加阻力如何改變加速度；指出當牽引力等於阻力時圖表應出現的結果。"
+        "level": "High School",
+        "objective": "Can organize the algebraic relationships among motor power, reduction gearing, and vehicle longitudinal dynamics, and present the dependence of speed, torque, and acceleration using a table or graph.",
+        "prerequisites": "Can rearrange algebraic equations and interpret proportionality graphs, vector directions, and basic applications of Newton's second law.",
+        "lesson": "From Pₘ = τₘωₘ, we see that for an ideal comparison at constant power, angular velocity and torque vary inversely. Gearing trades speed reduction for torque multiplication, but transmission losses limit the actual output. After converting wheel-end torque into traction force, subtract resistance and divide by mass to estimate one-dimensional acceleration. Plotting acceleration against resistance or gear efficiency shows how the model's predictions change with conditions.",
+        "activity": "Build a spreadsheet that varies made-up values of motor angular velocity, torque, or net resistance row by row, calculates power, wheel-end torque, and acceleration, and plots one input variable against acceleration.",
+        "challenge": "Use algebra to explain how increasing resistance changes acceleration at a fixed efficiency and reduction ratio; identify the result that should appear on the graph when traction force equals resistance."
       },
       {
-        "level": "大學",
-        "objective": "能以向量與微積分觀點建立簡化的電動牽引系統模型，連接馬達轉動、齒輪傳動、車輪接地與車身平移，並界定模型邊界。",
-        "prerequisites": "具備微積分、向量力學、功率與能量守恆，以及基本電機或機械系統概念。",
-        "lesson": "將車身縱向運動寫成 m·dv/dt = Fₜ − Fᵣ，並以 τω 表示軸功率，檢查理想齒輪速度與轉矩轉換是否符合功率平衡。以輪胎接觸處的作用力方向連結車輪轉矩與車身加速度，同時辨認無滑動假設及旋轉慣量被忽略的影響。控制訊號、電池直流能量與逆變器所供交流電須與機械傳動模型分層處理，避免把踏板訊號當作動力。",
-        "activity": "畫出含踏板需求、電池／逆變器／馬達及機械傳動的方塊圖，推導固定速比下的簡化車身微分方程，並比較加入或省略旋轉慣量時的假設差異。",
-        "challenge": "指出當輪胎抓地力限制主導時，輪端轉矩換算出的理論牽引力為何可能高估實際加速度，並提出適當的邊界條件。"
+        "level": "University",
+        "objective": "Can develop a simplified electric traction system model using vector and calculus concepts, linking motor rotation, gear transmission, tire–road contact, and vehicle translation, while defining the model boundaries.",
+        "prerequisites": "Has a background in calculus, vector mechanics, conservation of power and energy, and basic electrical or mechanical systems concepts.",
+        "lesson": "Write the vehicle's longitudinal motion as m·dv/dt = Fₜ − Fᵣ, and express shaft power as τω; check whether the ideal gear's speed and torque conversions satisfy power balance. Relate wheel torque to vehicle acceleration through the direction of the force at the tire contact patch, while recognizing the effects of the no-slip assumption and the neglect of rotational inertia. Treat control signals, battery DC energy, and the AC power supplied by the inverter as separate layers from the mechanical transmission model, to avoid treating the pedal signal as motive power.",
+        "activity": "Draw a block diagram including pedal demand, battery/inverter/motor, and mechanical transmission; derive a simplified vehicle-body differential equation for a fixed gear ratio, and compare the assumptions made when rotational inertia is included or omitted.",
+        "challenge": "Explain why, when tire grip limits dominate, the theoretical traction force calculated from wheel-end torque may overestimate actual acceleration, and propose appropriate boundary conditions."
       },
       {
-        "level": "研究所",
-        "objective": "能透過無因次分析、數值方法與系統辨識，評估簡化牽引模型的適用範圍及參數可辨識性。",
-        "prerequisites": "具備工程動力學、數值計算、基礎控制與實驗資料處理能力。",
-        "lesson": "可用效率、速比及牽引力與阻力之比等無因次量，整理哪些條件支配模型輸出，並檢查假設改變時的尺度效應。以時間步進數值求解縱向運動時，須檢查步長、穩定性及能量平衡；馬達、逆變器與傳動損失可用待辨識的等效參數表達。系統辨識需利用可觀測的轉速、電流或車速資料區分參數效應，並報告無法由資料單獨辨認的組合。",
-        "activity": "用自訂合成資料進行簡化縱向模型的參數擬合，繪出殘差與預測曲線，並以不同數值步長檢查結果是否收斂。",
-        "challenge": "設計一項可區分滾動阻力與等效傳動損失的觀測方案，說明所需量測、激勵條件及參數相關性風險。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to assess the applicability range and parameter identifiability of a simplified traction model.",
+        "prerequisites": "Has skills in engineering dynamics, numerical computation, basic control, and experimental data processing.",
+        "lesson": "Dimensionless quantities such as efficiency, gear ratio, and the ratio of traction force to resistance can be used to organize the conditions that govern model outputs and examine scale effects when assumptions change. When solving longitudinal motion numerically by time stepping, check the time step, stability, and energy balance; motor, inverter, and transmission losses can be represented by equivalent parameters to be identified. System identification requires observable speed, current, or vehicle-speed data to distinguish parameter effects, and should report parameter combinations that cannot be identified from the data alone.",
+        "activity": "Fit the parameters of a simplified longitudinal model using custom synthetic data, plot the residuals and prediction curves, and check whether the results converge with different numerical step sizes.",
+        "challenge": "Design an observation scheme that can distinguish rolling resistance from equivalent drivetrain losses. Describe the required measurements, excitation conditions, and risks of parameter correlation."
       },
       {
-        "level": "博士",
-        "objective": "能提出與純電牽引能量鏈相關、可檢驗且具明確範圍的研究問題，並以實驗驗證及不確定度分析評估模型結論。",
-        "prerequisites": "具備高階機電系統建模、實驗設計、統計推論與研究倫理及安全實作能力；可依研究方向補充電化學、控制或輪胎動力學知識。",
-        "lesson": "研究可延伸至回生制動的能量回流、傳動損失隨工況變化、輪胎滑移下的牽引限制，或控制需求與實際輪端響應之間的延遲，不必限於單一研究路徑。應明確界定測試邊界、模型結構和可觀測量，並以獨立資料驗證模型而非只報告擬合品質。透過感測器校正、重複試驗、參數協方差或區間傳播呈現不確定度，檢查結論是否對假設敏感。",
-        "activity": "選擇一個上述延伸方向，撰寫可證偽的研究假說與測試計畫，列出量測量、控制條件、比較基準、誤差來源和驗證資料切分方式。",
-        "challenge": "提出一項能區分兩種競爭模型的研究問題，說明如何以可重複實驗、參數可辨識性分析及不確定度區間支持或否定模型，並指出可能的替代解釋。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions with clearly defined scope related to the energy chain of pure electric traction, and evaluate model conclusions through experimental validation and uncertainty analysis.",
+        "prerequisites": "Has advanced capabilities in electromechanical system modeling, experimental design, statistical inference, research ethics, and safe practice; can supplement these with knowledge of electrochemistry, control, or tire dynamics as required by the research direction.",
+        "lesson": "Research may extend to regenerative-braking energy recovery, operating-condition-dependent drivetrain losses, traction limits under tire slip, or delays between control demands and actual wheel-end response; it need not be limited to a single research path. Clearly define the test boundaries, model structure, and observable quantities, and validate the model using independent data rather than reporting fit quality alone. Present uncertainty through sensor calibration, repeated trials, parameter covariance, or interval propagation, and check whether conclusions are sensitive to the assumptions.",
+        "activity": "Choose one of the directions above, formulate a falsifiable research hypothesis and test plan, and list the measured quantities, control conditions, comparison baseline, sources of error, and method for splitting validation data.",
+        "challenge": "Propose a research question that can distinguish between two competing models. Explain how reproducible experiments, parameter identifiability analysis, and uncertainty intervals can support or reject a model, and identify possible alternative explanations."
       }
     ]
   }

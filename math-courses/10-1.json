@@ -1,112 +1,156 @@
 {
   "id": "10-1",
-  "title": "太陽能風機",
+  "title": "Solar-Powered Fan",
   "equations": [
     {
-      "name": "光伏板簡化輸出功率模型",
+      "name": "Simplified Photovoltaic Panel Output Power Model",
       "equation": "Pₑ = η G A",
       "variables": [
-        { "symbol": "Pₑ", "meaning": "光伏板電功率輸出", "unit": "W" },
-        { "symbol": "η", "meaning": "光能轉為電能的比例效率（無因次）", "unit": "1" },
-        { "symbol": "G", "meaning": "落在板面上的輻照度", "unit": "W/m²" },
-        { "symbol": "A", "meaning": "受光有效面積", "unit": "m²" }
+        {
+          "symbol": "Pₑ",
+          "meaning": "Photovoltaic Panel Electrical Power Output",
+          "unit": "W"
+        },
+        {
+          "symbol": "η",
+          "meaning": "Efficiency of Converting Light Energy into Electrical Energy (dimensionless)",
+          "unit": "1"
+        },
+        {
+          "symbol": "G",
+          "meaning": "Irradiance incident on the panel surface",
+          "unit": "W/m²"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Effective illuminated area",
+          "unit": "m²"
+        }
       ],
-      "assumptions": "假設板面受光均勻，且所用效率在該受光條件附近可視為固定；未描述溫度、遮蔭、入射角、電壓電流曲線與控制器損失，因此不能用來預測實際產品輸出或特定面板性能。",
+      "assumptions": "Assume that illumination is uniform across the panel surface and that the efficiency used can be treated as constant near the given illumination conditions. Temperature, shading, angle of incidence, voltage-current curves, and controller losses are not described; therefore, this model cannot be used to predict the output of an actual product or the performance of a specific panel.",
       "workedExample": {
-        "question": "一個假想教學光伏板的受光面積為 0.20 m²，受光輻照度為 500 W/m²，假設轉換效率為 0.18，簡化估算電功率是多少？",
+        "question": "A hypothetical educational photovoltaic panel has an illuminated area of 0.20 m², an irradiance of 500 W/m², and an assumed conversion efficiency of 0.18. What is its estimated electrical power using the simplified model?",
         "steps": [
-          "代入 Pₑ = ηGA：Pₑ = 0.18 × 500 W/m² × 0.20 m²。",
-          "先算 500 × 0.20 = 100 W，再乘 0.18，得到 Pₑ = 18 W。"
+          "Substitute into Pₑ = ηGA: Pₑ = 0.18 × 500 W/m² × 0.20 m².",
+          "First calculate 500 × 0.20 = 100 W, then multiply by 0.18 to obtain Pₑ = 18 W."
         ],
-        "answer": "簡化估算的光伏電功率為 18 W；這是自訂示例，不代表特定設備性能。"
+        "answer": "The simplified estimate of photovoltaic electrical power is 18 W; this is a made-up example and does not represent the performance of any specific equipment."
       }
     },
     {
-      "name": "旋轉軸機械功率關係",
+      "name": "Mechanical Power Relation for a Rotating Shaft",
       "equation": "Pₘ = τ ω",
       "variables": [
-        { "symbol": "Pₘ", "meaning": "軸傳遞的機械功率", "unit": "W" },
-        { "symbol": "τ", "meaning": "馬達輸出軸上的轉矩", "unit": "N·m" },
-        { "symbol": "ω", "meaning": "輸出軸角速度", "unit": "rad/s" }
+        {
+          "symbol": "Pₘ",
+          "meaning": "Mechanical power transmitted by the shaft",
+          "unit": "W"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "Torque on the motor output shaft",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Output shaft angular velocity",
+          "unit": "rad/s"
+        }
       ],
-      "assumptions": "此式描述旋轉軸瞬時功率，假設轉矩與角速度取同一時刻且轉矩方向與旋轉方向一致；未計軸承摩擦、馬達電損與瞬態加速耗能，也不由此單獨推定直流馬達轉速或轉矩。",
+      "assumptions": "This equation describes the instantaneous power of a rotating shaft, assuming that torque and angular velocity are taken at the same instant and that the torque direction is aligned with the direction of rotation. It does not account for bearing friction, motor electrical losses, or energy consumed during transient acceleration, and it cannot by itself determine the speed or torque of a DC motor.",
       "workedExample": {
-        "question": "假想教學模型中，軸轉矩為 0.12 N·m，角速度為 40 rad/s，軸機械功率為何？",
+        "question": "In a hypothetical educational model, the shaft torque is 0.12 N·m and the angular velocity is 40 rad/s. What is the shaft mechanical power?",
         "steps": [
-          "使用 Pₘ = τω，將數值代入：Pₘ = 0.12 N·m × 40 rad/s。",
-          "計算 0.12 × 40 = 4.8；N·m·rad/s 等同於 W（弧度為無因次）。"
+          "Use Pₘ = τω and substitute the values: Pₘ = 0.12 N·m × 40 rad/s.",
+          "Calculate 0.12 × 40 = 4.8; N·m·rad/s is equivalent to W (the radian is dimensionless)."
         ],
-        "answer": "軸機械功率為 4.8 W；數值僅為自訂示例。"
+        "answer": "The shaft mechanical power is 4.8 W; this value is only a made-up example."
       }
     },
     {
-      "name": "均勻軸向氣流的動能功率",
+      "name": "Kinetic Power of a Uniform Axial Airflow",
       "equation": "P_air = ½ ρ Q v²",
       "variables": [
-        { "symbol": "P_air", "meaning": "穿過所選截面的氣流動能功率通量", "unit": "W" },
-        { "symbol": "ρ", "meaning": "空氣密度", "unit": "kg/m³" },
-        { "symbol": "Q", "meaning": "體積流率", "unit": "m³/s" },
-        { "symbol": "v", "meaning": "截面平均軸向氣流速度", "unit": "m/s" }
+        {
+          "symbol": "P_air",
+          "meaning": "Kinetic power flux of the airflow through the selected cross-section",
+          "unit": "W"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Air density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "Volumetric flow rate",
+          "unit": "m³/s"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Cross-section-averaged axial airflow velocity",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "假設空氣密度近似固定、截面平均速度可代表流場，並把氣流視為穩定且以軸向動能為主；未計壓力功、湍流、旋流、噪音與出口速度分布，故不是風機完整效率模型，也不能由此反推真實風量。",
+      "assumptions": "Assume that air density is approximately constant, the cross-section-averaged velocity represents the flow field, and the airflow is steady and dominated by axial kinetic energy. Pressure work, turbulence, swirl, noise, and the outlet velocity distribution are not included. Therefore, this is not a complete fan efficiency model, nor can it be used to infer the actual airflow rate.",
       "workedExample": {
-        "question": "假想均勻氣流的體積流率為 0.030 m³/s、平均速度為 2.0 m/s，取空氣密度 1.2 kg/m³，氣流動能功率通量是多少？",
+        "question": "A hypothetical uniform airflow has a volumetric flow rate of 0.030 m³/s and an average velocity of 2.0 m/s. Taking the air density as 1.2 kg/m³, what is the kinetic power flux of the airflow?",
         "steps": [
-          "代入 P_air = ½ρQv²：P_air = 0.5 × 1.2 kg/m³ × 0.030 m³/s × (2.0 m/s)²。",
-          "速度平方為 4.0 m²/s²，質量流率項 ρQ = 0.036 kg/s；所以 P_air = 0.5 × 0.036 × 4.0 = 0.072 W。"
+          "Substitute into P_air = ½ρQv²: P_air = 0.5 × 1.2 kg/m³ × 0.030 m³/s × (2.0 m/s)².",
+          "The velocity squared is 4.0 m²/s², and the mass flow rate term is ρQ = 0.036 kg/s; therefore, P_air = 0.5 × 0.036 × 4.0 = 0.072 W."
         ],
-        "answer": "此簡化氣流動能功率通量為 0.072 W；密度與流動數值均為自訂示例，不代表特定設備性能。"
+        "answer": "The kinetic power flux of this simplified airflow is 0.072 W; the density and flow values are made-up examples and do not represent the performance of any specific equipment."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能觀察並說出日照、光伏板、導線、馬達、軸、扇葉與氣流的先後關係，並指出底座和立柱負責支撐。",
-      "prerequisites": "能辨認光源、電線、會轉動的物件與被吹動的空氣。",
-      "lesson": "光伏板受光後提供電能，電能沿導線與調節器示意的供電路徑到達直流馬達。馬達帶動輸出軸和扇葉旋轉，扇葉推動空氣，所以風是輸出，不是發電輸入。底座和立柱固定機組，不參與能量轉換。",
-      "activity": "觀察模型或流程圖，依序指出受光板、導線、馬達、軸、扇葉，再用手感受安全距離外的氣流方向，並把固定件與轉動件分成兩組。",
-      "challenge": "若遮住光伏板且沒有其他電源，依序預測供電、馬達、軸、扇葉與氣流會如何改變，並說明原因。"
+      "level": "Elementary School",
+      "objective": "Can observe and describe the sequence of sunlight, photovoltaic panel, wires, motor, shaft, fan blades, and airflow, and identify the base and support column as structural supports.",
+      "prerequisites": "Can identify a light source, wires, a rotating object, and air being moved.",
+      "lesson": "When illuminated, the photovoltaic panel supplies electrical energy, which travels along the power path represented by the wires and regulator to the DC motor. The motor drives the output shaft and fan blades, which push the air; therefore, wind is an output, not an input for electricity generation. The base and support column secure the assembly and do not participate in energy conversion.",
+      "activity": "Observe the model or flowchart, identify the illuminated panel, wires, motor, shaft, and fan blades in order, then use your hand to feel the airflow direction from a safe distance. Sort the stationary components and rotating components into two groups.",
+      "challenge": "If the photovoltaic panel is covered and there is no other power source, predict in order how the power supply, motor, shaft, fan blades, and airflow will change, and explain why."
     },
     {
-      "level": "國中",
-      "objective": "能用比例與代入理解受光條件如何影響簡化光伏功率，並以能量鏈說明較弱供電可能伴隨較弱送風。",
-      "prerequisites": "具備基本乘法、比例概念，並能辨識 W、m² 等單位。",
-      "lesson": "在假設效率固定且受光均勻時，Pₑ = ηGA 表示面積或輻照度加倍會使估算功率加倍。這只是光伏板輸出模型；控制器、馬達與扇葉之間仍有損失，不能把輸出功率直接當作風的功率。日照減弱可使可用電能下降，但實際轉速還受馬達與電路條件影響。",
-      "activity": "選用課程提供的假想 G、A、η 數值代入 Pₑ = ηGA，逐一改變一個條件，製作輸入條件與估算輸出的對照表。",
-      "challenge": "在效率不變的假設下，若受光面積不變而輻照度減半，估算功率如何變化？指出至少一項可能使真實變化偏離比例預測的因素。"
+      "level": "Middle School",
+      "objective": "Can use proportional reasoning and substitution to understand how illumination conditions affect simplified photovoltaic power, and use an energy chain to explain how weaker power supply may be accompanied by weaker airflow.",
+      "prerequisites": "Has a basic understanding of multiplication and proportions, and can identify units such as W and m².",
+      "lesson": "Assuming constant efficiency and uniform illumination, Pₑ = ηGA indicates that doubling either the area or the irradiance doubles the estimated power. This is only a model of photovoltaic panel output; losses still occur between the controller, motor, and fan blades, so the output power cannot be treated directly as the power of the airflow. Reduced sunlight can decrease the available electrical energy, but actual rotational speed also depends on motor and circuit conditions.",
+      "activity": "Use the hypothetical values of G, A, and η provided in the course and substitute them into Pₑ = ηGA. Change one condition at a time and create a comparison table of input conditions and estimated output.",
+      "challenge": "Assuming efficiency remains unchanged, how does the estimated power change if irradiance is halved while the illuminated area remains constant? Identify at least one factor that could cause the actual change to differ from the proportional prediction."
     },
     {
-      "level": "高中",
-      "objective": "能以代數處理軸功率與氣流動能功率公式，檢查量綱，並用圖表表達變數改變的影響。",
-      "prerequisites": "具備代數代入、平方運算、科學記號與基本單位換算能力。",
-      "lesson": "馬達把電能轉為旋轉機械能，可用 Pₘ = τω 描述軸上的功率；同一功率下，轉矩與角速度的組合會改變。對近似均勻的軸向氣流，P_air = ½ρQv² 表示速度以平方進入動能功率估算。這些式子描述不同能量環節，並不表示三者數值相等，因為系統有損失且氣流模型有所簡化。",
-      "activity": "以自訂假想數據分別計算 Pₘ 與 P_air，畫出固定 ρ、Q 時 P_air 對 v 的曲線，並標註哪些結論依賴固定條件。",
-      "challenge": "比較速度加倍而 Q 固定時氣流動能功率的變化，並以單位分析驗證 ρQv² 的結果具有功率量綱。"
+      "level": "High School",
+      "objective": "Can manipulate the shaft power and airflow kinetic power equations algebraically, check dimensions, and use graphs to represent the effects of changing variables.",
+      "prerequisites": "Can perform algebraic substitution and squaring, use scientific notation, and carry out basic unit conversions.",
+      "lesson": "A motor converts electrical energy into rotational mechanical energy, and the power at the shaft can be described by Pₘ = τω. At the same power, the combination of torque and angular velocity can vary. For approximately uniform axial airflow, P_air = ½ρQv² indicates that velocity enters the kinetic power estimate as a squared term. These equations describe different stages of energy conversion; they do not imply that the three power values are equal, since the system has losses and the airflow model is simplified.",
+      "activity": "Use made-up hypothetical data to calculate Pₘ and P_air separately, plot P_air against v with ρ and Q fixed, and label which conclusions depend on the fixed conditions.",
+      "challenge": "Compare the change in airflow kinetic power when velocity doubles and Q is held constant, and use unit analysis to verify that ρQv² has the dimensions of power."
     },
     {
-      "level": "大學",
-      "objective": "能以向量與微積分觀點描述旋轉功率和軸向流動，並建立涵蓋光電、機械及氣流損失的工程能量鏈。",
-      "prerequisites": "具備微積分、向量、基礎電磁學、功率與流體連續性概念。",
-      "lesson": "旋轉軸的功率可由轉矩與角速度向量內積表達，純同軸旋轉時化為 Pₘ = τω；轉速變化時，應把它視為隨時間變化的量。均勻流近似下的 P_air 是穿越截面的動能通量，真實風機還涉及壓力升、流場分布及旋流。工程模型可將光伏電輸出、馬達軸功率與氣流功率分開量測，逐段建立效率而不混淆輸入與輸出。",
-      "activity": "繪製從受光面至出風截面的控制體與能量流圖，列出每一段可測的功率量及可能損失，並用自訂資料檢查能量平衡。",
-      "challenge": "提出一個可量測的軸向氣流截面，說明何時平均速度不足以代表非均勻流場，並提出修正積分形式的物理量。"
+      "level": "University",
+      "objective": "Can describe rotational power and axial flow using vector and calculus concepts, and develop an engineering energy chain that accounts for photovoltaic, mechanical, and airflow losses.",
+      "prerequisites": "Has a background in calculus, vectors, basic electromagnetism, power, and fluid continuity.",
+      "lesson": "The power of a rotating shaft can be expressed as the dot product of the torque and angular velocity vectors; for pure coaxial rotation, this reduces to Pₘ = τω. When rotational speed varies, this should be treated as a time-varying quantity. Under the uniform-flow approximation, P_air is the kinetic energy flux through a cross-section; actual fans also involve pressure rise, flow-field distribution, and swirl. An engineering model can measure photovoltaic electrical output, motor shaft power, and airflow power separately, and establish efficiencies for each stage without confusing inputs and outputs.",
+      "activity": "Draw a control volume and energy-flow diagram from the illuminated surface to the outlet cross-section. List the measurable power quantities and possible losses at each stage, and check the energy balance using made-up data.",
+      "challenge": "Propose a measurable cross-section for axial airflow, explain when average velocity is insufficient to represent a nonuniform flow field, and provide the corresponding corrected integral form of the physical quantity."
     },
     {
-      "level": "研究所",
-      "objective": "能運用無因次分析、數值方法與系統辨識，檢視簡化方程在太陽能供電送風鏈中的適用範圍。",
-      "prerequisites": "具備流體力學、電機機械、數值計算與實驗資料處理基礎。",
-      "lesson": "可先以雷諾數等無因次量比較不同尺度或流況，再判斷均勻、穩態氣流近似是否合理；相似性不代表不同幾何與邊界條件必然等效。對真實風機應以截面速度場積分動能通量，並納入壓力與流動非均勻造成的差異。系統辨識可由輸入輻照度、端電功率、轉速及氣流量的同步資料估計動態關係，但須區分相關性與因果機制。",
-      "activity": "設計一組安全的教學測試矩陣，記錄光照條件、電功率、轉速與下游流速，使用數值積分估計截面流量並比較簡化模型與觀測值。",
-      "challenge": "選擇一個無因次參數或模型誤差指標，說明如何用重複測量與殘差分析判斷簡化模型失效，而非只用單一案例校準。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to examine the applicability of simplified equations to a solar-powered ventilation energy chain.",
+      "prerequisites": "Has a background in fluid mechanics, electrical machines, numerical computation, and experimental data processing.",
+      "lesson": "Dimensionless quantities such as the Reynolds number can first be used to compare different scales or flow conditions, and then assess whether the uniform, steady airflow approximation is reasonable; similarity does not mean that different geometries and boundary conditions are necessarily equivalent. For an actual fan, the kinetic energy flux should be calculated by integrating the velocity field across a cross-section, while accounting for differences caused by pressure and flow nonuniformity. System identification can use synchronized data on input irradiance, terminal electrical power, rotational speed, and airflow rate to estimate dynamic relationships, but correlation must be distinguished from causal mechanisms.",
+      "activity": "Design a safe educational test matrix and record illumination conditions, electrical power, rotational speed, and downstream flow velocities. Use numerical integration to estimate the cross-sectional flow rate and compare the simplified model with observations.",
+      "challenge": "Choose a dimensionless parameter or model error metric, and explain how repeated measurements and residual analysis can be used to determine when a simplified model fails, rather than calibrating it using only a single case."
     },
     {
-      "level": "博士",
-      "objective": "能提出可檢驗的研究問題，設計實驗驗證太陽能供電、旋轉傳動與氣流模型的耦合，並量化不確定度。",
-      "prerequisites": "具備跨領域能量系統建模、實驗設計、統計推論及不確定度傳播能力；研究方向可依專長選擇。",
-      "lesson": "研究可探討輻照變動下，光伏輸出與馬達負載耦合如何影響轉速及風量，或評估非均勻流場使簡化氣流動能通量產生何種偏差。應明確界定控制體、感測器校正、時間同步與假設，並以守恆關係及重複實驗檢驗模型。參數估計須報告量測不確定度、模型不確定度與適用範圍；可能的研究路徑並非唯一。",
-      "activity": "撰寫一頁研究計畫，設定可反駁的假說，安排輻照度、電功率、轉速和速度場的同步量測，並提出誤差傳播與獨立驗證方案。",
-      "challenge": "延伸提出一項研究方向，例如控制器動態、扇葉周遭非定常流場或低照度下系統辨識；說明需要哪些新增模型、資料與實驗，並界定結論不能外推至何種條件。"
+      "level": "Doctoral Level",
+      "objective": "Can pose testable research questions, design experiments to validate the coupling of solar power supply, rotary transmission, and airflow models, and quantify uncertainty.",
+      "prerequisites": "Develop interdisciplinary capabilities in energy-system modeling, experimental design, statistical inference, and uncertainty propagation; research topics may be selected according to individual expertise.",
+      "lesson": "Research may examine how coupling between photovoltaic output and motor load under varying irradiance affects rotational speed and airflow, or assess the bias introduced in simplified airflow kinetic-energy flux calculations by a nonuniform flow field. Clearly define the control volume, sensor calibration, time synchronization, and assumptions, and test the model using conservation relationships and repeated experiments. Parameter estimates must report measurement uncertainty, model uncertainty, and the range of applicability; there is no single required research pathway.",
+      "activity": "Write a one-page research proposal that states a falsifiable hypothesis, plans synchronized measurements of irradiance, electrical power, rotational speed, and the velocity field, and proposes an error-propagation and independent-validation plan.",
+      "challenge": "Propose an additional research direction, such as controller dynamics, unsteady flow around the fan blades, or system identification under low irradiance; explain what additional models, data, and experiments would be needed, and specify the conditions to which the conclusions cannot be extrapolated."
     }
   ]
 }

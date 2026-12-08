@@ -1,115 +1,171 @@
 {
   "id": "7-15",
-  "title": "人力飛機大賽",
+  "title": "Human-Powered Aircraft Competition",
   "equations": [
     {
-      "name": "曲柄角速度與機械功率",
-      "equation": "ω = 2πn；P = τω",
+      "name": "Crank Angular Velocity and Mechanical Power",
+      "equation": "ω = 2πn;P = τω",
       "variables": [
-        {"symbol": "ω", "meaning": "曲柄角速度", "unit": "rad/s"},
-        {"symbol": "n", "meaning": "曲柄每秒轉數", "unit": "s⁻¹"},
-        {"symbol": "P", "meaning": "曲柄傳出的機械功率", "unit": "W"},
-        {"symbol": "τ", "meaning": "曲柄軸轉矩", "unit": "N·m"}
+        {
+          "symbol": "ω",
+          "meaning": "Crank Angular Velocity",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "n",
+          "meaning": "Crank Revolutions per Second",
+          "unit": "s⁻¹"
+        },
+        {
+          "symbol": "P",
+          "meaning": "Mechanical Power Transmitted by the Crank",
+          "unit": "W"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "Crankshaft Torque",
+          "unit": "N·m"
+        }
       ],
-      "assumptions": "假設曲柄以穩定轉速旋轉，τ 是軸上平均轉矩；未計曲柄、鏈條與軸承的損耗，瞬時踩踏轉矩起伏或轉速快速變化時此平均功率模型不足。",
+      "assumptions": "Assume the crank rotates at a steady rate, and τ is the average torque on the shaft. Losses in the crank, chain, and bearings are not included. This average-power model is inadequate when pedaling torque fluctuates instantaneously or rotational speed changes rapidly.",
       "workedExample": {
-        "question": "某教學情境中，曲柄以 1.5 s⁻¹ 轉動，平均軸轉矩為 12 N·m。其角速度與機械功率各為何？",
+        "question": "In a teaching example, the crank rotates at 1.5 s⁻¹, with an average shaft torque of 12 N·m. What are its angular velocity and mechanical power?",
         "steps": [
-          "代入 ω = 2πn，得 ω = 2π × 1.5 s⁻¹ ≈ 9.42 rad/s。",
-          "代入 P = τω，得 P = 12 N·m × 9.42 rad/s ≈ 113 W。"
+          "Substituting into ω = 2πn gives ω = 2π × 1.5 s⁻¹ ≈ 9.42 rad/s.",
+          "Substituting into P = τω gives P = 12 N·m × 9.42 rad/s ≈ 113 W."
         ],
-        "answer": "角速度約 9.42 rad/s，曲柄機械功率約 113 W；這是自訂教學數值，不代表特定飛機或飛行員的實測值。"
+        "answer": "The angular velocity is approximately 9.42 rad/s, and the crank's mechanical power is approximately 113 W. These are custom teaching values, not measured values for any specific aircraft or pilot."
       }
     },
     {
-      "name": "鏈輪傳動比與理想轉矩關係",
-      "equation": "ω₂/ω₁ = r₁/r₂；τ₂/τ₁ = r₂/r₁（理想無損）",
+      "name": "Sprocket Gear Ratio and Ideal Torque Relationship",
+      "equation": "ω₂/ω₁ = r₁/r₂;τ₂/τ₁ = r₂/r₁(ideal lossless)",
       "variables": [
-        {"symbol": "ω₁", "meaning": "驅動鏈輪角速度", "unit": "rad/s"},
-        {"symbol": "ω₂", "meaning": "螺旋槳端從動鏈輪角速度", "unit": "rad/s"},
-        {"symbol": "r₁", "meaning": "驅動鏈輪節圓半徑", "unit": "m"},
-        {"symbol": "r₂", "meaning": "從動鏈輪節圓半徑", "unit": "m"},
-        {"symbol": "τ₁、τ₂", "meaning": "輸入端與輸出端軸轉矩", "unit": "N·m"}
+        {
+          "symbol": "ω₁",
+          "meaning": "Drive Sprocket Angular Velocity",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "ω₂",
+          "meaning": "Propeller-End Driven Sprocket Angular Velocity",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "r₁",
+          "meaning": "Drive Sprocket Pitch Radius",
+          "unit": "m"
+        },
+        {
+          "symbol": "r₂",
+          "meaning": "Driven Sprocket Pitch Radius",
+          "unit": "m"
+        },
+        {
+          "symbol": "τ₁, τ₂",
+          "meaning": "Input and Output Shaft Torque",
+          "unit": "N·m"
+        }
       ],
-      "assumptions": "假設鏈條不滑動、鏈條伸長可忽略，鏈輪半徑以節圓半徑表示，且傳動無摩擦損失；實際鏈條張力變化、摩擦與效率損失會使輸出轉矩偏低。",
+      "assumptions": "Assume the chain does not slip, chain elongation is negligible, sprocket radii are expressed as pitch radii, and the drive has no friction losses. In practice, variations in chain tension, friction, and efficiency losses will reduce the output torque.",
       "workedExample": {
-        "question": "自訂模型中，曲柄端鏈輪節圓半徑 r₁ = 0.08 m、螺旋槳端鏈輪半徑 r₂ = 0.04 m，輸入角速度 ω₁ = 2.0 rad/s、輸入轉矩 τ₁ = 5.0 N·m。理想輸出轉速與轉矩為何？",
+        "question": "In a custom model, the crank-end sprocket has pitch radius r₁ = 0.08 m, and the propeller-end sprocket has radius r₂ = 0.04 m. The input angular velocity is ω₁ = 2.0 rad/s, and the input torque is τ₁ = 5.0 N·m. What are the ideal output speed and torque?",
         "steps": [
-          "由 ω₂/ω₁ = r₁/r₂，得 ω₂ = 2.0 × 0.08/0.04 = 4.0 rad/s。",
-          "由 τ₂/τ₁ = r₂/r₁，得 τ₂ = 5.0 × 0.04/0.08 = 2.5 N·m。"
+          "From ω₂/ω₁ = r₁/r₂, we get ω₂ = 2.0 × 0.08/0.04 = 4.0 rad/s.",
+          "From τ₂/τ₁ = r₂/r₁, we get τ₂ = 5.0 × 0.04/0.08 = 2.5 N·m."
         ],
-        "answer": "理想螺旋槳軸角速度為 4.0 rad/s，轉矩為 2.5 N·m；功率守恆於 10 W，數值僅為自訂教學例。"
+        "answer": "The ideal propeller-shaft angular velocity is 4.0 rad/s, and its torque is 2.5 N·m. Power is conserved at 10 W; these values are for a custom teaching example only."
       }
     },
     {
-      "name": "定常直線飛行的機翼升力模型",
+      "name": "Wing Lift Model for Steady, Straight Flight",
       "equation": "L = ½ρV²SC_L",
       "variables": [
-        {"symbol": "L", "meaning": "機翼升力", "unit": "N"},
-        {"symbol": "ρ", "meaning": "空氣密度", "unit": "kg/m³"},
-        {"symbol": "V", "meaning": "飛機相對周圍空氣的速度", "unit": "m/s"},
-        {"symbol": "S", "meaning": "主機翼參考面積", "unit": "m²"},
-        {"symbol": "C_L", "meaning": "依翼型、攻角及流況而定的升力係數", "unit": "無因次"}
+        {
+          "symbol": "L",
+          "meaning": "Wing Lift",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Air Density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "V",
+          "meaning": "Aircraft Velocity Relative to the Surrounding Air",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "S",
+          "meaning": "Main-Wing Reference Area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "Lift Coefficient, Depending on Airfoil, Angle of Attack, and Flow Conditions",
+          "unit": "dimensionless"
+        }
       ],
-      "assumptions": "升力式是不可壓縮、連續流近似下的氣動模型，C_L 須對指定構型與攻角適用；失速、強烈非定常流、地面效應或大幅姿態變化時不可直接外推。近似定高且無垂直加速度時，可另外以升力約等於總重量作力平衡檢核；此條件不適用於爬升、下降或加速狀態。",
+      "assumptions": "The lift equation is an aerodynamic model based on an incompressible, continuous-flow approximation. C_L must be appropriate for the specified configuration and angle of attack. It cannot be directly extrapolated to stall, strongly unsteady flow, ground effect, or large attitude changes. Under approximately level flight with no vertical acceleration, lift can also be checked against the total weight as a force-balance approximation; this condition does not apply during climb, descent, or acceleration.",
       "workedExample": {
-        "question": "用自訂教學值 ρ = 1.2 kg/m³、V = 8.0 m/s、S = 20 m²、C_L = 0.50，估算主翼升力；若另知總重量為 392 N，升力是否接近重量？",
+        "question": "Using the custom teaching values ρ = 1.2 kg/m³, V = 8.0 m/s, S = 20 m², and C_L = 0.50, estimate the main-wing lift. If the total weight is also known to be 392 N, is the lift close to the weight?",
         "steps": [
-          "動壓為 ½ρV² = 0.5 × 1.2 × (8.0)² = 38.4 N/m²。",
-          "升力 L = 38.4 × 20 × 0.50 = 384 N；與題設總重量 392 N 相比，差值為 8 N。"
+          "The dynamic pressure is ½ρV² = 0.5 × 1.2 × (8.0)² = 38.4 N/m².",
+          "Lift L = 38.4 × 20 × 0.50 = 384 N; compared with the specified total weight of 392 N, the difference is 8 N."
         ],
-        "answer": "模型估算升力 384 N，較題設總重量 392 N 小 8 N，兩者接近；這些假設數值僅用於示範計算，不是實機性能宣稱。"
+        "answer": "The model estimates lift at 384 N, which is 8 N less than the specified total weight of 392 N, so the two are close. These assumed values are for demonstrating the calculation only and are not a performance claim for a real aircraft."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能用觀察描述踩踏如何經曲柄與鏈條帶動螺旋槳，並分辨主機翼、尾翼和起落架的工作。",
-      "prerequisites": "具備推、拉、轉動與物體快慢等日常經驗即可。",
-      "lesson": "觀察曲柄轉一圈時鏈條如何牽動另一個鏈輪，並把它連到螺旋槳轉動。飛機向前移動後，主機翼才有相對氣流並產生升力；踩踏不是直接把飛機向上抬起。水平尾翼和垂直尾翼協助穩定，起落架則在地面支撐飛機。",
-      "activity": "用紙卡畫出飛行員、曲柄、鏈條、螺旋槳、主翼與尾翼，並以箭頭依序標出能量和作用傳遞。",
-      "challenge": "若停止踩踏但飛機仍在前進，說明螺旋槳推力與主翼升力為何不會立刻同時消失。"
+      "level": "Elementary School",
+      "objective": "Can describe, through observation, how pedaling drives the propeller through the crank and chain, and distinguish the functions of the main wing, tail, and landing gear.",
+      "prerequisites": "Everyday experience with pushing, pulling, rotation, and how fast objects move is sufficient.",
+      "lesson": "Observe how the chain moves another sprocket as the crank turns once, and connect this to propeller rotation. Only after the aircraft moves forward does the main wing encounter relative airflow and produce lift; pedaling does not directly lift the aircraft upward. The horizontal and vertical tails help stabilize the aircraft, while the landing gear supports it on the ground.",
+      "activity": "Draw the pilot, crank, chain, propeller, main wing, and tail on a paper card, and use arrows to show the sequence of energy and force transfer.",
+      "challenge": "If pedaling stops while the aircraft is still moving forward, explain why propeller thrust and main-wing lift do not disappear simultaneously and immediately."
     },
     {
-      "level": "國中",
-      "objective": "能以比例和代入計算曲柄功率、鏈輪速比及升力隨速度平方變化的趨勢。",
-      "prerequisites": "熟悉比例、平方、基本代數代入及常用 SI 單位換算。",
-      "lesson": "用 ω = 2πn 與 P = τω 將踩踏轉速、轉矩連到機械功率。鏈條不滑動時，兩鏈輪邊緣線速度相同，因此半徑較小的一端轉得較快；理想情況下轉速增加伴隨轉矩降低。由 L = ½ρV²SC_L 可看出其他量固定時，速度加倍會使模型升力變成四倍。",
-      "activity": "自選一組鏈輪半徑和曲柄轉速，依公式求螺旋槳端轉速，再用表格比較兩種飛行速度的升力比例。",
-      "challenge": "指出在升力係數、空氣密度或攻角也改變時，單靠速度平方規則為何不足以預測實際升力。"
+      "level": "Middle School",
+      "objective": "Can use ratios and substitution to calculate crank power and sprocket speed ratio, and describe the trend of lift varying with the square of speed.",
+      "prerequisites": "Familiarity with ratios, squares, basic algebraic substitution, and common SI unit conversions.",
+      "lesson": "Use ω = 2πn and P = τω to relate pedaling speed and torque to mechanical power. When the chain does not slip, the tangential speeds at the two sprocket edges are equal, so the smaller sprocket rotates faster; ideally, an increase in rotational speed is accompanied by a decrease in torque. From L = ½ρV²SC_L, we can see that, with all other quantities fixed, doubling the speed makes the model lift four times as large.",
+      "activity": "Choose a set of sprocket radii and a crank speed, use the equations to find the propeller-end speed, then use a table to compare the lift ratios at two flight speeds.",
+      "challenge": "Explain why the speed-squared rule alone is insufficient to predict actual lift when the lift coefficient, air density, or angle of attack also changes."
     },
     {
-      "level": "高中",
-      "objective": "能整理各公式的代數關係、作圖檢查趨勢，並以平衡條件解釋定高飛行及傳動取捨。",
-      "prerequisites": "能處理二次關係、單位分析、函數圖形，並理解力與功率的基本概念。",
-      "lesson": "以 P = τω 比較提高轉速或轉矩對功率的影響，並用鏈輪半徑比解釋速比與轉矩比的交換。將升力式改寫為 V = √(2L/(ρSC_L))，在簡化定高條件下令 L ≈ mg，估算支撐重量所需的速度尺度。畫出升力對 V² 的直線圖時，須註明 ρ、S 與 C_L 固定的條件。",
-      "activity": "建立試算表，逐步改變 V、S 或 C_L，繪製升力與 V² 的圖，並以另一欄比較升力與重量。",
-      "challenge": "若只允許改變鏈輪比，分析提高螺旋槳軸轉速會如何改變輸出轉矩，並說明為何不能據此斷言飛機一定更快。"
+      "level": "High School",
+      "objective": "Can organize the algebraic relationships in the equations, use plots to check trends, and explain level flight and transmission trade-offs using balance conditions.",
+      "prerequisites": "Can work with quadratic relationships, dimensional analysis, and function graphs, and understand basic concepts of force and power.",
+      "lesson": "Use P = τω to compare how increasing rotational speed or torque affects power, and use sprocket radius ratios to explain the trade-off between speed ratio and torque ratio. Rearrange the lift equation as V = √(2L/(ρSC_L)); under the simplified level-flight condition, set L ≈ mg to estimate the speed scale required to support the weight. When plotting lift against V² as a straight line, state that ρ, S, and C_L are held constant.",
+      "activity": "Build a spreadsheet, vary V, S, or C_L incrementally, plot lift against V², and compare lift with weight in another column.",
+      "challenge": "If only the sprocket ratio can be changed, analyze how increasing propeller-shaft speed changes output torque, and explain why this alone does not justify concluding that the aircraft will necessarily fly faster."
     },
     {
-      "level": "大學",
-      "objective": "能以向量受力、功率流與基本微積分建立人力飛機的簡化工程模型，並辨識穩態假設的邊界。",
-      "prerequisites": "具備微積分、向量力學、轉動運動及流體力學入門知識。",
-      "lesson": "將飛行員輸入、傳動軸輸出及螺旋槳氣流視為連續能量鏈，分別加入效率因子以區分輸入功率與可用推進功率。以向量形式寫出升力、重量、推力與阻力的力平衡，定高定速時垂直方向近似平衡，水平方向推力須抵消阻力。討論升力係數隨攻角變化並非全域線性，接近失速時簡單定常模型失效。",
-      "activity": "使用符號或數值工具對簡化力平衡求解，掃描速度和翼面參數，繪出重量平衡線及模型升力曲線的交點。",
-      "challenge": "加入傳動效率與簡化阻力模型後，推導維持定速所需軸功率的表達式，並說明參數不確定如何影響估算。"
+      "level": "University",
+      "objective": "Can build a simplified engineering model of a human-powered aircraft using vector forces, power flow, and basic calculus, and identify the limits of steady-state assumptions.",
+      "prerequisites": "Background knowledge in calculus, vector mechanics, rotational motion, and introductory fluid mechanics.",
+      "lesson": "Treat the pilot input, transmission-shaft output, and propeller airflow as a continuous energy chain, adding efficiency factors at each stage to distinguish input power from usable propulsive power. Express the force balance among lift, weight, thrust, and drag in vector form: in level, constant-speed flight, the vertical forces are approximately balanced, and thrust must counteract drag in the horizontal direction. Discuss how the lift coefficient varies with angle of attack and is not globally linear; the simple steady-state model fails near stall.",
+      "activity": "Use symbolic or numerical tools to solve the simplified force balance, scan across speeds and wing parameters, and plot the intersections of the weight-balance line and the model lift curve.",
+      "challenge": "After adding transmission efficiency and a simplified drag model, derive an expression for the shaft power required to maintain constant speed, and explain how parameter uncertainty affects the estimate."
     },
     {
-      "level": "研究所",
-      "objective": "能用無因次參數、數值方法和系統辨識評估鏈傳動—螺旋槳—機翼模型的可辨識性與適用範圍。",
-      "prerequisites": "具備流體力學、工程數值分析、實驗設計及誤差傳播的基礎。",
-      "lesson": "以雷諾數等無因次量描述黏性與慣性效應的相對重要性，並指出幾何尺度或速度改變時，升力係數未必保持不變。可將踏板角速度、鏈輪速比、螺旋槳軸功率與機翼力係數組成低階耦合模型，再以數值積分處理加速或俯仰變化。系統辨識須檢查感測器精度、輸入激勵與參數共線性，避免把傳動損失誤判為氣動效應。",
-      "activity": "設計一個桌上型非飛行量測方案，以可量測轉速與力的資料擬合簡化參數，並用殘差圖檢查模型偏差。",
-      "challenge": "比較不同速度區間所辨識的升力係數，提出無因次相似性或非定常效應可能造成差異的可檢驗假說。"
+      "level": "Graduate School",
+      "objective": "Can use dimensionless parameters, numerical methods, and system identification to assess the identifiability and range of applicability of a chain drive–propeller–wing model.",
+      "prerequisites": "Background in fluid mechanics, numerical engineering analysis, experimental design, and error propagation.",
+      "lesson": "Use dimensionless quantities such as the Reynolds number to describe the relative importance of viscous and inertial effects, and note that the lift coefficient may not remain constant when geometric scale or speed changes. A low-order coupled model can combine pedal angular velocity, sprocket speed ratio, propeller-shaft power, and wing force coefficients, with numerical integration used to handle acceleration or pitch changes. System identification must account for sensor accuracy, input excitation, and parameter collinearity to avoid misattributing transmission losses to aerodynamic effects.",
+      "activity": "Design a non-flight benchtop measurement setup, fit simplified parameters using measurable speed and force data, and use residual plots to check for model bias.",
+      "challenge": "Compare the lift coefficients identified across different speed ranges, and propose testable hypotheses about whether differences may result from dimensionless similarity or unsteady effects."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證的人力推進固定翼系統研究問題，建立多尺度模型並量化實驗不確定度與模型限制。",
-      "prerequisites": "具備進階氣動、最佳估計或控制、實驗量測與科學研究方法背景；可依研究問題補足相關專長。",
-      "lesson": "研究可聚焦於踩踏週期功率波動如何經鏈傳動與螺旋槳慣性濾波，再影響飛行器速度及升力裕度，而不預設唯一研究路徑。以能量平衡、葉素或整體推力模型及非定常機翼模型建立可比較的階層式描述，並明確列出邊界條件。透過重複試驗、感測器校正與不確定度傳播，檢驗模型在不同尺度和流況下的外推能力。",
-      "activity": "撰寫一頁研究設計，提出可反駁的假說、量測量、控制變因、模型基線、驗證資料與不確定度預算，並規劃安全的非飛行或合規低風險實驗。",
-      "challenge": "選擇一個尚未充分描述的耦合現象，例如週期踩踏與推進負載互動，提出辨別競爭模型的實驗或資料分析策略，說明其可能的反例與研究延伸方向。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate research questions about human-powered fixed-wing systems that can be tested, develop multiscale models, and quantify experimental uncertainty and model limitations.",
+      "prerequisites": "Background in advanced aerodynamics, optimal estimation or control, experimental measurement, and scientific research methods; relevant expertise can be developed in line with the research question.",
+      "lesson": "Research may focus on how power fluctuations over the pedaling cycle are filtered by the chain drive and propeller inertia, and then affect aircraft speed and lift margin, without presupposing a single research path. Develop a comparable hierarchical description using energy balance, blade-element or overall-thrust models, and an unsteady-wing model, and explicitly specify the boundary conditions. Use repeated trials, sensor calibration, and uncertainty propagation to test the models’ ability to extrapolate across different scales and flow conditions.",
+      "activity": "Write a one-page research design that proposes a falsifiable hypothesis, measured quantities, control variables, a baseline model, validation data, and an uncertainty budget, and outlines safe non-flight or compliant, low-risk experiments.",
+      "challenge": "Choose a coupling phenomenon that has not yet been adequately described, such as the interaction between cyclic pedaling and propulsion load. Propose an experimental or data-analysis strategy to distinguish between competing models, and explain possible counterexamples and directions for extending the research."
     }
   ]
 }

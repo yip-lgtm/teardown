@@ -1,15 +1,15 @@
 {
   "id": "1-4",
   "chapter": 1,
-  "chapterTitle": "劃時代的機械",
-  "name": "馬達",
-  "detail": "以剖開外殼的有刷直流電動機概念模型，展示固定磁極、可轉動電樞線圈、軸、分裂式換向器、電刷與直流電源。將兩個磁極分置轉子兩側，線圈置於磁極間並與軸同軸；換向器隨轉子轉動，固定電刷接觸其分段表面。模型著重零件功能及電流—磁力—轉動—換向的關係，不表達特定產品尺寸。",
-  "modelFamily": "有刷直流電動機（剖視教學概念模型）",
-  "designStatus": "機械原理模型",
+  "chapterTitle": "Revolutionary Machines",
+  "name": "Motor",
+  "detail": "A conceptual model of a brushed DC motor with its casing cut away, showing the fixed magnetic poles, rotatable armature coil, shaft, split-ring commutator, brushes, and DC power supply. Place the two magnetic poles on opposite sides of the rotor, with the coil between the poles and coaxial with the shaft; the commutator rotates with the rotor, while the fixed brushes contact its segmented surface. The model emphasizes component functions and the relationship between current, magnetic force, rotation, and commutation; it does not represent the dimensions of a specific product.",
+  "modelFamily": "Brushed DC Motor (Cutaway Conceptual Teaching Model)",
+  "designStatus": "Mechanical Principles Model",
   "parts": [
     {
       "id": "frame",
-      "label": "定子支架與外殼",
+      "label": "Stator Frame and Housing",
       "geometry": "panel",
       "position": [
         0,
@@ -27,11 +27,11 @@
         -1.5
       ],
       "color": "#596579",
-      "function": "承托並定位磁極、軸承位置及電刷；外殼局部省略以便觀察內部，支架本身不產生轉矩。"
+      "function": "Supports and positions the magnetic poles, bearing locations, and brushes; part of the housing is omitted to show the interior. The frame itself does not produce torque."
     },
     {
       "id": "north_pole",
-      "label": "北極磁極",
+      "label": "North Pole",
       "geometry": "box",
       "position": [
         -1.05,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#D94A4A",
-      "function": "提供定子磁場的一側；與南極共同形成穿過轉子線圈區域的磁場。"
+      "function": "Provides one side of the stator magnetic field; together with the south pole, it forms a magnetic field through the rotor coil region."
     },
     {
       "id": "south_pole",
-      "label": "南極磁極",
+      "label": "South Pole",
       "geometry": "box",
       "position": [
         1.05,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#4B78D1",
-      "function": "提供定子磁場的另一側，與北極相對，使線圈兩側導線處於相反方向的磁力作用中。"
+      "function": "Provides the other side of the stator magnetic field and faces the north pole, placing the conductors on opposite sides of the coil under magnetic forces in opposite directions."
     },
     {
       "id": "armature_coil",
-      "label": "電樞線圈",
+      "label": "Armature Coil",
       "geometry": "torus",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#D99432",
-      "function": "轉子上的載流導線；在磁場中受力形成力偶與轉矩，帶動轉子旋轉。以扁平線圈環示意，非實際繞線細節。"
+      "function": "Current-carrying conductors on the rotor; in the magnetic field they experience forces that form a couple and produce torque, driving the rotor to turn. Shown as a flat coil loop, not as actual winding details."
     },
     {
       "id": "shaft",
-      "label": "轉軸",
+      "label": "Shaft",
       "geometry": "rod",
       "position": [
         0,
@@ -115,11 +115,11 @@
         1.35
       ],
       "color": "#C7CDD6",
-      "function": "與電樞及換向器同軸連接，傳遞轉子的旋轉運動至外部負載。"
+      "function": "Connected coaxially to the armature and commutator, it transmits the rotor's rotational motion to an external load."
     },
     {
       "id": "commutator",
-      "label": "分裂式換向器",
+      "label": "Split-Ring Commutator",
       "geometry": "cylinder",
       "position": [
         0,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#C47B43",
-      "function": "由兩個彼此絕緣的導電分段構成並固定於轉軸；每半轉改變線圈與電源的接線方向，使線圈電流在適當時刻反向，維持平均轉矩方向。"
+      "function": "Consists of two electrically insulated conductive segments fixed to the shaft. Every half-turn, it switches the coil's connections to the power supply so that the coil current reverses at the appropriate time, maintaining the same average torque direction."
     },
     {
       "id": "brushes",
-      "label": "正負電刷",
+      "label": "Positive and Negative Brushes",
       "geometry": "box",
       "position": [
         0,
@@ -159,11 +159,11 @@
         1.25
       ],
       "color": "#39424E",
-      "function": "一對固定接點分別連接電源正、負端，輕觸換向器分段；電刷不隨轉子旋轉，藉接觸將電流送入轉子線圈。"
+      "function": "A pair of fixed contacts connected respectively to the positive and negative terminals of the power supply, lightly contacting the commutator segments. The brushes do not rotate with the rotor; contact with the commutator conducts current into the rotor coil."
     },
     {
       "id": "dc_supply",
-      "label": "直流電源與引線",
+      "label": "DC Power Supply and Leads",
       "geometry": "box",
       "position": [
         -1.85,
@@ -181,21 +181,21 @@
         0
       ],
       "color": "#58A878",
-      "function": "提供直流電位差；引線接至正負電刷，建立經電刷、換向器及電樞線圈的閉合電流路徑。"
+      "function": "Provides a DC potential difference; the leads connect to the positive and negative brushes, establishing a closed current path through the brushes, commutator, and armature coil."
     }
   ],
   "energyPath": [
-    "直流電源提供電能，正、負引線將電位差送至固定電刷。",
-    "電刷與轉動中的換向器分段接觸，將電流導入電樞線圈並形成閉合電路。",
-    "線圈電流在定子北、南磁極形成的磁場中受到洛倫茲力，線圈兩側受力方向相反而形成轉矩。",
-    "轉子與轉軸旋轉至半周附近時，換向器交換線圈電流方向，使轉矩方向在轉子座標中反轉、在軸的旋轉方向上持續一致。",
-    "電能轉為轉軸輸出的機械能，實際運轉亦有電阻發熱、摩擦及反電動勢等效應；本模型不量化其大小。"
+    "The DC power supply provides electrical energy, and the positive and negative leads deliver the potential difference to the fixed brushes.",
+    "The brushes contact the rotating commutator segments, conducting current into the armature coil and completing the circuit.",
+    "The coil current experiences Lorentz forces in the magnetic field created by the stator's north and south poles. The forces on the two sides of the coil act in opposite directions, producing torque.",
+    "As the rotor and shaft turn through approximately half a revolution, the commutator reverses the coil current. This reverses the torque direction in the rotor's frame while keeping it consistent with the shaft's direction of rotation.",
+    "Electrical energy is converted into mechanical energy at the shaft. In actual operation, effects such as resistive heating, friction, and back EMF are also present; this model does not quantify them."
   ],
-  "principle": "有刷直流電動機利用載流導線在磁場中受力的原理。定子磁極提供固定磁場，電刷將直流電送入轉子線圈；線圈兩側導線因電流方向與磁場方向的叉積而受相反方向的力，形成使轉子轉動的力偶。若線圈電流不換向，轉過半周後力矩會反向；分裂式換向器每半轉切換線圈與電源的連接，令轉矩保持同一平均旋轉方向。電動機因此把電能轉換為軸的機械輸出。",
+  "principle": "A brushed DC motor operates on the principle that a current-carrying conductor experiences a force in a magnetic field. The stator poles provide a fixed magnetic field, and the brushes feed DC current to the rotor coil. The conductors on opposite sides of the coil experience forces in opposite directions due to the cross product of the current and magnetic-field directions, forming a couple that turns the rotor. If the coil current did not reverse, the torque would reverse after half a revolution. The split-ring commutator switches the coil's connections to the power supply every half-turn, keeping the torque in the same average rotational direction. The motor thus converts electrical energy into mechanical output at the shaft.",
   "animationStages": [
     {
-      "title": "接通直流電源",
-      "explanation": "電源建立電位差，電流由正端經正電刷、換向器的一個分段、電樞線圈及另一分段與負電刷返回電源；定子磁極的磁場保持固定。",
+      "title": "Connect the DC Power Supply",
+      "explanation": "The power supply establishes a potential difference. Current flows from the positive terminal through the positive brush, one commutator segment, the armature coil, the other segment, and the negative brush back to the power supply; the stator magnetic field remains fixed.",
       "activeParts": [
         "dc_supply",
         "brushes",
@@ -206,8 +206,8 @@
       ]
     },
     {
-      "title": "線圈受力並起轉",
-      "explanation": "電流線圈位於兩磁極間，線圈兩側導線受方向相反的磁力，形成力偶，帶動電樞、換向器及轉軸一同轉動。",
+      "title": "The Coil Experiences Force and Starts Turning",
+      "explanation": "The current-carrying coil lies between the two poles. The conductors on opposite sides of the coil experience magnetic forces in opposite directions, forming a couple that turns the armature, commutator, and shaft together.",
       "activeParts": [
         "north_pole",
         "south_pole",
@@ -217,8 +217,8 @@
       ]
     },
     {
-      "title": "電刷滑接與半周換向",
-      "explanation": "轉子繼續轉動時，換向器分段在固定電刷下滑過；到達半周附近，線圈接線被交換，線圈內電流反向，避免轉矩在越過中性位置後持續反向。",
+      "title": "Brush Contact and Half-Turn Commutation",
+      "explanation": "As the rotor continues to turn, the commutator segments slide beneath the fixed brushes. Near the half-turn point, the coil connections are switched and the current in the coil reverses, preventing the torque from continuing to reverse after the rotor passes the neutral position.",
       "activeParts": [
         "brushes",
         "commutator",
@@ -227,8 +227,8 @@
       ]
     },
     {
-      "title": "轉矩方向延續並輸出",
-      "explanation": "電流方向已換向，線圈導線所受磁力方向也相應改變，使轉軸的平均旋轉方向維持不變；電能持續轉為軸的機械運動，循環重複。",
+      "title": "Torque Direction Maintained and Output Delivered",
+      "explanation": "The current direction has been reversed, and the magnetic forces on the coil conductors change accordingly, keeping the shaft's average direction of rotation unchanged. Electrical energy continues to be converted into mechanical motion at the shaft, and the cycle repeats.",
       "activeParts": [
         "dc_supply",
         "brushes",
@@ -295,186 +295,186 @@
     "dc_supply"
   ],
   "learningObjectives": [
-    "能指出定子磁極、電樞線圈、轉軸、換向器、電刷與直流電源各自的功能及固定／旋轉關係。",
-    "能說明載流線圈在磁場中兩側受力相反，如何形成使轉子旋轉的力偶。",
-    "能解釋分裂式換向器與固定電刷如何在每半周附近反轉線圈電流，讓軸的平均轉矩方向維持一致。"
+    "Identify the functions of the stator poles, armature coil, shaft, commutator, brushes, and DC power supply, and distinguish which parts are fixed and which rotate.",
+    "Explain how the opposing forces on the two sides of a current-carrying coil in a magnetic field form a couple that turns the rotor.",
+    "Explain how the split-ring commutator and fixed brushes reverse the coil current near every half-turn, keeping the shaft's average torque direction consistent."
   ],
-  "studyQuestion": "若拆除分裂式換向器、讓線圈電流方向始終不變，轉子越過半周後線圈所受轉矩會如何改變？這會怎樣影響連續單向旋轉？",
-  "caveat": "此處為教學用有刷直流電動機基本原理模型，採理想化磁極、扁平線圈與簡化接點呈現，不是特定廠牌或實物的精確剖面；未呈現軸承、鐵心疊片、實際繞組與火花等細節，也不按比例或製造尺寸建模。動畫為原理示意，不代表特定馬達的轉速、效率或電氣規格。",
+  "studyQuestion": "If the split-ring commutator were removed so that the coil current direction never changed, how would the torque on the coil change after the rotor passed the half-turn point? How would this affect continuous rotation in one direction?",
+  "caveat": "This is a basic-principle teaching model of a brushed DC motor, using idealized magnetic poles, a flat coil, and simplified contacts. It is not an accurate cutaway of a specific brand or real product. Details such as bearings, laminated iron cores, actual windings, and sparking are not shown, and the model is not built to scale or to manufacturing dimensions. The animation illustrates the principle and does not represent the speed, efficiency, or electrical specifications of a particular motor.",
   "mathCourse": {
     "id": "1-4",
-    "title": "馬達",
+    "title": "Motor",
     "equations": [
       {
-        "name": "載流導線的磁力（洛倫茲力）",
+        "name": "Magnetic force on a current-carrying conductor (Lorentz force)",
         "equation": "F = B I L sinθ",
         "variables": [
           {
             "symbol": "F",
-            "meaning": "導線所受磁力大小",
+            "meaning": "Magnitude of the magnetic force on the conductor",
             "unit": "N"
           },
           {
             "symbol": "B",
-            "meaning": "導線位置的磁通密度",
+            "meaning": "Magnetic flux density at the conductor",
             "unit": "T"
           },
           {
             "symbol": "I",
-            "meaning": "流經導線的電流",
+            "meaning": "Current flowing through the conductor",
             "unit": "A"
           },
           {
             "symbol": "L",
-            "meaning": "處於磁場中的有效導線長度",
+            "meaning": "Effective length of the conductor in the magnetic field",
             "unit": "m"
           },
           {
             "symbol": "θ",
-            "meaning": "導線電流方向與磁場方向的夾角",
+            "meaning": "Angle between the direction of the conductor current and the magnetic field",
             "unit": "rad"
           }
         ],
-        "assumptions": "適用於均勻磁場中的直導線，且電流方向與導線幾何方向一致；若磁場不均勻、導線彎曲或有效長度方向改變，須以向量積分計算。本式給出力的大小，不單獨決定轉矩方向。",
+        "assumptions": "Applicable to a straight conductor in a uniform magnetic field, with the current direction aligned with the conductor’s geometric direction. If the magnetic field is nonuniform, the conductor is curved, or the direction of its effective length changes, use a vector integral. This equation gives the magnitude of the force and does not determine the torque direction by itself.",
         "workedExample": {
-          "question": "假設一段長 0.080 m 的線圈導線垂直於磁場，磁通密度為 0.20 T，電流為 0.50 A，求其受力大小。",
+          "question": "Suppose a 0.080 m length of coil wire is perpendicular to a magnetic field with a flux density of 0.20 T and carries a current of 0.50 A. Find the magnitude of the force on it.",
           "steps": [
-            "垂直時 θ = 90°，因此 sinθ = 1。",
-            "代入 F = (0.20 T)(0.50 A)(0.080 m) = 0.0080 T·A·m。",
-            "由 1 T·A·m = 1 N，得到 F = 0.0080 N。"
+            "When perpendicular, θ = 90°, so sinθ = 1.",
+            "Substitute F = (0.20 T)(0.50 A)(0.080 m) = 0.0080 T·A·m.",
+            "Since 1 T·A·m = 1 N, F = 0.0080 N."
           ],
-          "answer": "導線受力大小為 0.0080 N；此為自訂教學數值，不代表特定馬達規格。"
+          "answer": "The magnitude of the force on the conductor is 0.0080 N; this is a custom instructional value and does not represent the specifications of a particular motor."
         }
       },
       {
-        "name": "矩形電樞線圈的磁力矩",
+        "name": "Magnetic torque on a rectangular armature coil",
         "equation": "τ = N I A B sinθ",
         "variables": [
           {
             "symbol": "τ",
-            "meaning": "線圈所受磁力矩大小",
+            "meaning": "Magnitude of the magnetic torque on the coil",
             "unit": "N·m"
           },
           {
             "symbol": "N",
-            "meaning": "線圈匝數",
-            "unit": "1（無因次）"
+            "meaning": "Number of turns in the coil",
+            "unit": "1 (dimensionless)"
           },
           {
             "symbol": "I",
-            "meaning": "線圈電流",
+            "meaning": "Coil current",
             "unit": "A"
           },
           {
             "symbol": "A",
-            "meaning": "每匝線圈所圍面積",
+            "meaning": "Area enclosed by each turn of the coil",
             "unit": "m²"
           },
           {
             "symbol": "B",
-            "meaning": "線圈區域的磁通密度",
+            "meaning": "Magnetic flux density in the coil region",
             "unit": "T"
           }
         ],
-        "assumptions": "此處 θ 定義為線圈面法線與均勻磁場的夾角，假設 N 匝面積相同、磁場近似均勻且各匝電流相同。換向器反轉電流能在適當位置維持軸的平均轉矩方向；本式未納入磁飽和、線圈電感、摩擦、負載與換向瞬間效應。",
+        "assumptions": "Here, θ is defined as the angle between the normal to the coil plane and the uniform magnetic field. Assume that all N turns have the same area, the magnetic field is approximately uniform, and the current is the same in every turn. Reversing the current with a commutator can maintain the average torque direction on the shaft at appropriate positions. This equation does not account for magnetic saturation, coil inductance, friction, load, or effects during commutation.",
         "workedExample": {
-          "question": "一個理想單匝線圈面積為 0.012 m²，通以 0.40 A 電流，置於 0.25 T 均勻磁場中，線圈面法線與磁場夾角為 30°，求磁力矩大小。",
+          "question": "An ideal single-turn coil has an area of 0.012 m² and carries a current of 0.40 A. It is placed in a uniform magnetic field of 0.25 T, with an angle of 30° between the normal to the coil plane and the magnetic field. Find the magnitude of the magnetic torque.",
           "steps": [
-            "使用 τ = N I A B sinθ，取 N = 1 且 sin30° = 0.5。",
-            "τ = (1)(0.40 A)(0.012 m²)(0.25 T)(0.5) = 0.00060 N·m。"
+            "Use τ = N I A B sinθ, with N = 1 and sin30° = 0.5.",
+            "τ = (1)(0.40 A)(0.012 m²)(0.25 T)(0.5) = 0.00060 N·m."
           ],
-          "answer": "磁力矩大小為 6.0 × 10⁻⁴ N·m；此為理想化自訂示例。"
+          "answer": "The magnitude of the magnetic torque is 6.0 × 10⁻⁴ N·m; this is a custom idealized example."
         }
       },
       {
-        "name": "轉動線圈的反電動勢模型",
+        "name": "Back-EMF model for a rotating coil",
         "equation": "ε = N B A ω",
         "variables": [
           {
             "symbol": "ε",
-            "meaning": "線圈旋轉所感生的反電動勢大小",
+            "meaning": "Magnitude of the back EMF induced by coil rotation",
             "unit": "V"
           },
           {
             "symbol": "N",
-            "meaning": "線圈匝數",
-            "unit": "1（無因次）"
+            "meaning": "Number of turns in the coil",
+            "unit": "1 (dimensionless)"
           },
           {
             "symbol": "B",
-            "meaning": "線圈區域的磁通密度",
+            "meaning": "Magnetic flux density in the coil region",
             "unit": "T"
           },
           {
             "symbol": "A",
-            "meaning": "每匝線圈所圍面積",
+            "meaning": "Area enclosed by each turn of the coil",
             "unit": "m²"
           },
           {
             "symbol": "ω",
-            "meaning": "線圈角速度",
+            "meaning": "Coil angular velocity",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "適用於均勻磁場中以固定角速度旋轉的理想 N 匝平面線圈，公式表示正弦感應電壓的峰值；假設磁通密度及線圈面積不變，並忽略電樞反應、磁場畸變與換向造成的波形改變。反電動勢方向依楞次定律反抗造成它的電流變化；此式不等同於完整馬達端電壓模型。",
+        "assumptions": "Applicable to an ideal N-turn planar coil rotating at a constant angular velocity in a uniform magnetic field. The equation gives the peak value of the sinusoidal induced voltage. Assume that the magnetic flux density and coil area remain constant, and neglect changes to the waveform caused by armature reaction, field distortion, and commutation. The direction of the back EMF opposes the change in current that produces it, in accordance with Lenz’s law. This equation is not equivalent to a complete motor terminal-voltage model.",
         "workedExample": {
-          "question": "理想單匝線圈面積為 0.010 m²，在 0.30 T 均勻磁場中以 20 rad/s 旋轉，求感應電壓峰值。",
+          "question": "An ideal single-turn coil has an area of 0.010 m² and rotates at 20 rad/s in a uniform magnetic field of 0.30 T. Find the peak induced voltage.",
           "steps": [
-            "使用 ε = N B A ω，取 N = 1。",
-            "ε = (1)(0.30 T)(0.010 m²)(20 rad/s) = 0.060 V，因 T·m² = Wb 且 Wb/s = V。"
+            "Use ε = N B A ω, with N = 1.",
+            "ε = (1)(0.30 T)(0.010 m²)(20 rad/s) = 0.060 V, since T·m² = Wb and Wb/s = V."
           ],
-          "answer": "理想感應電壓峰值為 0.060 V；數值僅為自訂教學示例。"
+          "answer": "The ideal peak induced voltage is 0.060 V; this value is only a custom instructional example."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能觀察指出哪些零件固定、哪些零件會跟著轉軸旋轉，並用自己的話說明電池供電後線圈為何會動。",
-        "prerequisites": "具備電池、磁鐵與簡單電路的生活經驗即可，不要求公式或計算。",
-        "lesson": "先辨認定子北、南磁極、電樞線圈、轉軸、換向器、電刷和直流電源。觀察電刷固定而換向器隨軸轉動，並追蹤電流由電源經電刷與換向器進入線圈的路徑。線圈兩側受相反方向的磁力而形成轉動，分裂式換向器在轉過半周附近改變線圈電流方向，使旋轉方向能延續。",
-        "activity": "使用零件圖卡將固定部件與旋轉部件分類，並以箭頭畫出電流路徑及軸的旋轉方向。",
-        "challenge": "假設沒有換向器，請用圖畫表示轉子轉過半周後線圈兩側受力如何改變，並預測轉動會有何差異。"
+        "level": "Elementary School",
+        "objective": "Can observe and identify which components are fixed and which rotate with the shaft, and explain in their own words why the coil moves when powered by a battery.",
+        "prerequisites": "Everyday experience with batteries, magnets, and simple circuits is sufficient; no formulas or calculations are required.",
+        "lesson": "First identify the stator’s north and south poles, the armature coil, shaft, commutator, brushes, and DC power supply. Observe that the brushes are fixed while the commutator rotates with the shaft, and trace the path of current from the power supply through the brushes and commutator into the coil. Opposite magnetic forces act on the two sides of the coil, producing rotation. Near each half-turn, the split-ring commutator changes the direction of the coil current so that rotation can continue in the same direction.",
+        "activity": "Use component cards to classify fixed and rotating parts, and draw arrows to show the current path and the direction of shaft rotation.",
+        "challenge": "Suppose there were no commutator. Draw how the forces on the two sides of the coil would change after the rotor turns half a revolution, and predict how its rotation would differ."
       },
       {
-        "level": "國中",
-        "objective": "能用比例關係與代入計算導線磁力及線圈轉矩，並解釋電流、磁場和換向對轉動的影響。",
-        "prerequisites": "理解電流、磁鐵磁場、力、面積及基本乘法，並能讀取 SI 單位。",
-        "lesson": "載流導線在磁場中受力，垂直時可用 F = B I L 作簡化計算；電流或磁場加倍時，在其餘量不變的理想條件下力也加倍。線圈兩側形成力偶，其轉矩可用 τ = N I A B sinθ 描述，方向須配合電流與磁場方向判讀。換向器使線圈電流在每半周附近反向，避免轉矩長時間反轉；本階段不把示例數值當成實機規格。",
-        "activity": "以自訂 B、I、L 數值計算一段導線的磁力，再比較 θ 為 90° 與 0° 時力的差異。",
-        "challenge": "在其他條件相同時，若線圈匝數或電流各增加一倍，理想轉矩如何變化？說明此比例推論在實際馬達中可能失準的原因。"
+        "level": "Middle School",
+        "objective": "Can use proportional relationships and substitution to calculate the magnetic force on a conductor and the torque on a coil, and explain how current, magnetic fields, and commutation affect rotation.",
+        "prerequisites": "Understand current, the magnetic field of a magnet, force, area, and basic multiplication, and be able to read SI units.",
+        "lesson": "A current-carrying conductor experiences a force in a magnetic field. When the conductor is perpendicular to the field, F = B I L can be used for a simplified calculation. If the current or magnetic field is doubled, the force also doubles under ideal conditions with all other quantities unchanged. The two sides of a coil form a couple, whose torque can be described by τ = N I A B sinθ; determine its direction using the directions of the current and magnetic field. The commutator reverses the coil current near every half-turn, preventing the torque from reversing for an extended period. At this level, example values should not be treated as specifications for a real motor.",
+        "activity": "Use custom values for B, I, and L to calculate the magnetic force on a conductor, then compare the forces when θ is 90° and 0°.",
+        "challenge": "With all other conditions the same, how does the ideal torque change if either the number of coil turns or the current is doubled? Explain why this proportional relationship may not hold in a real motor."
       },
       {
-        "level": "高中",
-        "objective": "能使用向量方向與代數關係分析線圈磁力矩，繪製角度變化圖，並說明旋轉造成的反電動勢。",
-        "prerequisites": "熟悉三角函數、向量方向、正弦圖形、能量轉換與電壓概念。",
-        "lesson": "導線磁力來自電流方向與磁場方向的向量積；在理想均勻磁場中，線圈轉矩隨線圈面法線與磁場夾角呈正弦變化。可比較 τ = N I A B sinθ 與 ε = N B A ω，理解線圈受力產生轉動、旋轉又感生反電動勢的耦合。分裂式換向器讓電流極性與轉子位置協調，但換向區、電阻與摩擦會使理想連續模型偏離實際情況。",
-        "activity": "以自訂參數計算不同 θ 的轉矩並繪製 τ 對 θ 的圖，再用同一線圈參數計算指定角速度下的理想反電動勢峰值。",
-        "challenge": "在沒有換向的情況下，根據正弦轉矩圖判定半周後的力矩符號；說明電流換向如何改變此結論及為何不能僅靠公式大小判定轉向。"
+        "level": "High School",
+        "objective": "Can use vector directions and algebraic relationships to analyze the magnetic torque on a coil, graph its variation with angle, and explain the back EMF generated by rotation.",
+        "prerequisites": "Familiarity with trigonometric functions, vector directions, sine curves, energy conversion, and the concept of voltage.",
+        "lesson": "The magnetic force on a conductor arises from the vector product of the current direction and the magnetic field direction. In an ideal uniform magnetic field, the coil torque varies sinusoidally with the angle between the normal to the coil plane and the magnetic field. Comparing τ = N I A B sinθ with ε = N B A ω helps show the coupling: the force on the coil produces rotation, and the rotation in turn induces a back EMF. A split-ring commutator coordinates current polarity with rotor position, but the commutation region, resistance, and friction cause actual behavior to deviate from the ideal continuous model.",
+        "activity": "Use custom parameters to calculate the torque for different values of θ and plot τ against θ. Then use the same coil parameters to calculate the ideal peak back EMF at a specified angular velocity.",
+        "challenge": "Without commutation, use the sinusoidal torque graph to determine the sign of the torque after half a revolution. Explain how reversing the current changes this result and why the direction of rotation cannot be determined from the magnitude in the equation alone."
       },
       {
-        "level": "大學",
-        "objective": "能以向量、微積分與工程能量模型推導線圈的磁力矩和感應電壓，並界定模型與實際有刷馬達的適用範圍。",
-        "prerequisites": "具備微積分、向量積、電磁學基本概念、剛體轉動及電路基礎。",
-        "lesson": "由微小載流導線的 dF = I dℓ × B 積分，可得均勻磁場中線圈磁偶矩 m = N I A n 及 τ = m × B。由磁通量 Φ = N B A cosθ 對時間求導，可得到旋轉線圈感應電壓的正弦形式及峰值 ε = N B A ω。進一步以 J dω/dt = τ_em − τ_load − τ_loss 建立轉子動態，並指出換向、線圈電阻、電感、摩擦和磁路非線性需額外建模。",
-        "activity": "建立一個理想單線圈模型，計算角度變化的磁通、轉矩和感應電壓，並以能量或功率守恆檢查單位與符號。",
-        "challenge": "設計一組符號一致的電樞動態方程，解釋負載轉矩增加時角速度與反電動勢如何在模型中耦合變化。"
+        "level": "University",
+        "objective": "Can derive the magnetic torque and induced voltage of a coil using vectors, calculus, and engineering energy models, and define the scope of applicability of the model to real brushed motors.",
+        "prerequisites": "Background in calculus, vector products, basic electromagnetism, rigid-body rotation, and circuits.",
+        "lesson": "Integrating dF = I dℓ × B over infinitesimal current-carrying conductor elements gives the magnetic dipole moment m = N I A n and τ = m × B for a coil in a uniform magnetic field. Differentiating the magnetic flux Φ = N B A cosθ with respect to time gives the sinusoidal form and peak value ε = N B A ω of the induced voltage in a rotating coil. The rotor dynamics can then be modeled by J dω/dt = τ_em − τ_load − τ_loss, with additional modeling required for commutation, coil resistance, inductance, friction, and magnetic-circuit nonlinearity.",
+        "activity": "Build an ideal single-coil model, calculate the magnetic flux, torque, and induced voltage as functions of angle, and check the units and signs using energy or power conservation.",
+        "challenge": "Develop a sign-consistent set of armature dynamic equations and explain how angular velocity and back EMF are coupled in the model when the load torque increases."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法及系統辨識探討理想線圈模型與簡化有刷直流馬達模型之間的差異。",
-        "prerequisites": "具備電機學、常微分方程、數值計算、實驗資料處理及基本參數估測能力。",
-        "lesson": "將電樞電氣方程與轉子機械方程耦合，可用電阻壓降、反電動勢和電感項描述電流瞬態，並以轉矩常數與反電動勢常數連結電氣、機械子系統。可透過特徵時間尺度或無因次群比較電感暫態、機械慣性與負載變化的相對重要性，而不假設所有損失都可忽略。數值模型須處理換向器接觸狀態切換與量測雜訊，並檢查參數可識別性及模型殘差。",
-        "activity": "以模擬生成一組非特定設備的電壓、電流與轉速資料，採最小平方或其他估測方法辨識簡化模型參數，再分析不同取樣與雜訊條件的影響。",
-        "challenge": "提出能區分黏滯摩擦、庫侖摩擦與電樞電阻影響的辨識實驗，說明所選激勵、量測量和可能的參數混淆。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to investigate differences between an ideal coil model and a simplified brushed DC motor model.",
+        "prerequisites": "Background in electric machinery, ordinary differential equations, numerical computation, experimental data processing, and basic parameter estimation.",
+        "lesson": "Coupling the armature electrical equation with the rotor mechanical equation allows current transients to be described using resistive voltage drop, back EMF, and inductance terms, while torque and back-EMF constants link the electrical and mechanical subsystems. Characteristic time scales or dimensionless groups can be used to compare the relative importance of inductive transients, mechanical inertia, and load changes, without assuming that all losses are negligible. Numerical models must handle switching of commutator contact states and measurement noise, and must check parameter identifiability and model residuals.",
+        "activity": "Use simulation to generate a set of voltage, current, and rotational-speed data for a non-specific device, identify simplified model parameters using least squares or another estimation method, and then analyze the effects of different sampling and noise conditions.",
+        "challenge": "Propose an identification experiment that can distinguish the effects of viscous friction, Coulomb friction, and armature resistance. Explain the selected excitation, measured quantities, and possible parameter confounding."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證的有刷直流電動機研究問題，選擇與問題相符的多物理模型及實驗方法，並量化結論的不確定度。",
-        "prerequisites": "具備電機與電磁理論、實驗設計、數值建模、統計推論及不確定度分析經驗。",
-        "lesson": "研究可從換向瞬態、接觸非理想性、磁路飽和、溫升或電磁—熱—機械耦合等方向延伸，問題與方法應由可觀測現象及研究目的共同決定。應明確區分理論近似、模型結構誤差、感測器校正誤差與重複實驗變異，透過敏感度分析、殘差檢查和不確定度傳播評估推論穩健性。實驗驗證須交代量測頻寬、取樣、控制條件及安全邊界，並避免把單一模型或單一研究路徑視為唯一選擇。",
-        "activity": "撰寫一頁研究計畫摘要，提出一項可檢驗假說，列出控制變因、電壓／電流／轉速等量測方案、候選模型與不確定度預算。",
-        "challenge": "選擇一個換向或非線性效應作為研究主題，提出可重現的實驗驗證設計，並說明何種觀測結果會否證假說、如何報告可信區間或不確定度。"
+        "level": "Doctoral Level",
+        "objective": "Able to formulate a verifiable research question on brushed DC motors, select multiphysics models and experimental methods suited to the question, and quantify the uncertainty in the conclusions.",
+        "prerequisites": "Experience in electrical machine and electromagnetic theory, experimental design, numerical modeling, statistical inference, and uncertainty analysis.",
+        "lesson": "Research may extend to areas such as commutation transients, contact non-idealities, magnetic-circuit saturation, temperature rise, or electromagnetic–thermal–mechanical coupling. The research question and methods should be determined jointly by observable phenomena and research objectives. Clearly distinguish theoretical approximations, model-structure errors, sensor-calibration errors, and variation across repeated experiments. Assess the robustness of inferences through sensitivity analysis, residual checks, and uncertainty propagation. Experimental validation should specify measurement bandwidth, sampling, control conditions, and safety limits, and should avoid treating any single model or research path as the only option.",
+        "activity": "Write a one-page research proposal summary that presents a testable hypothesis, lists control variables, outlines a measurement plan for voltage/current/rotational speed, and identifies candidate models and an uncertainty budget.",
+        "challenge": "Choose a commutation or nonlinear effect as the research topic, propose a reproducible experimental validation design, and explain what observations would falsify the hypothesis and how confidence intervals or uncertainty would be reported."
       }
     ]
   }

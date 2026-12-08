@@ -1,113 +1,161 @@
 {
   "id": "9-9",
-  "title": "旋翼飛機",
+  "title": "Rotorcraft",
   "equations": [
     {
-      "name": "理想旋翼盤動量理論（懸停推力）",
-      "equation": "T = 2ρA vᵢ²；Pᵢ = T vᵢ",
+      "name": "Ideal rotor-disk momentum theory (hover thrust)",
+      "equation": "T = 2ρA vᵢ²;Pᵢ = T vᵢ",
       "variables": [
-        { "symbol": "T", "meaning": "主旋翼對空氣作用所形成的推力大小（理想懸停模型）", "unit": "N" },
-        { "symbol": "ρ", "meaning": "旋翼盤附近空氣密度", "unit": "kg/m³" },
-        { "symbol": "A", "meaning": "主旋翼掃掠盤面積", "unit": "m²" },
-        { "symbol": "vᵢ", "meaning": "理想懸停時旋翼盤處向下誘導氣流速度", "unit": "m/s" },
-        { "symbol": "Pᵢ", "meaning": "理想誘導功率，等於推力乘誘導速度", "unit": "W" }
+        {
+          "symbol": "T",
+          "meaning": "Magnitude of the thrust produced by the main rotor acting on the air (ideal hover model)",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Air density near the rotor disk",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Main rotor disk area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "vᵢ",
+          "meaning": "Downward induced airflow velocity at the rotor disk in ideal hover",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "Pᵢ",
+          "meaning": "Ideal induced power, equal to thrust multiplied by induced velocity",
+          "unit": "W"
+        }
       ],
-      "assumptions": "適用於穩態懸停、均勻且不可壓縮的空氣、遠離地面與障礙物的理想致動旋翼盤，忽略葉尖渦、剖面阻力、傳動損失及尾旋翼功率；實際旋翼流場非均勻且有損失時，不能直接視為實機性能。",
+      "assumptions": "Applies to a steady hover with uniform, incompressible air and an ideal actuator rotor disk far from the ground and obstacles. It neglects tip vortices, profile drag, transmission losses, and tail-rotor power. Actual rotor flow is nonuniform and subject to losses, so this model cannot be used directly as a measure of real-aircraft performance.",
       "workedExample": {
-        "question": "教學假設某理想旋翼盤面積 A=12 m²、附近空氣密度 ρ=1.20 kg/m³，若誘導速度 vᵢ=5.0 m/s，估算理想推力與誘導功率。",
+        "question": "Suppose, for an instructional example, an ideal rotor disk has area A=12 m² and the air density nearby is ρ=1.20 kg/m³. If the induced velocity is vᵢ=5.0 m/s, estimate the ideal thrust and induced power.",
         "steps": [
-          "代入 T=2ρAvᵢ²：T=2×1.20×12×(5.0)²=720 N。",
-          "代入 Pᵢ=Tvᵢ：Pᵢ=720×5.0=3600 W。"
+          "Substitute into T=2ρAvᵢ²: T=2×1.20×12×(5.0)²=720 N.",
+          "Substitute into Pᵢ=Tvᵢ: Pᵢ=720×5.0=3600 W."
         ],
-        "answer": "理想推力為 720 N，理想誘導功率為 3600 W；這些自訂數值僅示範計算，不代表任何實際直升機。"
+        "answer": "The ideal thrust is 720 N and the ideal induced power is 3600 W. These chosen values are for demonstrating the calculation only and do not represent any actual helicopter."
       }
     },
     {
-      "name": "旋轉軸功率與扭矩關係",
+      "name": "Relationship between rotational shaft power and torque",
       "equation": "P = Qω",
       "variables": [
-        { "symbol": "P", "meaning": "傳至旋轉軸的機械功率", "unit": "W" },
-        { "symbol": "Q", "meaning": "旋轉軸所傳遞的扭矩", "unit": "N·m" },
-        { "symbol": "ω", "meaning": "旋轉軸角速度", "unit": "rad/s" }
+        {
+          "symbol": "P",
+          "meaning": "Mechanical power transmitted to the rotating shaft",
+          "unit": "W"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "Torque transmitted by the rotating shaft",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Angular velocity of the rotating shaft",
+          "unit": "rad/s"
+        }
       ],
-      "assumptions": "此式為軸功率的瞬時純旋轉關係，角速度以 rad/s 表示；若轉速或扭矩隨時間變化，須使用同一時刻的量或分析平均功率。此式不含發動機、齒輪箱、軸承及旋翼氣動損失，也不指定任何機型的轉速或額定功率。",
+      "assumptions": "This equation gives the instantaneous power for pure shaft rotation, with angular velocity expressed in rad/s. If rotational speed or torque varies over time, use values from the same instant or analyze the average power. The equation does not include losses in the engine, gearbox, bearings, or rotor aerodynamics, and it does not specify the speed or rated power of any aircraft type.",
       "workedExample": {
-        "question": "一個假想傳動軸以 ω=40 rad/s 旋轉並傳遞 Q=75 N·m 扭矩，求軸功率。",
+        "question": "A hypothetical drive shaft rotates at ω=40 rad/s and transmits a torque of Q=75 N·m. Find the shaft power.",
         "steps": [
-          "使用 P=Qω，將數值代入：P=75×40。",
-          "計算得 P=3000 N·m·rad/s；弧度無因次，因此單位為 W。"
+          "Use P=Qω and substitute the values: P=75×40.",
+          "The calculation gives P=3000 N·m·rad/s; radians are dimensionless, so the unit is W."
         ],
-        "answer": "軸功率為 3000 W（3.0 kW），僅為自訂算例。"
+        "answer": "The shaft power is 3000 W (3.0 kW), for this example with chosen values only."
       }
     },
     {
-      "name": "尾旋翼與主旋翼的偏航力矩平衡",
-      "equation": "τ_net = Q_m − l_t T_t；穩態平衡時 Q_m = l_t T_t",
+      "name": "Yaw-moment balance between the tail rotor and main rotor",
+      "equation": "τ_net = Q_m − l_t T_t;at steady-state equilibrium Q_m = l_t T_t",
       "variables": [
-        { "symbol": "τ_net", "meaning": "繞機身垂直軸的合偏航力矩，正負號依選定方向", "unit": "N·m" },
-        { "symbol": "Q_m", "meaning": "主旋翼傳動所需扭矩對機身造成的反作用力矩大小", "unit": "N·m" },
-        { "symbol": "l_t", "meaning": "尾旋翼推力作用線至重心的垂直力臂", "unit": "m" },
-        { "symbol": "T_t", "meaning": "尾旋翼側向推力大小", "unit": "N" }
+        {
+          "symbol": "τ_net",
+          "meaning": "Net yaw moment about the aircraft's vertical body axis, with signs determined by the chosen direction",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "Q_m",
+          "meaning": "Magnitude of the reaction moment exerted on the fuselage by the torque required to drive the main rotor",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "l_t",
+          "meaning": "Perpendicular moment arm from the tail-rotor thrust line of action to the center of gravity",
+          "unit": "m"
+        },
+        {
+          "symbol": "T_t",
+          "meaning": "Magnitude of the tail-rotor lateral thrust",
+          "unit": "N"
+        }
       ],
-      "assumptions": "將機體視為剛體，採平面偏航力矩的準靜態近似，並假設尾旋翼推力方向與力臂互相垂直、主旋翼反作用力矩可用 Q_m 表示。忽略機身氣動力矩、尾旋翼推力線偏移、動態慣性、控制延遲及其他力矩；實際運動時合力矩不必為零。",
+      "assumptions": "Treat the aircraft as a rigid body and use a quasi-static approximation for planar yaw moments. Assume the tail-rotor thrust direction is perpendicular to its moment arm and that the main-rotor reaction moment can be represented by Q_m. Neglect fuselage aerodynamic moments, offsets in the tail-rotor thrust line, dynamic inertia, control delays, and other moments. During actual motion, the net moment need not be zero.",
       "workedExample": {
-        "question": "假想模型的主旋翼反作用力矩為 180 N·m，尾旋翼力臂為 4.0 m；求恰好平衡時所需的尾旋翼推力大小。",
+        "question": "In a hypothetical model, the main-rotor reaction moment is 180 N·m and the tail-rotor moment arm is 4.0 m. Find the magnitude of the tail-rotor thrust required for exact balance.",
         "steps": [
-          "穩態平衡條件 Q_m=l_tT_t，整理得 T_t=Q_m/l_t。",
-          "代入 T_t=180 N·m ÷ 4.0 m=45 N；量綱為 N·m/m=N。"
+          "The steady-state balance condition is Q_m=l_tT_t, which rearranges to T_t=Q_m/l_t.",
+          "Substitute: T_t=180 N·m ÷ 4.0 m=45 N; the dimensions are N·m/m=N."
         ],
-        "answer": "此簡化模型所需尾旋翼推力為 45 N；這是教學假設值，並非實機參數或操作建議。"
+        "answer": "The tail-rotor thrust required by this simplified model is 45 N. This is an instructional assumed value, not an actual aircraft parameter or operating recommendation."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能用觀察描述發動機帶動主旋翼、旋翼把空氣向下推而產生向上作用力，並指出尾旋翼與斜盤各有不同工作。",
-      "prerequisites": "能辨認推、拉、旋轉與方向等日常現象，並會比較物體大小。",
-      "lesson": "觀察主旋翼轉動與空氣向下流動的示意，說明空氣向下加速時會對旋翼產生向上的反作用力。發動機經傳動與桅杆供給旋轉，斜盤改變葉片槳距；尾旋翼則在尾樑末端提供側向推力，滑橇只在地面支承機體。",
-      "activity": "用紙片或風扇的安全示範觀察氣流方向，繪出發動機、桅杆、主旋翼與空氣的因果箭頭，並以不同顏色標出尾旋翼的側向作用。",
-      "challenge": "若主旋翼停轉而尾旋翼仍有側向作用，能否只靠尾旋翼支撐機體重量？請用受力方向解釋。"
+      "level": "Elementary School",
+      "objective": "Can describe through observation how the engine drives the main rotor, how the rotor pushes air downward to produce an upward force, and how the tail rotor and swashplate perform different functions.",
+      "prerequisites": "Can recognize everyday examples of pushing, pulling, rotation, and direction, and compare the sizes of objects.",
+      "lesson": "Observe a diagram of the main rotor turning and air flowing downward. Explain that as the air accelerates downward, it exerts an upward reaction force on the rotor. The engine supplies rotation through the transmission and mast, while the swashplate changes blade pitch. The tail rotor provides lateral thrust at the end of the tail boom, while the skids support the aircraft on the ground.",
+      "activity": "Use a paper sheet or a fan for a safe demonstration of airflow direction. Draw causal arrows linking the engine, mast, main rotor, and air, and use a different color to show the tail rotor's lateral effect.",
+      "challenge": "If the main rotor stops but the tail rotor still produces lateral force, can the tail rotor alone support the aircraft's weight? Explain using the directions of the forces."
     },
     {
-      "level": "國中",
-      "objective": "能以比例與代入理解理想懸停推力模型，並區分斜盤總距改變推力大小與傾斜斜盤改變推力方向。",
-      "prerequisites": "理解力、面積、速度、平方比例與基本單位，能代入簡單公式。",
-      "lesson": "使用 T=2ρAvᵢ² 觀察在其他條件不變時，面積或空氣密度增加會使理想推力按比例增加，而誘導速度加倍會使推力變為四倍。比較 Pᵢ=Tvᵢ，理解推力與誘導速度同時增大時所需理想誘導功率也會增加。斜盤升降改變總距，斜盤傾斜造成週期變距並改變旋翼盤推力方向，兩種控制效果不可混為一談。",
-      "activity": "以自訂數值製作兩列表格，固定 ρ、A，分別將 vᵢ 取 2、4、6 m/s，計算理想推力並繪製 T 對 vᵢ² 的圖。",
-      "challenge": "若誘導速度增加 50% 而其餘量固定，推力會變成原來幾倍？再說明為何這只是理想模型中的比例推論。"
+      "level": "Middle School",
+      "objective": "Can use proportional reasoning and substitution to understand the ideal hover-thrust model, and distinguish between changing collective pitch with the swashplate to change thrust magnitude and tilting the swashplate to change thrust direction.",
+      "prerequisites": "Understands force, area, velocity, squared relationships, and basic units, and can substitute values into simple formulas.",
+      "lesson": "Use T=2ρAvᵢ² to observe that, with all other conditions unchanged, increasing the area or air density increases ideal thrust proportionally, while doubling the induced velocity makes the thrust four times as large. Compare this with Pᵢ=Tvᵢ to understand that the ideal induced power required also increases when both thrust and induced velocity increase. Raising or lowering the swashplate changes collective pitch; tilting the swashplate produces cyclic pitch and changes the rotor-disk thrust direction. These two control effects should not be confused.",
+      "activity": "Create a two-column table using chosen values. Hold ρ and A constant, use vᵢ values of 2, 4, and 6 m/s, calculate the ideal thrust, and plot T against vᵢ².",
+      "challenge": "If the induced velocity increases by 50% while all other quantities remain fixed, how many times its original value will the thrust be? Then explain why this is only a proportional inference within the ideal model."
     },
     {
-      "level": "高中",
-      "objective": "能代數整理功率、扭矩與尾旋翼力矩模型，使用自由體圖及圖表分析偏航平衡的條件。",
-      "prerequisites": "熟悉牛頓運動定律、功率、力矩、比例函數與 SI 單位換算。",
-      "lesson": "由 P=Qω 可知在角速度固定時，軸功率與扭矩成正比；固定功率時，提高角速度會降低可傳遞扭矩。以 τ_net=Q_m−l_tT_t 建立機身偏航自由體圖，理解尾旋翼力臂越長，在相同推力下可提供越大的反向力矩。繪製合力矩對尾旋翼推力的直線，零交點代表此準靜態模型的平衡推力。",
-      "activity": "選用自訂的 Q_m 與 l_t，計算不同 T_t 下的 τ_net，畫出圖表並標示力矩正負與平衡點。",
-      "challenge": "在簡化平衡模型中，尾樑有效力臂減少 20% 時，維持相同主旋翼反作用力矩所需推力如何改變？寫出代數關係並說明模型限制。"
+      "level": "High School",
+      "objective": "Can algebraically rearrange models for power, torque, and tail-rotor moment, and use free-body diagrams and graphs to analyze the conditions for yaw balance.",
+      "prerequisites": "Familiar with Newton's laws of motion, power, moments, proportional functions, and SI unit conversions.",
+      "lesson": "From P=Qω, shaft power is proportional to torque when angular velocity is fixed; at fixed power, increasing angular velocity reduces the torque that can be transmitted. Use τ_net=Q_m−l_tT_t to draw a yaw free-body diagram of the fuselage, and understand that a longer tail-rotor moment arm produces a larger opposing moment for the same thrust. Plot net moment against tail-rotor thrust; the zero crossing represents the balancing thrust in this quasi-static model.",
+      "activity": "Choose values for Q_m and l_t, calculate τ_net for different values of T_t, plot the results, and mark the positive and negative moment regions and the balance point.",
+      "challenge": "In the simplified balance model, how does the thrust required to maintain the same main-rotor reaction moment change if the effective tail-boom moment arm decreases by 20%? Write the algebraic relationship and explain the limitations of the model."
     },
     {
-      "level": "大學",
-      "objective": "能以控制體動量觀點推導理想懸停關係，並用向量與轉動動力學連結旋翼推力、機體姿態和偏航。",
-      "prerequisites": "具備微積分、向量、牛頓第二定律、角動量與基本流體力學概念。",
-      "lesson": "對遠場均勻下洗的致動盤控制體套用質量守恆與線動量守恆，可得到 T=2ρAvᵢ² 及理想誘導功率 Pᵢ=Tvᵢ。以向量分解旋翼盤推力，說明斜盤傾斜後推力水平分量可造成平移加速度，垂直分量則影響升降。將偏航寫成轉動方程 I_z·dω_z/dt=τ_net，指出尾旋翼力矩不平衡時會改變偏航角速度，而非只改變靜態姿態。",
-      "activity": "建立簡化數值模型，以給定推力方向角、機體質量及尾旋翼推力計算平移加速度與偏航角加速度，並與零角度、力矩平衡案例比較。",
-      "challenge": "為均勻致動盤控制體列出所需的邊界條件與動量通量，說明加入非均勻入流或地面效應後，哪些推導步驟可能需要修正。"
+      "level": "University",
+      "objective": "Can derive the ideal hover relationship using a control-volume momentum approach and connect rotor thrust, aircraft attitude, and yaw using vectors and rotational dynamics.",
+      "prerequisites": "Has a working understanding of calculus, vectors, Newton's second law, angular momentum, and basic fluid mechanics.",
+      "lesson": "Applying conservation of mass and linear momentum to an actuator-disk control volume with uniform far-field downwash yields T=2ρAvᵢ² and ideal induced power Pᵢ=Tvᵢ. Resolve rotor-disk thrust into vector components to explain how tilting the swashplate produces a horizontal thrust component that can cause translational acceleration, while the vertical component affects climb or descent. Express yaw as the rotational equation I_z·dω_z/dt=τ_net, noting that an imbalance in tail-rotor moment changes yaw angular velocity, not merely the static attitude.",
+      "activity": "Build a simplified numerical model to calculate translational acceleration and yaw angular acceleration from a given thrust-direction angle, aircraft mass, and tail-rotor thrust, then compare the results with zero-angle and moment-balance cases.",
+      "challenge": "State the required boundary conditions and momentum fluxes for a uniform actuator-disk control volume, and explain which derivation steps may need to be revised when nonuniform inflow or ground effect is included."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法與系統辨識探討理想公式與具有限制的旋翼系統模型之差異。",
-      "prerequisites": "具備流體力學、數值分析、控制或系統動力學基礎，能處理微分方程與實驗資料。",
-      "lesson": "以動量理論無因次化推力與誘導速度關係，辨識密度、旋翼面積、速度尺度及幾何尺度所形成的控制參數，並檢查尺度改變時的相似條件。建立包含主旋翼誘導功率、旋轉軸功率與尾旋翼偏航力矩的低階模型，明確區分理想項與待估計的損失或耦合項。透過數值積分或參數辨識比較模型輸出與安全、非臨床且非操作性的教學量測，評估敏感度與可識別性。",
-      "activity": "對自訂的合成資料進行參數掃描，使用殘差圖與敏感度分析比較理想模型和含一個經驗修正係數的模型，並報告參數相關性。",
-      "challenge": "提出一個可檢驗的模型擴充假說，說明需要量測哪些變數、採取何種無因次化，以及如何避免把模型誤差誤認為真實機體效能。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to investigate differences between ideal formulas and rotor-system models with limitations.",
+      "prerequisites": "Has a foundation in fluid mechanics, numerical analysis, control, or system dynamics, and can work with differential equations and experimental data.",
+      "lesson": "Nondimensionalize the thrust and induced-velocity relationship from momentum theory. Identify the governing parameters formed by density, rotor area, velocity scale, and geometric scale, and check the similarity conditions as scale changes. Build a low-order model that includes main-rotor induced power, rotational shaft power, and tail-rotor yaw moment, explicitly distinguishing ideal terms from loss or coupling terms to be estimated. Use numerical integration or parameter identification to compare model outputs with safe, non-clinical, non-operational instructional measurements, and evaluate sensitivity and identifiability.",
+      "activity": "Perform a parameter sweep using chosen synthetic data. Use residual plots and sensitivity analysis to compare the ideal model with a model containing one empirical correction factor, and report parameter correlations.",
+      "challenge": "Propose a testable hypothesis for extending the model, specifying which variables must be measured, what nondimensionalization to use, and how to avoid mistaking model error for actual aircraft performance."
     },
     {
-      "level": "博士",
-      "objective": "能界定旋翼升力、動力傳遞與偏航控制模型的研究缺口，設計可重現的驗證方案並量化不確定度。",
-      "prerequisites": "具備進階旋翼氣動、實驗方法、統計推論與不確定度傳播能力，並能批判評估模型假設。",
-      "lesson": "將理想動量盤、實際葉片非定常氣動與尾旋翼—機身耦合視為不同層次的模型，研究問題可聚焦於特定條件下各層次預測差異，而非預設單一模型普遍成立。設計可重現的低風險風洞或數值驗證，事先界定量測量、控制變因、校正方法、資料排除規則及倫理與安全邊界。以量綱一致的參數估計、交叉驗證與不確定度傳播報告推力、功率及偏航力矩平衡的可信範圍；延伸方向可包括非均勻入流、尾流交互作用或斜盤控制的模型辨識。",
-      "activity": "撰寫一頁研究設計，包含可反駁假說、基準模型、至少兩種模型比較方法、儀器不確定度來源及重複試驗的分析計畫。",
-      "challenge": "選擇一個延伸方向，提出如何區分模型結構誤差與量測不確定度的實驗或數值策略，並說明結果若不支持假說時如何更新模型；研究路徑可依問題與資源調整。"
+      "level": "Doctoral Level",
+      "objective": "Can identify research gaps in rotor lift, power transmission, and yaw-control models; design reproducible validation plans; and quantify uncertainty.",
+      "prerequisites": "Has advanced expertise in rotor aerodynamics, experimental methods, statistical inference, and uncertainty propagation, and can critically evaluate model assumptions.",
+      "lesson": "Treat the ideal momentum disk, actual blades’ unsteady aerodynamics, and tail-rotor–fuselage coupling as distinct levels of modeling. Research questions can focus on differences in predictions across these levels under specific conditions, rather than presuming that a single model applies universally. Design reproducible, low-risk wind-tunnel or numerical validation, defining in advance the quantities to be measured, controlled variables, calibration methods, data-exclusion rules, and ethical and safety boundaries. Use dimensionally consistent parameter estimation, cross-validation, and uncertainty propagation to report confidence ranges for thrust, power, and yaw-moment balance. Possible extensions include nonuniform inflow, wake interactions, or system identification of swashplate control.",
+      "activity": "Write a one-page research design that includes a falsifiable hypothesis, a baseline model, at least two methods for comparing models, sources of instrument uncertainty, and an analysis plan for repeated trials.",
+      "challenge": "Choose one extension and propose an experimental or numerical strategy for distinguishing model-structure error from measurement uncertainty. Explain how you would update the model if the results do not support the hypothesis. The research path can be adjusted to the question and available resources."
     }
   ]
 }

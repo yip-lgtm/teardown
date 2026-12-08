@@ -1,113 +1,161 @@
 {
   "id": "5-4",
-  "title": "自動連絡船",
+  "title": "Autonomous ferry",
   "equations": [
     {
-      "name": "螺旋槳推水的軸向動量關係",
+      "name": "Axial momentum relationship for water accelerated by a propeller",
       "equation": "T ≈ ṁ(v_out − v_in)",
       "variables": [
-        { "symbol": "T", "meaning": "水對推進器及船體的軸向反作用推力大小", "unit": "N" },
-        { "symbol": "ṁ", "meaning": "通過所選推進器控制體的水質量流率", "unit": "kg/s" },
-        { "symbol": "v_out", "meaning": "控制體出口水流的軸向速度", "unit": "m/s" },
-        { "symbol": "v_in", "meaning": "控制體入口水流的軸向速度", "unit": "m/s" }
+        {
+          "symbol": "T",
+          "meaning": "Magnitude of the axial reaction thrust exerted by the water on the propulsor and hull",
+          "unit": "N"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Mass flow rate of water passing through the selected propulsor control volume",
+          "unit": "kg/s"
+        },
+        {
+          "symbol": "v_out",
+          "meaning": "Axial velocity of the water flow at the control-volume outlet",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v_in",
+          "meaning": "Axial velocity of the water flow at the control-volume inlet",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "將螺旋槳附近的水流視為穩定的一維軸向流，並忽略控制體內水的動量累積；此式描述水流動量改變與反作用推力的關係，不是特定槳型的性能公式。若存在顯著旋流、非定常流、自由液面效應或複雜船體與推進器干擾，單一軸向速度差不足以精確預測實際推力。",
+      "assumptions": "Treat the flow near the propeller as steady, one-dimensional axial flow, and neglect momentum accumulation within the control volume. This equation describes the relationship between the change in water-flow momentum and the reaction thrust; it is not a performance formula for any specific propeller type. If significant swirl, unsteady flow, free-surface effects, or complex hull–propulsor interactions are present, a single axial velocity difference is insufficient to predict actual thrust accurately.",
       "workedExample": {
-        "question": "概念計算中，若推進器使每秒 2.4 kg 的水，其軸向速度由 0.8 m/s 增至 2.3 m/s，估算水流動量改變所對應的推力大小。",
+        "question": "For a conceptual calculation, suppose the propulsor increases the axial velocity of 2.4 kg of water per second from 0.8 m/s to 2.3 m/s. Estimate the magnitude of the thrust corresponding to the change in water-flow momentum.",
         "steps": [
-          "採用 T ≈ ṁ(v_out − v_in)，速度差為 2.3 − 0.8 = 1.5 m/s。",
-          "代入得 T ≈ 2.4 kg/s × 1.5 m/s = 3.6 kg·m/s²。"
+          "Use T ≈ ṁ(v_out − v_in); the velocity difference is 2.3 − 0.8 = 1.5 m/s.",
+          "Substituting gives T ≈ 2.4 kg/s × 1.5 m/s = 3.6 kg·m/s²."
         ],
-        "answer": "估算推力為 3.6 N；這是自訂教學數值的理想軸向動量估算，不代表任何實際渡輪性能。"
+        "answer": "The estimated thrust is 3.6 N. This is an ideal axial-momentum estimate using illustrative teaching values, and does not represent the performance of any actual ferry."
       }
     },
     {
-      "name": "馬達—傳動軸旋轉機械功率",
+      "name": "Motor–drive-shaft rotational mechanical power",
       "equation": "P_mech = τω",
       "variables": [
-        { "symbol": "P_mech", "meaning": "傳至傳動軸的旋轉機械功率", "unit": "W" },
-        { "symbol": "τ", "meaning": "馬達施加於軸系的扭矩", "unit": "N·m" },
-        { "symbol": "ω", "meaning": "傳動軸角速度", "unit": "rad/s" }
+        {
+          "symbol": "P_mech",
+          "meaning": "Rotational mechanical power transmitted to the drive shaft",
+          "unit": "W"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "Torque applied by the motor to the shaft system",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Drive-shaft angular velocity",
+          "unit": "rad/s"
+        }
       ],
-      "assumptions": "此式適用於軸上扭矩與角速度可視為同一瞬間或穩態平均值的旋轉系統；弧度在量綱中視為無因次。它計算機械端功率，不等於電池輸出功率；馬達、控制器與傳動軸的損耗須另以效率或能量模型處理。",
+      "assumptions": "This equation applies to a rotating system in which the shaft torque and angular velocity can be treated as values at the same instant or as steady-state averages; radians are dimensionless in dimensional analysis. It calculates mechanical power at the mechanical output, not battery output power. Losses in the motor, controller, and drive shaft must be accounted for separately using an efficiency or energy model.",
       "workedExample": {
-        "question": "一個教學用軸系在某一操作狀態的扭矩為 4.0 N·m，角速度為 12 rad/s，求其機械功率。",
+        "question": "A teaching example shaft system has a torque of 4.0 N·m and an angular velocity of 12 rad/s in a particular operating state. Find its mechanical power.",
         "steps": [
-          "使用 P_mech = τω，確認扭矩與角速度相乘得到瓦特。",
-          "代入 P_mech = 4.0 N·m × 12 rad/s = 48 N·m/s。"
+          "Use P_mech = τω, and verify that multiplying torque by angular velocity gives watts.",
+          "Substituting gives P_mech = 4.0 N·m × 12 rad/s = 48 N·m/s."
         ],
-        "answer": "軸系機械功率為 48 W；該數值僅為自訂例題，不代表真實船用馬達規格。"
+        "answer": "The shaft-system mechanical power is 48 W. This value is for an illustrative example only and does not represent the specifications of a real marine motor."
       }
     },
     {
-      "name": "舵面偏轉造成的簡化偏航力矩",
-      "equation": "N_z ≈ lF_y，F_y ≈ ½ρv²AC_Y",
+      "name": "Simplified yaw moment caused by rudder deflection",
+      "equation": "N_z ≈ lF_y, F_y ≈ ½ρv²AC_Y",
       "variables": [
-        { "symbol": "N_z", "meaning": "舵面側向力對船舶重心的偏航力矩", "unit": "N·m" },
-        { "symbol": "l", "meaning": "重心至舵面側向力作用線的縱向力臂", "unit": "m" },
-        { "symbol": "F_y", "meaning": "水流作用於舵面的側向力", "unit": "N" },
-        { "symbol": "ρ", "meaning": "舵面附近流體密度", "unit": "kg/m³" },
-        { "symbol": "v", "meaning": "舵面相對水流速度", "unit": "m/s" }
+        {
+          "symbol": "N_z",
+          "meaning": "Yaw moment about the vessel's center of gravity due to the rudder's lateral force",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "l",
+          "meaning": "Longitudinal moment arm from the center of gravity to the line of action of the rudder's lateral force",
+          "unit": "m"
+        },
+        {
+          "symbol": "F_y",
+          "meaning": "Lateral force exerted by the water flow on the rudder",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Fluid density near the rudder",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Water velocity relative to the rudder",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "將舵面側向力視為集中於距重心 l 的位置，並以動壓乘參考面積與無因次側力係數近似；舵的偏轉與來流條件會改變 C_Y，該係數不可由本式自行假定為特定船舶數值。小偏轉、附著流及近似穩態來流時較適合用於定性或初步估算；大角度失速、船尾複雜尾流、淺水、波浪及船體—舵耦合會使估算失效。",
+      "assumptions": "Treat the rudder's lateral force as concentrated at a point a distance l from the center of gravity, and approximate it as dynamic pressure multiplied by a reference area and a dimensionless lateral-force coefficient. Rudder deflection and inflow conditions affect C_Y; this coefficient cannot be assumed from this equation to have a specific value for a particular vessel. The model is more suitable for qualitative or preliminary estimates with small deflections, attached flow, and approximately steady inflow. Stall at large angles, complex stern wake, shallow water, waves, and hull–rudder coupling can invalidate the estimate.",
       "workedExample": {
-        "question": "假設一個教學例的舵面側向力為 18 N，作用線距船舶重心 1.2 m，求簡化偏航力矩。",
+        "question": "Suppose the rudder's lateral force in a teaching example is 18 N, and its line of action is 1.2 m from the vessel's center of gravity. Find the simplified yaw moment.",
         "steps": [
-          "使用 N_z ≈ lF_y，將力臂與側向力相乘。",
-          "代入 N_z ≈ 1.2 m × 18 N = 21.6 N·m。"
+          "Use N_z ≈ lF_y, multiplying the moment arm by the lateral force.",
+          "Substituting gives N_z ≈ 1.2 m × 18 N = 21.6 N·m."
         ],
-        "answer": "簡化偏航力矩為 21.6 N·m；側向力是例題給定的教學值，不是由某艘實船舵面尺寸或性能推得。"
+        "answer": "The simplified yaw moment is 21.6 N·m. The lateral force is a teaching value specified for the example; it is not derived from the rudder dimensions or performance of any real vessel."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能以觀察和箭頭圖說出電池、馬達、傳動軸與螺旋槳如何讓船前進，並指出舵面負責改變方向。",
-      "prerequisites": "能辨認船頭、船尾、前進與轉彎，並能比較物體移動方向。",
-      "lesson": "觀察雙體船船殼、乘客甲板、低處電池、馬達、軸、螺旋槳與舵面模型，沿著能量路徑指出各零件的工作。螺旋槳把水往後推，水也以反作用推船往前；舵面改變船尾水流，幫助船轉向。控制器根據定位與避障訊息調整命令，感測器提供資料但不直接推船。",
-      "activity": "用紙箭頭標出電能到馬達旋轉、軸傳扭、槳推水及舵面轉向的方向，再口頭描述船位訊號如何回到控制器。",
-      "challenge": "假設舵面停在中立位置但螺旋槳仍轉動，畫出船仍可前進但沿彎曲航線轉向較困難的情形，並說明理由。"
+      "level": "Elementary School",
+      "objective": "Use observations and arrow diagrams to explain how the battery, motor, drive shaft, and propeller make the boat move forward, and identify the rudder as the component that changes direction.",
+      "prerequisites": "Identify the bow, stern, forward motion, and turning, and compare the directions in which objects move.",
+      "lesson": "Observe a model of a catamaran hull, passenger deck, low-mounted battery, motor, shaft, propeller, and rudder. Trace the energy path and describe the function of each component. The propeller pushes water backward, and the water pushes the boat forward in reaction; the rudder changes the flow at the stern to help the boat turn. The controller adjusts commands based on positioning and obstacle-avoidance information. Sensors provide data but do not directly propel the boat.",
+      "activity": "Use paper arrows to mark the directions of electrical energy to motor rotation, torque transmitted by the shaft, the propeller pushing water, and steering by the rudder, then verbally describe how the boat's position signal returns to the controller.",
+      "challenge": "Assume the rudder remains in the neutral position while the propeller continues to rotate. Draw a boat that can still move forward but has more difficulty turning along a curved route, and explain why."
     },
     {
-      "level": "國中",
-      "objective": "能用比例關係和帶單位代入，解釋水流速度改變與推力、扭矩與角速度與軸功率的關係。",
-      "prerequisites": "具備速度、力、質量流率的基本概念，能處理比例、乘法及 SI 單位。",
-      "lesson": "以 T ≈ ṁ(v_out − v_in) 說明，在質量流率不變時，水流軸向速度改變越大，理想動量估算的推力越大。以 P_mech = τω 計算軸的旋轉功率，並練習將 N·m/s 化為 W。這些估算不包含電池、馬達或推進器的實際損耗，不能當成某一艘船的性能承諾。",
-      "activity": "使用自訂的流率、入口與出口速度及軸扭矩數據，各算一次推力估值與軸功率，並檢查每一步的單位。",
-      "challenge": "在軸扭矩固定時，若角速度加倍，預測理想軸功率如何改變；再列出一項使實際電池功率不會必然按同一比例改變的原因。"
+      "level": "Middle School",
+      "objective": "Use proportional relationships and substitute values with units to explain the relationships between changes in water-flow velocity and thrust, and between torque, angular velocity, and shaft power.",
+      "prerequisites": "Understand the basic concepts of velocity, force, and mass flow rate, and work with proportions, multiplication, and SI units.",
+      "lesson": "Use T ≈ ṁ(v_out − v_in) to explain that, at a constant mass flow rate, a larger change in the axial velocity of the water corresponds to greater thrust in an ideal momentum estimate. Use P_mech = τω to calculate shaft rotational power, and practice converting N·m/s to W. These estimates do not include actual losses in the battery, motor, or propulsor, and cannot be treated as a performance guarantee for any particular vessel.",
+      "activity": "Using illustrative values for flow rate, inlet and outlet velocities, and shaft torque, calculate one thrust estimate and one shaft-power value, and check the units at every step.",
+      "challenge": "With shaft torque held constant, predict how ideal shaft power changes if angular velocity doubles. Then list one reason why actual battery power would not necessarily change by the same proportion."
     },
     {
-      "level": "高中",
-      "objective": "能整理推進與轉向公式中的代數關係，繪製自訂條件下的比例圖，並解釋控制回饋如何修正航向偏差。",
-      "prerequisites": "能操作代數式、平方比例與座標圖，了解牛頓第二定律及作用力與反作用力。",
-      "lesson": "整理動量推力式，畫出固定質量流率時推力對速度差的直線關係；再由 F_y ≈ ½ρv²AC_Y 推知固定幾何與係數時側向力隨流速平方變化。用 N_z ≈ lF_y 說明舵力臂如何影響偏航力矩，並區分舵面轉向與螺旋槳主要推進。把預設航線、定位回報、控制器命令和船體反應畫成閉迴路方塊圖。",
-      "activity": "選取明確標為假設的密度、來流速度、舵面面積及側力係數，計算舵力與偏航力矩，並繪製速度平方與側向力關係圖。",
-      "challenge": "比較舵面卡在中立與正常偏轉兩種概念情境，使用自由體圖說明前進推力可能仍存在，但轉向所需偏航力矩會改變；指出模型未納入的尾流因素。"
+      "level": "High School",
+      "objective": "Rearrange the algebraic relationships in the propulsion and steering equations, plot proportional relationships under specified illustrative conditions, and explain how control feedback corrects heading deviations.",
+      "prerequisites": "Manipulate algebraic expressions, square-law relationships, and coordinate plots, and understand Newton's second law and action–reaction forces.",
+      "lesson": "Rearrange the momentum-thrust equation and plot the linear relationship between thrust and velocity difference at a fixed mass flow rate. Then infer from F_y ≈ ½ρv²AC_Y that, for fixed geometry and coefficient, lateral force varies with the square of flow speed. Use N_z ≈ lF_y to explain how the rudder's moment arm affects yaw moment, and distinguish steering by the rudder from propulsion primarily by the propeller. Draw a closed-loop block diagram showing the planned route, positioning feedback, controller command, and vessel response.",
+      "activity": "Choose density, inflow velocity, rudder area, and lateral-force coefficient values explicitly identified as assumptions. Calculate rudder force and yaw moment, and plot the relationship between velocity squared and lateral force.",
+      "challenge": "Compare two conceptual scenarios, with the rudder fixed at neutral and with normal deflection. Use free-body diagrams to explain that forward thrust may still be present, while the yaw moment required for turning changes; identify wake factors omitted from the model."
     },
     {
-      "level": "大學",
-      "objective": "能以向量動量、旋轉功率與平面偏航力矩建立概念船舶的工程模型，並辨析穩態近似與能量損失。",
-      "prerequisites": "具備微積分、向量力矩、流體動量守恆及基本電機能量轉換知識。",
-      "lesson": "從控制體的動量通量理解 T ≈ ṁΔv 是軸向穩態近似，並討論入口速度、流向與控制體選取。由 P_mech = τω 連結馬達扭矩與軸轉速；若要估計電池端需求，需另行建立含效率與附件負載的能量平衡。以舵面側向力對重心取矩，說明 N_z ≈ lF_y 如何進入船體偏航運動方程，且定位回饋本身不產生推力。",
-      "activity": "建立簡化平面模型：將推力分解至船體縱向，將舵力以力臂轉成偏航力矩，並以明示的假設參數比較不同舵力臂的結果。",
-      "challenge": "提出一組能量與動量檢核，說明所估推力、船速與軸功率若不相容時，應檢查哪些損失、流場或量測假設，而非把偏差歸因於控制器憑空增加能量。"
+      "level": "University",
+      "objective": "Build an engineering model of a conceptual vessel using vector momentum, rotational power, and planar yaw moment, and distinguish steady-state approximations from energy losses.",
+      "prerequisites": "Understand calculus, vector moments, conservation of fluid momentum, and basic electromechanical energy conversion.",
+      "lesson": "Understand from control-volume momentum flux that T ≈ ṁΔv is a steady-state axial approximation, and discuss inlet velocity, flow direction, and control-volume selection. Use P_mech = τω to relate motor torque to shaft speed; estimating battery-side demand requires a separate energy balance that includes efficiency and auxiliary loads. Take the moment of the rudder's lateral force about the center of gravity to explain how N_z ≈ lF_y enters the vessel's yaw-motion equation, and note that positioning feedback does not itself generate thrust.",
+      "activity": "Build a simplified planar model: resolve thrust along the vessel's longitudinal axis, convert rudder force into yaw moment using its moment arm, and compare results for different rudder moment arms using explicitly stated assumed parameters.",
+      "challenge": "Propose an energy and momentum check. Explain which losses, flow-field assumptions, or measurement assumptions should be examined if the estimated thrust, vessel speed, and shaft power are inconsistent, rather than attributing the discrepancy to the controller creating energy from nothing."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次量、數值方法與系統辨識方法評估簡化推進及舵效模型的適用範圍和參數可辨識性。",
-      "prerequisites": "具備流體力學、控制系統、數值計算及實驗資料處理基礎。",
-      "lesson": "檢視推進器與船體尺度效應，可用雷諾數及進速相關無因次參數組織試驗條件，但不可僅靠本題簡式推定真實性能。把舵力模型中的 C_Y 視為依舵角、來流及尾流改變的待辨識函數，並以數值積分求解簡化偏航動態。透過參數敏感度與可辨識性分析，區分感測噪聲、舵效變化及模型結構誤差。",
-      "activity": "設計一個模擬資料研究：在多個假設來流速度和舵角下擬合簡化側力係數，使用殘差圖及交叉驗證檢查模型外推限制。",
-      "challenge": "提出一個低階船舶閉迴路模型的辨識方案，列明輸入、輸出、取樣需求及至少兩種混淆來源，並說明如何避免把控制器反應誤判為舵面本身的水動力。"
+      "level": "Graduate School",
+      "objective": "Use dimensionless quantities, numerical methods, and system-identification methods to assess the range of applicability and parameter identifiability of simplified propulsion and rudder-effectiveness models.",
+      "prerequisites": "Have a foundation in fluid mechanics, control systems, numerical computation, and experimental data processing.",
+      "lesson": "Examine scale effects of the propulsor and hull. Reynolds number and dimensionless parameters related to advance speed can be used to organize test conditions, but actual performance cannot be inferred from the simplified equations in this problem alone. Treat C_Y in the rudder-force model as an unknown function to be identified that varies with rudder angle, inflow, and wake, and use numerical integration to solve the simplified yaw dynamics. Use parameter-sensitivity and identifiability analyses to distinguish sensor noise, changes in rudder effectiveness, and model-structure error.",
+      "activity": "Design a study using simulated data: fit a simplified lateral-force coefficient under multiple assumed inflow velocities and rudder angles, and use residual plots and cross-validation to check the model's extrapolation limits.",
+      "challenge": "Propose an identification plan for a low-order closed-loop vessel model. Specify the inputs, outputs, sampling requirements, and at least two sources of confounding, and explain how to avoid mistaking controller responses for the rudder's hydrodynamics."
     },
     {
-      "level": "博士",
-      "objective": "能界定自動電力渡輪推進—操縱—感測耦合中的可檢驗研究問題，並以實驗驗證和不確定度量化推進模型可信度。",
-      "prerequisites": "具備船舶操縱與推進、控制、實驗設計及不確定度分析的研究能力；可依研究題目補充專門工具。",
-      "lesson": "研究問題可聚焦於螺旋槳尾流對舵效的影響、低速操縱下簡化舵力模型的失效邊界，或定位延遲與水動力不確定性如何共同影響航跡誤差。可將動量與偏航簡式作為可解釋的基線模型，再透過水槽、硬體迴路或經驗證的高保真計算比較，而非把基線式視為普遍真理。實驗應報告量測校正、重複性、參數不確定度與模型差異，並明確區分概念示意與可用於安全決策的證據。",
-      "activity": "撰寫一頁研究計畫，選定一個可延伸問題，設計能分離推進器尾流與舵角效應的試驗或辨識方法，並預先列出誤差傳播與驗證指標。",
-      "challenge": "比較至少兩種候選建模路徑（例如修正的低階模型與耦合流場模型），提出可否證的假設、外部驗證資料需求及不確定度傳遞方式；研究方向可依資源與問題重新選擇，並非唯一學習或研究路徑。"
+      "level": "Doctoral Level",
+      "objective": "Can define testable research questions involving the coupling of propulsion, maneuvering, and sensing in autonomous electric ferries, and use experimental validation and uncertainty quantification to build confidence in propulsion models.",
+      "prerequisites": "Has research capabilities in ship maneuvering and propulsion, control, experimental design, and uncertainty analysis; specialized tools can be added as needed for the research topic.",
+      "lesson": "Research questions could focus on the effect of propeller wake on rudder effectiveness, the limits of validity of simplified rudder-force models in low-speed maneuvering, or how localization delays and hydrodynamic uncertainties jointly affect trajectory error. Simplified momentum and yaw equations can serve as interpretable baseline models, which can then be compared with results from towing-tank tests, hardware-in-the-loop tests, or validated high-fidelity computations, rather than treating the baseline equations as universally valid. Experiments should report measurement calibration, repeatability, parameter uncertainty, and model discrepancies, and clearly distinguish conceptual illustrations from evidence suitable for safety-critical decisions.",
+      "activity": "Write a one-page research proposal that selects an extensible research question, designs an experiment or identification method that separates the effects of propeller wake and rudder angle, and lists error propagation and validation metrics in advance.",
+      "challenge": "Compare at least two candidate modeling approaches (for example, a modified low-order model and a coupled flow-field model), and propose falsifiable hypotheses, requirements for external validation data, and an approach to uncertainty propagation. The research direction can be chosen again based on available resources and the research question; this is not the only possible learning or research pathway."
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
   "id": "1-1",
   "chapter": 1,
-  "chapterTitle": "劃時代的機械",
-  "name": "蒸汽機車",
-  "detail": "以典型往復式蒸汽機車為教學對象，拆解鍋爐、汽缸、活塞連桿與驅動輪等可見核心結構。模型採側前方略偏視角呈現，鍋爐置於車架上方，前端煙箱與煙囪朝向車頭；汽缸連桿與大型驅動輪置於側面並保持可辨識。車輪沿同一軌道方向排列，連桿把活塞的往復運動轉為驅動輪旋轉。以局部透明或剖視展示鍋爐內水與蒸汽通路，不暗示比例、年代或特定車型。",
-  "modelFamily": "往復式蒸汽機車的蒸汽動力與車輪傳動教學模型",
-  "designStatus": "機械原理模型",
+  "chapterTitle": "Revolutionary Machines",
+  "name": "Steam Locomotive",
+  "detail": "Using a typical reciprocating steam locomotive as the teaching subject, this model breaks down the visible core structures: the boiler, cylinders, piston rods and connecting rods, and driving wheels. The model is shown from a slightly elevated front-side angle, with the boiler above the frame and the front smokebox and chimney facing the front of the locomotive; the cylinders, connecting rods, and large driving wheels are positioned on the side and kept clearly identifiable. The wheels are aligned along the same track direction, and the connecting rods convert the pistons’ reciprocating motion into rotation of the driving wheels. A partial transparent or cutaway view shows the water and steam passages inside the boiler. No scale, era, or specific locomotive type is implied.",
+  "modelFamily": "A teaching model of steam power and wheel transmission in a reciprocating steam locomotive",
+  "designStatus": "Mechanical Principles Model",
   "parts": [
     {
       "id": "boiler",
-      "label": "鍋爐與蒸汽室",
+      "label": "Boiler and Steam Chamber",
       "geometry": "cylinder",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#315B78",
-      "function": "封閉容器內的水受熱形成高壓蒸汽；示意剖面可辨識水與蒸汽空間，蒸汽由鍋爐送往汽缸。"
+      "function": "Water in a closed vessel is heated to form high-pressure steam; a schematic cross-section distinguishes the water and steam spaces, and steam flows from the boiler to the cylinders."
     },
     {
       "id": "smokestack",
-      "label": "煙囪與排煙口",
+      "label": "Chimney and Exhaust Outlet",
       "geometry": "pipe",
       "position": [
         1.78,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#34383D",
-      "function": "將燃燒產生的煙氣排至車外；典型機車排出的蒸汽亦有助於抽引火箱煙氣，但煙囪不是驅動輪的直接動力源。"
+      "function": "Exhausts combustion gases outside the locomotive; steam exhausted by a typical locomotive also helps draw smoke from the firebox, but the chimney is not a direct source of power for the driving wheels."
     },
     {
       "id": "firebox",
-      "label": "火箱與熱源",
+      "label": "Firebox and Heat Source",
       "geometry": "box",
       "position": [
         -1.45,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#B94B32",
-      "function": "以燃料燃燒提供熱量，經火箱與鍋爐受熱面加熱鍋爐中的水；火箱位於鍋爐後段下方。"
+      "function": "Fuel combustion provides heat, which is transferred through the firebox and the boiler heating surfaces to the water in the boiler; the firebox is located beneath the rear section of the boiler."
     },
     {
       "id": "cylinder",
-      "label": "蒸汽汽缸",
+      "label": "Steam Cylinder",
       "geometry": "cylinder",
       "position": [
         0.75,
@@ -93,11 +93,11 @@
         0.65
       ],
       "color": "#707B86",
-      "function": "接收經配汽機構控制的高壓蒸汽，讓活塞兩側依時序進汽與排汽，形成往復推力。"
+      "function": "Receives high-pressure steam controlled by the valve gear, allowing steam to enter and exhaust from each side of the piston in sequence to produce reciprocating thrust."
     },
     {
       "id": "pistonRod",
-      "label": "活塞與活塞桿",
+      "label": "Piston and Piston Rod",
       "geometry": "rod",
       "position": [
         0.42,
@@ -115,11 +115,11 @@
         0.85
       ],
       "color": "#D5DCE2",
-      "function": "活塞在汽缸內受蒸汽壓力推動往復，活塞桿將直線往復力傳至主連桿。"
+      "function": "Steam pressure drives the piston back and forth inside the cylinder, and the piston rod transmits the linear reciprocating force to the main connecting rod."
     },
     {
       "id": "driveWheel",
-      "label": "驅動輪組",
+      "label": "Driving Wheel Assembly",
       "geometry": "disc",
       "position": [
         0,
@@ -137,11 +137,11 @@
         0.9
       ],
       "color": "#252A30",
-      "function": "與軌道接觸並承受車身重量；主連桿施加轉矩使驅動輪旋轉，輪軌接觸將轉矩轉化為牽引力。"
+      "function": "Contacts the track and supports the weight of the locomotive; the main connecting rod applies torque to rotate the driving wheels, and the wheel–rail contact converts torque into tractive force."
     },
     {
       "id": "mainRod",
-      "label": "主連桿",
+      "label": "Main Connecting Rod",
       "geometry": "rod",
       "position": [
         0.02,
@@ -159,11 +159,11 @@
         1.05
       ],
       "color": "#C5A76A",
-      "function": "連接活塞桿與驅動輪偏心曲柄銷，把活塞直線往復運動轉為車輪轉動；其兩端分別鉸接，不是固定焊接。"
+      "function": "Connects the piston rod to the driving wheel’s crank pin, converting the piston’s linear reciprocating motion into wheel rotation; both ends are pin-jointed, not rigidly welded."
     },
     {
       "id": "chassis",
-      "label": "車架與軌道承載基座",
+      "label": "Frame and Track-Supporting Base",
       "geometry": "box",
       "position": [
         0,
@@ -181,21 +181,21 @@
         -1.1
       ],
       "color": "#46515B",
-      "function": "承托鍋爐、汽缸與車體設備，並維持輪軸和傳動機構的相對位置；作為剖析模型的承載骨架，不代表完整車體。"
+      "function": "Supports the boiler, cylinders, and locomotive equipment, while maintaining the relative positions of the axles and transmission mechanism; it serves as the supporting framework for the cutaway model and does not represent a complete locomotive body."
     }
   ],
   "energyPath": [
-    "燃料在火箱燃燒，化學能轉為熱能。",
-    "熱量傳給鍋爐中的水，使水汽化並形成高壓蒸汽。",
-    "受配汽控制的蒸汽進入汽缸，膨脹推動活塞往復，熱能轉成機械功。",
-    "活塞桿與主連桿將往復力傳至驅動輪曲柄銷，轉為輪軸的旋轉力矩。",
-    "驅動輪與軌道間的摩擦把輪軸轉矩轉成牽引力，推動機車前進；排汽進煙箱並協助抽引火箱煙氣。"
+    "Fuel burns in the firebox, converting chemical energy into heat.",
+    "Heat is transferred to the water in the boiler, vaporizing it and producing high-pressure steam.",
+    "Steam controlled by the valve gear enters the cylinder and expands, driving the piston back and forth and converting thermal energy into mechanical work.",
+    "The piston rod and main connecting rod transmit the reciprocating force to the driving wheel’s crank pin, converting it into rotational torque on the axle.",
+    "Friction between the driving wheels and the track converts axle torque into tractive force, moving the locomotive forward; exhaust steam enters the smokebox and helps draw smoke from the firebox."
   ],
-  "principle": "蒸汽機車以外燃方式工作：火箱燃燒加熱鍋爐水，產生的高壓蒸汽經配汽機構交替作用於汽缸活塞兩側。活塞的往復位移經活塞桿、主連桿和偏心曲柄銷轉成驅動輪的旋轉。輪軌接觸提供牽引力；排出的蒸汽則進入煙箱並可形成抽力，促進燃燒煙氣經煙囪排出。能量鏈為燃料化學能、熱能、蒸汽壓力所作的機械功，最後成為車輪旋轉與列車前進。",
+  "principle": "A steam locomotive operates by external combustion: fuel burns in the firebox to heat the boiler water, and the resulting high-pressure steam acts alternately on either side of the cylinder piston through the valve gear. The piston’s reciprocating displacement is converted into rotation of the driving wheels by the piston rod, main connecting rod, and crank pin. Wheel–rail contact provides tractive force; exhausted steam enters the smokebox and can create a draught that helps draw combustion gases out through the chimney. The energy chain runs from the chemical energy of the fuel to heat, then to mechanical work by steam pressure, and finally to wheel rotation and the forward motion of the train.",
   "animationStages": [
     {
-      "title": "燃燒加熱鍋爐",
-      "explanation": "火箱中的燃料燃燒放熱，鍋爐水吸收熱量並逐步形成高壓蒸汽；此階段以熱源與鍋爐為主，車輪尚未因本階段直接轉動。",
+      "title": "Fuel Combustion Heats the Boiler",
+      "explanation": "Fuel burns in the firebox and releases heat. The boiler water absorbs the heat and gradually forms high-pressure steam; this stage focuses on the heat source and boiler, and does not directly rotate the wheels.",
       "activeParts": [
         "firebox",
         "boiler",
@@ -203,8 +203,8 @@
       ]
     },
     {
-      "title": "蒸汽進汽推動活塞",
-      "explanation": "配汽機構（本簡化模型未另列可視零件）把鍋爐蒸汽導入汽缸一側，壓力差推動活塞與活塞桿往復；汽缸另一側的蒸汽在相應時序排出。",
+      "title": "Steam Enters and Drives the Piston",
+      "explanation": "The valve gear (not shown as a separate visible component in this simplified model) directs boiler steam into one side of the cylinder. The pressure difference drives the piston and piston rod back and forth, while steam on the other side of the cylinder exhausts in the corresponding sequence.",
       "activeParts": [
         "boiler",
         "cylinder",
@@ -213,8 +213,8 @@
       ]
     },
     {
-      "title": "連桿轉換運動",
-      "explanation": "活塞桿的直線往復力推拉主連桿，連桿對驅動輪偏心曲柄銷施力，使驅動輪繞輪軸旋轉；真實機構需由配汽定時維持連續往復。",
+      "title": "The Connecting Rod Converts the Motion",
+      "explanation": "The linear reciprocating force of the piston rod pushes and pulls the main connecting rod. The rod applies force to the driving wheel’s crank pin, causing the driving wheel to rotate around its axle; in a real mechanism, valve timing is required to maintain continuous reciprocation.",
       "activeParts": [
         "pistonRod",
         "mainRod",
@@ -222,8 +222,8 @@
       ]
     },
     {
-      "title": "車輪牽引並排汽",
-      "explanation": "旋轉的驅動輪藉輪軌摩擦產生向前牽引；汽缸排汽進入煙箱並由煙囪排出，典型配置以排汽抽力輔助火箱通風，循環再回到蒸汽供應與做功。",
+      "title": "The Wheels Provide Traction and Exhaust Steam",
+      "explanation": "The rotating driving wheels generate forward traction through wheel–rail friction; exhaust steam from the cylinders enters the smokebox and exits through the chimney. In a typical arrangement, the exhaust creates a draught that assists airflow through the firebox, and the cycle then returns to steam supply and power production.",
       "activeParts": [
         "driveWheel",
         "mainRod",
@@ -290,170 +290,170 @@
     "smokestack"
   ],
   "learningObjectives": [
-    "能說明火箱如何提供熱量、鍋爐如何把水轉為高壓蒸汽，以及蒸汽如何在汽缸中推動活塞。",
-    "能追蹤活塞桿、主連桿、偏心曲柄銷與驅動輪之間的力與運動傳遞，解釋往復運動如何轉為旋轉。",
-    "能區分驅動輪牽引與煙囪排煙／抽力的功能，並按因果順序描述一個做功循環。"
+    "Can explain how the firebox provides heat, how the boiler converts water into high-pressure steam, and how the steam drives the piston in the cylinder.",
+    "Can trace the transmission of force and motion among the piston rod, main connecting rod, crank pin, and driving wheel, and explain how reciprocating motion is converted into rotation.",
+    "Can distinguish the function of driving-wheel traction from that of chimney exhaust/draught, and describe a power cycle in causal sequence."
   ],
-  "studyQuestion": "若汽缸中的蒸汽能推動活塞，但活塞桿與主連桿未連接到驅動輪曲柄銷，機車為何不能因此獲得持續的輪軸轉矩？請依序指出從蒸汽壓力到軌道牽引力所需的機構與能量轉換。",
-  "caveat": "本模型是以典型往復式蒸汽機車原理為基礎的教學簡化模型，不對應特定實車、年代或尺寸。僅用八個基礎幾何零件表示主要功能；鍋爐剖面、配汽機構、閥門、煙箱、燃料補給、輪軸細節及其他車輪均有省略或簡化，動畫亦非完整配汽定時模擬。不得將示意外觀解讀為可製造的實車設計。",
+  "studyQuestion": "If steam in the cylinder can drive the piston, but the piston rod and main connecting rod are not connected to the driving wheel’s crank pin, why can the locomotive not thereby obtain sustained axle torque? In order, identify the mechanisms and energy conversions required from steam pressure to tractive force at the track.",
+  "caveat": "This is a simplified teaching model based on the principles of a typical reciprocating steam locomotive; it does not correspond to a specific real locomotive, era, or size. Only eight basic geometric components are used to represent the main functions. The boiler cutaway, valve gear, valves, smokebox, fuel supply, axle details, other wheels, and additional features are omitted or simplified, and the animation is not a complete simulation of valve timing. The schematic appearance must not be interpreted as a manufacturable real-locomotive design.",
   "mathCourse": {
     "id": "1-1",
-    "title": "蒸汽機車",
+    "title": "Steam locomotive",
     "equations": [
       {
-        "name": "蒸汽壓差對活塞的推力",
+        "name": "Thrust on a piston due to a steam pressure difference",
         "equation": "F = Δp × A",
         "variables": [
           {
             "symbol": "F",
-            "meaning": "蒸汽壓差作用於活塞所形成的理想軸向推力",
+            "meaning": "Ideal axial thrust generated by a steam pressure difference acting on a piston",
             "unit": "N"
           },
           {
             "symbol": "Δp",
-            "meaning": "活塞兩側的壓力差",
+            "meaning": "Pressure difference across the piston",
             "unit": "Pa"
           },
           {
             "symbol": "A",
-            "meaning": "活塞受壓的有效面積",
+            "meaning": "Effective area of the piston exposed to pressure",
             "unit": "m²"
           }
         ],
-        "assumptions": "假設活塞面上壓力均勻、活塞密封且受力方向垂直於面；此式給出壓力推力，不含摩擦、活塞桿背壓、蒸汽流動損失及慣性力。真實汽缸壓力隨配汽時序與活塞位置改變，不能把單一壓差視為整個循環的固定值。",
+        "assumptions": "Assume that pressure is uniform over the piston face, the piston is sealed, and the force acts perpendicular to the face. This equation gives the pressure force and does not include friction, back pressure on the piston rod, steam-flow losses, or inertial forces. In a real cylinder, pressure varies with valve timing and piston position, so a single pressure difference cannot be treated as constant throughout the entire cycle.",
         "workedExample": {
-          "question": "某教學算例中，活塞有效面積為 0.012 m²，兩側壓差為 180000 Pa。理想壓力推力是多少？",
+          "question": "In a teaching example, the effective piston area is 0.012 m² and the pressure difference across the piston is 180000 Pa. What is the ideal pressure force?",
           "steps": [
-            "套用 F = Δp × A，代入 Δp = 180000 Pa、A = 0.012 m²。",
-            "計算 F = 180000 × 0.012 = 2160；Pa·m² 等於 N。"
+            "Apply F = Δp × A, substituting Δp = 180000 Pa and A = 0.012 m².",
+            "Calculate F = 180000 × 0.012 = 2160; Pa·m² is equivalent to N."
           ],
-          "answer": "理想軸向推力為 2160 N。這是自訂教學數值，不代表任何特定實車。"
+          "answer": "The ideal axial thrust is 2160 N. These are illustrative teaching values and do not represent any specific real locomotive."
         }
       },
       {
-        "name": "主連桿對曲柄銷的轉矩",
+        "name": "Torque exerted on the crankpin by the main rod",
         "equation": "τ = r × F × sin φ",
         "variables": [
           {
             "symbol": "τ",
-            "meaning": "曲柄軸上的力矩大小",
+            "meaning": "Magnitude of the moment on the crankshaft",
             "unit": "N·m"
           },
           {
             "symbol": "r",
-            "meaning": "輪軸中心至曲柄銷的距離",
+            "meaning": "Distance from the wheel-axle center to the crankpin",
             "unit": "m"
           },
           {
             "symbol": "F",
-            "meaning": "主連桿在曲柄銷處施加的力大小",
+            "meaning": "Magnitude of the force applied by the main rod at the crankpin",
             "unit": "N"
           },
           {
             "symbol": "φ",
-            "meaning": "曲柄半徑向量與連桿力方向的夾角",
+            "meaning": "Angle between the crank-radius vector and the direction of the connecting-rod force",
             "unit": "rad"
           }
         ],
-        "assumptions": "以剛體平面機構及瞬時力矩計算，忽略軸承摩擦、連桿變形及零件慣性；角度須依兩向量夾角定義。當連桿力線通過輪軸中心（φ = 0 或 π）時，該力的瞬時轉矩為零；曲柄連桿位置與配汽定時會使實際力隨時間變化。",
+        "assumptions": "Calculate using a planar rigid-body mechanism and instantaneous torque, neglecting bearing friction, connecting-rod deformation, and component inertia; define the angle as the angle between the two vectors. When the line of action of the connecting-rod force passes through the wheel-axle center (φ = 0 or π), the instantaneous torque due to that force is zero. The crank-and-rod position and valve timing cause the actual force to vary over time.",
         "workedExample": {
-          "question": "自訂算例中，曲柄半徑 r = 0.16 m，主連桿力 F = 500 N，兩者夾角 φ = 60°。曲柄銷所受轉矩大小為何？",
+          "question": "In an illustrative example, the crank radius is r = 0.16 m, the main-rod force is F = 500 N, and the angle between them is φ = 60°. What is the magnitude of the torque on the crankpin?",
           "steps": [
-            "將角度換成弧度：60° = π/3 rad，且 sin 60° ≈ 0.866。",
-            "代入 τ = r × F × sin φ = 0.16 m × 500 N × 0.866 ≈ 69.3 N·m。"
+            "Convert the angle to radians: 60° = π/3 rad, and sin 60° ≈ 0.866.",
+            "Substitute into τ = r × F × sin φ = 0.16 m × 500 N × 0.866 ≈ 69.3 N·m."
           ],
-          "answer": "瞬時轉矩約為 69.3 N·m；數值僅為教學算例。"
+          "answer": "The instantaneous torque is approximately 69.3 N·m; this value is for an illustrative teaching example only."
         }
       },
       {
-        "name": "驅動輪轉矩轉為輪軌牽引力及黏著上限",
-        "equation": "F牽引 = τ輪 / R；且 F牽引 ≤ μ × N",
+        "name": "Converting driving-wheel torque to wheel–rail tractive force and the adhesion limit",
+        "equation": "F_tractive = τ_wheel / R;and F_tractive ≤ μ × N",
         "variables": [
           {
-            "symbol": "F牽引",
-            "meaning": "輪軌接觸所提供的縱向牽引力",
+            "symbol": "F_tractive",
+            "meaning": "Longitudinal tractive force provided by wheel–rail contact",
             "unit": "N"
           },
           {
-            "symbol": "τ輪",
-            "meaning": "驅動輪軸上的有效轉矩",
+            "symbol": "τ_wheel",
+            "meaning": "Effective torque on the driving-wheel axle",
             "unit": "N·m"
           },
           {
             "symbol": "R",
-            "meaning": "驅動輪的有效滾動半徑",
+            "meaning": "Effective rolling radius of the driving wheel",
             "unit": "m"
           },
           {
             "symbol": "μ",
-            "meaning": "輪軌接觸的等效靜摩擦係數",
-            "unit": "1（無因次）"
+            "meaning": "Equivalent coefficient of static friction at the wheel–rail contact",
+            "unit": "1 (dimensionless)"
           },
           {
             "symbol": "N",
-            "meaning": "該驅動輪組承受的法向載重",
+            "meaning": "Normal load carried by the driving wheelset",
             "unit": "N"
           }
         ],
-        "assumptions": "轉矩換算式假設輪軸準靜態、有效半徑固定且忽略傳動損失；黏著限制是簡化庫侖摩擦模型，假設接觸未滑動且 μ 可用單一值描述。若輪軌滑移、載重分配變動、軌面狀態改變或有多組驅動輪，須改用相應接觸與載重模型；本式不含列車阻力或加速度。",
+        "assumptions": "The torque-conversion equation assumes a quasi-static wheel axle, a fixed effective radius, and negligible drivetrain losses. The adhesion limit is based on a simplified Coulomb friction model, assuming no slip at the contact and that μ can be represented by a single value. If wheel–rail slip occurs, load distribution changes, rail-surface conditions vary, or multiple driving wheelsets are involved, an appropriate contact and load model must be used instead. This equation does not include train resistance or acceleration.",
         "workedExample": {
-          "question": "教學算例給定驅動輪有效轉矩 240 N·m、半徑 0.40 m、等效摩擦係數 0.20，且該輪組法向載重 4000 N。理想牽引力及黏著上限各為多少？",
+          "question": "A teaching example specifies an effective driving-wheel torque of 240 N·m, a radius of 0.40 m, an equivalent friction coefficient of 0.20, and a normal load of 4000 N on that wheelset. What are the ideal tractive force and the adhesion limit?",
           "steps": [
-            "理想轉矩換算得到 F牽引 = τ輪 / R = 240 N·m / 0.40 m = 600 N。",
-            "黏著上限為 μ × N = 0.20 × 4000 N = 800 N；比較可知 600 N 小於 800 N。"
+            "The ideal torque conversion gives F_tractive = τ_wheel / R = 240 N·m / 0.40 m = 600 N.",
+            "The adhesion limit is μ × N = 0.20 × 4000 N = 800 N; comparison shows that 600 N is less than 800 N."
           ],
-          "answer": "理想牽引力為 600 N，簡化黏著上限為 800 N，因此此算例下未超過模型上限；數值不代表實車性能。"
+          "answer": "The ideal tractive force is 600 N, and the simplified adhesion limit is 800 N, so this example does not exceed the model limit. These values do not represent real locomotive performance."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依零件觀察說出火箱加熱鍋爐、水蒸氣推動活塞、連桿帶動驅動輪及輪軌接觸推車前進的順序。",
-        "prerequisites": "知道熱會使物質狀態改變，並能辨認推、拉、轉動與直線往復等日常運動。",
-        "lesson": "火箱是熱源，鍋爐把熱傳給水，產生的蒸汽進入汽缸推動活塞。活塞桿與兩端鉸接的主連桿把往復推拉傳給驅動輪曲柄銷，使車輪轉動。車輪與軌道接觸才提供向前牽引；煙囪排煙並可協助抽引煙氣，不是直接推動車輪的零件。",
-        "activity": "用紙片表示活塞桿、可轉動圓片表示驅動輪，手動推拉連桿並觀察直線運動如何造成圓片轉動，再畫箭頭標出能量傳遞順序。",
-        "challenge": "若拆開活塞桿與主連桿的鉸接處，指出仍會動的部分與不能由蒸汽推力帶動的部分，並用一句話解釋原因。"
+        "level": "Elementary School",
+        "objective": "Can describe the sequence by observing the components: the firebox heats the boiler, steam pushes the piston, the connecting rod drives the driving wheel, and wheel–rail contact propels the vehicle forward.",
+        "prerequisites": "Knows that heat can change the state of matter and can identify everyday motions such as pushing, pulling, rotation, and linear reciprocation.",
+        "lesson": "The firebox is the heat source. The boiler transfers heat to the water, producing steam that enters the cylinder and pushes the piston. The piston rod and the main rod, which is hinged at both ends, transmit the reciprocating push and pull to the crankpin on the driving wheel, causing the wheel to rotate. Contact between the wheel and the track provides forward traction; the chimney exhausts smoke and can help draw out flue gases, but it is not a component that directly drives the wheels.",
+        "activity": "Use a strip of paper to represent the piston rod and a rotatable disk to represent the driving wheel. Push and pull the connecting rod by hand, observe how linear motion causes the disk to rotate, and then draw arrows to show the sequence of energy transfer.",
+        "challenge": "If the hinged connection between the piston rod and the main rod is disconnected, identify which parts can still move and which parts cannot be driven by steam thrust, and explain why in one sentence."
       },
       {
-        "level": "國中",
-        "objective": "能用 F = Δp × A 解釋並計算壓力差形成的活塞推力，並以比例關係比較不同面積或壓差。",
-        "prerequisites": "理解面積、力、壓力的基本概念與 SI 單位，會代入乘法計算並進行單位換算。",
-        "lesson": "汽缸兩側壓力不同時，壓力差作用在活塞有效面積上形成軸向推力，模型寫成 F = Δp × A。若面積固定，壓差加倍則理想推力加倍；若壓差固定，面積加倍亦然。這是瞬時理想值，真實蒸汽壓力會受配汽時序影響，且摩擦與背壓會使傳到連桿的力不同。",
-        "activity": "取自訂數值 Δp = 120000 Pa、A = 0.010 m²，計算理想推力；再固定其中一項，將另一項加倍，整理成表格並畫出推力對該變數的直線圖。",
-        "challenge": "說明為何只有鍋爐蒸汽壓力而沒有活塞兩側壓力差，不能直接用來求活塞推力；列出一個使理想模型偏離實際的因素。"
+        "level": "Middle School",
+        "objective": "Can explain and calculate piston thrust generated by a pressure difference using F = Δp × A, and compare different areas or pressure differences using proportional relationships.",
+        "prerequisites": "Understands the basic concepts of area, force, and pressure and their SI units; can substitute values into a multiplication equation and convert units.",
+        "lesson": "When the pressures on the two sides of a cylinder differ, the pressure difference acts over the effective piston area to produce axial thrust, modeled by F = Δp × A. With area fixed, doubling the pressure difference doubles the ideal thrust; likewise, with pressure difference fixed, doubling the area doubles the thrust. This is an instantaneous ideal value. Actual steam pressure is affected by valve timing, and friction and back pressure make the force transmitted to the connecting rod different.",
+        "activity": "Using the illustrative values Δp = 120000 Pa and A = 0.010 m², calculate the ideal thrust. Then hold one quantity fixed, double the other, organize the results in a table, and plot a straight-line graph of thrust against the variable.",
+        "challenge": "Explain why boiler steam pressure alone, without the pressure difference across the piston, cannot be used directly to calculate piston thrust. List one factor that causes the ideal model to differ from reality."
       },
       {
-        "level": "高中",
-        "objective": "能以向量力矩模型 τ = r × F × sin φ 分析主連桿力如何對曲柄軸產生隨幾何位置改變的轉矩，並用圖表呈現角度效應。",
-        "prerequisites": "熟悉三角函數、弧度、力的方向與力臂概念，能整理公式並繪製座標圖。",
-        "lesson": "主連桿的力只有垂直於曲柄半徑的分量會產生曲柄轉矩，因此瞬時大小為 τ = r × F × sin φ。曲柄轉一周時 φ 改變，即使連桿力大小近似不變，轉矩也會改變；力線通過輪軸時轉矩為零。從推力到車輪牽引還要經過連桿幾何、輪軸與輪軌接觸，不能把活塞推力直接等同於牽引力。",
-        "activity": "選定自訂 r 與 F，分別代入 φ = 0°、30°、60°、90°、120°，計算轉矩並繪製 τ 對 φ 的圖，標記零轉矩與最大值位置。",
-        "challenge": "根據轉矩曲線說明單一曲柄位置為何無法代表整個週期的輸出，並提出一項需要更多機構資訊才能估算平均轉矩的原因。"
+        "level": "High School",
+        "objective": "Can analyze how the main-rod force produces torque on the crankshaft that varies with geometric position using the vector torque model τ = r × F × sin φ, and represent the angle effect in a graph.",
+        "prerequisites": "Is familiar with trigonometric functions, radians, force direction, and the moment arm; can rearrange equations and plot coordinate graphs.",
+        "lesson": "Only the component of the main-rod force perpendicular to the crank radius produces crank torque, so its instantaneous magnitude is τ = r × F × sin φ. As the crank rotates through one revolution, φ changes, and the torque changes even if the connecting-rod force remains approximately constant; the torque is zero when the line of action passes through the wheel axle. Converting thrust into wheel tractive force also involves connecting-rod geometry, the wheel axle, and wheel–rail contact, so piston thrust cannot be equated directly with tractive force.",
+        "activity": "Choose illustrative values for r and F, substitute φ = 0°, 30°, 60°, 90°, and 120°, calculate the torque, and plot τ against φ, marking the zero-torque and maximum-value positions.",
+        "challenge": "Using the torque curve, explain why a single crank position cannot represent the output over an entire cycle, and give one reason why more mechanism information is needed to estimate the average torque."
       },
       {
-        "level": "大學",
-        "objective": "能以向量與微積分表達理想滑塊—曲柄的位移、速度及功率傳遞，並建立蒸汽推力至輪軌牽引的工程模型。",
-        "prerequisites": "具備微積分、平面運動學、牛頓力學、功與功率，以及基本熱力學能量觀念。",
-        "lesson": "將曲柄半徑記為 r、連桿長度記為 l、曲柄角記為 θ，理想滑塊—曲柄位置可寫成 x(θ) = r cos θ + √(l² − r² sin² θ)，實際正負號依座標定義而定。對時間微分可得活塞速度，配合瞬時力得機械功率 P = Fv；對曲柄則有 P = τω，理想無損時兩者相等。輪軸轉矩可用有效半徑換算為牽引力，但須與輪軌黏著條件及阻力模型分開處理。",
-        "activity": "以自訂 r、l 和角速度建立 θ 的離散網格，計算活塞位置與數值微分速度，繪製一周的位移—角度和速度—角度圖，並檢查接近死點時的幾何特徵。",
-        "challenge": "寫出包含汽缸壓力差、活塞面積、滑塊—曲柄運動學及輪半徑的符號化牽引力鏈，標明每一段的理想化假設及可能的能量損失。"
+        "level": "University",
+        "objective": "Can use vectors and calculus to describe the displacement, velocity, and power transmission of an ideal slider–crank mechanism, and develop an engineering model from steam thrust to wheel–rail tractive force.",
+        "prerequisites": "Has a foundation in calculus, planar kinematics, Newtonian mechanics, work and power, and basic thermodynamic energy concepts.",
+        "lesson": "Let the crank radius be r, the connecting-rod length be l, and the crank angle be θ. The position of an ideal slider–crank mechanism can be written as x(θ) = r cos θ + √(l² − r² sin² θ); the actual sign depends on the coordinate definition. Differentiating with respect to time gives the piston velocity, and combining this with the instantaneous force gives mechanical power P = Fv. For the crank, P = τω; the two are equal in the ideal lossless case. Axle torque can be converted to tractive force using the effective radius, but this must be treated separately from wheel–rail adhesion conditions and the resistance model.",
+        "activity": "Using illustrative values for r, l, and angular velocity, create a discrete grid of θ, calculate piston position and numerically differentiated velocity, and plot the displacement–angle and velocity–angle curves over one revolution. Examine the geometric characteristics near the dead centers.",
+        "challenge": "Write a symbolic chain from cylinder pressure difference, piston area, and slider–crank kinematics to wheel radius and tractive force, labeling the idealizing assumptions and possible energy losses at each stage."
       },
       {
-        "level": "研究所",
-        "objective": "能運用無因次分析、數值方法及系統辨識，研究蒸汽供應、曲柄機構與輪軌牽引之間的動態耦合。",
-        "prerequisites": "具備熱力學、機構動力學、常微分方程、數值計算與實驗資料處理基礎。",
-        "lesson": "可用曲柄角、輪軸角速度、汽缸壓差及活塞面積建立耦合狀態模型，將蒸汽壓力對時間或曲柄角的變化納入，而非假設定壓。以特徵長度、時間與力尺度無因次化後，可比較幾何比例與慣性效應，並辨識準靜態近似何時不足。數值積分時須處理汽缸進排汽切換、幾何死點與輪軌黏著限制；參數可由教學台架資料估計，並附殘差及不確定度。",
-        "activity": "用自訂且明確標註的模擬參數建立滑塊—曲柄常微分方程模型，採用步長收斂檢查，對比定壓模型與週期壓力輸入下的轉矩波形。",
-        "challenge": "設計一個不宣稱代表特定實車的系統辨識方案，說明哪些可量測訊號有助於區分汽缸壓力變化、機械摩擦與輪軌滑移，並提出至少一項參數可識別性的限制。"
+        "level": "Graduate School",
+        "objective": "Can apply dimensional analysis, numerical methods, and system identification to study the dynamic coupling among steam supply, the crank mechanism, and wheel–rail traction.",
+        "prerequisites": "Has a foundation in thermodynamics, mechanism dynamics, ordinary differential equations, numerical computation, and experimental data processing.",
+        "lesson": "A coupled state-space model can be built using crank angle, axle angular velocity, cylinder pressure difference, and piston area, incorporating variations in steam pressure over time or crank angle rather than assuming constant pressure. After nondimensionalization using characteristic length, time, and force scales, geometric ratios and inertial effects can be compared, and the limits of the quasi-static approximation can be identified. Numerical integration must account for cylinder steam admission and exhaust switching, geometric dead centers, and wheel–rail adhesion limits. Parameters can be estimated from teaching-rig data, with residuals and uncertainties reported.",
+        "activity": "Build a slider–crank ordinary differential equation model using custom, clearly labeled simulation parameters. Apply a step-size convergence check and compare torque waveforms under a constant-pressure model and periodic pressure input.",
+        "challenge": "Design a system-identification approach that does not claim to represent a specific real locomotive. Explain which measurable signals can help distinguish changes in cylinder pressure, mechanical friction, and wheel–rail slip, and identify at least one limitation on parameter identifiability."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的蒸汽動力—連桿—輪軌耦合研究問題，建立可反駁的模型假說，並以實驗驗證與不確定度分析界定結論。",
-        "prerequisites": "具備進階熱流、非線性動力系統、實驗設計、量測校正及統計不確定度分析能力；研究方向可依專長調整。",
-        "lesson": "研究可聚焦於配汽造成的非定常汽缸壓力如何改變曲柄週期轉矩，或輪軌接觸條件與驅動輪載重分配如何限制牽引。須區分可視教學模型省略的配汽機構、汽缸熱力過程與多輪耦合，並清楚界定簡化模型的適用範圍。可採機理模型、資料驅動辨識或兩者融合，藉獨立實驗資料檢驗預測；結論須報告量測校正、參數相關性、模型誤差與不確定度傳播。這些是可延伸的研究路徑，不構成唯一學習或研究順序。",
-        "activity": "提出一項聚焦於壓力波形、曲柄幾何或輪軌黏著的研究問題，預先指定觀測量與對照條件，撰寫含重複試驗、感測器校正、誤差傳播及模型外部驗證的方案。",
-        "challenge": "說明何種實驗結果會否證你的模型假說，如何量化參數與量測不確定度對牽引預測的影響，以及如何避免把教學模型的自訂參數誤解為特定實車性能。"
+        "level": "Doctoral Level",
+        "objective": "Formulate testable research questions about the coupling of steam power, connecting rods, and wheel–rail interaction; develop falsifiable model hypotheses; and use experimental validation and uncertainty analysis to define the conclusions.",
+        "prerequisites": "Demonstrate advanced capabilities in heat transfer and fluid flow, nonlinear dynamical systems, experimental design, measurement calibration, and statistical uncertainty analysis. The research direction can be adapted to the area of expertise.",
+        "lesson": "Research could focus on how unsteady cylinder pressure caused by steam distribution changes crank-cycle torque, or on how wheel–rail contact conditions and driving-wheel load distribution limit traction. Distinguish the valve gear, cylinder thermodynamic processes, and multi-wheel coupling omitted from a visual teaching model, and clearly define the scope of simplified models. A mechanistic model, data-driven identification, or a combination of the two can be used, with predictions tested against independent experimental data. Conclusions must report measurement calibration, parameter correlations, model error, and uncertainty propagation. These are research directions that can be pursued further, not a prescribed or exclusive learning or research sequence.",
+        "activity": "Propose a research question focused on the pressure waveform, crank geometry, or wheel–rail adhesion. Specify the observables and control conditions in advance, and draft a plan that includes repeated trials, sensor calibration, error propagation, and external model validation.",
+        "challenge": "Explain what experimental results would falsify your model hypothesis, how to quantify the effects of parameter and measurement uncertainty on traction predictions, and how to avoid interpreting the custom parameters of a teaching model as the performance of a specific real locomotive."
       }
     ]
   }

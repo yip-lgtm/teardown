@@ -1,114 +1,166 @@
 {
   "id": "7-10",
-  "title": "人力水翼船",
+  "title": "Human-Powered Hydrofoil Boat",
   "equations": [
     {
-      "name": "曲柄旋轉功率",
+      "name": "Crank rotational power",
       "equation": "P = τω",
       "variables": [
-        {"symbol": "P", "meaning": "曲柄軸傳出的旋轉功率", "unit": "W"},
-        {"symbol": "τ", "meaning": "曲柄軸上的力矩", "unit": "N·m"},
-        {"symbol": "ω", "meaning": "曲柄角速度", "unit": "rad/s"}
+        {
+          "symbol": "P",
+          "meaning": "Rotational power transmitted by the crankshaft",
+          "unit": "W"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "Torque on the crankshaft",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Crank angular velocity",
+          "unit": "rad/s"
+        }
       ],
-      "assumptions": "適用於所考察時段內力矩與角速度近似穩定、以軸上機械輸出功率為目標的旋轉運動；未計入軸承、鏈條及其他傳動損失。踩踏力或轉速大幅變動時，應使用瞬時值 P(t)=τ(t)ω(t) 或對功率取時間平均。",
+      "assumptions": "Applies to rotational motion over an interval in which torque and angular velocity are approximately constant, when the quantity of interest is the mechanical output power at the shaft; bearing, chain, and other transmission losses are not included. When pedaling force or rotational speed varies significantly, use the instantaneous value P(t)=τ(t)ω(t) or the time-averaged power.",
       "workedExample": {
-        "question": "某教學假想情境中，曲柄軸力矩為 8.0 N·m、角速度為 2.0 rad/s，軸上功率為多少？",
+        "question": "In a hypothetical teaching example, the crankshaft torque is 8.0 N·m and the angular velocity is 2.0 rad/s. What is the power at the shaft?",
         "steps": [
-          "使用 P=τω，代入 τ=8.0 N·m 與 ω=2.0 rad/s。",
-          "計算 P=(8.0)(2.0)=16 W；因 rad 為無因次，N·m/s 等於 W。"
+          "Use P=τω, substituting τ=8.0 N·m and ω=2.0 rad/s.",
+          "Calculate P=(8.0)(2.0)=16 W; since rad is dimensionless, N·m/s equals W."
         ],
-        "answer": "曲柄軸輸出功率為 16 W（此為自訂例題值，不代表特定設備性能）。"
+        "answer": "The crankshaft output power is 16 W (this is a value from a custom example, not a performance specification for any particular equipment)."
       }
     },
     {
-      "name": "水翼準定常升力模型",
+      "name": "Quasi-steady lift model for a hydrofoil",
       "equation": "L = ½ρv²SC_L",
       "variables": [
-        {"symbol": "L", "meaning": "水翼垂直於來流方向的升力分量", "unit": "N"},
-        {"symbol": "ρ", "meaning": "水的密度", "unit": "kg/m³"},
-        {"symbol": "v", "meaning": "水翼相對於水的來流速度", "unit": "m/s"},
-        {"symbol": "S", "meaning": "水翼參考面積", "unit": "m²"},
-        {"symbol": "C_L", "meaning": "由翼型、迎角及流況決定的升力係數", "unit": "1（無因次）"}
+        {
+          "symbol": "L",
+          "meaning": "Lift component of the hydrofoil perpendicular to the incoming flow",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Density of water",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Incoming flow velocity relative to the hydrofoil",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "S",
+          "meaning": "Hydrofoil reference area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "Lift coefficient determined by the airfoil profile, angle of attack, and flow conditions",
+          "unit": "1 (dimensionless)"
+        }
       ],
-      "assumptions": "將水視為密度近似固定的連續流體，並假設水翼流動可用準定常升力係數表示；適用範圍受迎角、雷諾數、自由液面、翼尖效應與空化等影響。大迎角失速、強烈非定常流或水翼部分出水時，固定 C_L 的模型會失效。此式給單片水翼的升力估算，不單獨決定前後翼的姿態平衡。",
+      "assumptions": "Treat water as a continuum with approximately constant density, and assume that the flow around the hydrofoil can be represented using a quasi-steady lift coefficient. The range of applicability is affected by angle of attack, Reynolds number, the free surface, tip effects, and cavitation. The model with fixed C_L fails at large-angle stall, in strongly unsteady flow, or when part of the hydrofoil emerges from the water. This equation estimates the lift of a single hydrofoil; it does not, by itself, determine the trim balance of the front and rear hydrofoils.",
       "workedExample": {
-        "question": "以自訂教學值 ρ=1000 kg/m³、v=2.0 m/s、S=0.10 m²、C_L=0.40，估算單片水翼升力。",
+        "question": "Estimate the lift on a single hydrofoil using the custom teaching values ρ=1000 kg/m³, v=2.0 m/s, S=0.10 m², and C_L=0.40.",
         "steps": [
-          "代入 L=½ρv²SC_L：L=½(1000)(2.0²)(0.10)(0.40)。",
-          "依序計算 2.0²=4.0，故 L=0.5×1000×4.0×0.10×0.40=80 N；單位化簡為 kg·m/s²。"
+          "Substitute into L=½ρv²SC_L: L=½(1000)(2.0²)(0.10)(0.40).",
+          "Calculate in sequence: 2.0²=4.0, so L=0.5×1000×4.0×0.10×0.40=80 N; the units simplify to kg·m/s²."
         ],
-        "answer": "估算升力為 80 N。這是理想化的自訂例題，不是實際水翼的性能值；整船升力還須合併前後水翼並考慮姿態與阻力。"
+        "answer": "The estimated lift is 80 N. This is an idealized custom example, not a performance value for an actual hydrofoil; the total lift on the boat also requires combining the front and rear hydrofoils and accounting for trim and drag."
       }
     },
     {
-      "name": "螺旋槳水流動量推力近似",
+      "name": "Approximate propeller thrust from water-flow momentum",
       "equation": "T ≈ ṁΔv = ρQ(v_out − v_in)",
       "variables": [
-        {"symbol": "T", "meaning": "水流動量改變所對應的軸向推力大小", "unit": "N"},
-        {"symbol": "ṁ", "meaning": "通過控制體的水質量流率", "unit": "kg/s"},
-        {"symbol": "Δv", "meaning": "水流軸向速度改變量 v_out−v_in", "unit": "m/s"},
-        {"symbol": "ρ", "meaning": "水的密度", "unit": "kg/m³"},
-        {"symbol": "Q", "meaning": "控制體的體積流率", "unit": "m³/s"}
+        {
+          "symbol": "T",
+          "meaning": "Magnitude of the axial thrust corresponding to the change in water-flow momentum",
+          "unit": "N"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Mass flow rate of water through the control volume",
+          "unit": "kg/s"
+        },
+        {
+          "symbol": "Δv",
+          "meaning": "Change in the axial velocity of the water flow, v_out−v_in",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Density of water",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "Volumetric flow rate of the control volume",
+          "unit": "m³/s"
+        }
       ],
-      "assumptions": "以穩態、近似一維的控制體動量平衡作簡化，假設所選流管的質量流率可代表螺旋槳加速的水流，並忽略壓力推力差、旋流、自由液面與船體干擾；完整螺旋槳尾流分析需納入這些效應。推力由水流動量變化產生，水翼升力不是推進力來源。",
+      "assumptions": "This is a simplified, steady, approximately one-dimensional control-volume momentum balance. It assumes that the mass flow rate in the selected streamtube represents the water accelerated by the propeller, and neglects pressure-thrust differences, swirl, the free surface, and hull interference; a complete analysis of the propeller wake must include these effects. Thrust is produced by a change in water momentum; hydrofoil lift is not the source of propulsion.",
       "workedExample": {
-        "question": "某自訂理想化例題的水流質量流率為 0.20 kg/s，軸向速度改變量為 1.5 m/s，估算推力大小。",
+        "question": "In a custom idealized example, the water mass flow rate is 0.20 kg/s and the change in axial velocity is 1.5 m/s. Estimate the thrust magnitude.",
         "steps": [
-          "採用 T≈ṁΔv，代入 ṁ=0.20 kg/s、Δv=1.5 m/s。",
-          "計算 T≈(0.20)(1.5)=0.30 kg·m/s²=0.30 N。"
+          "Use T≈ṁΔv, substituting ṁ=0.20 kg/s and Δv=1.5 m/s.",
+          "Calculate T≈(0.20)(1.5)=0.30 kg·m/s²=0.30 N."
         ],
-        "answer": "此簡化動量模型給出的推力估算為 0.30 N；數值僅為自訂教學例題，不代表任何特定螺旋槳。"
+        "answer": "This simplified momentum model gives an estimated thrust of 0.30 N; this value is for a custom teaching example only and does not represent any particular propeller."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能用觀察描述騎乘者踩踏後曲柄與螺旋槳轉動，並指出水翼負責向上承托、螺旋槳負責向後推水。",
-      "prerequisites": "具備推、拉、快慢與上、下方向等日常經驗即可。",
-      "lesson": "觀察示意船的零件，沿著騎乘者、曲柄、鏈條、螺旋槳追蹤動作如何傳下去。螺旋槳把水往後推，船因此受到向前的作用；前後水翼遇到流動的水時則有向上的力。船速慢下來時，水翼的承托也會變弱。",
-      "activity": "以紙卡代表船體、兩片小卡代表前後水翼，用手在水盆旁推動水流模型，記錄卡片受力方向並畫出能量與動作箭頭。",
-      "challenge": "若停止踩踏，依序說明螺旋槳、水流、船速、水翼承托與船體高度可能如何改變。"
+      "level": "Elementary School",
+      "objective": "Use observations to describe how pedaling turns the crank and propeller, and identify that the hydrofoils provide upward support while the propeller pushes water backward.",
+      "prerequisites": "Everyday experience with pushing, pulling, faster and slower motion, and upward and downward directions is sufficient.",
+      "lesson": "Observe the parts of a schematic boat and trace how motion is transmitted from the rider through the crank and chain to the propeller. The propeller pushes water backward, and the boat is consequently acted on in the forward direction; the front and rear hydrofoils experience upward forces when they encounter flowing water. As the boat slows down, the support from the hydrofoils also weakens.",
+      "activity": "Use a piece of paper or card to represent the hull and two small cards to represent the front and rear hydrofoils. Use your hand to move water in a flow model beside a basin, record the directions of the forces on the cards, and draw arrows showing energy and motion.",
+      "challenge": "If pedaling stops, describe in sequence how the propeller, water flow, boat speed, hydrofoil support, and hull height might change."
     },
     {
-      "level": "國中",
-      "objective": "能以比例推理說明曲柄轉得較快或水翼來流變快時的變化，並以簡單代入估算軸功率或升力。",
-      "prerequisites": "理解速度、力、面積與比例，並能代入基本公式及使用 SI 單位。",
-      "lesson": "曲柄軸功率可用 P=τω 描述：力矩不變時，角速度加倍會使功率加倍。水翼升力模型 L=½ρv²SC_L 顯示，在其他條件固定時，來流速度加倍會使估算升力變為四倍。動量近似 T≈ṁΔv 則把螺旋槳推力連到水流質量流率與速度改變，三式各自描述傳動輸出、承托及推進，不可互相代用。",
-      "activity": "使用自訂的力矩、角速度、水翼速度與面積資料表逐項代入公式，將速度從 1 倍改為 2 倍，標示功率與升力的比例變化。",
-      "challenge": "用文字和數值例子區分「增加螺旋槳推水」與「增加水翼升力」的因果路徑，並指出兩者都可能受船速影響但功能不同。"
+      "level": "Middle School",
+      "objective": "Use proportional reasoning to explain what changes when the crank turns faster or the incoming flow over the hydrofoil speeds up, and use simple substitution to estimate shaft power or lift.",
+      "prerequisites": "Understand speed, force, area, and proportions, and be able to substitute into basic equations and use SI units.",
+      "lesson": "Crankshaft power can be described by P=τω: with torque unchanged, doubling angular velocity doubles power. The hydrofoil lift model L=½ρv²SC_L shows that, with all other conditions fixed, doubling the incoming flow velocity makes the estimated lift four times as large. The momentum approximation T≈ṁΔv relates propeller thrust to the mass flow rate and velocity change of the water. The three equations describe transmission output, support, and propulsion, respectively, and are not interchangeable.",
+      "activity": "Use a custom data table of torque, angular velocity, hydrofoil velocity, and area to substitute values into each equation. Change the velocity from 1× to 2× and indicate the proportional changes in power and lift.",
+      "challenge": "Use words and numerical examples to distinguish the causal pathways for “increasing the propeller’s push on the water” and “increasing hydrofoil lift,” and point out that both may be affected by boat speed but serve different functions."
     },
     {
-      "level": "高中",
-      "objective": "能整理公式變數、進行單位檢查，並以代數與圖表比較曲柄功率、水翼升力和推流量之間的模型關係。",
-      "prerequisites": "熟悉代數移項、平方比例、座標圖、牛頓第二定律與量綱分析入門。",
-      "lesson": "由 P=τω 可解出 τ=P/ω，並以功率—角速度圖辨認固定功率下的反比關係。由水翼模型可得固定 ρ、S、C_L 時 L 對 v² 成正比，適合將 L 對 v² 作圖檢查趨勢。再以 T≈ṁΔv 檢查 kg/s 乘 m/s 確為 N，並理解前、後翼升力合力與力矩共同影響船體升沉及俯仰。",
-      "activity": "建立一組明確標為假想的 v 與升力資料，繪製 L–v² 散佈圖；另畫船體受力圖，標出重量、前後水翼升力及推力方向。",
-      "challenge": "假設前翼升力作用點與後翼不同，定性判斷兩翼升力不均可能造成的俯仰趨勢，並列出還需要哪些幾何或受力資料才能定量。"
+      "level": "High School",
+      "objective": "Organize equation variables, check units, and use algebra and graphs to compare the model relationships among crank power, hydrofoil lift, and flow rate.",
+      "prerequisites": "Familiarity with rearranging algebraic equations, square-law relationships, coordinate graphs, Newton’s second law, and introductory dimensional analysis.",
+      "lesson": "Rearrange P=τω to obtain τ=P/ω, and use a power–angular velocity graph to identify the inverse relationship at fixed power. From the hydrofoil model, at fixed ρ, S, and C_L, L is proportional to v², so plotting L against v² is suitable for checking the trend. Then use T≈ṁΔv to check that kg/s multiplied by m/s indeed gives N, and understand that the combined lift and moments of the front and rear hydrofoils together affect the hull’s heave and pitch.",
+      "activity": "Create a set of explicitly hypothetical v and lift data and plot an L–v² scatter plot; also draw a free-body diagram of the hull, showing weight, lift from the front and rear hydrofoils, and the direction of thrust.",
+      "challenge": "Assume that the front hydrofoil’s lift acts at a different point from the rear hydrofoil’s lift. Qualitatively judge the pitching tendency that unequal lift from the two hydrofoils might cause, and list what additional geometric or force data would be needed for a quantitative analysis."
     },
     {
-      "level": "大學",
-      "objective": "能以向量受力平衡與力矩平衡建立船體升力和姿態模型，並說明準定常水翼與控制體動量模型的適用邊界。",
-      "prerequisites": "具備微積分、向量、剛體靜力學、流體力學基礎及微分方程入門。",
-      "lesson": "將前後翼升力視為垂直力向量，建立垂直方向合力平衡及相對重心的力矩平衡，以分辨總承托與俯仰穩定是不同條件。若船速隨時間變化，升力依賴 v²，船體升沉便可用包含質量、重量及升力的運動方程描述；同時曲柄功率經傳動損失後才可供螺旋槳使用。推進端可從控制體動量守恆推導近似推力，並說明壓力項與尾流旋流何時不可忽略。",
-      "activity": "以符號參數建立前後水翼合力及力矩方程，使用一組自行設定且註明假設的資料求準靜態平衡，再比較計入與不計傳動效率的功率流。",
-      "challenge": "提出一個低速到離水過渡的分段模型，說明水面船體阻力與水翼升力如何改變主導力學，並指出準定常模型在過渡期間的限制。"
+      "level": "University",
+      "objective": "Use vector force and moment equilibrium to build a model of hull lift and trim, and explain the applicability limits of quasi-steady hydrofoil and control-volume momentum models.",
+      "prerequisites": "Background in calculus, vectors, rigid-body statics, and fluid mechanics, plus an introduction to differential equations.",
+      "lesson": "Treat the lift forces of the front and rear hydrofoils as vertical force vectors and establish vertical force equilibrium and moment equilibrium about the center of gravity, distinguishing total support from pitch stability as separate conditions. If boat speed varies with time, lift depends on v², and hull heave can be described with an equation of motion that includes mass, weight, and lift; meanwhile, only the power remaining after transmission losses is available to the propeller. On the propulsion side, derive approximate thrust from control-volume conservation of momentum and explain when pressure terms and wake swirl cannot be neglected.",
+      "activity": "Build equations for the combined force and moment from the front and rear hydrofoils using symbolic parameters. Use a self-selected set of data with stated assumptions to find quasi-static equilibrium, then compare power flow with and without transmission efficiency included.",
+      "challenge": "Propose a segmented model for the transition from low speed to foiling. Explain how the dominant mechanics change between hull resistance while the boat is on the water and hydrofoil lift, and identify the limitations of the quasi-steady model during the transition."
     },
     {
-      "level": "研究所",
-      "objective": "能用無因次參數、數值方法與系統辨識規劃人力水翼船概念模型的校準與敏感度分析。",
-      "prerequisites": "具備流體力學、數值計算、實驗設計、誤差傳播與基本控制系統知識。",
-      "lesson": "可用雷諾數 Re=ρvℓ/μ 評估黏性尺度，並以升力係數表示壓力與幾何效應；自由液面、空化與浸水深度則可能需要額外無因次參數。數值模型可耦合曲柄輸入、傳動損失、槳盤動量、前後翼水動力及船體垂直／俯仰運動，再以收斂測試檢查網格或時間步長影響。系統辨識需設計可分辨的輸入與感測量，估計係數時同步檢視可識別性及量測不確定度。",
-      "activity": "設計一份非載人水槽概念試驗方案，列出控制變因、待估係數、所需速度與姿態量測、重複次數，以及模型預測和量測差異的呈現方式。",
-      "challenge": "比較固定升力係數模型與隨迎角／雷諾數變化的係數模型，提出無因次尺度分析與殘差診斷，判斷何種觀測結果會否定簡化模型。"
+      "level": "Graduate School",
+      "objective": "Use dimensionless parameters, numerical methods, and system identification to plan calibration and sensitivity analyses for a conceptual model of a human-powered hydrofoil boat.",
+      "prerequisites": "Background in fluid mechanics, numerical computation, experimental design, error propagation, and basic control systems.",
+      "lesson": "Use the Reynolds number Re=ρvℓ/μ to assess viscous scales, and represent pressure and geometric effects using the lift coefficient; additional dimensionless parameters may be needed for the free surface, cavitation, and submergence depth. A numerical model can couple crank input, transmission losses, propeller-disk momentum, front and rear hydrofoil hydrodynamics, and the boat’s vertical and pitch motions, with convergence tests used to check the effects of mesh or time-step size. System identification requires designing distinguishable inputs and measured quantities; when estimating coefficients, also examine identifiability and measurement uncertainty.",
+      "activity": "Design an unmanned concept-test plan in a water tank. List the controlled variables, coefficients to be estimated, required velocity and attitude measurements, number of repeats, and how differences between model predictions and measurements will be presented.",
+      "challenge": "Compare a fixed lift-coefficient model with a coefficient model that varies with angle of attack and Reynolds number. Propose a nondimensional scaling analysis and residual diagnostics to determine which observations would falsify the simplified model."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證且具原創性的水翼船多物理研究問題，嚴謹處理不確定度、模型辨識與證據範圍。",
-      "prerequisites": "具備高階流體與船舶工程建模能力、研究倫理、量測不確定度分析及可重現計算經驗。",
-      "lesson": "研究可從推進器尾流與前後水翼互制、自由液面穿越、非定常踩踏輸入下的姿態耦合，或感測器有限解析度下的系統辨識等方向擇一發展，並不必沿單一路徑。須先明確定義控制體、尺度與可觀測量，再以解析模型、數值模擬和獨立實驗互相檢驗。報告應傳遞量測及參數的不確定度，揭露模型偏差、可重現條件與外推限制，不把概念模型結果宣稱為實機性能。",
-      "activity": "撰寫一頁研究提案，明列可否證假說、適當的非載人或數值驗證設計、校準與驗證資料分離方式、不確定度預算及公開可重現的分析流程。",
-      "challenge": "選定一個研究方向，說明預期可區分的競爭模型、最小必要量測與統計判準，並討論若結果與簡化升力或動量模型不符，如何定位模型失效機制及界定後續研究。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate testable and original multiphysics research questions about hydrofoils, and rigorously address uncertainty, model identification, and the scope of the evidence.",
+      "prerequisites": "Demonstrates advanced fluid and marine engineering modeling skills, research ethics, measurement uncertainty analysis, and experience with reproducible computation.",
+      "lesson": "The research may develop in one of several directions, such as interactions between a propeller wake and fore and aft hydrofoils, free-surface crossing, attitude coupling under unsteady pedaling inputs, or system identification with limited sensor resolution; it need not follow a single path. First, clearly define the control volume, scales, and observables, then cross-check analytical models, numerical simulations, and independent experiments. Reports should communicate measurement and parameter uncertainties, disclose model bias, reproducibility conditions, and extrapolation limits, and avoid presenting conceptual-model results as full-scale performance.",
+      "activity": "Write a one-page research proposal that explicitly states falsifiable hypotheses, an appropriate uncrewed or numerical validation design, how calibration and validation data will be kept separate, an uncertainty budget, and a publicly available, reproducible analysis workflow.",
+      "challenge": "Select one research direction, explain which competing models the expected results could distinguish, the minimum measurements required, and the statistical criteria; discuss how to identify the model-failure mechanism and define follow-up research if the results disagree with simplified lift or momentum models."
     }
   ]
 }

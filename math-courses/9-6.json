@@ -1,112 +1,156 @@
 {
   "id": "9-6",
-  "title": "飛行汽車",
+  "title": "Flying Car",
   "equations": [
     {
-      "name": "旋翼推力的動量通量近似",
+      "name": "Momentum-Flux Approximation for Rotor Thrust",
       "equation": "T ≈ ṁ (v_out − v_in)",
       "variables": [
-        { "symbol": "T", "meaning": "單一涵道旋翼對空氣的軸向推力大小", "unit": "N" },
-        { "symbol": "ṁ", "meaning": "穿越推進器控制體的空氣質量流率", "unit": "kg·s⁻¹" },
-        { "symbol": "v_out", "meaning": "下游氣流的軸向平均速度", "unit": "m·s⁻¹" },
-        { "symbol": "v_in", "meaning": "上游氣流的軸向平均速度", "unit": "m·s⁻¹" }
+        {
+          "symbol": "T",
+          "meaning": "Axial thrust exerted by a single ducted rotor on the air",
+          "unit": "N"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Air mass flow rate through the propulsion control volume",
+          "unit": "kg·s⁻¹"
+        },
+        {
+          "symbol": "v_out",
+          "meaning": "Mean axial velocity of the downstream airflow",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "v_in",
+          "meaning": "Mean axial velocity of the upstream airflow",
+          "unit": "m·s⁻¹"
+        }
       ],
-      "assumptions": "視為穩態、軸向的一維控制體，推力由空氣軸向動量改變估算，忽略壓力推力項、旋流、非均勻流場及涵道壁面細節；實際旋翼流場若有強烈非定常、回流或顯著壓差，這個近似不足以預測性能。此式僅示意原理，不代表模型實機資料。",
+      "assumptions": "Treat the control volume as steady, axial, and one-dimensional. Estimate thrust from the change in the air’s axial momentum, neglecting the pressure-thrust term, swirl, nonuniform flow fields, and details of the duct walls. This approximation is insufficient for predicting performance if the actual rotor flow is strongly unsteady, includes recirculation, or has a significant pressure difference. This equation illustrates the principle only and does not represent data from an actual vehicle model.",
       "workedExample": {
-        "question": "假設一具教學用涵道旋翼的空氣質量流率為 0.80 kg·s⁻¹，上游平均軸向速度為 2.0 m·s⁻¹，下游為 10.0 m·s⁻¹，依一維動量近似求推力。",
+        "question": "Suppose a teaching-model ducted rotor has an air mass flow rate of 0.80 kg·s⁻¹, a mean upstream axial velocity of 2.0 m·s⁻¹, and a downstream velocity of 10.0 m·s⁻¹. Calculate the thrust using the one-dimensional momentum approximation.",
         "steps": [
-          "求速度改變：Δv = 10.0 − 2.0 = 8.0 m·s⁻¹。",
-          "代入 T ≈ ṁΔv = 0.80 kg·s⁻¹ × 8.0 m·s⁻¹，單位化為 kg·m·s⁻²。"
+          "Find the change in velocity: Δv = 10.0 − 2.0 = 8.0 m·s⁻¹.",
+          "Substitute into T ≈ ṁΔv = 0.80 kg·s⁻¹ × 8.0 m·s⁻¹, with units reducing to kg·m·s⁻²."
         ],
-        "answer": "T ≈ 6.4 N。這是自訂示例的理想化估算，不是特定飛行汽車的推力規格。"
+        "answer": "T ≈ 6.4 N. This is an idealized estimate for a custom example, not a thrust specification for any particular flying car."
       }
     },
     {
-      "name": "傾轉推力的垂直與水平分量",
-      "equation": "T_z = T cos θ；T_x = T sin θ",
+      "name": "Vertical and Horizontal Components of Tilted Thrust",
+      "equation": "T_z = T cos θ;T_x = T sin θ",
       "variables": [
-        { "symbol": "T", "meaning": "單一推進模組的推力大小", "unit": "N" },
-        { "symbol": "T_z", "meaning": "推力的垂直向上分量", "unit": "N" },
-        { "symbol": "T_x", "meaning": "推力的水平向前分量", "unit": "N" },
-        { "symbol": "θ", "meaning": "推力軸由垂直向上方向朝前傾轉的角度", "unit": "rad" }
+        {
+          "symbol": "T",
+          "meaning": "Thrust magnitude of a single propulsion module",
+          "unit": "N"
+        },
+        {
+          "symbol": "T_z",
+          "meaning": "Vertical upward component of thrust",
+          "unit": "N"
+        },
+        {
+          "symbol": "T_x",
+          "meaning": "Horizontal forward component of thrust",
+          "unit": "N"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Angle through which the thrust axis tilts forward from the vertically upward direction",
+          "unit": "rad"
+        }
       ],
-      "assumptions": "角度以垂直向上為零，假設單一推力大小已知且其方向在計算瞬間固定；此分解是幾何關係，不包含氣動耦合、姿態變化、阻力或多具旋翼間的控制分配。推力軸若朝後或角度定義不同，水平分量的正負號須相應改變。",
+      "assumptions": "Angles are measured from the vertically upward direction, which is defined as zero. Assume the magnitude of a single thrust is known and its direction remains fixed at the instant of calculation. This decomposition is a geometric relationship; it does not include aerodynamic coupling, changes in attitude, drag, or control allocation among multiple rotors. If the thrust axis points backward or the angle is defined differently, the sign of the horizontal component must be adjusted accordingly.",
       "workedExample": {
-        "question": "某自訂教學情境中單具旋翼推力為 20.0 N，推力軸由垂直向前傾轉 30.0°；求垂直與向前分量。",
+        "question": "In a custom teaching scenario, a single rotor produces 20.0 N of thrust, and its thrust axis tilts 30.0° forward from vertical. Find the vertical and forward components.",
         "steps": [
-          "使用 cos 30.0° ≈ 0.866、sin 30.0° = 0.500。",
-          "T_z = 20.0 × 0.866 = 17.32 N；T_x = 20.0 × 0.500 = 10.0 N。"
+          "Use cos 30.0° ≈ 0.866 and sin 30.0° = 0.500.",
+          "T_z = 20.0 × 0.866 = 17.32 N;T_x = 20.0 × 0.500 = 10.0 N."
         ],
-        "answer": "垂直分量約 17.3 N，向前分量為 10.0 N；傾角增大時，在推力大小固定的假設下，垂直分量下降而向前分量上升。"
+        "answer": "The vertical component is approximately 17.3 N, and the forward component is 10.0 N. As the tilt angle increases, under the assumption of constant thrust magnitude, the vertical component decreases while the forward component increases."
       }
     },
     {
-      "name": "電池能量與理想供能時間",
-      "equation": "E = P t；t = E / P",
+      "name": "Battery Energy and Ideal Power-Supply Time",
+      "equation": "E = P t;t = E / P",
       "variables": [
-        { "symbol": "E", "meaning": "可用於估算的電能", "unit": "J" },
-        { "symbol": "P", "meaning": "假設保持不變的電功率", "unit": "W" },
-        { "symbol": "t", "meaning": "以該功率供能的時間", "unit": "s" }
+        {
+          "symbol": "E",
+          "meaning": "Electrical energy available for an estimate",
+          "unit": "J"
+        },
+        {
+          "symbol": "P",
+          "meaning": "Electrical power assumed to remain constant",
+          "unit": "W"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Time for which power is supplied at that rate",
+          "unit": "s"
+        }
       ],
-      "assumptions": "以功率恆定且能量完全可用的理想模型估算，未計入電池內阻、轉換損失、放電限制、溫度、老化或推進功率隨飛行狀態改變；因此計算結果不是航程或實際續航時間。若功率隨時間變化，應以 E = ∫P(t)dt 描述能量。",
+      "assumptions": "This estimate uses an ideal model in which power is constant and all energy is available. It does not account for battery internal resistance, conversion losses, discharge limits, temperature, aging, or changes in propulsion power with flight conditions; therefore, the result is not a range or actual endurance time. If power varies with time, energy should be described by E = ∫P(t)dt.",
       "workedExample": {
-        "question": "假設一組概念性電池可用能量為 1.20 × 10⁶ J，某一自訂情境下負載功率維持 2.00 × 10³ W，理想供能時間是多少？",
+        "question": "Suppose a conceptual battery has 1.20 × 10⁶ J of usable energy, and the load power remains at 2.00 × 10³ W in a custom scenario. What is the ideal power-supply time?",
         "steps": [
-          "由 t = E/P，代入 1.20 × 10⁶ J ÷ 2.00 × 10³ W。",
-          "利用 1 W = 1 J·s⁻¹，計算 t = 600 s，並換算 600 s ÷ 60 s·min⁻¹ = 10.0 min。"
+          "From t = E/P, substitute 1.20 × 10⁶ J ÷ 2.00 × 10³ W.",
+          "Using 1 W = 1 J·s⁻¹, calculate t = 600 s, then convert: 600 s ÷ 60 s·min⁻¹ = 10.0 min."
         ],
-        "answer": "理想供能時間為 600 s（10.0 min）。這是自訂的恆功率算例，未代表真實設備續航。"
+        "answer": "The ideal power-supply time is 600 s (10.0 min). This is a custom constant-power example and does not represent the endurance of real equipment."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出座艙、電池、可收納車輪及四具涵道旋翼，並用觀察描述地面模式與飛行模式的差別。",
-      "prerequisites": "具備辨認上、下、前、後與推、拉等日常方向詞的經驗即可。",
-      "lesson": "觀察模型可見，車輪接觸地面時負責支撐與滾動，空中模式則由四具涵道旋翼向下推動空氣。空氣受到向下的推動時，旋翼與車身會受到相反方向的作用力。傾轉支架改變旋翼朝向，因此推力可以由主要向上支撐逐漸轉為帶有向前的分量。",
-      "activity": "以紙箭頭標示旋翼推力方向，依序排出地面行駛、旋翼建立升力、傾轉前進及放下車輪降落四張情境卡。",
-      "challenge": "畫出降落前後車輪與旋翼的狀態，並說明為何車輪需在接地時承重而不能取代空中的升力。"
+      "level": "Elementary School",
+      "objective": "Can identify the cabin, battery, retractable wheels, and four ducted rotors, and use observations to describe the differences between ground mode and flight mode.",
+      "prerequisites": "Familiarity with everyday directional terms such as up, down, forward, backward, push, and pull is sufficient.",
+      "lesson": "As can be seen from the model, the wheels support the vehicle and allow it to roll when in contact with the ground. In flight mode, the four ducted rotors push air downward. When the air is pushed downward, the rotors and vehicle body experience a force in the opposite direction. The tilting mounts change the rotor orientation, allowing thrust to shift gradually from primarily upward support to include a forward component.",
+      "activity": "Use paper arrows to show the direction of rotor thrust, then arrange four scenario cards in sequence: ground travel, rotors generating lift, tilting forward, and landing with the wheels lowered.",
+      "challenge": "Draw the state of the wheels and rotors before and after landing, and explain why the wheels must bear the load on touchdown and cannot replace lift in the air."
     },
     {
-      "level": "國中",
-      "objective": "能用質量流率與氣流速度改變的乘積估算單具旋翼推力，並以比例推理說明傾轉如何重新分配推力分量。",
-      "prerequisites": "已能進行小數乘除、單位換算，並理解速度改變與力的基本概念。",
-      "lesson": "在簡化的一維穩態模型中，推力約等於每秒被加速的空氣質量乘上空氣速度改變，即 T ≈ ṁΔv。若質量流率不變而速度改變加倍，估算推力也加倍。當推力大小固定而推力軸傾斜時，垂直與水平分量分別由餘弦與正弦比例決定。",
-      "activity": "使用自訂數值 0.50 kg·s⁻¹ 與 6.0 m·s⁻¹，計算動量近似推力，再比較 0° 與 30° 傾轉的分量。",
-      "challenge": "自行選一個推力大小與傾角，算出兩分量並檢查平方和是否與原推力大小相符；說出此檢查依賴的幾何假設。"
+      "level": "Middle School",
+      "objective": "Can estimate the thrust of a single rotor using the product of mass flow rate and change in airflow velocity, and use proportional reasoning to explain how tilting redistributes thrust components.",
+      "prerequisites": "Can perform decimal multiplication and division and unit conversions, and understands the basic concepts of velocity change and force.",
+      "lesson": "In a simplified, one-dimensional steady-flow model, thrust is approximately the mass of air accelerated per second multiplied by the change in air velocity, or T ≈ ṁΔv. If the mass flow rate is unchanged and the velocity change doubles, the estimated thrust also doubles. When thrust magnitude is fixed and the thrust axis is tilted, the vertical and horizontal components are determined by the cosine and sine ratios, respectively.",
+      "activity": "Using the custom values 0.50 kg·s⁻¹ and 6.0 m·s⁻¹, calculate thrust using the momentum approximation, then compare the components at tilt angles of 0° and 30°.",
+      "challenge": "Choose a thrust magnitude and tilt angle, calculate the two components, and check whether their sum of squares is consistent with the original thrust magnitude. Explain the geometric assumption on which this check depends."
     },
     {
-      "level": "高中",
-      "objective": "能以三角函數、牛頓第二定律與能量關係分析飛行汽車概念模型的升力轉換及電池供能估算。",
-      "prerequisites": "已學三角函數、向量分解、牛頓第二定律、功率與能量單位。",
-      "lesson": "將單具推力投影到垂直與水平軸，可得 T_z = T cos θ 與 T_x = T sin θ；四具模組須依其方向逐一做向量加總。懸停時垂直合力需與重量平衡，而傾轉後的水平合力還會受阻力及加速度影響。以 E = Pt 可估算恆功率下的理想供能時間，但不能直接把它當作航程或實際續航。",
-      "activity": "建立角度 θ 從 0° 到 60° 的表格，對同一自訂推力計算垂直與水平分量，繪製兩分量對角度的圖並標示趨勢。",
-      "challenge": "若四具推進器推力不完全相同，寫出向量和的垂直、水平分量；指出僅有總推力大小不足以判斷車身姿態的原因。"
+      "level": "High School",
+      "objective": "Can analyze lift conversion and battery-power estimates in a flying-car conceptual model using trigonometry, Newton’s second law, and energy relationships.",
+      "prerequisites": "Has studied trigonometry, vector decomposition, Newton’s second law, and the units of power and energy.",
+      "lesson": "Project the thrust of a single unit onto the vertical and horizontal axes to obtain T_z = T cos θ and T_x = T sin θ. For four modules, sum the vectors individually according to their directions. In hover, the net vertical force must balance the weight, while after tilting, the net horizontal force is also affected by drag and acceleration. E = Pt can be used to estimate ideal power-supply time at constant power, but this cannot be directly treated as range or actual endurance.",
+      "activity": "Create a table for angles θ from 0° to 60°, calculate the vertical and horizontal components for the same custom thrust magnitude, plot both components against angle, and indicate the trends.",
+      "challenge": "If the thrusts of the four propulsors are not identical, write the vertical and horizontal components of their vector sum. Explain why the total thrust magnitude alone is insufficient to determine the vehicle’s attitude."
     },
     {
-      "level": "大學",
-      "objective": "能從控制體動量守恆導出涵道旋翼推力近似，並以向量、受力平衡與功率模型界定其在轉換飛行分析中的用途。",
-      "prerequisites": "已學微積分、向量力學、動量守恆及基礎流體力學。",
-      "lesson": "對包住推進器的控制體套用線動量定理，在穩態一維且忽略壓力項時得到 T ≈ ṁ(v_out − v_in)。將每具旋翼的推力方向向量化後，可計算垂直支撐與前進分量；車身平動則由合力等於質量乘加速度決定。更完整的控制體須納入非均勻速度分布、壓力、旋流與推進器功率，不能把理想估算視為設計驗證。",
-      "activity": "用自訂質量流率及入口、出口速度，分別計算單具推力與四具相同模組在理想對稱配置下的合推力，並以向量圖檢查傾轉時分量變化。",
-      "challenge": "提出簡化模型與控制體計算可能產生差異的至少兩種物理原因，並判斷哪些可由增加量測量測試。"
+      "level": "University",
+      "objective": "Can derive a ducted-rotor thrust approximation from control-volume momentum conservation and use vectors, force balance, and power models to define its role in analyzing transition flight.",
+      "prerequisites": "Has studied calculus, vector mechanics, conservation of momentum, and introductory fluid mechanics.",
+      "lesson": "Apply the linear momentum theorem to a control volume enclosing the propulsor. For steady, one-dimensional flow with pressure terms neglected, this gives T ≈ ṁ(v_out − v_in). Representing each rotor’s thrust direction as a vector allows the vertical support and forward components to be calculated; the vehicle’s translation is governed by the net force equaling mass times acceleration. A more complete control volume must include nonuniform velocity distributions, pressure, swirl, and propulsor power. An ideal estimate must not be treated as design validation.",
+      "activity": "Using custom values for mass flow rate and inlet and outlet velocities, calculate the thrust of a single unit and the total thrust of four identical modules in an ideal symmetric configuration. Use a vector diagram to check how the components change during tilt.",
+      "challenge": "Give at least two physical reasons why a simplified model and a control-volume calculation might differ, and determine which could be tested by adding measurements."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次參數、數值方法與系統辨識觀點，評估傾轉涵道推進概念的模型適用域及參數不確定性。",
-      "prerequisites": "已學流體力學、數值計算、狀態空間或系統辨識的基礎，並能處理量測誤差。",
-      "lesson": "可用雷諾數 Re = ρVD/μ 與推進器幾何尺度比描述流況及尺度效應，檢查不同模型尺度下是否可合理比較；這些無因次數不會自動保證幾何與非定常效應相似。將旋翼轉速、傾角、電功率、推力與車身加速度組成輸入輸出資料，可辨識簡化的推力響應及轉換延遲。數值模型需做網格或時間步長敏感度檢查，並以獨立量測驗證而非只擬合同一組資料。",
-      "activity": "設計一個非載人、低能量的桌上級概念量測方案，列出傾角、推力與功率的同步記錄需求，並用含量測雜訊的合成資料擬合線性局部模型。",
-      "challenge": "比較準穩態動量模型與含致動器延遲的動態模型，提出一個能區分兩者的輸入變化與評估指標，並說明參數可識別性的限制。"
+      "level": "Graduate School",
+      "objective": "Can evaluate the applicability domain and parameter uncertainty of a tilting ducted-propulsion concept using dimensionless parameters, numerical methods, and system-identification principles.",
+      "prerequisites": "Has a foundation in fluid mechanics, numerical computation, state-space methods or system identification, and can handle measurement errors.",
+      "lesson": "The Reynolds number Re = ρVD/μ and propulsor geometric scale ratios can be used to describe flow conditions and scale effects and to check whether comparisons across different model scales are reasonable. These dimensionless numbers do not automatically guarantee similarity in geometry or unsteady effects. Rotor speed, tilt angle, electrical power, thrust, and vehicle-body acceleration can be assembled as input-output data to identify a simplified thrust response and transition delay. Numerical models require mesh- or time-step-sensitivity checks and validation against independent measurements, rather than being fitted only to the same dataset.",
+      "activity": "Design a low-energy, benchtop conceptual measurement plan that does not involve people on board. Specify the requirements for synchronized logging of tilt angle, thrust, and power, then fit a linear local model to synthetic data that include measurement noise.",
+      "challenge": "Compare a quasi-steady momentum model with a dynamic model that includes actuator delay. Propose an input variation and evaluation metric that can distinguish between them, and explain the limitations on parameter identifiability."
     },
     {
-      "level": "博士",
-      "objective": "能界定陸空兩用傾轉涵道概念中具科學價值的研究問題，設計可重現的驗證路徑並量化結論的不確定度。",
-      "prerequisites": "具備進階流體、飛行力學或控制、實驗設計及不確定度傳播知識；不同研究背景可由相應子題切入。",
-      "lesson": "研究可聚焦於傾轉過渡期間推力非定常性、涵道與車身干擾、能量流與姿態控制耦合等問題，而不預設唯一研究路徑。應將控制體模型、數值模擬與可控台架量測分層比較，明確定義邊界條件、量測校正、重複性及不確定度傳播。對概念模型的結論須限定在已驗證的幾何、尺度與操作範圍，不能外推為載人飛行安全或性能證明。",
-      "activity": "提出一份研究計畫摘要，選定一個可檢驗假說，指定推力、流速、傾角與功率的量測方法，並規劃模型校準、盲測驗證及不確定度報告。",
-      "challenge": "延伸探索如何將局部推力模型與能源管理、故障容忍控制或尺度效應結合；論證哪些資料能否證假說，並說明倫理、安全與外推界限。"
+      "level": "Doctoral Level",
+      "objective": "Can define scientifically valuable research questions for a road-and-air tilting ducted-propulsion concept, design a reproducible validation pathway, and quantify the uncertainty of conclusions.",
+      "prerequisites": "A background in advanced fluid mechanics, flight mechanics or control, experimental design, and uncertainty propagation is required. Researchers from different fields can approach the topic through the relevant subtopics.",
+      "lesson": "Research may focus on issues such as unsteady thrust during tilt transitions, interference between ducts and the vehicle body, and coupling between energy flow and attitude control, without presupposing a single research pathway. Compare control-volume models, numerical simulations, and measurements from controllable test rigs in a tiered manner, explicitly defining boundary conditions, measurement calibration, repeatability, and uncertainty propagation. Conclusions from conceptual models must be limited to the geometries, scales, and operating ranges that have been validated; they must not be extrapolated as proof of the safety or performance of crewed flight.",
+      "activity": "Prepare a research proposal abstract that selects one testable hypothesis, specifies methods for measuring thrust, flow velocity, tilt angle, and power, and plans model calibration, blind validation, and uncertainty reporting.",
+      "challenge": "Explore further how to combine local thrust models with energy management, fault-tolerant control, or scale effects. Argue which data could falsify the hypothesis, and explain the ethical, safety, and extrapolation limits."
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
   "id": "7-2",
   "chapter": 7,
-  "chapterTitle": "個人機械",
-  "name": "家用飛船",
-  "detail": "以輕型、低速的個人飛船概念為主題，拆解浮力氣囊、吊艙、導管、風扇、方向舵、推進器、吊索與儀表控制器。模型呈現氣囊提供浮力、風扇導流與舵面控制方向的功能關係；不代表可載人或已實際製造的飛行器。",
-  "modelFamily": "輕型氣囊浮空器概念工程模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Personal machines",
+  "name": "Home airship",
+  "detail": "Centered on the concept of a lightweight, low-speed personal airship, this model breaks down the buoyant envelope, gondola, duct, fan, rudder, propulsor, suspension cables, and instrument controller. It illustrates how the envelope provides buoyancy, the fan directs airflow, and the control surface steers the craft; it does not represent a crewed or actually manufactured aircraft.",
+  "modelFamily": "Lightweight Buoyant-Envelope Airship Concept Engineering Model",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "balloon",
-      "label": "輕型浮力氣囊",
+      "label": "Lightweight Buoyant Envelope",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#E9A8C8",
-      "function": "外形細長的封閉氣囊；充入密度低於周遭空氣的氣體後，所排開空氣的重量大於氣囊及其載荷重量時產生向上淨浮力。"
+      "function": "An elongated, sealed envelope. When filled with a gas less dense than the surrounding air, it produces net upward buoyancy if the weight of the displaced air exceeds the weight of the envelope and its payload."
     },
     {
       "id": "cabin",
-      "label": "單人吊艙",
+      "label": "Single-Person Gondola",
       "geometry": "hull",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#C7D8E8",
-      "function": "位於氣囊下方承載乘員與控制器的封閉艙體；由吊索懸掛，載荷重量納入浮力平衡。"
+      "function": "A sealed cabin beneath the envelope that carries the occupant and controls; it is suspended by cables, and its weight is included in the buoyancy balance."
     },
     {
       "id": "suspension",
-      "label": "吊艙懸吊索組",
+      "label": "Gondola Suspension Cable Assembly",
       "geometry": "rod",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#596B7A",
-      "function": "以多根細索連接氣囊下部與吊艙上緣，將吊艙重量傳遞至氣囊承力結構，維持兩者相對位置。"
+      "function": "Multiple thin cables connect the lower part of the envelope to the upper edge of the gondola, transferring the gondola’s weight to the envelope’s load-bearing structure and maintaining their relative positions."
     },
     {
       "id": "duct",
-      "label": "尾部推力導管",
+      "label": "Aft Thrust Duct",
       "geometry": "pipe",
       "position": [
         1.35,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#7795A8",
-      "function": "包圍尾部推進風扇並引導其向後排出的氣流；導管固定於吊艙後方，不與浮力氣囊連通。"
+      "function": "Surrounds the aft propulsion fan and guides the airflow it discharges rearward; the duct is fixed behind the gondola and is not connected to the buoyant envelope."
     },
     {
       "id": "propeller",
-      "label": "電動推進風扇",
+      "label": "Electric Propulsion Fan",
       "geometry": "propeller",
       "position": [
         1.35,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#E3A64F",
-      "function": "安裝在尾部導管內，受電力驅動旋轉並加速空氣向後流動；反作用力提供向前推力，並非靠氣囊浮力推進。"
+      "function": "Installed inside the aft duct, it is electrically driven to rotate and accelerate air rearward; the reaction force provides forward thrust. Propulsion does not come from the envelope’s buoyancy."
     },
     {
       "id": "rudder",
-      "label": "垂直方向舵",
+      "label": "Vertical Rudder",
       "geometry": "panel",
       "position": [
         1.78,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#65A6A0",
-      "function": "設於尾部氣流路徑附近的可偏轉舵面；飛行器前進時舵面改變來流方向，產生側向氣動力以協助偏航轉向。"
+      "function": "A deflectable control surface near the aft airflow path. As the craft moves forward, the surface changes the direction of the oncoming flow, producing lateral aerodynamic force to help yaw the craft."
     },
     {
       "id": "battery",
-      "label": "電池組",
+      "label": "Battery Pack",
       "geometry": "box",
       "position": [
         -0.18,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#D56B54",
-      "function": "置於吊艙內，儲存電能並經控制器供給推進風扇；不產生浮力，也不直接提供方向舵所需的氣動力。"
+      "function": "Located inside the gondola, it stores electrical energy and supplies it to the propulsion fan through the controller; it produces no buoyancy and does not directly provide the aerodynamic force required by the rudder."
     },
     {
       "id": "controller",
-      "label": "駕駛控制器",
+      "label": "Pilot Controller",
       "geometry": "panel",
       "position": [
         0.32,
@@ -181,20 +181,20 @@
         0.8
       ],
       "color": "#4F6478",
-      "function": "吊艙內的操作面板，將駕駛者的推進與轉向操作轉成風扇電力指令及舵面偏轉訊號。"
+      "function": "An operating panel inside the gondola that converts the pilot’s propulsion and steering inputs into fan power commands and control-surface deflection signals."
     }
   ],
   "energyPath": [
-    "低密度浮升氣體與周遭空氣的密度差，使封閉氣囊排開較重空氣並形成向上浮力。",
-    "氣囊承力結構經吊索承受吊艙、乘員、電池與設備的向下重量；浮力與總重量的差決定升降趨勢。",
-    "電池組輸出電能，駕駛控制器依操作指令調節供給尾部電動推進風扇的電力。",
-    "風扇向後加速空氣，空氣的反作用力使飛船向前；前進氣流作用於偏轉的方向舵，產生側向力協助轉向。"
+    "The density difference between the low-density lifting gas and the surrounding air allows the sealed envelope to displace heavier air and generate upward buoyancy.",
+    "The envelope’s load-bearing structure supports the downward weight of the gondola, occupant, battery, and equipment through the suspension cables; the difference between buoyancy and total weight determines the tendency to rise or descend.",
+    "The battery pack supplies electrical energy, and the pilot controller adjusts the power supplied to the aft electric propulsion fan in response to control inputs.",
+    "The fan accelerates air rearward, and the reaction force of the air moves the airship forward; the forward airflow acts on the deflected rudder, producing lateral force to help steer."
   ],
-  "principle": "本概念飛船的升力來自靜浮力，而不是機翼或旋翼：氣囊排開周遭空氣，當排開空氣重量大於氣囊、吊艙與載荷的總重量時，飛船有上升趨勢；兩者相等時可近似中性浮力。尾部電動風扇只負責水平推進，向後加速空氣所產生的反作用力推動飛船向前。方向舵需有相對氣流才會產生有效側向氣動力，因此它主要在飛船前進時協助偏航，不能取代推進器。控制器發出指令、電池供能、風扇建立氣流、舵面改變氣流方向，形成因果連續的操控循環。",
+  "principle": "This conceptual airship generates lift through static buoyancy, not wings or rotors: the envelope displaces the surrounding air, and the airship tends to rise when the weight of the displaced air exceeds the combined weight of the envelope, gondola, and payload. When the two are equal, it can be considered approximately neutrally buoyant. The aft electric fan is responsible only for horizontal propulsion; the reaction to accelerating air rearward drives the airship forward. The rudder needs relative airflow to generate effective lateral aerodynamic force, so it mainly assists yaw while the airship is moving forward and cannot replace the propulsor. The controller issues commands, the battery supplies power, the fan creates airflow, and the control surface changes the airflow direction, forming a continuous cause-and-effect control loop.",
   "animationStages": [
     {
-      "title": "浮力與載荷平衡",
-      "explanation": "氣囊內的低密度氣體使其排開周遭空氣；吊索將吊艙及乘員重量傳到氣囊承力結構。排開空氣的重量大於總重量時上升，接近平衡時維持高度。",
+      "title": "Buoyancy and Payload Balance",
+      "explanation": "The low-density gas inside the envelope allows it to displace the surrounding air; the suspension cables transfer the weight of the gondola and occupant to the envelope’s load-bearing structure. The airship rises when the weight of the displaced air exceeds the total weight, and maintains altitude when the two are nearly balanced.",
       "activeParts": [
         "balloon",
         "suspension",
@@ -202,16 +202,16 @@
       ]
     },
     {
-      "title": "駕駛輸入與供電",
-      "explanation": "駕駛者操作吊艙控制器，控制訊號送往推進系統；電池提供電能。浮力狀態不會因風扇旋轉而自動改變。",
+      "title": "Pilot Input and Power Supply",
+      "explanation": "The pilot operates the gondola controller, and control signals are sent to the propulsion system; the battery provides electrical energy. The buoyancy state does not automatically change when the fan rotates.",
       "activeParts": [
         "controller",
         "battery"
       ]
     },
     {
-      "title": "尾流形成與前進",
-      "explanation": "電池供電使導管內風扇旋轉，風扇把空氣向後加速，導管引導尾流；反作用力使飛船向前移動。",
+      "title": "Wake Formation and Forward Motion",
+      "explanation": "Power from the battery rotates the fan inside the duct. The fan accelerates air rearward, and the duct guides the wake; the reaction force moves the airship forward.",
       "activeParts": [
         "battery",
         "propeller",
@@ -219,8 +219,8 @@
       ]
     },
     {
-      "title": "舵面偏轉與轉向",
-      "explanation": "飛船前進形成相對氣流後，控制器使方向舵偏轉；舵面改變尾部氣流方向並產生側向氣動力，飛船因而開始偏航。減少推進時相對氣流降低，舵效也隨之減弱。",
+      "title": "Control-Surface Deflection and Steering",
+      "explanation": "Once the airship is moving forward and relative airflow is established, the controller deflects the rudder. The surface changes the direction of the aft airflow and generates lateral aerodynamic force, causing the airship to begin yawing. When propulsion is reduced, relative airflow decreases and rudder effectiveness weakens accordingly.",
       "activeParts": [
         "controller",
         "propeller",
@@ -275,180 +275,180 @@
     "rudder"
   ],
   "learningObjectives": [
-    "說明氣囊排開空氣所形成的浮力，並比較浮力與整體重量如何決定上升、下降或近似定高。",
-    "沿著電池、控制器、推進風扇與尾流，解釋電能如何轉為向後氣流及向前推力。",
-    "指出方向舵依賴相對氣流產生側向力，並區分舵面轉向與氣囊提供浮力的不同功能。"
+    "Explain the buoyancy produced when the envelope displaces air, and compare buoyancy with the overall weight to show how their balance determines whether the airship rises, descends, or approximately maintains altitude.",
+    "Trace the battery, controller, propulsion fan, and wake to explain how electrical energy is converted into rearward airflow and forward thrust.",
+    "Explain that the rudder relies on relative airflow to produce lateral force, and distinguish the control surface’s steering function from the envelope’s buoyancy function."
   ],
-  "studyQuestion": "若飛船已達近似中性浮力但仍向前飛行，風扇停止後，為何方向舵的轉向效果會逐漸減弱？請依序指出相對氣流、舵面受力與偏航控制之間的因果關係。",
-  "caveat": "此為教學用概念工程模型，不是對已存在家用飛船或可載人產品的描述。氣囊形狀、材料、浮升氣體、承力方式、推進配置與操控能力均為示意性設計；模型不含可驗證的載重、續航、操縱性能或安全認證資訊，不可據此製造或載人。",
+  "studyQuestion": "If the airship is approximately neutrally buoyant but still moving forward, why does the rudder’s steering effect gradually weaken after the fan stops? Identify, in sequence, the causal relationships between relative airflow, force on the control surface, and yaw control.",
+  "caveat": "This is a concept engineering model for educational use, not a description of an existing home airship or a crewed product. The envelope shape, materials, lifting gas, load-bearing method, propulsion configuration, and control capabilities are illustrative design choices. The model contains no verifiable information on payload, endurance, handling performance, or safety certification, and must not be used as a basis for manufacture or for carrying people.",
   "mathCourse": {
     "id": "7-2",
-    "title": "家用飛船",
+    "title": "Home Airship",
     "equations": [
       {
-        "name": "氣囊浮力與垂直淨力",
+        "name": "Balloon Buoyancy and Net Vertical Force",
         "equation": "F_net,y = (ρ_air V_displaced − m_total) g",
         "variables": [
           {
             "symbol": "F_net,y",
-            "meaning": "飛船系統的垂直淨力，向上為正",
+            "meaning": "Net Vertical Force on the Airship System, Positive Upward",
             "unit": "N"
           },
           {
             "symbol": "ρ_air",
-            "meaning": "氣囊外周遭空氣密度",
+            "meaning": "Ambient Air Density Outside the Balloon",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "V_displaced",
-            "meaning": "氣囊排開周遭空氣的體積",
+            "meaning": "Volume of Ambient Air Displaced by the Balloon",
             "unit": "m³"
           },
           {
             "symbol": "m_total",
-            "meaning": "氣囊、吊艙、載荷及設備的總質量",
+            "meaning": "Total Mass of the Balloon, Gondola, Payload, and Equipment",
             "unit": "kg"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度大小",
+            "meaning": "Magnitude of Gravitational Acceleration",
             "unit": "m·s⁻²"
           }
         ],
-        "assumptions": "假設氣囊外形封閉、排開體積已知，周遭空氣密度均勻，且將氣囊、內部氣體、吊艙、吊索與載荷質量全部納入 m_total；忽略垂直氣流阻力與短暫加速度變化。F_net,y 大於零表示有向上加速趨勢，小於零表示向下；近似中性浮力只表示垂直淨力近零，不保證無風時定高或水平運動穩定。",
+        "assumptions": "Assume the balloon has a closed shape with a known displaced volume, the ambient air density is uniform, and m_total includes the masses of the balloon, internal gas, gondola, suspension cables, and payload. Ignore vertical aerodynamic drag and transient acceleration changes. F_net,y greater than zero indicates a tendency to accelerate upward; less than zero indicates a tendency to accelerate downward. Approximate neutral buoyancy means only that the net vertical force is near zero; it does not guarantee stable altitude or horizontal motion in still air.",
         "workedExample": {
-          "question": "假設教學用概念模型排開空氣體積為 12.0 m³，周遭空氣密度取 1.20 kg·m⁻³，系統總質量為 13.5 kg，並取 g = 9.81 m·s⁻²。垂直淨力為何？",
+          "question": "Suppose a conceptual teaching model has a displaced air volume of 12.0 m³, an ambient air density of 1.20 kg·m⁻³, and a total system mass of 13.5 kg, with g = 9.81 m·s⁻². What is the net vertical force?",
           "steps": [
-            "先算排開空氣的質量：ρ_air V_displaced = 1.20 × 12.0 = 14.4 kg。",
-            "質量差為 14.4 − 13.5 = 0.9 kg，因此 F_net,y = 0.9 × 9.81 = 8.829 N。"
+            "First calculate the mass of the displaced air: ρ_air V_displaced = 1.20 × 12.0 = 14.4 kg.",
+            "The mass difference is 14.4 − 13.5 = 0.9 kg, so F_net,y = 0.9 × 9.81 = 8.829 N."
           ],
-          "answer": "垂直淨力約為 8.83 N 向上；這是自訂教學數值，不代表任何實際飛船性能。"
+          "answer": "The net vertical force is approximately 8.83 N upward; these are hypothetical teaching values and do not represent the performance of any actual airship."
         }
       },
       {
-        "name": "風扇尾流的動量推力近似",
+        "name": "Approximation of Fan-Thrust from Wake Momentum",
         "equation": "T ≈ ṁ (v_out − v_in)",
         "variables": [
           {
             "symbol": "T",
-            "meaning": "沿推進方向的推力大小",
+            "meaning": "Magnitude of thrust along the propulsion direction",
             "unit": "N"
           },
           {
             "symbol": "ṁ",
-            "meaning": "穿過風扇控制面的空氣質量流率",
+            "meaning": "Air mass flow rate through the fan control surface",
             "unit": "kg·s⁻¹"
           },
           {
             "symbol": "v_out",
-            "meaning": "遠下游尾流的平均軸向速度",
+            "meaning": "Mean axial velocity in the far downstream wake",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "v_in",
-            "meaning": "上游進流的平均軸向速度",
+            "meaning": "Mean axial velocity of the upstream inflow",
             "unit": "m·s⁻¹"
           }
         ],
-        "assumptions": "此為穩態、近似一維控制體的動量估算，假設空氣質量流率在進出口相同，速度代表截面平均軸向速度，並忽略壓力推力項、旋流、非均勻流場與導管細節；若進出口壓力差不可忽略，或流動高度非穩態／三維，須使用包含壓力與完整動量通量的控制體模型。式中描述風扇使空氣獲得的軸向動量變化，其反作用使飛船向前；不由此推定特定風扇實際推力。",
+        "assumptions": "This is a steady-state, approximately one-dimensional control-volume momentum estimate. It assumes the air mass flow rate is the same at the inlet and outlet, that the velocities represent cross-sectional mean axial velocities, and that pressure thrust, swirl, nonuniform flow, and duct details are neglected. If the inlet–outlet pressure difference is not negligible, or the flow is highly unsteady or three-dimensional, use a control-volume model that includes pressure and the full momentum flux. The equation describes the change in axial momentum imparted to the air by the fan; the reaction propels the airship forward. It does not establish the actual thrust of any particular fan.",
         "workedExample": {
-          "question": "一個假想教學風扇的空氣質量流率為 0.40 kg·s⁻¹，上游平均軸向速度為 2.0 m·s⁻¹，遠下游平均軸向速度為 7.0 m·s⁻¹。依簡化動量式估算推力。",
+          "question": "A hypothetical teaching fan has an air mass flow rate of 0.40 kg·s⁻¹, an upstream mean axial velocity of 2.0 m·s⁻¹, and a far downstream mean axial velocity of 7.0 m·s⁻¹. Estimate the thrust using the simplified momentum equation.",
           "steps": [
-            "速度增量為 Δv = v_out − v_in = 7.0 − 2.0 = 5.0 m·s⁻¹。",
-            "推力估算為 T ≈ 0.40 × 5.0 = 2.0 kg·m·s⁻² = 2.0 N。"
+            "The velocity change is Δv = v_out − v_in = 7.0 − 2.0 = 5.0 m·s⁻¹.",
+            "The estimated thrust is T ≈ 0.40 × 5.0 = 2.0 kg·m·s⁻² = 2.0 N."
           ],
-          "answer": "簡化模型估得推力約 2.0 N；此例僅示範計算，不是實際裝置規格。"
+          "answer": "The simplified model estimates a thrust of approximately 2.0 N; this example illustrates the calculation only and is not a specification for an actual device."
         }
       },
       {
-        "name": "方向舵側向氣動力近似",
+        "name": "Approximation of Rudder Lateral Aerodynamic Force",
         "equation": "F_rudder ≈ ½ ρ_air v_rel² S C_Y(δ)",
         "variables": [
           {
             "symbol": "F_rudder",
-            "meaning": "方向舵造成的側向氣動力大小",
+            "meaning": "Magnitude of the lateral aerodynamic force caused by the rudder",
             "unit": "N"
           },
           {
             "symbol": "ρ_air",
-            "meaning": "舵面處空氣密度",
+            "meaning": "Air density at the control surface",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "v_rel",
-            "meaning": "舵面相對空氣的來流速度",
+            "meaning": "Freestream velocity relative to the control surface",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "S",
-            "meaning": "舵面參考面積",
+            "meaning": "Reference area of the control surface",
             "unit": "m²"
           },
           {
             "symbol": "C_Y(δ)",
-            "meaning": "隨舵偏角 δ 及流況而變的側向力係數",
-            "unit": "1（無因次）"
+            "meaning": "Lateral force coefficient, which varies with rudder deflection δ and flow conditions",
+            "unit": "1 (dimensionless)"
           }
         ],
-        "assumptions": "此式以動壓乘參考面積與側向力係數估算舵面側向力，假設相對來流可用單一代表速度描述，且係數已對應舵面幾何、偏角與流況；小偏角、未失速且流場較平順時常較適合作為近似。係數不得在缺乏資料時視為通用常數；分離流、強烈非定常尾流、遮蔽或大偏角時須由實驗或更完整流體模型評估。若 v_rel = 0，模型預測舵面氣動力為零，因此方向舵不能取代推進器。",
+        "assumptions": "This equation estimates the lateral force on the control surface as dynamic pressure multiplied by reference area and lateral force coefficient. It assumes that a single representative velocity can describe the relative freestream and that the coefficient corresponds to the control-surface geometry, deflection, and flow conditions. It is generally more suitable as an approximation for small deflections, attached flow, and relatively smooth flow. Do not treat the coefficient as a universal constant without supporting data; separated flow, strongly unsteady wakes, shielding, or large deflections require evaluation using experiments or a more complete fluid model. If v_rel = 0, the model predicts zero aerodynamic force on the control surface, so the rudder cannot replace a propulsor.",
         "workedExample": {
-          "question": "假設某教學用舵面在來流密度 1.20 kg·m⁻³、相對速度 4.0 m·s⁻¹、參考面積 0.12 m² 時，其假設側向力係數為 0.30。估算側向力大小。",
+          "question": "Suppose a hypothetical teaching control surface has an assumed lateral force coefficient of 0.30 at an air density of 1.20 kg·m⁻³, a relative velocity of 4.0 m·s⁻¹, and a reference area of 0.12 m². Estimate the magnitude of the lateral force.",
           "steps": [
-            "先算動壓：q = ½ρ_air v_rel² = 0.5 × 1.20 × 4.0² = 9.6 Pa。",
-            "代入得 F_rudder ≈ q S C_Y = 9.6 × 0.12 × 0.30 = 0.3456 N。"
+            "First calculate the dynamic pressure: q = ½ρ_air v_rel² = 0.5 × 1.20 × 4.0² = 9.6 Pa.",
+            "Substituting gives F_rudder ≈ q S C_Y = 9.6 × 0.12 × 0.30 = 0.3456 N."
           ],
-          "answer": "側向力估算約為 0.346 N；密度、速度、面積與係數均為自訂教學假設，非特定實機數據。"
+          "answer": "The estimated lateral force is approximately 0.346 N; the density, velocity, area, and coefficient are all hypothetical teaching assumptions, not data for a specific real-world device."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能以觀察說明氣囊排開空氣會向上托起飛船，吊艙與設備則向下拉；尾部風扇和方向舵的工作也各不相同。",
-        "prerequisites": "能辨認上、下、前、後方向，並知道物體有重量、空氣會流動。",
-        "lesson": "觀察氣囊、吊索與吊艙的模型，想像被推開的空氣像看不見的托力。若向上的托力大於整體重量，飛船有上升趨勢；兩者接近時垂直運動較小。尾部風扇把空氣向後推而使飛船向前，方向舵則要有空氣流過才較能改變方向。",
-        "activity": "用紙片、氣流和箭頭圖示風扇將空氣往後吹，並用不同大小的向上、向下箭頭比較浮力與重量；以手持紙片感受有風與無風時舵面的差異。",
-        "challenge": "畫出氣囊、吊索、吊艙、風扇與方向舵，分別標示浮力、重量、尾流方向，以及無風時舵面效果變弱的原因。"
+        "level": "Elementary School",
+        "objective": "Use observations to explain that the balloon displaces air, which pushes the airship upward, while the gondola and equipment pull downward; also distinguish the functions of the tail fan and rudder.",
+        "prerequisites": "Identify the upward, downward, forward, and backward directions, and understand that objects have weight and air can flow.",
+        "lesson": "Observe a model of the balloon, suspension cables, and gondola, and imagine the displaced air as an invisible supporting force. If the upward buoyant force is greater than the total weight, the airship tends to rise; when the two are close, vertical motion is smaller. The tail fan pushes air backward to move the airship forward, while the rudder works better when air flows over it.",
+        "activity": "Use paper, airflow, and arrow diagrams to show how a fan blows air backward, and compare buoyancy and weight using upward and downward arrows of different sizes. Use a handheld piece of paper to feel the difference in rudder action with and without airflow.",
+        "challenge": "Draw the balloon, suspension cables, gondola, fan, and rudder. Label the buoyant force, weight, wake direction, and why the control surface has less effect in still air."
       },
       {
-        "level": "國中",
-        "objective": "能以比例和單位代入浮力淨力及尾流推力公式，並解釋相對風速增加如何增強舵面作用。",
-        "prerequisites": "具備質量、重量、體積、密度概念，能使用四則運算與基本單位換算。",
-        "lesson": "以 F_net,y = (ρ_air V_displaced − m_total)g 比較排開空氣質量與系統總質量，辨認上升趨勢、中性近似與下降趨勢。以 T ≈ ṁ(v_out − v_in) 理解風扇靠改變空氣動量產生反作用推力。舵面模型中的動壓含 v_rel²，因此其他條件不變時，速度加倍會使估算氣動力增至四倍。",
-        "activity": "使用自訂的小數數據逐步計算浮力淨力、風扇推力與舵力，並為每個數值附上單位；整理電池、控制器、風扇、尾流與舵面的因果流程圖。",
-        "challenge": "比較相對速度為 2 m·s⁻¹ 與 4 m·s⁻¹ 時的舵力比例，說明為何風扇停止後即使舵面仍偏轉，轉向效果也會隨相對氣流減弱。"
+        "level": "Middle School",
+        "objective": "Substitute values with units into the net buoyancy force and wake-thrust equations, and explain how increasing relative wind speed strengthens the effect of the control surface.",
+        "prerequisites": "Understand mass, weight, volume, and density, and be able to use arithmetic and basic unit conversions.",
+        "lesson": "Use F_net,y = (ρ_air V_displaced − m_total)g to compare the mass of displaced air with the total system mass, and identify tendencies to rise, approximate neutral buoyancy, and descend. Use T ≈ ṁ(v_out − v_in) to understand that a fan generates reaction thrust by changing the momentum of air. The dynamic pressure in the control-surface model contains v_rel², so, with all other conditions unchanged, doubling the speed quadruples the estimated aerodynamic force.",
+        "activity": "Use hypothetical decimal values to calculate net buoyancy force, fan thrust, and rudder force step by step, and include units with every value. Organize a causal flow diagram showing the battery, controller, fan, wake, and control surface.",
+        "challenge": "Compare the rudder-force ratio at relative speeds of 2 m·s⁻¹ and 4 m·s⁻¹, and explain why turning effectiveness decreases as relative airflow weakens after the fan stops, even if the rudder remains deflected."
       },
       {
-        "level": "高中",
-        "objective": "能代數整理三個模型、以表格和圖表呈現變數關係，並檢查量綱與模型適用範圍。",
-        "prerequisites": "熟悉代數移項、比例圖、科學記號及 N、kg、m、s 等 SI 單位。",
-        "lesson": "從浮力平衡式解出中性浮力所需排開體積 V_displaced = m_total/ρ_air，並討論密度或載荷改變的效果。由動量式整理速度差 Δv = T/ṁ，辨明推力來自尾流動量改變而非氣囊浮力。把舵力式畫成 F_rudder 對 v_rel² 的圖，在係數固定的假設下應近似線性；同時檢查氣流方向、符號與量綱。",
-        "activity": "以試算表建立自訂參數表，分別掃描氣囊體積、質量流率與相對風速，繪出淨垂直力、推力或舵力圖，並註記舵力係數固定只是教學近似。",
-        "challenge": "給定一組自訂資料，判定飛船垂直淨力的方向、估算風扇推力與舵力，並寫出至少兩項可能令估算失準的實際流動因素。"
+        "level": "High School",
+        "objective": "Rearrange the three models algebraically, present variable relationships in tables and graphs, and check dimensions and the range of applicability of each model.",
+        "prerequisites": "Be familiar with algebraic rearrangement, proportional graphs, scientific notation, and SI units such as N, kg, m, and s.",
+        "lesson": "Rearrange the buoyancy balance to find the displaced volume required for neutral buoyancy, V_displaced = m_total/ρ_air, and discuss the effects of changes in density or payload. Rearrange the momentum equation to obtain the velocity difference, Δv = T/ṁ, and identify that thrust comes from changing wake momentum rather than balloon buoyancy. Plot the rudder-force equation as F_rudder versus v_rel²; with the coefficient assumed constant, the relationship should be approximately linear. Also check airflow direction, signs, and dimensions.",
+        "activity": "Build a table of hypothetical parameters in a spreadsheet, vary balloon volume, mass flow rate, and relative wind speed separately, and plot net vertical force, thrust, or rudder force. Note that assuming a fixed rudder force coefficient is only a teaching approximation.",
+        "challenge": "Given a set of hypothetical data, determine the direction of the airship’s net vertical force, estimate fan thrust and rudder force, and describe at least two real flow factors that could make the estimates inaccurate."
       },
       {
-        "level": "大學",
-        "objective": "能以向量與控制體觀點建模垂直受力、軸向氣流動量變化與舵面側向力，並說明模型假設如何限制結論。",
-        "prerequisites": "具備微積分入門、牛頓運動定律、向量分解、流體密度與控制體基本概念。",
-        "lesson": "將垂直方向淨力作為牛頓第二定律右側，並區分中性浮力條件與實際加速度、阻力或風場造成的運動。由控制體動量守恆導出穩態軸向推力近似，指出更完整分析需納入壓力推力及速度分布。以動壓尺度構成方向舵側向力模型，並說明力的方向會隨舵面、來流和偏航狀態而變。",
-        "activity": "建立二維自由體圖與簡化控制體圖，對不同邊界選取比較動量通量；使用數值表格改變密度、速度與係數，做單位檢查及假設敏感度分析。",
-        "challenge": "提出一個包含垂直與水平運動的簡化模型，說明如何將風扇推力投影至座標軸，並指出缺少哪些氣囊外形、阻力與舵力係數資料使模型不能預測實際飛行性能。"
+        "level": "University",
+        "objective": "Model vertical forces, axial airflow momentum changes, and lateral force on a control surface using vectors and control-volume concepts, and explain how model assumptions limit the conclusions.",
+        "prerequisites": "Have introductory knowledge of calculus, Newton’s laws of motion, vector decomposition, fluid density, and basic control-volume concepts.",
+        "lesson": "Use the net vertical force as the right-hand side of Newton’s second law, and distinguish the neutral-buoyancy condition from actual motion caused by acceleration, drag, or wind. Derive the steady-state axial thrust approximation from control-volume momentum conservation, noting that a more complete analysis must include pressure thrust and the velocity distribution. Formulate a rudder lateral-force model using dynamic-pressure scaling, and explain that the force direction varies with the control surface, freestream, and yaw state.",
+        "activity": "Create two-dimensional free-body and simplified control-volume diagrams, and compare momentum fluxes for different boundary selections. Use numerical tables to vary density, velocity, and coefficients, and perform unit checks and sensitivity analyses of the assumptions.",
+        "challenge": "Propose a simplified model that includes vertical and horizontal motion. Explain how to project fan thrust onto the coordinate axes, and identify the missing balloon-shape, drag, and rudder-force coefficient data that prevent the model from predicting actual flight performance."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法與系統辨識策略，研究風扇尾流與方向舵耦合對簡化操縱響應的影響。",
-        "prerequisites": "具備流體力學、微分方程、數值計算及基礎實驗設計知識，理解動壓與氣動係數的定義。",
-        "lesson": "以雷諾數等無因次量比較不同尺度或流速下的黏性相似性，並承認幾何與邊界條件相似亦不可省略。建立含垂直淨力、推進動量與舵面側向力的低階狀態模型，再以數值積分比較不同操作輸入的響應。將舵力係數視為待辨識函數而非任意固定常數，評估測量噪聲、尾流非均勻與模型結構誤差。",
-        "activity": "設計非載人、低風險的桌面風道測試方案，以已知幾何舵面和可量測來流條件記錄側向力；用回歸估計局部係數，並以不同速度區間檢查殘差與重複性。",
-        "challenge": "提出一套辨識風扇開啟與舵偏轉交互作用的試驗矩陣，選擇一個無因次參數與一種數值方法，說明如何區分參數不確定度和模型形式錯誤。"
+        "level": "Graduate School",
+        "objective": "Use dimensional analysis, numerical methods, and system-identification strategies to study how coupling between fan wakes and the rudder affects simplified control response.",
+        "prerequisites": "Knowledge of fluid mechanics, differential equations, numerical computation, and basic experimental design, with an understanding of the definitions of dynamic pressure and aerodynamic coefficients.",
+        "lesson": "Use dimensionless quantities such as the Reynolds number to compare viscous similarity at different scales or flow speeds, while recognizing that geometric and boundary-condition similarity are also essential. Build a low-order state model that includes vertical net force, thrust momentum, and lateral force from the control surfaces, then use numerical integration to compare the responses to different control inputs. Treat the control-surface force coefficient as a function to be identified rather than an arbitrarily fixed constant, and assess measurement noise, wake nonuniformity, and model-structure error.",
+        "activity": "Design a low-risk, uncrewed desktop wind-tunnel test plan that records lateral force using control surfaces of known geometry and measurable inflow conditions. Use regression to estimate local coefficients, and check residuals and repeatability across different speed ranges.",
+        "challenge": "Propose a test matrix to identify the interaction between fan operation and control-surface deflection. Select one dimensionless parameter and one numerical method, and explain how to distinguish parameter uncertainty from model-form error."
       },
       {
-        "level": "博士",
-        "objective": "能界定家用飛船概念模型中一項可驗證的研究問題，設計有不確定度量化的實驗或模擬，並評估結果可推廣的條件。",
-        "prerequisites": "具備進階流體或飛行力學、實驗量測、統計推論與數值模型驗證能力，並能批判性檢視研究假設。",
-        "lesson": "可延伸探討導管風扇非均勻尾流中的舵效、氣囊與吊艙耦合擺動對操縱響應的影響，或不同尺度下係數模型的可辨識性；這些是可選研究方向，並非唯一學習路徑。研究應明確定義系統邊界、狀態量與可觀測量，再以理論、數值與受控實驗相互驗證。對感測器校正、重複試驗、邊界條件變異及模型差異建立不確定度預算，避免把概念模型結果外推為載人性能或安全結論。",
-        "activity": "撰寫一頁研究計畫，設定可反駁的假說與非載人測試條件；預先指定量測解析度、重複次數、誤差傳遞方法、盲點與停止準則，並安排獨立資料作模型驗證。",
-        "challenge": "提出一個比較方向舵在均勻來流與風扇尾流中的有效係數研究問題，說明如何以向量動量或高保真流場模型補足簡化公式、如何報告信賴區間，以及哪些結果仍不足以支持實際飛行或安全性主張。"
+        "level": "Doctoral Level",
+        "objective": "Can define a verifiable research question for a conceptual model of a personal airship, design an experiment or simulation with quantified uncertainty, and assess the conditions under which the results can be generalized.",
+        "prerequisites": "Advanced capabilities in fluid mechanics or flight dynamics, experimental measurement, statistical inference, and numerical model validation, along with the ability to critically examine research assumptions.",
+        "lesson": "Possible extensions include investigating control-surface effectiveness in the nonuniform wake of a ducted fan, the effects of coupled oscillations between the envelope and gondola on control response, or the identifiability of coefficient models at different scales. These are optional research directions, not the only learning path. Research should clearly define the system boundary, state variables, and observable quantities, then cross-validate theory, numerical methods, and controlled experiments. Establish an uncertainty budget for sensor calibration, repeated trials, boundary-condition variation, and model discrepancies. Avoid extrapolating conceptual-model results into claims about crewed performance or safety.",
+        "activity": "Write a one-page research proposal that sets out a falsifiable hypothesis and uncrewed test conditions. Specify in advance the measurement resolution, number of repetitions, error-propagation method, limitations, and stopping criteria, and reserve independent data for model validation.",
+        "challenge": "Propose a research question comparing the effective coefficient of a vertical rudder in uniform inflow and in a fan wake. Explain how vector momentum or a high-fidelity flow-field model could supplement simplified equations, how to report confidence intervals, and which results would still be insufficient to support claims about actual flight or safety."
       }
     ]
   }

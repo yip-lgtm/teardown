@@ -1,72 +1,667 @@
 export const chapters = [
   {
-    id: 1,
-    title: '劃時代的機械',
-    items: [
-      ['蒸汽機車', '蒸汽動力與車輪'], ['T 型福特車', '量產汽車'], ['自動織布機', '自動化紡織'], ['馬達', '電動機基本'], ['調速器', '離心力控制 3D'], ['渦輪機', '流體推動葉片'], ['柴油引擎', '內燃機'], ['滾動軸承', '減少摩擦'], ['輸送帶', '連續傳送'], ['滾珠螺桿', '旋轉轉直線'], ['自動化連線加工機', '生產線'], ['大型船', '推進與結構'], ['日本新幹線', '高速鐵路'], ['阿波羅號太空船', '載人航天'], ['巨型運輸機', '大型航空器'],
-    ],
+    "id": 1,
+    "title": "Revolutionary Machines",
+    "items": [
+      [
+        "Steam Locomotive",
+        "Steam Power and Wheels"
+      ],
+      [
+        "Ford Model T",
+        "Mass-Produced Automobiles"
+      ],
+      [
+        "Automatic Loom",
+        "Automated Textile Manufacturing"
+      ],
+      [
+        "Motor",
+        "Electric Motor Basics"
+      ],
+      [
+        "Governor",
+        "Centrifugal Force Control 3D"
+      ],
+      [
+        "Turbine",
+        "Fluid-Driven Blades"
+      ],
+      [
+        "Diesel Engine",
+        "Internal Combustion Engine"
+      ],
+      [
+        "Rolling-Element Bearings",
+        "Friction Reduction"
+      ],
+      [
+        "Conveyor Belt",
+        "Continuous Conveyance"
+      ],
+      [
+        "Ball Screw",
+        "Rotary-to-Linear Motion"
+      ],
+      [
+        "Automated In-Line Machining System",
+        "Production Line"
+      ],
+      [
+        "Large Ship",
+        "Propulsion and Structure"
+      ],
+      [
+        "Japan's Shinkansen",
+        "High-Speed Rail"
+      ],
+      [
+        "Apollo Spacecraft",
+        "Human Spaceflight"
+      ],
+      [
+        "Giant Transport Aircraft",
+        "Large Aircraft"
+      ]
+    ]
   },
   {
-    id: 2,
-    title: '生活中的機械',
-    items: [
-      ['洗碗機', '噴水與排水'], ['咖啡機', '加熱與萃取'], ['噴霧器', '壓力霧化'], ['十元打火機', '壓電點火'], ['廚餘處理機', '粉碎與脫水'], ['原子筆', '滾珠出墨'], ['縫紛機', '凸輪與連桿'], ['折疊式嬰兒車', '連桿折疊'], ['計步器', '慣性計數'], ['雷射手術', '精密能量'], ['人工器官', '仿生裝置'], ['結石粉碎機', '衝擊波'], ['空罐擠壓機', '簡單機構'], ['自動黏殼器', '包裝機構'], ['地震感測器', '振動檢測'],
-    ],
+    "id": 2,
+    "title": "Machines in Everyday Life",
+    "items": [
+      [
+        "Dishwasher",
+        "Water Spraying and Drainage"
+      ],
+      [
+        "Coffee Maker",
+        "Heating and Extraction"
+      ],
+      [
+        "Sprayer",
+        "Pressure Atomization"
+      ],
+      [
+        "Ten-Dollar Lighter",
+        "Piezoelectric Ignition"
+      ],
+      [
+        "Food Waste Disposer",
+        "Grinding and Dehydration"
+      ],
+      [
+        "Ballpoint Pen",
+        "Ballpoint Ink Delivery"
+      ],
+      [
+        "Sewing Machine",
+        "Cams and Linkages"
+      ],
+      [
+        "Folding Baby Stroller",
+        "Linkage Folding"
+      ],
+      [
+        "Pedometer",
+        "Inertial Counting"
+      ],
+      [
+        "Laser Surgery",
+        "Precision Energy"
+      ],
+      [
+        "Artificial Organ",
+        "Bionic Device"
+      ],
+      [
+        "Lithotripter",
+        "Shock Wave"
+      ],
+      [
+        "Can Crusher",
+        "Simple Mechanism"
+      ],
+      [
+        "Automatic Shell Bonder",
+        "Packaging Mechanism"
+      ],
+      [
+        "Seismic Sensor",
+        "Vibration Detection"
+      ]
+    ]
   },
   {
-    id: 3,
-    title: '工廠生產機械',
-    items: [
-      ['重量平衡器', '平衡與檢測'], ['自動化倉庫', '存取機構'], ['水刀加工機', '高壓切割'], ['零件供給機', '定向送料'], ['裝釘機', '裝訂機構'], ['製茶機', '加工流程'], ['手持印碼機', '移動印刷'], ['捆線機', '捆綁機構'], ['碎紙機', '切割機構'], ['推土機', '土方機械'], ['打釘機（釘槍）', '衝擊工具'], ['牆壁上的工業機器人', '多軸機械臂'], ['綜合收割機', '農業機械'], ['自動釣錢機', '自動販賣'], ['自動灑水機', '灌溉控制'],
-    ],
+    "id": 3,
+    "title": "Factory Production Machinery",
+    "items": [
+      [
+        "Weight Balancer",
+        "Balancing and Inspection"
+      ],
+      [
+        "Automated Warehouse",
+        "Storage and Retrieval Mechanism"
+      ],
+      [
+        "Waterjet Cutting Machine",
+        "High-Pressure Cutting"
+      ],
+      [
+        "Parts Feeder",
+        "Oriented Feeding"
+      ],
+      [
+        "Stapling Machine",
+        "Binding Mechanism"
+      ],
+      [
+        "Tea Processing Machine",
+        "Processing Workflow"
+      ],
+      [
+        "Handheld Coding Machine",
+        "Mobile Printing"
+      ],
+      [
+        "Wire Tying Machine",
+        "Bundling Mechanism"
+      ],
+      [
+        "Paper Shredder",
+        "Cutting Mechanism"
+      ],
+      [
+        "Bulldozer",
+        "Earthmoving Machinery"
+      ],
+      [
+        "Nailer (Nail Gun)",
+        "Impact Tools"
+      ],
+      [
+        "Wall-Mounted Industrial Robot",
+        "Multi-Axis Robotic Arm"
+      ],
+      [
+        "Combine Harvester",
+        "Agricultural Machinery"
+      ],
+      [
+        "Automatic Fishing-Reel Winder",
+        "Vending Automation"
+      ],
+      [
+        "Automatic Sprinkler",
+        "Irrigation Control"
+      ]
+    ]
   },
   {
-    id: 4,
-    title: '休閒機械',
-    items: [
-      ['回力鏢', '空氣動力學'], ['小型賽車', '模型賽車'], ['火箭模型', '模型推進'], ['健身器材', '阻力機構'], ['摩天輪', '大型輪式結構'], ['高周天線望遠鏡', '指向機構'], ['打地鼠遊戲機', '凸輪／連桿'], ['趣味機器人', '簡單機器人'], ['樂器自動演奏機', '凸輪演奏'], ['自動麻將桌', '洗牌機構'], ['彈珠台', '彈簧與擋板'], ['保齡球排瓶機', '擺瓶機構'], ['掌太空影像重組', '影像裝置'], ['舞台裝置', '升降與移動'], ['立體影像顯示', '顯示機構'],
-    ],
+    "id": 4,
+    "title": "Recreational Machinery",
+    "items": [
+      [
+        "Boomerang",
+        "Aerodynamics"
+      ],
+      [
+        "Miniature Racing Car",
+        "Model Race Car"
+      ],
+      [
+        "Rocket Model",
+        "Model Propulsion"
+      ],
+      [
+        "Fitness Equipment",
+        "Resistance Mechanism"
+      ],
+      [
+        "Ferris Wheel",
+        "Large Wheel Structure"
+      ],
+      [
+        "High-Frequency Antenna Telescope",
+        "Pointing Mechanism"
+      ],
+      [
+        "Whack-a-Mole Game Machine",
+        "Cam/Linkage"
+      ],
+      [
+        "Fun Robot",
+        "Simple Robot"
+      ],
+      [
+        "Automatic Musical Instrument Player",
+        "Cam-Driven Music Player"
+      ],
+      [
+        "Automatic Mahjong Table",
+        "Tile-Shuffling Mechanism"
+      ],
+      [
+        "Pinball Machine",
+        "Spring and Bumper"
+      ],
+      [
+        "Bowling Pinsetter",
+        "Pin-Setting Mechanism"
+      ],
+      [
+        "Handheld Space Image Reconstruction",
+        "Imaging Device"
+      ],
+      [
+        "Stage Mechanism",
+        "Lifting and Moving"
+      ],
+      [
+        "3D Image Display",
+        "Display Mechanism"
+      ]
+    ]
   },
   {
-    id: 5,
-    title: '交通機械',
-    items: [
-      ['電動自行車', '助力傳動'], ['空中纜車', '纜索運輸'], ['新式交通系統', '軌道／導軌'], ['自動連絡船', '自動渡輪'], ['防止橫向滑動的煞車器', '橫向穩定'], ['電子控制燃料供給裝置', '燃油控制'], ['潛水艇', '浮力與推進'], ['軌道車輛', '鐵路車輛'], ['快速帆船', '風帆推進'], ['高速艦艇', '高速船'], ['船的防搖裝置', '穩定機構'], ['垂直式推進器', '垂直推進'], ['超音波測距與定位', '感測'], ['渦輪式噴射泵', '噴水推進'], ['輔助動力裝置（APU）', '輔助動力'], ['通話與飛行資料記錄器', '黑盒子'],
-    ],
+    "id": 5,
+    "title": "Transportation Machinery",
+    "items": [
+      [
+        "Electric Bicycle",
+        "Power-Assisted Drive"
+      ],
+      [
+        "Aerial Cable Car",
+        "Cable transportation"
+      ],
+      [
+        "Novel transportation systems",
+        "Track/guideway"
+      ],
+      [
+        "Automated connecting ferry",
+        "Automated ferry"
+      ],
+      [
+        "Anti-lateral-slip brake",
+        "Lateral stability"
+      ],
+      [
+        "Electronic fuel supply control device",
+        "Fuel control"
+      ],
+      [
+        "Submarine",
+        "Buoyancy and propulsion"
+      ],
+      [
+        "Rail vehicles",
+        "Railway vehicles"
+      ],
+      [
+        "High-speed sailing vessel",
+        "Sail propulsion"
+      ],
+      [
+        "High-speed vessel",
+        "High-speed boat"
+      ],
+      [
+        "Ship roll stabilizer",
+        "Stabilizing mechanism"
+      ],
+      [
+        "Vertical thruster",
+        "Vertical propulsion"
+      ],
+      [
+        "Ultrasonic ranging and positioning",
+        "Sensing"
+      ],
+      [
+        "Turbine jet pump",
+        "Waterjet propulsion"
+      ],
+      [
+        "Auxiliary power unit (APU)",
+        "Auxiliary power"
+      ],
+      [
+        "Cockpit voice and flight data recorder",
+        "Black box"
+      ]
+    ]
   },
   {
-    id: 6,
-    title: '戰爭機械',
-    items: [
-      ['坦克車', ''], ['地雷', ''], ['防空彈射器', ''], ['航空母艦', ''], ['潛水艇', ''], ['魚雷', ''], ['成型裝藥彈', ''], ['氣球炸彈', ''], ['無後座力砲', ''], ['機關槍與機關砲', ''], ['無人飛行載具', ''], ['導引式飛彈', ''], ['隱形戰機', ''], ['核子武器', ''], ['雷射武器', ''],
-    ],
+    "id": 6,
+    "title": "War machinery",
+    "namesOnly": true,
+    "items": [
+      [
+        "Tank",
+        ""
+      ],
+      [
+        "Land mine",
+        ""
+      ],
+      [
+        "Anti-aircraft launcher",
+        ""
+      ],
+      [
+        "Aircraft carrier",
+        ""
+      ],
+      [
+        "Submarine",
+        ""
+      ],
+      [
+        "Torpedo",
+        ""
+      ],
+      [
+        "Shaped-charge projectile",
+        ""
+      ],
+      [
+        "Balloon bomb",
+        ""
+      ],
+      [
+        "Recoilless rifle",
+        ""
+      ],
+      [
+        "Machine guns and autocannons",
+        ""
+      ],
+      [
+        "Unmanned aerial vehicle",
+        ""
+      ],
+      [
+        "Guided missile",
+        ""
+      ],
+      [
+        "Stealth fighter",
+        ""
+      ],
+      [
+        "Nuclear weapon",
+        ""
+      ],
+      [
+        "Laser weapon",
+        ""
+      ]
+    ]
   },
   {
-    id: 7,
-    title: '個人機械',
-    items: [
-      ['個人式小型噴射機', '個人飛行'], ['家用飛船', '輕型氣囊'], ['個人熱氣球', '熱氣浮力'], ['超輕型飛機', '超輕航空'], ['無翼飛行器', '特殊升力'], ['背負式飛人機', '個人噴射'], ['充氣式飛機', '充氣結構'], ['單人潛水艇', '單人水下'], ['水上步行器', '水面行走'], ['人力水翼船', '人力水翼'], ['超級自行車', '高效人力車'], ['人力飛機', '人力飛行'], ['人力直升機', '人力旋翼'], ['人力飛船', '人力氣囊'], ['人力飛機大賽', '競賽'],
-    ],
+    "id": 7,
+    "title": "Personal machines",
+    "items": [
+      [
+        "Personal microjet",
+        "Personal flight"
+      ],
+      [
+        "Home airship",
+        "Lightweight airbag"
+      ],
+      [
+        "Personal hot-air balloon",
+        "Hot-air buoyancy"
+      ],
+      [
+        "Ultralight aircraft",
+        "Ultralight aviation"
+      ],
+      [
+        "Wingless aircraft",
+        "Special lift"
+      ],
+      [
+        "Backpack flying machine",
+        "Personal jet propulsion"
+      ],
+      [
+        "Inflatable aircraft",
+        "Inflatable structures"
+      ],
+      [
+        "One-person submarine",
+        "Single-person underwater craft"
+      ],
+      [
+        "Water-walking device",
+        "Walking on water"
+      ],
+      [
+        "Human-Powered Hydrofoil",
+        "Human-Powered Hydrofoil"
+      ],
+      [
+        "Superbike",
+        "High-Efficiency Human-Powered Vehicle"
+      ],
+      [
+        "Human-Powered Aircraft",
+        "Human-Powered Flight"
+      ],
+      [
+        "Human-Powered Helicopter",
+        "Human-Powered Rotorcraft"
+      ],
+      [
+        "Human-Powered Airship",
+        "Human-Powered Balloon"
+      ],
+      [
+        "Human-Powered Aircraft Competition",
+        "Competition"
+      ]
+    ]
   },
   {
-    id: 8,
-    title: '奇想機械',
-    items: [
-      ['雨盾彈射器', '防護構想'], ['空中運輸裝置', '空中運輸'], ['人工太陽', '能量構想'], ['太空電梯', '軌道運輸構想'], ['太空垃圾的處理', '清理構想'], ['火藥採礦', '爆破採礦'], ['軍事太空船', '構想'], ['斜翼飛機', '可變幾何'], ['手肘飛機', '特殊構型'], ['垂直起降飛機', 'VTOL'], ['探礦機', '探勘裝置'], ['放置立點', '定位裝置'], ['人工鯨', '仿生構想'], ['真空地下鐵道', '真空管運輸'], ['直接風力發電', '風力能量'],
-    ],
+    "id": 8,
+    "title": "Whimsical Machines",
+    "items": [
+      [
+        "Rain Shield Launcher",
+        "Protective Concepts"
+      ],
+      [
+        "Aerial Transport Device",
+        "Aerial Transport"
+      ],
+      [
+        "Artificial Sun",
+        "Energy Concepts"
+      ],
+      [
+        "Space Elevator",
+        "Orbital Transport Concepts"
+      ],
+      [
+        "Space Debris Disposal",
+        "Cleanup Concepts"
+      ],
+      [
+        "Explosives Mining",
+        "Blasting Mining"
+      ],
+      [
+        "Military Spacecraft",
+        "Concepts"
+      ],
+      [
+        "Oblique-Wing Aircraft",
+        "Variable Geometry"
+      ],
+      [
+        "Elbow Aircraft",
+        "Unusual Configurations"
+      ],
+      [
+        "Vertical Takeoff and Landing Aircraft",
+        "VTOL"
+      ],
+      [
+        "Prospecting Machine",
+        "Exploration Device"
+      ],
+      [
+        "Placement Stand",
+        "Positioning Device"
+      ],
+      [
+        "Artificial Whale",
+        "Biomimetic Concept"
+      ],
+      [
+        "Vacuum Underground Railway",
+        "Vacuum Tube Transport"
+      ],
+      [
+        "Direct Wind Power Generation",
+        "Wind Energy"
+      ]
+    ]
   },
   {
-    id: 9,
-    title: '變形機械',
-    items: [
-      ['變形垂直起降飛機', '可變構型'], ['雙主翼飛機', '雙翼'], ['全翼式飛機', '飛翼'], ['葉體飛機', '特殊翼型'], ['短翼飛機', '短翼構型'], ['飛行汽車', '陸空兩用'], ['柔軟翼飛機', '柔性翼'], ['旋翼動力', '旋翼驅動'], ['旋翼飛機', '旋翼機'], ['彈射座椅', '逃生裝置'], ['鏈式帆船', '特殊帆船'], ['浮橋工程', '臨時橋樑'], ['太陽能溫差發電水池', '太陽能'], ['廢基燃氣球', '廢棄物利用'], ['混合動力車', '油電混合'],
-    ],
+    "id": 9,
+    "title": "Transforming Machine",
+    "items": [
+      [
+        "Morphing VTOL Aircraft",
+        "Variable Configuration"
+      ],
+      [
+        "Tandem-Wing Aircraft",
+        "Biplane"
+      ],
+      [
+        "Flying-Wing Aircraft",
+        "Flying Wing"
+      ],
+      [
+        "Lifting-Body Aircraft",
+        "Special Airfoil"
+      ],
+      [
+        "Short-Wing Aircraft",
+        "Short-Wing Configuration"
+      ],
+      [
+        "Flying Car",
+        "Land-and-Air Vehicle"
+      ],
+      [
+        "Flexible-Wing Aircraft",
+        "Flexible Wing"
+      ],
+      [
+        "Rotor Power",
+        "Rotor Drive"
+      ],
+      [
+        "Rotorcraft",
+        "Gyroplane"
+      ],
+      [
+        "Ejection Seat",
+        "Escape Device"
+      ],
+      [
+        "Chain-driven sailboat",
+        "Specialty sailboat"
+      ],
+      [
+        "Floating bridge engineering",
+        "Temporary bridge"
+      ],
+      [
+        "Solar pond power generation",
+        "Solar energy"
+      ],
+      [
+        "Waste-derived gas balloon",
+        "Waste utilization"
+      ],
+      [
+        "Hybrid vehicle",
+        "Gas-electric hybrid"
+      ]
+    ]
   },
   {
-    id: 10,
-    title: '環保機械',
-    items: [
-      ['太陽能風機', '太陽能＋風'], ['電動汽車', '純電驅動'], ['史特林引擎', '外燃熱機'], ['小規模水力發電', '微型水力'], ['發酵動力', '生物氣'], ['被動式太陽能供應法', '被動太陽能'], ['風車', '風力機械'], ['仿生機器人', '仿生機構'], ['淡水裝置', '海水淡化'], ['省油車比賽', '高效率車輛'], ['資源回收', '分類處理'], ['真空垃圾收集系統', '氣力輸送'], ['熱電半導體', '熱電轉換'], ['大規模地下開發', '地下空間'], ['核廢料處理', '廢棄物管理'],
-    ],
-  },
+    "id": 10,
+    "title": "Environmentally friendly machinery",
+    "items": [
+      [
+        "Solar-powered wind turbine",
+        "Solar and wind power"
+      ],
+      [
+        "Electric vehicle",
+        "All-electric drive"
+      ],
+      [
+        "Stirling engine",
+        "External-combustion heat engine"
+      ],
+      [
+        "Small-scale hydropower",
+        "Micro-hydropower"
+      ],
+      [
+        "Fermentation power",
+        "Biogas"
+      ],
+      [
+        "Passive solar energy supply method",
+        "Passive solar energy"
+      ],
+      [
+        "Windmill",
+        "Wind-powered machinery"
+      ],
+      [
+        "Biomimetic robot",
+        "Biomimetic mechanism"
+      ],
+      [
+        "Freshwater system",
+        "Seawater desalination"
+      ],
+      [
+        "Fuel economy vehicle competition",
+        "High-efficiency vehicle"
+      ],
+      [
+        "Resource recycling",
+        "Sorting and Processing"
+      ],
+      [
+        "Vacuum Waste Collection System",
+        "Pneumatic Conveying"
+      ],
+      [
+        "Thermoelectric Semiconductors",
+        "Thermoelectric Conversion"
+      ],
+      [
+        "Large-Scale Underground Development",
+        "Underground Space"
+      ],
+      [
+        "Nuclear Waste Treatment",
+        "Waste Management"
+      ]
+    ]
+  }
 ];

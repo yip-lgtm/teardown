@@ -1,15 +1,15 @@
 {
   "id": "1-13",
   "chapter": 1,
-  "chapterTitle": "劃時代的機械",
-  "name": "日本新幹線",
-  "detail": "以現代電力牽引高速列車為主題的原理教學模型。剖析流線型車頭、車體、轉向架、輪軸、牽引馬達、受電弓、架空接觸網與鋼軌之間的關係，說明電能如何轉成輪軸轉矩並推動列車前進。零件採示意尺度以突出功能，不呈現特定車系的製造尺寸。",
-  "modelFamily": "高速電力鐵路列車",
-  "designStatus": "機械原理模型",
+  "chapterTitle": "Revolutionary Machines",
+  "name": "Japan's Shinkansen",
+  "detail": "A teaching model illustrating the principles of a modern electrically powered high-speed train. Examine the relationships among the streamlined nose, car body, bogies, wheelsets, traction motors, pantograph, overhead contact system, and rails to understand how electrical energy is converted into wheelset torque to propel the train. Parts are shown at schematic scales to highlight their functions and do not represent the manufacturing dimensions of any specific train series.",
+  "modelFamily": "High-Speed Electric Railway Train",
+  "designStatus": "Mechanical Principles Model",
   "parts": [
     {
       "id": "streamlined_nose",
-      "label": "流線型車頭",
+      "label": "Streamlined Nose",
       "geometry": "hull",
       "position": [
         -2.05,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#E7EDF2",
-      "function": "構成列車前端外形；平順導引高速行進時周圍氣流，降低氣動阻力與隧道進出時的壓力變化。"
+      "function": "Forms the front profile of the train and smoothly guides airflow around it at high speed, reducing aerodynamic drag and pressure changes as the train enters and exits tunnels."
     },
     {
       "id": "carbody",
-      "label": "客車車體",
+      "label": "Passenger Car Body",
       "geometry": "box",
       "position": [
         0.25,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#F7F8FA",
-      "function": "承載乘客與車載設備，並將車頭、轉向架及車廂結構連成列車；示意外殼以便觀察下方走行部。"
+      "function": "Carries passengers and onboard equipment and connects the nose, bogies, and car structures into a train. The shell is shown schematically so the running gear below can be seen."
     },
     {
       "id": "bogie_front",
-      "label": "前轉向架",
+      "label": "Front Bogie",
       "geometry": "box",
       "position": [
         -1.15,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#394652",
-      "function": "位於車體下方，支承車體並容納輪軸及牽引馬達；可相對車體轉向以通過曲線，並將牽引力與制動力傳至車體。"
+      "function": "Located beneath the car body, it supports the body and houses the wheelsets and traction motors. It can swivel relative to the body to negotiate curves and transmits tractive and braking forces to the body."
     },
     {
       "id": "wheel_axles",
-      "label": "車輪與輪軸組",
+      "label": "Wheels and Wheelset",
       "geometry": "cylinder",
       "position": [
         -1.15,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#687783",
-      "function": "輪軸兩端的鋼輪沿鋼軌滾動並承受列車重量；受牽引馬達驅動的輪軸提供推進力。模型中以橫向軸體代表成對車輪的共同轉動。"
+      "function": "Steel wheels at both ends of each wheelset roll along the rails and support the train's weight. Wheelsets driven by traction motors provide propulsion. In the model, a transverse axle represents the coupled rotation of a pair of wheels."
     },
     {
       "id": "traction_motor",
-      "label": "牽引馬達",
+      "label": "Traction Motor",
       "geometry": "cylinder",
       "position": [
         -1.15,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#C75B35",
-      "function": "安裝於轉向架附近，將供電系統提供並經控制的電能轉換成旋轉轉矩，傳動至車輪輪軸以牽引列車。"
+      "function": "Mounted near the bogie, it converts electrical energy supplied and controlled by the power system into rotational torque, which is transmitted to the wheelset to propel the train."
     },
     {
       "id": "pantograph",
-      "label": "受電弓",
+      "label": "Pantograph",
       "geometry": "rod",
       "position": [
         0.75,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#D5A62E",
-      "function": "車頂集電裝置以滑板保持接觸架空接觸網，將電力引入列車；其抬升與彈性接觸用來維持高速行駛中的穩定集電。"
+      "function": "The roof-mounted current collector uses a contact strip to maintain contact with the overhead contact system and bring power into the train. Its raised position and compliant contact help maintain stable current collection at high speed."
     },
     {
       "id": "overhead_wire",
-      "label": "架空接觸網示意段",
+      "label": "Schematic Overhead Contact System Section",
       "geometry": "rod",
       "position": [
         0.75,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#B67B28",
-      "function": "以高於車頂的導電線段表示電氣化鐵路供電來源，與受電弓滑板接觸，提供牽引所需電能。"
+      "function": "A conductive wire section shown above the roof represents the power source for an electrified railway. It contacts the pantograph's contact strip and supplies the electrical energy needed for traction."
     },
     {
       "id": "rails",
-      "label": "雙股鋼軌",
+      "label": "Pair of Rails",
       "geometry": "box",
       "position": [
         0,
@@ -181,36 +181,36 @@
         0
       ],
       "color": "#53616B",
-      "function": "兩股平行鋼軌支承並導引車輪；輪軌接觸承受垂直載荷，也提供牽引與制動所需的黏著力。"
+      "function": "The two parallel rails support and guide the wheels. Wheel–rail contact carries vertical loads and provides the adhesion needed for traction and braking."
     }
   ],
   "energyPath": [
-    "架空接觸網輸送牽引電能，受電弓滑板與接觸線保持導電接觸。",
-    "電能經列車高壓供電與牽引控制設備送往牽引馬達；此模型將這些車內電氣設備簡化為功能路徑，未另建可視零件。",
-    "牽引馬達把電能轉成旋轉轉矩，傳至轉向架內的車輪輪軸。",
-    "車輪對鋼軌施加切向作用力，輪軌黏著力使列車沿軌道加速或維持速度；空氣阻力與滾動阻力方向相反。"
+    "The overhead contact system carries traction power, with the pantograph contact strip maintaining electrical contact with the contact wire.",
+    "Electrical energy is routed to the traction motors through the train's high-voltage power supply and traction control equipment. In this model, these onboard electrical systems are simplified as a functional pathway and are not represented by separate visible parts.",
+    "The traction motors convert electrical energy into rotational torque, which is transmitted to the wheelsets in the bogies.",
+    "The wheels exert tangential forces on the rails. Wheel–rail adhesion enables the train to accelerate along the track or maintain its speed, while air resistance and rolling resistance act in the opposite direction."
   ],
-  "principle": "新幹線是由外部電力供電、以電動牽引驅動的高速鐵路。受電弓從架空接觸網集電，車載牽引控制設備調節送至牽引馬達的電力；馬達產生轉矩並驅動轉向架上的輪軸。車輪與鋼軌間的黏著力把輪軸轉矩轉化為沿軌道的牽引力。流線型車頭降低高速行駛的氣動阻力，但列車仍須依靠軌道導引、轉向架支承及輪軌黏著安全運行。",
+  "principle": "The Shinkansen is a high-speed railway powered by an external electrical supply and driven by electric traction. The pantograph collects current from the overhead contact system, and onboard traction control equipment regulates the power supplied to the traction motors. The motors generate torque and drive the wheelsets on the bogies. Adhesion between the wheels and rails converts wheelset torque into tractive force along the track. The streamlined nose reduces aerodynamic drag at high speed, but safe operation still depends on guidance from the track, support from the bogies, and wheel–rail adhesion.",
   "animationStages": [
     {
-      "title": "集電接觸",
-      "explanation": "受電弓抬升，使滑板接觸架空接觸網；電能由供電線路進入列車。接觸網本身不推動列車，牽引力要由車載馬達與輪軌作用產生。",
+      "title": "Current Collection Contact",
+      "explanation": "The pantograph rises so that its contact strip touches the overhead contact system, allowing electrical energy to enter the train from the power supply. The overhead contact system itself does not propel the train; tractive force is generated by the onboard motors and wheel–rail interaction.",
       "activeParts": [
         "overhead_wire",
         "pantograph"
       ]
     },
     {
-      "title": "牽引電能轉為馬達轉矩",
-      "explanation": "列車牽引控制設備依行駛需求調節電力並供給牽引馬達，馬達開始旋轉，將電能轉成機械轉矩。",
+      "title": "Traction Power Converted into Motor Torque",
+      "explanation": "The train's traction control equipment regulates and supplies power to the traction motors according to operating requirements. The motors begin to rotate, converting electrical energy into mechanical torque.",
       "activeParts": [
         "pantograph",
         "traction_motor"
       ]
     },
     {
-      "title": "輪軸推進列車",
-      "explanation": "馬達轉矩傳到車輪輪軸；輪子在鋼軌上滾動，輪軌黏著力形成向前牽引力，使車體沿軌道加速。",
+      "title": "Wheelsets Propel the Train",
+      "explanation": "Motor torque is transmitted to the wheelsets. As the wheels roll on the rails, wheel–rail adhesion produces forward tractive force, accelerating the body along the track.",
       "activeParts": [
         "traction_motor",
         "wheel_axles",
@@ -220,8 +220,8 @@
       ]
     },
     {
-      "title": "高速巡行與阻力平衡",
-      "explanation": "列車達到目標速度後，牽引力用於補償空氣與滾動阻力；流線型車頭減少氣動阻力，車體由轉向架支承並由鋼軌導引。",
+      "title": "High-Speed Cruising and Resistance Balance",
+      "explanation": "Once the train reaches its target speed, tractive force is used to overcome air and rolling resistance. The streamlined nose reduces aerodynamic drag, while the body is supported by the bogies and guided by the rails.",
       "activeParts": [
         "streamlined_nose",
         "carbody",
@@ -288,175 +288,175 @@
     "overhead_wire"
   ],
   "learningObjectives": [
-    "能指出受電弓、架空接觸網、牽引馬達、輪軸與鋼軌各自的功能，並說明它們如何串成電力牽引系統。",
-    "能依序解釋電能轉為馬達轉矩、輪軸旋轉，再由輪軌黏著力產生列車牽引力的因果鏈。",
-    "能說明轉向架支承與導引車體、流線型車頭降低氣動阻力的作用，並區分供電與實際推進力的來源。"
+    "Can identify the functions of the pantograph, overhead contact system, traction motors, wheelsets, and rails, and explain how they are connected in an electric traction system.",
+    "Can explain in sequence the causal chain in which electrical energy becomes motor torque, rotates the wheelsets, and then produces train tractive force through wheel–rail adhesion.",
+    "Can explain how the bogies support and guide the body and how the streamlined nose reduces aerodynamic drag, and distinguish the source of electrical power from the source of the actual propulsive force."
   ],
-  "studyQuestion": "若受電弓仍與接觸網接觸但牽引馬達沒有輸出轉矩，列車為什麼不會因此自行加速？請用電能傳遞、輪軸轉動及輪軌黏著力的順序說明；再指出流線型車頭主要改善哪一種阻力。",
-  "caveat": "本模型是依日本新幹線共通的電力牽引與高速鐵路原理製作的教學示意，不對應任何單一新幹線車系或特定年代配置。車內變流、控制、制動、懸吊、轉向架細部及供電支柱等均為簡化或省略；受電弓與接觸網的尺寸及位置為便於觀察的示意安排，不能作為實車結構、電氣規格或安全操作依據。",
+  "studyQuestion": "If the pantograph remains in contact with the overhead contact system but the traction motors produce no torque, why will the train not accelerate on its own? Explain in sequence how electrical energy is transmitted, the wheelsets rotate, and wheel–rail adhesion acts; then identify which type of resistance the streamlined nose primarily reduces.",
+  "caveat": "This model is a schematic teaching aid based on principles of electric traction and high-speed rail common to the Japanese Shinkansen. It does not represent any single Shinkansen train series or configuration from a specific era. Onboard converters, controls, braking, suspension, bogie details, and power supply masts are simplified or omitted. The dimensions and positions of the pantograph and overhead contact system are arranged schematically for ease of observation and must not be used as a reference for real-train structures, electrical specifications, or safe operation.",
   "mathCourse": {
     "id": "1-13",
-    "title": "日本新幹線",
+    "title": "Japanese Shinkansen",
     "equations": [
       {
-        "name": "輪軸轉矩與輪軌牽引力（理想無滑動）",
+        "name": "Axle Torque and Wheel–Rail Tractive Force (Ideal No-Slip Condition)",
         "equation": "Fₜ = τw / r",
         "variables": [
           {
             "symbol": "Fₜ",
-            "meaning": "輪軌接觸處沿軌道方向的牽引力",
+            "meaning": "Tractive force along the track at the wheel–rail contact",
             "unit": "N"
           },
           {
             "symbol": "τw",
-            "meaning": "傳至驅動輪軸的轉矩",
+            "meaning": "Torque transmitted to the driving axle",
             "unit": "N·m"
           },
           {
             "symbol": "r",
-            "meaning": "車輪有效滾動半徑",
+            "meaning": "Effective rolling radius of the wheel",
             "unit": "m"
           }
         ],
-        "assumptions": "假設輪軸轉矩直接作用於有效半徑 r 的驅動輪，輪軌純滾動且忽略傳動損失；若輪軌打滑、輪徑不一或計入齒輪與軸承損失，實際牽引力不會由此理想式單獨決定。",
+        "assumptions": "Assume the axle torque acts directly on a driving wheel with effective radius r, the wheel rolls without slipping on the rail, and transmission losses are ignored. If the wheel slips, the wheel diameters differ, or gear and bearing losses are included, the actual tractive force cannot be determined by this ideal equation alone.",
         "workedExample": {
-          "question": "假設示意輪軸輸出轉矩為 360 N·m，車輪有效半徑為 0.60 m，理想牽引力是多少？",
+          "question": "Suppose the illustrative axle output torque is 360 N·m and the effective wheel radius is 0.60 m. What is the ideal tractive force?",
           "steps": [
-            "使用 Fₜ = τw / r，代入 τw = 360 N·m、r = 0.60 m。",
-            "計算 360 ÷ 0.60 = 600；單位 (N·m)/m 化為 N。"
+            "Use Fₜ = τw / r, substituting τw = 360 N·m and r = 0.60 m.",
+            "Calculate 360 ÷ 0.60 = 600; the units (N·m)/m reduce to N."
           ],
-          "answer": "理想牽引力為 600 N。"
+          "answer": "The ideal tractive force is 600 N."
         }
       },
       {
-        "name": "列車縱向牛頓第二定律與簡化阻力",
+        "name": "Newton’s Second Law for a Train in the Longitudinal Direction and Simplified Resistance",
         "equation": "m·dv/dt = Fₜ − ½ρCdAv² − Cᵣᵣmg",
         "variables": [
           {
             "symbol": "m",
-            "meaning": "列車總質量",
+            "meaning": "Total train mass",
             "unit": "kg"
           },
           {
             "symbol": "v",
-            "meaning": "列車沿軌道的速度",
+            "meaning": "Train speed along the track",
             "unit": "m/s"
           },
           {
             "symbol": "Fₜ",
-            "meaning": "輪軌提供的向前牽引力",
+            "meaning": "Forward tractive force provided by the wheel–rail contact",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "空氣密度",
+            "meaning": "Air density",
             "unit": "kg/m³"
           },
           {
-            "symbol": "Cd、A、Cᵣᵣ",
-            "meaning": "依序為阻力係數、迎風面積及等效滾動阻力係數（皆無因次）",
+            "symbol": "Cd, A, Cᵣᵣ",
+            "meaning": "Respectively, the drag coefficient, frontal area, and equivalent rolling resistance coefficient (all dimensionless)",
             "unit": "1"
           }
         ],
-        "assumptions": "假設軌道水平、空氣相對列車靜止、氣動阻力可用二次速度模型表示，且滾動阻力可用常數 Cᵣᵣmg 近似；坡度、風、曲線、制動、速度相關的輪軌與機械損失及列車間流場均未納入。",
+        "assumptions": "Assume a level track, air at rest relative to the train, aerodynamic drag represented by a quadratic speed model, and rolling resistance approximated by the constant Cᵣᵣmg. Gradients, wind, curves, braking, speed-dependent wheel–rail and mechanical losses, and flow interactions between trains are not included.",
         "workedExample": {
-          "question": "一個教學用列車模型質量為 10,000 kg，牽引力為 5,000 N；假設此刻氣動阻力為 1,200 N、滾動阻力為 800 N，求瞬時加速度。",
+          "question": "A teaching train model has a mass of 10,000 kg and a tractive force of 5,000 N. Suppose that at this instant the aerodynamic drag is 1,200 N and the rolling resistance is 800 N. Find the instantaneous acceleration.",
           "steps": [
-            "水平軌道合力為 5,000 − 1,200 − 800 = 3,000 N。",
-            "由 m·a = 合力，a = 3,000 N ÷ 10,000 kg = 0.30 m/s²。"
+            "The net force on the level track is 5,000 − 1,200 − 800 = 3,000 N.",
+            "From m·a = net force, a = 3,000 N ÷ 10,000 kg = 0.30 m/s²."
           ],
-          "answer": "瞬時加速度為 0.30 m/s²。"
+          "answer": "The instantaneous acceleration is 0.30 m/s²."
         }
       },
       {
-        "name": "牽引馬達旋轉機械功率與車輪速度",
-        "equation": "Pₘ = τwω，且 v = rω（純滾動）",
+        "name": "Rotational Mechanical Power of the Traction Motor and Wheel Speed",
+        "equation": "Pₘ = τwω, and v = rω(pure rolling)",
         "variables": [
           {
             "symbol": "Pₘ",
-            "meaning": "傳至輪軸的機械功率",
+            "meaning": "Mechanical power transmitted to the axle",
             "unit": "W"
           },
           {
             "symbol": "τw",
-            "meaning": "輪軸輸出轉矩",
+            "meaning": "Axle output torque",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "輪軸角速度",
+            "meaning": "Axle angular velocity",
             "unit": "rad/s"
           },
           {
             "symbol": "v",
-            "meaning": "列車速度",
+            "meaning": "Train speed",
             "unit": "m/s"
           },
           {
             "symbol": "r",
-            "meaning": "車輪有效滾動半徑",
+            "meaning": "Effective rolling radius of the wheel",
             "unit": "m"
           }
         ],
-        "assumptions": "Pₘ = τwω 是軸端瞬時機械功率關係，未等同受電弓取得的電功率；電力轉換、馬達與傳動損失須另以效率描述。v = rω 假設輪軌純滾動；滑動或輪徑變化時此運動學關係不成立。",
+        "assumptions": "Pₘ = τwω is the instantaneous mechanical power relation at the shaft; it is not the same as the electrical power drawn by the pantograph. Electrical conversion, motor, and transmission losses must be described separately using efficiency. The relation v = rω assumes pure rolling at the wheel–rail contact; it does not hold during sliding or when the wheel radius changes.",
         "workedExample": {
-          "question": "某假想牽引輪軸轉矩為 240 N·m、角速度為 12 rad/s，車輪半徑為 0.50 m，求輪軸機械功率及純滾動速度。",
+          "question": "A hypothetical traction axle has a torque of 240 N·m and an angular velocity of 12 rad/s. The wheel radius is 0.50 m. Find the axle mechanical power and the pure-rolling speed.",
           "steps": [
-            "Pₘ = τwω = 240 × 12 = 2,880 W。",
-            "v = rω = 0.50 m × 12 rad/s = 6.0 m/s（弧度為無因次）。"
+            "Pₘ = τwω = 240 × 12 = 2,880 W.",
+            "v = rω = 0.50 m × 12 rad/s = 6.0 m/s (radians are dimensionless)."
           ],
-          "answer": "輪軸機械功率為 2,880 W，純滾動速度為 6.0 m/s。"
+          "answer": "The axle mechanical power is 2,880 W, and the pure-rolling speed is 6.0 m/s."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出架空接觸網、受電弓、牽引馬達、車輪與鋼軌，並按順序說明列車如何得到向前的推力。",
-        "prerequisites": "具備觀察物體移動、推拉與輪子轉動的生活經驗即可。",
-        "lesson": "受電弓接觸架空接觸網，把電力帶入列車；接觸網本身不會推動車廂。牽引馬達讓輪軸轉動，車輪與鋼軌的接觸才把作用力轉成列車前進。流線型車頭則有助於減少空氣對行進的阻礙。",
-        "activity": "用紙製車身、吸管輪軸與橡皮輪搭建小車，先觀察推動車身與轉動車輪有何不同，再用箭頭卡片排出接觸網至輪軌推進的能量路徑。",
-        "challenge": "說明即使受電弓接觸接觸網，若牽引馬達沒有輸出轉矩，為什麼列車不會因此自行加速。"
+        "level": "Elementary School",
+        "objective": "Can identify the overhead catenary, pantograph, traction motor, wheels, and rails, and describe in order how the train obtains its forward thrust.",
+        "prerequisites": "Everyday experience observing objects move, being pushed or pulled, and wheels turning is sufficient.",
+        "lesson": "The pantograph contacts the overhead catenary and brings electricity into the train; the catenary itself does not push the cars. The traction motor turns the axle, and contact between the wheels and rails converts the force into forward motion. The streamlined nose also helps reduce resistance from the air as the train travels.",
+        "activity": "Build a small car using a paper body, straw axles, and rubber wheels. First observe how pushing the body differs from turning the wheels, then use arrow cards to arrange the energy pathway from the catenary to the wheel–rail propulsion.",
+        "challenge": "Explain why the train will not accelerate by itself merely because the pantograph contacts the catenary, if the traction motor produces no torque."
       },
       {
-        "level": "國中",
-        "objective": "能用比例與代入計算簡化的輪軸牽引力，並區分牽引力與阻力對運動的影響。",
-        "prerequisites": "已了解力、質量、速度、牛頓第二定律及基本單位換算。",
-        "lesson": "在理想無滑動條件下，輪軸轉矩除以車輪半徑可估算輪軌牽引力，半徑越大而轉矩相同時牽引力越小。列車加速取決於牽引力減去氣動與滾動阻力後的合力。可以把實際牽引系統看成接觸網供電、馬達轉矩、輪軸轉動、輪軌作用力的連續因果鏈。",
-        "activity": "以自訂的轉矩和車輪半徑各做兩組代入計算，列表比較牽引力，再畫出牽引力與阻力方向相反的受力圖。",
-        "challenge": "若阻力增加但馬達轉矩暫時不變，使用合力觀念預測加速度如何改變，並說明何時列車可能維持等速。"
+        "level": "Middle School",
+        "objective": "Can use proportions and substitution to calculate simplified axle tractive force, and distinguish the effects of tractive force and resistance on motion.",
+        "prerequisites": "Has learned about force, mass, speed, Newton’s second law, and basic unit conversions.",
+        "lesson": "Under ideal no-slip conditions, dividing axle torque by wheel radius gives an estimate of the wheel–rail tractive force. For the same torque, a larger radius gives a smaller tractive force. Train acceleration depends on the net force after aerodynamic and rolling resistance are subtracted from the tractive force. The actual traction system can be viewed as a continuous chain of cause and effect: electricity supplied by the catenary, motor torque, axle rotation, and wheel–rail force.",
+        "activity": "Choose two sets of values for torque and wheel radius and calculate the tractive force for each by substitution. Compare the results in a table, then draw a free-body diagram showing tractive force and resistance in opposite directions.",
+        "challenge": "If resistance increases while motor torque temporarily remains unchanged, use the net-force concept to predict how acceleration changes, and explain when the train might maintain constant speed."
       },
       {
-        "level": "高中",
-        "objective": "能以代數式及圖表分析牽引力、阻力與速度的關係，並檢查公式代入結果的量綱。",
-        "prerequisites": "已能操作牛頓第二定律、二次函數、比例關係與科學記號。",
-        "lesson": "在水平軌道的簡化模型中，縱向合力等於牽引力扣除氣動阻力與滾動阻力。氣動阻力項隨速度平方增加，因此在其他條件固定時高速巡行所需克服的阻力更大。將阻力對速度作圖，可比較低速時近似固定的滾阻與高速時快速上升的氣動項。",
-        "activity": "選定一組教學用參數，逐點計算數個速度下的氣動阻力並繪圖；再用同一牽引力估算合力與加速度，標明模型採用的假設。",
-        "challenge": "從縱向動力學式求出簡化模型的等速條件，並解釋為何單靠流線車頭不能代替馬達提供牽引力。"
+        "level": "High School",
+        "objective": "Can analyze the relationships between tractive force, resistance, and speed using algebraic expressions and graphs, and check the dimensions of formula results.",
+        "prerequisites": "Can work with Newton’s second law, quadratic functions, proportional relationships, and scientific notation.",
+        "lesson": "In a simplified level-track model, the net longitudinal force equals the tractive force minus aerodynamic drag and rolling resistance. The aerodynamic drag term increases with the square of speed, so at higher cruising speeds, more resistance must be overcome when other conditions are fixed. Plotting resistance against speed makes it possible to compare rolling resistance, which is approximately constant at low speeds, with the aerodynamic term, which rises rapidly at high speeds.",
+        "activity": "Choose a set of teaching parameters, calculate the aerodynamic drag at several speeds point by point, and plot the results. Then use the same tractive force to estimate the net force and acceleration, and state the assumptions used in the model.",
+        "challenge": "Derive the constant-speed condition for the simplified model from the longitudinal dynamics equation, and explain why a streamlined nose alone cannot replace the tractive force supplied by the motor."
       },
       {
-        "level": "大學",
-        "objective": "能把輪軸轉動與列車平動連結，並建立含速度相關阻力的縱向工程模型。",
-        "prerequisites": "已具備微積分、向量力學、功率與剛體轉動的基礎。",
-        "lesson": "輪軸端機械功率可寫成轉矩乘角速度，純滾動時列車線速度等於車輪半徑乘角速度。結合輪軸牽引力和列車縱向牛頓第二定律，可描述馬達輸出如何轉化為列車加速度，並以阻力模型表示行進耗散。電力輸入與軸端機械功率之間還有轉換及傳動損失，不能把兩者直接視為相等。",
-        "activity": "建立一個水平軌道的常微分方程模型，以假設的牽引力輸入及二次氣動阻力數值積分速度歷程，並比較忽略與納入滾動阻力的結果。",
-        "challenge": "推導簡化等速狀態下所需輪軸機械功率的表示式，並指出模型缺少哪些電氣、坡度或黏著限制。"
+        "level": "University",
+        "objective": "Can connect axle rotation with train translation and develop a longitudinal engineering model that includes speed-dependent resistance.",
+        "prerequisites": "Has a foundation in calculus, vector mechanics, power, and rigid-body rotation.",
+        "lesson": "Mechanical power at the axle can be written as torque multiplied by angular velocity. Under pure rolling, the train’s linear speed equals the wheel radius multiplied by angular velocity. Combining axle tractive force with Newton’s second law for the train in the longitudinal direction describes how motor output is converted into train acceleration, while a resistance model represents losses during motion. There are also conversion and transmission losses between electrical input and axle mechanical power, so the two must not be treated as equal.",
+        "activity": "Develop an ordinary differential equation model for a level track, numerically integrate the speed history using assumed tractive-force input and quadratic aerodynamic drag values, and compare results with and without rolling resistance.",
+        "challenge": "Derive an expression for the required axle mechanical power at steady speed in the simplified model, and identify which electrical, gradient, or adhesion limitations are missing from the model."
       },
       {
-        "level": "研究所",
-        "objective": "能使用無因次分析、數值方法與系統辨識觀點檢視新幹線教學模型的假設和參數可辨識性。",
-        "prerequisites": "已熟悉微分方程、數值計算、參數估計及基本流體力學或車輛動力學。",
-        "lesson": "可將氣動阻力與滾動阻力的相對大小整理成無因次比值，判斷不同速度區間何者主導。由量測到的速度—時間資料反推阻力參數時，牽引力輸出與阻力可能互相混淆，須設計多種運轉條件提高辨識能力。數值模型應明確處理輪軌純滾動假設、飽和牽引與參數不確定性，而非假裝示意零件具有已知實車數值。",
-        "activity": "對一組自行生成且標明為模擬的速度資料，分別用最小平方估計等效滾阻與二次速度阻力係數，再用殘差圖檢查模型偏差。",
-        "challenge": "提出一種能區分牽引輸出變動與氣動阻力變動的資料收集方案，說明其無因次尺度、量測誤差來源及辨識限制。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and a system-identification perspective to examine the assumptions and parameter identifiability of a teaching model of the Shinkansen.",
+        "prerequisites": "Is familiar with differential equations, numerical computation, parameter estimation, and basic fluid mechanics or vehicle dynamics.",
+        "lesson": "The relative magnitudes of aerodynamic and rolling resistance can be expressed as a dimensionless ratio to determine which dominates in different speed ranges. When estimating resistance parameters from measured speed–time data, traction output and resistance may be confounded, so multiple operating conditions should be designed to improve identifiability. Numerical models should explicitly handle the pure-rolling assumption at the wheel–rail contact, traction saturation, and parameter uncertainty, rather than pretending that illustrative components have known real-train values.",
+        "activity": "For a self-generated set of speed data clearly labeled as simulated, use least squares to estimate the equivalent rolling resistance and quadratic speed-drag coefficient separately, then use residual plots to check for model bias.",
+        "challenge": "Propose a data-collection plan that can distinguish changes in traction output from changes in aerodynamic drag. Explain its dimensionless scaling, sources of measurement error, and identification limitations."
       },
       {
-        "level": "博士",
-        "objective": "能提出與電力牽引、輪軌互制或高速氣動相關的可驗證研究問題，並評估模型及實驗的不確定度。",
-        "prerequisites": "具備列車縱向建模、實驗設計、統計推論及相關專業文獻判讀能力；可依研究方向補足電力電子或流體力學知識。",
-        "lesson": "研究可延伸至受電弓—接觸網集電動態與牽引控制如何共同影響輪軸輸出，但本教學模型未包含其細部結構。另一方向是以風洞、縮尺試驗或實車資料檢驗流線車頭對壓力場和總阻力的影響，並確認尺度效應與邊界條件。研究結論應報告參數相關性、模型結構誤差、量測不確定度及外推範圍，避免把單一簡化公式當作完整列車性能預測。",
-        "activity": "設計一份可行的研究計畫，明確寫出假說、控制變因、感測量、校正方法、重複次數規劃與不確定度傳播步驟，並選擇數值模型與實驗的交叉驗證方式。",
-        "challenge": "提出至少一個可由資料否證的研究問題，例如不同速度與車頭形狀下阻力模型的適用範圍；說明所需資料、替代假說、驗證指標及研究倫理與安全邊界。"
+        "level": "Doctoral Level",
+        "objective": "Can propose testable research questions related to electric traction, wheel–rail interaction, or high-speed aerodynamics, and evaluate model and experimental uncertainty.",
+        "prerequisites": "Has expertise in train longitudinal modeling, experimental design, statistical inference, and interpreting relevant specialist literature; can develop additional knowledge of power electronics or fluid mechanics as required by the research direction.",
+        "lesson": "Research could be extended to examine how pantograph–catenary current-collection dynamics and traction control jointly affect wheelset output, but this teaching model does not include their detailed structures. Another direction is to use wind-tunnel tests, scale-model experiments, or full-scale vehicle data to investigate how a streamlined nose affects the pressure field and total drag, and to verify scale effects and boundary conditions. Research findings should report parameter correlations, model-structure errors, measurement uncertainty, and the range of extrapolation, avoiding the use of a single simplified formula as a complete prediction of train performance.",
+        "activity": "Design a feasible research plan that clearly specifies the hypothesis, controlled variables, measured quantities, calibration methods, planned number of repetitions, and uncertainty-propagation steps, and select a method for cross-validating the numerical model against experiments.",
+        "challenge": "Propose at least one research question that can be falsified using data, such as the range of applicability of a resistance model across different speeds and nose shapes. Explain the required data, alternative hypotheses, validation metrics, and the boundaries for research ethics and safety."
       }
     ]
   }

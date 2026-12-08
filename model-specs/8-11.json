@@ -1,15 +1,15 @@
 {
   "id": "8-11",
   "chapter": 8,
-  "chapterTitle": "奇想機械",
-  "name": "探礦機",
-  "detail": "以地表岩層勘探為目的的概念工程模型。裝置由承載底架、手動動力輸入、減速傳動、鑽進機構、取樣與訊號顯示組成；剖開的地層只作為背景，不列為零件。操作時先定位探頭，再以曲柄提供旋轉與向下進給，鑽頭切入岩層，取樣筒收集碎屑，最後由岩性探測器將感測訊號傳至讀數盤。",
-  "modelFamily": "地表岩層旋轉鑽進式探勘裝置（概念工程模型）",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Whimsical Machines",
+  "name": "Prospecting Machine",
+  "detail": "A conceptual engineering model designed to explore surface rock strata. The device consists of a supporting frame, a manual power input, a reduction drive, a drilling mechanism, and sampling and signal display components; the cutaway strata serve only as background and are not considered parts. During operation, first position the probe, then use the crank to provide rotation and downward feed. The drill bit cuts into the rock, the sampling tube collects cuttings, and finally the lithology detector sends sensor signals to the readout dial.",
+  "modelFamily": "Rotary Drilling Device for Surface Rock Prospecting (Conceptual Engineering Model)",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "base-frame",
-      "label": "承載底架",
+      "label": "Supporting Frame",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#53616A",
-      "function": "承托立柱、傳動機構與鑽具，提供穩定的反力支點；底架本身不產生鑽進動力。"
+      "function": "Supports the upright column, drive mechanism, and drilling tools, providing a stable reaction point; the frame itself does not generate drilling power."
     },
     {
       "id": "guide-mast",
-      "label": "導向立架",
+      "label": "Guide Mast",
       "geometry": "box",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#607D8B",
-      "function": "固定於底架中央，限制鑽桿側向偏移，並提供鑽進滑座上下移動的直線導向。"
+      "function": "Fixed at the center of the frame, it limits lateral movement of the drill rod and provides a linear guide for the drilling carriage to move up and down."
     },
     {
       "id": "hand-crank",
-      "label": "手動曲柄",
+      "label": "Manual Crank",
       "geometry": "rod",
       "position": [
         -0.65,
@@ -71,11 +71,11 @@
         0.3
       ],
       "color": "#D18B38",
-      "function": "操作者施力使曲柄繞傳動軸轉動，輸入機械能；曲柄不直接接觸岩層。"
+      "function": "The operator applies force to turn the crank around the drive shaft, supplying mechanical energy; the crank does not directly contact the rock."
     },
     {
       "id": "reduction-gear",
-      "label": "減速齒輪組",
+      "label": "Reduction Gear Train",
       "geometry": "gear",
       "position": [
         -0.1,
@@ -93,11 +93,11 @@
         0.45
       ],
       "color": "#B87345",
-      "function": "與曲柄輸入軸相連並帶動鑽桿旋轉；以降低轉速、提高可用扭矩的方式傳遞動力。"
+      "function": "Connected to the crank input shaft and drives the drill rod to rotate; it transmits power while reducing speed and increasing available torque."
     },
     {
       "id": "feed-carriage",
-      "label": "鑽進滑座",
+      "label": "Drilling Carriage",
       "geometry": "panel",
       "position": [
         0,
@@ -115,11 +115,11 @@
         0.3
       ],
       "color": "#AAB7B8",
-      "function": "套合導向立架並承接鑽桿軸承；操作者推進滑座，使旋轉鑽具沿立架向下進給。"
+      "function": "Slides on the guide mast and supports the drill-rod bearing; the operator pushes the carriage to feed the rotating drilling tool downward along the mast."
     },
     {
       "id": "drill-rod",
-      "label": "鑽桿",
+      "label": "Drill Rod",
       "geometry": "cylinder",
       "position": [
         0,
@@ -137,11 +137,11 @@
         0.55
       ],
       "color": "#8C969B",
-      "function": "由滑座支承並連接上方傳動與下方鑽頭，同時傳遞旋轉扭矩及軸向推力。"
+      "function": "Supported by the carriage and connecting the drive above to the drill bit below, it transmits both rotational torque and axial thrust."
     },
     {
       "id": "cutting-bit",
-      "label": "岩層鑽頭",
+      "label": "Rock Drill Bit",
       "geometry": "cone",
       "position": [
         0,
@@ -159,11 +159,11 @@
         0.55
       ],
       "color": "#C7A44A",
-      "function": "裝在鑽桿末端；隨鑽桿旋轉並受軸向進給，將岩石磨碎或切碎，形成鑽屑。此為示意鑽頭形狀。"
+      "function": "Mounted at the end of the drill rod; it rotates with the rod and receives axial feed, grinding or cutting the rock into drill cuttings. The bit shape shown is illustrative."
     },
     {
       "id": "sample-sensor",
-      "label": "取樣與岩性探測器",
+      "label": "Sampling and Lithology Detector",
       "geometry": "cylinder",
       "position": [
         0.62,
@@ -181,21 +181,21 @@
         -0.45
       ],
       "color": "#4F9A8A",
-      "function": "位於鑽孔旁的示意探頭用以讀取鑽屑或孔壁的岩性訊號，並將訊號傳往讀數盤；不是聲稱具備特定實際儀器的精度。"
+      "function": "The illustrative probe beside the borehole reads lithology signals from the cuttings or borehole wall and sends them to the readout; it does not claim the accuracy of any specific real instrument."
     }
   ],
   "energyPath": [
-    "操作者對手動曲柄施力，輸入旋轉機械能。",
-    "曲柄帶動減速齒輪組，降低轉速並將扭矩傳至鑽桿。",
-    "鑽桿使鑽頭旋轉；操作者推動鑽進滑座，沿導向立架施加向下進給力。",
-    "旋轉與軸向推力共同作用於岩層，鑽頭切碎岩石並產生鑽屑。",
-    "取樣與岩性探測器取得鑽屑或孔壁資訊，將感測訊號送至讀數端（訊號傳遞以示意方式呈現）。"
+    "The operator applies force to the manual crank, supplying rotational mechanical energy.",
+    "The crank drives the reduction gear train, lowering rotational speed and transmitting torque to the drill rod.",
+    "The drill rod rotates the bit; the operator pushes the drilling carriage to apply downward feed force along the guide mast.",
+    "Rotation and axial thrust act together on the rock, and the bit cuts it into pieces, producing drill cuttings.",
+    "The sampling and lithology detector obtains information from the cuttings or borehole wall and sends sensor signals to the readout (signal transmission is shown schematically)."
   ],
-  "principle": "探勘的核心不是單靠旋轉，而是旋轉切削與軸向進給的協同：曲柄提供輸入，齒輪組傳遞並調整扭矩，鑽桿把扭矩送至鑽頭；滑座沿立架向下移動，將推力傳到鑽頭。鑽頭切入岩層後產生的鑽屑可供觀察，探頭則以概念化方式把岩層或樣本特徵轉為可讀訊號。模型把機械能流、物料（岩屑）形成與訊號流分開呈現，避免誤以為感測器驅動鑽頭。",
+  "principle": "The key to prospecting is not rotation alone, but the coordination of rotary cutting and axial feed: the crank supplies the input, the gear train transmits and adjusts the torque, and the drill rod carries the torque to the bit; the carriage moves downward along the mast, transmitting thrust to the bit. Once the bit cuts into the rock, the resulting drill cuttings can be observed, while the probe conceptually converts characteristics of the rock or sample into readable signals. The model shows the flow of mechanical energy, the formation of material (rock cuttings), and the flow of signals separately, avoiding the misconception that the sensor drives the drill bit.",
   "animationStages": [
     {
-      "title": "定位與準備",
-      "explanation": "底架安定於地面，導向立架維持鑽進軸線；鑽頭對準待勘探岩層，滑座位於鑽進起始位置。",
+      "title": "Positioning and Preparation",
+      "explanation": "The frame is stable on the ground, and the guide mast maintains the drilling axis; the bit is aligned with the rock to be explored, and the carriage is at the starting position for drilling.",
       "activeParts": [
         "base-frame",
         "guide-mast",
@@ -205,8 +205,8 @@
       ]
     },
     {
-      "title": "輸入並傳遞旋轉",
-      "explanation": "操作者轉動曲柄，減速齒輪組接收輸入並帶動鑽桿與鑽頭旋轉；此階段尚未表示已穿入岩層。",
+      "title": "Input and Transmission of Rotation",
+      "explanation": "The operator turns the crank, and the reduction gear train receives the input and drives the drill rod and bit to rotate; this stage does not yet indicate that the bit has penetrated the rock.",
       "activeParts": [
         "hand-crank",
         "reduction-gear",
@@ -215,8 +215,8 @@
       ]
     },
     {
-      "title": "進給切削與取樣",
-      "explanation": "滑座沿立架向下移動，將軸向推力經鑽桿送至旋轉中的鑽頭；鑽頭切碎岩層，形成鑽屑供觀察或由探頭讀取。",
+      "title": "Feed, Cutting, and Sampling",
+      "explanation": "The carriage moves downward along the mast, transmitting axial thrust through the drill rod to the rotating bit; the bit cuts the rock into pieces, producing cuttings for observation or reading by the probe.",
       "activeParts": [
         "feed-carriage",
         "guide-mast",
@@ -226,8 +226,8 @@
       ]
     },
     {
-      "title": "讀取與判讀",
-      "explanation": "停止進給或短暫停鑽後，觀察鑽屑並由概念探頭取得岩性訊號；結果供人判讀，並非自動保證礦藏位置或品位。",
+      "title": "Reading and Interpretation",
+      "explanation": "After stopping the feed or briefly pausing drilling, observe the cuttings and use the conceptual probe to obtain lithology signals; the results are for human interpretation and do not automatically confirm the location or grade of a mineral deposit.",
       "activeParts": [
         "cutting-bit",
         "sample-sensor",
@@ -303,185 +303,185 @@
     "sample-sensor"
   ],
   "learningObjectives": [
-    "辨認底架、導向立架、曲柄、齒輪組、滑座、鑽桿、鑽頭與探頭的不同功能及連接關係。",
-    "說明曲柄輸入、齒輪傳動、鑽桿旋轉與滑座軸向進給如何共同造成鑽頭切削。",
-    "區分機械能傳遞、岩屑形成與探頭訊號傳遞，並指出探測讀值不等同於已確認礦藏。"
+    "Identify the distinct functions of and connections between the frame, guide mast, crank, gear train, carriage, drill rod, bit, and probe.",
+    "Explain how crank input, gear transmission, drill-rod rotation, and axial feed by the carriage work together to make the bit cut.",
+    "Distinguish between mechanical energy transmission, rock-cutting formation, and probe signal transmission, and note that a detection reading is not equivalent to a confirmed mineral deposit."
   ],
-  "studyQuestion": "若曲柄仍能帶動鑽桿旋轉，但滑座被固定而不能向下進給，鑽頭與岩層的作用會如何改變？請依序指出旋轉動力、軸向推力、岩屑形成及探頭可取得資訊的變化。",
-  "caveat": "本題以奇想機械為背景，採概念工程模型呈現旋轉鑽進與取樣／感測的因果關係；不是特定歷史實物或現行探礦設備的復刻。探頭構造、性能及讀數方式為教學示意，不能據此推斷真實礦藏、鑽探能力或安全操作規範。",
+  "studyQuestion": "If the crank can still rotate the drill rod, but the carriage is fixed and cannot feed downward, how would the interaction between the bit and the rock change? In sequence, describe the changes in rotational power, axial thrust, formation of cuttings, and information available to the probe.",
+  "caveat": "This item uses Whimsical Machines as its setting and presents the causal relationships between rotary drilling and sampling/sensing as a conceptual engineering model; it is not a reproduction of a specific historical object or current prospecting equipment. The probe's construction, performance, and readout method are illustrative for teaching and cannot be used to infer actual mineral deposits, drilling capability, or safe operating procedures.",
   "mathCourse": {
     "id": "8-11",
-    "title": "探礦機",
+    "title": "Prospecting Drill",
     "equations": [
       {
-        "name": "理想減速齒輪的角速度與扭矩關係",
-        "equation": "ω_out = ω_in / G；τ_out ≈ ηGτ_in",
+        "name": "Angular Velocity and Torque Relationships for an Ideal Reduction Gear",
+        "equation": "ω_out = ω_in / G;τ_out ≈ ηGτ_in",
         "variables": [
           {
             "symbol": "ω_in",
-            "meaning": "曲柄輸入角速度",
+            "meaning": "Crank input angular velocity",
             "unit": "rad/s"
           },
           {
             "symbol": "ω_out",
-            "meaning": "齒輪組輸出角速度",
+            "meaning": "Gear-train output angular velocity",
             "unit": "rad/s"
           },
           {
             "symbol": "G",
-            "meaning": "減速比（輸入轉速／輸出轉速）",
+            "meaning": "Reduction ratio (input speed / output speed)",
             "unit": "1"
           },
           {
             "symbol": "τ_in",
-            "meaning": "輸入扭矩",
+            "meaning": "Input torque",
             "unit": "N·m"
           },
           {
             "symbol": "τ_out",
-            "meaning": "輸出扭矩；η為傳動效率",
+            "meaning": "Output torque; η is the transmission efficiency",
             "unit": "N·m"
           }
         ],
-        "assumptions": "假設穩態傳動、齒輪比固定且無打滑；扭矩式以效率 η 表示齒輪摩擦等損失，忽略啟動慣性及軸承額外負載。實際效率隨負載、潤滑、齒隙與磨耗改變，模型不代表本概念裝置的實際齒輪參數。",
+        "assumptions": "Assume steady-state transmission, a fixed gear ratio, and no slippage. The torque equation uses efficiency η to represent losses such as gear friction; startup inertia and additional bearing loads are ignored. Actual efficiency varies with load, lubrication, backlash, and wear. The model does not represent the actual gear parameters of this conceptual device.",
         "workedExample": {
-          "question": "假設某教學算例的減速比 G=4、輸入角速度 ω_in=8 rad/s、輸入扭矩 τ_in=1.5 N·m，傳動效率 η=0.80。理想化估算輸出角速度與扭矩各為何？",
+          "question": "Suppose a teaching example uses a reduction ratio G=4, input angular velocity ω_in=8 rad/s, input torque τ_in=1.5 N·m, and transmission efficiency η=0.80. What are the idealized estimates of the output angular velocity and torque?",
           "steps": [
-            "代入角速度關係：ω_out=8/4=2 rad/s。",
-            "代入扭矩關係：τ_out≈0.80×4×1.5=4.8 N·m。"
+            "Substitute into the angular velocity relationship: ω_out=8/4=2 rad/s.",
+            "Substitute into the torque relationship: τ_out≈0.80×4×1.5=4.8 N·m."
           ],
-          "answer": "估算輸出角速度為 2 rad/s，輸出扭矩約為 4.8 N·m；這組自訂數值僅示範模型計算。"
+          "answer": "The estimated output angular velocity is 2 rad/s, and the output torque is approximately 4.8 N·m; these chosen values are for demonstrating the model calculation only."
         }
       },
       {
-        "name": "鑽頭旋轉功率與轉動功",
-        "equation": "P = τω；W_rot = τΔθ（τ 恆定時）",
+        "name": "Drill Rotation Power and Rotational Work",
+        "equation": "P = τω;W_rot = τΔθ(when τ is constant)",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "旋轉機械功率",
+            "meaning": "Rotational mechanical power",
             "unit": "W"
           },
           {
             "symbol": "τ",
-            "meaning": "鑽桿傳遞的扭矩",
+            "meaning": "Torque transmitted by the drill rod",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "鑽桿角速度",
+            "meaning": "Drill-rod angular velocity",
             "unit": "rad/s"
           },
           {
             "symbol": "W_rot",
-            "meaning": "扭矩所作的轉動功",
+            "meaning": "Rotational work done by torque",
             "unit": "J"
           },
           {
             "symbol": "Δθ",
-            "meaning": "轉角",
+            "meaning": "Angular displacement",
             "unit": "rad"
           }
         ],
-        "assumptions": "P=τω 適用於扭矩與角速度同軸且方向一致的瞬時轉動；W_rot=τΔθ 僅在扭矩近似恆定時成立，若扭矩隨角度改變須積分。此式只描述旋轉支路，不包含滑座進給所需功率、材料破碎耗能或傳動損失。",
+        "assumptions": "P=τω applies to instantaneous rotation when torque and angular velocity are coaxial and point in the same direction. W_rot=τΔθ applies only when torque is approximately constant; if torque varies with angle, it must be integrated. This equation describes only the rotational branch; it does not include the power required for carriage feed, energy dissipated in breaking material, or transmission losses.",
         "workedExample": {
-          "question": "一個自訂算例中，鑽桿扭矩為 2.4 N·m、角速度為 1.5 rad/s；若扭矩維持不變並轉過 3 rad，旋轉功率與轉動功為何？",
+          "question": "In a chosen example, the drill-rod torque is 2.4 N·m and its angular velocity is 1.5 rad/s. If the torque remains constant as it turns through 3 rad, what are the rotational power and work?",
           "steps": [
-            "功率 P=τω=2.4×1.5=3.6 W。",
-            "轉動功 W_rot=τΔθ=2.4×3=7.2 J。"
+            "Power P=τω=2.4×1.5=3.6 W.",
+            "Rotational work W_rot=τΔθ=2.4×3=7.2 J."
           ],
-          "answer": "旋轉功率為 3.6 W，轉動功為 7.2 J；數值為教學假設，非實機性能。"
+          "answer": "The rotational power is 3.6 W, and the rotational work is 7.2 J; these values are teaching assumptions, not real-machine performance."
         }
       },
       {
-        "name": "軸向進給的平均速度與功率",
-        "equation": "v_f = Δz/Δt；P_f = F_f v_f",
+        "name": "Average Speed and Power of Axial Feed",
+        "equation": "v_f = Δz/Δt;P_f = F_f v_f",
         "variables": [
           {
             "symbol": "v_f",
-            "meaning": "滑座沿鑽進方向的平均進給速度",
+            "meaning": "Average feed velocity of the carriage in the drilling direction",
             "unit": "m/s"
           },
           {
             "symbol": "Δz",
-            "meaning": "滑座軸向位移",
+            "meaning": "Carriage axial displacement",
             "unit": "m"
           },
           {
             "symbol": "Δt",
-            "meaning": "位移所經時間",
+            "meaning": "Time taken for the displacement",
             "unit": "s"
           },
           {
             "symbol": "F_f",
-            "meaning": "沿進給方向施加的軸向力",
+            "meaning": "Axial force applied in the feed direction",
             "unit": "N"
           },
           {
             "symbol": "P_f",
-            "meaning": "軸向進給機械功率",
+            "meaning": "Axial feed mechanical power",
             "unit": "W"
           }
         ],
-        "assumptions": "第一式給定時間區間內的平均速度；第二式適用於進給力與速度同方向且近似穩定。若滑座加速、導向摩擦顯著或力與速度方向不同，須採用瞬時內積功率與動力學模型；本式不預測岩石破碎所需力。",
+        "assumptions": "The first equation gives the average velocity over a specified time interval. The second applies when the feed force and velocity point in the same direction and are approximately constant. If the carriage accelerates, guide friction is significant, or the force and velocity point in different directions, use instantaneous dot-product power and a dynamics model. This equation does not predict the force required to break rock.",
         "workedExample": {
-          "question": "自訂教學情境中，滑座沿立架向下移動 0.012 m，耗時 6 s，平均軸向力為 25 N。平均進給速度與進給功率為何？",
+          "question": "In a chosen teaching scenario, the carriage moves 0.012 m downward along the mast in 6 s, with an average axial force of 25 N. What are the average feed velocity and feed power?",
           "steps": [
-            "平均進給速度 v_f=0.012/6=0.002 m/s。",
-            "進給功率 P_f=25×0.002=0.05 W。"
+            "Average feed velocity v_f=0.012/6=0.002 m/s.",
+            "Feed power P_f=25×0.002=0.05 W."
           ],
-          "answer": "平均進給速度為 0.002 m/s，軸向進給功率為 0.05 W；此為自訂可重算例題，不是設備規格。"
+          "answer": "The average feed velocity is 0.002 m/s, and the axial feed power is 0.05 W; this is a chosen, reproducible worked example, not an equipment specification."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出承載底架、導向立架、手動曲柄、減速齒輪組、鑽進滑座、鑽桿、鑽頭與取樣探頭，並用觀察說明旋轉和向下進給都參與鑽進。",
-        "prerequisites": "能觀察物體轉動與上下移動，並辨認推、拉和快慢等日常概念。",
-        "lesson": "曲柄像手搖把手，提供旋轉；齒輪把旋轉傳給鑽桿，鑽頭因此轉動。滑座沿立架向下移動，把推力傳到鑽頭；只轉不進給，切削作用會不同。探頭讀取樣本或孔壁訊息，並不替鑽頭提供動力。",
-        "activity": "用紙上箭頭分別畫出曲柄到鑽頭的旋轉路徑，以及手推滑座到鑽頭的向下力路徑，再標出鑽屑與探頭訊號各自的去向。",
-        "challenge": "假設曲柄仍可轉、滑座卻不能移動，請依序描述鑽頭運動、岩屑形成和探頭可取得資訊可能如何改變。"
+        "level": "Elementary School",
+        "objective": "Can identify the load-bearing base frame, guide mast, hand crank, reduction gear train, drilling carriage, drill rod, drill bit, and sampling probe, and use observations to explain that both rotation and downward feed contribute to drilling.",
+        "prerequisites": "Can observe objects rotating and moving up and down, and recognize everyday concepts such as pushing, pulling, and speed.",
+        "lesson": "The crank is like a hand-operated handle that provides rotation; the gears transmit the rotation to the drill rod, causing the drill bit to turn. The carriage moves downward along the mast, transmitting a pushing force to the drill bit; rotating without feeding produces a different cutting action. The probe reads information about the sample or borehole wall; it does not power the drill bit.",
+        "activity": "On paper, draw separate arrows for the rotational path from the crank to the drill bit and the downward force path from pushing the carriage to the drill bit. Then label where the drill cuttings go and where the probe signal goes.",
+        "challenge": "Suppose the crank can still turn but the carriage cannot move. Describe in order how the drill-bit motion, formation of rock cuttings, and information the probe can obtain might change."
       },
       {
-        "level": "國中",
-        "objective": "能以減速比、位移除以時間及力乘速度等比例關係，代入簡單數值描述旋轉傳動與軸向進給。",
-        "prerequisites": "能計算比值、速度、功率的基礎量，並使用 rad/s、m/s、N 與 W 等單位。",
-        "lesson": "固定減速比 G 下，輸出角速度約為輸入角速度的 1/G；理想情況下，扭矩則按 G 放大，實際扭矩還受效率影響。進給平均速度可由位移除以時間求得，力與速度同向時進給功率為 F_f v_f。旋轉功率與進給功率是不同能量傳遞支路，不能把探頭訊號當成機械功率。",
-        "activity": "自訂 G=3、輸入角速度 6 rad/s、輸入扭矩 1 N·m、效率 0.75，計算輸出轉速與扭矩；再用 0.01 m/5 s 和 20 N 算出進給速度與功率。",
-        "challenge": "比較兩個進給速度不同、軸向力相同的算例，說明功率比例如何改變，並指出為何仍不能只憑功率推斷岩石種類。"
+        "level": "Middle School",
+        "objective": "Can use proportional relationships such as reduction ratio, displacement divided by time, and force multiplied by velocity to describe rotational transmission and axial feed using simple numerical values.",
+        "prerequisites": "Can calculate basic ratios, speeds, and power, and use units such as rad/s, m/s, N, and W.",
+        "lesson": "For a fixed reduction ratio G, the output angular velocity is approximately 1/G times the input angular velocity. In the ideal case, torque is multiplied by G; actual torque is also affected by efficiency. Average feed velocity can be found by dividing displacement by time, and when force and velocity point in the same direction, feed power is F_f v_f. Rotational power and feed power are separate energy-transfer branches; a probe signal must not be treated as mechanical power.",
+        "activity": "Using chosen values G=3, input angular velocity 6 rad/s, input torque 1 N·m, and efficiency 0.75, calculate the output speed and torque. Then use 0.01 m/5 s and 20 N to calculate the feed velocity and power.",
+        "challenge": "Compare two examples with different feed velocities but the same axial force. Explain how the power ratio changes, and state why rock type still cannot be inferred from power alone."
       },
       {
-        "level": "高中",
-        "objective": "能整理角速度、扭矩、功率與位移的代數關係，以表格或圖表比較減速比、效率與進給速度對簡化模型結果的影響。",
-        "prerequisites": "理解線性比例、代數代入、功與功率，並能換算秒、米、牛頓與焦耳。",
-        "lesson": "由齒輪模型可見，在輸入條件固定時，增加減速比會降低輸出角速度，而估計輸出扭矩隨效率乘減速比增加。旋轉支路以 P=τω 和 W_rot=τΔθ 表示，軸向支路以 v_f=Δz/Δt 與 P_f=F_fv_f 表示。這些式子在恆定量的假設下便於比較，但不包含岩石破碎、振動及瞬態負載。",
-        "activity": "建立一張表，令 G 取 2、4、6 並固定輸入角速度、扭矩和效率，計算並繪製 ω_out 與 τ_out 對 G 的圖；另用不同 Δz、Δt 計算平均進給速度。",
-        "challenge": "若圖表顯示轉速降低而扭矩估值提高，請用功率觀點解釋理想情況下兩者的乘積，並列出使實際乘積降低的可能損失。"
+        "level": "High School",
+        "objective": "Can organize the algebraic relationships among angular velocity, torque, power, and displacement, and use tables or graphs to compare the effects of reduction ratio, efficiency, and feed velocity on simplified model results.",
+        "prerequisites": "Understand linear proportions, algebraic substitution, work, and power, and can convert between seconds, meters, newtons, and joules.",
+        "lesson": "The gear model shows that, with input conditions fixed, increasing the reduction ratio decreases the output angular velocity, while the estimated output torque increases with efficiency multiplied by the reduction ratio. The rotational branch is described by P=τω and W_rot=τΔθ, and the axial branch by v_f=Δz/Δt and P_f=F_fv_f. These equations make comparisons convenient under constant-value assumptions, but do not include rock breaking, vibration, or transient loads.",
+        "activity": "Create a table with G set to 2, 4, and 6 while keeping input angular velocity, torque, and efficiency fixed; calculate and plot ω_out and τ_out against G. Also calculate average feed velocity using different values of Δz and Δt.",
+        "challenge": "If the graph shows a decrease in speed and an increase in estimated torque, use the power perspective to explain the product of the two in the ideal case, and list possible losses that reduce the actual product."
       },
       {
-        "level": "大學",
-        "objective": "能以角速度與線速度向量、功率內積及能量平衡建構旋轉鑽進的簡化工程模型，並辨別模型邊界。",
-        "prerequisites": "具備微積分入門、向量內積、轉動運動學及功率與能量概念。",
-        "lesson": "瞬時旋轉功率可寫為 P=τ⃗·ω⃗，軸向功率可寫為 P_f=F⃗_f·v⃗_f；同軸同向時才簡化成純量乘積。若扭矩隨轉角變化，轉動功應由 W=∫τ(θ)dθ 求得；若進給力變化，軸向功由沿路徑的力積分求得。將輸入功率分配至齒輪損失、轉動負載、進給與材料作用，可建立能量平衡，但岩石切削參數需另行量測。",
-        "activity": "以符號建立曲柄—齒輪—鑽桿的功率流圖，加入效率 η，並用一組自訂常值計算輸入與輸出功率差；再繪製自訂扭矩隨轉角變化曲線並估算積分功。",
-        "challenge": "提出能區分齒輪摩擦與鑽頭負載變化的量測配置，列出需同步量測的角速度、扭矩及軸向力或位移，並說明其可辨識範圍。"
+        "level": "University",
+        "objective": "Can construct a simplified engineering model of rotary drilling using angular- and linear-velocity vectors, dot-product power, and energy balance, and identify the model boundaries.",
+        "prerequisites": "Prerequisites: introductory calculus, vector dot products, rotational kinematics, and concepts of power and energy.",
+        "lesson": "Instantaneous rotational power can be written as P=τ⃗·ω⃗, and axial power as P_f=F⃗_f·v⃗_f; these simplify to scalar products only when the vectors are coaxial and point in the same direction. If torque varies with angle, rotational work should be calculated using W=∫τ(θ)dθ; if feed force varies, axial work is found by integrating force along the path. An energy balance can be constructed by accounting for input power going to gear losses, rotational loads, feed, and interaction with the material, but rock-cutting parameters must be measured separately.",
+        "activity": "Construct a symbolic power-flow diagram for the crank–gear–drill-rod system, include efficiency η, and use a set of chosen constant values to calculate the difference between input and output power. Then plot a chosen torque-versus-angle curve and estimate the integral work.",
+        "challenge": "Propose a measurement setup that can distinguish gear friction from changes in drill-bit load. List the angular velocity, torque, and axial force or displacement that need to be measured synchronously, and explain the range of effects that can be identified."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次量、數值方法與系統辨識規劃探勘模型研究，處理齒輪損失、進給耦合和感測訊號的不確定性。",
-        "prerequisites": "具備工程動力學、數值分析、實驗設計與基本參數估計知識。",
-        "lesson": "可用功率比 η=P_out/P_in 描述傳動效率，並以無因次形式比較輸出與輸入功率；其他尺度比須依明確的幾何與材料變數定義，避免無根據地套用普適係數。對時變扭矩與進給力，可用時間步進積分估算能量，並檢查步長收斂與能量殘差。系統辨識可從扭矩、轉速、進給位移和感測訊號的同步資料估參，但模型結構、感測誤差與岩屑代表性都限制結論。",
-        "activity": "設計一個安全的桌上型教學資料集（採模擬或低能量無切削測試），用至少兩種時間步長積分自訂扭矩資料，檢查能量差，並以重複量測估計效率參數及其信賴區間。",
-        "challenge": "提出一個辨別「傳動效率變動」與「負載扭矩變動」的系統辨識方案，指出參數可辨識條件、混淆來源，以及應如何傳播感測器的不確定度。"
+        "level": "Graduate School",
+        "objective": "Can plan research on a prospecting model using dimensionless quantities, numerical methods, and system identification, accounting for gear losses, feed coupling, and uncertainty in sensor signals.",
+        "prerequisites": "Prerequisites: engineering dynamics, numerical analysis, experimental design, and basic parameter-estimation methods.",
+        "lesson": "Transmission efficiency can be described by the power ratio η=P_out/P_in, and output and input power can be compared in dimensionless form. Other scale ratios must be defined using explicit geometric and material variables; avoid applying universal coefficients without justification. For time-varying torque and feed force, energy can be estimated using time-step integration, with checks for step-size convergence and energy residuals. System identification can estimate parameters from synchronized torque, rotational speed, feed displacement, and sensor-signal data, but conclusions are limited by model structure, sensor error, and how representative the rock cuttings are.",
+        "activity": "Design a safe, desktop-scale instructional dataset using simulation or low-energy, non-cutting tests. Integrate custom torque data using at least two time steps, check the energy difference, and use repeated measurements to estimate efficiency parameters and their confidence intervals.",
+        "challenge": "Propose a system-identification approach for distinguishing changes in transmission efficiency from changes in load torque. Identify the conditions for parameter identifiability, sources of confounding, and how sensor uncertainty should be propagated."
       },
       {
-        "level": "博士",
-        "objective": "能形成可驗證且可反駁的旋轉鑽進研究問題，將多物理建模、觀測設計及不確定度量化連結至概念探頭的訊號詮釋。",
-        "prerequisites": "具備非線性系統建模、實驗量測與不確定度分析能力，並能界定研究主張的適用範圍。",
-        "lesson": "研究可探討齒隙、非定常摩擦與軸向進給耦合如何影響能量分配，或評估鑽屑與孔壁訊號對岩性分類的可辨識性；探頭概念本身不保證量測精度。可比較集中參數模型、狀態空間模型與資料驅動模型，透過獨立驗證資料、殘差診斷及不確定度傳播檢驗主張。不同研究路徑可聚焦機械傳動、材料作用或訊號推論，須明確說明安全、倫理與外推界線。",
-        "activity": "制定一份研究計畫，明列可檢驗假說、控制變因、扭矩／轉速／進給與訊號的同步量測方式、校正程序、重複次數設計，以及模型參數與預測區間的驗證方法。",
-        "challenge": "延伸提出一個研究方向，例如以無因次化比較不同尺度的能量傳遞，或量化鑽屑混合對岩性訊號的偏差；說明可反駁的預測、替代解釋與不確定度如何改變結論。"
+        "level": "Doctoral Level",
+        "objective": "Develop verifiable and falsifiable research questions about rotary drilling, linking multiphysics modeling, observation design, and uncertainty quantification to the interpretation of signals from a conceptual probe.",
+        "prerequisites": "Demonstrate skills in nonlinear system modeling, experimental measurement, and uncertainty analysis, and define the scope of applicability of research claims.",
+        "lesson": "Research could examine how backlash, unsteady friction, and coupling with axial feed affect energy distribution, or assess whether drill-cuttings and borehole-wall signals can distinguish lithologies; the probe concept itself does not guarantee measurement accuracy. Compare lumped-parameter, state-space, and data-driven models, and test claims using independent validation data, residual diagnostics, and uncertainty propagation. Different research paths may focus on mechanical transmission, material interaction, or signal inference; clearly state the safety and ethical considerations and the limits on generalization.",
+        "activity": "Develop a research plan that clearly specifies testable hypotheses, controlled variables, synchronized measurement methods for torque, rotational speed, feed, and signals, calibration procedures, the design of repeat measurements, and methods for validating model parameters and prediction intervals.",
+        "challenge": "Propose a further research direction, such as comparing energy transfer across scales using dimensionless analysis or quantifying the bias in lithology signals caused by drill-cuttings mixing. Explain the falsifiable predictions, alternative explanations, and how uncertainty could affect the conclusions."
       }
     ]
   }

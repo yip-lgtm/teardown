@@ -1,15 +1,15 @@
 {
   "id": "8-13",
   "chapter": 8,
-  "chapterTitle": "奇想機械",
-  "name": "人工鯨",
-  "detail": "以鯨形仿生潛航器為主題的概念工程模型，拆解外殼、浮力艙、推進與感知等功能。剖開與爆炸視圖應清楚呈現各零件相對於主體的位置，不暗示這是已實際建造的裝置。",
-  "modelFamily": "仿生潛航器／水下機械概念模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Whimsical Machines",
+  "name": "Artificial Whale",
+  "detail": "A conceptual engineering model themed around a whale-shaped biomimetic underwater vehicle, illustrating the functions of its hull, buoyancy chamber, propulsion, and sensing. The cutaway and exploded views should clearly show the position of each part relative to the main body, without implying that this is a device that has actually been built.",
+  "modelFamily": "Biomimetic underwater vehicle / underwater-mechanics concept model",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "body-hull",
-      "label": "鯨形耐壓外殼",
+      "label": "Whale-shaped pressure hull",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#315A70",
-      "function": "形成流線外形並保護內部艙段；外殼中央可局部剖開以展示內部配置。"
+      "function": "Forms a streamlined shape and protects the internal compartments; part of the center of the hull may be cut away to show the internal layout."
     },
     {
       "id": "ballast-tank",
-      "label": "可調浮力艙",
+      "label": "Adjustable buoyancy chamber",
       "geometry": "cylinder",
       "position": [
         -0.25,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#E3A34A",
-      "function": "概念性容納可調的水或氣體，以改變總質量與平均密度，協助下潛或上浮；不是外殼本身的推進器。"
+      "function": "Conceptually holds adjustable amounts of water or gas to change the total mass and average density, helping the vehicle dive or rise; it is not a thruster built into the hull itself."
     },
     {
       "id": "tail-peduncle",
-      "label": "尾柄傳力段",
+      "label": "Tail-stalk force-transmission section",
       "geometry": "capsule",
       "position": [
         2.05,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#547B8C",
-      "function": "連接主體與尾鰭，傳遞驅動機構的往復力；尾柄本身不產生能量。"
+      "function": "Connects the main body to the tail fin and transmits the reciprocating force of the drive mechanism; the tail stalk itself does not generate energy."
     },
     {
       "id": "tail-fluke",
-      "label": "水平尾鰭",
+      "label": "Horizontal tail fin",
       "geometry": "wing",
       "position": [
         2.65,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#58A6A6",
-      "function": "由尾柄帶動上下擺動，向水中施力並獲得反作用力，使潛航器沿前後軸推進。"
+      "function": "Driven up and down by the tail stalk, it pushes against the water and receives a reaction force, propelling the vehicle along its fore-aft axis."
     },
     {
       "id": "pectoral-fins",
-      "label": "左右胸鰭",
+      "label": "Left and right pectoral fins",
       "geometry": "wing",
       "position": [
         -0.35,
@@ -115,11 +115,11 @@
         1.05
       ],
       "color": "#78B8B0",
-      "function": "左右成對的控制面，以偏轉或小幅擺動協助俯仰、轉向與穩定；不取代尾鰭的主要推進作用。"
+      "function": "A paired set of control surfaces that assist with pitch, turning, and stability through deflection or small-amplitude oscillation; they do not replace the tail fin's primary propulsion role."
     },
     {
       "id": "dorsal-fin",
-      "label": "背部穩定鰭",
+      "label": "Dorsal stabilizing fin",
       "geometry": "wing",
       "position": [
         0.45,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#86A8A6",
-      "function": "提供方向穩定的外形示意，抑制偏航；此概念模型不將它設定為主動推進面。"
+      "function": "Illustrates a shape that provides directional stability and suppresses yaw; in this conceptual model, it is not configured as an active propulsion surface."
     },
     {
       "id": "sensor-dome",
-      "label": "前端感知罩",
+      "label": "Forward sensor housing",
       "geometry": "sphere",
       "position": [
         -2.05,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#E7D8A0",
-      "function": "代表概念性的聲學／距離感知器艙，將環境回波轉為導航訊號；不模擬生物回聲定位的全部機制。"
+      "function": "Represents a conceptual acoustic/distance-sensing compartment that converts environmental echoes into navigation signals; it does not model the full mechanism of biological echolocation."
     },
     {
       "id": "drive-linkage",
-      "label": "尾部往復連桿",
+      "label": "Tail reciprocating linkage",
       "geometry": "rod",
       "position": [
         1.2,
@@ -181,34 +181,34 @@
         0
       ],
       "color": "#D97B52",
-      "function": "示意把艙內驅動輸出轉成尾柄的上下往復運動；屬抽象連桿，未指定實際馬達、曲柄或尺寸。"
+      "function": "Illustrates how drive output inside the compartment is converted into up-and-down reciprocating motion of the tail stalk; this is an abstract linkage, with no specific motor, crank, or dimensions specified."
     }
   ],
   "energyPath": [
-    "概念性電源（未單獨建模）提供能量，控制器依感知罩回傳的環境訊號判斷方向與姿態。",
-    "驅動輸出經尾部往復連桿傳至尾柄，帶動水平尾鰭上下擺動。",
-    "尾鰭向水中推水，水對尾鰭的反作用力形成前進推力；胸鰭與背鰭協助控制與穩定。",
-    "浮力艙改變水／氣配置所造成的總質量與平均密度，控制下潛或上浮；浮力調節與尾鰭推進是不同因果路徑。"
+    "A conceptual power source (not modeled separately) supplies energy, while a controller uses environmental signals returned by the sensor housing to determine direction and attitude.",
+    "Drive output is transmitted through the tail reciprocating linkage to the tail stalk, causing the horizontal tail fin to oscillate up and down.",
+    "The tail fin pushes water, and the reaction force of the water on the fin produces forward thrust; the pectoral and dorsal fins assist with control and stability.",
+    "The buoyancy chamber changes the total mass and average density by altering the water/gas configuration, controlling whether the vehicle dives or rises; buoyancy control and tail-fin propulsion are separate causal pathways."
   ],
-  "principle": "人工鯨以鯨類外形與游動方式作仿生構想：流線外殼減少水中阻力；尾柄連桿將驅動輸出轉成尾鰭往復擺動，尾鰭向後推水時，水的反作用力推動本體前進。左右胸鰭用於姿態與方向控制，背鰭提供示意性的方向穩定。浮力艙透過調整水與氣的占比改變平均密度，較本體周遭水體密度大時趨向下潛、較小時趨向上浮。感知罩所代表的聲學感知提供導航訊號，但訊號本身不直接產生推力。",
+  "principle": "Artificial Whale is a biomimetic concept based on the shape and swimming motion of whales: the streamlined hull reduces drag in water; a linkage in the tail stalk converts drive output into reciprocating oscillation of the tail fin, which pushes water backward so that the water's reaction force propels the body forward. The left and right pectoral fins control attitude and direction, while the dorsal fin illustrates directional stability. The buoyancy chamber changes the average density by adjusting the proportion of water and gas: when the vehicle's average density is greater than that of the surrounding water, it tends to dive; when it is lower, it tends to rise. The acoustic sensing represented by the sensor housing provides navigation signals, but the signals themselves do not directly produce thrust.",
   "animationStages": [
     {
-      "title": "感知與判定",
-      "explanation": "前端感知罩示意接收環境回波並產生導航訊號；控制概念據此選擇前進方向，尚未開始推進。",
+      "title": "Sensing and decision-making",
+      "explanation": "The forward sensor housing illustrates receiving environmental echoes and generating navigation signals; the control concept uses these signals to select a direction of travel, before propulsion begins.",
       "activeParts": [
         "sensor-dome"
       ]
     },
     {
-      "title": "浮力設定",
-      "explanation": "浮力艙示意調整艙內水／氣配置，改變平均密度並設定上浮或下潛趨勢；此階段不把浮力變化誤作水平推力。",
+      "title": "Buoyancy setting",
+      "explanation": "The buoyancy chamber illustrates adjusting the water/gas configuration inside the compartment to change the average density and set a tendency to rise or dive; at this stage, the change in buoyancy should not be mistaken for horizontal thrust.",
       "activeParts": [
         "ballast-tank"
       ]
     },
     {
-      "title": "尾部傳力與擺動",
-      "explanation": "驅動輸出沿往復連桿傳到尾柄，尾柄帶動水平尾鰭上下擺動，尾鰭向水中施力。",
+      "title": "Tail force transmission and oscillation",
+      "explanation": "Drive output is transmitted along the reciprocating linkage to the tail stalk, which drives the horizontal tail fin up and down, causing the fin to exert force on the water.",
       "activeParts": [
         "drive-linkage",
         "tail-peduncle",
@@ -216,8 +216,8 @@
       ]
     },
     {
-      "title": "反作用推進與姿態修正",
-      "explanation": "水對尾鰭的反作用力令主體前進；胸鰭調整轉向／俯仰，背鰭示意提供方向穩定，形成下一輪感知與控制。",
+      "title": "Reaction-force propulsion and attitude correction",
+      "explanation": "The reaction force of the water on the tail fin propels the body forward; the pectoral fins adjust turning/pitch, while the dorsal fin illustrates directional stability, setting up the next cycle of sensing and control.",
       "activeParts": [
         "body-hull",
         "tail-fluke",
@@ -283,170 +283,170 @@
     "drive-linkage"
   ],
   "learningObjectives": [
-    "辨識外殼、尾柄、尾鰭、胸鰭、背鰭、浮力艙與感知罩在仿生潛航器中的不同功能。",
-    "說明尾鰭向水施力與水的反作用力如何形成推進，並區分推進、姿態控制與浮力調節。",
-    "依序描述感知訊號、浮力設定、連桿傳力、尾鰭推進及姿態修正的因果循環。"
+    "Identify the different functions of the hull, tail stalk, tail fin, pectoral fins, dorsal fin, buoyancy chamber, and sensor housing in the biomimetic underwater vehicle.",
+    "Explain how the tail fin exerts force on the water and how the water's reaction force produces propulsion, distinguishing propulsion from attitude control and buoyancy adjustment.",
+    "Describe in sequence the causal cycle of sensing signals, buoyancy setting, force transmission through the linkage, tail-fin propulsion, and attitude correction."
   ],
-  "studyQuestion": "若尾鰭仍可正常擺動但浮力艙固定在使潛航器平均密度大於周遭水體的狀態，模型會如何運動？請分別說明尾鰭推力與浮力對運動的作用，並指出胸鰭的角色。",
-  "caveat": "人工鯨是仿生構想而非此規格所能證實的既存實物；此處為概念工程模型。零件配置、感知方式及尾部連桿僅用於教學示意，並非經驗證的工程設計或製造資料。",
+  "studyQuestion": "If the tail fin can still oscillate normally but the buoyancy chamber is fixed in a state that makes the vehicle's average density greater than that of the surrounding water, how will the model move? Explain separately the effects of tail-fin thrust and buoyancy on its motion, and state the role of the pectoral fins.",
+  "caveat": "Artificial Whale is a biomimetic concept, not an existing physical device whose existence can be verified from this specification; this is a conceptual engineering model. The component layout, sensing method, and tail linkage are for instructional illustration only and are not a validated engineering design or manufacturing data.",
   "mathCourse": {
     "id": "8-13",
-    "title": "人工鯨",
+    "title": "Artificial Whale",
     "equations": [
       {
-        "name": "阿基米德浮力定律",
-        "equation": "Fᵦ = ρ水 g V排",
+        "name": "Archimedes’ principle of buoyancy",
+        "equation": "F_b = ρ_water g V_displaced",
         "variables": [
           {
-            "symbol": "Fᵦ",
-            "meaning": "周遭水體施於潛航器的向上浮力",
+            "symbol": "F_b",
+            "meaning": "Upward buoyant force exerted by the surrounding water on the submersible",
             "unit": "N"
           },
           {
-            "symbol": "ρ水",
-            "meaning": "周遭水體密度",
+            "symbol": "ρ_water",
+            "meaning": "Density of the surrounding water",
             "unit": "kg/m³"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Gravitational acceleration",
             "unit": "m/s²"
           },
           {
-            "symbol": "V排",
-            "meaning": "被排開水體的體積",
+            "symbol": "V_displaced",
+            "meaning": "Volume of displaced water",
             "unit": "m³"
           }
         ],
-        "assumptions": "用靜水中的均勻流體近似，浮力等於排開流體的重量；忽略流體密度隨深度的變化及瞬態流動。此式只給出浮力大小，是否上浮還須與整體重量比較；概念浮力艙改變水／氣配置會影響總質量與平均密度，但不等於直接產生水平推進力。",
+        "assumptions": "Approximate the fluid as uniform and static; buoyancy equals the weight of the displaced fluid. Ignore changes in fluid density with depth and transient flow. This equation gives only the magnitude of the buoyant force; whether the object rises must also be assessed by comparing it with the total weight. Changing the water/air configuration in a conceptual buoyancy chamber affects total mass and average density, but does not directly produce horizontal thrust.",
         "workedExample": {
-          "question": "教學假設某模型排開水體積為 0.012 m³，周遭水密度取 1000 kg/m³，重力加速度取 9.8 m/s²。浮力是多少？",
+          "question": "For this instructional example, suppose a model displaces 0.012 m³ of water, the surrounding water density is 1000 kg/m³, and gravitational acceleration is 9.8 m/s². What is the buoyant force?",
           "steps": [
-            "代入 Fᵦ = ρ水 g V排：Fᵦ = 1000 kg/m³ × 9.8 m/s² × 0.012 m³。",
-            "計算得 1000 × 9.8 × 0.012 = 117.6；單位化簡為 kg·m/s²，即 N。"
+            "Substitute into F_b = ρwater g Vdisplaced: F_b = 1000 kg/m³ × 9.8 m/s² × 0.012 m³.",
+            "The calculation gives 1000 × 9.8 × 0.012 = 117.6; the units simplify to kg·m/s², or N."
           ],
-          "answer": "浮力為 117.6 N，方向向上；此數值是教學假設的計算結果，不是特定設備參數。"
+          "answer": "The buoyant force is 117.6 N, directed upward. This value is the result of an instructional example, not a parameter for any specific device."
         }
       },
       {
-        "name": "二次阻力模型",
-        "equation": "Fᴅ = ½ ρ水 Cᴅ A v²",
+        "name": "Quadratic drag model",
+        "equation": "Fᴅ = ½ ρ_water Cᴅ A v²",
         "variables": [
           {
             "symbol": "Fᴅ",
-            "meaning": "流體阻力大小",
+            "meaning": "Magnitude of fluid drag",
             "unit": "N"
           },
           {
-            "symbol": "ρ水",
-            "meaning": "周遭水體密度",
+            "symbol": "ρ_water",
+            "meaning": "Density of the surrounding water",
             "unit": "kg/m³"
           },
           {
             "symbol": "Cᴅ",
-            "meaning": "與形狀及流況相關的阻力係數",
-            "unit": "1（無因次）"
+            "meaning": "Drag coefficient associated with shape and flow conditions",
+            "unit": "1 (dimensionless)"
           },
           {
             "symbol": "A",
-            "meaning": "相對來流方向的參考投影面積",
+            "meaning": "Reference projected area normal to the direction of the relative flow",
             "unit": "m²"
           },
           {
             "symbol": "v",
-            "meaning": "物體相對水體的速度大小",
+            "meaning": "Magnitude of the object's velocity relative to the water",
             "unit": "m/s"
           }
         ],
-        "assumptions": "視作準穩態、不可壓縮流動，並以指定參考面積及近似固定的 Cᴅ 描述阻力；適合說明流線外殼降低阻力的概念。低雷諾數黏滯主導、強烈非定常尾鰭擺動、分離流或係數隨姿態顯著變化時，單一二次阻力模型可能失準；式子未涵蓋推力及浮力。",
+        "assumptions": "Treat the flow as quasi-steady and incompressible, and describe drag using a specified reference area and an approximately constant Cᴅ. This is suitable for explaining how a streamlined hull reduces drag. A single quadratic drag model may be inaccurate when viscous effects dominate at low Reynolds numbers, when the tail fin oscillates strongly and unsteadily, when flow separation occurs, or when the coefficient varies significantly with orientation. The equation does not include thrust or buoyancy.",
         "workedExample": {
-          "question": "假設一個教學用流體情境中，ρ水 = 1000 kg/m³、Cᴅ = 0.80、A = 0.010 m²、相對水速 v = 0.50 m/s。估算阻力大小。",
+          "question": "Assume an instructional fluid-flow scenario with ρwater = 1000 kg/m³, Cᴅ = 0.80, A = 0.010 m², and a relative water speed v = 0.50 m/s. Estimate the magnitude of the drag.",
           "steps": [
-            "代入 Fᴅ = ½ ρ水 Cᴅ A v²：Fᴅ = 0.5 × 1000 × 0.80 × 0.010 × (0.50)²。",
-            "先算 v² = 0.25 m²/s²，再得 0.5 × 1000 × 0.80 × 0.010 × 0.25 = 1.0；單位為 kg·m/s²。"
+            "Substitute into Fᴅ = ½ ρwater Cᴅ A v²: Fᴅ = 0.5 × 1000 × 0.80 × 0.010 × (0.50)².",
+            "First calculate v² = 0.25 m²/s², then obtain 0.5 × 1000 × 0.80 × 0.010 × 0.25 = 1.0; the units are kg·m/s²."
           ],
-          "answer": "阻力估算為 1.0 N，方向與相對運動相反；輸入值僅供教學計算。"
+          "answer": "The estimated drag is 1.0 N, directed opposite to the relative motion. The input values are for instructional calculations only."
         }
       },
       {
-        "name": "推水控制體的動量流率近似",
+        "name": "Approximation of the momentum flow rate for a water-pushing control volume",
         "equation": "T ≈ ṁ Δu",
         "variables": [
           {
             "symbol": "T",
-            "meaning": "水流動量改變所對應的推力大小近似值",
+            "meaning": "Approximate magnitude of the thrust corresponding to the change in water momentum",
             "unit": "N"
           },
           {
             "symbol": "ṁ",
-            "meaning": "通過所選控制面的水質量流率",
+            "meaning": "Water mass flow rate through the selected control surface",
             "unit": "kg/s"
           },
           {
             "symbol": "Δu",
-            "meaning": "水流沿推進方向的速度改變",
+            "meaning": "Change in the water flow velocity along the propulsion direction",
             "unit": "m/s"
           }
         ],
-        "assumptions": "這是穩定、單一主流方向控制體的簡化動量守恆估算，忽略壓力推力差、非均勻速度分布及控制體內動量儲存，且以平均流率和平均速度改變表示。往復擺動尾鰭的流場通常非定常且有側向渦流，因此此式僅作推水—反作用力的概念模型，不是人工鯨實機推力或性能預測；連桿傳力本身不產生能量。",
+        "assumptions": "This is a simplified momentum-conservation estimate for a steady control volume with a single primary flow direction. It neglects pressure-thrust differences, nonuniform velocity distributions, and momentum storage within the control volume, and uses average flow rate and average velocity change. The flow around an oscillating tail fin is usually unsteady and includes lateral vortices, so this equation is only a conceptual model of water being pushed and the resulting reaction force—not a prediction of the thrust or performance of an actual Artificial Whale. Force transmission through a linkage does not itself generate energy.",
         "workedExample": {
-          "question": "假設教學情境中尾鰭作用下，每秒有 0.30 kg 水在推進方向的平均速度改變 0.40 m/s。用簡化動量流率估算力的大小。",
+          "question": "Suppose that in an instructional scenario, the tail fin causes 0.30 kg of water per second to undergo an average velocity change of 0.40 m/s in the propulsion direction. Use the simplified momentum flow rate to estimate the magnitude of the force.",
           "steps": [
-            "使用 T ≈ ṁ Δu，代入 ṁ = 0.30 kg/s、Δu = 0.40 m/s。",
-            "計算 0.30 × 0.40 = 0.12；kg/s × m/s = kg·m/s² = N。"
+            "Use T ≈ ṁ Δu, substituting ṁ = 0.30 kg/s and Δu = 0.40 m/s.",
+            "Calculate 0.30 × 0.40 = 0.12; kg/s × m/s = kg·m/s² = N."
           ],
-          "answer": "簡化估算的推力大小為約 0.12 N；依作用與反作用，水受力方向與潛航器所受反作用力方向相反。此為自訂教學數值，不表示任何真實設備性能。"
+          "answer": "The simplified estimate of the thrust magnitude is approximately 0.12 N. By action and reaction, the force on the water is opposite in direction to the reaction force on the submersible. These are illustrative values chosen for instruction and do not represent the performance of any real device."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能以可觀察現象區分人工鯨的浮力艙、尾鰭、胸鰭、背鰭與感知罩各自做什麼。",
-        "prerequisites": "具備物體沉浮、推拉與方向的日常觀察經驗。",
-        "lesson": "觀察浮起與下沉的物體，理解水會向上托住浸在水中的物體。尾鰭上下擺動會把水推向一側，水也會反向推動模型；這與浮力艙調整沉浮是兩種不同作用。胸鰭協助改變姿態，背鰭示意穩定方向，感知罩則提供環境訊號而不是推力。",
-        "activity": "用紙模型標出浮力艙、尾部連桿、尾鰭、胸鰭、背鰭與感知罩，再以箭頭畫出水向下或向後受力及模型可能受到的反作用方向。",
-        "challenge": "若浮力艙使模型較容易下沉而尾鰭仍在擺動，請分別說明垂直方向與前進方向可能受到哪些作用。"
+        "level": "Elementary School",
+        "objective": "Use observable phenomena to distinguish the functions of the Artificial Whale’s buoyancy chamber, tail fin, pectoral fins, dorsal fin, and sensor cover.",
+        "prerequisites": "Have everyday experience observing objects floating and sinking, being pushed and pulled, and changing direction.",
+        "lesson": "Observe objects floating and sinking, and understand that water pushes upward on objects immersed in it. When the tail fin swings up and down, it pushes water to one side, and the water pushes the model in the opposite direction. This is different from the buoyancy chamber adjusting whether the model sinks or floats. The pectoral fins help change the model’s attitude, the dorsal fin represents directional stability, and the sensor cover provides environmental signals rather than thrust.",
+        "activity": "Label the buoyancy chamber, tail linkage, tail fin, pectoral fins, dorsal fin, and sensor cover on a paper model. Then use arrows to show the force on the water downward or backward and the possible reaction direction on the model.",
+        "challenge": "If the buoyancy chamber makes the model more likely to sink while the tail fin is still swinging, explain separately what forces may act in the vertical direction and in the forward direction."
       },
       {
-        "level": "國中",
-        "objective": "能以比例及代入計算浮力與阻力的簡化值，並說明改變速度、排水體積的方向性影響。",
-        "prerequisites": "理解質量、體積、密度、力、速度與基本單位，能代入簡單公式。",
-        "lesson": "由 Fᵦ = ρ水 g V排 看出，在水體密度與重力固定時，排水體積增加會使浮力成比例增加。由 Fᴅ = ½ρ水CᴅAv² 看出速度加倍時，模型預測的阻力增為四倍，但這依賴固定係數的簡化條件。用 T ≈ ṁΔu 說明尾鰭推水的平均動量改變與反作用力相關，浮力本身不等同尾部推力。",
-        "activity": "取自訂的排水體積與速度數值，分別代入浮力式和阻力式，製作一張表比較排水體積加倍與速度加倍造成的預測變化。",
-        "challenge": "同一模型若尾鰭推力近似不變而速度上升，二次阻力模型預測阻力如何改變？指出為何不能據此斷言真實尾鰭推進的實際速度。"
+        "level": "Middle School",
+        "objective": "Calculate simplified values for buoyancy and drag using proportions and substitution, and explain the directional effects of changing speed and displaced volume.",
+        "prerequisites": "Understand mass, volume, density, force, velocity, and basic units, and be able to substitute values into simple formulas.",
+        "lesson": "From F_b = ρwater g Vdisplaced, see that when water density and gravity are fixed, increasing displaced volume increases buoyancy proportionally. From Fᴅ = ½ρwaterCᴅAv², see that when speed doubles, the model predicts that drag increases fourfold, although this depends on the simplifying assumption of a constant coefficient. Use T ≈ ṁΔu to explain that the average momentum change as the tail fin pushes water is related to the reaction force; buoyancy itself is not the same as tail thrust.",
+        "activity": "Choose instructional values for displaced volume and speed, substitute them into the buoyancy and drag equations respectively, and make a table comparing the predicted changes when displaced volume doubles and when speed doubles.",
+        "challenge": "If the tail-fin thrust on the same model is approximately constant while its speed increases, how does the quadratic drag model predict that drag will change? Explain why this does not justify claiming a specific actual speed for a real tail-fin propulsion system."
       },
       {
-        "level": "高中",
-        "objective": "能整理浮力、重量、推力與阻力的方向關係，以代數計算及圖表解讀描述概念潛航器的運動趨勢。",
-        "prerequisites": "熟悉向量方向、牛頓運動定律、密度與代數式變形，並能閱讀座標圖。",
-        "lesson": "將垂直方向的浮力與重量分開比較：浮力大於重量時有向上合力，反之則有向下合力；達到平衡時不代表一定靜止。沿前進方向可用合力概念比較尾鰭推進作用與水阻力，阻力方向總與相對運動相反。繪製 Fᴅ 對 v 的圖可見二次模型是曲線，而 Fᵦ 對 V排 在其餘量固定時為直線。",
-        "activity": "建立一組明確標為假設的參數表，計算不同速度下的阻力並繪圖；另以浮力式比較兩個排水體積，不把假設數值當作實機規格。",
-        "challenge": "提出一個情境，說明平均密度較大會造成下潛趨勢，但尾鰭仍可能提供水平推進；用受力方向圖解釋兩者不矛盾。"
+        "level": "High School",
+        "objective": "Organize the directional relationships among buoyancy, weight, thrust, and drag, and use algebraic calculations and graph interpretation to describe the motion trends of a conceptual submersible.",
+        "prerequisites": "Be familiar with vector directions, Newton’s laws of motion, density, and rearranging algebraic expressions, and be able to read coordinate graphs.",
+        "lesson": "Compare buoyancy and weight separately in the vertical direction: if buoyancy exceeds weight, the net force is upward; otherwise, the net force is downward. Equilibrium does not necessarily mean the object is stationary. In the forward direction, compare the tail-fin propulsion effect with water resistance using the concept of net force; drag always acts opposite to the relative motion. Plotting Fᴅ against v shows that the quadratic model is a curve, whereas F_b against Vdisplaced is a straight line when the other quantities are fixed.",
+        "activity": "Create a parameter table explicitly labeled as hypothetical, calculate drag at different speeds, and plot the results. Separately use the buoyancy equation to compare two displaced volumes; do not treat hypothetical values as actual equipment specifications.",
+        "challenge": "Describe a scenario in which greater average density causes a tendency to dive, while the tail fin may still provide horizontal propulsion. Use a force-direction diagram to explain why these are not contradictory."
       },
       {
-        "level": "大學",
-        "objective": "能以向量、微積分與工程控制體觀點建模人工鯨的垂直浮沉、相對水阻及尾鰭推水，並辨認模型邊界。",
-        "prerequisites": "具備微積分、向量力學、流體靜力學入門及牛頓運動定律。",
-        "lesson": "以浮力積分觀點理解非均勻流體中的壓力合力，並在均勻水體近似下回到 Fᵦ = ρ水gV排。把阻力視為與相對水速平方相關的反向力，結合平動方程分析縱向速度變化；垂直運動則需獨立比較浮力與重量。將尾鰭周圍水流取為控制體，以動量通量差理解反作用推進，並注意週期擺動使穩態近似受限。",
-        "activity": "建立二維概念自由體圖與一個簡化常微分方程模型，分別改變浮力艙造成的總質量／浮力狀態、阻力係數或假設動量流率，繪製速度或垂直加速度隨時間的示意曲線。",
-        "challenge": "指出用固定 Cᴅ 的二次阻力與穩定控制體動量式描述往復尾鰭時，各自忽略了哪些物理效應，並提出一個可逐步增加複雜度的修正方案。"
+        "level": "University",
+        "objective": "Model the Artificial Whale’s vertical floating and sinking, relative water drag, and tail-fin water-pushing using vectors, calculus, and an engineering control-volume approach, and identify the model boundaries.",
+        "prerequisites": "Have a foundation in calculus, vector mechanics, introductory fluid statics, and Newton’s laws of motion.",
+        "lesson": "Understand the resultant pressure force in a nonuniform fluid from the integral perspective of buoyancy, recovering F_b = ρwatergVdisplaced under the uniform-water approximation. Treat drag as a force opposite to and proportional to the square of the relative water speed, and combine it with the translational equation of motion to analyze longitudinal velocity changes. Vertical motion requires a separate comparison of buoyancy and weight. Treat the water around the tail fin as a control volume and understand reaction propulsion through differences in momentum flux, while noting that periodic oscillation limits the steady-flow approximation.",
+        "activity": "Construct a two-dimensional conceptual free-body diagram and a simplified ordinary differential equation model. Separately vary the total mass/buoyancy state resulting from the buoyancy chamber, the drag coefficient, or the assumed momentum flow rate, and plot illustrative curves of velocity or vertical acceleration versus time.",
+        "challenge": "Identify the physical effects neglected when a fixed-Cᴅ quadratic drag model and a steady-control-volume momentum equation are used to describe an oscillating tail fin, and propose a stepwise approach to increasing model complexity."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析與數值方法檢查簡化模型適用範圍，並規劃由感知、控制面、尾鰭與浮力調節構成的系統辨識問題。",
-        "prerequisites": "具備流體力學、數值計算、基本控制理論與實驗資料分析經驗。",
-        "lesson": "以雷諾數 Re = ρ水vL/μ 判別黏性與慣性效應的相對重要性，並以阻力係數和適當特徵長度比較幾何或流速不同的案例。對擺動尾鰭，可將擺動頻率與特徵長度組成斯特勞哈數 St = fAₒ/v，檢視非定常效應，而非把穩態動量式視為完整答案。數值模型應分清浮力造成的垂直力、外殼阻力、尾鰭的週期性水動力，以及胸鰭與背鰭的姿態作用；感知罩輸出是控制訊號來源，不是直接推力。",
-        "activity": "設計一個低風險水槽概念實驗或數值掃描：控制模型幾何與流速，記錄假設或量測的力與姿態，計算 Re、St，並比較準穩態估計和非定常模型的差異。",
-        "challenge": "提出一個以感知回波與姿態修正為核心的系統辨識問題，說明可觀測輸入輸出、主要混淆因素，以及如何避免把浮力變化誤認為尾鰭推進效果。"
+        "level": "Graduate School",
+        "objective": "Use dimensional analysis and numerical methods to examine the applicability of simplified models, and formulate a system-identification problem involving sensing, a control surface, a tail fin, and buoyancy regulation.",
+        "prerequisites": "Have experience in fluid mechanics, numerical computation, basic control theory, and experimental data analysis.",
+        "lesson": "Use the Reynolds number Re = ρwatervL/μ to assess the relative importance of viscous and inertial effects, and compare cases with different geometries or flow speeds using the drag coefficient and an appropriate characteristic length. For an oscillating tail fin, combine its oscillation frequency and characteristic length into the Strouhal number St = fAₒ/v to examine unsteady effects, rather than treating the steady momentum equation as a complete answer. A numerical model should distinguish vertical forces due to buoyancy, hull drag, periodic hydrodynamic forces on the tail fin, and the attitude effects of the pectoral and dorsal fins. The sensor cover’s output is a source of control signals, not direct thrust.",
+        "activity": "Design a low-risk conceptual tank experiment or numerical sweep: control the model geometry and flow speed, record assumed or measured forces and pose, calculate Re and St, and compare the differences between quasi-steady estimates and an unsteady model.",
+        "challenge": "Propose a system-identification problem centered on echo sensing and pose correction. Describe the observable inputs and outputs, the main confounding factors, and how to avoid mistaking changes in buoyancy for tail-fin propulsion effects."
       },
       {
-        "level": "博士",
-        "objective": "能界定人工鯨仿生潛航器的可檢驗研究問題，設計實驗或計算驗證策略，並量化不確定度及模型適用界線。",
-        "prerequisites": "具備進階流體力學、非線性系統、實驗設計或計算流體力學背景，且能批判性評估模型假設。",
-        "lesson": "博士層次可從尾鰭非定常渦系與推進效率、外殼流線形狀與阻力、浮力艙慢時間尺度與姿態控制耦合，或聲學感知回授下的導航穩健性等方向發展，並不要求走唯一研究路徑。研究應明確界定控制體、尺度、邊界條件與可量測量，檢驗二次阻力及平均動量流率近似的偏差。將參數不確定度、感測雜訊、重複性與數值離散誤差納入分析，避免由概念模型推斷未驗證的實機性能。",
-        "activity": "擬定一份研究驗證計畫，選擇可重複的模型／數值方法，預先列出假設、基準案例、量測量、誤差傳播方式與模型失效判準，再用獨立資料或網格／時間步收斂性檢查驗證結果。",
-        "challenge": "提出一項可被反駁的研究假設，說明如何區分尾鰭推水、浮力艙調節及胸鰭姿態控制的因果效應，並規劃不確定度預算、驗證步驟與可能的替代解釋。"
+        "level": "Doctoral Level",
+        "objective": "Can define testable research questions for an artificial whale-inspired autonomous underwater vehicle, design experimental or computational validation strategies, and quantify uncertainty and the limits of model applicability.",
+        "prerequisites": "Has a background in advanced fluid mechanics, nonlinear systems, experimental design, or computational fluid dynamics, and can critically evaluate model assumptions.",
+        "lesson": "Doctoral research may pursue directions such as the unsteady wake and propulsion efficiency of the tail fin, hull streamlining and drag, the coupling between the slow timescale of buoyancy-tank dynamics and attitude control, or navigation robustness under acoustic-sensing feedback; there is no requirement to follow a single research path. Research should clearly define the control volume, scales, boundary conditions, and measurable quantities, and test the errors in approximations involving quadratic drag and mean momentum flux. Include parameter uncertainty, sensor noise, repeatability, and numerical discretization error in the analysis, and avoid inferring unvalidated real-vehicle performance from a conceptual model.",
+        "activity": "Develop a research validation plan. Select reproducible experimental or numerical methods, and specify in advance the assumptions, benchmark cases, measured quantities, error-propagation methods, and criteria for model failure. Then validate the results using independent data or grid/time-step convergence checks.",
+        "challenge": "Propose a falsifiable research hypothesis, explain how to distinguish the causal effects of tail-fin thrust, buoyancy-tank adjustment, and pectoral-fin attitude control, and plan an uncertainty budget, validation steps, and possible alternative explanations."
       }
     ]
   }

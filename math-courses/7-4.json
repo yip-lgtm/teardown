@@ -1,113 +1,161 @@
 {
   "id": "7-4",
-  "title": "超輕型飛機",
+  "title": "Ultralight aircraft",
   "equations": [
     {
-      "name": "固定翼升力模型",
+      "name": "Fixed-wing lift model",
       "equation": "L = ½ ρ V² S C_L",
       "variables": [
-        {"symbol": "L", "meaning": "主翼升力", "unit": "N"},
-        {"symbol": "ρ", "meaning": "空氣密度", "unit": "kg/m³"},
-        {"symbol": "V", "meaning": "主翼相對氣流速度", "unit": "m/s"},
-        {"symbol": "S", "meaning": "主翼參考面積", "unit": "m²"},
-        {"symbol": "C_L", "meaning": "升力係數，受翼型與迎角等影響", "unit": "無因次"}
+        {
+          "symbol": "L",
+          "meaning": "Main-wing lift",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Air density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "V",
+          "meaning": "Relative airflow speed over the main wing",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "S",
+          "meaning": "Main-wing reference area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "Lift coefficient, affected by factors such as airfoil shape and angle of attack",
+          "unit": "dimensionless"
+        }
       ],
-      "assumptions": "適用於以平均相對氣流描述主翼的準定常估算，假設空氣密度與速度可代表翼面狀態，且 C_L 已在所考慮迎角與流況下給定。失速、強烈非定常、明顯可壓縮效應或局部流場差異會使簡化估算失準；此式不提供特定飛機的安全或性能數值。",
+      "assumptions": "Applicable to quasi-steady estimates that describe the main wing using the mean relative airflow. Assumes that air density and speed represent conditions across the wing, and that C_L is specified for the angle of attack and flow conditions under consideration. Stall, strongly unsteady flow, significant compressibility effects, or local flow variations can make this simplified estimate inaccurate; this equation does not provide safety or performance values for any specific aircraft.",
       "workedExample": {
-        "question": "某教學假想主翼在 ρ = 1.20 kg/m³、V = 20 m/s、S = 8.0 m²、C_L = 0.50 時，模型估算升力為多少？",
+        "question": "For a hypothetical instructional main wing with ρ = 1.20 kg/m³, V = 20 m/s, S = 8.0 m², and C_L = 0.50, what lift does the model estimate?",
         "steps": [
-          "先算動壓：½ρV² = 0.5 × 1.20 kg/m³ × (20 m/s)² = 240 N/m²。",
-          "乘上參考面積與升力係數：L = 240 N/m² × 8.0 m² × 0.50 = 960 N。"
+          "First calculate the dynamic pressure: ½ρV² = 0.5 × 1.20 kg/m³ × (20 m/s)² = 240 N/m².",
+          "Multiply by the reference area and lift coefficient: L = 240 N/m² × 8.0 m² × 0.50 = 960 N."
         ],
-        "answer": "模型升力為 960 N；這是自訂教學數值，不代表任何實機性能。"
+        "answer": "The model lift is 960 N; this is an invented instructional value and does not represent the performance of any actual aircraft."
       }
     },
     {
-      "name": "螺旋槳控制體動量推力",
+      "name": "Momentum-based thrust from a propeller control volume",
       "equation": "T = ṁ (v_out − v_in)",
       "variables": [
-        {"symbol": "T", "meaning": "作用於空氣控制體的軸向推力大小（反作用於飛機方向相反）", "unit": "N"},
-        {"symbol": "ṁ", "meaning": "穿越控制面的空氣質量流率", "unit": "kg/s"},
-        {"symbol": "v_in", "meaning": "遠上游空氣的軸向速度分量", "unit": "m/s"},
-        {"symbol": "v_out", "meaning": "遠下游空氣的軸向速度分量", "unit": "m/s"}
+        {
+          "symbol": "T",
+          "meaning": "Magnitude of the axial thrust acting on the air control volume (the reaction on the aircraft is in the opposite direction)",
+          "unit": "N"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Air mass flow rate through the control surface",
+          "unit": "kg/s"
+        },
+        {
+          "symbol": "v_in",
+          "meaning": "Axial velocity component of the far-upstream air",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v_out",
+          "meaning": "Axial velocity component of the far-downstream air",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "由穩態軸向動量守恆作一維控制體估算，假設流率與速度可用截面平均值表示，並忽略側向動量、外部壓力推力及複雜尾流結構。真實螺旋槳的尾流旋轉、非均勻速度、機身干擾與非定常流動會使此簡式不足；不應據此推算特定機型性能。",
+      "assumptions": "A one-dimensional control-volume estimate based on steady axial momentum conservation. Assumes that the flow rate and velocity can be represented by cross-sectional averages, and neglects lateral momentum, external pressure thrust, and complex wake structure. Wake rotation, nonuniform velocity, airframe interference, and unsteady flow in a real propeller make this simple equation insufficient; it should not be used to estimate the performance of a specific aircraft type.",
       "workedExample": {
-        "question": "一個假想的理想化螺旋槳控制體中，空氣質量流率為 3.0 kg/s，軸向速度由 5.0 m/s 增至 17.0 m/s，推力大小估算為多少？",
+        "question": "In a hypothetical, idealized propeller control volume, the air mass flow rate is 3.0 kg/s and the axial velocity increases from 5.0 m/s to 17.0 m/s. What is the estimated thrust magnitude?",
         "steps": [
-          "求軸向速度增量：Δv = 17.0 − 5.0 = 12.0 m/s。",
-          "代入動量率：T = 3.0 kg/s × 12.0 m/s = 36 kg·m/s² = 36 N。"
+          "Find the change in axial velocity: Δv = 17.0 − 5.0 = 12.0 m/s.",
+          "Substitute into the momentum rate: T = 3.0 kg/s × 12.0 m/s = 36 kg·m/s² = 36 N."
         ],
-        "answer": "空氣所受軸向力大小估算為 36 N；依反作用，飛機受向前推力 36 N。數值僅為自訂教學例題。"
+        "answer": "The estimated magnitude of the axial force on the air is 36 N; by reaction, the aircraft experiences 36 N of forward thrust. This value is only an invented instructional example."
       }
     },
     {
-      "name": "剛體姿態轉動方程（固定主軸簡化）",
+      "name": "Rigid-body attitude rotation equation (fixed-axis simplification)",
       "equation": "M = I α",
       "variables": [
-        {"symbol": "M", "meaning": "繞所選主軸的合力矩", "unit": "N·m"},
-        {"symbol": "I", "meaning": "剛體對該主軸的轉動慣量", "unit": "kg·m²"},
-        {"symbol": "α", "meaning": "繞該主軸的角加速度", "unit": "rad/s²"}
+        {
+          "symbol": "M",
+          "meaning": "Net moment about the selected axis",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "I",
+          "meaning": "Rigid-body moment of inertia about that axis",
+          "unit": "kg·m²"
+        },
+        {
+          "symbol": "α",
+          "meaning": "Angular acceleration about that axis",
+          "unit": "rad/s²"
+        }
       ],
-      "assumptions": "適用於繞固定主軸轉動，或將飛機短時間的小幅姿態變化近似為單軸轉動且 I 可視為常數的情況。完整飛行器有三軸耦合、慣量交叉項、氣動阻尼與操縱面非線性，不能僅用此式描述；副翼、升降舵、方向舵的實際力矩還取決於流況與幾何。",
+      "assumptions": "Applicable to rotation about a fixed axis, or when small aircraft attitude changes over a short time can be approximated as single-axis rotation and I can be treated as constant. A complete aircraft has three-axis coupling, products of inertia, aerodynamic damping, and nonlinear control-surface effects, and cannot be described by this equation alone; the actual moments produced by the ailerons, elevator, and rudder also depend on flow conditions and geometry.",
       "workedExample": {
-        "question": "假設一個教學用單軸姿態模型的轉動慣量為 12 kg·m²，操縱面與其他力矩合成為 3.0 N·m，角加速度為多少？",
+        "question": "Suppose an instructional single-axis attitude model has a moment of inertia of 12 kg·m², and the combined moment from the control surfaces and other sources is 3.0 N·m. What is the angular acceleration?",
         "steps": [
-          "由 M = Iα 整理得 α = M/I。",
-          "代入：α = 3.0 N·m ÷ 12 kg·m² = 0.25 rad/s²。"
+          "Rearranging M = Iα gives α = M/I.",
+          "Substitute: α = 3.0 N·m ÷ 12 kg·m² = 0.25 rad/s²."
         ],
-        "answer": "此簡化模型的角加速度為 0.25 rad/s²；數值為自訂例題，並非特定飛機的操縱反應。"
+        "answer": "The angular acceleration in this simplified model is 0.25 rad/s²; this is an invented example, not the control response of a specific aircraft."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能觀察並指出主翼、機身、前方螺旋槳、尾翼、操縱面與起落架各自的位置及基本作用。",
-      "prerequisites": "能辨認推、拉、快慢與方向等日常運動概念。",
-      "lesson": "主翼像固定的承托面，飛機前進時空氣流過翼面，會形成向上的升力。前方螺旋槳把空氣向後推，飛機因反作用向前；起落架只在地面支撐機身。副翼、升降舵和方向舵分別影響滾轉、俯仰與偏航，尾翼協助穩定。",
-      "activity": "用紙模型或示意圖標出上述部件，並以箭頭標記飛機前進、空氣向後及升力方向；不進行實際飛行操作。",
-      "challenge": "說明為什麼僅有引擎與螺旋槳、但主翼周圍氣流不足時，不能把螺旋槳當作主翼升力的替代品。"
+      "level": "Elementary School",
+      "objective": "Can observe and identify the locations and basic functions of the main wing, fuselage, forward-mounted propeller, empennage, control surfaces, and landing gear.",
+      "prerequisites": "Can recognize everyday concepts of motion such as pushing, pulling, speed, and direction.",
+      "lesson": "The main wing acts like a fixed supporting surface. As the aircraft moves forward, air flows over the wing and generates upward lift. The forward-mounted propeller pushes air backward, and the aircraft moves forward in reaction; the landing gear supports the fuselage only on the ground. The ailerons, elevator, and rudder affect roll, pitch, and yaw, respectively, while the empennage helps maintain stability.",
+      "activity": "Label these components on a paper model or diagram, and use arrows to show the aircraft's forward motion, airflow backward, and the direction of lift; do not conduct actual flight operations.",
+      "challenge": "Explain why having an engine and propeller alone, without sufficient airflow around the main wing, does not make the propeller a substitute for main-wing lift."
     },
     {
-      "level": "國中",
-      "objective": "能依比例關係解釋速度、翼面積與升力模型的變化，並辨認推力來自空氣動量改變。",
-      "prerequisites": "理解力、面積、速度、質量流率及平方比例的基本意義，能代入公式與使用 SI 單位。",
-      "lesson": "使用 L = ½ρV²SC_L 估算固定翼升力，並在其他量不變時比較速度平方、翼面積或升力係數的影響。用 T = ṁ(v_out − v_in) 說明螺旋槳加速空氣與反作用推力的關係。練習時要保留單位，並了解這些式子是簡化模型而非實機性能保證。",
-      "activity": "以兩組自訂的速度或質量流率代入公式，製作簡表比較升力或推力的相對變化，並說出保持不變的條件。",
-      "challenge": "若速度加倍而其他升力模型參數維持不變，推導升力變成原來幾倍，並指出現實流況可能令此比例關係失效的原因。"
+      "level": "Middle School",
+      "objective": "Can explain how changes in speed, wing area, and the lift model relate proportionally, and recognize that thrust comes from a change in air momentum.",
+      "prerequisites": "Understand the basic meanings of force, area, speed, mass flow rate, and square-law relationships; can substitute values into equations and use SI units.",
+      "lesson": "Use L = ½ρV²SC_L to estimate fixed-wing lift, and compare the effects of speed squared, wing area, or lift coefficient when other quantities remain constant. Use T = ṁ(v_out − v_in) to explain the relationship between a propeller accelerating air and the reaction thrust. Keep units in the calculations, and understand that these equations are simplified models, not guarantees of actual aircraft performance.",
+      "activity": "Substitute two sets of invented speed or mass-flow-rate values into the equations, make a simple table comparing the relative change in lift or thrust, and state which conditions are held constant.",
+      "challenge": "If speed doubles while all other parameters in the lift model remain constant, derive how many times the original lift the model predicts, and identify why real flow conditions may cause this proportional relationship to fail."
     },
     {
-      "level": "高中",
-      "objective": "能以代數整理與圖表呈現升力、動量推力及單軸姿態力矩模型，並檢查量綱是否一致。",
-      "prerequisites": "掌握代數移項、平方函數、向量方向、牛頓第二定律與基本圖表判讀。",
-      "lesson": "由升力式整理出 L 對 V² 的線性關係，並在參數固定時繪製概念圖；圖線斜率包含 ½ρSC_L。由推力式追蹤質量流率與速度增量的乘積，檢查單位為 N。最後以 M = Iα 將操縱面造成的合力矩連結到角加速度，但不把單軸近似誤當成完整飛行動力學。",
-      "activity": "建立一份自訂教學資料表，繪出升力對 V² 的圖，計算一個控制體推力與一個單軸角加速度，並逐項核對單位。",
-      "challenge": "比較同一升力模型在低速與高速區段的斜率意義，討論迎角改變造成 C_L 不再固定時，原圖的解讀會如何改變。"
+      "level": "High School",
+      "objective": "Can use algebra and graphs to present models of lift, momentum-based thrust, and single-axis attitude moments, and check dimensional consistency.",
+      "prerequisites": "Understand algebraic rearrangement, quadratic functions, vector directions, Newton's second law, and basic graph interpretation.",
+      "lesson": "Rearrange the lift equation to show a linear relationship between L and V², and sketch a conceptual graph with the parameters held constant; the slope of the line contains ½ρSC_L. In the thrust equation, track the product of mass flow rate and velocity change, and check that the units are N. Finally, use M = Iα to relate the net moment caused by the control surfaces to angular acceleration, without mistaking the single-axis approximation for complete flight dynamics.",
+      "activity": "Create an invented instructional data table, plot lift against V², calculate the thrust for one control volume and the angular acceleration for one single-axis model, and check the units for each quantity.",
+      "challenge": "Compare the meaning of the slope in the low-speed and high-speed regions of the same lift model. Discuss how the interpretation of the original graph changes when changes in angle of attack mean that C_L is no longer constant."
     },
     {
-      "level": "大學",
-      "objective": "能以向量與微積分觀點連結氣動力、力矩及姿態運動，並判定簡化模型適用範圍。",
-      "prerequisites": "具備微積分、向量力學、流體力學入門、剛體轉動及微分方程基礎。",
-      "lesson": "將升力模型理解為動壓與無因次升力係數的組合，並討論 C_L 隨迎角變化及失速附近非線性。從控制體動量守恆導出推力近似，辨識穩態、平均速度與軸向假設。進一步以三軸向量形式描述合力矩與角動量變化，說明 M = Iα 僅是固定主軸或局部單軸近似。",
-      "activity": "建立一個低複雜度的概念模型：以自訂 C_L(迎角) 曲線估算升力，對控制體作軸向動量收支，並比較單軸與多軸姿態方程的假設差異。",
-      "challenge": "提出一個使準定常升力假設失效的機動或流況，並說明需要新增哪些狀態量或耦合方程才可描述。"
+      "level": "University",
+      "objective": "Can use vector and calculus concepts to connect aerodynamic forces, moments, and attitude motion, and determine the applicability of simplified models.",
+      "prerequisites": "Have foundational knowledge of calculus, vector mechanics, introductory fluid mechanics, rigid-body rotation, and differential equations.",
+      "lesson": "Understand the lift model as a combination of dynamic pressure and a dimensionless lift coefficient, and discuss how C_L varies with angle of attack and becomes nonlinear near stall. Derive the thrust approximation from control-volume momentum conservation and identify its steady-flow, mean-velocity, and axial-flow assumptions. Then describe the net moment and change in angular momentum using three-axis vector form, explaining that M = Iα is only a fixed-axis or local single-axis approximation.",
+      "activity": "Build a low-complexity conceptual model: estimate lift using an invented C_L(angle of attack) curve, perform an axial momentum balance for a control volume, and compare the assumptions of single-axis and multi-axis attitude equations.",
+      "challenge": "Propose a maneuver or flow condition that invalidates the quasi-steady lift assumption, and explain which additional state variables or coupled equations would be needed to describe it."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次參數、數值方法及系統辨識思維評估高翼前拉式飛機各簡化模型的誤差來源。",
-      "prerequisites": "具備流體力學、飛行力學、數值分析、實驗設計與基本參數估計知識。",
-      "lesson": "使用雷諾數與馬赫數等無因次量判斷黏性與可壓縮效應是否可能影響升力係數模型，並以尺度分析比較動壓、重量與推力。可將三軸姿態模型線性化於明確的平衡狀態，辨識舵面輸入至角速度或姿態的動態響應。數值模型需檢查網格、時間步長、參數可識別性與量測雜訊，避免把資料擬合誤認為普遍定律。",
-      "activity": "用假想或經授權的教學資料進行參數敏感度分析，擬合簡化力矩響應，並報告模型殘差、適用狀態範圍及可能的系統偏差。",
-      "challenge": "設計一個可區分舵面效應與氣流擾動的系統辨識方案，說明輸入激勵、量測變數與避免混淆的方法。"
+      "level": "Graduate School",
+      "objective": "Can use dimensionless parameters, numerical methods, and system-identification concepts to assess sources of error in the simplified models of a high-wing, tractor-propeller aircraft.",
+      "prerequisites": "Have knowledge of fluid mechanics, flight mechanics, numerical analysis, experimental design, and basic parameter estimation.",
+      "lesson": "Use dimensionless quantities such as Reynolds number and Mach number to judge whether viscous and compressibility effects may influence the lift-coefficient model, and use scaling analysis to compare dynamic pressure, weight, and thrust. Linearize a three-axis attitude model about a clearly specified equilibrium state to identify the dynamic response from control-surface inputs to angular velocity or attitude. Numerical models should be checked for mesh and time-step sensitivity, parameter identifiability, and measurement noise, to avoid mistaking a data fit for a universal law.",
+      "activity": "Use hypothetical or authorized instructional data to conduct a parameter sensitivity analysis, fit a simplified moment response, and report model residuals, the applicable state range, and possible systematic biases.",
+      "challenge": "Design a system-identification approach that can distinguish control-surface effects from airflow disturbances, and explain the input excitation, measured variables, and methods for avoiding confounding."
     },
     {
-      "level": "博士",
-      "objective": "能界定超輕型固定翼飛行器氣動、推進與姿態耦合研究問題，提出可驗證模型及量化不確定度的方法。",
-      "prerequisites": "具備高階流體與飛行力學、實驗或計算流體方法，以及統計推論與不確定度傳播能力。",
-      "lesson": "可延伸研究高翼布局、螺旋槳尾流與主翼升力分布之耦合，或研究操縱面、尾翼與非定常氣流對姿態穩定的交互作用。研究者應把控制體推力、升力係數與剛體動力學置於可比較的階層模型中，明確區分可觀測量、待估參數與結構假設。可採風洞、受控地面量測或經驗證的計算方法交叉驗證，並報告校準、重複性、模型形式與量測不確定度；研究方向不限定唯一路徑。",
-      "activity": "提出一份研究計畫草案，定義可檢驗假說、控制變因、量測誤差預算、模型驗證資料及倫理與安全邊界，並規劃以獨立資料檢驗模型外推能力。",
-      "challenge": "選擇尾流—機翼耦合、跨軸姿態動態或非定常升力等方向之一，提出一項明確研究問題，設計可否證的實驗或數值驗證，並說明若結果不符模型將如何修正假設。"
+      "level": "Doctoral Level",
+      "objective": "Can define research problems involving the aerodynamic, propulsion, and attitude coupling of ultralight fixed-wing aircraft, and propose verifiable models and methods for quantifying uncertainty.",
+      "prerequisites": "Has advanced capabilities in fluid mechanics and flight dynamics, experimental or computational fluid methods, statistical inference, and uncertainty propagation.",
+      "lesson": "Research may be extended to examine the coupling between high-wing configurations, propeller wakes, and main-wing lift distribution, or the interactions of control surfaces, empennage, and unsteady airflow on attitude stability. Researchers should place control-volume thrust, lift coefficient, and rigid-body dynamics in a comparable hierarchical modeling framework, clearly distinguishing observable quantities, parameters to be estimated, and structural assumptions. Cross-validation may use wind tunnels, controlled ground measurements, or validated computational methods, with calibration, repeatability, model form, and measurement uncertainty reported; no single research path is prescribed.",
+      "activity": "Prepare a draft research plan that defines testable hypotheses, control variables, a measurement error budget, model validation data, and ethical and safety boundaries, and plans to test the model’s extrapolation capability using independent data.",
+      "challenge": "Choose one of the following areas—wake–wing coupling, cross-axis attitude dynamics, or unsteady lift—and propose a clearly defined research question. Design a falsifiable experiment or numerical validation, and explain how the assumptions would be revised if the results do not agree with the model."
     }
   ]
 }

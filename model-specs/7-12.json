@@ -1,15 +1,15 @@
 {
   "id": "7-12",
   "chapter": 7,
-  "chapterTitle": "個人機械",
-  "name": "人力飛機",
-  "detail": "以固定翼人力飛機為主題的概念工程教學模型。展示飛行員以雙腿踩踏、曲柄與鏈條傳遞動力，帶動大型推進螺旋槳；細長機身承載座艙，長展弦比機翼提供升力，尾翼負責縱向與方向穩定。八個零件以可辨識的功能群組呈現，方便檢視動力路徑與飛行控制關係。",
-  "modelFamily": "固定翼人力推進飛機（概念工程模型）",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Personal machines",
+  "name": "Human-Powered Aircraft",
+  "detail": "A conceptual engineering teaching model based on a fixed-wing human-powered aircraft. It shows the pilot pedaling with both legs, transmitting power through a crank and chain to drive a large propeller. A slender fuselage carries the cockpit, a high-aspect-ratio wing provides lift, and the tail surfaces provide longitudinal and directional stability. The eight components are presented in recognizable functional groups to make it easier to examine the power path and the relationship to flight control.",
+  "modelFamily": "Fixed-Wing Human-Powered Aircraft (Conceptual Engineering Model)",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "fuselage",
-      "label": "細長機身與座艙",
+      "label": "Slender Fuselage and Cockpit",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#D9E2E8",
-      "function": "承載飛行員、踏板傳動與尾部結構；座艙位於機翼前方附近，機身縱軸為飛機前進方向。"
+      "function": "Carries the pilot, pedal drive, and tail structure. The cockpit is located near the front of the wing, and the fuselage longitudinal axis points in the aircraft’s direction of travel."
     },
     {
       "id": "main_wing",
-      "label": "高展弦比主翼",
+      "label": "High-Aspect-Ratio Main Wing",
       "geometry": "wing",
       "position": [
         -0.25,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#4EA6C8",
-      "function": "左右展開的固定翼在向前飛行時使氣流偏轉並形成升力；翼面跨置於機身上方，並非由踩踏直接拍動。"
+      "function": "The fixed wings extend to both sides and deflect the airflow to generate lift during forward flight. They are mounted above the fuselage and do not flap directly in response to pedaling."
     },
     {
       "id": "tailplane",
-      "label": "水平尾翼",
+      "label": "Horizontal Stabilizer",
       "geometry": "wing",
       "position": [
         2.05,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#79B9D1",
-      "function": "位於機身後段，提供縱向穩定與俯仰控制所需的尾部氣動作用；模型以固定面示意其位置和功能。"
+      "function": "Located at the rear of the fuselage, it provides the tail aerodynamic effects needed for longitudinal stability and pitch control. The model uses a fixed surface to illustrate its location and function."
     },
     {
       "id": "vertical_fin",
-      "label": "垂直尾翼",
+      "label": "Vertical Stabilizer",
       "geometry": "panel",
       "position": [
         2.18,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#F2A65A",
-      "function": "安裝於尾部中線的垂直面，提供方向穩定並協助維持機頭朝向；不代表完整可動方向舵細節。"
+      "function": "A vertical surface installed along the tail centerline. It provides directional stability and helps keep the nose pointed in the intended direction; it does not represent the complete details of a movable rudder."
     },
     {
       "id": "pilot",
-      "label": "飛行員",
+      "label": "Pilot",
       "geometry": "capsule",
       "position": [
         -0.92,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#E7B15C",
-      "function": "提供人力輸入；飛行員坐於機身座艙，腿部連接踏板曲柄。外形為教學示意，不表現人體生物力學細節。"
+      "function": "Provides human-powered input. The pilot sits in the fuselage cockpit, with the legs connected to the pedal crank. The shape is illustrative and does not depict detailed human biomechanics."
     },
     {
       "id": "pedal_crank",
-      "label": "踏板與曲柄組",
+      "label": "Pedal and Crank Assembly",
       "geometry": "rod",
       "position": [
         -0.72,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#E06C4F",
-      "function": "飛行員反覆踩踏使曲柄繞橫向軸旋轉，將腿部肌肉輸出的力矩轉為連續旋轉輸入。"
+      "function": "The pilot pedals repeatedly, rotating the crank about a transverse axis and converting the force produced by the leg muscles into continuous rotational input."
     },
     {
       "id": "drive_chain",
-      "label": "鏈條傳動",
+      "label": "Chain Drive",
       "geometry": "belt",
       "position": [
         -0.08,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#59636B",
-      "function": "連接踏板曲柄與前部螺旋槳傳動軸，以張力傳遞旋轉；示意鏈傳動路徑，未指定齒比或實際尺寸。"
+      "function": "Connects the pedal crank to the front propeller drive shaft and transmits rotation through tension. It illustrates the chain-drive path without specifying a gear ratio or actual dimensions."
     },
     {
       "id": "propeller",
-      "label": "前置推進螺旋槳",
+      "label": "Tractor Propeller",
       "geometry": "propeller",
       "position": [
         -2.05,
@@ -181,37 +181,37 @@
         0
       ],
       "color": "#D9574F",
-      "function": "由鏈條傳動帶動旋轉，向後加速空氣以產生向前推力；安裝在機身前端，旋轉軸沿機身縱向。"
+      "function": "Driven by the chain drive, it rotates and accelerates air rearward to produce forward thrust. It is mounted at the front of the fuselage, with its axis of rotation aligned with the fuselage longitudinal axis."
     }
   ],
   "energyPath": [
-    "飛行員腿部肌肉輸出化學能，經踩踏施力於踏板。",
-    "踏板曲柄將往復踩踏轉換成繞橫向軸的旋轉力矩。",
-    "鏈條以張力傳遞旋轉，帶動前部螺旋槳傳動軸。",
-    "螺旋槳旋轉並向後推送空氣，空氣反作用形成向前推力。",
-    "飛機向前穿越空氣，主翼因氣流形成升力；尾翼協助保持穩定。"
+    "The pilot’s leg muscles provide chemical energy, which is applied to the pedals through pedaling.",
+    "The pedal crank converts the reciprocating pedaling motion into rotational torque about a transverse axis.",
+    "The chain transmits rotation through tension, driving the propeller shaft at the front.",
+    "The propeller rotates and pushes air rearward; the air’s reaction produces forward thrust.",
+    "The aircraft moves forward through the air, and airflow over the main wing generates lift; the tail surfaces help maintain stability."
   ],
-  "principle": "人力飛機不是靠人力直接產生升力，而是先以腿部踩踏提供功率，經曲柄與鏈條使螺旋槳加速空氣、產生向前推力。飛機前進後，主翼周圍的相對氣流形成升力；當升力足以平衡重量且推力克服阻力，飛機才能維持飛行。長展弦比機翼可在低速飛行中有效產生升力，尾翼則提供穩定。實際性能取決於翼型、結構重量、功率、氣流及操縱設計，本模型不提供可直接製造的工程尺寸。",
+  "principle": "A human-powered aircraft does not use human power to generate lift directly. Instead, pedaling with the legs provides power, which is transmitted through a crank and chain to make the propeller accelerate air and generate forward thrust. As the aircraft moves forward, the relative airflow around the main wing generates lift. The aircraft can maintain flight only when lift is sufficient to balance its weight and thrust overcomes drag. A high-aspect-ratio wing can generate lift efficiently at low speeds, while the tail surfaces provide stability. Actual performance depends on the airfoil, structural weight, power, airflow, and control design. This model does not provide engineering dimensions suitable for direct manufacture.",
   "animationStages": [
     {
-      "title": "踩踏輸入",
-      "explanation": "飛行員腿部對踏板施力，曲柄開始轉動；能量由人體肌肉輸出，而非由機翼拍動取得。",
+      "title": "Pedaling Input",
+      "explanation": "The pilot applies force to the pedals with the legs, starting the crank’s rotation. The energy comes from the body’s muscles, not from the wings flapping.",
       "activeParts": [
         "pilot",
         "pedal_crank"
       ]
     },
     {
-      "title": "鏈條傳動",
-      "explanation": "曲柄的旋轉透過鏈條傳至前端螺旋槳軸；鏈條傳遞旋轉而不自行產生能量。",
+      "title": "Chain Drive",
+      "explanation": "The crank’s rotation is transmitted through the chain to the propeller shaft at the front. The chain transmits rotation but does not generate energy itself.",
       "activeParts": [
         "pedal_crank",
         "drive_chain"
       ]
     },
     {
-      "title": "螺旋槳產生推力",
-      "explanation": "螺旋槳受傳動帶動旋轉並把空氣向後加速，反作用使飛機獲得向前推力。",
+      "title": "Propeller Generates Thrust",
+      "explanation": "The drive rotates the propeller, which accelerates air rearward; the reaction gives the aircraft forward thrust.",
       "activeParts": [
         "drive_chain",
         "propeller",
@@ -219,8 +219,8 @@
       ]
     },
     {
-      "title": "機翼升力與穩定飛行",
-      "explanation": "前進氣流掠過主翼形成升力；水平尾翼和垂直尾翼協助保持姿態與方向。升力並非由螺旋槳直接提供。",
+      "title": "Wing Lift and Stable Flight",
+      "explanation": "The oncoming airflow over the main wing generates lift. The horizontal and vertical stabilizers help maintain attitude and direction. Lift is not provided directly by the propeller.",
       "activeParts": [
         "main_wing",
         "tailplane",
@@ -275,175 +275,175 @@
     "propeller"
   ],
   "learningObjectives": [
-    "能依序指出飛行員、曲柄、鏈條與螺旋槳之間的動力傳遞關係。",
-    "能區分螺旋槳提供的向前推力與主翼在前進氣流中產生的升力。",
-    "能說明水平尾翼和垂直尾翼對飛機穩定性的不同作用。"
+    "Can identify, in sequence, the power transmission relationship between the pilot, crank, chain, and propeller.",
+    "Can distinguish the forward thrust provided by the propeller from the lift generated by the main wing in forward airflow.",
+    "Can explain the different roles of the horizontal and vertical stabilizers in aircraft stability."
   ],
-  "studyQuestion": "若飛行員持續踩踏、螺旋槳正常旋轉，但飛機尚未形成足夠的前進氣流，為什麼主翼仍不能單靠踩踏直接產生足夠升力？請依序說明動力傳遞、推力與升力的因果關係。",
-  "caveat": "本題以固定翼人力飛機的原理作概念工程模型，並非特定已存在機型的精確複製。零件配置與動作僅用來教學示意；未呈現翼型剖面、控制面、完整傳動細節或結構強度，也不可據此推斷可飛行性能、實際規格或製造方法。",
+  "studyQuestion": "If the pilot continues pedaling and the propeller rotates normally, but the aircraft has not yet developed sufficient forward airflow, why can the main wing still not generate sufficient lift from pedaling alone? Explain the causal sequence of power transmission, thrust, and lift.",
+  "caveat": "This question uses a fixed-wing human-powered aircraft as a conceptual engineering model; it is not an exact replica of any specific existing aircraft. The component arrangement and motion are for teaching illustration only. Airfoil cross-sections, control surfaces, complete drive details, and structural strength are not shown, and the model should not be used to infer flight performance, actual specifications, or manufacturing methods.",
   "mathCourse": {
     "id": "7-12",
-    "title": "人力飛機",
+    "title": "Human-Powered Aircraft",
     "equations": [
       {
-        "name": "曲柄旋轉功率",
+        "name": "Crank Rotational Power",
         "equation": "P = τω",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "曲柄輸入的機械功率",
+            "meaning": "Mechanical power input at the crank",
             "unit": "W"
           },
           {
             "symbol": "τ",
-            "meaning": "曲柄軸上的力矩",
+            "meaning": "Torque on the crankshaft",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "曲柄角速度",
+            "meaning": "Crank angular velocity",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "適用於軸上力矩與角速度可視為同一瞬間或穩定平均值的旋轉傳動；理想關係未計人體輸出波動、軸承與鏈條損失，且實際螺旋槳功率會小於上游輸入功率。",
+        "assumptions": "Applicable to rotary drives where torque and angular velocity on the shaft can be treated as values at the same instant or as steady averages. The ideal relationship does not account for fluctuations in human power output or losses in bearings and the chain, and actual propeller power will be lower than the upstream input power.",
         "workedExample": {
-          "question": "教學假設曲柄平均力矩為 8.0 N·m、角速度為 2.0 rad/s，輸入功率是多少？",
+          "question": "Assuming an average crank torque of 8.0 N·m and an angular velocity of 2.0 rad/s, what is the input power?",
           "steps": [
-            "使用 P = τω，將給定的力矩與角速度相乘。",
-            "P = 8.0 N·m × 2.0 rad/s = 16 N·m·rad/s；弧度視為無因次，故單位為 W。"
+            "Use P = τω and multiply the given torque by the angular velocity.",
+            "P = 8.0 N·m × 2.0 rad/s = 16 N·m·rad/s; radians are treated as dimensionless, so the unit is W."
           ],
-          "answer": "曲柄輸入功率為 16 W（教學假設值）。"
+          "answer": "The crank input power is 16 W (an assumed instructional value)."
         }
       },
       {
-        "name": "定常機翼升力模型",
+        "name": "Steady Wing Lift Model",
         "equation": "L = ½ρV²SC_L",
         "variables": [
           {
             "symbol": "L",
-            "meaning": "機翼升力",
+            "meaning": "Wing lift",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "空氣密度",
+            "meaning": "Air density",
             "unit": "kg/m³"
           },
           {
             "symbol": "V",
-            "meaning": "相對來流速度",
+            "meaning": "Relative airflow velocity",
             "unit": "m/s"
           },
           {
             "symbol": "S",
-            "meaning": "參考翼面積",
+            "meaning": "Reference wing area",
             "unit": "m²"
           },
           {
             "symbol": "C_L",
-            "meaning": "升力係數，依翼型與迎角等條件而定",
-            "unit": "1（無因次）"
+            "meaning": "Lift coefficient, depending on factors such as airfoil and angle of attack",
+            "unit": "1 (dimensionless)"
           }
         ],
-        "assumptions": "適用於可用代表性來流速度、密度及升力係數描述的氣流條件；係數會隨翼型、迎角與雷諾數改變。此模型不描述失速、強烈非定常流或翼身干擾，也不能單憑此式推斷特定飛機性能。",
+        "assumptions": "Applicable to airflow conditions that can be described using representative airflow velocity, density, and lift coefficient. The coefficient varies with the airfoil, angle of attack, and Reynolds number. This model does not describe stall, strongly unsteady flow, or wing–body interference, and this equation alone cannot be used to infer the performance of a specific aircraft.",
         "workedExample": {
-          "question": "假設教學用機翼的參考面積 S = 12 m²、空氣密度 ρ = 1.2 kg/m³、來流速度 V = 8.0 m/s、升力係數 C_L = 0.50，估算升力。",
+          "question": "Assume the instructional wing has a reference area S = 12 m², air density ρ = 1.2 kg/m³, airflow velocity V = 8.0 m/s, and lift coefficient C_L = 0.50. Estimate the lift.",
           "steps": [
-            "代入 L = ½ρV²SC_L：L = 0.5 × 1.2 kg/m³ × (8.0 m/s)² × 12 m² × 0.50。",
-            "先算 V² = 64 m²/s²，再相乘得 L = 230.4 kg·m/s² = 230.4 N。"
+            "Substitute into L = ½ρV²SC_L: L = 0.5 × 1.2 kg/m³ × (8.0 m/s)² × 12 m² × 0.50.",
+            "First calculate V² = 64 m²/s², then multiply to obtain L = 230.4 kg·m/s² = 230.4 N."
           ],
-          "answer": "估算升力為 230.4 N（僅為自訂教學數值下的模型結果）。"
+          "answer": "The estimated lift is 230.4 N (a model result based only on these chosen instructional values)."
         }
       },
       {
-        "name": "定常氣動阻力模型",
+        "name": "Steady Aerodynamic Drag Model",
         "equation": "D = ½ρV²SC_D",
         "variables": [
           {
             "symbol": "D",
-            "meaning": "氣動阻力大小",
+            "meaning": "Aerodynamic drag magnitude",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "空氣密度",
+            "meaning": "Air density",
             "unit": "kg/m³"
           },
           {
             "symbol": "V",
-            "meaning": "飛機相對空氣速度",
+            "meaning": "Aircraft speed relative to the air",
             "unit": "m/s"
           },
           {
             "symbol": "S",
-            "meaning": "阻力係數所採用的參考面積",
+            "meaning": "Reference area used for the drag coefficient",
             "unit": "m²"
           },
           {
             "symbol": "C_D",
-            "meaning": "阻力係數，依構形與流況而定",
-            "unit": "1（無因次）"
+            "meaning": "Drag coefficient, depending on configuration and flow conditions",
+            "unit": "1 (dimensionless)"
           }
         ],
-        "assumptions": "適用於以代表性速度及阻力係數近似氣動阻力的條件；C_D 會隨構形、迎角、雷諾數等改變。此式不包含地面阻力或傳動損失，亦非螺旋槳推力公式；定速水平飛行時才可在合力平衡下進一步比較推力與阻力。",
+        "assumptions": "Applicable when aerodynamic drag is approximated using a representative speed and drag coefficient; C_D varies with configuration, angle of attack, Reynolds number, and other factors. This equation does not include ground resistance or transmission losses, and it is not a propeller thrust equation. Only in steady, level flight can thrust and drag be compared further under the assumption of force balance.",
         "workedExample": {
-          "question": "假設教學情境中 ρ = 1.2 kg/m³、V = 8.0 m/s、參考面積 S = 12 m²、阻力係數 C_D = 0.040，估算阻力。",
+          "question": "Assume that in the instructional scenario ρ = 1.2 kg/m³, V = 8.0 m/s, reference area S = 12 m², and drag coefficient C_D = 0.040. Estimate the drag.",
           "steps": [
-            "代入 D = ½ρV²SC_D：D = 0.5 × 1.2 kg/m³ × (8.0 m/s)² × 12 m² × 0.040。",
-            "計算 0.5 × 1.2 × 64 × 12 × 0.040 = 18.432，量綱化簡為 kg·m/s²。"
+            "Substitute into D = ½ρV²SC_D: D = 0.5 × 1.2 kg/m³ × (8.0 m/s)² × 12 m² × 0.040.",
+            "Calculate 0.5 × 1.2 × 64 × 12 × 0.040 = 18.432; the dimensions simplify to kg·m/s²."
           ],
-          "answer": "估算氣動阻力為 18.432 N（自訂教學例，不代表實機）。"
+          "answer": "The estimated aerodynamic drag is 18.432 N (a chosen instructional example, not representative of an actual aircraft)."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能用觀察描述踩踏、曲柄、鏈條、螺旋槳、前進氣流與機翼升力的先後關係，並區分推力和升力。",
-        "prerequisites": "具備推、拉、轉動與物體受力等生活經驗即可。",
-        "lesson": "觀察模型零件，沿著飛行員、踏板曲柄、鏈條到前置螺旋槳指出能量傳遞路徑。螺旋槳把空氣向後推，飛機因此向前；前進氣流掠過固定主翼才形成升力，機翼不是由踩踏直接拍動。水平尾翼和垂直尾翼位於後方，分別協助縱向與方向穩定。",
-        "activity": "用手指依序指認八個功能零件，再以箭頭卡片標出動力傳遞、向後氣流、向前推力及向上升力。",
-        "challenge": "若鏈條斷開但機翼仍完整，請用因果順序說明為何螺旋槳不再由踩踏帶動，且不能把機翼升力當成推進力。"
+        "level": "Elementary School",
+        "objective": "Use observations to describe the sequence connecting pedaling, the crank, chain, propeller, forward airflow, and wing lift, and distinguish thrust from lift.",
+        "prerequisites": "Everyday experience with pushing, pulling, turning, and forces acting on objects is sufficient.",
+        "lesson": "Observe the model components and trace the energy-transfer path from the pilot through the pedal crank and chain to the front-mounted propeller. The propeller pushes air backward, causing the aircraft to move forward; lift is generated only when the forward airflow passes over the fixed main wing. The wing is not flapped directly by pedaling. The horizontal and vertical tail surfaces are at the rear and help with longitudinal and directional stability, respectively.",
+        "activity": "Point to eight functional components in sequence, then use arrow cards to indicate power transmission, backward airflow, forward thrust, and upward lift.",
+        "challenge": "If the chain breaks while the wing remains intact, explain in causal order why pedaling no longer drives the propeller, and why wing lift should not be treated as thrust."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與簡單代入說明曲柄功率、氣流速度和升力或阻力大小之間的關係。",
-        "prerequisites": "理解力、面積、速度及功率的基本概念，能代入簡單公式並使用 SI 單位。",
-        "lesson": "從 P = τω 認識力矩或轉速增加時，在另一量不變的條件下功率如何變化。用 L = ½ρV²SC_L 與 D = ½ρV²SC_D 比較升力和阻力的共同速度平方項，理解速度加倍時模型中的氣動力增為四倍。這些比例是在其他條件與係數不變的簡化比較，真實係數可能隨流況改變。",
-        "activity": "以自訂的 ρ、S、C_L 和兩個來流速度計算升力，製作速度與升力的表格，並標明其餘條件固定。",
-        "challenge": "說明即使提高踩踏功率也不代表機翼立刻有足夠升力，並指出推進建立速度與機翼受流是不同的因果環節。"
+        "level": "Middle School",
+        "objective": "Use proportional reasoning and simple substitution to explain the relationships between crank power, airflow velocity, and the magnitude of lift or drag.",
+        "prerequisites": "Understand the basic concepts of force, area, velocity, and power; substitute values into simple equations and use SI units.",
+        "lesson": "Use P = τω to understand how power changes when torque or rotational speed increases, with the other quantity held constant. Compare the shared squared-velocity term in L = ½ρV²SC_L and D = ½ρV²SC_D to understand that doubling the speed makes the aerodynamic force four times as large in the model. These proportional comparisons assume the other conditions and coefficients remain constant; actual coefficients may change with flow conditions.",
+        "activity": "Choose values for ρ, S, and C_L, calculate lift at two airflow velocities, and create a table of velocity and lift, stating that the other conditions are held constant.",
+        "challenge": "Explain why increasing pedaling power does not mean the wing immediately has sufficient lift, and identify the establishment of speed through propulsion and airflow over the wing as distinct causal steps."
       },
       {
-        "level": "高中",
-        "objective": "能整理升力與阻力方程的變數、單位和假設，並用代數及圖表分析速度或係數變化。",
-        "prerequisites": "能操作平方、比例、代數式重排與座標圖，並理解力的 SI 單位。",
-        "lesson": "由動壓形式 ½ρV² 解讀空氣密度與速度對氣動力的影響，再用面積及無因次係數完成升力與阻力模型。整理 P = τω 的量綱，確認 N·m·rad/s 可化為 W。繪製固定係數下的氣動力對速度平方圖，並討論迎角、翼型或構形改變會使係數不再固定。",
-        "activity": "建立試算表，對自訂速度逐點計算 L 與 D，繪製 L–V² 與 D–V² 圖，並以不同係數情境比較斜率。",
-        "challenge": "在假設定常水平飛行且縱向加速度可忽略時，推論推力需與阻力平衡；指出此條件不代表已知人力飛機的實際可達速度。"
+        "level": "High School",
+        "objective": "Organize the variables, units, and assumptions in the lift and drag equations, and use algebra and graphs to analyze changes in velocity or coefficients.",
+        "prerequisites": "Be able to work with squares, proportional relationships, algebraic rearrangement, and coordinate graphs, and understand SI units of force.",
+        "lesson": "Interpret the effects of air density and velocity on aerodynamic force using the dynamic pressure term ½ρV², then use area and dimensionless coefficients to form lift and drag models. Check the dimensions of P = τω and confirm that N·m·rad/s can be reduced to W. Plot aerodynamic force against velocity squared for fixed coefficients, and discuss how changes in angle of attack, airfoil, or configuration mean that the coefficients are no longer fixed.",
+        "activity": "Create a spreadsheet to calculate L and D at selected velocities, plot L–V² and D–V² graphs, and compare slopes under different coefficient scenarios.",
+        "challenge": "Assuming steady, level flight and negligible longitudinal acceleration, infer that thrust must balance drag; point out that this condition does not establish the actual attainable speed of a human-powered aircraft."
       },
       {
-        "level": "大學",
-        "objective": "能以向量受力平衡、微積分與工程模型連結人力輸入、定常飛行氣動力及穩定性限制。",
-        "prerequisites": "具備微積分、牛頓運動定律、向量分解及基本流體力學概念。",
-        "lesson": "將飛機的平動寫成向量形式 ΣF = ma，區分垂直方向升力與重量、縱向推力與阻力，並在定常水平情況化為方向分量平衡。以 P = τω 連結旋轉輸入功率，但須另外考慮傳動效率及螺旋槳將軸功率轉成推力的過程；本組公式未直接給出推力。討論尾翼對姿態穩定的力矩作用時，辨認本概念模型並未提供足以計算力矩的幾何與氣動資料。",
-        "activity": "建立一個參數化的簡化飛行受力模型，使用自訂數值掃描速度和升力係數，繪出垂直合力及縱向合力，不把假設結果冒充實機數據。",
-        "challenge": "提出加入推進效率、質量及俯仰力矩所需的額外狀態量與方程，說明僅有升力和阻力公式為何不足以預測完整飛行軌跡。"
+        "level": "University",
+        "objective": "Connect human power input, steady-flight aerodynamics, and stability constraints using vector force balance, calculus, and engineering models.",
+        "prerequisites": "Prerequisites: calculus, Newton’s laws of motion, vector decomposition, and basic fluid mechanics.",
+        "lesson": "Write the aircraft’s translational motion in vector form as ΣF = ma. Distinguish lift and weight in the vertical direction from thrust and drag in the longitudinal direction, and reduce these to component force balances for steady, level flight. Relate rotational input power using P = τω, while accounting separately for transmission efficiency and the process by which the propeller converts shaft power into thrust; the formulas in this set do not directly provide thrust. When discussing the tail’s contribution to attitude stability through moments, recognize that this conceptual model does not provide enough geometric and aerodynamic data to calculate those moments.",
+        "activity": "Build a parameterized, simplified flight force model; sweep through selected speeds and lift coefficients, and plot vertical and longitudinal resultant forces. Do not present assumed results as actual aircraft data.",
+        "challenge": "Identify the additional state variables and equations needed to include propulsion efficiency, mass, and pitching moment, and explain why lift and drag equations alone are insufficient to predict a complete flight trajectory."
       },
       {
-        "level": "研究所",
-        "objective": "能評估模型尺度效應與參數可辨識性，並用無因次分析、數值方法及系統辨識檢驗簡化假設。",
-        "prerequisites": "具備流體力學、數值計算、實驗設計及基本統計推論能力。",
-        "lesson": "以雷諾數等無因次量檢視模型與實際飛行條件是否具有可比性，並說明升力、阻力係數不是跨流況固定常數。以數值方法求解簡化縱向運動方程時，分別標示未知推力模型、傳動效率及氣動係數，不以方程缺項填入虛構參數。使用輸入功率與速度或力的觀測資料進行系統辨識，檢查不同參數組合是否造成相似輸出。",
-        "activity": "設計一個概念性風洞或桌上資料分析方案，建立測量量、無因次比較量、數值求解步驟及參數敏感度表，並標註概念模型不能直接製造或試飛。",
-        "challenge": "分析由少量速度與功率資料同時估計阻力係數及傳動效率時的不可辨識風險，提出能區分兩者的額外觀測或受控比較。"
+        "level": "Graduate School",
+        "objective": "Evaluate model scale effects and parameter identifiability, and use dimensional analysis, numerical methods, and system identification to test simplifying assumptions.",
+        "prerequisites": "Prerequisites: fluid mechanics, numerical computation, experimental design, and basic statistical inference.",
+        "lesson": "Use dimensionless quantities such as Reynolds number to assess whether the model and actual flight conditions are comparable, and explain that lift and drag coefficients are not constant across flow conditions. When solving simplified longitudinal equations of motion numerically, identify the unknown thrust model, transmission efficiency, and aerodynamic coefficients separately; do not fill in missing terms with invented parameters. Use observations of input power and velocity or force for system identification, and check whether different parameter combinations produce similar outputs.",
+        "activity": "Design a conceptual wind-tunnel or desktop data-analysis plan. Define the measured quantities, dimensionless comparison quantities, numerical solution steps, and parameter-sensitivity table, and note that the conceptual model cannot be built or flight-tested directly.",
+        "challenge": "Analyze the risk of non-identifiability when estimating drag coefficient and transmission efficiency simultaneously from a small amount of speed and power data, and propose additional observations or controlled comparisons that could distinguish between them."
       },
       {
-        "level": "博士",
-        "objective": "能界定人力飛機概念模型中的開放研究問題，提出可驗證的實驗或計算設計，量化不確定度並討論研究路徑選擇。",
-        "prerequisites": "具備進階氣動力學、實驗或計算流體力學、統計不確定度分析與研究倫理能力。",
-        "lesson": "可延伸探討低雷諾數下升阻係數的可遷移性、踩踏功率波動與螺旋槳非定常入流的耦合，或長展弦比機翼與尾翼穩定性的多尺度建模；這些是可選研究方向而非唯一課程路徑。對選定問題先定義可否證假說、量測量與模型邊界，再以校準資料比較模型預測及觀測殘差。以誤差傳播或機率方法報告參數區間，並區分概念模型所知、未知與不可由現有零件示意推得的量。",
-        "activity": "撰寫一頁研究計畫，選擇風洞量測、受控縮尺試驗或數值模擬之一，列出基準模型、驗證資料、重複測量、不確定度來源及安全審查項目。",
-        "challenge": "提出一個可獨立驗證的研究問題，說明若量測結果偏離升阻模型，如何區分係數變化、入流非均勻、量測偏差與模型結構不足，並設計後續實驗更新模型。"
+        "level": "Doctoral Level",
+        "objective": "Can define open research questions in a human-powered aircraft conceptual model, propose verifiable experimental or computational designs, quantify uncertainty, and discuss the choice of research approach.",
+        "prerequisites": "Demonstrates advanced capabilities in aerodynamics, experimental or computational fluid dynamics, statistical uncertainty analysis, and research ethics.",
+        "lesson": "Possible extensions include investigating the transferability of lift and drag coefficients at low Reynolds numbers; the coupling of pedaling-power fluctuations and unsteady propeller inflow; or multiscale modeling of high-aspect-ratio wings and tail stability. These are optional research directions, not the only course pathway. For a selected problem, first define a falsifiable hypothesis, measured quantities, and model boundaries, then compare model predictions against calibrated data and observed residuals. Report parameter ranges using error propagation or probabilistic methods, and distinguish what is known, unknown, and cannot be inferred from the existing conceptual model and component schematics.",
+        "activity": "Write a one-page research proposal selecting one of the following: wind-tunnel measurements, controlled scale-model testing, or numerical simulation. List the baseline model, validation data, repeated measurements, sources of uncertainty, and safety review items.",
+        "challenge": "Propose an independently verifiable research question. Explain how, if measurements deviate from the lift-and-drag model, you would distinguish changes in coefficients, nonuniform inflow, measurement bias, and inadequate model structure, and design follow-up experiments to update the model."
       }
     ]
   }

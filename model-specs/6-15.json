@@ -1,15 +1,15 @@
 {
   "id": "6-15",
   "chapter": 6,
-  "chapterTitle": "戰爭機械",
-  "name": "雷射武器",
-  "detail": "以非功能性概念工程外觀模型呈現定向能系統的外部模組關係：承載底座、能源介面、隔離外殼、抽象光學艙、感測窗、熱管理面板及狀態指示等。所有內部核心均以封閉外殼或抽象面板表示；不呈現可組裝光路、發射機構、瞄準程序或操作方式。模型用於討論能量轉換、熱管理、感測與安全隔離等一般系統概念，不代表可工作的武器或實際服役裝備。",
-  "modelFamily": "定向能系統外觀與安全管理概念模型",
-  "designStatus": "安全示意模型",
+  "chapterTitle": "War machinery",
+  "name": "Laser weapon",
+  "detail": "Presenting the external module relationships of a directed-energy system as a nonfunctional conceptual engineering appearance model: a support base, energy interface, isolation enclosure, abstract optical compartment, sensor window, thermal-management panels, and status indicators. All internal core components are represented by a sealed enclosure or abstract panels; no assembleable optical path, emission mechanism, aiming procedure, or operating method is shown. The model is intended for discussing general system concepts such as energy conversion, thermal management, sensing, and safety isolation; it does not represent a functional weapon or actual fielded equipment.",
+  "modelFamily": "Appearance and Safety-Management Concept Model of a Directed-Energy System",
+  "designStatus": "Safety Schematic Model",
   "parts": [
     {
       "id": "mount",
-      "label": "承載基座",
+      "label": "Support Base",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#4D5966",
-      "function": "以穩定承載平台的抽象外形表達整體支撐與載具介面；不含可操作的轉向或瞄準機構。"
+      "function": "An abstract form representing an overall support structure and vehicle interface on a stable load-bearing platform; it contains no operable steering or aiming mechanism."
     },
     {
       "id": "power_unit",
-      "label": "能源介面艙",
+      "label": "Energy Interface Compartment",
       "geometry": "box",
       "position": [
         -0.85,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#287A78",
-      "function": "以封閉模組表示系統需要外部能源供應與電力管理；不呈現能源電路、容量或接線細節。"
+      "function": "A sealed module represents the system’s need for an external energy supply and power management; no energy circuits, capacity, or wiring details are shown."
     },
     {
       "id": "isolation_shell",
-      "label": "隔離防護外殼",
+      "label": "Protective Isolation Enclosure",
       "geometry": "hull",
       "position": [
         0.15,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#697889",
-      "function": "覆罩抽象內部模組，呈現隔離、遮蔽與環境防護的系統層級角色；外殼不可拆解為功能性武器內構。"
+      "function": "Covers abstract internal modules to illustrate the enclosure’s system-level role in isolation, shielding, and environmental protection; the enclosure cannot be disassembled to reveal functional weapon internals."
     },
     {
       "id": "optical_bay",
-      "label": "封閉光學艙示意",
+      "label": "Sealed Optical Compartment Demonstration",
       "geometry": "cylinder",
       "position": [
         1.2,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#B08D57",
-      "function": "以封閉筒形外觀代表概念性的光學模組區域；不顯示透鏡排列、光路、增益介質或發射細節。"
+      "function": "A sealed cylindrical form represents a conceptual optical-module region; lens arrangement, optical path, gain medium, and emission details are not shown."
     },
     {
       "id": "sensor_window",
-      "label": "感測窗",
+      "label": "Sensor Window",
       "geometry": "disc",
       "position": [
         1.55,
@@ -115,11 +115,11 @@
         0.2
       ],
       "color": "#56A6B5",
-      "function": "以不透明的示意窗表示環境感測器的外部介面，僅說明感測資訊可供系統監控；不提供瞄準或追蹤功能。"
+      "function": "An opaque demonstration window represents the external interface for environmental sensors and only indicates that sensing information may be used for system monitoring; it does not provide aiming or tracking functionality."
     },
     {
       "id": "thermal_panels",
-      "label": "熱管理面板",
+      "label": "Thermal-Management Panel",
       "geometry": "panel",
       "position": [
         -0.1,
@@ -137,11 +137,11 @@
         1.15
       ],
       "color": "#B85F43",
-      "function": "以外露面板抽象呈現設備運作時需管理廢熱的一般工程需求；不展示冷卻迴路、流量或性能參數。"
+      "function": "An exposed panel abstractly represents the general engineering need to manage waste heat during equipment operation; no cooling loop, flow rate, or performance parameters are shown."
     },
     {
       "id": "status_beacon",
-      "label": "狀態指示器",
+      "label": "Status Indicator",
       "geometry": "sphere",
       "position": [
         -0.85,
@@ -159,11 +159,11 @@
         0.85
       ],
       "color": "#E5B94E",
-      "function": "以單一色點示意系統狀態回饋與安全監看，不代表武器待發、鎖定或發射狀態。"
+      "function": "A single colored dot demonstrates system-status feedback and safety monitoring; it does not indicate that a weapon is ready to fire, locked on, or firing."
     },
     {
       "id": "service_panel",
-      "label": "封閉檢修隔板",
+      "label": "Sealed Service Partition",
       "geometry": "panel",
       "position": [
         0.25,
@@ -181,45 +181,45 @@
         -1.15
       ],
       "color": "#8A6E91",
-      "function": "以封閉隔板標示檢修與隔離邊界，幫助辨識外殼分區；不提供拆裝、接觸內部或維護步驟。"
+      "function": "A sealed partition marks the service and isolation boundary, helping identify enclosure zones; no disassembly, access to internal components, or maintenance steps are provided."
     }
   ],
   "energyPath": [
-    "外部能源介面（抽象）→能源介面艙：表示系統依賴外部供能，不指定電源種類、規格或連接方法。",
-    "能源介面艙→封閉光學艙示意：概念上以受控能源供應支援能量轉換模組；內部轉換與光路刻意不具象化。",
-    "封閉光學艙示意→外部環境（概念）：僅以示意方向表示定向能系統的類別概念，不生成光束或可操作發射效果。",
-    "設備熱量→熱管理面板→周遭環境：表示能量轉換伴隨廢熱，需由一般熱管理設計處理。",
-    "感測窗→狀態指示器：抽象表示感測與監控資訊可形成狀態回饋，不包含目標識別、瞄準或導引流程。"
+    "External energy interface (abstract) → Energy interface compartment: indicates that the system depends on an external power supply, without specifying the power source type, specifications, or connection method.",
+    "Energy interface compartment → Sealed optical compartment demonstration: conceptually, a controlled energy supply supports the energy-conversion module; internal conversion and optical paths are deliberately left abstract.",
+    "Sealed optical compartment demonstration → External environment (conceptual): an illustrative direction only, indicating the category concept of a directed-energy system; no beam or operable emission effect is generated.",
+    "Equipment heat → Thermal-management panel → Surrounding environment: indicates that energy conversion produces waste heat, which must be handled by general thermal-management design.",
+    "Sensor window → Status indicator: abstractly represents how sensing and monitoring information can provide status feedback; it does not include target identification, aiming, or guidance processes."
   ],
-  "principle": "雷射是受激輻射所形成的定向光學能量；工程系統概念上需有能源供應、能量轉換區、光學界面、熱管理、感測監控與結構防護等互相依存的功能區。此模型僅說明一般系統工程因果：能源供應使能量轉換成為可能，轉換過程伴隨熱負荷，感測與狀態監控提供系統層級回饋，而外殼與隔離界面管理環境及人員安全。模型不呈現可實作的雷射器內部結構、光路、輸出能力、發射操作或瞄準方法，亦不宣稱代表已存在的特定武器。",
+  "principle": "A laser is directed optical energy produced by stimulated emission. At a conceptual level, an engineering system requires interdependent functional zones for energy supply, energy conversion, optical interfaces, thermal management, sensor monitoring, and structural protection. This model illustrates only general systems-engineering cause and effect: energy supply enables energy conversion; the conversion process produces a thermal load; sensing and status monitoring provide system-level feedback; and the enclosure and isolation interfaces manage environmental and personnel safety. The model does not show implementable internal laser structure, optical paths, output capability, emission operation, or aiming methods, nor does it claim to represent any specific existing weapon.",
   "animationStages": [
     {
-      "title": "外部供能概念",
-      "explanation": "以能源介面艙緩慢脈動表示系統概念上需要能源輸入；狀態指示器顯示一般監控回饋，並非啟動指令。",
+      "title": "External Power Supply Concept",
+      "explanation": "A gentle pulse in the energy interface compartment indicates that the system conceptually requires an energy input; the status indicator shows general monitoring feedback, not an activation command.",
       "activeParts": [
         "power_unit",
         "status_beacon"
       ]
     },
     {
-      "title": "封閉模組能量轉換示意",
-      "explanation": "封閉光學艙以低幅度明暗脈動代表抽象的能量轉換階段，不顯示光束、內部光路或發射動作。",
+      "title": "Sealed-Module Energy Conversion Demonstration",
+      "explanation": "Low-amplitude changes in brightness in the sealed optical compartment represent an abstract energy-conversion stage; no beam, internal optical path, or emission action is shown.",
       "activeParts": [
         "optical_bay",
         "isolation_shell"
       ]
     },
     {
-      "title": "熱負荷管理",
-      "explanation": "熱管理面板作柔和脈動，表達能量轉換伴隨廢熱、需透過一般熱管理概念排散；不模擬冷卻流路或數值。",
+      "title": "Thermal-Load Management",
+      "explanation": "The thermal-management panel pulses gently to express that energy conversion produces waste heat, which must be dissipated using general thermal-management concepts; no cooling flow path or numerical values are simulated.",
       "activeParts": [
         "thermal_panels",
         "power_unit"
       ]
     },
     {
-      "title": "監控與安全隔離",
-      "explanation": "感測窗與狀態指示器以交替微光表示外部感測資訊與狀態監看；防護外殼保持封閉，流程不進入瞄準或武器操作。",
+      "title": "Monitoring and Safety Isolation",
+      "explanation": "The sensor window and status indicator glow alternately to represent external sensing information and status monitoring; the protective enclosure remains sealed, and the sequence does not involve aiming or weapon operation.",
       "activeParts": [
         "sensor_window",
         "status_beacon",
@@ -285,180 +285,180 @@
     "service_panel"
   ],
   "learningObjectives": [
-    "辨認定向能概念系統中承載、供能、隔離防護、感測監控及熱管理等不同功能分區。",
-    "說明能量轉換與廢熱之間的因果關係，並理解系統安全管理需跨越外殼、感測與狀態回饋。",
-    "區分教育性概念模型與可運作武器：指出本模型省略內部光路、發射、瞄準與操作資訊。"
+    "Identify the different functional zones in a conceptual directed-energy system, including support, power supply, protective isolation, sensor monitoring, and thermal management.",
+    "Explain the causal relationship between energy conversion and waste heat, and understand that system safety management spans the enclosure, sensing, and status feedback.",
+    "Distinguish an educational concept model from a functional weapon: identify the internal optical paths, emission, aiming, and operating information omitted from this model."
   ],
-  "studyQuestion": "若概念系統的能源輸入增加，為何不能只考慮能量轉換模組，而還必須同時檢視熱管理、外殼隔離與狀態監控？請依模型中的零件說明因果關係，並指出哪些內容仍屬刻意省略。",
-  "caveat": "本件為安全示意模型，僅供教育用途的外觀與一般系統工程概念展示；不是可工作的雷射武器，也不代表特定實物、已服役設計或經驗證的工程配置。內部模組、光路、輸出、發射、瞄準、導引、操作與製造資訊均不提供；零件位置與比例僅供視覺示意，不是裝配尺寸或工程參數。",
+  "studyQuestion": "If the energy input to a conceptual system increases, why is it not enough to consider only the energy-conversion module, and why must thermal management, enclosure isolation, and status monitoring also be examined? Explain the causal relationships using the model’s components, and identify which content remains deliberately omitted.",
+  "caveat": "This is a safety demonstration model, intended solely to present an appearance and general systems-engineering concepts for educational purposes; it is not a functional laser weapon and does not represent a specific real object, fielded design, or validated engineering configuration. No information on internal modules, optical paths, output, emission, aiming, guidance, operation, or manufacturing is provided; component positions and proportions are for visual illustration only and are not assembly dimensions or engineering parameters.",
   "mathCourse": {
     "id": "6-15",
-    "title": "雷射武器（安全示意模型：定向能系統的能量、熱管理與安全監控概念）",
+    "title": "Laser weapon (safety schematic model: energy, thermal management, and safety monitoring concepts for a directed-energy system)",
     "equations": [
       {
-        "name": "能量轉換效率與廢熱率",
-        "equation": "η = P_useful / P_in；P_waste = P_in − P_useful = (1 − η)P_in",
+        "name": "Energy conversion efficiency and waste heat rate",
+        "equation": "η = P_useful / P_in;P_waste = P_in − P_useful = (1 − η)P_in",
         "variables": [
           {
             "symbol": "η",
-            "meaning": "概念性有用能量轉換效率（無因次）",
+            "meaning": "Conceptual useful-energy conversion efficiency (dimensionless)",
             "unit": "1"
           },
           {
             "symbol": "P_in",
-            "meaning": "系統抽象能量轉換區的輸入功率",
+            "meaning": "Input power to the system’s abstract energy-conversion zone",
             "unit": "W"
           },
           {
             "symbol": "P_useful",
-            "meaning": "轉換後有用能量流率的抽象表示，不指涉武器輸出或效能",
+            "meaning": "Abstract representation of the converted useful-energy flow rate; does not refer to weapon output or performance",
             "unit": "W"
           },
           {
             "symbol": "P_waste",
-            "meaning": "以熱等形式散失的功率估算",
+            "meaning": "Estimated power dissipated as heat or in other forms",
             "unit": "W"
           }
         ],
-        "assumptions": "採穩態、能量守恆的簡化帳目，η介於0與1且把其他損失合併為廢熱；短暫儲能變化、非熱損失或多個能量流未納入時，不能把全部差額當作單一熱管理面板的實際負荷。本式只作一般系統工程教學，不描述雷射輸出、武器能力或實機參數。",
+        "assumptions": "A simplified steady-state energy balance assumes conservation of energy, with η between 0 and 1 and all other losses grouped as waste heat. If transient energy storage changes, non-thermal losses, or multiple energy flows are not included, the entire difference cannot be treated as the actual load on a single thermal-management panel. This equation is for general systems-engineering instruction only; it does not describe laser output, weapon capability, or real equipment parameters.",
         "workedExample": {
-          "question": "假設某抽象能量轉換示例輸入功率為 120 W，概念效率取 0.25，依簡化能量帳目估算有用能量流率與廢熱功率。",
+          "question": "Suppose an abstract energy-conversion example has an input power of 120 W and a conceptual efficiency of 0.25. Estimate the useful-energy flow rate and waste heat power using the simplified energy balance.",
           "steps": [
-            "代入 P_useful = ηP_in = 0.25 × 120 W = 30 W。",
-            "由能量平衡得 P_waste = 120 W − 30 W = 90 W。"
+            "Substitute P_useful = ηP_in = 0.25 × 120 W = 30 W.",
+            "From the energy balance, P_waste = 120 W − 30 W = 90 W."
           ],
-          "answer": "此自訂教學例的有用能量流率為 30 W，廢熱估算為 90 W；數值不是任何真實設備性能。"
+          "answer": "In this custom instructional example, the useful-energy flow rate is 30 W and the estimated waste heat is 90 W; these values are not the performance of any real equipment."
         }
       },
       {
-        "name": "集中熱容的瞬態能量平衡",
+        "name": "Transient energy balance for a lumped thermal capacitance",
         "equation": "C_th · dT/dt = P_waste − Q̇_out",
         "variables": [
           {
             "symbol": "C_th",
-            "meaning": "所選整體或等效部件的熱容",
+            "meaning": "Thermal capacitance of the selected assembly or equivalent component",
             "unit": "J/K"
           },
           {
             "symbol": "T",
-            "meaning": "該等效熱節點的溫度",
+            "meaning": "Temperature of the equivalent thermal node",
             "unit": "K"
           },
           {
             "symbol": "t",
-            "meaning": "時間",
+            "meaning": "Time",
             "unit": "s"
           },
           {
             "symbol": "Q̇_out",
-            "meaning": "由該熱節點移出的熱功率",
+            "meaning": "Thermal power removed from the thermal node",
             "unit": "W"
           },
           {
             "symbol": "P_waste",
-            "meaning": "進入該熱節點的廢熱功率估算",
+            "meaning": "Estimated waste heat entering the thermal node",
             "unit": "W"
           }
         ],
-        "assumptions": "假設單一集中熱節點、熱容近似固定且沒有相變，並以輸入廢熱減去散熱表示內能變化；空間溫度差很大、熱容隨溫度變化、接觸熱阻重要或存在多條未建模熱路時，單節點近似會失效。此為熱管理教學模型，不涉及任何發射或操作條件。",
+        "assumptions": "Assumes a single lumped thermal node, approximately constant thermal capacitance, and no phase change; the change in internal energy is represented as waste heat input minus heat dissipation. The single-node approximation breaks down when spatial temperature differences are large, thermal capacitance varies with temperature, contact thermal resistance is significant, or multiple unmodeled heat paths are present. This is an instructional thermal-management model and does not involve any emission or operating conditions.",
         "workedExample": {
-          "question": "假設一個抽象熱節點的 C_th = 240 J/K，短時間內吸收廢熱 18 W、移出熱量 6 W，估算溫度上升率。",
+          "question": "Suppose an abstract thermal node has C_th = 240 J/K, absorbs 18 W of waste heat, and removes 6 W of heat over a short interval. Estimate the rate of temperature increase.",
           "steps": [
-            "淨熱功率為 18 W − 6 W = 12 W。",
-            "由 dT/dt = 12 J/s ÷ 240 J/K = 0.05 K/s。"
+            "The net heat power is 18 W − 6 W = 12 W.",
+            "From dT/dt = 12 J/s ÷ 240 J/K = 0.05 K/s."
           ],
-          "answer": "此自訂示例的初始溫度上升率為 0.05 K/s；它是理想集中參數估算，不代表實際裝置溫升。"
+          "answer": "The initial rate of temperature increase in this custom example is 0.05 K/s. This is an ideal lumped-parameter estimate and does not represent the temperature rise of an actual device."
         }
       },
       {
-        "name": "牛頓冷卻的對流散熱模型",
+        "name": "Convective heat-transfer model based on Newton’s law of cooling",
         "equation": "Q̇_conv = hA(T_s − T_∞)",
         "variables": [
           {
             "symbol": "Q̇_conv",
-            "meaning": "由表面對流移出的熱功率",
+            "meaning": "Thermal power removed by convection from the surface",
             "unit": "W"
           },
           {
             "symbol": "h",
-            "meaning": "表面與周遭流體間的對流熱傳係數",
+            "meaning": "Convective heat-transfer coefficient between the surface and the surrounding fluid",
             "unit": "W/(m²·K)"
           },
           {
             "symbol": "A",
-            "meaning": "參與對流的表面積",
+            "meaning": "Surface area participating in convection",
             "unit": "m²"
           },
           {
             "symbol": "T_s",
-            "meaning": "表面溫度",
+            "meaning": "Surface temperature",
             "unit": "K"
           },
           {
             "symbol": "T_∞",
-            "meaning": "遠離表面的周遭流體溫度",
+            "meaning": "Surrounding fluid temperature away from the surface",
             "unit": "K"
           }
         ],
-        "assumptions": "適用於把對流以平均 h 表示、表面與環境溫差可用代表值描述的近似；h會隨流況與幾何改變，且本式未包括輻射、固體傳導及接觸熱阻。溫度場或流況高度不均時，應改用局部或更完整的熱傳模型。",
+        "assumptions": "Applicable as an approximation when convection is represented by an average h and the temperature difference between the surface and the surroundings can be described by a representative value. h varies with flow conditions and geometry, and this equation does not include radiation, conduction through solids, or contact thermal resistance. When the temperature field or flow conditions are highly nonuniform, use a local or more complete heat-transfer model.",
         "workedExample": {
-          "question": "在一個純教學的散熱面板示例中，令 h = 8 W/(m²·K)、A = 0.30 m²、表面比周遭高 5 K，估算對流熱功率。",
+          "question": "In a purely instructional heat-dissipation panel example, let h = 8 W/(m²·K), A = 0.30 m², and the surface temperature be 5 K above that of the surroundings. Estimate the convective heat power.",
           "steps": [
-            "溫差為 T_s − T_∞ = 5 K。",
-            "代入 Q̇_conv = 8 × 0.30 × 5 = 12 W。"
+            "The temperature difference is T_s − T_∞ = 5 K.",
+            "Substitute into Q̇_conv = 8 × 0.30 × 5 = 12 W."
           ],
-          "answer": "此自訂理想示例的對流散熱功率為 12 W；未計輻射與其他熱路，並非實機參數。"
+          "answer": "The convective heat-dissipation power in this custom idealized example is 12 W. Radiation and other heat paths are not included, and these are not real equipment parameters."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能從安全示意模型指出承載基座、封閉能源介面艙、隔離外殼、封閉光學艙、感測窗、熱管理面板與狀態指示器各自代表的功能區。",
-        "prerequisites": "能觀察物件、比較冷熱，並理解電器或機器需要能量才能運作。",
-        "lesson": "模型把不同工作分配給不同外部模組：基座負責支撐，外殼表示隔離，面板代表排熱，感測窗與指示器代表觀察和回報。能量轉換不會讓所有輸入都變成有用能量，部分會成為熱。這個封閉概念模型不是可工作的武器，也不展示內部光路或操作方法。",
-        "activity": "以紙卡畫出上述模組，使用箭頭標示抽象能源進入、廢熱流向周遭、感測資訊回到狀態指示器，並用不同顏色區分能量流與資訊流。",
-        "challenge": "若抽象轉換過程產生更多熱，請指出模型中哪些外部功能區需要被一併考慮，並說明為什麼不能只看封閉光學艙。"
+        "level": "Elementary School",
+        "objective": "Can identify the functional zones represented by the support base, enclosed energy-interface bay, isolation housing, enclosed optical bay, sensor window, thermal-management panel, and status indicator in the safety schematic model.",
+        "prerequisites": "Can observe objects, compare hot and cold, and understand that appliances or machines need energy to operate.",
+        "lesson": "The model assigns different functions to different external modules: the base provides support, the housing represents isolation, the panel represents heat dissipation, and the sensor window and indicator represent observation and reporting. Energy conversion does not turn all input into useful energy; some becomes heat. This enclosed conceptual model is not a functioning weapon and does not show internal optical paths or operating methods.",
+        "activity": "Draw the modules above on cards. Use arrows to show abstract energy entering, waste heat flowing to the surroundings, and sensor information returning to the status indicator. Use different colors to distinguish energy flows from information flows.",
+        "challenge": "If the abstract conversion process produces more heat, identify which external functional zones in the model also need to be considered, and explain why it is not sufficient to look only at the enclosed optical bay."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與單位代入能量效率式，並定性預測廢熱、熱節點溫度變化與對流散熱的增減。",
-        "prerequisites": "理解功率是能量每秒的變化量，能做小數乘法與單位換算，並能解讀溫差。",
-        "lesson": "由 η = P_useful/P_in 可見，在輸入功率固定時，效率較低代表簡化帳目中的廢熱較多。熱容描述物體升高一度所需的能量，因此相同淨熱功率下，熱容較大的節點升溫較慢。牛頓冷卻式則顯示在其他條件相同時，面積或溫差增加會提高對流熱流。",
-        "activity": "使用自訂數字 80 W 與效率 0.20 計算有用能量流與廢熱，再以 h = 5 W/(m²·K)、A = 0.20 m²、溫差 4 K 算理想對流熱功率；逐項檢查所得單位。",
-        "challenge": "若溫差加倍但面積與 h 不變，依模型散熱如何改變？說明為何真實表面 h 可能不會完全固定。"
+        "level": "Middle School",
+        "objective": "Can substitute ratios and units into the energy-efficiency equation and qualitatively predict changes in waste heat, thermal-node temperature, and convective heat dissipation.",
+        "prerequisites": "Understands that power is the rate of change of energy per second, can perform decimal multiplication and unit conversions, and can interpret temperature differences.",
+        "lesson": "From η = P_useful/P_in, when input power is fixed, lower efficiency means more waste heat in the simplified energy balance. Thermal capacitance describes the energy required to raise an object’s temperature by one degree; therefore, for the same net heat power, a node with greater thermal capacitance heats up more slowly. Newton’s law of cooling shows that, with other conditions unchanged, increasing area or temperature difference increases the convective heat flow.",
+        "activity": "Using the custom values 80 W and an efficiency of 0.20, calculate the useful-energy flow and waste heat. Then, using h = 5 W/(m²·K), A = 0.20 m², and a temperature difference of 4 K, calculate the ideal convective heat power. Check the units in each step.",
+        "challenge": "If the temperature difference doubles while area and h remain unchanged, how does heat dissipation change according to the model? Explain why h may not remain completely constant on a real surface."
       },
       {
-        "level": "高中",
-        "objective": "能重排三個模型的代數式，建立功率與溫差關係圖，並辨認穩態能量帳目與暫態熱平衡的差異。",
-        "prerequisites": "能解一元方程、畫直線圖、使用瓦特與焦耳單位，並理解斜率代表變化率。",
-        "lesson": "效率式可整理成 P_waste = (1−η)P_in，表示在簡化假設下，固定效率時廢熱對輸入功率呈線性關係。集中熱容式把淨熱功率轉成溫度變化率；當 P_waste = Q̇_out 時，模型中的溫度瞬時不再變化。對流式可將 Q̇_conv 對溫差作圖，理想化斜率為 hA，但它不包含輻射與固體內部導熱。",
-        "activity": "以表格列出三組不同的輸入功率與同一假設效率，繪出廢熱對輸入功率圖；另用兩種熱容計算同一淨熱功率下的 dT/dt，標註 SI 單位。",
-        "challenge": "建立一個只含單一熱節點的穩態條件式，推導在已知平均 h、面積與環境溫度時的節點溫度，並列出模型未計入的兩種熱傳途徑。"
+        "level": "High School",
+        "objective": "Can rearrange the algebraic equations of the three models, plot the relationship between power and temperature difference, and distinguish between a steady-state energy balance and a transient thermal balance.",
+        "prerequisites": "Can solve a one-variable equation, plot a straight-line graph, use watt and joule units, and understand that the slope represents a rate of change.",
+        "lesson": "The efficiency equation can be rearranged as P_waste = (1−η)P_in, indicating that under the simplified assumptions, waste heat varies linearly with input power at fixed efficiency. The lumped-capacitance equation converts net heat power into a rate of temperature change; when P_waste = Q̇_out, the model’s temperature no longer changes instantaneously. The convection equation can be plotted as Q̇_conv versus temperature difference, with an idealized slope of hA, but it does not include radiation or conduction within solids.",
+        "activity": "Use a table to list three different input-power values with the same assumed efficiency, and plot waste heat versus input power. Also use two thermal-capacitance values to calculate dT/dt for the same net heat power, and label the SI units.",
+        "challenge": "Establish a steady-state condition for a single-node thermal model, derive the node temperature given the known average h, area, and ambient temperature, and list two heat-transfer paths not included in the model."
       },
       {
-        "level": "大學",
-        "objective": "能以微分方程和能量控制體積觀點建模抽象轉換區與熱管理面板，分析輸入、熱容和邊界散熱對暫態的影響。",
-        "prerequisites": "具備微積分、常微分方程入門、熱力學第一定律與量綱分析基礎。",
-        "lesson": "把封閉模組視為控制體積，可將輸入功率分配為有用能量流、廢熱與可能的儲能變化；效率式僅在穩態且邊界定義清楚時成立。集中參數熱模型是能量守恆的常微分方程，若以 Q̇_out = hA(T−T_∞) 表示，便得到一階線性熱響應。模型中的 hA 代表邊界熱傳能力，而光學艙與外殼在此只是功能區名稱，不推導其內部光學結構。",
-        "activity": "用符號推導 C_th dT/dt = P_waste − hA(T−T_∞) 的穩態溫差及時間常數，並以自行選取、明確標為教學假設的參數繪製溫度隨時間變化曲線。",
-        "challenge": "指出何時集中參數假設可能不成立，並提出使用多熱節點或空間熱傳方程描述外殼、內部模組與面板熱耦合的建模方案。"
+        "level": "University",
+        "objective": "Can model an abstract conversion zone and thermal-management panel using differential equations and an energy-control-volume perspective, and analyze how input, thermal capacitance, and boundary heat dissipation affect transient behavior.",
+        "prerequisites": "Has a foundation in calculus, introductory ordinary differential equations, the first law of thermodynamics, and dimensional analysis.",
+        "lesson": "Treating the enclosed module as a control volume allows the input power to be allocated among useful-energy flow, waste heat, and possible changes in stored energy; the efficiency equation applies only at steady state and when the system boundaries are clearly defined. The lumped-parameter thermal model is an ordinary differential equation based on conservation of energy. If Q̇_out = hA(T−T_∞), it yields a first-order linear thermal response. In the model, hA represents the boundary’s heat-transfer capacity, while the optical bay and housing are merely names for functional zones; no internal optical structure is derived.",
+        "activity": "Symbolically derive the steady-state temperature difference and time constant for C_th dT/dt = P_waste − hA(T−T_∞), then plot temperature versus time using self-selected parameters explicitly labeled as instructional assumptions.",
+        "challenge": "Identify when the lumped-parameter assumption may not hold, and propose a modeling approach using multiple thermal nodes or spatial heat-transfer equations to describe thermal coupling among the housing, internal modules, and panel."
       },
       {
-        "level": "研究所",
-        "objective": "能透過無因次分析、數值方法與系統辨識，檢視熱模型的適用性、參數可識別性及感測回饋的不確定性。",
-        "prerequisites": "具備傳熱學、數值常微分方程、基本統計估計及實驗資料處理能力。",
-        "lesson": "可用 Biot 數等無因次量檢視熱節點內部溫差是否足以忽略，並以能量殘差評估簡化模型是否漏掉重要熱路。對含溫度依賴熱容或非線性邊界的模型，可採時間步進數值積分並檢查步長收斂。感測窗與狀態指示器在此只作一般監測介面案例，可分析量測雜訊、延遲和校正偏差，不延伸為目標追蹤或操作控制。",
-        "activity": "以合成教學資料擬合一階熱模型的等效熱容與散熱係數，保留一段資料作驗證，報告殘差、參數相關性及不同數值步長造成的差異。",
-        "challenge": "設計一個不涉及真實武器的桌上熱量示範研究，說明如何以安全的外部溫度感測和能量帳目區分模型失配、感測偏差與環境變動。"
+        "level": "Graduate School",
+        "objective": "Can use dimensionless analysis, numerical methods, and system identification to examine the applicability of thermal models, parameter identifiability, and uncertainty in sensor feedback.",
+        "prerequisites": "Has a background in heat transfer, numerical methods for ordinary differential equations, basic statistical estimation, and experimental data processing.",
+        "lesson": "Dimensionless quantities such as the Biot number can be used to assess whether temperature differences within a thermal node are small enough to neglect, while energy residuals can be used to assess whether a simplified model omits important heat paths. For models with temperature-dependent thermal capacitance or nonlinear boundaries, use time-stepping numerical integration and check for time-step convergence. The sensor window and status indicator serve only as examples of general monitoring interfaces; measurement noise, delay, and calibration bias may be analyzed, but this does not extend to target tracking or operational control.",
+        "activity": "Fit the equivalent heat capacity and heat-loss coefficient of a first-order thermal model using synthetic teaching data, reserving a portion of the data for validation. Report the residuals, parameter correlations, and differences caused by different numerical time steps.",
+        "challenge": "Design a tabletop heat-transfer demonstration study that does not involve real weapons. Explain how safe external temperature sensing and an energy balance can distinguish model mismatch, sensor bias, and environmental variation."
       },
       {
-        "level": "博士",
-        "objective": "能提出具可檢驗性的研究問題，建立與安全概念模型相符的多物理或統計模型，並以實驗驗證和不確定度量化支持結論。",
-        "prerequisites": "具備進階熱傳與系統建模經驗，能規劃可重現的研究、分析誤差傳播並清楚界定模型邊界。",
-        "lesson": "可延伸探討多區域熱網路與空間分布模型何時產生實質不同的預測，或研究感測器延遲、漂移與不確定熱邊界如何影響安全狀態監測的可信度。研究應明確區分模型參數、可觀測量與不可識別部分，並以獨立資料驗證，而非把概念示意比例當成實物尺寸。可行方向包括被動散熱表面的參數辨識、隔離外殼熱耦合的敏感度分析，以及不同簡化階次模型的適用域比較；這些是可選研究路徑，並非唯一進階順序。",
-        "activity": "撰寫一頁研究設計，提出可由安全桌上熱示範檢驗的假設，列出校正與重複測量方法、盲測資料、熱量平衡檢查，並用蒙地卡羅或區間傳播估算參數與預測的不確定度。",
-        "challenge": "提出一項可延伸研究問題，比較集中參數模型與分布參數模型在不同幾何與邊界變動下的預測；說明如何設計獨立驗證、量化模型形式不確定度，並界定哪些結論不得外推至任何武器性能或操作。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions, develop multiphysics or statistical models consistent with safe conceptual models, and support conclusions with experimental validation and uncertainty quantification.",
+        "prerequisites": "Has advanced experience in heat transfer and system modeling, and can plan reproducible research, analyze error propagation, and clearly define model boundaries.",
+        "lesson": "Further study could explore when multi-region thermal networks and spatially distributed models produce substantially different predictions, or investigate how sensor delay, drift, and uncertain thermal boundary conditions affect the reliability of safety-state monitoring. Research should clearly distinguish model parameters, observable quantities, and non-identifiable components, and use independent data for validation rather than treating conceptual illustration proportions as physical dimensions. Feasible directions include parameter identification for passive heat-dissipating surfaces, sensitivity analysis of thermal coupling in isolated enclosures, and comparisons of the domains of applicability of models at different levels of simplification. These are optional research paths, not a prescribed sequence for advanced study.",
+        "activity": "Write a one-page research design proposing a hypothesis that can be tested using a safe tabletop heat demonstration. Specify calibration and repeated-measurement methods, blind-test data, and heat-balance checks, and use Monte Carlo or interval propagation to estimate parameter and prediction uncertainties.",
+        "challenge": "Propose a research question for further study comparing the predictions of lumped-parameter and distributed-parameter models under variations in geometry and boundary conditions. Explain how to design independent validation, quantify model-form uncertainty, and define which conclusions must not be extrapolated to any weapon performance or operation."
       }
     ]
   }

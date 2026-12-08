@@ -1,15 +1,15 @@
 {
   "id": "4-2",
   "chapter": 4,
-  "chapterTitle": "休閒機械",
-  "name": "小型賽車",
-  "detail": "模型賽車的結構拆解與動力循環：以小型電動遙控賽車作為明確設計假設，呈現車身承載、電池供電、馬達輸出、齒輪減速、車輪驅動與轉向連桿的功能關係。這是用來解說原理的概念工程模型，不代表特定品牌或現成車款。",
-  "modelFamily": "小型電動遙控賽車概念工程模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Recreational Machinery",
+  "name": "Miniature Racing Car",
+  "detail": "Structural Breakdown and Power Cycle of a Model Race Car: Using a small electric remote-controlled race car as an explicit design assumption, this model illustrates the functional relationships among the chassis, battery power supply, motor output, gear reduction, wheel drive, and steering linkage. It is a conceptual engineering model for explaining principles and does not represent a specific brand or commercially available car.",
+  "modelFamily": "Conceptual Engineering Model of a Small Electric Remote-Controlled Race Car",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "chassis",
-      "label": "底盤主架",
+      "label": "Main Chassis Frame",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#343B46",
-      "function": "承載電池、馬達、傳動、轉向與車殼，維持各功能件的相對安裝位置；不代表精確車架結構。"
+      "function": "Supports the battery, motor, drivetrain, steering, and body shell while maintaining their relative mounting positions; it does not represent an exact chassis structure."
     },
     {
       "id": "bodyShell",
-      "label": "流線車殼",
+      "label": "Streamlined Body Shell",
       "geometry": "panel",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#E7463A",
-      "function": "覆蓋底盤並形成賽車外形；此處以簡化面板呈現外殼，不承擔主要驅動或承載功能。"
+      "function": "Covers the chassis to form the race car’s shape; the shell is represented here by simplified panels and does not perform the primary driving or load-bearing functions."
     },
     {
       "id": "battery",
-      "label": "電池組",
+      "label": "Battery Pack",
       "geometry": "box",
       "position": [
         -0.45,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#39A96B",
-      "function": "儲存電能並向電動馬達供電；模型不指定電芯種類、電壓或容量。"
+      "function": "Stores electrical energy and supplies power to the electric motor; the model does not specify cell type, voltage, or capacity."
     },
     {
       "id": "motor",
-      "label": "電動馬達",
+      "label": "Electric Motor",
       "geometry": "cylinder",
       "position": [
         0.48,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#4D83CC",
-      "function": "將電池供應的電能轉為旋轉機械輸出，透過輸出軸帶動減速齒輪；圓柱僅表示馬達本體。"
+      "function": "Converts electrical energy supplied by the battery into rotational mechanical output, which drives the reduction gears through the output shaft; the cylinder represents only the motor body."
     },
     {
       "id": "reductionGear",
-      "label": "減速齒輪組",
+      "label": "Reduction Gear Set",
       "geometry": "gear",
       "position": [
         0.93,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#E4B84A",
-      "function": "與馬達輸出端及後輪傳動軸相接，降低轉速並提高可用扭矩；簡化齒輪圖示不呈現齒數或實際齒輪級數。"
+      "function": "Connects to the motor output and rear-wheel drive shaft, reducing speed and increasing usable torque; the simplified gear illustration does not show tooth counts or the actual number of gear stages."
     },
     {
       "id": "driveShaft",
-      "label": "後輪傳動軸",
+      "label": "Rear-Wheel Drive Shaft",
       "geometry": "rod",
       "position": [
         1.03,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#A8B1BC",
-      "function": "將減速齒輪輸出的旋轉傳至左右後輪；軸線沿車寬方向，連接後輪輪轂。"
+      "function": "Transmits rotation from the reduction gears to the left and right rear wheels; the shaft runs across the vehicle’s width and connects to the rear-wheel hubs."
     },
     {
       "id": "wheels",
-      "label": "四輪與輪胎",
+      "label": "Four Wheels and Tires",
       "geometry": "torus",
       "position": [
         0,
@@ -159,11 +159,11 @@
         1.05
       ],
       "color": "#25282D",
-      "function": "前後輪與地面接觸，將車身支承並把後輪傳來的扭矩轉為牽引力；四個輪胎以同一零件組表示，後輪為驅動輪、前輪為轉向輪。"
+      "function": "The front and rear wheels contact the ground, support the vehicle body, and convert torque from the rear wheels into traction; the four tires are represented as one component group, with the rear wheels serving as drive wheels and the front wheels as steering wheels."
     },
     {
       "id": "steeringLinkage",
-      "label": "前輪轉向連桿",
+      "label": "Front-Wheel Steering Linkage",
       "geometry": "rod",
       "position": [
         -0.88,
@@ -181,37 +181,37 @@
         0
       ],
       "color": "#B77CC6",
-      "function": "連接轉向輸入端與左右前輪轉向節，使兩前輪改變朝向；示意轉向機構關係，未包含舵機等未列零件。"
+      "function": "Connects the steering input to the left and right front steering knuckles, changing the direction of both front wheels; it illustrates the relationships within the steering mechanism and does not include unlisted components such as a servo."
     }
   ],
   "energyPath": [
-    "電池組儲存的化學能提供直流電能。",
-    "電能沿電路送至電動馬達，馬達將其轉換為旋轉機械能。",
-    "馬達輸出軸帶動減速齒輪組；齒輪降低轉速並增加輸出扭矩。",
-    "減速齒輪將扭矩傳至後輪傳動軸，再帶動左右後輪旋轉。",
-    "後輪與地面的摩擦作用產生向前牽引力，車體因此加速；轉向輸入則經前輪轉向連桿改變行進方向。"
+    "Chemical energy stored in the battery pack provides electrical energy in the form of direct current.",
+    "Electrical energy flows through the circuit to the electric motor, which converts it into rotational mechanical energy.",
+    "The motor output shaft drives the reduction gear set; the gears reduce rotational speed and increase output torque.",
+    "The reduction gears transmit torque to the rear-wheel drive shaft, which then drives the left and right rear wheels.",
+    "Friction between the rear wheels and the ground generates forward traction, accelerating the vehicle; steering input changes the direction of travel through the front-wheel steering linkage."
   ],
-  "principle": "此模型以電動小型賽車為設計假設。電池提供電能，馬達將電能轉成旋轉輸出，減速齒輪將高速低扭矩的馬達輸出轉為較低轉速、較高扭矩，再經傳動軸傳至後輪。輪胎把扭矩透過與地面的摩擦轉成牽引力；若沒有足夠的地面摩擦，車輪可能空轉而不會有效前進。轉向是另一條控制鏈：外部轉向輸入經連桿改變前輪方向，因而改變車輛行進方向。車殼主要是外覆件，底盤負責承載與定位，兩者不應與動力傳遞功能混淆。",
+  "principle": "This model assumes an electric miniature race car. The battery supplies electrical energy, and the motor converts it into rotational output. The reduction gears convert the motor’s high-speed, low-torque output into lower-speed, higher-torque output, which is then transmitted to the rear wheels through the drive shaft. The tires convert torque into traction through friction with the ground; without sufficient ground friction, the wheels may spin without effectively propelling the car forward. Steering is a separate control chain: an external steering input changes the direction of the front wheels through the linkage, thereby changing the vehicle’s direction of travel. The body shell is primarily a covering, while the chassis supports and positions components; these functions should not be confused with power transmission.",
   "animationStages": [
     {
-      "title": "供電與待命",
-      "explanation": "電池向馬達供電；在尚未給出驅動輸入時，馬達、齒輪、傳動軸與車輪保持靜止。",
+      "title": "Power Supply and Standby",
+      "explanation": "The battery supplies power to the motor; before a drive input is given, the motor, gears, drive shaft, and wheels remain stationary.",
       "activeParts": [
         "battery",
         "motor"
       ]
     },
     {
-      "title": "馬達旋轉並減速增扭",
-      "explanation": "驅動輸入使馬達軸旋轉，減速齒輪與之嚙合，將較快的旋轉傳為較慢且扭矩較大的輸出。",
+      "title": "Motor Rotation and Speed Reduction with Torque Increase",
+      "explanation": "A drive input turns the motor shaft. The reduction gears mesh with it, converting faster rotation into slower rotation with greater torque.",
       "activeParts": [
         "motor",
         "reductionGear"
       ]
     },
     {
-      "title": "後輪獲得驅動",
-      "explanation": "齒輪輸出帶動後輪傳動軸及左右後輪；輪胎與地面相互作用產生牽引力，推動車體前進。",
+      "title": "Rear Wheels Receive Drive",
+      "explanation": "The gear output drives the rear-wheel drive shaft and the left and right rear wheels; interaction between the tires and the ground generates traction, propelling the vehicle forward.",
       "activeParts": [
         "reductionGear",
         "driveShaft",
@@ -220,8 +220,8 @@
       ]
     },
     {
-      "title": "轉向改變行進方向",
-      "explanation": "轉向輸入帶動前輪轉向連桿，使前輪偏轉；在車輛仍有前進速度時，輪胎側向力使車輛沿新方向行進。",
+      "title": "Steering Changes the Direction of Travel",
+      "explanation": "A steering input moves the front-wheel steering linkage, turning the front wheels; while the vehicle is moving forward, lateral tire forces make it travel in the new direction.",
       "activeParts": [
         "steeringLinkage",
         "wheels",
@@ -297,185 +297,185 @@
     "chassis"
   ],
   "learningObjectives": [
-    "辨認車殼、底盤、電池、馬達、減速齒輪、傳動軸、輪胎與轉向連桿各自的功能，並說明承載件與動力件的差異。",
-    "依正確因果順序描述電能如何轉成馬達旋轉、經減速傳動至後輪，再由輪胎與地面的摩擦形成牽引力。",
-    "區分後輪驅動與前輪轉向的功能，並解釋轉向連桿如何改變前輪方向而影響車輛行進路徑。"
+    "Identify the respective functions of the body shell, chassis, battery, motor, reduction gears, drive shaft, tires, and steering linkage, and explain the difference between load-bearing components and power-transmission components.",
+    "Describe, in the correct causal order, how electrical energy is converted into motor rotation, transmitted through the reduction drivetrain to the rear wheels, and then converted into traction by friction between the tires and the ground.",
+    "Distinguish the functions of rear-wheel drive and front-wheel steering, and explain how the steering linkage changes the direction of the front wheels and affects the vehicle’s path of travel."
   ],
-  "studyQuestion": "若馬達仍正常旋轉但減速齒輪與後輪傳動軸之間失去連接，從馬達到地面牽引力的能量傳遞會在哪裡中斷？請依序指出仍會動作與不再被驅動的零件，並說明原因。",
-  "caveat": "本題以小型電動遙控賽車作為教學用概念工程模型，並非特定已存在車款的實測拆解或精確複製。為符合八個可視零件的限制，電路控制器、轉向舵機、差速器、輪轂與轉向節等未獨立建模；齒輪組、四輪及轉向機構皆為簡化示意。幾何尺寸與動畫速度僅服務於可視化，不是裝配尺寸或製造參數。",
+  "studyQuestion": "If the motor continues to rotate normally but the connection between the reduction gears and the rear-wheel drive shaft is lost, where is the transfer of energy from the motor to ground traction interrupted? Identify in order which components will continue to operate and which will no longer be driven, and explain why.",
+  "caveat": "This question uses a small electric remote-controlled race car as a conceptual engineering model for teaching; it is not a measured teardown or exact replica of a specific existing car. To comply with the limit of eight visible components, the circuit controller, steering servo, differential, hubs, steering knuckles, and other components are not modeled separately. The gear set, four wheels, and steering mechanism are all simplified illustrations. The geometric dimensions and animation speed are for visualization only and are not assembly dimensions or manufacturing parameters.",
   "mathCourse": {
     "id": "4-2",
-    "title": "小型賽車",
+    "title": "Miniature race car",
     "equations": [
       {
-        "name": "減速齒輪的轉速與扭矩關係",
-        "equation": "ω_out = ω_in / G；τ_out ≈ η G τ_in",
+        "name": "Relationship Between Reduction Gear Speed and Torque",
+        "equation": "ω_out = ω_in / G;τ_out ≈ η G τ_in",
         "variables": [
           {
             "symbol": "ω_in",
-            "meaning": "馬達輸入角速度",
+            "meaning": "Motor input angular velocity",
             "unit": "rad/s"
           },
           {
             "symbol": "ω_out",
-            "meaning": "減速齒輪輸出角速度",
+            "meaning": "Reduction gear output angular velocity",
             "unit": "rad/s"
           },
           {
             "symbol": "G",
-            "meaning": "減速比（輸入轉速／輸出轉速）",
-            "unit": "無因次"
+            "meaning": "Gear ratio (input speed / output speed)",
+            "unit": "dimensionless"
           },
           {
             "symbol": "τ_in",
-            "meaning": "馬達軸輸入扭矩",
+            "meaning": "Motor shaft input torque",
             "unit": "N·m"
           },
           {
             "symbol": "τ_out",
-            "meaning": "齒輪輸出扭矩",
+            "meaning": "Gear output torque",
             "unit": "N·m"
           }
         ],
-        "assumptions": "假設齒輪比固定、齒輪嚙合正常且角速度穩定；輸出扭矩以效率 η（無因次）概括摩擦損失。忽略齒輪慣性與瞬態衝擊；齒輪打滑、變形或負載快速改變時此簡式不充分。",
+        "assumptions": "Assume the gear ratio is fixed, the gears mesh correctly, and angular velocity is steady; output torque accounts for friction losses through efficiency η (dimensionless). Ignore gear inertia and transient impacts; this simplified equation is insufficient when the gears slip or deform, or when the load changes rapidly.",
         "workedExample": {
-          "question": "概念例：若輸入角速度為 120 rad/s、輸入扭矩為 0.020 N·m、減速比 G=4、傳動效率 η=0.80，求輸出角速度與扭矩。",
+          "question": "Conceptual example: If the input angular velocity is 120 rad/s, the input torque is 0.020 N·m, the reduction ratio is G=4, and the transmission efficiency is η=0.80, find the output angular velocity and torque.",
           "steps": [
-            "代入轉速關係：ω_out = 120 / 4 = 30 rad/s。",
-            "代入扭矩關係：τ_out ≈ 0.80 × 4 × 0.020 = 0.064 N·m。"
+            "Substitute into the speed relationship: ω_out = 120 / 4 = 30 rad/s.",
+            "Substitute into the torque relationship: τ_out ≈ 0.80 × 4 × 0.020 = 0.064 N·m."
           ],
-          "answer": "輸出角速度約 30 rad/s，輸出扭矩約 0.064 N·m；此為自訂教學數值，非特定車款規格。"
+          "answer": "The output angular velocity is approximately 30 rad/s, and the output torque is approximately 0.064 N·m; these are custom instructional values, not specifications for a particular vehicle."
         }
       },
       {
-        "name": "後輪扭矩轉為牽引力及摩擦上限",
-        "equation": "F_drive = τ_w / r；F_drive ≤ μ N_drive",
+        "name": "Converting Rear-Wheel Torque to Traction Force and the Friction Limit",
+        "equation": "F_drive = τ_w / r;F_drive ≤ μ N_drive",
         "variables": [
           {
             "symbol": "F_drive",
-            "meaning": "驅動輪施於車體的縱向牽引力",
+            "meaning": "Longitudinal traction force exerted on the vehicle body by the drive wheels",
             "unit": "N"
           },
           {
             "symbol": "τ_w",
-            "meaning": "後輪軸的總驅動扭矩",
+            "meaning": "Total drive torque at the rear axle",
             "unit": "N·m"
           },
           {
             "symbol": "r",
-            "meaning": "驅動輪有效半徑",
+            "meaning": "Effective radius of the drive wheels",
             "unit": "m"
           },
           {
             "symbol": "μ",
-            "meaning": "輪胎與地面的有效摩擦係數",
-            "unit": "無因次"
+            "meaning": "Effective coefficient of friction between the tires and the ground",
+            "unit": "dimensionless"
           },
           {
             "symbol": "N_drive",
-            "meaning": "驅動輪承受的法向力總和",
+            "meaning": "Total normal force acting on the drive wheels",
             "unit": "N"
           }
         ],
-        "assumptions": "第一式假設輪胎無滑動且扭矩可視為作用於有效半徑；第二式為簡化庫侖摩擦上限，假設地面局部平坦且 μ 可近似固定。扭矩超過可用摩擦上限時，車輪會滑轉，實際牽引力不再按扭矩線性增加；輪胎形變、地面不均與動態載荷轉移會使模型偏離。",
+        "assumptions": "The first equation assumes that the tires do not slip and that torque can be treated as acting at the effective radius; the second is a simplified Coulomb friction limit, assuming the ground is locally flat and μ can be approximated as constant. When torque exceeds the available friction limit, the wheels spin, and actual traction force no longer increases linearly with torque; tire deformation, uneven ground, and dynamic load transfer can cause the model to deviate from reality.",
         "workedExample": {
-          "question": "概念例：後輪總扭矩為 0.060 N·m、有效半徑為 0.030 m，驅動輪法向力合計 8.0 N，摩擦係數取 0.50。估算無滑動時牽引力及摩擦上限。",
+          "question": "Conceptual example: The total rear-wheel torque is 0.060 N·m, the effective radius is 0.030 m, the combined normal force on the drive wheels is 8.0 N, and the coefficient of friction is 0.50. Estimate the traction force before slipping and the friction limit.",
           "steps": [
-            "由扭矩換算牽引力：F_drive = 0.060 / 0.030 = 2.0 N。",
-            "計算摩擦上限：μN_drive = 0.50 × 8.0 = 4.0 N；因 2.0 N ≤ 4.0 N，簡化模型預測尚未達滑動上限。"
+            "Convert torque to traction force: F_drive = 0.060 / 0.030 = 2.0 N.",
+            "Calculate the friction limit: μN_drive = 0.50 × 8.0 = 4.0 N; since 2.0 N ≤ 4.0 N, the simplified model predicts that the limit for slipping has not yet been reached."
           ],
-          "answer": "估算牽引力為 2.0 N，摩擦上限為 4.0 N；數值僅為自訂教學例，不代表實際輪胎性能。"
+          "answer": "The estimated traction force is 2.0 N, and the friction limit is 4.0 N; these values are custom instructional examples and do not represent actual tire performance."
         }
       },
       {
-        "name": "縱向合力與車體加速度",
-        "equation": "ΣF_x = m a_x；在簡化水平面上 a_x = (F_drive − F_resist) / m",
+        "name": "Net Longitudinal Force and Vehicle Acceleration",
+        "equation": "ΣF_x = m a_x;on a simplified horizontal plane a_x = (F_drive − F_resist) / m",
         "variables": [
           {
             "symbol": "ΣF_x",
-            "meaning": "車體縱向合力",
+            "meaning": "Net longitudinal force on the vehicle body",
             "unit": "N"
           },
           {
             "symbol": "m",
-            "meaning": "車體總質量",
+            "meaning": "Total mass of the vehicle body",
             "unit": "kg"
           },
           {
             "symbol": "a_x",
-            "meaning": "車體縱向加速度",
+            "meaning": "Longitudinal acceleration of the vehicle body",
             "unit": "m/s²"
           },
           {
             "symbol": "F_drive",
-            "meaning": "後輪產生的縱向牽引力",
+            "meaning": "Longitudinal traction force generated by the rear wheels",
             "unit": "N"
           },
           {
             "symbol": "F_resist",
-            "meaning": "合併表示的縱向阻力",
+            "meaning": "Combined longitudinal resistance",
             "unit": "N"
           }
         ],
-        "assumptions": "使用牛頓第二定律，取水平前進方向為正；F_resist 可代表滾動阻力與空氣阻力的合力。此簡化式未分別建模轉動部件、坡度、側向力、輪胎滑移及轉向時的耦合；高速或轉彎時需擴充模型。",
+        "assumptions": "Use Newton's second law, taking the horizontal forward direction as positive; F_resist can represent the combined rolling resistance and aerodynamic drag. This simplified equation does not separately model rotating components, slope, lateral forces, tire slip, or coupling during steering; the model must be expanded for high speeds or turning.",
         "workedExample": {
-          "question": "概念例：車體總質量 0.80 kg，牽引力 2.0 N，簡化縱向阻力 0.40 N，求縱向加速度。",
+          "question": "Conceptual example: The total mass of the vehicle body is 0.80 kg, the traction force is 2.0 N, and the simplified longitudinal resistance is 0.40 N. Find the longitudinal acceleration.",
           "steps": [
-            "求縱向合力：ΣF_x = 2.0 − 0.40 = 1.60 N。",
-            "代入牛頓第二定律：a_x = 1.60 / 0.80 = 2.0 m/s²。"
+            "Find the net longitudinal force: ΣF_x = 2.0 − 0.40 = 1.60 N.",
+            "Substitute into Newton's second law: a_x = 1.60 / 0.80 = 2.0 m/s²."
           ],
-          "answer": "縱向加速度為 2.0 m/s²；例中數值為自訂教學假設，非實機測量值。"
+          "answer": "The longitudinal acceleration is 2.0 m/s²; the values in this example are custom instructional assumptions, not measurements from a real vehicle."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能從模型辨認底盤、車殼、電池、馬達、齒輪、傳動軸、輪胎與轉向連桿，並用觀察描述電池帶動馬達、後輪推車前進的順序。",
-        "prerequisites": "具備推、拉、快慢與方向等日常經驗，並能辨認輪子轉動和車體移動。",
-        "lesson": "觀察電池、馬達、齒輪與後輪各自的角色，將它們排成能量傳遞順序。齒輪像改變快慢的中介，輪胎則必須抓住地面才能推動車身。前輪連桿改變車輪朝向，與後輪的驅動工作不同。",
-        "activity": "用紙卡標示模型零件，先預測再觀察手動轉動車輪時哪些部件會跟著動，並將零件分成承載、驅動及轉向三組。",
-        "challenge": "假設馬達仍轉但齒輪與傳動軸脫開，指出仍會動與不再被驅動的部件，並以能量傳遞順序說明原因。"
+        "level": "Elementary School",
+        "objective": "Can identify the chassis, body shell, battery, motor, gears, drive shaft, tires, and steering linkage on a model, and use observations to describe how the battery powers the motor and the rear wheels propel the vehicle forward.",
+        "prerequisites": "Has everyday experience with pushing, pulling, speed, and direction, and can recognize wheels turning and a vehicle moving.",
+        "lesson": "Observe the roles of the battery, motor, gears, and rear wheels, and arrange them in the order of energy transfer. Gears act as an intermediary that changes speed, while the tires must grip the ground to propel the vehicle body. The front linkage changes the direction the wheels point and serves a different function from the rear-wheel drive.",
+        "activity": "Label model parts with paper cards. First predict, then observe which parts move when the wheels are turned by hand, and sort the parts into three groups: structural support, drive, and steering.",
+        "challenge": "Assume the motor is still turning but has become disconnected from the gears and drive shaft. Identify which parts still move and which are no longer driven, and explain why using the order of energy transfer."
       },
       {
-        "level": "國中",
-        "objective": "能以齒輪比的比例概念預測輸出轉速與扭矩的變化，並用輪半徑與摩擦上限估算牽引能力。",
-        "prerequisites": "能進行比例、乘除與單位換算，並理解力、距離和摩擦的基本概念。",
-        "lesson": "以減速比 G 比較輸入與輸出轉速：在理想近似下，輸出轉速按比例降低，扭矩則按比例增加。真實齒輪有損失，可用效率 η 修正扭矩估算。再把後輪扭矩除以輪半徑估算牽引力，並與 μN_drive 的上限比較。",
-        "activity": "給定數組自訂齒輪比、效率、輪半徑及法向力，逐步代入前兩個公式，製作表格比較何種情況先遇到輪胎摩擦上限。",
-        "challenge": "解釋為何再增加馬達扭矩不一定讓車更快前進，並指出車輪滑轉時哪一項簡化假設失效。"
+        "level": "Middle School",
+        "objective": "Can use the proportional concept of gear ratio to predict changes in output speed and torque, and estimate traction capability using wheel radius and the friction limit.",
+        "prerequisites": "Can work with ratios, multiplication and division, and unit conversions, and understands the basic concepts of force, distance, and friction.",
+        "lesson": "Use the reduction ratio G to compare input and output speeds: as an ideal approximation, output speed decreases proportionally while torque increases proportionally. Real gears have losses, which can be accounted for in the torque estimate using efficiency η. Then estimate traction force by dividing rear-wheel torque by wheel radius, and compare it with the limit μN_drive.",
+        "activity": "Given several sets of custom gear ratios, efficiencies, wheel radii, and normal forces, substitute values into the first two equations step by step and create a table comparing which cases reach the tire friction limit first.",
+        "challenge": "Explain why increasing motor torque further does not necessarily make the vehicle move forward faster, and identify which simplified assumption fails when the wheels spin."
       },
       {
-        "level": "高中",
-        "objective": "能以代數整理三個模型，連結馬達輸出、齒輪減速、牽引力與車體加速度，並以圖表檢查參數變化趨勢。",
-        "prerequisites": "能操作代數式、比例圖與基本力學向量，理解牛頓第二定律及角速度、扭矩的意義。",
-        "lesson": "將齒輪扭矩式與輪胎牽引式串接，可在不滑動條件下由輸入扭矩估算縱向推力。再把推力扣除阻力後除以質量，得到簡化加速度。用圖表呈現齒輪比增加時轉速下降、理想扭矩上升的互補趨勢，同時標出摩擦上限造成的截斷。",
-        "activity": "以試算表建立參數表，逐一改變 G、η、r 或 m，繪製輸出轉速、可用牽引力和加速度對參數的圖，並檢查每一步的 SI 單位。",
-        "challenge": "對一組自訂數值判斷模型預測是否超過摩擦上限；若超過，修正可實現牽引力並說明為何原先的加速度估算不再成立。"
+        "level": "High School",
+        "objective": "Can rearrange the three models algebraically to connect motor output, gear reduction, traction force, and vehicle acceleration, and use graphs to check trends as parameters change.",
+        "prerequisites": "Can work with algebraic expressions, proportionality graphs, and basic mechanics vectors, and understands Newton's second law and the meanings of angular velocity and torque.",
+        "lesson": "Link the gear torque equation to the tire traction equation to estimate longitudinal thrust from input torque under no-slip conditions. Then subtract resistance from the thrust and divide by mass to obtain simplified acceleration. Use graphs to show the complementary trends of decreasing speed and increasing ideal torque as gear ratio increases, while also indicating the cutoff imposed by the friction limit.",
+        "activity": "Build a parameter table in a spreadsheet. Vary G, η, r, or m one at a time, plot output speed, available traction force, and acceleration against the parameters, and check the SI units at every step.",
+        "challenge": "For a set of custom values, determine whether the model prediction exceeds the friction limit. If it does, revise the achievable traction force and explain why the original acceleration estimate no longer holds."
       },
       {
-        "level": "大學",
-        "objective": "能以角速度、扭矩及縱向力的向量或自由體圖表述簡化車輛動力鏈，推導各模型的適用範圍並辨識轉向造成的耦合。",
-        "prerequisites": "熟悉微積分、向量力學、功率與能量守恆，並能使用基本資料繪圖或數值運算工具。",
-        "lesson": "從功率 P=τω 的觀點理解理想減速不會憑空增加功率，效率則描述機械損失；扭矩增加伴隨角速度降低。以車體自由體圖寫出縱向合力方程，並將摩擦不等式視為牽引力可行域。轉向時前輪產生側向力，因而需用車體平面運動模型補充單一直線加速度式。",
-        "activity": "建立包含傳動效率、摩擦限幅及等效阻力的簡化數值模型，掃描齒輪比並繪出速度與加速度趨勢，再比較直線模型和加入側向力後的差異。",
-        "challenge": "提出一種量測方案以區分齒輪損失與輪胎滑移造成的牽引力不足，列出必要感測量、控制變因及模型假設。"
+        "level": "University",
+        "objective": "Can describe the simplified vehicle powertrain using angular velocity, torque, and longitudinal force vectors or free-body diagrams, derive the range of applicability of each model, and identify coupling caused by steering.",
+        "prerequisites": "Is familiar with calculus, vector mechanics, power and energy conservation, and can use basic data-plotting or numerical-computation tools.",
+        "lesson": "Understand from the perspective of power P=τω that ideal reduction does not create power from nothing, and that efficiency describes mechanical losses; an increase in torque is accompanied by a decrease in angular velocity. Write the longitudinal net force equation using a vehicle free-body diagram, and treat the friction inequality as the feasible range of traction force. During steering, the front wheels generate lateral forces, so a planar vehicle-motion model is needed to supplement the single straight-line acceleration equation.",
+        "activity": "Build a simplified numerical model that includes transmission efficiency, friction limiting, and equivalent resistance. Sweep the gear ratio and plot speed and acceleration trends, then compare the straight-line model with one that includes lateral forces.",
+        "challenge": "Propose a measurement plan to distinguish insufficient traction caused by gear losses from that caused by tire slip, and list the required sensor measurements, control variables, and model assumptions."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次參數整理傳動與輪胎牽引問題，使用數值方法處理摩擦限幅和動態負載，並設計系統辨識程序估計未知參數。",
-        "prerequisites": "具備剛體動力學、數值分析、實驗設計與基本系統辨識知識，並能評估測量誤差。",
-        "lesson": "可用減速比、效率及牽引需求與 μN_drive 的比值構成無因次描述，辨認傳動限制或摩擦限制主導的區域。以離散時間模型加入輪胎滑移、等效阻力與馬達轉速響應，再用數值積分或受限求解處理非線性。透過輸入激勵與同步量測，估計效率、有效半徑或阻力參數，並檢查參數是否可辨識。",
-        "activity": "規劃低速、封閉且非競速的桌面實驗，記錄馬達轉速、車輪轉速與車體位移，使用含量測雜訊的資料擬合簡化模型並報告殘差。",
-        "challenge": "比較不同摩擦係數估計法在載荷變動下的偏差，提出包含信賴區間、模型殘差及重複試驗的驗證流程。"
+        "level": "Graduate School",
+        "objective": "Can organize transmission and tire traction problems using dimensionless parameters, use numerical methods to handle friction limits and dynamic loads, and design a system-identification procedure to estimate unknown parameters.",
+        "prerequisites": "Has knowledge of rigid-body dynamics, numerical analysis, experimental design, and basic system identification, and can assess measurement error.",
+        "lesson": "Use ratios involving the reduction ratio, efficiency, traction demand, and μN_drive to form a dimensionless description and identify regions dominated by transmission limits or friction limits. Add tire slip, equivalent resistance, and motor speed response to a discrete-time model, then use numerical integration or constrained optimization to handle nonlinearities. Estimate efficiency, effective radius, or resistance parameters through input excitation and synchronized measurements, and check whether the parameters are identifiable.",
+        "activity": "Plan a low-speed, enclosed, non-competitive desktop experiment. Record motor speed, wheel speed, and vehicle displacement; fit a simplified model to data that include measurement noise and report the residuals.",
+        "challenge": "Compare the biases of different friction coefficient estimation methods under changing loads, and propose a validation procedure that includes confidence intervals, model residuals, and repeated trials."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的新研究問題，發展適合小型電動車動力鏈的多物理或資料驅動模型，並以實驗驗證、量化不確定度及界定模型外推邊界。",
-        "prerequisites": "具備獨立研究所需的車輛動力學、實驗量測、統計推論與科學建模能力；研究方向可依個人背景選擇。",
-        "lesson": "可延伸探討齒輪效率、輪胎接觸與轉向側向力如何在瞬態中共同影響車體運動，或研究低成本感測下哪些狀態可被觀測。將參數不確定度、輪胎非線性及未建模損失納入模型比較，避免把概念模型誤當特定車款規格。研究路徑可由實驗力學、控制、材料接觸或資料驅動辨識等方向發展，並以可重現的量測支持結論。",
-        "activity": "設計一項經安全審查的研究，預先定義假說與量測流程，對多組重複試驗進行參數估計、敏感度分析和不確定度傳遞，並用獨立資料驗證模型。",
-        "challenge": "提出一個超越本題三個簡化公式的研究問題，例如載荷轉移下的牽引可辨識性或轉向與驅動耦合；說明可反駁的預測、實驗驗證方式及模型失效判準。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable new research questions, develop multiphysics or data-driven models suitable for small electric-vehicle powertrains, validate them experimentally, quantify uncertainty, and define the limits of model extrapolation.",
+        "prerequisites": "Has the vehicle dynamics, experimental measurement, statistical inference, and scientific modeling skills required for independent research; the research direction can be selected according to individual background.",
+        "lesson": "Possible extensions include investigating how gear efficiency, tire contact, and steering-induced lateral forces jointly affect vehicle motion during transients, or studying which states are observable with low-cost sensors. Include parameter uncertainty, tire nonlinearity, and unmodeled losses in model comparisons to avoid mistaking a conceptual model for the specifications of a particular vehicle. Research paths may develop in directions such as experimental mechanics, control, materials and contact, or data-driven identification, with conclusions supported by reproducible measurements.",
+        "activity": "Design a safety-reviewed study, define hypotheses and measurement procedures in advance, estimate parameters and conduct sensitivity analysis and uncertainty propagation across multiple repeated trials, and validate the model using independent data.",
+        "challenge": "Propose a research question that goes beyond the three simplified formulas in this problem, such as traction identifiability under load transfer or the coupling between steering and drive; describe falsifiable predictions, experimental validation methods, and criteria for model failure."
       }
     ]
   }

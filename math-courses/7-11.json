@@ -1,113 +1,161 @@
 {
   "id": "7-11",
-  "title": "超級自行車",
+  "title": "Superbike",
   "equations": [
     {
-      "name": "曲柄扭矩",
+      "name": "Crank torque",
       "equation": "τ = rF sin θ",
       "variables": [
-        { "symbol": "τ", "meaning": "施於曲柄軸的扭矩", "unit": "N·m" },
-        { "symbol": "r", "meaning": "曲柄軸至踏板受力點的距離", "unit": "m" },
-        { "symbol": "F", "meaning": "踏板所受的腳部力大小", "unit": "N" },
-        { "symbol": "θ", "meaning": "曲柄臂方向與施力方向的夾角", "unit": "rad" }
+        {
+          "symbol": "τ",
+          "meaning": "Torque applied to the crankshaft",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Distance from the crankshaft to the pedal force application point",
+          "unit": "m"
+        },
+        {
+          "symbol": "F",
+          "meaning": "Magnitude of the force exerted by the foot on the pedal",
+          "unit": "N"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Angle between the crank arm and the direction of the applied force",
+          "unit": "rad"
+        }
       ],
-      "assumptions": "將曲柄視為剛體，F 是踏板處的合力；θ 使用弧度，公式給出力矩大小。實際踩踏力會隨曲柄角度與時間改變，若力的作用點或方向不明，不能只用力大小求扭矩。",
+      "assumptions": "Treat the crank as a rigid body, and let F be the resultant force at the pedal; use radians for θ. The formula gives the torque magnitude. The actual pedaling force varies with crank angle and time. If the force application point or direction is unknown, torque cannot be calculated from force magnitude alone.",
       "workedExample": {
-        "question": "教學假設曲柄長 r = 0.17 m，踏板受力 F = 80 N，力與曲柄臂夾角 θ = 90°。此刻曲柄扭矩是多少？",
+        "question": "For this tutorial, assume a crank length of r = 0.17 m, a pedal force of F = 80 N, and an angle of θ = 90° between the force and the crank arm. What is the crank torque at this instant?",
         "steps": [
-          "代入 τ = rF sin θ，並用 sin 90° = 1。",
-          "計算 τ = 0.17 m × 80 N × 1 = 13.6 N·m。"
+          "Substitute into τ = rF sin θ, using sin 90° = 1.",
+          "Calculate τ = 0.17 m × 80 N × 1 = 13.6 N·m."
         ],
-        "answer": "此教學例的曲柄扭矩為 13.6 N·m；數值僅為自訂示例，不代表特定自行車性能。"
+        "answer": "The crank torque in this tutorial example is 13.6 N·m; this is an illustrative value and does not represent the performance of any particular bicycle."
       }
     },
     {
-      "name": "鏈輪齒數比與理想扭矩交換",
-      "equation": "ω後／ω前 = N前／N後；τ後／τ前 = N後／N前（理想無損）",
+      "name": "Sprocket Tooth Ratio and Ideal Torque Trade-Off",
+      "equation": "ω_rear/ω_front = N_front/N_rear;τ_rear/τ_front = N_rear/N_front(ideal lossless)",
       "variables": [
-        { "symbol": "ω前", "meaning": "曲柄與前鏈輪的角速度", "unit": "rad/s" },
-        { "symbol": "ω後", "meaning": "後齒盤及後輪輪轂的角速度", "unit": "rad/s" },
-        { "symbol": "N前", "meaning": "前鏈輪齒數（無量綱計數）", "unit": "1" },
-        { "symbol": "N後", "meaning": "後齒盤齒數（無量綱計數）", "unit": "1" },
-        { "symbol": "τ前、τ後", "meaning": "前鏈輪輸入及後齒盤輸出扭矩", "unit": "N·m" }
+        {
+          "symbol": "ω_front",
+          "meaning": "Angular velocity of the crank and front chainring",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "ω_rear",
+          "meaning": "Angular velocity of the rear sprocket and rear wheel hub",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "N_front",
+          "meaning": "Number of teeth on the front chainring (dimensionless count)",
+          "unit": "1"
+        },
+        {
+          "symbol": "N_rear",
+          "meaning": "Number of teeth on the rear sprocket (dimensionless count)",
+          "unit": "1"
+        },
+        {
+          "symbol": "τ_front, τ_rear",
+          "meaning": "Input torque at the front chainring and output torque at the rear sprocket",
+          "unit": "N·m"
+        }
       ],
-      "assumptions": "假設鏈條不打滑、前後鏈輪有效節圓速度相同，且傳動無能量損失；此時角速度比由齒數比決定，扭矩比反向。實際鏈條、軸承與輪轂有損耗，扭矩比不會精確符合理想式；齒數是計數而非長度。",
+      "assumptions": "Assume the chain does not slip, the effective pitch-line speeds of the front and rear sprockets are equal, and the drivetrain has no energy losses. Under these conditions, the angular velocity ratio is determined by the tooth-count ratio, and the torque ratio is its inverse. In practice, the chain, bearings, and hub incur losses, so the torque ratio will not exactly match the ideal relationship; tooth counts are counts, not lengths.",
       "workedExample": {
-        "question": "自訂教學例中，前鏈輪有 36 齒、後齒盤有 18 齒；曲柄角速度為 2.0 rad/s、輸入扭矩為 12 N·m。按理想傳動估算後輪角速度與後齒盤扭矩。",
+        "question": "In this illustrative tutorial example, the front chainring has 36 teeth and the rear sprocket has 18 teeth; the crank angular velocity is 2.0 rad/s and the input torque is 12 N·m. Estimate the rear-wheel angular velocity and rear-sprocket torque for an ideal drivetrain.",
         "steps": [
-          "角速度比為 N前／N後 = 36／18 = 2，因此 ω後 = 2 × 2.0 rad/s = 4.0 rad/s。",
-          "扭矩比為 N後／N前 = 18／36 = 0.5，因此 τ後 = 0.5 × 12 N·m = 6.0 N·m。"
+          "The angular velocity ratio is N_front/N_rear = 36/18 = 2, so ω_rear = 2 × 2.0 rad/s = 4.0 rad/s.",
+          "The torque ratio is N_rear/N_front = 18/36 = 0.5, so τ_rear = 0.5 × 12 N·m = 6.0 N·m."
         ],
-        "answer": "理想估算得到後輪角速度 4.0 rad/s、後齒盤扭矩 6.0 N·m；較高轉速對應較低扭矩，沒有創造額外能量。"
+        "answer": "The ideal estimate gives a rear-wheel angular velocity of 4.0 rad/s and a rear-sprocket torque of 6.0 N·m; the higher rotational speed corresponds to lower torque and does not create additional energy."
       }
     },
     {
-      "name": "純滾動運動學",
+      "name": "Pure Rolling Kinematics",
       "equation": "v = Rω",
       "variables": [
-        { "symbol": "v", "meaning": "車輪軸心相對地面的前進速度", "unit": "m/s" },
-        { "symbol": "R", "meaning": "車輪的有效滾動半徑", "unit": "m" },
-        { "symbol": "ω", "meaning": "車輪繞輪軸的角速度", "unit": "rad/s" }
+        {
+          "symbol": "v",
+          "meaning": "Forward velocity of the wheel center relative to the ground",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "R",
+          "meaning": "Effective rolling radius of the wheel",
+          "unit": "m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Angular velocity of the wheel about its axle",
+          "unit": "rad/s"
+        }
       ],
-      "assumptions": "假設輪胎在平坦地面上純滾動、接觸處沒有縱向滑動，且有效半徑在計算期間近似固定；rad 為無量綱角度單位。輪胎變形、打滑、顛簸或半徑改變時，v = Rω 只能作近似。此式是運動學關係，不單獨決定推進力或能量損失。",
+      "assumptions": "Assume the tire rolls purely on level ground, with no longitudinal slip at the contact point, and that the effective radius remains approximately constant during the calculation; rad is a dimensionless angular unit. When the tire deforms, slips, encounters bumps, or changes radius, v = Rω is only an approximation. This is a kinematic relationship and does not by itself determine tractive force or energy losses.",
       "workedExample": {
-        "question": "自訂教學例中，後輪有效半徑 R = 0.34 m，角速度 ω = 3.0 rad/s，假設純滾動，車速是多少？",
+        "question": "In this illustrative tutorial example, the rear wheel has an effective radius R = 0.34 m and an angular velocity ω = 3.0 rad/s. Assuming pure rolling, what is the bicycle speed?",
         "steps": [
-          "使用 v = Rω，代入 0.34 m 與 3.0 rad/s。",
-          "計算 v = 0.34 × 3.0 = 1.02 m/s（因 rad 為無量綱）。"
+          "Use v = Rω, substituting 0.34 m and 3.0 rad/s.",
+          "Calculate v = 0.34 × 3.0 = 1.02 m/s (because rad is dimensionless)."
         ],
-        "answer": "純滾動近似下，車速為 1.02 m/s；這是自訂教學值，不代表特定實車速度。"
+        "answer": "Under the pure-rolling approximation, the speed is 1.02 m/s; this is an illustrative tutorial value and does not represent the speed of any particular bicycle."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能沿著踏板、曲柄、前鏈輪、鏈條、後齒盤到後輪指出踩踏力量的傳遞順序，並辨認車把與前叉負責轉向。",
-      "prerequisites": "能辨認圓周運動、推拉力與自行車的前後方向。",
-      "lesson": "觀察踩動曲柄時前鏈輪跟著轉，鏈條移動後帶動後輪齒盤。用手指沿零件逐段追蹤，並注意前輪由前叉連接車把控制，並非鏈條驅動。",
-      "activity": "用紙片或積木代表曲柄、兩個鏈輪與鏈條，依序移動模型並口述哪一段在傳力。",
-      "challenge": "畫出從腳到地面的能量路徑，並用不同顏色標示驅動零件、支撐車架與轉向零件。"
+      "level": "Elementary School",
+      "objective": "Can trace the sequence of pedaling force transmission through the pedal, crank, front chainring, chain, rear sprocket, and rear wheel, and identify the handlebar and fork as responsible for steering.",
+      "prerequisites": "Can identify circular motion, pushing and pulling forces, and the forward and backward directions of a bicycle.",
+      "lesson": "Observe how the front chainring turns when the crank is pedaled and how the moving chain then drives the rear sprocket. Trace the components one by one with a finger, and note that the front wheel is connected to and steered by the fork and handlebar; it is not driven by the chain.",
+      "activity": "Use pieces of paper or blocks to represent the crank, two sprockets, and chain. Move the model in sequence and say which part transmits the force at each step.",
+      "challenge": "Draw the energy path from the foot to the ground, using different colors to mark the drive components, supporting frame, and steering components."
     },
     {
-      "level": "國中",
-      "objective": "能用比例估算曲柄扭矩、齒數比與純滾動速度，並描述齒比提高轉速時扭矩的取捨。",
-      "prerequisites": "理解力臂、比例、角速度的基本概念，並能使用 sin 90° = 1。",
-      "lesson": "由 τ = rF sin θ 比較相同踩踏力作用在不同曲柄長度時的扭矩。將前後齒數視為比例，理想狀況下前鏈輪相對較大會使後輪每圈曲柄轉得較多，但可用扭矩比例下降。最後以 v = Rω 把後輪角速度換成純滾動車速。",
-      "activity": "使用自訂齒數組合計算後輪角速度比，再用自訂有效半徑計算車速，將每一步的單位寫出。",
-      "challenge": "在輸入曲柄角速度相同的前提下，比較兩組齒數比的理想後輪轉速與後齒盤扭矩比，說明不能由齒比推論輸出能量增加。"
+      "level": "Middle School",
+      "objective": "Can estimate crank torque, tooth-count ratio, and pure-rolling speed using proportions, and describe the torque trade-off when a gear ratio increases rotational speed.",
+      "prerequisites": "Understand the basic concepts of moment arm, ratio, and angular velocity, and can use sin 90° = 1.",
+      "lesson": "Use τ = rF sin θ to compare the torque produced by the same pedaling force acting with different crank lengths. Treat the front and rear tooth counts as a ratio: ideally, a relatively larger front chainring makes the rear wheel rotate more per crank revolution, but reduces the available torque ratio. Finally, use v = Rω to convert rear-wheel angular velocity into pure-rolling bicycle speed.",
+      "activity": "Use a chosen set of tooth counts to calculate the rear-wheel angular velocity ratio, then use a chosen effective radius to calculate speed, writing out the units at every step.",
+      "challenge": "With the input crank angular velocity held constant, compare the ideal rear-wheel speeds and rear-sprocket torque ratios for two tooth-count ratios, and explain why the gear ratio does not imply an increase in output energy."
     },
     {
-      "level": "高中",
-      "objective": "能以代數整理三個模型、繪製比例圖，並說明踏板力方向與傳動損耗如何限制理想估算。",
-      "prerequisites": "具備三角函數、比例式、單位換算及讀取簡單座標圖的能力。",
-      "lesson": "以 τ = rF sin θ 分析扭矩隨施力角度的變化，辨認力臂垂直時扭矩最大。由鏈條節圓速度相同推得角速度與齒數成反比，理想扭矩則反向變化。把後輪角速度帶入 v = Rω，繪製半徑固定時車速對角速度的直線圖，並將模型假設與實際損耗分開。",
-      "activity": "建立一張計算表，逐列改變 θ 或齒數比，畫出曲柄扭矩及理想輪速的關係圖並核對單位。",
-      "challenge": "提出一個能區分純滾動與打滑的觀察量，說明一旦接觸處滑動，哪個模型假設失效及預期圖表會如何偏離。"
+      "level": "High School",
+      "objective": "Can rearrange the three models algebraically, plot proportional relationships, and explain how pedal-force direction and drivetrain losses limit ideal estimates.",
+      "prerequisites": "Can use trigonometric functions, ratios, unit conversions, and simple coordinate plots.",
+      "lesson": "Use τ = rF sin θ to analyze how torque varies with the force angle, identifying that torque is greatest when the moment arm is perpendicular to the force. Derive the inverse relationship between angular velocity and tooth count from equal chain pitch-line speeds; the ideal torque varies inversely in the opposite direction. Substitute the rear-wheel angular velocity into v = Rω, plot speed against angular velocity for a fixed radius, and distinguish model assumptions from real-world losses.",
+      "activity": "Create a spreadsheet, varying θ or the tooth-count ratio row by row; plot the relationships for crank torque and ideal wheel speed, and check the units.",
+      "challenge": "Propose an observable quantity that can distinguish pure rolling from slipping. Explain which model assumption fails once there is sliding at the contact point and how the expected plot would deviate."
     },
     {
-      "level": "大學",
-      "objective": "能以向量力矩、角速度映射及輪地約束建立曲柄—鏈條—車輪的工程模型，並以功率守恆檢查齒比結果。",
-      "prerequisites": "熟悉向量叉積、角運動學、功率與基本微積分。",
-      "lesson": "將曲柄扭矩寫成位置向量與踏板力的叉積，並區分瞬時力矩和隨踏頻變化的平均量。以鏈條線速度相等連結前後鏈輪角速度，再用理想功率 τω 不變檢驗扭矩與轉速比。將車輪接觸點的無滑動約束寫成 v = Rω，並討論阻力、輪胎變形與鏈條損失如何加入工程模型。",
-      "activity": "以符號推導前後齒數比的速度與扭矩映射，選取自訂參數數值計算，並用輸入與輸出功率差表示損失。",
-      "challenge": "建立包含曲柄角度變化的簡化週期模型，指出哪些參數可由量測取得、哪些須另作假設，並檢查極限情況是否合理。"
+      "level": "University",
+      "objective": "Can build an engineering model of the crank–chain–wheel system using vector torque, angular-velocity mapping, and the wheel–ground constraint, and check the gear-ratio results using power conservation.",
+      "prerequisites": "Familiar with vector cross products, angular kinematics, power, and basic calculus.",
+      "lesson": "Express crank torque as the cross product of the position vector and pedal force, distinguishing instantaneous torque from averages that vary over the pedaling cycle. Relate the angular velocities of the front and rear sprockets through equal chain linear speed, then use constant ideal power τω to check the torque and speed ratios. Write the no-slip constraint at the wheel contact point as v = Rω, and discuss how resistance, tire deformation, and chain losses can be incorporated into an engineering model.",
+      "activity": "Derive the speed and torque mappings for the front-to-rear tooth-count ratio symbolically, calculate a chosen set of parameters, and express losses as the difference between input and output power.",
+      "challenge": "Build a simplified periodic model that includes changes in crank angle, identify which parameters can be obtained through measurement and which require additional assumptions, and check whether the limiting cases are reasonable."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次化、數值方法及系統辨識分析齒比、輸入扭矩、輪胎滾動與傳動損耗耦合的模型限制。",
-      "prerequisites": "具備常微分方程、數值計算、實驗資料處理與誤差傳播概念。",
-      "lesson": "將扭矩與滾動方程按代表性尺度無因次化，識別齒數比、輪半徑比及損耗比等控制參數。建立含曲柄週期輸入、鏈傳動效率及輪地阻力的低階數值模型，並比較純滾動約束與允許滑移的模型。以系統辨識觀點討論如何由踏頻、輪速與輸入力資料估計有效損耗，並檢查參數可識別性。",
-      "activity": "對自訂合成數據進行參數擬合，使用不同初始值檢查穩健性，並以殘差圖及敏感度分析比較模型。",
-      "challenge": "提出一種能分辨鏈傳動損失與輪胎接觸損失的實驗設計，說明量測頻率、校正及不確定度傳播對結論的影響。"
+      "level": "Graduate School",
+      "objective": "Can analyze the limitations of models coupling gear ratio, input torque, tire rolling, and drivetrain losses using nondimensionalization, numerical methods, and system identification.",
+      "prerequisites": "Familiar with ordinary differential equations, numerical computation, experimental data processing, and error propagation.",
+      "lesson": "Nondimensionalize the torque and rolling equations using representative scales, and identify governing parameters such as tooth-count ratio, wheel-radius ratio, and loss ratio. Build a low-order numerical model that includes periodic crank input, chain-drive efficiency, and wheel–ground resistance, and compare the pure-rolling constraint model with a model that allows slip. From a system-identification perspective, discuss how to estimate effective losses from cadence, wheel-speed, and input-force data, and assess parameter identifiability.",
+      "activity": "Fit parameters to chosen synthetic data, check robustness using different initial values, and compare models using residual plots and sensitivity analysis.",
+      "challenge": "Propose an experimental design that can distinguish chain-drive losses from tire–ground contact losses, and explain how measurement frequency, calibration, and uncertainty propagation affect the conclusions."
     },
     {
-      "level": "博士",
-      "objective": "能界定一項自行車傳動或輪地耦合的可檢驗研究問題，設計驗證方法，並量化不確定度與模型適用範圍。",
-      "prerequisites": "熟悉非線性動力系統、實驗設計、統計推論及工程模型驗證。",
-      "lesson": "從概念自行車的能量路徑提出可反駁的問題，例如齒比改變如何與週期踩踏波形及接觸狀態共同影響輸出速度波動。可選擇建立多尺度模型、發展低成本量測，或比較不同摩擦與輪胎變形假設；這些是可分支的研究方向，不是唯一學習路徑。以獨立實驗資料驗證預測，報告參數不確定度、模型偏差及外推限制。",
-      "activity": "撰寫一頁研究計畫，列出假說、可控變因、感測量、校正方式、重複試驗設計、估計方法與不確定度預算。",
-      "challenge": "提出一項延伸研究方向，設計能區分競爭性模型的驗證實驗，並說明若結果不符預測，如何修訂假設而非過度外推。"
+      "level": "Doctoral Level",
+      "objective": "Can define a testable research question about a bicycle drivetrain or wheel–ground coupling, design a validation method, and quantify uncertainty and the model's range of applicability.",
+      "prerequisites": "Develop familiarity with nonlinear dynamical systems, experimental design, statistical inference, and engineering model validation.",
+      "lesson": "Use the energy pathways of a conceptual bicycle to formulate falsifiable questions—for example, how changes in gear ratio interact with cyclic pedaling waveforms and contact conditions to affect fluctuations in output speed. You could choose to build a multiscale model, develop low-cost measurement methods, or compare different assumptions about friction and tire deformation. These are branching research directions, not a single prescribed learning path. Validate predictions using independent experimental data, and report parameter uncertainty, model bias, and limitations on extrapolation.",
+      "activity": "Write a one-page research plan listing the hypothesis, controllable variables, measured quantities, calibration method, repeated-trial design, estimation method, and uncertainty budget.",
+      "challenge": "Propose an extension to the research, design a validation experiment that can distinguish between competing models, and explain how you would revise the assumptions if the results do not match the predictions rather than extrapolating too far."
     }
   ]
 }

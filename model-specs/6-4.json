@@ -1,15 +1,15 @@
 {
   "id": "6-4",
   "chapter": 6,
-  "chapterTitle": "戰爭機械",
-  "name": "航空母艦",
-  "detail": "以非功能性、教育性外觀示意呈現航空母艦作為海上航空基地的系統關係：船體提供浮力與承載，飛行甲板形成起降作業面，艦島負責航行觀察與交通協調，機庫與升降機表示飛機在甲板與艦內間的轉運，感測桅杆抽象表示環境資訊來源，推進器僅示意船舶推進。模型不包含武器、戰術或可操作的內部構造。",
-  "modelFamily": "海上航空基地／大型水面載具概念模型",
-  "designStatus": "安全示意模型",
+  "chapterTitle": "War machinery",
+  "name": "Aircraft carrier",
+  "detail": "A non-functional, educational visual representation of an aircraft carrier as a system serving as an aviation base at sea: the hull provides buoyancy and structural support; the flight deck forms the takeoff and landing surface; the island supports navigation observation and traffic coordination; the hangar and elevators represent aircraft transfer between the deck and the interior of the ship; sensor masts abstractly represent sources of environmental information; and the propellers illustrate ship propulsion only. The model does not include weapons, tactics, or functional internal structures.",
+  "modelFamily": "Sea-Based Aviation Platform / Large Surface Vessel Concept Model",
+  "designStatus": "Safety Schematic Model",
   "parts": [
     {
       "id": "hull",
-      "label": "船體與浮力外殼",
+      "label": "Hull and Buoyancy Shell",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#526577",
-      "function": "以封閉船體提供浮力、承載甲板與上層結構，並在水面上形成主要航行外形；僅作外觀層級示意。"
+      "function": "The enclosed hull provides buoyancy, supports the deck and superstructure, and forms the vessel’s main shape above the waterline; shown at the exterior level only."
     },
     {
       "id": "flight_deck",
-      "label": "飛行甲板",
+      "label": "Flight Deck",
       "geometry": "panel",
       "position": [
         0.05,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#777F86",
-      "function": "提供寬闊、連續的航空作業表面；甲板上的抽象標線只表示分區與方向辨識，不代表操作指引。"
+      "function": "Provides a broad, continuous surface for aviation operations. Abstract markings on the deck indicate zones and orientation only and do not represent operational instructions."
     },
     {
       "id": "island",
-      "label": "艦島與指揮觀察區",
+      "label": "Island and Command/Observation Area",
       "geometry": "box",
       "position": [
         1.42,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#D5D9DB",
-      "function": "位於甲板一側的上層建築，用於抽象表示航行觀察、艦務協調與飛行作業管理空間。"
+      "function": "The superstructure on one side of the deck, shown abstractly as a space for navigation observation, shipboard coordination, and management of flight operations."
     },
     {
       "id": "hangar",
-      "label": "機庫空間",
+      "label": "Hangar Space",
       "geometry": "box",
       "position": [
         -0.2,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#AAB6BF",
-      "function": "表示甲板下方受保護的航空器存放與維護空間；以簡化體塊展示其相對位置，不呈現內部可組裝細節。"
+      "function": "Represents a protected aircraft storage and maintenance space below the deck. Its relative position is shown using simplified solid forms; no buildable internal details are depicted."
     },
     {
       "id": "elevator",
-      "label": "甲板升降平台",
+      "label": "Deck Elevator Platform",
       "geometry": "panel",
       "position": [
         -1.45,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#E3B34C",
-      "function": "以平台表示機庫與飛行甲板之間的垂直轉運介面；僅示意升降功能，不描述驅動機構或操作程序。"
+      "function": "The platform represents the vertical transfer interface between the hangar and flight deck. It illustrates the lifting function only and does not describe the drive mechanism or operating procedures."
     },
     {
       "id": "sensor_mast",
-      "label": "感測與通訊桅杆",
+      "label": "Sensor and Communications Mast",
       "geometry": "rod",
       "position": [
         1.48,
@@ -137,11 +137,11 @@
         0.2
       ],
       "color": "#54A6B5",
-      "function": "以非細節化桿件表示資訊收集與通訊設備的所在區域；不呈現特定感測器性能、頻率或操作參數。"
+      "function": "Non-detailed structural elements indicate the area containing information-gathering and communications equipment; no specific sensor performance, frequencies, or operating parameters are shown."
     },
     {
       "id": "propulsion",
-      "label": "船舶推進器示意",
+      "label": "Ship Propulsion Illustration",
       "geometry": "propeller",
       "position": [
         -2.42,
@@ -159,11 +159,11 @@
         -0.2
       ],
       "color": "#8496A6",
-      "function": "抽象表示船舶推進系統將動力轉為水流作用與船體前進；不呈現動力裝置內部或可製作尺寸。"
+      "function": "An abstract illustration of how a ship propulsion system converts power into an effect on the water and forward motion of the hull; no internal powerplant details or buildable dimensions are shown."
     },
     {
       "id": "aircraft",
-      "label": "航空器外形示意",
+      "label": "Aircraft Shape Illustration",
       "geometry": "wing",
       "position": [
         -0.25,
@@ -181,21 +181,21 @@
         0.35
       ],
       "color": "#D8E0E5",
-      "function": "作為甲板航空作業對象的抽象外形，說明航空器與航艦甲板的空間關係；不呈現武裝、性能或可操作細節。"
+      "function": "An abstract shape representing an object of flight-deck aviation operations, illustrating the spatial relationship between an aircraft and the carrier deck; no armament, performance, or functional details are shown."
     }
   ],
   "energyPath": [
-    "外部能源供給艦上推進系統（此處僅抽象表示，不指定能源裝置），形成可用的機械動力。",
-    "推進系統將動力傳至推進器，推進器使周圍水體產生反作用，帶動船體航行。",
-    "船體浮力與結構承載支撐甲板、艦島、機庫及航空作業所需空間。",
-    "航空器由機庫經升降平台轉至飛行甲板；此為物料與位置轉移的概念示意，非實際操作流程。",
-    "感測與通訊設備提供環境資訊，艦島中的人員協調航行與航空作業；訊號本身不直接產生推進力。"
+    "An external energy source supplies the ship’s propulsion system (abstractly represented here; no energy device is specified), producing usable mechanical power.",
+    "The propulsion system transmits power to the propellers, which act on the surrounding water; the resulting reaction moves the hull forward.",
+    "The hull’s buoyancy and structural capacity support the deck, island, hangar, and spaces required for aviation operations.",
+    "Aircraft are transferred from the hangar to the flight deck via the elevator platform. This is a conceptual illustration of material and positional transfer, not an actual operating procedure.",
+    "Sensors and communications equipment provide environmental information, while personnel in the island coordinate navigation and aviation operations; the signals themselves do not directly generate propulsive force."
   ],
-  "principle": "航空母艦的系統原理是將浮力承載、船舶航行、航空器存放轉運及甲板作業整合在同一大型水面平台上。封閉船體排開水體而獲得浮力，推進器與水體交換動量而推動船體；甲板提供航空作業面，機庫與升降平台建立艦內外的航空器轉運關係，艦島與感測通訊設備則支援觀察、資訊傳遞與協調。圖中不描述武器或作戰用途，亦不表示任何特定現役艦的精確配置。",
+  "principle": "An aircraft carrier’s system principle is to integrate buoyant support, ship navigation, aircraft storage and transfer, and flight-deck operations on one large surface platform. The enclosed hull displaces water to generate buoyancy, while the propellers exchange momentum with the water to propel the hull. The deck provides a surface for aviation operations; the hangar and elevator platform establish the aircraft transfer relationship between the interior and exterior of the ship; and the island and sensor and communications equipment support observation, information transfer, and coordination. The illustration does not describe weapons or combat use, nor does it represent the exact configuration of any specific active-service ship.",
   "animationStages": [
     {
-      "title": "浮力承載與系統就位",
-      "explanation": "船體排開水體並承托甲板及上層結構；此階段先呈現穩定浮航平台的物理基礎。",
+      "title": "Buoyant Support and System Placement",
+      "explanation": "The hull displaces water and supports the deck and superstructure; this stage presents the physical basis of a stable floating platform.",
       "activeParts": [
         "hull",
         "flight_deck",
@@ -204,16 +204,16 @@
       ]
     },
     {
-      "title": "航行推進",
-      "explanation": "以低速旋轉示意推進器對水體施力，水體反作用使船體獲得前進推力；動畫只表示因果方向，不代表實際航速或動力規格。",
+      "title": "Propulsion",
+      "explanation": "Low-speed rotation illustrates the propellers exerting force on the water, whose reaction produces forward thrust on the hull. The animation shows only the direction of cause and effect and does not represent actual speed or power specifications.",
       "activeParts": [
         "propulsion",
         "hull"
       ]
     },
     {
-      "title": "航空器位置轉運",
-      "explanation": "升降平台在機庫層與甲板層之間作垂直位移，示意航空器由艦內存放空間轉至甲板作業面；不呈現起飛、彈射或操作細節。",
+      "title": "Aircraft Position Transfer",
+      "explanation": "The elevator platform moves vertically between the hangar level and the deck level, illustrating the transfer of aircraft from the ship’s internal storage space to the flight-deck work surface; takeoff, catapult launch, and operating details are not shown.",
       "activeParts": [
         "hangar",
         "elevator",
@@ -222,8 +222,8 @@
       ]
     },
     {
-      "title": "資訊觀察與協調",
-      "explanation": "桅杆以柔和脈動表示感測／通訊資訊，艦島作為觀察與協調位置；資訊用於支援人員判斷，不直接驅動船體或航空器。",
+      "title": "Information Observation and Coordination",
+      "explanation": "A gentle pulsing of the mast represents sensor/communications information, while the island serves as an observation and coordination area. The information supports personnel decision-making; it does not directly drive the hull or aircraft.",
       "activeParts": [
         "sensor_mast",
         "island",
@@ -277,185 +277,185 @@
     "aircraft"
   ],
   "learningObjectives": [
-    "能指出船體、甲板、艦島、機庫與升降平台的不同功能，並說明它們如何組成海上航空作業平台。",
-    "能以浮力、承載與動量交換解釋船體如何浮航，以及推進器如何對船舶產生推力。",
-    "能區分物料轉運（機庫至甲板）與資訊支援（感測通訊至艦島協調），避免把訊號誤解為直接的機械動力。"
+    "Identify the different functions of the hull, deck, island, hangar, and elevator platform, and explain how they form a sea-based aviation platform.",
+    "Explain how the hull floats and how the propellers generate thrust on the ship using buoyancy, structural support, and momentum exchange.",
+    "Distinguish material transfer (hangar to deck) from information support (sensor communications to coordination in the island), avoiding the misconception that signals are direct mechanical power."
   ],
-  "studyQuestion": "若升降平台停止運作，機庫與飛行甲板之間的航空器轉運會受到什麼影響？請以模型指出受影響的零件，並區分這對航空作業與船體浮力／推進功能的影響。",
-  "caveat": "本模型是安全示意模型，只呈現航空母艦的一般載具、承載、航空器轉運與感測通訊概念；並非特定艦艇的精確複製，也不是可運作或可組裝的工程設計。航空器僅為抽象外形，不含武器；不提供武器運作、爆炸物、引信、發射、導引、瞄準、製作或操作細節。",
+  "studyQuestion": "If the elevator platform stops operating, how would this affect aircraft transfer between the hangar and flight deck? Use the model to identify the affected parts, and distinguish the impact on aviation operations from the impact on the hull’s buoyancy and propulsion functions.",
+  "caveat": "This is a safety demonstration model showing only general concepts of the aircraft carrier as a vessel, its structural support, aircraft transfer, and sensor communications. It is not an exact replica of a specific ship, nor is it a functional or buildable engineering design. The aircraft are abstract shapes and do not include weapons; no details are provided on weapon operation, explosives, fuses, launching, guidance, aiming, fabrication, or operation.",
   "mathCourse": {
     "id": "6-4",
-    "title": "航空母艦",
+    "title": "Aircraft Carrier",
     "equations": [
       {
-        "name": "阿基米德浮力與靜態浮航平衡",
-        "equation": "Fᵦ = ρ水 g V排；靜止浮航時 Fᵦ = W",
+        "name": "Archimedean Buoyancy and Static Floating Equilibrium",
+        "equation": "F_b = ρ_water g V_displaced;for static flotation F_b = W",
         "variables": [
           {
-            "symbol": "Fᵦ",
-            "meaning": "水對船體的浮力",
+            "symbol": "F_b",
+            "meaning": "Buoyant force exerted by water on the hull",
             "unit": "N"
           },
           {
-            "symbol": "ρ水",
-            "meaning": "周圍水體密度",
+            "symbol": "ρ_water",
+            "meaning": "Density of the surrounding water",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Acceleration due to gravity",
             "unit": "m·s⁻²"
           },
           {
-            "symbol": "V排",
-            "meaning": "船體排開水的體積",
+            "symbol": "V_displaced",
+            "meaning": "Volume of water displaced by the hull",
             "unit": "m³"
           },
           {
             "symbol": "W",
-            "meaning": "船體及其承載物的總重量",
+            "meaning": "Total weight of the hull and its load",
             "unit": "N"
           }
         ],
-        "assumptions": "假設船體處於近似靜止、流體密度均勻且重力場可視為均勻，以排水體積計算浮力；波浪、加速運動、進水、密度分層及船體姿態造成的動態效應不由此式完整描述。此式說明一般浮力，不是任何特定艦艇的排水量或性能資料。",
+        "assumptions": "Assume the hull is approximately stationary, the fluid density is uniform, and the gravitational field can be treated as uniform. Calculate buoyancy using the displaced volume. Dynamic effects caused by waves, acceleration, flooding, density stratification, and hull orientation are not fully described by this equation. It describes buoyancy in general; it is not displacement or performance data for any specific vessel.",
         "workedExample": {
-          "question": "一個概念模型的船體排開 0.012 m³ 淡水。取 ρ水 = 1000 kg·m⁻³、g = 9.8 m·s⁻²，求浮力，並判斷若模型總重量為 110 N 是否符合靜態垂直平衡。",
+          "question": "In a conceptual model, the hull displaces 0.012 m³ of fresh water. Take ρwater = 1000 kg·m⁻³ and g = 9.8 m·s⁻². Find the buoyant force and determine whether static vertical equilibrium is satisfied if the model's total weight is 110 N.",
           "steps": [
-            "代入浮力式：Fᵦ = 1000 kg·m⁻³ × 9.8 m·s⁻² × 0.012 m³ = 117.6 N。",
-            "比較浮力與重量：117.6 N 大於 110 N；在此簡化靜態模型中，船體會上浮至排水體積改變、浮力與重量相等的位置。"
+            "Substitute into the buoyancy equation: F_b = 1000 kg·m⁻³ × 9.8 m·s⁻² × 0.012 m³ = 117.6 N.",
+            "Compare buoyancy and weight: 117.6 N is greater than 110 N. In this simplified static model, the hull will rise until the displaced volume changes and the buoyant force equals the weight."
           ],
-          "answer": "此刻浮力為 117.6 N；要達到靜態平衡，排水體積須調整至 V排 = 110 N ÷ (1000 kg·m⁻³ × 9.8 m·s⁻²) ≈ 0.0112 m³。"
+          "answer": "At this moment, the buoyant force is 117.6 N. For static equilibrium, the displaced volume must adjust to Vdisplaced = 110 N ÷ (1000 kg·m⁻³ × 9.8 m·s⁻²) ≈ 0.0112 m³."
         }
       },
       {
-        "name": "推進器—水體動量交換的平均推力模型",
-        "equation": "F平均 = Δp水／Δt = m水 Δv水／Δt",
+        "name": "Average-Thrust Model for Momentum Exchange Between a Propulsor and Water",
+        "equation": "F_avg = Δp_water/Δt = m_water Δv_water/Δt",
         "variables": [
           {
-            "symbol": "F平均",
-            "meaning": "指定時間內水體動量改變所對應的平均力大小",
+            "symbol": "F_avg",
+            "meaning": "Magnitude of the average force corresponding to the change in water momentum over a specified time",
             "unit": "N"
           },
           {
-            "symbol": "Δp水",
-            "meaning": "水體動量改變量",
+            "symbol": "Δp_water",
+            "meaning": "Change in the water's momentum",
             "unit": "kg·m·s⁻¹"
           },
           {
-            "symbol": "m水",
-            "meaning": "所選分析區間內被加速水體的質量",
+            "symbol": "m_water",
+            "meaning": "Mass of the water being accelerated within the selected analysis interval",
             "unit": "kg"
           },
           {
-            "symbol": "Δv水",
-            "meaning": "該水體的速度改變量",
+            "symbol": "Δv_water",
+            "meaning": "Change in the velocity of that water",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "Δt",
-            "meaning": "動量改變所經歷的時間",
+            "meaning": "Time over which the momentum changes",
             "unit": "s"
           }
         ],
-        "assumptions": "這是牛頓第二定律的平均量形式；以水體作為分析對象時，推進器對水施力，水對推進器及船體的反作用方向相反。忽略非定常流、船體與水流的複雜耦合、阻力、渦流及效率損失，因此僅說明因果與量綱，不可用來推算真實船舶推力、航速或推進器設計。",
+        "assumptions": "This is the average-quantity form of Newton's second law. When the water is the object of analysis, the propulsor exerts a force on the water, and the water exerts a reaction force in the opposite direction on the propulsor and hull. Unsteady flow, complex interactions between the hull and water flow, drag, vortices, and efficiency losses are ignored. Therefore, this model illustrates only causality and dimensions; it must not be used to estimate the thrust, speed, or propulsor design of a real vessel.",
         "workedExample": {
-          "question": "在一個純概念示例中，某時間區間內 2.0 kg 水的速度改變量大小為 0.30 m·s⁻¹，歷時 0.50 s。求水體所受平均力大小，以及反作用力的方向關係。",
+          "question": "In a purely conceptual example, the magnitude of the velocity change of 2.0 kg of water over a time interval is 0.30 m·s⁻¹, and the interval lasts 0.50 s. Find the magnitude of the average force on the water and describe the direction of the reaction force.",
           "steps": [
-            "先算動量改變量：Δp水 = m水 Δv水 = 2.0 kg × 0.30 m·s⁻¹ = 0.60 kg·m·s⁻¹。",
-            "計算平均力：F平均 = Δp水／Δt = 0.60 kg·m·s⁻¹ ÷ 0.50 s = 1.2 N。"
+            "First calculate the change in momentum: Δpwater = mwater Δvwater = 2.0 kg × 0.30 m·s⁻¹ = 0.60 kg·m·s⁻¹.",
+            "Calculate the average force: Faverage = Δpwater/Δt = 0.60 kg·m·s⁻¹ ÷ 0.50 s = 1.2 N."
           ],
-          "answer": "水體所受平均力大小為 1.2 N；依作用力與反作用力，水對推進器及船體的力大小相等、方向相反。"
+          "answer": "The magnitude of the average force on the water is 1.2 N. By action and reaction, the force exerted by the water on the propulsor and hull is equal in magnitude and opposite in direction."
         }
       },
       {
-        "name": "升降平台的重力位能改變與理想提升功",
-        "equation": "ΔEₚ = W理想 = m g Δh",
+        "name": "Change in Gravitational Potential Energy and Ideal Lifting Work for an Elevator Platform",
+        "equation": "ΔEₚ = W_ideal = m g Δh",
         "variables": [
           {
             "symbol": "ΔEₚ",
-            "meaning": "物件上升造成的重力位能改變",
+            "meaning": "Change in gravitational potential energy caused by raising an object",
             "unit": "J"
           },
           {
-            "symbol": "W理想",
-            "meaning": "忽略損失時外力所需的提升功",
+            "symbol": "W_ideal",
+            "meaning": "Lifting work required from an external force when losses are ignored",
             "unit": "J"
           },
           {
             "symbol": "m",
-            "meaning": "隨升降平台移動之物件的質量",
+            "meaning": "Mass of the object moving with the elevator platform",
             "unit": "kg"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Acceleration due to gravity",
             "unit": "m·s⁻²"
           },
           {
             "symbol": "Δh",
-            "meaning": "物件的垂直高度改變",
+            "meaning": "Vertical change in the object's height",
             "unit": "m"
           }
         ],
-        "assumptions": "假設物件在均勻重力場中由靜止升至另一高度，初末動能相同，且只計重力位能變化；不包含升降平台自身質量、摩擦、結構變形、馬達效率與加減速需求。此為機庫與甲板間垂直轉運的概念能量模型，不代表實際操作流程或設備規格。",
+        "assumptions": "Assume the object is raised from rest to another height in a uniform gravitational field, with the same initial and final kinetic energies, and account only for the change in gravitational potential energy. This does not include the elevator platform's own mass, friction, structural deformation, motor efficiency, or acceleration requirements. This is a conceptual energy model for vertical transport between a hangar and a deck; it does not represent actual operating procedures or equipment specifications.",
         "workedExample": {
-          "question": "純教學假設某個質量為 3.0 kg 的物件隨概念升降平台上升 0.80 m，取 g = 9.8 m·s⁻²。求其重力位能增加量及理想提升功。",
+          "question": "As a purely educational hypothetical, an object with a mass of 3.0 kg is raised 0.80 m on a conceptual elevator platform. Take g = 9.8 m·s⁻². Find the increase in its gravitational potential energy and the ideal lifting work.",
           "steps": [
-            "使用 ΔEₚ = m g Δh，代入數值：3.0 kg × 9.8 m·s⁻² × 0.80 m。",
-            "計算得 ΔEₚ = 23.52 kg·m²·s⁻²；而 1 J = 1 kg·m²·s⁻²，因此理想提升功為 23.52 J。"
+            "Use ΔEₚ = m g Δh and substitute the values: 3.0 kg × 9.8 m·s⁻² × 0.80 m.",
+            "The result is ΔEₚ = 23.52 kg·m²·s⁻². Since 1 J = 1 kg·m²·s⁻², the ideal lifting work is 23.52 J."
           ],
-          "answer": "物件的重力位能增加約 23.5 J；忽略損失時，理想提升功亦約為 23.5 J。"
+          "answer": "The object's gravitational potential energy increases by approximately 23.5 J. When losses are ignored, the ideal lifting work is also approximately 23.5 J."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出船體、飛行甲板、機庫與升降平台，並用觀察說明船體浮在水面、平台連接上下空間。",
-        "prerequisites": "能分辨水面上下、物體輕重與位置高低，並能依外觀辨認模型零件。",
-        "lesson": "觀察船體浸在水中的部分，理解船體排開水後會受到向上的浮力，浮力能支持船體與甲板等結構。推進器與水互相作用可以帶動船前進，而升降平台則表示物件在機庫與甲板間改變高度。感測桅杆提供資訊，資訊和推力是不同作用。",
-        "activity": "以安全的漂浮物和水盆觀察載重增加時浸水部分如何改變，再在紙上配對模型零件與其功能；不測試或製作實際船舶設備。",
-        "challenge": "畫出船體、甲板、機庫與升降平台的簡圖，指出哪一項觀察支持浮力概念，並說明升降平台停止移動不等於船體立即失去浮力。"
+        "level": "Elementary School",
+        "objective": "Can identify the hull, flight deck, hangar, and elevator platform, and use observations to explain that the hull floats on the water and the platform connects spaces above and below.",
+        "prerequisites": "Can distinguish above and below the water surface, lighter and heavier objects, and higher and lower positions, and can identify model components by appearance.",
+        "lesson": "Observe the part of the hull immersed in water and understand that the hull displaces water and experiences an upward buoyant force, which can support the hull and structures such as the deck. Interaction between the propulsor and water can move the ship forward, while the elevator platform represents an object changing height between the hangar and deck. The sensor mast provides information; information and thrust are different functions.",
+        "activity": "Use safe floating objects and a basin of water to observe how the immersed portion changes as the load increases, then match model components with their functions on paper. Do not test or build actual ship equipment.",
+        "challenge": "Draw a simple diagram of the hull, deck, hangar, and elevator platform. Identify an observation that supports the concept of buoyancy, and explain why the elevator platform stopping does not mean the hull immediately loses buoyancy."
       },
       {
-        "level": "國中",
-        "objective": "能以比例及數值代入，估算簡化船體的浮力、推進器水體平均力及升降物件的位能變化。",
-        "prerequisites": "認識質量、重量、體積、速度、時間及能量的基本概念，能使用基本單位換算與乘除。",
-        "lesson": "浮力與排水體積、流體密度及重力加速度成正比，可用 Fᵦ = ρ水 g V排 代入估算。水體動量改變越快，平均力越大；升降物件的質量或高度差增加時，理想提升功也按比例增加。練習中須保留 SI 單位，並將數值視為自訂教學例子而非實機資料。",
-        "activity": "分組使用三組自訂排水體積與物件質量、高度差計算三個公式的結果，整理成表格並標示每一項的單位。",
-        "challenge": "比較兩個不同排水體積的教學例子，說明浮力比值如何隨體積改變；再指出平均推力模型與實際船舶推進之間至少兩項未納入因素。"
+        "level": "Middle School",
+        "objective": "Can substitute proportions and numerical values to estimate the buoyant force on a simplified hull, the average force on water from a propulsor, and the potential-energy change of an object being raised.",
+        "prerequisites": "Understands the basic concepts of mass, weight, volume, velocity, time, and energy, and can perform basic unit conversions, multiplication, and division.",
+        "lesson": "Buoyancy is directly proportional to displaced volume, fluid density, and acceleration due to gravity, and can be estimated by substituting values into F_b = ρwater g Vdisplaced. The faster the water's momentum changes, the greater the average force. Increasing the mass of an object being raised or the height difference increases the ideal lifting work proportionally. Keep SI units in the exercises, and treat the values as made-up educational examples rather than data for real equipment.",
+        "activity": "In groups, use three sets of self-selected displaced volumes and object masses and height differences to calculate the results of the three equations. Organize the results in a table and label the units for each quantity.",
+        "challenge": "Compare two educational examples with different displaced volumes and explain how the buoyant-force ratio changes with volume. Then identify at least two factors omitted from the average-thrust model compared with actual ship propulsion."
       },
       {
-        "level": "高中",
-        "objective": "能進行公式代數變形、向量方向判讀與資料圖表解讀，並辨認靜態平衡和平均推力模型的適用範圍。",
-        "prerequisites": "熟悉比例、代數式、牛頓運動定律、功與能量，並能繪製座標圖及解讀斜率。",
-        "lesson": "由垂直方向合力為零推得靜態浮航條件 Fᵦ = W，並可由此反求理想排水體積。將 F平均 = Δp水／Δt 視為水體動量對時間變化率時，力方向由速度變化方向決定，船體受到反作用力。由 ΔEₚ = mgΔh 可用質量—位能圖或高度—位能圖辨認斜率所代表的物理量。",
-        "activity": "使用自行設定且標明假設的資料，繪製排水體積—浮力及高度差—位能變化圖；另以箭頭圖畫出水體受力與船體反作用力方向。",
-        "challenge": "給定自訂的重量與水體密度，代數求出平衡排水體積，並說明波浪造成的加速度或流體密度變化為何會使靜態圖表不再足以描述狀態。"
+        "level": "High School",
+        "objective": "Can rearrange equations algebraically, interpret vector directions, and read data charts, and can identify the applicable limits of static equilibrium and the average-thrust model.",
+        "prerequisites": "Is familiar with proportions, algebraic expressions, Newton's laws of motion, work, and energy, and can plot coordinate graphs and interpret their slopes.",
+        "lesson": "Derive the static floating condition F_b = W from the zero net force in the vertical direction, and use it to find the ideal displaced volume. Treat Faverage = Δpwater/Δt as the rate of change of water momentum over time: the force direction is determined by the direction of the velocity change, and the hull experiences the reaction force. Use ΔEₚ = mgΔh to identify the physical quantity represented by the slope of a mass–potential-energy or height–potential-energy graph.",
+        "activity": "Use self-selected data with stated assumptions to plot displaced volume versus buoyant force and height difference versus change in potential energy. Also draw a force diagram with arrows showing the force on the water and the reaction force on the hull.",
+        "challenge": "Given self-selected weight and water density, use algebra to find the equilibrium displaced volume, and explain why acceleration caused by waves or changes in fluid density make a static graph insufficient to describe the state."
       },
       {
-        "level": "大學",
-        "objective": "能以自由體圖、向量動量平衡及微積分觀點建構浮力、推進動量交換與升降轉運的工程簡化模型。",
-        "prerequisites": "具備微積分、向量、牛頓力學、流體靜力學入門及能量守恆的基礎。",
-        "lesson": "浮力可視為靜水壓力在封閉船體表面的合力，其垂直合力在均勻流體中等於排開流體的重量。推進器部分以控制體積的動量通量與外力平衡理解，簡式 F平均 = Δp水／Δt 是對時間積分後的平均描述，方向須依選定控制體判定。升降轉運以位能增量建立最低理想功，再把平台質量、摩擦、驅動損失與加速度列為後續模型項。",
-        "activity": "建立只含垂直力的船體自由體圖，以及包住推進器附近水體的示意控制體；用一組自訂邊界條件比較靜態浮力估算與含額外外力的修正模型。",
-        "challenge": "寫出適用於時間變動情況的動量平衡積分式草案，標明系統邊界、外力與忽略項，並解釋為何僅知道某段水體的速度改變不足以推得真實推進效率。"
+        "level": "University",
+        "objective": "Can construct simplified engineering models of buoyancy, propulsive momentum exchange, and elevator transport using free-body diagrams, vector momentum balances, and calculus.",
+        "prerequisites": "Has a foundation in calculus, vectors, Newtonian mechanics, introductory fluid statics, and conservation of energy.",
+        "lesson": "Buoyancy can be regarded as the resultant of hydrostatic pressure over the enclosed hull surface; in a uniform fluid, its vertical resultant equals the weight of the displaced fluid. Understand the propulsor in terms of momentum flux and external-force balance for a control volume. The simple relation Faverage = Δpwater/Δt is an average description obtained by integrating over time; its direction must be determined with respect to the selected control volume. For elevator transport, use the increase in potential energy to establish the minimum ideal work, then include platform mass, friction, drive losses, and acceleration as additional terms in a more detailed model.",
+        "activity": "Construct a hull free-body diagram containing only vertical forces and a schematic control volume enclosing the water near a propulsor. Use a set of self-selected boundary conditions to compare a static buoyancy estimate with a modified model that includes additional external forces.",
+        "challenge": "Draft an integral momentum-balance equation applicable to time-varying conditions, labeling the system boundary, external forces, and neglected terms. Explain why knowing only the velocity change of a quantity of water over an interval is insufficient to determine the actual propulsion efficiency."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法及系統辨識思維，評估簡化模型的尺度效應、參數敏感度與可辨識限制。",
-        "prerequisites": "具備流體力學、數值計算、量測誤差、常微分方程及實驗設計的基礎。",
-        "lesson": "可將浮航問題用特徵長度、流體密度與重力建立無因次量，檢查尺度縮小後重力與黏性效應的相對重要性是否改變。對推進器—水體系統，可選擇控制體積並以數值離散追蹤動量通量，但須檢查網格、時間步長與邊界條件敏感度。將升降平台視為簡化動態系統時，可比較理想位能模型與含摩擦、平台自重的替代模型，並討論哪些量測足以辨識參數。",
-        "activity": "以自訂合成資料進行參數敏感度或數值收斂測試，記錄模型輸入、無因次群、網格或步長選擇及結果變化，避免套用未經驗證的實機參數。",
-        "challenge": "提出一套非操作性的縮尺水槽研究方案，說明需控制的相似條件、可觀測量、量測不確定度與模型偏差，並指出哪些尺度效應使結果不宜直接外推。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system-identification approaches to evaluate scale effects, parameter sensitivity, and identifiability limits of simplified models.",
+        "prerequisites": "Has a foundation in fluid mechanics, numerical computation, measurement uncertainty, ordinary differential equations, and experimental design.",
+        "lesson": "The buoyancy problem can be expressed using dimensionless quantities based on characteristic length, fluid density, and gravity to assess whether the relative importance of gravity and viscous effects changes when the scale is reduced. For a propeller–water system, a control volume can be selected and numerical discretization used to track momentum fluxes, but sensitivity to the mesh, time step, and boundary conditions must be checked. When treating a lift platform as a simplified dynamic system, an ideal potential-energy model can be compared with alternative models that include friction and the platform’s own weight, with a discussion of which measurements are sufficient to identify the parameters.",
+        "activity": "Use custom synthetic data for parameter-sensitivity or numerical-convergence tests. Record the model inputs, dimensionless groups, mesh or time-step choices, and changes in results, and avoid applying unvalidated parameters from real systems.",
+        "challenge": "Propose a non-operational research plan for a scale-model water tank study. Describe the similarity conditions to control, observable quantities, measurement uncertainty, and model bias, and identify the scale effects that make the results unsuitable for direct extrapolation."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的航空母艦概念平台物理研究問題，設計安全的實驗或計算驗證，並量化不確定度與外推界限。",
-        "prerequisites": "具備進階流體與結構建模、科學計算、實驗量測、統計推論及研究倫理能力；可依研究問題採取不同專長路徑。",
-        "lesson": "可延伸探討波浪下浮力與承載耦合、移動平台之水體動量交換模型的尺度相似性，或垂直轉運簡化系統的能量耗散辨識；這些是彼此可分開發展的研究方向，並非唯一學習路徑。研究設計應明確界定系統邊界、假設、可觀測量與替代解釋，再以安全的縮尺試驗或經驗證的數值模型檢驗。報告需將量測誤差、參數不確定度、模型形式誤差與外推限制分開呈現，不推論特定艦艇的性能。",
-        "activity": "撰寫一頁研究計畫，從浮力、動量交換或升降能量三者擇一，提出可否證假說、量測與分析方法、獨立重複或數值驗證安排，以及不確定度傳播步驟。",
-        "challenge": "提出一項可延伸的原創研究方向，說明如何用敏感度分析與獨立驗證區分競爭模型，並列出安全、尺度效應與資料不足可能造成的推論邊界。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable physical research questions about a conceptual aircraft-carrier platform, design safe experimental or computational validation, and quantify uncertainty and limits on extrapolation.",
+        "prerequisites": "Has advanced skills in fluid and structural modeling, scientific computing, experimental measurement, statistical inference, and research ethics; different areas of specialization may be pursued according to the research question.",
+        "lesson": "Possible extensions include studying the coupling between buoyancy and load-bearing under waves, scale similarity in models of momentum exchange between a moving platform and the water, or identifying energy dissipation in a simplified vertical-transport system. These are independent research directions that can be developed separately, not the only learning paths. The research design should clearly define the system boundaries, assumptions, observable quantities, and alternative explanations, then test them using safe scale-model experiments or validated numerical models. Reports should present measurement error, parameter uncertainty, model-form error, and limits on extrapolation separately, without drawing conclusions about the performance of any specific vessel.",
+        "activity": "Write a one-page research proposal choosing one of the following: buoyancy, momentum exchange, or lift energy. State a falsifiable hypothesis, measurement and analysis methods, plans for independent replication or numerical validation, and steps for uncertainty propagation.",
+        "challenge": "Propose an original research direction that can be developed further. Explain how sensitivity analysis and independent validation could be used to distinguish competing models, and list the limits on inference that may arise from safety constraints, scale effects, and insufficient data."
       }
     ]
   }

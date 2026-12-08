@@ -1,15 +1,15 @@
 {
   "id": "3-7",
   "chapter": 3,
-  "chapterTitle": "工廠生產機械",
-  "name": "手持印碼機",
-  "detail": "以手持移動式噴墨印碼為原理的教學拆解模型。操作者握住機身，讓底部導向滾輪沿產品表面移動；滾輪編碼器回報位移，控制器依移動速度與字元點陣時序驅動噴嘴，在表面形成連續可讀的批號或日期。採用剖開式外殼呈現內部能源、控制及供墨關係，並非特定品牌或量產機型的複製。",
-  "modelFamily": "手持移動式噴墨印碼設備",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Factory Production Machinery",
+  "name": "Handheld Coding Machine",
+  "detail": "An instructional teardown model based on handheld, mobile inkjet coding. The operator holds the unit and moves it across the product surface with the bottom guide rollers; a roller encoder reports displacement, and the controller drives the nozzles according to the travel speed and character dot-matrix timing to form a continuous, readable lot number or date on the surface. The cutaway housing illustrates the relationships among the internal power, control, and ink-supply systems. It is not a replica of any specific brand or production model.",
+  "modelFamily": "Handheld Mobile Inkjet Coding Equipment",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "housing",
-      "label": "握持機身與護罩",
+      "label": "Handgrip and Protective Housing",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#315A78",
-      "function": "承載並保護電池、控制器及墨水匣，提供手持握持外形；下方開口露出噴頭與接觸滾輪。"
+      "function": "Houses and protects the battery, controller, and ink cartridge, and provides a handheld grip. The opening underneath exposes the printhead and contact roller."
     },
     {
       "id": "battery",
-      "label": "可充電電池組",
+      "label": "Rechargeable Battery Pack",
       "geometry": "box",
       "position": [
         -0.42,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#E5A52E",
-      "function": "提供直流電力給控制器、感測器與噴墨驅動電路；不直接推動印碼機沿產品表面前進。"
+      "function": "Provides DC power to the controller, sensors, and inkjet drive circuit; it does not directly propel the coding printer across the product surface."
     },
     {
       "id": "controller",
-      "label": "控制與點陣驅動板",
+      "label": "Control and Dot-Matrix Drive Board",
       "geometry": "panel",
       "position": [
         0.3,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#4BAA91",
-      "function": "接收觸發與滾輪位移訊號，依設定字元的點陣資料及移動速度，計算並輸出噴嘴發射時序。"
+      "function": "Receives the trigger and roller-displacement signals, then calculates and outputs nozzle firing timing based on the dot-matrix data for the selected characters and the travel speed."
     },
     {
       "id": "inkCartridge",
-      "label": "墨水匣與供墨腔",
+      "label": "Ink Cartridge and Supply Chamber",
       "geometry": "capsule",
       "position": [
         0.48,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#303842",
-      "function": "儲存印字用墨水並將墨水供應至噴頭；此概念模型不指定墨水化學配方或特定匣體規格。"
+      "function": "Stores printing ink and supplies it to the printhead. This conceptual model does not specify an ink chemical formulation or a particular cartridge specification."
     },
     {
       "id": "nozzlePlate",
-      "label": "噴嘴列與噴頭面",
+      "label": "Nozzle Array and Printhead Face",
       "geometry": "panel",
       "position": [
         0.32,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#536B9B",
-      "function": "接收驅動訊號，將墨水以受控液滴噴向下方產品表面；噴嘴列的點陣發射共同構成字元筆畫。"
+      "function": "Receives drive signals and ejects controlled ink droplets toward the product surface below. The dot-matrix firing of the nozzle array combines to form character strokes."
     },
     {
       "id": "encoderWheel",
-      "label": "接觸式位移編碼輪",
+      "label": "Contact Displacement Encoder Wheel",
       "geometry": "cylinder",
       "position": [
         -0.66,
@@ -137,11 +137,11 @@
         0.55
       ],
       "color": "#D96C43",
-      "function": "接觸產品表面並隨手持移動而轉動，產生位移／速度脈衝回報控制器，使列印間距依實際移動同步。"
+      "function": "Contacts the product surface and rotates as the unit is moved by hand, generating displacement/speed pulses for the controller so that print spacing stays synchronized with actual movement."
     },
     {
       "id": "trigger",
-      "label": "列印觸發鍵",
+      "label": "Print Trigger Button",
       "geometry": "box",
       "position": [
         0.24,
@@ -159,11 +159,11 @@
         0.9
       ],
       "color": "#E45C50",
-      "function": "由操作者按下以啟動或允許列印流程，向控制器提供開始訊號；按鍵本身不供墨也不產生噴射。"
+      "function": "Pressed by the operator to start or enable the printing process, providing a start signal to the controller; the button itself does not supply ink or generate ejection."
     },
     {
       "id": "statusDisplay",
-      "label": "狀態與字元顯示窗",
+      "label": "Status and Character Display Window",
       "geometry": "panel",
       "position": [
         0.1,
@@ -181,21 +181,21 @@
         0.55
       ],
       "color": "#6BC7D4",
-      "function": "呈現設定字元或設備狀態，讓操作者在移動印碼前確認內容；顯示窗不參與噴墨動作。"
+      "function": "Displays the selected characters or equipment status so the operator can check the content before moving the printer to code. The display window does not participate in ink ejection."
     }
   ],
   "energyPath": [
-    "電池組輸出直流電，供應控制器、位移感測及噴嘴驅動所需電力。",
-    "操作者按下觸發鍵，控制器接收啟動訊號並讀取待印字元的點陣資料。",
-    "印碼機沿產品表面移動時，接觸式編碼輪轉動並回報位移脈衝；移動是由操作者提供，不是機內馬達牽引。",
-    "控制器將編碼輪脈衝與字元點陣同步，按列印時序驅動噴嘴列。",
-    "墨水匣供墨至噴頭，噴嘴依驅動訊號噴出液滴，在移動中的表面逐列組成日期或批號。"
+    "The battery pack outputs DC power to supply the controller, displacement sensing, and nozzle drive.",
+    "The operator presses the trigger button. The controller receives the start signal and reads the dot-matrix data for the characters to be printed.",
+    "As the coding printer moves across the product surface, the contact encoder wheel rotates and reports displacement pulses. The operator provides the movement; it is not driven by an internal motor.",
+    "The controller synchronizes the encoder-wheel pulses with the character dot matrix and drives the nozzle array according to the print timing.",
+    "The ink cartridge supplies ink to the printhead. The nozzles eject droplets according to the drive signals, forming a date or lot number line by line on the moving surface."
   ],
-  "principle": "手持印碼是以相對移動完成列印：操作者提供機身沿產品表面的平移，接觸式編碼輪量測該位移，控制器據此調整點陣噴射的時間間隔；墨水匣供墨，噴嘴列依字元點陣逐點噴出液滴。若噴射節奏未與實際移動同步，字元會拉伸、壓縮或間距不均。此模型呈現常見的編碼輪同步噴墨概念，不表示所有手持印碼機均採相同結構。",
+  "principle": "Handheld coding prints by relative motion: the operator moves the unit along the product surface, the contact encoder wheel measures that displacement, and the controller adjusts the time intervals between dot-matrix firings accordingly. The ink cartridge supplies ink, and the nozzle array ejects droplets point by point according to the character dot matrix. If the firing rhythm is not synchronized with actual movement, the characters will stretch, compress, or have uneven spacing. This model illustrates the common concept of encoder-wheel-synchronized inkjet printing; it does not imply that all handheld coding printers use the same structure.",
   "animationStages": [
     {
-      "title": "待命與準備",
-      "explanation": "電池供電，控制器讀取字元設定；噴嘴保持未發射，編碼輪尚未因機身移動而轉動。操作者確認顯示窗內容並將噴頭對準產品表面。",
+      "title": "Standby and Preparation",
+      "explanation": "The battery supplies power and the controller reads the character settings; the nozzles remain unfired, and the encoder wheel has not yet rotated due to movement of the unit. The operator checks the display window and aligns the printhead with the product surface.",
       "activeParts": [
         "battery",
         "controller",
@@ -203,8 +203,8 @@
       ]
     },
     {
-      "title": "觸發並開始移動",
-      "explanation": "操作者按下觸發鍵啟動列印，並沿表面推移機身；編碼輪接觸表面後隨位移滾動，向控制器提供代表前進距離的脈衝。",
+      "title": "Trigger and Start Moving",
+      "explanation": "The operator presses the trigger button to start printing and moves the unit along the surface. Once the encoder wheel contacts the surface, it rolls with the displacement and provides the controller with pulses representing the distance traveled.",
       "activeParts": [
         "trigger",
         "encoderWheel",
@@ -212,8 +212,8 @@
       ]
     },
     {
-      "title": "位移同步噴印",
-      "explanation": "控制器根據編碼輪脈衝與字元點陣安排噴射時序，墨水匣向噴頭供墨，噴嘴列朝表面噴出液滴；機身移動與逐點沉積共同形成字元。",
+      "title": "Displacement-Synchronized Printing",
+      "explanation": "The controller uses the encoder-wheel pulses and character dot matrix to schedule firing. The ink cartridge supplies the printhead, and the nozzle array ejects droplets toward the surface; the unit's movement and the deposition of individual dots together form the characters.",
       "activeParts": [
         "encoderWheel",
         "controller",
@@ -222,8 +222,8 @@
       ]
     },
     {
-      "title": "完成與停噴",
-      "explanation": "到達所需印碼長度後，操作者停止推移或放開觸發鍵；控制器停止噴嘴發射，編碼輪停止轉動，已沉積的點列留在產品表面。",
+      "title": "Completion and Firing Stop",
+      "explanation": "Once the required coding length is reached, the operator stops moving the unit or releases the trigger. The controller stops nozzle firing, the encoder wheel stops rotating, and the deposited dot lines remain on the product surface.",
       "activeParts": [
         "trigger",
         "controller",
@@ -289,180 +289,180 @@
     "statusDisplay"
   ],
   "learningObjectives": [
-    "能指出電池、觸發鍵、控制器、墨水匣、噴嘴列與編碼輪各自的功能，並區分供電、控制、供墨和沉積。",
-    "能依因果順序說明操作者移動、編碼輪回報位移、控制器同步點陣時序及噴嘴噴墨如何共同形成字元。",
-    "能解釋編碼輪未接觸或位移回報不同步時，列印間距或字形可能失真的原因。"
+    "Can identify the functions of the battery, trigger button, controller, ink cartridge, nozzle array, and encoder wheel, and distinguish among power supply, control, ink supply, and deposition.",
+    "Can explain, in causal order, how the operator's movement, the encoder wheel's displacement feedback, the controller's synchronization of dot-matrix timing, and nozzle ink ejection work together to form characters.",
+    "Can explain why print spacing or character shapes may be distorted when the encoder wheel is not in contact or its displacement feedback is not synchronized."
   ],
-  "studyQuestion": "若操作者以不同速度推動印碼機，但控制器仍以固定時間間隔驅動噴嘴，字元的長寬或點距會如何改變？編碼輪提供的訊號如何改善這個問題？",
-  "caveat": "未指定品牌、機型或印碼技術細節，因此本件是概念工程模型，採常見的手持式編碼輪同步噴墨原理作教學拆解；其外形、內部配置與零件尺寸均為示意，不應視為特定實物的精確再現。不同設備可能使用其他位移感測、供墨或噴射方案。",
+  "studyQuestion": "If the operator moves the coding printer at different speeds but the controller continues to drive the nozzles at fixed time intervals, how will the character dimensions or dot spacing change? How does the signal from the encoder wheel improve this problem?",
+  "caveat": "No brand, model, or coding-technology details are specified. This is therefore a conceptual engineering model that uses the common principle of encoder-wheel-synchronized inkjet printing for a handheld coding printer as an instructional teardown. Its shape, internal layout, and component dimensions are illustrative and should not be considered an exact reproduction of a specific physical product. Different equipment may use other displacement-sensing, ink-supply, or ejection methods.",
   "mathCourse": {
     "id": "3-7",
-    "title": "手持印碼機",
+    "title": "Handheld inkjet printer",
     "equations": [
       {
-        "name": "編碼輪角位移與線位移",
+        "name": "Encoder wheel angular displacement and linear displacement",
         "equation": "Δx = rΔθ = n(2πr/N)",
         "variables": [
           {
             "symbol": "Δx",
-            "meaning": "產品表面相對移動距離",
+            "meaning": "Relative distance traveled across the product surface",
             "unit": "m"
           },
           {
             "symbol": "r",
-            "meaning": "編碼輪有效滾動半徑",
+            "meaning": "Effective rolling radius of the encoder wheel",
             "unit": "m"
           },
           {
             "symbol": "Δθ",
-            "meaning": "編碼輪轉過的角位移",
+            "meaning": "Angular displacement of the encoder wheel",
             "unit": "rad"
           },
           {
             "symbol": "n",
-            "meaning": "控制器讀到的編碼脈衝數",
+            "meaning": "Number of encoder pulses read by the controller",
             "unit": "1"
           },
           {
             "symbol": "N",
-            "meaning": "編碼輪每轉一圈的脈衝數",
-            "unit": "脈衝／轉"
+            "meaning": "Number of pulses per encoder wheel revolution",
+            "unit": "pulses/revolution"
           }
         ],
-        "assumptions": "假設輪子純滾動、有效半徑固定且每個脈衝代表均勻角增量；表面打滑、輪子變形、脈衝漏讀或脈衝數規格不明時，距離換算會有誤差。這是概念模型計算，不代表特定設備的編碼輪規格。",
+        "assumptions": "Assume pure rolling, a constant effective radius, and a uniform angular increment represented by each pulse. Surface slippage, wheel deformation, missed pulses, or an unspecified pulse count will cause errors in the distance conversion. This is a conceptual model calculation and does not represent the encoder wheel specifications of any particular device.",
         "workedExample": {
-          "question": "假設教學用編碼輪有效半徑為 0.010 m、每轉產生 200 個脈衝，讀到 30 個脈衝時，估計相對移動距離為多少？",
+          "question": "If the effective radius of an encoder wheel in a custom teaching example is 0.010 m and it generates 200 pulses per revolution, what is the estimated relative travel distance when 30 pulses are read?",
           "steps": [
-            "每脈衝代表的距離為 2πr/N = 2π × 0.010 m ÷ 200 = 0.0003142 m。",
-            "乘以 30 個脈衝：Δx = 30 × 0.0003142 m = 0.009425 m。"
+            "The distance represented by each pulse is 2πr/N = 2π × 0.010 m ÷ 200 = 0.0003142 m.",
+            "Multiply by 30 pulses: Δx = 30 × 0.0003142 m = 0.009425 m."
           ],
-          "answer": "估計移動距離約為 0.00942 m（9.42 mm）；數值僅為自訂教學例。"
+          "answer": "The estimated travel distance is approximately 0.00942 m (9.42 mm); this value is from a custom teaching example only."
         }
       },
       {
-        "name": "位移同步點列的時間間隔",
-        "equation": "Δt = p/v（等價地，f = v/p）",
+        "name": "Time interval between displacement-synchronized dot columns",
+        "equation": "Δt = p/v(equivalently, f = v/p)",
         "variables": [
           {
             "symbol": "Δt",
-            "meaning": "相鄰點列或點欄的噴射時間間隔",
+            "meaning": "Jetting time interval between adjacent dot columns or rows",
             "unit": "s"
           },
           {
             "symbol": "p",
-            "meaning": "沿移動方向的目標點距",
+            "meaning": "Target dot spacing along the direction of motion",
             "unit": "m"
           },
           {
             "symbol": "v",
-            "meaning": "印碼機相對產品表面的移動速度",
+            "meaning": "Speed of the printer relative to the product surface",
             "unit": "m/s"
           },
           {
             "symbol": "f",
-            "meaning": "沿移動方向的點列觸發頻率",
+            "meaning": "Dot-column trigger frequency along the direction of motion",
             "unit": "Hz"
           }
         ],
-        "assumptions": "假設一個等間距點列對應表面前進距離 p，且在所計算區間內速度近似固定；實際控制器可按編碼輪位移脈衝而非固定時鐘安排噴射。速度快速變化、加減速、脈衝量化及噴射延遲均會使簡化關係需改用即時位移或校正模型。",
+        "assumptions": "Assume that each evenly spaced dot column corresponds to a surface travel distance p and that speed is approximately constant over the interval being calculated. An actual controller may schedule jetting based on encoder-wheel displacement pulses rather than a fixed clock. Rapid speed changes, acceleration and deceleration, pulse quantization, and jetting delay mean that the simplified relationship may need to be replaced by a real-time displacement or calibration model.",
         "workedExample": {
-          "question": "若自訂教學目標點距為 0.0015 m，印碼機相對表面速度為 0.12 m/s，理想相鄰點列時間間隔及頻率各為多少？",
+          "question": "If the target dot spacing in a custom teaching example is 0.0015 m and the printer's speed relative to the surface is 0.12 m/s, what are the ideal time interval and frequency between adjacent dot columns?",
           "steps": [
-            "時間間隔 Δt = p/v = 0.0015 m ÷ 0.12 m/s = 0.0125 s。",
-            "頻率 f = 1/Δt = 1 ÷ 0.0125 s = 80 Hz；亦可由 v/p = 0.12 ÷ 0.0015 = 80 s⁻¹ 得出。"
+            "Time interval Δt = p/v = 0.0015 m ÷ 0.12 m/s = 0.0125 s.",
+            "Frequency f = 1/Δt = 1 ÷ 0.0125 s = 80 Hz; it can also be calculated as v/p = 0.12 ÷ 0.0015 = 80 s⁻¹."
           ],
-          "answer": "理想時間間隔為 0.0125 s，點列頻率為 80 Hz；此為自訂示例，不是設備性能值。"
+          "answer": "The ideal time interval is 0.0125 s, and the dot-column frequency is 80 Hz; this is a custom example, not a device performance value."
         }
       },
       {
-        "name": "液滴飛行的重力運動近似",
-        "equation": "y(t) = v₀ᵧt − ½gt²；x(t) = v₀ₓt",
+        "name": "Approximation of gravitational motion during droplet flight",
+        "equation": "y(t) = v₀ᵧt − ½gt²;x(t) = v₀ₓt",
         "variables": [
           {
             "symbol": "y",
-            "meaning": "液滴相對噴出位置的垂直位移（向上為正）",
+            "meaning": "Vertical displacement of the droplet relative to its ejection position (upward is positive)",
             "unit": "m"
           },
           {
             "symbol": "x",
-            "meaning": "液滴相對噴出位置的水平位移",
+            "meaning": "Horizontal displacement of the droplet relative to its ejection position",
             "unit": "m"
           },
           {
             "symbol": "v₀ᵧ",
-            "meaning": "噴出瞬間液滴的垂直速度分量",
+            "meaning": "Vertical velocity component of the droplet at the instant of ejection",
             "unit": "m/s"
           },
           {
             "symbol": "v₀ₓ",
-            "meaning": "噴出瞬間液滴的水平速度分量",
+            "meaning": "Horizontal velocity component of the droplet at the instant of ejection",
             "unit": "m/s"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度大小（本例採用近似值）",
+            "meaning": "Magnitude of gravitational acceleration (approximate value used in this example)",
             "unit": "m/s²"
           }
         ],
-        "assumptions": "假設液滴噴出後作無空氣阻力的拋體運動，重力場均勻且噴頭與表面幾何固定；微小液滴的空氣阻力、氣流、表面潤濕、噴射驅動與液滴變形可能不可忽略，因此本式只用於教學估算飛行時間與偏移，不能據此預測特定噴頭的實際落點或性能。",
+        "assumptions": "Assume that after ejection the droplet follows projectile motion with no air resistance, the gravitational field is uniform, and the geometry between the printhead and the surface is fixed. Air resistance on tiny droplets, airflow, surface wetting, the jetting drive, and droplet deformation may not be negligible. Therefore, this equation is for teaching estimates of flight time and displacement only; it cannot be used to predict the actual landing position or performance of a particular printhead.",
         "workedExample": {
-          "question": "自訂示例中，液滴以水平速度 v₀ₓ = 2.0 m/s 噴出，初始垂直速度為 0，噴頭至表面的垂直距離為 0.0040 m；採 g = 9.8 m/s²，估算飛行時間及水平位移。",
+          "question": "In a custom example, a droplet is ejected with a horizontal velocity of v₀ₓ = 2.0 m/s and an initial vertical velocity of 0. The vertical distance from the printhead to the surface is 0.0040 m; using g = 9.8 m/s², estimate the flight time and horizontal displacement.",
           "steps": [
-            "令 y = −0.0040 m、v₀ᵧ = 0，代入 y = v₀ᵧt − ½gt²，得 t = √(2 × 0.0040 m ÷ 9.8 m/s²) = 0.0286 s。",
-            "水平位移 x = v₀ₓt = 2.0 m/s × 0.0286 s = 0.0572 m。"
+            "Let y = −0.0040 m and v₀ᵧ = 0. Substituting into y = v₀ᵧt − ½gt² gives t = √(2 × 0.0040 m ÷ 9.8 m/s²) = 0.0286 s.",
+            "Horizontal displacement x = v₀ₓt = 2.0 m/s × 0.0286 s = 0.0572 m."
           ],
-          "answer": "理想化飛行時間約 0.0286 s，水平位移約 0.0572 m。此自訂例刻意展示簡化拋體模型的尺度，不是實機落點預測。"
+          "answer": "The idealized flight time is approximately 0.0286 s, and the horizontal displacement is approximately 0.0572 m. This custom example deliberately illustrates the scale of a simplified projectile model; it is not a prediction of the landing position for an actual device."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能以觀察說明手持印碼機由人推動，輪子回報移動，控制器安排點列，墨水再落到表面形成字樣。",
-        "prerequisites": "具備前後、快慢、轉動與距離等日常經驗。",
-        "lesson": "觀察模型中的電池、觸發鍵、控制器、墨水匣、噴嘴列與接觸編碼輪，將供電、啟動、量距、供墨和噴點分開辨認。手推模型前進時，輪子轉動代表表面位移，控制器依點陣順序讓噴嘴形成字元。若同樣時間噴點而移動忽快忽慢，點距便可能改變。",
-        "activity": "用紙帶、可轉動小輪與標記點模擬移動，分別用均速和忽快忽慢的手勢推行，觀察點距如何變化。",
-        "challenge": "畫出從按下觸發鍵到一列墨點留在表面的因果順序，並指出若編碼輪離開表面會少掉哪種資訊。"
+        "level": "Elementary School",
+        "objective": "Can explain through observation that a person pushes the handheld printer, the wheel reports its movement, the controller schedules the dot columns, and ink lands on the surface to form characters.",
+        "prerequisites": "Has everyday experience with moving forward and backward, moving faster and slower, turning, and distance.",
+        "lesson": "Observe the battery, trigger button, controller, ink cartridge, nozzle array, and contacting encoder wheel in a model; identify power supply, activation, distance measurement, ink supply, and dot ejection as separate functions. When the model is pushed forward by hand, the wheel's rotation represents surface displacement, and the controller arranges the nozzles to form characters in dot-matrix order. If dots are ejected at the same time intervals while movement speed varies, dot spacing may change.",
+        "activity": "Use a paper strip, a small rotatable wheel, and marked dots to simulate movement. Push at a constant speed and then with varying speed, and observe how the dot spacing changes.",
+        "challenge": "Draw the causal sequence from pressing the trigger button to a row of ink dots appearing on the surface, and identify what information is lost if the encoder wheel loses contact with the surface."
       },
       {
-        "level": "國中",
-        "objective": "能用比例與代入計算編碼輪脈衝對應的位移，並比較固定時間噴點與按位移同步的差異。",
-        "prerequisites": "理解圓周長、比例、速度等於距離除以時間，以及基本單位換算。",
-        "lesson": "編碼輪每轉一圈的周長為 2πr，若每圈有 N 個等距脈衝，每個脈衝約代表 2πr/N 的移動距離。目標點距為 p、表面速度為 v 時，相鄰點列的理想時間間隔為 Δt = p/v。這說明編碼輪提供的位移資訊可讓控制器在速度改變時調整時間安排，但打滑會破壞距離估算。",
-        "activity": "選用自訂的輪半徑與脈衝數，計算若干脈衝所對應的距離，再用兩種移動速度計算維持相同點距所需的時間間隔。",
-        "challenge": "用一句有數據支持的說明比較速度加倍時固定時鐘噴點的點距變化，以及維持點距所需的觸發頻率變化。"
+        "level": "Middle School",
+        "objective": "Can use proportions and substitution to calculate the displacement corresponding to encoder-wheel pulses, and compare fixed-time dot ejection with displacement-synchronized dot ejection.",
+        "prerequisites": "Understands circumference, proportions, speed as distance divided by time, and basic unit conversions.",
+        "lesson": "The circumference of the encoder wheel per revolution is 2πr. If there are N evenly spaced pulses per revolution, each pulse represents an approximate travel distance of 2πr/N. For target dot spacing p and surface speed v, the ideal time interval between adjacent dot columns is Δt = p/v. This shows how displacement information from the encoder wheel allows the controller to adjust timing when speed changes, but slippage compromises the distance estimate.",
+        "activity": "Choose a custom wheel radius and pulse count, calculate the distance corresponding to a number of pulses, then use two different movement speeds to calculate the time intervals needed to maintain the same dot spacing.",
+        "challenge": "Use a data-supported statement to compare how dot spacing changes with fixed-clock dot ejection when speed doubles, and how the trigger frequency must change to maintain dot spacing."
       },
       {
-        "level": "高中",
-        "objective": "能代數推導輪周位移、脈衝解析度及點列頻率關係，並以表格或圖表分析速度同步。",
-        "prerequisites": "熟悉代數式變形、圓周運動、速度與頻率的單位，以及座標圖表。",
-        "lesson": "將編碼輪轉角 Δθ 與線位移 Δx = rΔθ 相連，並以每圈 N 個脈衝寫成 Δx = n(2πr/N)。在點距固定時，f = v/p，故速度—頻率圖在固定 p 下為通過原點的直線。可另以液滴飛行的拋體近似估算噴頭至表面的飛行時間，但必須辨明空氣阻力與噴射細節未納入。",
-        "activity": "以自訂的速度資料表計算對應點列頻率並繪圖，另以拋體方程式估算一組自訂噴出速度與間隙的飛行時間及水平偏移。",
-        "challenge": "若編碼輪脈衝解析度有限，說明低速時每個脈衝造成的位移量如何限制點距控制，並用公式支持判斷。"
+        "level": "High School",
+        "objective": "Can derive the relationships among wheel circumference, pulse resolution, and dot-column frequency algebraically, and analyze speed synchronization using a table or graph.",
+        "prerequisites": "Is familiar with algebraic manipulation, circular motion, units of speed and frequency, and coordinate graphs.",
+        "lesson": "Relate encoder-wheel angular displacement Δθ to linear displacement Δx = rΔθ, and express it using N pulses per revolution as Δx = n(2πr/N). With fixed dot spacing, f = v/p, so the speed–frequency graph is a straight line through the origin for fixed p. Droplet flight time from the printhead to the surface can also be estimated using a projectile approximation, but it must be made clear that air resistance and jetting details are not included.",
+        "activity": "Use a custom speed data table to calculate the corresponding dot-column frequencies and plot them. Also use the projectile equation to estimate flight time and horizontal displacement for a custom set of ejection speeds and gap distances.",
+        "challenge": "If encoder-wheel pulse resolution is limited, explain how the displacement represented by each pulse constrains dot-spacing control at low speeds, and support the conclusion with an equation."
       },
       {
-        "level": "大學",
-        "objective": "能以微積分、向量運動與工程建模描述非定速移動、位移同步及液滴飛行近似的適用邊界。",
-        "prerequisites": "具備微積分、向量運動學、訊號頻率與基礎誤差傳播概念。",
-        "lesson": "對變速移動，瞬時速度為 v(t) = dx/dt；若要沿路徑保持點距 p，理想觸發頻率可表為 f(t) = v(t)/p，或直接以每累積位移 p 觸發，避免把固定時間間隔誤當固定空間間隔。編碼輪可將角度量測轉成線位移，但接觸滑移、有限脈衝解析度及控制延遲會造成位置誤差。液滴的向量運動可先採拋體方程，再評估微小液滴空氣阻力與表面作用是否使此模型失效。",
-        "activity": "建立一個具加減速的自訂速度函數，數值積分位移並比較定時觸發與等位移觸發所得的點列位置；列出模型未涵蓋的感測及噴射誤差。",
-        "challenge": "設計一個可檢驗的工程模型，分析編碼輪量化、滑移與控制延遲如何共同影響點距，並說明需量測哪些變數才能驗證。"
+        "level": "University",
+        "objective": "Can use calculus, vector motion, and engineering models to describe non-constant-speed motion, displacement synchronization, and the applicability limits of the droplet-flight approximation.",
+        "prerequisites": "Has knowledge of calculus, vector kinematics, signal frequency, and basic error propagation.",
+        "lesson": "For variable-speed motion, instantaneous speed is v(t) = dx/dt. To maintain dot spacing p along the path, the ideal trigger frequency can be expressed as f(t) = v(t)/p, or triggering can occur each time an additional displacement p has accumulated, avoiding the mistaken assumption that fixed time intervals produce fixed spatial intervals. An encoder wheel can convert angular measurements into linear displacement, but contact slippage, finite pulse resolution, and control delay cause position errors. Droplet vector motion can first be modeled with projectile equations, then evaluated to determine whether air resistance on tiny droplets and surface interactions invalidate the model.",
+        "activity": "Create a custom velocity function with acceleration and deceleration, numerically integrate displacement, and compare dot-column positions obtained using timed triggering and equal-displacement triggering. List the sensing and jetting errors not covered by the model.",
+        "challenge": "Design a testable engineering model to analyze how encoder-wheel quantization, slippage, and control delay jointly affect dot spacing, and explain which variables must be measured to validate it."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法及系統辨識評估手持位移同步噴墨模型的敏感度與可識別性。",
-        "prerequisites": "具備數值分析、訊號處理、實驗設計及基本參數估計知識。",
-        "lesson": "可將脈衝位移量與目標點距之比作為解析度指標，並以速度變化時間尺度與點列週期之比評估固定週期控制是否足以追隨運動。數值模型可納入編碼器量化、輪面滑移、觸發延遲及噴嘴反應延遲，但參數須由明確的教學測量取得，不應臆定為特定機型數值。系統辨識時需用獨立的位移或影像量測作參照，否則輪滑與時序偏差可能互相混淆。",
-        "activity": "用自訂合成資料建立位移—脈衝—噴點模型，加入可控量化及延遲，執行參數敏感度分析並比較數值預測與模擬觀測。",
-        "challenge": "提出一種能區分輪滑與控制延遲影響的辨識實驗，說明觀測量、參數可識別條件與模型殘差檢查方式。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to assess the sensitivity and identifiability of a handheld displacement-synchronized inkjet model.",
+        "prerequisites": "Has knowledge of numerical analysis, signal processing, experimental design, and basic parameter estimation.",
+        "lesson": "The ratio of pulse displacement to target-point spacing can be used as a resolution metric, while the ratio of the velocity-change timescale to the point interval can be used to assess whether fixed-period control can track the motion adequately. A numerical model may include encoder quantization, wheel-surface slip, trigger delay, and nozzle response delay, but its parameters must be obtained through explicit instructional measurements and should not be assumed to represent a specific machine model. System identification requires an independent displacement or imaging measurement as a reference; otherwise, wheel slip and timing errors may be difficult to distinguish.",
+        "activity": "Build a displacement–pulse–printed-spot model using custom synthetic data, add controllable quantization and delays, perform parameter-sensitivity analysis, and compare numerical predictions with simulated observations.",
+        "challenge": "Propose an identification experiment that can distinguish the effects of wheel slip from control delay. Explain the observables, the conditions for parameter identifiability, and how to check model residuals."
       },
       {
-        "level": "博士",
-        "objective": "能提出可延伸的研究問題，設計實驗驗證位移同步噴印模型，並量化不確定度與模型適用範圍。",
-        "prerequisites": "具備獨立研究所需的建模、量測不確定度、實驗設計與學術論證能力；可依研究方向補足流體、控制或計量背景。",
-        "lesson": "可將研究焦點延伸至輪—表面接觸滑移的隨機模型、非定速軌跡下的事件觸發控制，或液滴飛行與沉積的多物理尺度耦合。實驗應以可追溯的位移與時間量測對照編碼器脈衝及印點位置，並報告重複性、校正、誤差傳播及不確定度區間。研究結論須限定於實際測試的條件；拋體式液滴模型若與觀測不符，應檢驗空氣阻力、噴射初始條件或液滴—表面作用等替代機制。",
-        "activity": "擬定一份小型研究計畫，自選一項可延伸方向，建立可否證假說、規劃對照條件與重複量測，並預先訂定不確定度及模型比較方法。",
-        "challenge": "提出至少一個不同於既有簡化假設的研究問題，說明其理論貢獻、可識別的實驗量、可能混淆因子及驗證失敗時如何修訂模型；研究路徑可因問題而異。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate research questions with scope for further investigation, design experiments to validate a displacement-synchronized printing model, and quantify uncertainty and the model’s range of applicability.",
+        "prerequisites": "Has the modeling, measurement-uncertainty, experimental-design, and academic-argumentation skills required for independent research; can develop additional background in fluids, control, or metrology as needed for the research direction.",
+        "lesson": "The research focus may be extended to stochastic models of wheel–surface contact slip, event-triggered control under non-constant-speed trajectories, or multiphysics coupling across the scales of droplet flight and deposition. Experiments should compare traceable displacement and time measurements against encoder pulses and printed-spot positions, and report repeatability, calibration, error propagation, and uncertainty intervals. Conclusions must be limited to the conditions actually tested. If the ballistic droplet model does not agree with observations, alternative mechanisms such as air resistance, initial ejection conditions, or droplet–surface interactions should be examined.",
+        "activity": "Develop a brief research proposal by selecting one direction for further investigation, formulating a falsifiable hypothesis, planning control conditions and repeated measurements, and specifying in advance the uncertainty and model-comparison methods.",
+        "challenge": "Propose at least one research question that differs from the existing simplifying assumptions. Explain its theoretical contribution, identifiable experimental quantities, possible confounding factors, and how the model would be revised if validation fails. The research approach may vary depending on the question."
       }
     ]
   }

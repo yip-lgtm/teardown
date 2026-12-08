@@ -1,15 +1,15 @@
 {
   "id": "10-9",
   "chapter": 10,
-  "chapterTitle": "環保機械",
-  "name": "淡水裝置",
-  "detail": "以太陽能蒸餾為核心的海水淡化教學模型：透明示意蒸發器、斜置冷凝面與分流收集槽，呈現海水受熱蒸發、蒸汽冷凝及淡水與濃鹽水分離。這是解釋基本原理的概念工程模型，不代表特定現成設備。",
-  "modelFamily": "太陽能蒸餾式海水淡化概念模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Environmentally friendly machinery",
+  "name": "Freshwater system",
+  "detail": "An instructional model of seawater desalination based on solar distillation: a transparent illustrative evaporator, an inclined condensing surface, and separate collection channels demonstrate seawater heating and evaporation, vapor condensation, and the separation of freshwater from concentrated brine. This is a conceptual engineering model for explaining basic principles; it does not represent any specific commercially available equipment.",
+  "modelFamily": "Conceptual Model of Solar Distillation for Seawater Desalination",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "basin",
-      "label": "海水蒸發槽",
+      "label": "Seawater Evaporation Tank",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#345B72",
-      "function": "盛裝待處理海水並提供蒸發空間；槽內水面受集熱板加熱，鹽分大多留在液相中。"
+      "function": "Holds the seawater to be treated and provides space for evaporation; the water surface in the tank is heated by the collector plate, while most of the salt remains in the liquid phase."
     },
     {
       "id": "collector",
-      "label": "太陽能集熱板",
+      "label": "Solar Collector Plate",
       "geometry": "panel",
       "position": [
         0,
@@ -49,11 +49,11 @@
         -0.4
       ],
       "color": "#D97935",
-      "function": "位於蒸發槽底部附近，吸收光熱並把熱量傳給海水；模型以板件表示受熱面，不模擬實際光學聚光器。"
+      "function": "Located near the bottom of the evaporation tank, it absorbs radiant heat and transfers heat to the seawater. The model uses a plate to represent the heated surface and does not simulate an actual optical concentrator."
     },
     {
       "id": "cover",
-      "label": "斜置透明冷凝蓋",
+      "label": "Inclined Transparent Condensing Cover",
       "geometry": "panel",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#8BD3E6",
-      "function": "覆蓋蒸發空間並提供較冷的內表面，使上升水蒸汽冷凝成液滴；斜面讓液滴順坡流向集水側。"
+      "function": "Covers the evaporation space and provides a cooler inner surface on which rising water vapor condenses into droplets; the slope guides the droplets down toward the collection side."
     },
     {
       "id": "brineOutlet",
-      "label": "濃鹽水排出口",
+      "label": "Concentrated Brine Outlet",
       "geometry": "pipe",
       "position": [
         1.35,
@@ -93,11 +93,11 @@
         0.5
       ],
       "color": "#567A91",
-      "function": "連通蒸發槽低處，示意排出蒸發後鹽分濃度提高的殘液；其流出不與淡水收集路徑混合。"
+      "function": "Connected to the lower part of the evaporation tank, it represents the discharge of residual liquid with a higher salt concentration after evaporation; its outflow does not mix with the freshwater collection path."
     },
     {
       "id": "gutter",
-      "label": "冷凝水導流槽",
+      "label": "Condensate Guide Channel",
       "geometry": "pipe",
       "position": [
         0.9,
@@ -115,11 +115,11 @@
         0.75
       ],
       "color": "#39AFC2",
-      "function": "設於透明冷凝蓋低側內緣，接住沿斜面流下的冷凝水並導向淡水出口。"
+      "function": "Located along the lower inner edge of the transparent condensing cover, it catches condensate flowing down the slope and directs it to the freshwater outlet."
     },
     {
       "id": "freshOutlet",
-      "label": "淡水導出管",
+      "label": "Freshwater Outlet Tube",
       "geometry": "pipe",
       "position": [
         1.75,
@@ -137,11 +137,11 @@
         0.9
       ],
       "color": "#62CDE0",
-      "function": "將導流槽收集的冷凝水引出至淡水容器；此出口只連接冷凝水側。"
+      "function": "Carries condensate collected in the guide channel to a freshwater container; this outlet is connected only to the condensate side."
     },
     {
       "id": "freshTank",
-      "label": "淡水收集杯",
+      "label": "Freshwater Collection Cup",
       "geometry": "cylinder",
       "position": [
         2.45,
@@ -159,11 +159,11 @@
         1.05
       ],
       "color": "#58B9D0",
-      "function": "承接淡水導出管排出的冷凝水，讓觀察者辨認產水端與濃鹽水排出口不同。"
+      "function": "Collects condensate discharged from the freshwater outlet tube, allowing observers to distinguish the product-water outlet from the concentrated brine outlet."
     },
     {
       "id": "sun",
-      "label": "日照熱源示意",
+      "label": "Illustration of Solar Heat Source",
       "geometry": "sphere",
       "position": [
         -1.55,
@@ -181,21 +181,21 @@
         -0.6
       ],
       "color": "#F4C542",
-      "function": "以太陽圖示表示輸入的輻射能；它不是裝置內部零件，亦不代表有主動控制或機械驅動。"
+      "function": "A sun symbol represents the input of radiant energy; it is not a component inside the device and does not indicate active control or mechanical drive."
     }
   ],
   "energyPath": [
-    "日照（太陽能熱源示意）→集熱板吸收輻射並傳熱",
-    "集熱板→蒸發槽中的海水升溫；水蒸發進入上方空間，鹽分主要留在槽內液體",
-    "水蒸汽→較冷的透明冷凝蓋內表面放熱並凝結成液滴",
-    "冷凝液滴沿斜面→導流槽→淡水導出管→淡水收集杯",
-    "未蒸發的高鹽度殘液→獨立濃鹽水排出口；不得與冷凝水路徑混流"
+    "Sunlight (illustration of solar heat source) → collector plate absorbs radiation and transfers heat",
+    "Collector plate → seawater in the evaporation tank heats up; water evaporates into the space above, while most of the salt remains in the liquid in the tank",
+    "Water vapor → releases heat to the cooler inner surface of the transparent condensing cover and condenses into droplets",
+    "Condensate droplets flow down the slope → guide channel → freshwater outlet tube → freshwater collection cup",
+    "Unevaporated, high-salinity residual liquid → separate concentrated brine outlet; it must not mix with the condensate path"
   ],
-  "principle": "蒸餾式海水淡化利用水與溶解鹽揮發性不同：受熱時水分蒸發，非揮發性鹽類大多留在液相；水蒸汽在較冷表面放熱凝結後，成為低鹽度冷凝水。模型以太陽熱源示意、蒸發槽、冷凝面和分流出口呈現能量與物料因果。實際產水量與水質受日照、熱損失、密封、冷凝條件及液滴夾帶等因素影響；此模型不表示可直接飲用或已達特定水質標準。",
+  "principle": "Distillation-based seawater desalination takes advantage of the difference in volatility between water and dissolved salts: when heated, water evaporates while most nonvolatile salts remain in the liquid phase. The water vapor releases heat and condenses on a cooler surface, forming low-salinity condensate. The model uses an illustration of a solar heat source, an evaporation tank, a condensing surface, and separate outlets to show the cause-and-effect relationships between energy and material flows. Actual water production and quality are affected by factors such as sunlight, heat loss, sealing, condensation conditions, and droplet entrainment; this model does not indicate that the water is safe to drink directly or meets any specific water-quality standard.",
   "animationStages": [
     {
-      "title": "吸收日照與海水升溫",
-      "explanation": "日照熱源提供能量，集熱板受熱並將熱量傳入蒸發槽中的海水；此階段展示能量由外部進入，而非泵或引擎驅動。",
+      "title": "Absorbing Sunlight and Heating the Seawater",
+      "explanation": "The solar heat source provides energy. The collector plate is heated and transfers heat to the seawater in the evaporation tank. This stage demonstrates energy entering from outside, rather than being driven by a pump or engine.",
       "activeParts": [
         "sun",
         "collector",
@@ -203,8 +203,8 @@
       ]
     },
     {
-      "title": "水蒸發、鹽分留槽",
-      "explanation": "海水受熱後，水分子進入上方空間成為水蒸汽；溶解鹽不隨水蒸汽正常揮發，主要留在槽內，使殘液逐漸濃縮。",
+      "title": "Water Evaporates; Salt Remains in the Tank",
+      "explanation": "After the seawater is heated, water molecules enter the space above as water vapor. Dissolved salts do not normally evaporate with the water vapor and mostly remain in the tank, causing the residual liquid to become increasingly concentrated.",
       "activeParts": [
         "basin",
         "collector",
@@ -212,16 +212,16 @@
       ]
     },
     {
-      "title": "蒸汽冷凝成液滴",
-      "explanation": "水蒸汽接觸較冷的透明冷凝蓋並放熱，凝結為液滴；液滴沿斜面向低側流動。",
+      "title": "Vapor Condenses into Droplets",
+      "explanation": "Water vapor contacts the cooler transparent condensing cover and releases heat, condensing into droplets; the droplets flow down the slope toward its lower side.",
       "activeParts": [
         "cover",
         "gutter"
       ]
     },
     {
-      "title": "淡水與濃鹽水分流",
-      "explanation": "冷凝水由導流槽和淡水導出管進入收集杯；槽中濃縮殘液則由另一排出口排出，兩股物料維持分離。",
+      "title": "Separate Flows of Freshwater and Concentrated Brine",
+      "explanation": "Condensate flows through the guide channel and freshwater outlet tube into the collection cup; the concentrated residual liquid in the tank is discharged through another outlet, keeping the two material flows separate.",
       "activeParts": [
         "gutter",
         "freshOutlet",
@@ -309,170 +309,170 @@
     "brineOutlet"
   ],
   "learningObjectives": [
-    "說明蒸餾如何利用水可蒸發、鹽類大多不揮發的差異，將海水轉成低鹽度冷凝水。",
-    "依序指出集熱、蒸發、冷凝及收集各階段的能量或物料流向。",
-    "辨認淡水收集路徑與濃鹽水排放路徑，並解釋為何兩者必須避免混流。"
+    "Explain how distillation uses the difference between water, which can evaporate, and salts, which are mostly nonvolatile, to turn seawater into low-salinity condensate.",
+    "Identify the energy or material flow at each stage in sequence: collection of heat, evaporation, condensation, and collection.",
+    "Identify the freshwater collection path and the concentrated brine discharge path, and explain why the two must not mix."
   ],
-  "studyQuestion": "若冷凝蓋內表面不夠冷，或淡水導流槽與濃鹽水出口意外相通，分別會如何影響冷凝收集與產水品質？請根據模型指出因果。",
-  "caveat": "此為原理教學用概念工程模型，並非宣稱某一具體既有產品或工程設備。幾何與配置為示意，未包含完整密封、保溫、材料、耐蝕、流量控制或水質處理設計；蒸餾產水亦不應僅憑模型視為可直接飲用。",
+  "studyQuestion": "If the inner surface of the condensing cover is not cool enough, or if the freshwater guide channel accidentally connects to the concentrated brine outlet, how would each affect condensate collection and product-water quality? Use the model to explain the cause and effect.",
+  "caveat": "This conceptual engineering model is for teaching principles; it does not claim to represent a specific existing product or piece of engineering equipment. Its geometry and configuration are illustrative and do not include complete designs for sealing, insulation, materials, corrosion resistance, flow control, or water treatment. Water produced by distillation should not be considered safe to drink directly based solely on this model.",
   "mathCourse": {
     "id": "10-9",
-    "title": "淡水裝置",
+    "title": "Freshwater unit",
     "equations": [
       {
-        "name": "集熱板吸收的太陽輻射能",
+        "name": "Solar radiant energy absorbed by the collector plate",
         "equation": "Q_abs = η G A t",
         "variables": [
           {
             "symbol": "Q_abs",
-            "meaning": "集熱板吸收並可供系統利用的輻射能量",
+            "meaning": "Radiant energy absorbed by the collector plate and available for use by the system",
             "unit": "J"
           },
           {
             "symbol": "η",
-            "meaning": "集熱板吸收及傳熱的合併有效率",
-            "unit": "1（無因次）"
+            "meaning": "Combined efficiency of absorption by and heat transfer from the collector plate",
+            "unit": "1 (dimensionless)"
           },
           {
             "symbol": "G",
-            "meaning": "照射在集熱面上的平均太陽輻照度",
+            "meaning": "Average solar irradiance incident on the collector surface",
             "unit": "W/m²"
           },
           {
             "symbol": "A",
-            "meaning": "受照集熱板面積",
+            "meaning": "Area of the collector plate exposed to radiation",
             "unit": "m²"
           },
           {
             "symbol": "t",
-            "meaning": "受照時間",
+            "meaning": "Exposure time",
             "unit": "s"
           }
         ],
-        "assumptions": "假設受照面積、輻照度與有效率在所計時間內近似固定，且 η 已概括吸收與傳熱損失；若日照快速變動，應對 G(t) 積分，若集熱板溫升導致效率改變或有遮蔽，常數效率近似會失效。這是概念能量估算，不代表本模型有特定集熱性能。",
+        "assumptions": "Assume the exposed area, irradiance, and efficiency are approximately constant over the time considered, and that η accounts for both absorption and heat-transfer losses. If sunlight varies rapidly, integrate G(t). If the collector plate's temperature rise changes its efficiency or if shading occurs, the constant-efficiency approximation will no longer be valid. This is a conceptual energy estimate and does not represent the performance of any specific collector.",
         "workedExample": {
-          "question": "假設一塊教學用集熱板的面積為 0.20 m²，平均輻照度為 500 W/m²，有效率取 0.40，照射 600 s，估算吸收能量。",
+          "question": "Assume a teaching collector plate has an area of 0.20 m², an average irradiance of 500 W/m², an efficiency of 0.40, and an exposure time of 600 s. Estimate the absorbed energy.",
           "steps": [
-            "代入 Q_abs = η G A t，得到 Q_abs = 0.40 × 500 W/m² × 0.20 m² × 600 s。",
-            "先算功率為 0.40 × 500 × 0.20 = 40 W，再乘 600 s，故 Q_abs = 24,000 J。"
+            "Substitute into Q_abs = η G A t to obtain Q_abs = 0.40 × 500 W/m² × 0.20 m² × 600 s.",
+            "First calculate the power: 0.40 × 500 × 0.20 = 40 W. Then multiply by 600 s, giving Q_abs = 24,000 J."
           ],
-          "answer": "此假設例的吸收能量為 2.4 × 10⁴ J（24 kJ）；數值僅供公式演算，不是特定設備性能。"
+          "answer": "The absorbed energy in this hypothetical example is 2.4 × 10⁴ J (24 kJ); this value is for demonstrating the calculation only and is not the performance of any specific device."
         }
       },
       {
-        "name": "蒸發潛熱能量上限模型",
+        "name": "Latent-Heat Upper-Bound Model",
         "equation": "m_evap = Q_lat / L_v",
         "variables": [
           {
             "symbol": "m_evap",
-            "meaning": "由指定潛熱能量可蒸發的水質量",
+            "meaning": "Mass of water that can be evaporated by a specified latent-heat input",
             "unit": "kg"
           },
           {
             "symbol": "Q_lat",
-            "meaning": "實際供水分相變使用的熱能",
+            "meaning": "Thermal energy actually available for the phase change",
             "unit": "J"
           },
           {
             "symbol": "L_v",
-            "meaning": "該狀態下水的汽化比潛熱",
+            "meaning": "Specific latent heat of vaporization of water in the given state",
             "unit": "J/kg"
           }
         ],
-        "assumptions": "假設 Q_lat 全用於液態水汽化，且過程中汽化比潛熱可視為固定；此式不包含把海水升溫所需的顯熱、槽體與環境熱損失，也不直接等於收集到的淡水量。若溫度範圍大或熱量同時用於升溫、散熱，須另建能量平衡。",
+        "assumptions": "Assume that Q_lat is used entirely to vaporize liquid water and that the specific latent heat of vaporization can be treated as constant during the process. This equation does not include the sensible heat required to warm seawater, heat losses from the vessel and to the surroundings, or the amount of freshwater collected. If the temperature range is large or heat is also used for warming or is lost, a separate energy balance is required.",
         "workedExample": {
-          "question": "假設有 1.5 × 10⁵ J 熱能全部用於汽化水，並在本例取 L_v = 2.25 × 10⁶ J/kg，估算汽化水質量。",
+          "question": "Assume that 1.5 × 10⁵ J of thermal energy is used entirely to vaporize water, and take L_v = 2.25 × 10⁶ J/kg for this example. Estimate the mass of water vaporized.",
           "steps": [
-            "使用 m_evap = Q_lat / L_v，代入 m_evap = (1.5 × 10⁵ J) / (2.25 × 10⁶ J/kg)。",
-            "計算 1.5 / 2.25 × 10⁻¹ = 0.0667 kg；量綱 J ÷ (J/kg) 為 kg。"
+            "Use m_evap = Q_lat / L_v, substituting m_evap = (1.5 × 10⁵ J) / (2.25 × 10⁶ J/kg).",
+            "Calculate 1.5 / 2.25 × 10⁻¹ = 0.0667 kg; the units are J ÷ (J/kg) = kg."
           ],
-          "answer": "理想化估算的汽化水質量約為 0.0667 kg（66.7 g）；這是指定熱量下的教學計算，未扣除升溫與熱損失。"
+          "answer": "The idealized estimate of the mass of water vaporized is about 0.0667 kg (66.7 g). This is a teaching calculation for a specified heat input and does not account for warming or heat losses."
         }
       },
       {
-        "name": "非揮發性鹽分守恆與殘液濃度",
+        "name": "Nonvolatile Salt Conservation and Residual-Brine Concentration",
         "equation": "C₀ V₀ = C_b V_b",
         "variables": [
           {
             "symbol": "C₀",
-            "meaning": "蒸發前海水中溶解鹽的質量濃度",
+            "meaning": "Mass concentration of dissolved salt in the seawater before evaporation",
             "unit": "kg/m³"
           },
           {
             "symbol": "V₀",
-            "meaning": "蒸發前液體體積",
+            "meaning": "Liquid volume before evaporation",
             "unit": "m³"
           },
           {
             "symbol": "C_b",
-            "meaning": "蒸發後槽內濃鹽水的平均鹽質量濃度",
+            "meaning": "Average salt mass concentration of the concentrated brine in the vessel after evaporation",
             "unit": "kg/m³"
           },
           {
             "symbol": "V_b",
-            "meaning": "蒸發後槽內濃鹽水體積",
+            "meaning": "Volume of concentrated brine in the vessel after evaporation",
             "unit": "m³"
           }
         ],
-        "assumptions": "假設鹽不隨水蒸汽揮發、不沉澱或附著於槽壁，且蒸發期間沒有排放濃鹽水、補入新海水或混入其他液體；濃度視為槽內均勻。若有鹽析、液滴夾帶、排液或補液，必須把相應鹽流納入物料衡算；冷凝水低鹽不等於已符合飲用水標準。",
+        "assumptions": "Assume that salt does not volatilize with the water vapor, precipitate, or adhere to the vessel walls, and that no brine is discharged, new seawater is added, or other liquid is mixed in during evaporation. Treat the concentration as uniform throughout the vessel. If salt precipitates, droplets are entrained, or liquid is discharged or added, the corresponding salt flows must be included in the mass balance. Low salt content in the condensate does not mean it meets drinking-water standards.",
         "workedExample": {
-          "question": "假設一份均勻鹽水初始濃度為 30 kg/m³、體積為 0.010 m³，水分蒸發後液體體積成為 0.0075 m³，鹽全部留在液相，求殘液平均濃度。",
+          "question": "Assume a uniform salt solution has an initial concentration of 30 kg/m³ and a volume of 0.010 m³. After water evaporates, the liquid volume is 0.0075 m³, with all salt remaining in the liquid. Find the average concentration of the residual liquid.",
           "steps": [
-            "鹽質量守恆給出 C₀V₀ = C_bV_b，因此 C_b = C₀V₀/V_b。",
-            "代入 C_b = (30 kg/m³ × 0.010 m³) / 0.0075 m³ = 0.30 kg / 0.0075 m³ = 40 kg/m³。"
+            "Conservation of salt mass gives C₀V₀ = C_bV_b, so C_b = C₀V₀/V_b.",
+            "Substitute C_b = (30 kg/m³ × 0.010 m³) / 0.0075 m³ = 0.30 kg / 0.0075 m³ = 40 kg/m³."
           ],
-          "answer": "此假設例中殘液平均鹽濃度為 40 kg/m³；蒸發減少液體體積而鹽量不變，因此濃度上升。"
+          "answer": "In this hypothetical example, the average salt concentration of the residual liquid is 40 kg/m³. The liquid volume decreases during evaporation while the salt mass remains unchanged, so the concentration increases."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依序指出日照、集熱板、海水蒸發、冷凝蓋、導流槽與淡水杯的作用，並辨認濃鹽水走另一個出口。",
-        "prerequisites": "具備水可變成水蒸氣、遇冷可形成水滴的生活觀察經驗。",
-        "lesson": "觀察模型中太陽能集熱板把熱傳給蒸發槽的海水，水蒸氣往上接觸較冷的透明蓋。水滴沿斜面流入導流槽和淡水杯，鹽分大多留在槽內液體，濃鹽水由另一出口排出。",
-        "activity": "用箭頭卡片依序排列集熱、蒸發、冷凝、收集四個階段，並用不同顏色標出淡水與濃鹽水的路徑。",
-        "challenge": "若透明冷凝蓋變得和蒸汽一樣暖，請根據觀察說明水滴可能如何改變，以及哪些路徑仍須分開。"
+        "level": "Elementary School",
+        "objective": "Can identify in sequence the roles of sunlight, the collector plate, seawater evaporation, the condenser cover, the drainage channel, and the freshwater cup, and distinguish the separate outlet for concentrated brine.",
+        "prerequisites": "Has everyday experience observing that water can become water vapor and form droplets when cooled.",
+        "lesson": "Observe how the solar collector plate in the model transfers heat to the seawater in the evaporation basin, and how water vapor rises and contacts the cooler transparent cover. Droplets flow down the sloped surface into the drainage channel and freshwater cup. Most of the salt remains in the liquid in the basin, and concentrated brine exits through a separate outlet.",
+        "activity": "Arrange arrow cards in sequence to show the four stages—heat collection, evaporation, condensation, and collection—and use different colors to mark the paths of freshwater and concentrated brine.",
+        "challenge": "If the transparent condenser cover becomes as warm as the vapor, use your observations to explain how the droplets might change and which flow paths must remain separate."
       },
       {
-        "level": "國中",
-        "objective": "能用比例和代入計算吸收能量及理想化蒸發水量，並說明增加日照面積或時間如何影響能量估算。",
-        "prerequisites": "理解面積、時間、功率與能量的基本概念，能代入簡單乘除式並標示單位。",
-        "lesson": "使用 Q_abs = ηGAt 觀察在效率、輻照度固定時，面積或受照時間加倍會使估算吸收能量加倍。再用 m_evap = Q_lat/L_v 估算指定潛熱能量所對應的汽化水質量，並辨認它不是實際收集量。",
-        "activity": "以教師提供的假設數據計算不同集熱面積下的能量，製作面積與能量的表格及簡單折線圖，並檢查 J、W、s 的單位關係。",
-        "challenge": "在其他條件相同下，說明為何把受照時間加倍不一定使實際淡水產量恰好加倍，並列出一項模型未計入的因素。"
+        "level": "Middle School",
+        "objective": "Can use proportions and substitution to calculate absorbed energy and idealized evaporated water mass, and explain how increasing the solar exposure area or duration affects the energy estimate.",
+        "prerequisites": "Understands the basic concepts of area, time, power, and energy; can substitute values into simple multiplication and division expressions and label units.",
+        "lesson": "Use Q_abs = ηGAt to observe that, when efficiency and irradiance are fixed, doubling the area or exposure time doubles the estimated absorbed energy. Then use m_evap = Q_lat/L_v to estimate the mass of water vaporized for a specified latent-heat input, and recognize that this is not the amount actually collected.",
+        "activity": "Use hypothetical data provided by the teacher to calculate energy for different collector areas, create a table and simple line graph of area versus energy, and check the relationships among the units J, W, and s.",
+        "challenge": "With all other conditions unchanged, explain why doubling the exposure time does not necessarily double the actual freshwater output, and identify one factor not included in the model."
       },
       {
-        "level": "高中",
-        "objective": "能以代數重排能量與鹽分守恆式，繪製變數關係圖，並分析近似假設對預測的影響。",
-        "prerequisites": "熟悉代數比例、單位換算、基本圖表閱讀與質量守恆概念。",
-        "lesson": "由 Q_abs = ηGAt 推導各變數的比例關係，並以圖表比較固定其他條件時能量隨時間或面積的變化。使用 C₀V₀ = C_bV_b 推導殘液濃度，解釋水量減少而鹽量留槽會使濃度提高。",
-        "activity": "建立試算表，改變假設的 V_b 並繪製 C_b 對 V_b 圖；另外比較潛熱模型的理想汽化量與加入顯熱需求後可供相變的能量。",
-        "challenge": "若導流槽與濃鹽水排口意外混流，指出鹽分守恆模型哪些邊界條件改變，並提出如何在物料流程圖中表示。"
+        "level": "High School",
+        "objective": "Can rearrange energy and salt-conservation equations algebraically, plot relationships between variables, and analyze how approximations affect predictions.",
+        "prerequisites": "Familiar with algebraic proportions, unit conversions, basic graph reading, and the concept of mass conservation.",
+        "lesson": "Derive the proportional relationships among the variables in Q_abs = ηGAt, and use graphs to compare how energy changes with time or area while other conditions are fixed. Use C₀V₀ = C_bV_b to derive the residual-liquid concentration, and explain why the concentration increases when the amount of water decreases while the salt remains in the vessel.",
+        "activity": "Create a spreadsheet, vary the assumed V_b, and plot C_b against V_b. Also compare the ideal vaporization amount from the latent-heat model with the energy available for phase change after including the sensible-heat requirement.",
+        "challenge": "If the drainage channel and concentrated-brine outlet accidentally mix, identify which boundary conditions in the salt-conservation model have changed and propose how to represent this in a material-flow diagram."
       },
       {
-        "level": "大學",
-        "objective": "能以微分形式描述變動日照與集熱能量，建立蒸發—冷凝能量及物料控制體模型，並辨認主要熱阻與流向。",
-        "prerequisites": "具備微積分、熱力學入門、質量與能量守恆，以及向量或控制體表示法的基礎。",
-        "lesson": "將固定日照近似推廣為 Q_abs = ∫η(t)G(t)A dt，並把水的升溫顯熱、汽化潛熱、槽體蓄熱與散熱分列在能量平衡中。以控制體分析蒸發槽與冷凝蓋，追蹤水、鹽與能量的入口、累積及出口，並用冷凝面溫度差和熱傳阻力解釋冷凝條件。",
-        "activity": "繪製蒸發槽及冷凝蓋的控制體圖，為每個邊界標記熱流與質量流，然後以一組自訂假設數據進行能量平衡並檢查量綱。",
-        "challenge": "建立一個包含熱損失與冷凝限制的簡化模型，判斷哪些量可由日照、面積和溫度測量估算，哪些仍需額外實驗辨識。"
+        "level": "University",
+        "objective": "Can describe varying sunlight and collected energy in differential form, develop energy and material control-volume models for evaporation and condensation, and identify the main thermal resistances and flow directions.",
+        "prerequisites": "Has a foundation in calculus, introductory thermodynamics, mass and energy conservation, and vector or control-volume representations.",
+        "lesson": "Extend the constant-sunlight approximation to Q_abs = ∫η(t)G(t)A dt, and list the sensible heat used to warm the water, latent heat of vaporization, heat stored in the vessel, and heat losses separately in the energy balance. Use control-volume analysis of the evaporation basin and condenser cover to track water, salt, and energy entering, accumulating, and leaving. Explain the conditions for condensation using the temperature difference at the condensing surface and thermal resistance to heat transfer.",
+        "activity": "Draw control-volume diagrams for the evaporation basin and condenser cover, mark heat and mass flows at every boundary, then perform an energy balance using a set of assumed data and check the units.",
+        "challenge": "Develop a simplified model that includes heat losses and condensation limitations, and determine which quantities can be estimated from measurements of sunlight, area, and temperature and which require additional experiments to identify."
       },
       {
-        "level": "研究所",
-        "objective": "能使用無因次分析與數值方法比較熱傳、蒸發與冷凝的相對限制，並規劃從觀測資料辨識模型參數。",
-        "prerequisites": "具備傳熱傳質、常微分方程、數值計算及實驗資料誤差分析的基礎。",
-        "lesson": "由蒸發槽與冷凝面的控制方程建立尺度分析，選取描述熱慣性、熱損失及傳質限制的無因次群，並說明適用範圍由幾何與邊界條件決定。以時間步進方法求解溫度與液量變化，再以量測的日照、溫度、進出水質量或鹽度資料進行參數辨識與殘差檢查。",
-        "activity": "撰寫簡化數值模型，對熱損失係數和冷凝側傳熱係數做參數掃描，繪製產水質量的敏感度圖，並比較不同時間步長的數值穩定性。",
-        "challenge": "設計可區分集熱效率不足與冷凝能力不足的觀測組合，並說明在量測雜訊下哪些參數可能無法唯一辨識。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis and numerical methods to compare the relative limitations of heat transfer, evaporation, and condensation, and plan to identify model parameters from observational data.",
+        "prerequisites": "Has a foundation in heat and mass transfer, ordinary differential equations, numerical computation, and experimental data error analysis.",
+        "lesson": "Develop a scale analysis from the governing equations for the evaporation basin and condenser surface; select dimensionless groups that characterize thermal inertia, heat loss, and mass-transfer limitations, and explain that the range of applicability depends on geometry and boundary conditions. Use a time-stepping method to solve for changes in temperature and liquid quantity, then identify parameters and check residuals using measured sunlight, temperature, inlet and outlet water mass, or salinity data.",
+        "activity": "Write a simplified numerical model, perform parameter sweeps for the heat-loss coefficient and heat-transfer coefficient on the condensation side, plot the sensitivity of water production mass, and compare numerical stability at different time steps.",
+        "challenge": "Design a set of observations that can distinguish insufficient collector efficiency from insufficient condensation capacity, and explain which parameters may not be uniquely identifiable in the presence of measurement noise."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證的蒸餾模型研究問題，整合不確定度、實驗設計與守恆定律，並審慎界定模型可支持的結論。",
-        "prerequisites": "具備熱質傳研究、統計推論、量測不確定度及研究倫理與安全的基礎；可依研究問題補充所需領域知識。",
-        "lesson": "可將研究問題聚焦於日照波動、蒸汽夾帶、鹽分累積或斜置冷凝面的液滴排放，選擇足以檢驗假說的物理模型與量測方法。以能量及鹽分守恆作為基準，使用不確定度傳播或貝葉斯參數估計比較模型與實驗，並明確區分概念模型推論與設備性能或水質認證結論。",
-        "activity": "設計一項小尺度、非飲用用途的驗證實驗，預先列出日照、溫度、質量與鹽度量測的不確定度，並規劃空白對照、重複次數及模型失配檢查。",
-        "challenge": "提出一個可延伸的研究方向，例如非穩態日照下熱慣性與冷凝回收的耦合，說明可否證的假說、所需資料及至少一種替代解釋；研究路徑可依問題與資源調整。"
+        "level": "Doctoral Level",
+        "objective": "Formulate testable research questions about distillation models, integrate uncertainty, experimental design, and conservation laws, and carefully define the conclusions the model can support.",
+        "prerequisites": "Have a foundation in heat and mass transfer research, statistical inference, measurement uncertainty, research ethics, and safety; supplement this with the domain knowledge required by the research question.",
+        "lesson": "Focus the research question on factors such as fluctuations in solar radiation, steam entrainment, salt accumulation, or droplet drainage from inclined condensing surfaces, and select physical models and measurement methods sufficient to test the hypothesis. Use energy and salt conservation as benchmarks, apply uncertainty propagation or Bayesian parameter estimation to compare models with experiments, and clearly distinguish inferences from conceptual models from conclusions about equipment performance or water-quality certification.",
+        "activity": "Design a small-scale validation experiment for non-potable use. List in advance the uncertainties in measurements of solar radiation, temperature, mass, and salinity, and plan blank controls, the number of replicates, and checks for model mismatch.",
+        "challenge": "Propose a research direction that can be extended, such as the coupling between thermal inertia and condensation recovery under unsteady solar radiation. Describe a falsifiable hypothesis, the data required, and at least one alternative explanation; the research path may be adjusted to suit the question and available resources."
       }
     ]
   }

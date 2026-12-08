@@ -1,112 +1,156 @@
 {
   "id": "4-12",
-  "title": "保齡球排瓶機",
+  "title": "Bowling Pinsetter",
   "equations": [
     {
-      "name": "簡諧近似凸輪升程",
+      "name": "Simple Harmonic Approximation of Cam Lift",
       "equation": "y(θ) = (h/2)(1 − cos θ)",
       "variables": [
-        {"symbol": "y", "meaning": "擺瓶台自最低位置起的垂直位移", "unit": "m"},
-        {"symbol": "h", "meaning": "模型化的總升程", "unit": "m"},
-        {"symbol": "θ", "meaning": "凸輪軸角位移", "unit": "rad"}
+        {
+          "symbol": "y",
+          "meaning": "Vertical displacement of the pinsetter table from its lowest position",
+          "unit": "m"
+        },
+        {
+          "symbol": "h",
+          "meaning": "Modeled total lift",
+          "unit": "m"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Camshaft angular displacement",
+          "unit": "rad"
+        }
       ],
-      "assumptions": "假設凸輪軸角度在所考察的上升半週期由 0 增至 π，且擺瓶台位移可用平滑簡諧曲線近似；真實凸輪輪廓、連桿幾何、停歇段與間隙會使位移曲線不同，不能用此式推定實機行程。",
+      "assumptions": "Assume that the camshaft angle increases from 0 to π during the rising half-cycle under consideration, and that the pinsetter table displacement can be approximated by a smooth simple harmonic curve. The actual cam profile, linkage geometry, dwell periods, and clearances will produce a different displacement curve; this equation cannot be used to infer the stroke of an actual machine.",
       "workedExample": {
-        "question": "某教學模型假設升程 h = 0.20 m，凸輪角 θ = π/3 rad，簡諧近似下擺瓶台離最低點多高？",
+        "question": "A teaching model assumes a lift h = 0.20 m and a cam angle θ = π/3 rad. Under the simple harmonic approximation, how far above its lowest point is the pinsetter table?",
         "steps": [
-          "代入 y = (0.20 m/2)(1 − cos(π/3))。",
-          "因 cos(π/3) = 0.5，故 y = 0.10 m × 0.5 = 0.050 m。"
+          "Substitute into y = (0.20 m/2)(1 − cos(π/3)).",
+          "Since cos(π/3) = 0.5, y = 0.10 m × 0.5 = 0.050 m."
         ],
-        "answer": "擺瓶台位移為 0.050 m（向上）；此為假設數值的教學計算，不代表特定設備。"
+        "answer": "The pinsetter table displacement is 0.050 m upward. This is a teaching calculation using assumed values and does not represent a specific piece of equipment."
       }
     },
     {
-      "name": "重力負載的理想升降功率與驅動轉矩",
-      "equation": "P = mgv/η，τ = P/ω",
+      "name": "Ideal Lifting Power and Drive Torque Under a Gravity Load",
+      "equation": "P = mgv/η, τ = P/ω",
       "variables": [
-        {"symbol": "P", "meaning": "克服重力負載所需的輸入功率估算", "unit": "W"},
-        {"symbol": "m", "meaning": "擺瓶台及隨動部件的等效升降質量", "unit": "kg"},
-        {"symbol": "g", "meaning": "重力加速度", "unit": "m/s²"},
-        {"symbol": "v", "meaning": "擺瓶台向上速度", "unit": "m/s"},
-        {"symbol": "η", "meaning": "從轉軸輸入至升降負載的總效率；τ 為轉軸轉矩、ω 為轉軸角速度", "unit": "1；τ：N·m，ω：rad/s"}
+        {
+          "symbol": "P",
+          "meaning": "Estimate of the Input Power Required to Overcome a Gravity Load",
+          "unit": "W"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Equivalent lifting mass of the pinsetter table and moving components",
+          "unit": "kg"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Acceleration due to gravity",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Upward velocity of the pinsetter table",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "η",
+          "meaning": "Overall efficiency from the shaft input to the lifting load; τ is the shaft torque and ω is the shaft angular velocity",
+          "unit": "1;τ: N·m, ω: rad/s"
+        }
       ],
-      "assumptions": "以穩定向上速度、重力負載 mg 與整體效率 η 作準穩態估算，忽略加速慣性、摩擦變化、凸輪接觸力峰值及其他負載；啟停或快速升降時須納入動態力矩，且效率不可視為實機已知值。",
+      "assumptions": "Use a quasi-steady estimate for a constant upward velocity, gravity load mg, and overall efficiency η. Ignore acceleration inertia, changes in friction, peak cam contact forces, and other loads. Dynamic torque must be included during startup, stopping, or rapid lifting, and the efficiency must not be treated as a known value for an actual machine.",
       "workedExample": {
-        "question": "假設教學用等效質量 m = 12 kg、上升速度 v = 0.10 m/s、效率 η = 0.75、角速度 ω = 2.0 rad/s，取 g = 9.81 m/s²，估算功率及轉矩。",
+        "question": "Assume a teaching example with equivalent mass m = 12 kg, upward velocity v = 0.10 m/s, efficiency η = 0.75, and angular velocity ω = 2.0 rad/s; use g = 9.81 m/s² to estimate the power and torque.",
         "steps": [
-          "P = (12 kg)(9.81 m/s²)(0.10 m/s)/0.75 = 15.696 W。",
-          "τ = P/ω = 15.696 W/(2.0 rad/s) = 7.848 N·m；rad 為無因次量。"
+          "P = (12 kg)(9.81 m/s²)(0.10 m/s)/0.75 = 15.696 W.",
+          "τ = P/ω = 15.696 W/(2.0 rad/s) = 7.848 N·m; rad is dimensionless."
         ],
-        "answer": "理想化穩速估算功率約 15.7 W，轉矩約 7.85 N·m；數值僅由題設假設導出，不是特定排瓶機規格。"
+        "answer": "The idealized constant-speed estimate is approximately 15.7 W of power and 7.85 N·m of torque. These values follow only from the assumptions in the problem and are not specifications for a particular pinsetter."
       }
     },
     {
-      "name": "承載框架構件的平均軸向應力",
+      "name": "Average Axial Stress in a Load-Bearing Frame Member",
       "equation": "σ = F/A",
       "variables": [
-        {"symbol": "σ", "meaning": "構件截面上的平均軸向正應力", "unit": "Pa"},
-        {"symbol": "F", "meaning": "沿構件軸線傳遞的軸向力", "unit": "N"},
-        {"symbol": "A", "meaning": "承受軸力的有效截面積", "unit": "m²"}
+        {
+          "symbol": "σ",
+          "meaning": "Average axial normal stress in the member's cross-section",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "F",
+          "meaning": "Axial force transmitted along the member's axis",
+          "unit": "N"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Effective cross-sectional area resisting the axial force",
+          "unit": "m²"
+        }
       ],
-      "assumptions": "適用於直構件、載荷近似沿軸且截面應力可視為均勻的初步估算；框架節點、偏心載荷、彎曲、屈曲、應力集中與動態衝擊需另行分析，此式不能單獨作為安全認證。",
+      "assumptions": "Suitable for a preliminary estimate of a straight member when the load is approximately axial and the cross-sectional stress can be treated as uniform. Frame joints, eccentric loads, bending, buckling, stress concentrations, and dynamic impacts require separate analysis; this equation alone cannot serve as a safety certification.",
       "workedExample": {
-        "question": "假設承載框架某教學用直構件承受軸向力 F = 600 N，有效截面積 A = 3.0 × 10⁻⁴ m²，求平均軸向應力。",
+        "question": "Assume a straight member in a teaching example of a load-bearing frame is subjected to an axial force F = 600 N and has an effective cross-sectional area A = 3.0 × 10⁻⁴ m². Find the average axial stress.",
         "steps": [
-          "使用 σ = F/A，代入 σ = 600 N/(3.0 × 10⁻⁴ m²)。",
-          "計算得 σ = 2.0 × 10⁶ N/m²，且 1 Pa = 1 N/m²。"
+          "Use σ = F/A and substitute σ = 600 N/(3.0 × 10⁻⁴ m²).",
+          "This gives σ = 2.0 × 10⁶ N/m², and 1 Pa = 1 N/m²."
         ],
-        "answer": "平均軸向應力為 2.0 × 10⁶ Pa（2.0 MPa）；這是指定假設下的初估，不代表實機框架受力或材料強度。"
+        "answer": "The average axial stress is 2.0 × 10⁶ Pa (2.0 MPa). This is a preliminary estimate based on the stated assumptions; it does not represent the loads on an actual machine frame or the material strength."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出承載框架、掃桿、升降擺瓶台和瓶位夾持器，並用先後順序說明清場、放瓶、升起的循環。",
-      "prerequisites": "能觀察物件移動方向，並理解推、拉、上升與下降等日常概念。",
-      "lesson": "凸輪軸轉動時，連桿帶著擺瓶台上下移動，夾持器隨台到達瓶位。掃桿先把需要移走的倒瓶推開，不能取代夾持器放下新瓶。",
-      "activity": "用紙片代表球道、積木代表倒瓶與新瓶，依序模擬掃桿清場、擺瓶台下降釋瓶及升起避讓，並指出各零件如何連接。",
-      "challenge": "若擺瓶台還沒升起掃桿就開始移動，哪些部件可能互相擋住？用圖畫出較合理的先後次序。"
+      "level": "Elementary School",
+      "objective": "Can identify the load-bearing frame, sweep bar, lifting pinsetter table, and pin-position holders, and describe the clearing, setting, and lifting cycle in sequence.",
+      "prerequisites": "Can observe the direction in which objects move and understand everyday concepts such as pushing, pulling, rising, and descending.",
+      "lesson": "As the camshaft rotates, the linkage moves the pinsetter table up and down, and the holders travel with the table to the pin positions. The sweep bar first pushes away fallen pins that need to be cleared; it cannot replace the holders in lowering new pins.",
+      "activity": "Use a sheet of paper to represent the lane and blocks to represent fallen and new pins. Simulate, in sequence, clearing with the sweep bar, lowering the pinsetter table to release the pins, and raising it to clear the way. Point out how the different parts are connected.",
+      "challenge": "Which parts might obstruct one another if the sweep bar starts moving before the pinsetter table has risen? Draw a diagram showing a more reasonable sequence."
     },
     {
-      "level": "國中",
-      "objective": "能以比例和代入計算簡諧凸輪模型的升程，並解釋升程、角位置與擺瓶台高度的關係。",
-      "prerequisites": "具備角度、比例、基本三角函數直覺與公尺等單位換算能力。",
-      "lesson": "把凸輪升程簡化為 y = (h/2)(1 − cos θ)，可比較不同角位置下擺瓶台的位移。當 θ = π/3 時，位移是總升程的四分之一。此模型只描述理想化上升曲線，不表示所有機型的凸輪形狀。",
-      "activity": "指定一個自行選定的教學升程 h，代入 θ = 0、π/3、π/2、π，列表或作圖比較 y/h，並核對端點是否符合升程範圍。",
-      "challenge": "若升程 h 加倍而角度不變，預測位移如何變化；再說明模型未呈現掃桿避讓與實際停歇段。"
+      "level": "Middle School",
+      "objective": "Can calculate the lift of a simple harmonic cam model using proportions and substitution, and explain the relationship between lift, angular position, and pinsetter table height.",
+      "prerequisites": "Familiarity with angles, proportions, basic intuition about trigonometric functions, and unit conversions such as meters.",
+      "lesson": "Simplify the cam lift as y = (h/2)(1 − cos θ) to compare the pinsetter table displacement at different angular positions. When θ = π/3, the displacement is one-quarter of the total lift. This model describes only an idealized rising curve and does not represent the cam profile of every machine.",
+      "activity": "Choose a teaching lift h, substitute θ = 0, π/3, π/2, π, and tabulate or plot y/h for comparison. Check that the endpoints fall within the lift range.",
+      "challenge": "If the lift h doubles while the angle stays the same, predict how the displacement changes. Then explain that the model does not show sweep-bar clearance or actual dwell periods."
     },
     {
-      "level": "高中",
-      "objective": "能用代數與圖表分析凸輪升降曲線，並由重力負載估算準穩態升降功率及所需轉矩。",
-      "prerequisites": "能操作三角函數、整理公式、繪製函數圖形，並使用功率、力與能量的基本概念。",
-      "lesson": "對 y(θ) = (h/2)(1 − cos θ) 作圖，可看出位移隨凸輪角度平滑增加。將速度 v、等效質量 m 與效率 η 代入 P = mgv/η，再以 τ = P/ω 連結轉軸負載。這是忽略加速效應的估算，真實循環會有變速與摩擦。",
-      "activity": "選用自訂的 m、v、η 與 ω，逐項標示 SI 單位計算 P 和 τ，並畫出上升段位移—角度圖，檢查端點與量綱。",
-      "challenge": "若提升速度增加一倍而其他假設不變，功率與轉矩估算如何改變？指出為何此比例不能完整預測快速啟動時的峰值負載。"
+      "level": "High School",
+      "objective": "Can analyze cam lifting curves using algebra and graphs, and estimate quasi-steady lifting power and required torque from a gravity load.",
+      "prerequisites": "Can work with trigonometric functions, rearrange equations, plot functions, and use basic concepts of power, force, and energy.",
+      "lesson": "Plot y(θ) = (h/2)(1 − cos θ) to see how displacement increases smoothly with cam angle. Substitute velocity v, equivalent mass m, and efficiency η into P = mgv/η, then use τ = P/ω to relate this to the shaft load. This estimate ignores acceleration effects; an actual cycle involves changing speed and friction.",
+      "activity": "Choose values for m, v, η, and ω, show the SI units at each step when calculating P and τ, and plot the displacement-versus-angle curve for the rising segment. Check the endpoints and dimensions.",
+      "challenge": "If the lifting speed doubles while the other assumptions remain unchanged, how do the estimated power and torque change? Explain why this proportional relationship cannot fully predict peak loads during rapid startup."
     },
     {
-      "level": "大學",
-      "objective": "能以微分與向量化受力觀點描述擺瓶台運動、傳動負載及承載框架的初步應力模型。",
-      "prerequisites": "具備微積分、牛頓運動定律、剛體或粒子受力分析，以及應力與截面積概念。",
-      "lesson": "由 y(θ) 對時間微分，若凸輪角速度為常數，可得垂直速度與加速度，進而辨認慣性力會使準穩態功率估算不足。以自由體圖追蹤夾持器、連桿、凸輪軸和框架間的力傳遞，再以 σ = F/A 作軸向平均應力初估。連桿偏心、框架彎曲和接觸力須另以適當模型處理。",
-      "activity": "對簡化升程函數求一階與二階導數，畫出位移、速度、加速度對凸輪角度的圖，並為假想框架構件畫自由體圖計算平均軸應力。",
-      "challenge": "提出一種凸輪角速度變化或連桿偏心會改變峰值載荷的情況，說明需加入哪個力學項或幾何資訊才能分析。"
+      "level": "University",
+      "objective": "Can describe pinsetter table motion, transmission loads, and a preliminary stress model for the load-bearing frame using differential calculus and vector-based force analysis.",
+      "prerequisites": "Familiarity with calculus, Newton's laws of motion, rigid-body or particle force analysis, and the concepts of stress and cross-sectional area.",
+      "lesson": "Differentiate y(θ) with respect to time. If the cam angular velocity is constant, this gives the vertical velocity and acceleration, making it possible to recognize that inertial forces cause a quasi-steady power estimate to be too low. Use free-body diagrams to trace force transmission among the holders, linkage, camshaft, and frame, then use σ = F/A for a preliminary estimate of average axial stress. Linkage eccentricity, frame bending, and contact forces require appropriate separate models.",
+      "activity": "Find the first and second derivatives of the simplified lift function, plot displacement, velocity, and acceleration against cam angle, and draw a free-body diagram of a hypothetical frame member to calculate its average axial stress.",
+      "challenge": "Describe a case in which a change in cam angular velocity or linkage eccentricity would alter the peak load, and explain which mechanical term or geometric information must be added to analyze it."
     },
     {
-      "level": "研究所",
-      "objective": "能建立供瓶、掃瓶、升降與釋瓶的耦合工程模型，並以無因次量、數值方法與系統辨識評估簡化假設。",
-      "prerequisites": "具備機構動力學、數值計算、基本控制概念與實驗資料分析能力。",
-      "lesson": "以升程 h、循環時間 T、等效質量 m 與重力加速度 g 建立尺度，可用速度尺度 h/T、力尺度 mg 與功率尺度 mgh/T 無因次化負載。數值模型可納入非均勻凸輪曲線、連桿幾何、間隙與掃桿—擺瓶台的互斥時序。若只量測角度與台面位移，可辨識簡化運動曲線參數，但無法據此唯一辨識未觀測的接觸力或內部控制配置。",
-      "activity": "以自訂參數建立低階數值模型，對比簡諧升程與一條含停歇段的假設曲線，並以量綱檢查及參數敏感度分析比較速度、加速度和負載估算。",
-      "challenge": "設計一個不依賴特定實機規格的量測方案，指出哪些訊號可辨識升程與循環相位，並說明模型可辨識性及未建模摩擦的影響。"
+      "level": "Graduate School",
+      "objective": "Can build a coupled engineering model of pin feeding, sweeping, lifting, and pin release, and use dimensionless quantities, numerical methods, and system identification to evaluate simplifying assumptions.",
+      "prerequisites": "Familiarity with mechanism dynamics, numerical computation, basic control concepts, and experimental data analysis.",
+      "lesson": "Use lift h, cycle time T, equivalent mass m, and acceleration due to gravity g to establish scales. The load can be nondimensionalized using the velocity scale h/T, force scale mg, and power scale mgh/T. A numerical model can incorporate a nonuniform cam curve, linkage geometry, clearances, and mutually exclusive timing of the sweep bar and pinsetter table. If only the angle and table displacement are measured, parameters of a simplified motion curve can be identified, but this cannot uniquely identify unobserved contact forces or the internal control configuration.",
+      "activity": "Build a low-order numerical model using parameters of your choice. Compare the simple harmonic lift with a hypothetical curve that includes a dwell period, and compare the estimated velocity, acceleration, and loads using dimensional checks and parameter sensitivity analysis.",
+      "challenge": "Design a measurement plan that does not depend on specifications for a particular machine. Identify which signals can be used to determine the lift and cycle phase, and explain model identifiability and the effect of unmodeled friction."
     },
     {
-      "level": "博士",
-      "objective": "能提出可檢驗的排瓶機構研究問題，設計實驗或多物理模型驗證，並量化模型與量測的不確定度。",
-      "prerequisites": "具備機構系統建模、實驗設計、統計不確定度分析與技術論證能力；可依研究方向補充接觸力學或控制理論。",
-      "lesson": "可研究凸輪—連桿傳動的非線性、夾持釋放重複性、掃桿與擺瓶台避讓裕度，或由振動與位置訊號推估循環狀態等問題。研究須將概念簡化與可觀測量明確分開，並比較解析近似、數值模型及實驗資料。以不確定度傳播、重複試驗與敏感度分析界定結論適用範圍，博士研究方向並非唯一。",
-      "activity": "撰寫一頁研究設計，明確列出可檢驗假說、量測量與校正方式、控制變因、資料分析方法，以及升程、相位或負載估算的不確定度來源。",
-      "challenge": "提出一個能區分「簡諧凸輪假設失效」與「連桿間隙造成觀測偏差」的實驗方案，規劃驗證指標、誤差預算及可重現性檢核。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate testable research questions about pinsetter mechanisms, design experiments or multiphysics models for validation, and quantify uncertainty in models and measurements.",
+      "prerequisites": "Familiarity with mechanism-system modeling, experimental design, statistical uncertainty analysis, and technical argumentation; contact mechanics or control theory may be added as required by the research direction.",
+      "lesson": "Possible research topics include the nonlinear behavior of cam–linkage transmission, the repeatability of clamping and release, clearance between the sweep rod and bottle-swing platform, or inferring cycle state from vibration and position signals. The research should clearly distinguish simplified concepts from observable quantities, and compare analytical approximations, numerical models, and experimental data. Use uncertainty propagation, repeated trials, and sensitivity analysis to define the scope of the conclusions; there is no single prescribed direction for doctoral research.",
+      "activity": "Write a one-page research design that clearly lists testable hypotheses, measured quantities and calibration methods, controlled variables, data-analysis methods, and sources of uncertainty in estimates of lift, phase, or load.",
+      "challenge": "Propose an experimental plan that can distinguish between “failure of the simple harmonic cam assumption” and “observational bias caused by linkage clearance,” and specify validation metrics, an error budget, and reproducibility checks."
     }
   ]
 }

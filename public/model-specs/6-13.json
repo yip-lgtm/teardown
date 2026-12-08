@@ -1,15 +1,15 @@
 {
   "id": "6-13",
   "chapter": 6,
-  "chapterTitle": "戰爭機械",
-  "name": "隱形戰機",
-  "detail": "以概念化匿蹤飛行器為主題的非功能性教學模型，展示機身、翼面、感測外罩與起落支撐等可辨識外部區域，以及空氣流動、升力與雷達反射管理的高層次概念。所有零件僅為外觀與系統層級示意，不表現武器、可運作引擎或可組裝內部結構。",
-  "modelFamily": "固定翼飛行器外形與低可探測性概念示意",
-  "designStatus": "安全示意模型",
+  "chapterTitle": "War machinery",
+  "name": "Stealth fighter",
+  "detail": "A nonfunctional educational model themed around a conceptual stealth aircraft. It shows recognizable external regions such as the fuselage, wing surfaces, sensor fairing, and landing support, along with high-level concepts of airflow, lift, and radar-reflection management. All parts are illustrative only, at the appearance and system levels; no weapons, operable engines, or assemblable internal structures are depicted.",
+  "modelFamily": "Illustration of a fixed-wing aircraft’s shape and low-observability concept",
+  "designStatus": "Safety Schematic Model",
   "parts": [
     {
       "id": "central-fuselage",
-      "label": "中央機身",
+      "label": "Central fuselage",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#59636D",
-      "function": "承載機體外形並連接左右翼面與尾段；以封閉外殼示意飛行器主體，不呈現可拆裝的內部配置。"
+      "function": "Provides the aircraft’s body shape and connects the left and right wing surfaces to the aft section. A closed shell represents the main aircraft body without showing any removable internal configuration."
     },
     {
       "id": "left-wing",
-      "label": "左側翼面",
+      "label": "Left wing surface",
       "geometry": "wing",
       "position": [
         -0.05,
@@ -49,11 +49,11 @@
         -1.05
       ],
       "color": "#707B85",
-      "function": "提供機翼外形示意，與右側翼面共同說明氣流作用於翼面時產生升力的基本概念。"
+      "function": "Illustrates the shape of a wing and, together with the right wing surface, explains the basic concept of lift generated when airflow acts on a wing surface."
     },
     {
       "id": "right-wing",
-      "label": "右側翼面",
+      "label": "Right wing surface",
       "geometry": "wing",
       "position": [
         -0.05,
@@ -71,11 +71,11 @@
         1.05
       ],
       "color": "#707B85",
-      "function": "與左側翼面成對展示對稱翼面及其承載、穩定作用；外形為抽象概念，不對應特定實機尺寸。"
+      "function": "Paired with the left wing surface to illustrate symmetrical wings and their load-bearing and stabilizing roles. The shape is abstract and does not correspond to the dimensions of any specific operational aircraft."
     },
     {
       "id": "tail-stabilizer",
-      "label": "尾段穩定翼面",
+      "label": "Aft stabilizing surface",
       "geometry": "panel",
       "position": [
         1.55,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#89939C",
-      "function": "示意尾段翼面對飛行姿態穩定與方向控制的概念性貢獻；不呈現操縱連桿或控制律。"
+      "function": "Illustrates the conceptual contribution of the aft surface to flight-attitude stability and directional control; control linkages and control laws are not shown."
     },
     {
       "id": "canopy",
-      "label": "座艙透明罩",
+      "label": "Transparent cockpit canopy",
       "geometry": "sphere",
       "position": [
         -0.72,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#63A7B8",
-      "function": "以簡化透明罩標出有人駕駛座艙的外部位置；內部僅留空，不配置儀表或可操作設備。"
+      "function": "A simplified transparent canopy marks the external location of a crewed cockpit. The interior is left empty, with no instruments or operable equipment."
     },
     {
       "id": "sensor-fairing",
-      "label": "感測器外罩示意",
+      "label": "Sensor fairing illustration",
       "geometry": "cone",
       "position": [
         -1.65,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#B6A36A",
-      "function": "以外罩標示感測器可能所在的概念區域，僅說明感測器有外部整流罩，不描繪雷達天線、工作頻段、掃描或瞄準功能。"
+      "function": "The fairing marks a conceptual area where sensors might be located. It only indicates that sensors have an external fairing; it does not depict a radar antenna, operating frequency, scanning, or targeting functions."
     },
     {
       "id": "landing-support",
-      "label": "起落支撐示意",
+      "label": "Landing support illustration",
       "geometry": "rod",
       "position": [
         0.25,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#C1C7CB",
-      "function": "以單一抽象支柱表示地面停放時的承載與支撐概念；不構成完整可操作起落架機構。"
+      "function": "A single abstract strut represents the concept of load-bearing and support while parked on the ground; it does not constitute a complete, operable landing-gear mechanism."
     },
     {
       "id": "airflow-envelope",
-      "label": "外部氣流示意帶",
+      "label": "External airflow illustration band",
       "geometry": "pipe",
       "position": [
         0,
@@ -181,29 +181,29 @@
         0
       ],
       "color": "#55C7D9",
-      "function": "以外部可視示意帶呈現相對氣流沿機體與翼面通過的方向，協助理解升力與阻力；不是機體內部管路。"
+      "function": "An externally visible illustrative band shows the direction of relative airflow past the fuselage and wing surfaces, helping explain lift and drag; it is not internal ducting."
     }
   ],
   "energyPath": [
-    "飛行器相對空氣前進，外部氣流沿機身與左右翼面通過。",
-    "翼面周圍的壓力分布與氣流偏轉形成升力；機體外形同時承受阻力。",
-    "尾段穩定翼面提供姿態穩定與方向控制的概念性作用。",
-    "感測器外罩代表外部感測功能區域；本模型不模擬訊號發射、探測或瞄準流程。",
-    "低可探測性概念透過外形與表面管理降低部分方向的雷達反射可能性，但不等於隱形或不可探測。"
+    "The aircraft moves forward relative to the air, and external airflow passes along the fuselage and left and right wing surfaces.",
+    "The pressure distribution around the wing surfaces and the deflection of airflow produce lift; the aircraft body also experiences drag.",
+    "The aft stabilizing surface conceptually contributes to attitude stability and directional control.",
+    "The sensor fairing represents an external sensor-function area; this model does not simulate signal transmission, detection, or targeting processes.",
+    "The low-observability concept uses shape and surface management to reduce the possibility of radar reflection from some directions, but this does not mean the aircraft is invisible or undetectable."
   ],
-  "principle": "固定翼飛行器前進時，翼面與周圍空氣的相互作用可產生升力，使飛行器在適當速度與姿態下維持飛行；尾段翼面協助保持姿態穩定。所謂低可探測性是透過外形、表面與訊號管理，減少特定條件下被探測的可能性，並非絕對隱形。本模型只呈現一般空氣動力、外部感測外罩與概念性外形管理，不描述任何武器、雷達性能、操作方法或可組裝內部結構。",
+  "principle": "As a fixed-wing aircraft moves forward, interaction between the wing surfaces and the surrounding air can generate lift, allowing the aircraft to remain in flight at suitable speeds and attitudes; the aft surfaces help maintain attitude stability. Low observability refers to reducing the likelihood of detection under specific conditions through management of shape, surfaces, and signals; it does not mean absolute invisibility. This model presents only general aerodynamics, an external sensor fairing, and conceptual shape management. It does not describe weapons, radar performance, operating methods, or assemblable internal structures.",
   "animationStages": [
     {
-      "title": "地面停放與承載",
-      "explanation": "飛行器靜止時，機體重量經由起落支撐示意件傳至地面；此階段不代表可動起落架機構。",
+      "title": "Ground parking and load support",
+      "explanation": "When the aircraft is stationary, its weight is transmitted to the ground through the landing-support illustration; this stage does not represent a movable landing-gear mechanism.",
       "activeParts": [
         "central-fuselage",
         "landing-support"
       ]
     },
     {
-      "title": "氣流開始掠過外形",
-      "explanation": "飛行器相對空氣前進後，外部氣流沿機身和翼面流動；示意氣流帶顯示流動方向，並非內部管道。",
+      "title": "Airflow begins to pass over the shape",
+      "explanation": "As the aircraft moves forward relative to the air, external airflow moves along the fuselage and wing surfaces. The illustrative airflow band shows the direction of flow and is not an internal passage.",
       "activeParts": [
         "central-fuselage",
         "left-wing",
@@ -212,8 +212,8 @@
       ]
     },
     {
-      "title": "翼面產生升力並由尾段穩定",
-      "explanation": "翼面與氣流作用形成升力，尾段穩定翼面在一般飛行原理中協助姿態穩定；不顯示具體操縱參數。",
+      "title": "The wing surfaces generate lift, with stabilization from the aft section",
+      "explanation": "Interaction between the wing surfaces and airflow generates lift. In general flight principles, the aft stabilizing surface helps maintain attitude stability; no specific control parameters are shown.",
       "activeParts": [
         "left-wing",
         "right-wing",
@@ -222,8 +222,8 @@
       ]
     },
     {
-      "title": "外形與感測區域概念檢視",
-      "explanation": "以靜態外觀檢視感測器外罩、座艙罩與整體外形；低可探測性僅為有限條件下的設計概念，不代表不可被偵測。",
+      "title": "Conceptual inspection of the shape and sensor area",
+      "explanation": "A static visual inspection of the sensor fairing, cockpit canopy, and overall shape. Low observability is a design concept that applies only under limited conditions and does not mean the aircraft cannot be detected.",
       "activeParts": [
         "central-fuselage",
         "canopy",
@@ -268,180 +268,180 @@
     "airflow-envelope"
   ],
   "learningObjectives": [
-    "能指出機身、左右翼面、尾段穩定翼面、座艙罩、感測器外罩與起落支撐示意件各自代表的功能。",
-    "能以氣流與翼面相互作用說明升力的基本因果關係，並說明尾段翼面對姿態穩定的概念性作用。",
-    "能解釋低可探測性是降低特定條件下被探測可能性的設計概念，而不是絕對隱形或武器系統。"
+    "Can identify the functions represented by the fuselage, left and right wing surfaces, aft stabilizing surface, cockpit canopy, sensor fairing, and landing-support illustration.",
+    "Can explain the basic cause-and-effect relationship between airflow and wing surfaces that produces lift, and describe the conceptual role of the aft surface in attitude stability.",
+    "Can explain that low observability is a design concept for reducing the likelihood of detection under specific conditions, not absolute invisibility or a weapons system."
   ],
-  "studyQuestion": "當氣流由前向後掠過機體時，左右翼面與尾段穩定翼面分別如何參與一般飛行中的升力與姿態穩定？為何低可探測性不能解讀為絕對隱形？",
-  "caveat": "本件為安全示意模型，不對應或復刻特定實機，亦不代表經驗證的匿蹤性能。外形、部件位置與動畫均為教學抽象；感測器外罩、起落支撐與氣流帶不可運作。模型不包含武器、發射或導引結構、瞄準參數、雷達工作細節、可組裝內部設計、製作或操作步驟。",
+  "studyQuestion": "As airflow passes from front to back over the aircraft, how do the left and right wing surfaces and the aft stabilizing surface each contribute to lift and attitude stability in general flight? Why should low observability not be interpreted as absolute invisibility?",
+  "caveat": "This is a safety demonstration model that does not correspond to or reproduce any specific operational aircraft and does not represent verified stealth performance. The shape, component locations, and animation are educational abstractions; the sensor fairing, landing support, and airflow band are nonfunctional. The model contains no weapons, launch or guidance structures, targeting parameters, radar operating details, assemblable internal designs, fabrication instructions, or operating procedures.",
   "mathCourse": {
     "id": "6-13",
-    "title": "隱形戰機",
+    "title": "Stealth aircraft",
     "equations": [
       {
-        "name": "固定翼升力的簡化模型",
+        "name": "Simplified model of fixed-wing lift",
         "equation": "L = ½ ρ v² S C_L",
         "variables": [
           {
             "symbol": "L",
-            "meaning": "翼面氣動升力",
+            "meaning": "Aerodynamic lift on the wing",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "周圍空氣密度",
+            "meaning": "Surrounding air density",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "v",
-            "meaning": "飛行器相對空氣的速度",
+            "meaning": "Aircraft velocity relative to the air",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "S",
-            "meaning": "參考翼面積",
+            "meaning": "Reference wing area",
             "unit": "m²"
           },
           {
             "symbol": "C_L",
-            "meaning": "無因次升力係數，依外形與姿態而變",
+            "meaning": "Dimensionless lift coefficient, which varies with shape and attitude",
             "unit": "1"
           }
         ],
-        "assumptions": "這是定常、連續介質下的整體近似，將翼面壓力與剪力效應收納於升力係數；係數須對指定外形、姿態與流況有意義。失速、強烈非定常流、可壓縮效應顯著或流場分離時，不能把係數視為固定值。本例僅為抽象教學數值，不代表特定飛行器。",
+        "assumptions": "This is a lumped approximation for steady flow in a continuum. It incorporates the effects of pressure and shear stress on the wing into the lift coefficient; the coefficient must be meaningful for the specified shape, attitude, and flow conditions. In stall, strongly unsteady flow, significant compressibility effects, or flow separation, the coefficient cannot be treated as constant. The values in this example are abstract teaching values and do not represent a specific aircraft.",
         "workedExample": {
-          "question": "若概念模型取 ρ = 1.20 kg·m⁻³、v = 20.0 m·s⁻¹、S = 0.80 m²、C_L = 0.50，簡化升力是多少？",
+          "question": "If a conceptual model uses ρ = 1.20 kg·m⁻³, v = 20.0 m·s⁻¹, S = 0.80 m², and C_L = 0.50, what is the simplified lift?",
           "steps": [
-            "先算動壓：½ρv² = 0.5 × 1.20 × (20.0)² = 240 Pa。",
-            "代入面積與升力係數：L = 240 × 0.80 × 0.50 = 96 N。"
+            "First calculate the dynamic pressure: ½ρv² = 0.5 × 1.20 × (20.0)² = 240 Pa.",
+            "Substitute the area and lift coefficient: L = 240 × 0.80 × 0.50 = 96 N."
           ],
-          "answer": "簡化升力為 96 N；這只說明模型代入，不是實機性能值。"
+          "answer": "The simplified lift is 96 N; this only demonstrates substitution into the model and is not a performance value for a real aircraft."
         }
       },
       {
-        "name": "外形承受阻力的簡化模型",
+        "name": "Simplified model of aerodynamic drag on a body",
         "equation": "D = ½ ρ v² S C_D",
         "variables": [
           {
             "symbol": "D",
-            "meaning": "沿相對氣流方向的氣動阻力大小",
+            "meaning": "Magnitude of aerodynamic drag along the direction of the relative airflow",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "周圍空氣密度",
+            "meaning": "Surrounding air density",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "v",
-            "meaning": "飛行器相對空氣的速度",
+            "meaning": "Aircraft velocity relative to the air",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "S",
-            "meaning": "選定的參考面積",
+            "meaning": "Selected reference area",
             "unit": "m²"
           },
           {
             "symbol": "C_D",
-            "meaning": "無因次阻力係數，依外形與流況而變",
+            "meaning": "Dimensionless drag coefficient, which varies with shape and flow conditions",
             "unit": "1"
           }
         ],
-        "assumptions": "此式以參考面積與整體阻力係數近似機身、左右翼面及其他外部區域的合力，不解析局部渦流或部件細節；係數會隨姿態、表面與流況改變。非定常、強分離或可壓縮流況下須採更完整模型。本例數值為自行設定的教學假設，並非特定機型資料。",
+        "assumptions": "This equation uses a reference area and an overall drag coefficient to approximate the resultant force on the fuselage, left and right wings, and other external surfaces; it does not resolve local vortices or component-level details. The coefficient changes with attitude, surface, and flow conditions. A more complete model is needed for unsteady, strongly separated, or compressible flow. The values in this example are assumed for teaching purposes and are not data for a specific aircraft.",
         "workedExample": {
-          "question": "概念示例取 ρ = 1.20 kg·m⁻³、v = 20.0 m·s⁻¹、S = 0.80 m²、C_D = 0.040，估算阻力大小。",
+          "question": "For a conceptual example, use ρ = 1.20 kg·m⁻³, v = 20.0 m·s⁻¹, S = 0.80 m², and C_D = 0.040 to estimate the magnitude of the drag.",
           "steps": [
-            "動壓為 ½ × 1.20 × (20.0)² = 240 Pa。",
-            "阻力為 D = 240 × 0.80 × 0.040 = 7.68 N。"
+            "The dynamic pressure is ½ × 1.20 × (20.0)² = 240 Pa.",
+            "The drag is D = 240 × 0.80 × 0.040 = 7.68 N."
           ],
-          "answer": "簡化阻力大小為 7.68 N；實際阻力係數不能由本示意模型推定。"
+          "answer": "The simplified drag magnitude is 7.68 N; the actual drag coefficient cannot be inferred from this illustrative model."
         }
       },
       {
-        "name": "尾段穩定翼面的力矩平衡概念",
-        "equation": "M = F d⊥；靜態平衡時 ΣM = 0",
+        "name": "Concept of moment balance for a tail stabilizing surface",
+        "equation": "M = F d⊥;at static equilibrium ΣM = 0",
         "variables": [
           {
             "symbol": "M",
-            "meaning": "相對選定參考點的力矩",
+            "meaning": "Moment about the selected reference point",
             "unit": "N·m"
           },
           {
             "symbol": "F",
-            "meaning": "作用力大小",
+            "meaning": "Magnitude of the applied force",
             "unit": "N"
           },
           {
             "symbol": "d⊥",
-            "meaning": "參考點至力作用線的垂直距離",
+            "meaning": "Perpendicular distance from the reference point to the line of action of the force",
             "unit": "m"
           },
           {
             "symbol": "ΣM",
-            "meaning": "所有外力矩的有號總和",
+            "meaning": "Signed sum of all external moments",
             "unit": "N·m"
           }
         ],
-        "assumptions": "力矩大小採力與力臂垂直分量的關係；靜態平衡條件只適用於角加速度可忽略的瞬間或穩態。真實飛行姿態還受多軸耦合、質量分布、非定常氣動力及控制作用影響，本式不含控制律，也不能據此設計或操作飛行器。本例為抽象的力矩示範。",
+        "assumptions": "The moment magnitude is given by the force times the perpendicular component of the moment arm. The static-equilibrium condition applies only at an instant when angular acceleration is negligible or in a steady state. Actual flight attitude is also affected by multi-axis coupling, mass distribution, unsteady aerodynamic forces, and control inputs. This equation does not include a control law and cannot be used to design or operate an aircraft. This example is an abstract demonstration of moment.",
         "workedExample": {
-          "question": "在不代表特定飛行器的示意受力圖中，尾段翼面對參考點提供 12 N 的力，垂直力臂為 0.30 m；求其力矩，並求若要靜態平衡所需的反向合力矩。",
+          "question": "In an illustrative free-body diagram that does not represent a specific aircraft, a tail surface applies a 12 N force about a reference point, with a perpendicular moment arm of 0.30 m. Find its moment, and determine the opposing resultant moment required for static equilibrium.",
           "steps": [
-            "尾段力矩大小為 M = Fd⊥ = 12 × 0.30 = 3.6 N·m。",
-            "由 ΣM = 0，其他作用的有號合力矩須為 −3.6 N·m，才能抵銷此力矩。"
+            "The magnitude of the tail moment is M = Fd⊥ = 12 × 0.30 = 3.6 N·m.",
+            "From ΣM = 0, the signed resultant moment of the other effects must be −3.6 N·m to counteract this moment."
           ],
-          "answer": "尾段力矩為 3.6 N·m；靜態平衡時其餘合力矩須大小 3.6 N·m、方向相反。"
+          "answer": "The tail moment is 3.6 N·m; in static equilibrium, the remaining resultant moment must have a magnitude of 3.6 N·m and act in the opposite direction."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能從模型指出中央機身、左右翼面、尾段穩定翼面、座艙透明罩、感測器外罩、起落支撐與外部氣流示意帶，並用觀察描述氣流掠過翼面可能使機體受到向上作用。",
-        "prerequisites": "具備前後、左右、上下方向概念，並能辨認推、拉與支撐等日常作用。",
-        "lesson": "把氣流想成流過模型外表的空氣，而不是機體內的管路。左右翼面與氣流作用可形成向上的升力，尾段翼面則與姿態穩定概念相關。模型中的支柱只象徵停放時承載，並非可操作起落架；低可探測也不等於完全看不見。",
-        "activity": "以紙製平面模型和手持扇風作安全觀察，記錄氣流方向及紙面可能出現的偏轉，再在圖上標示機身、成對翼面與尾段翼面；不製作或測試飛行器。",
-        "challenge": "用箭頭畫出氣流方向、升力方向與重力方向，並說明為何僅憑外觀不能斷定模型能飛或不可被偵測。"
+        "level": "Elementary School",
+        "objective": "Can identify the central fuselage, left and right wings, tail stabilizing surfaces, transparent cockpit canopy, sensor fairing, landing supports, and the illustrative external airflow bands on a model, and use observations to describe how airflow over the wings may exert an upward force on the aircraft.",
+        "prerequisites": "Has a concept of forward/backward, left/right, and up/down directions, and can recognize everyday actions such as pushing, pulling, and supporting.",
+        "lesson": "Think of the airflow as air moving over the model’s outer surface, not through internal ducts in the aircraft. The interaction between the wings and the airflow can produce upward lift, while the tail surfaces relate to the concept of attitude stability. The struts on the model only symbolize support when parked; they are not operable landing gear. Low observability does not mean completely invisible.",
+        "activity": "Make a safe observation using a flat paper model and a handheld fan. Record the airflow direction and any possible deflection of the paper, then label the fuselage, paired wings, and tail surfaces on a diagram. Do not build or test an aircraft.",
+        "challenge": "Draw arrows to show the airflow, lift, and gravity directions, and explain why appearance alone cannot determine whether a model can fly or cannot be detected."
       },
       {
-        "level": "國中",
-        "objective": "能以比例推理說明簡化升力、阻力隨相對氣流速度平方及參考面積變化的趨勢，並正確代入升力或阻力公式及單位。",
-        "prerequisites": "理解力、面積、速度與密度的基本物理量，能計算平方、比例與牛頓單位。",
-        "lesson": "升力模型 L = ½ρv²SC_L 與阻力模型 D = ½ρv²SC_D 共享動壓項，但係數代表不同方向的整體氣動效應。若其他量與係數不變，速度加倍會使模型力變為四倍，面積加倍則使力加倍。係數並非材料常數，不能把這個比例推論延伸到失速或劇烈變化的流況。",
-        "activity": "使用題目提供的自訂教學數值，分別代入升力與阻力公式，將動壓、面積與係數列成表格，並檢查 Pa·m² 是否等於 N。",
-        "challenge": "固定密度、參考面積與係數，將相對速度從 10 m·s⁻¹ 改為 15 m·s⁻¹，計算力的比例並解釋為何不是增加 50%。"
+        "level": "Middle School",
+        "objective": "Can use proportional reasoning to describe how simplified lift and drag vary with the square of the relative airflow speed and with the reference area, and correctly substitute values and units into the lift or drag equation.",
+        "prerequisites": "Understands the basic physical quantities of force, area, velocity, and density, and can calculate squares, proportions, and units of newtons.",
+        "lesson": "The lift model L = ½ρv²SC_L and drag model D = ½ρv²SC_D share the dynamic-pressure term, but their coefficients represent overall aerodynamic effects in different directions. If all other quantities and coefficients remain unchanged, doubling the speed makes the modeled force four times as large, while doubling the area doubles the force. The coefficients are not material constants, and this proportional reasoning cannot be extended to stall or rapidly changing flow conditions.",
+        "activity": "Use the custom teaching values supplied in the problem and substitute them into the lift and drag equations separately. List the dynamic pressure, area, and coefficient in a table, and check whether Pa·m² equals N.",
+        "challenge": "Holding density, reference area, and coefficient constant, change the relative speed from 10 m·s⁻¹ to 15 m·s⁻¹. Calculate the force ratio and explain why the force does not increase by 50%."
       },
       {
-        "level": "高中",
-        "objective": "能以代數整理升力與阻力模型、繪製速度平方關係圖，並以力矩與有號力臂解釋尾段穩定翼面對姿態的概念性作用。",
-        "prerequisites": "能使用科學記號、二次函數圖表、單位分析，並理解力的方向與力臂。",
-        "lesson": "在密度、參考面積與係數固定的近似下，升力及阻力對速度皆呈平方關係，可用 F 對 v² 的直線斜率比較模型參數。尾段翼面若施力線離參考點有垂直距離，便產生 M = Fd⊥ 的轉動效應；靜態平衡時有號力矩總和為零。實際穩定性仍與整體氣動、質量分布和動態響應相連，不能由單一力臂式完整描述。",
-        "activity": "以電子試算表建立一組明確標註為假設的 ρ、S、C_L、C_D，繪製 L 與 D 對 v² 圖，再用示意力臂圖計算一組相反方向力矩的平衡。",
-        "challenge": "對比兩組不同的 C_L 與 C_D 假設，說明相同速度下升力與阻力如何改變，並列出把係數視為常數可能失效的兩種情況。"
+        "level": "High School",
+        "objective": "Can rearrange the lift and drag models algebraically, plot the relationship with the square of the speed, and use moment and signed moment arms to explain the conceptual role of tail stabilizing surfaces in attitude.",
+        "prerequisites": "Can use scientific notation, quadratic-function graphs, and dimensional analysis, and understands force direction and moment arms.",
+        "lesson": "Under the approximation that density, reference area, and coefficients are fixed, lift and drag are both proportional to the square of speed. A plot of F against v² can be used to compare model parameters via its slope. If the line of action of a force on a tail surface is at a perpendicular distance from the reference point, it produces a rotational effect M = Fd⊥; in static equilibrium, the signed sum of moments is zero. Actual stability is still related to overall aerodynamics, mass distribution, and dynamic response, and cannot be fully described by a single moment-arm equation.",
+        "activity": "Use a spreadsheet to define a set of ρ, S, C_L, and C_D values explicitly labeled as assumptions. Plot L and D against v², then use an illustrative moment-arm diagram to calculate the balance of a pair of oppositely directed moments.",
+        "challenge": "Compare two different assumed sets of C_L and C_D values. Explain how lift and drag change at the same speed, and list two situations in which treating the coefficients as constants may fail."
       },
       {
-        "level": "大學",
-        "objective": "能將翼面視為控制體或整體受力對象，結合向量力矩、微積分流場觀念及模型假設，建立有限但可檢核的外部氣動分析。",
-        "prerequisites": "修習微積分與向量力學，理解連續介質、壓力、動量變化及基本微分方程概念。",
-        "lesson": "升力與阻力係數是將表面壓力與黏性剪應力積分後，以動壓和參考面積無因次化的整體描述。以向量表示時，力矩為 r × F；模型中的尾段穩定翼面可用來討論力作用位置與姿態力矩，但不能代替完整飛行動力學。左右翼面與機身的外部流動相互耦合，故單一翼面係數僅在清楚界定條件後才可比較。",
-        "activity": "建立低速、定常、不可壓縮的概念控制體，標示入口與出口動量通量及外力方向，並用量綱檢查升阻力尺度；另以向量叉積計算一個抽象尾段力矩。",
-        "challenge": "提出一個簡化的左右對稱外形模型，說明哪些流場或幾何資訊足以估計整體係數、哪些資訊缺失會使結果不可識別，且不將模型數值宣稱為實機數據。"
+        "level": "University",
+        "objective": "Can treat a wing as a control volume or as an object acted on by an overall force, and combine vector moments, calculus-based flow concepts, and model assumptions to develop a limited but verifiable external aerodynamic analysis.",
+        "prerequisites": "Has studied calculus and vector mechanics, and understands the concepts of continua, pressure, momentum change, and basic differential equations.",
+        "lesson": "Lift and drag coefficients are overall descriptions obtained by integrating surface pressure and viscous shear stress, then nondimensionalizing by dynamic pressure and reference area. In vector form, the moment is r × F. The tail stabilizing surfaces in the model can be used to discuss the point of force application and attitude moments, but they cannot replace complete flight dynamics. The external flows around the left and right wings and fuselage are coupled, so coefficients for a single wing can only be compared after the conditions have been clearly defined.",
+        "activity": "Set up a conceptual control volume for low-speed, steady, incompressible flow. Mark the inlet and outlet momentum fluxes and the directions of external forces, then use dimensional analysis to check the scale of lift and drag. Also calculate an abstract tail moment using a vector cross product.",
+        "challenge": "Propose a simplified, left-right symmetric body model. Explain which flow-field or geometric information is sufficient to estimate the overall coefficients, which missing information would make the results unidentifiable, and why the model values should not be claimed as data for a real aircraft."
       },
       {
-        "level": "研究所",
-        "objective": "能運用無因次分析、數值方法與系統辨識思路，評估升阻力與穩定性教學模型在不同流況下的適用範圍及不確定度來源。",
-        "prerequisites": "具備流體力學、數值分析、實驗設計與誤差傳播基礎，並能辨認模型參數與量測量。",
-        "lesson": "以雷諾數等無因次群組織流況，可檢視不同尺度試驗能否在黏性效應上相似；只有在其他重要相似條件也充分時，係數比較才有解釋力。數值求解需檢查網格、邊界條件、收斂性與模型形式的不確定度，並區分數值誤差和物理模型誤差。系統辨識可由受控的非敏感教學量測估計整體力係數，但相關性不應被當作普遍定律。",
-        "activity": "以公開可重現的教學幾何或自建非功能性簡化翼型進行低速模擬，做網格加密與無因次參數掃描；報告升阻力係數的區間、假設及與理想模型的差異。",
-        "challenge": "設計一個辨識問題，判定觀測到的力變化究竟來自速度、係數還是參考面積設定，並用敏感度分析與不確定度傳播說明哪些參數可被資料分辨。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system-identification approaches to evaluate the applicability of teaching models for lift, drag, and stability under different flow conditions, as well as sources of uncertainty.",
+        "prerequisites": "Has a foundation in fluid mechanics, numerical analysis, experimental design, and error propagation, and can distinguish model parameters from measured quantities.",
+        "lesson": "Organize flow conditions using dimensionless groups such as the Reynolds number to assess whether tests at different scales are similar with respect to viscous effects; coefficient comparisons are meaningful only when other important similarity conditions are also adequately satisfied. Numerical solutions require checks of mesh, boundary conditions, convergence, and uncertainty in the model form, while distinguishing numerical error from physical-model error. System identification can estimate overall force coefficients from controlled, non-sensitive instructional measurements, but correlations should not be treated as universal laws.",
+        "activity": "Conduct low-speed simulations using publicly reproducible instructional geometry or a self-built, nonfunctional simplified airfoil; perform mesh refinement and nondimensional parameter sweeps; and report ranges of lift and drag coefficients, assumptions, and differences from idealized models.",
+        "challenge": "Design an identification problem to determine whether observed force changes arise from velocity, coefficient values, or the reference-area setting, and use sensitivity analysis and uncertainty propagation to explain which parameters can be identified from the data."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證且範圍受控的研究問題，對抽象固定翼模型中的氣動耦合、穩定力矩或低可探測概念表述進行方法學研究，同時清楚界定非操作性與不確定度。",
-        "prerequisites": "具備進階流體力學、模型驗證與確認、統計推論及研究倫理能力，並能批判性閱讀模型假設。",
-        "lesson": "研究可聚焦於非定常流造成的係數變化、跨尺度相似性限制、尾段力矩模型的可識別性，或感測器外罩等外部幾何對一般流場的影響；研究範圍應限於安全的通用物理問題。可用獨立量測、網格收斂與替代模型比較區分驗證、確認和模型偏差，並報告量測與參數不確定度。低可探測性在此僅作為「特定條件下探測可能性受外形及表面等因素影響」的概念討論，不推導雷達性能或最佳化方案。",
-        "activity": "提出一份研究預註冊草案，列明可反駁假說、非功能性測試對象、量測量、基準模型、誤差預算、倫理與安全界線，以及重現所需資料。",
-        "challenge": "比較至少兩種合理的流場或力矩建模路徑，提出能區分其預測的實驗驗證方案，並說明結果的可信區間、外推限制及可能的後續研究方向；研究路徑可依問題與證據調整，並非唯一順序。"
+        "level": "Doctoral Level",
+        "objective": "Be able to formulate verifiable, well-scoped research questions and conduct methodological research into aerodynamic coupling, stability moments, or low-observability concepts in abstract fixed-wing models, while clearly defining non-operational scope and uncertainty.",
+        "prerequisites": "Have advanced capabilities in fluid mechanics, model verification and validation, statistical inference, and research ethics, and be able to critically assess model assumptions.",
+        "lesson": "Research may focus on coefficient variations caused by unsteady flow, limits on cross-scale similarity, the identifiability of an aft-section moment model, or the effects of external geometries such as sensor housings on general flow fields; the scope should be limited to safe, general physical questions. Independent measurements, mesh convergence, and comparisons with alternative models can be used to distinguish verification, validation, and model bias, while reporting measurement and parameter uncertainties. Low observability is discussed here only as the concept that “the likelihood of detection under specific conditions is affected by factors such as shape and surface characteristics”; no radar performance analysis or optimizationplan should be derived.",
+        "activity": "Draft a research preregistration that specifies falsifiable hypotheses, nonfunctional test subjects, measured quantities, baseline models, an error budget, ethical and safety boundaries, and the data required for reproducibility.",
+        "challenge": "Compare at least two reasonable flow-field or moment-modeling approaches, propose an experimental validation plan capable of distinguishing their predictions, and explain the confidence intervals of the results, extrapolation limits, and possible directions for follow-up research; research approaches may be adjusted based on the question and evidence and do not constitute a single prescribed sequence."
       }
     ]
   }

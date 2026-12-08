@@ -1,114 +1,166 @@
 {
   "id": "9-7",
-  "title": "柔軟翼飛機",
+  "title": "Flexible-wing aircraft",
   "equations": [
     {
-      "name": "翼梁線彈性彎曲曲率模型",
+      "name": "Linear-elastic wing-spar bending-curvature model",
       "equation": "κ = M / (E I)",
       "variables": [
-        { "symbol": "κ", "meaning": "翼梁彎曲曲率；局部變形愈急則數值愈大", "unit": "m⁻¹" },
-        { "symbol": "M", "meaning": "該截面的彎矩", "unit": "N·m" },
-        { "symbol": "E", "meaning": "翼梁材料的楊氏模數", "unit": "Pa" },
-        { "symbol": "I", "meaning": "截面二次面積矩", "unit": "m⁴" }
+        {
+          "symbol": "κ",
+          "meaning": "Wing-spar bending curvature; larger values indicate more rapid local deformation",
+          "unit": "m⁻¹"
+        },
+        {
+          "symbol": "M",
+          "meaning": "Bending moment at the cross-section",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "E",
+          "meaning": "Young’s modulus of the wing-spar material",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "I",
+          "meaning": "Second moment of area",
+          "unit": "m⁴"
+        }
       ],
-      "assumptions": "適用於細長、均質且線彈性的梁，截面彎曲理論成立且變形相對小；忽略剪切變形、材料非線性、屈曲及複雜翼梁—蒙皮耦合。柔性翼整體若大變形或載荷改變構形，須改用幾何非線性結構模型。",
+      "assumptions": "Applicable to slender, homogeneous, linearly elastic beams for which beam-bending theory holds and deformations are relatively small; shear deformation, material nonlinearity, buckling, and complex wing-spar–skin coupling are neglected. If the flexible wing as a whole undergoes large deformation or the loads change its configuration, a geometrically nonlinear structural model is required.",
       "workedExample": {
-        "question": "概念計算中某翼梁截面承受彎矩 0.24 N·m，假設 E = 1.2×10⁹ Pa、I = 2.0×10⁻⁹ m⁴，求曲率。",
+        "question": "In a conceptual calculation, a wing-spar cross-section is subjected to a bending moment of 0.24 N·m. Assuming E = 1.2×10⁹ Pa and I = 2.0×10⁻⁹ m⁴, find the curvature.",
         "steps": [
-          "先算彎曲剛度 EI = (1.2×10⁹ Pa)(2.0×10⁻⁹ m⁴) = 2.4 N·m²。",
-          "代入 κ = M/(EI) = 0.24 N·m / 2.4 N·m² = 0.10 m⁻¹。"
+          "First calculate the flexural rigidity EI = (1.2×10⁹ Pa)(2.0×10⁻⁹ m⁴) = 2.4 N·m².",
+          "Substitute into κ = M/(EI) = 0.24 N·m / 2.4 N·m² = 0.10 m⁻¹."
         ],
-        "answer": "曲率為 0.10 m⁻¹；這是自訂教學數值，不代表特定飛機的翼梁性能。"
+        "answer": "The curvature is 0.10 m⁻¹; this is a custom instructional value and does not represent the wing-spar performance of any specific aircraft."
       }
     },
     {
-      "name": "準定常升力模型",
+      "name": "Quasi-steady lift model",
       "equation": "L = ½ ρ V² S C_L",
       "variables": [
-        { "symbol": "L", "meaning": "翼面所受升力", "unit": "N" },
-        { "symbol": "ρ", "meaning": "相對氣流的空氣密度", "unit": "kg·m⁻³" },
-        { "symbol": "V", "meaning": "翼面相對氣流速度", "unit": "m·s⁻¹" },
-        { "symbol": "S", "meaning": "參考翼面積", "unit": "m²" },
-        { "symbol": "C_L", "meaning": "依翼型、弧度與迎角等狀態定義的升力係數", "unit": "1（無因次）" }
+        {
+          "symbol": "L",
+          "meaning": "Lift acting on the wing surface",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Air density relative to the airflow",
+          "unit": "kg·m⁻³"
+        },
+        {
+          "symbol": "V",
+          "meaning": "Wing-surface velocity relative to the airflow",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "S",
+          "meaning": "Reference wing area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "Lift coefficient defined for conditions such as airfoil shape, camber, and angle of attack",
+          "unit": "1 (dimensionless)"
+        }
       ],
-      "assumptions": "用於概念性的準定常升力估算，假設空氣密度與代表速度可定義，且 C_L 對當下流況有意義；不描述瞬態渦流、失速、強烈非定常效應或翼面變形造成的局部載荷細節。柔性翼弧度改變時 C_L 可能隨之改變，不能視為固定普適常數。",
+      "assumptions": "Used for conceptual quasi-steady lift estimates, assuming that air density and a representative velocity can be defined and that C_L is meaningful for the current flow conditions; it does not describe transient vortices, stall, strong unsteady effects, or local load details caused by wing-surface deformation. When the camber of a flexible wing changes, C_L may also change and must not be treated as a universally fixed constant.",
       "workedExample": {
-        "question": "假設一個教學用翼面參考面積 S = 0.18 m²、相對氣流速度 V = 8.0 m·s⁻¹、空氣密度 ρ = 1.20 kg·m⁻³，並取示例升力係數 C_L = 0.60，估算升力。",
+        "question": "Assume a reference wing area for an instructional example of S = 0.18 m², a velocity relative to the airflow of V = 8.0 m·s⁻¹, an air density of ρ = 1.20 kg·m⁻³, and an example lift coefficient of C_L = 0.60. Estimate the lift.",
         "steps": [
-          "先算動壓 q = ½ρV² = 0.5×1.20×(8.0)² = 38.4 Pa。",
-          "再算 L = qSC_L = 38.4 Pa×0.18 m²×0.60 = 4.1472 N。"
+          "First calculate the dynamic pressure q = ½ρV² = 0.5×1.20×(8.0)² = 38.4 Pa.",
+          "Then calculate L = qSC_L = 38.4 Pa×0.18 m²×0.60 = 4.1472 N."
         ],
-        "answer": "依所給自訂假設，升力約為 4.15 N；示例不代表特定實機性能。"
+        "answer": "Based on the custom assumptions given, the lift is approximately 4.15 N; this example does not represent the performance of any specific real aircraft."
       }
     },
     {
-      "name": "左右翼升力差的滾轉力矩近似",
+      "name": "Approximation of the rolling moment due to the left–right wing lift difference",
       "equation": "M_roll ≈ ȳ (L_R − L_L)",
       "variables": [
-        { "symbol": "M_roll", "meaning": "相對機身縱軸的滾轉力矩（正負依所選座標慣例）", "unit": "N·m" },
-        { "symbol": "ȳ", "meaning": "左右升力合力作用線到機身縱軸的代表橫向力臂", "unit": "m" },
-        { "symbol": "L_R", "meaning": "右翼升力合力", "unit": "N" },
-        { "symbol": "L_L", "meaning": "左翼升力合力", "unit": "N" }
+        {
+          "symbol": "M_roll",
+          "meaning": "Rolling moment about the aircraft’s longitudinal axis (sign depends on the chosen coordinate convention)",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ȳ",
+          "meaning": "Representative lateral moment arm from the line of action of the resultant left- and right-wing lift to the aircraft’s longitudinal axis",
+          "unit": "m"
+        },
+        {
+          "symbol": "L_R",
+          "meaning": "Resultant lift of the right wing",
+          "unit": "N"
+        },
+        {
+          "symbol": "L_L",
+          "meaning": "Resultant lift of the left wing",
+          "unit": "N"
+        }
       ],
-      "assumptions": "將每側翼面的分布升力簡化為一個合力，並假設兩側代表力臂大小相同為 ȳ；適合說明差動弧度可能造成升力不平衡及滾轉趨勢。若載荷分布、作用臂或非定常流場顯著不同，應沿翼展積分分布力矩並考慮其他力矩來源。",
+      "assumptions": "Simplify the distributed lift on each wing into a single resultant force, and assume that the representative moment-arm magnitudes on both sides are equal to ȳ; this is suitable for illustrating how differential camber may cause a lift imbalance and a tendency to roll. If the load distributions, moment arms, or unsteady flow fields differ significantly, integrate the distributed moment along the wingspan and account for other sources of moment.",
       "workedExample": {
-        "question": "某概念例中左右翼升力合力分別為 L_R = 5.2 N、L_L = 4.4 N，代表力臂 ȳ = 0.35 m，求近似滾轉力矩大小。",
+        "question": "In a conceptual example, the resultant lifts of the right and left wings are L_R = 5.2 N and L_L = 4.4 N, respectively, and the representative moment arm is ȳ = 0.35 m. Find the approximate magnitude of the rolling moment.",
         "steps": [
-          "求升力差：L_R − L_L = 5.2 N − 4.4 N = 0.8 N。",
-          "代入力矩近似式：M_roll ≈ 0.35 m×0.8 N = 0.28 N·m。"
+          "Find the lift difference: L_R − L_L = 5.2 N − 4.4 N = 0.8 N.",
+          "Substitute into the approximate moment equation: M_roll ≈ 0.35 m×0.8 N = 0.28 N·m."
         ],
-        "answer": "滾轉力矩大小約為 0.28 N·m；方向由左右升力差與座標正向慣例決定。數值僅為自訂教學例。"
+        "answer": "The rolling-moment magnitude is approximately 0.28 N·m; its direction depends on the left–right lift difference and the positive-direction convention of the coordinate system. The value is only a custom instructional example."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出機身、左右柔性翼、翼梁、伺服致動器、控制連桿與螺旋槳，並用觀察說明它們各自做什麼。",
-      "prerequisites": "能觀察物體受力後形狀改變，並能比較兩側是否對稱。",
-      "lesson": "翼梁像機翼裡的支架，負責承受主要彎曲並限制翼面變形。伺服致動器拉動連桿，改變柔性翼的張力與弧度；氣流再使翼面順應彎曲，而不是整片機翼上下拍動。螺旋槳提供向前推進與相對氣流，和調整翼面弧度是不同工作。",
-      "activity": "用紙條代表翼梁、薄紙代表柔性翼面，以手輕推模擬氣流，觀察支撐與張力改變如何影響彎曲；不可將結果當作飛行器測試。",
-      "challenge": "畫出控制訊號經致動器、連桿到翼面，再由氣流造成彎曲的順序，並指出左右翼不一樣時可能發生什麼。"
+      "level": "Elementary School",
+      "objective": "Can identify the fuselage, left and right flexible wings, wing spar, servo actuator, control linkage, and propeller, and use observations to explain what each does.",
+      "prerequisites": "Can observe how an object changes shape when subjected to force and compare whether the two sides are symmetrical.",
+      "lesson": "The wing spar is like a support inside the wing: it carries the main bending load and limits deformation of the wing surface. The servo actuator pulls the linkage to change the tension and camber of the flexible wing; the airflow then lets the wing surface conform to the bending rather than making the entire wing flap up and down. The propeller provides forward thrust and airflow relative to the wing; this is a different function from adjusting the wing-surface camber.",
+      "activity": "Use a strip of paper to represent the wing spar and thin paper to represent the flexible wing surface. Gently push by hand to simulate airflow and observe how changes in support and tension affect bending; do not treat the result as an aircraft test.",
+      "challenge": "Draw the sequence in which a control signal passes through the actuator and linkage to the wing surface, after which the airflow causes bending; indicate what might happen if the left and right wings differ."
     },
     {
-      "level": "國中",
-      "objective": "能用比例與代入理解速度、翼面積、升力及左右升力差的關聯，並辨認模型假設。",
-      "prerequisites": "理解力、面積、速度及簡單比例，並能使用 SI 單位。",
-      "lesson": "在升力係數和其他條件近似不變時，升力模型顯示升力與空氣密度、翼面積成正比，與速度平方成正比。左右升力合力若不同，乘上代表力臂可估算滾轉力矩；這是把分布載荷簡化成合力的近似。翼面弧度會影響升力係數，因此改變弧度後不能無條件沿用同一係數。",
-      "activity": "使用本題升力公式，自選合理的教學用速度與面積代入計算，再將左右翼升力差乘以同一代表力臂，檢查量綱是否分別為 N 與 N·m。",
-      "challenge": "若速度增加為原來兩倍、其餘條件不變，說明升力模型預測的倍率，並解釋為何柔性翼實際變形可能使此比例偏離。"
+      "level": "Middle School",
+      "objective": "Can use proportions and substitution to understand the relationships among velocity, wing area, lift, and left–right lift difference, and identify model assumptions.",
+      "prerequisites": "Understands force, area, velocity, and simple proportions, and can use SI units.",
+      "lesson": "When the lift coefficient and other conditions are approximately constant, the lift model shows that lift is proportional to air density and wing area, and proportional to the square of velocity. If the resultant lifts of the left and right wings differ, multiplying their difference by a representative moment arm estimates the rolling moment; this is an approximation that simplifies the distributed loads into a resultant force. Wing-surface camber affects the lift coefficient, so the same coefficient cannot be carried over unconditionally after the camber changes.",
+      "activity": "Use the lift equation in this problem, choose reasonable instructional values for velocity and area, and calculate the result. Then multiply the left–right wing lift difference by the same representative moment arm and check that the respective units are N and N·m.",
+      "challenge": "If velocity doubles while all other conditions remain unchanged, explain the factor predicted by the lift model and why actual deformation of the flexible wing may cause the ratio to differ."
     },
     {
-      "level": "高中",
-      "objective": "能整理線彈性彎曲、準定常升力與差動滾轉力矩的代數關係，並以表格或圖表比較參數影響。",
-      "prerequisites": "會移項、平方運算、比例圖表與基本向量力矩概念，並能進行單位換算。",
-      "lesson": "翼梁小變形梁模型以 κ = M/(EI) 描述彎矩、材料剛度、截面幾何與曲率的關係。準定常升力式將動壓、翼面積與升力係數連結，弧度變化可透過升力係數及載荷分布影響結果。左右升力合力的差乘上橫向力臂，給出簡化滾轉力矩；方向需依座標系判定。",
-      "activity": "製作參數表，分別改變 E、I、V 或左右升力差，計算模型輸出並繪製曲線；明確標註哪些量固定、哪些例值是自訂假設。",
-      "challenge": "比較提高翼梁彎曲剛度 EI 與改變翼面弧度對系統的不同作用，並指出單一曲率公式不能直接預測完整升力分布。"
+      "level": "High School",
+      "objective": "Can organize the algebraic relationships for linear-elastic bending, quasi-steady lift, and differential rolling moment, and compare the effects of parameters using tables or graphs.",
+      "prerequisites": "Can rearrange equations, square quantities, create proportionality graphs, and apply basic vector moment concepts, and can convert units.",
+      "lesson": "The small-deformation beam model for a wing spar uses κ = M/(EI) to describe the relationship among bending moment, material stiffness, cross-sectional geometry, and curvature. The quasi-steady lift equation relates dynamic pressure, wing area, and lift coefficient; changes in camber can affect the result through the lift coefficient and load distribution. The difference between the resultant lifts of the left and right wings multiplied by the lateral moment arm gives a simplified rolling moment; its direction must be determined from the coordinate system.",
+      "activity": "Create a parameter table, vary E, I, V, or the left–right lift difference one at a time, calculate the model outputs, and plot curves; clearly label which quantities are held constant and which example values are custom assumptions.",
+      "challenge": "Compare the different effects of increasing wing-spar flexural rigidity EI and changing wing-surface camber, and explain why a single curvature equation cannot directly predict the complete lift distribution."
     },
     {
-      "level": "大學",
-      "objective": "能以微積分與向量力學建立柔性翼結構—氣動耦合的初階工程模型，並說明集中參數近似的限制。",
-      "prerequisites": "具備微積分、向量與力矩、材料力學基礎，並熟悉微分方程與 SI 量綱。",
-      "lesson": "對細長翼梁，可用彎曲微分關係連結撓度曲線、曲率與沿翼展彎矩，再由分布氣動載荷建立剪力及彎矩。將升力合力模型延伸為翼展方向載荷分布後，滾轉力矩可由力臂與升力分布積分求得。致動器位移經連桿改變邊界張力，因而改變結構形狀；結構形狀又回饋改變局部氣動載荷，形成耦合問題。",
-      "activity": "建立簡化的一維翼梁離散模型，設定自訂材料與幾何參數，計算小變形撓度，並以分布載荷積分估算升力合力與滾轉力矩；比較集中力與分布力結果。",
-      "challenge": "提出一個判準來判斷小變形梁模型何時不足，並列出需補入的非線性、剪切、氣動或致動器效應。"
+      "level": "University",
+      "objective": "Can use calculus and vector mechanics to develop an introductory engineering model of flexible-wing structural–aerodynamic coupling and explain the limitations of lumped-parameter approximations.",
+      "prerequisites": "Has a foundation in calculus, vectors and moments, and mechanics of materials, and is familiar with differential equations and SI dimensional analysis.",
+      "lesson": "For a slender wing spar, beam-bending differential relationships can link the deflection curve, curvature, and bending moment along the wingspan, while distributed aerodynamic loads can be used to establish shear force and bending moment. Extending the resultant-lift model to a spanwise load distribution makes it possible to obtain the rolling moment by integrating the product of moment arm and lift distribution. Actuator displacement changes boundary tension through the linkage, thereby changing the structural shape; the shape in turn feeds back to change local aerodynamic loads, forming a coupled problem.",
+      "activity": "Build a simplified one-dimensional discretized wing-spar model, specify custom material and geometric parameters, calculate small-deformation deflections, and estimate the resultant lift and rolling moment by integrating the distributed load; compare the results for concentrated and distributed forces.",
+      "challenge": "Propose a criterion for determining when the small-deformation beam model is insufficient, and list the nonlinear, shear, aerodynamic, or actuator effects that should be added."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法及系統辨識規劃柔性翼的低階耦合模型，並評估模型可辨識性。",
-      "prerequisites": "具備結構動力學、流體力學、數值計算與實驗資料分析能力，並理解線性化與不確定參數。",
-      "lesson": "可將結構剛度、質量、氣動載荷及致動器時間尺度整理成無因次參數，判斷準定常與小變形假設是否合理。以有限元素或降階梁模型求解翼面變形，再以氣動載荷模型迭代更新升力分布，檢查網格與時間步長收斂。系統辨識可使用安全、非飛行的受控載荷或台架量測，估計等效剛度、阻尼及致動器—翼面傳遞關係，並報告參數相關性。",
-      "activity": "設計一個具輸入致動器位移、輸出翼尖位移與載荷量測的辨識方案，模擬加入量測雜訊後估計低階參數，並以留出資料檢驗預測誤差。",
-      "challenge": "分析不同致動器輸入是否足以區分結構柔度與氣動係數變化，提出改善可辨識性的試驗輸入與感測配置。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to plan a low-order coupled model of a flexible wing and evaluate model identifiability.",
+      "prerequisites": "Has skills in structural dynamics, fluid mechanics, numerical computation, and experimental data analysis, and understands linearization and uncertain parameters.",
+      "lesson": "Structural stiffness, mass, aerodynamic loads, and actuator time scales can be organized into dimensionless parameters to assess whether quasi-steady and small-deformation assumptions are reasonable. Use finite elements or a reduced-order beam model to solve for wing-surface deformation, then iteratively update the lift distribution with an aerodynamic load model and check convergence with respect to mesh and time-step size. System identification can use safe, controlled, non-flight loading or bench measurements to estimate equivalent stiffness, damping, and the actuator-to-wing-surface transfer relationship, and report parameter correlations.",
+      "activity": "Design an identification approach with actuator displacement as the input and wingtip displacement and load measurements as outputs. Simulate the estimation of low-order parameters with added measurement noise, and use held-out data to check prediction error.",
+      "challenge": "Analyze whether different actuator inputs are sufficient to distinguish structural flexibility from changes in aerodynamic coefficients, and propose test inputs and sensor configurations that improve identifiability."
     },
     {
-      "level": "博士",
-      "objective": "能提出柔性翼結構—氣動—致動耦合的原創研究問題，並設計可重現的實驗或計算驗證及不確定度分析。",
-      "prerequisites": "具備相關領域研究訓練，能批判評估建模假設、資料品質、驗證層級與研究倫理。",
-      "lesson": "博士研究可探討幾何非線性、材料黏彈性、非定常氣動、連桿間隙及控制輸入如何共同改變翼面形狀與載荷分布。研究者應先界定可檢驗假說，再以解析降階模型、數值模擬及非飛行台架量測交叉驗證，避免把概念模型等同於已驗證飛機設計。應量化材料、幾何、感測與邊界條件的不確定度，並檢查結論對模型形式與資料處理的敏感度。研究方向可依問題選擇，不必遵循唯一技術路徑。",
-      "activity": "撰寫一頁研究計畫，提出一項柔性翼模型差異或不確定度來源，設計可重現的非飛行驗證流程，列明校正、重複量測、誤差傳播及獨立驗證資料。",
-      "challenge": "提出至少兩個可競爭的研究假說或模型，說明何種觀測能區分它們，並討論失效條件、敏感度與後續研究方向。"
+      "level": "Doctoral Level",
+      "objective": "Formulate original research questions on flexible-wing structure–aerodynamics–actuation coupling, and design reproducible experimental or computational validation and uncertainty analysis.",
+      "prerequisites": "Have research training in a relevant field and be able to critically evaluate modeling assumptions, data quality, levels of validation, and research ethics.",
+      "lesson": "Doctoral research may investigate how geometric nonlinearity, material viscoelasticity, unsteady aerodynamics, linkage clearance, and control inputs jointly alter wing shape and load distribution. Researchers should first define testable hypotheses, then cross-validate using analytical reduced-order models, numerical simulations, and measurements from non-flight test rigs, avoiding the conflation of a conceptual model with a validated aircraft design. Quantify uncertainties in materials, geometry, sensing, and boundary conditions, and examine how sensitive the conclusions are to model form and data processing. Research directions may be selected according to the question; there is no single required technical pathway.",
+      "activity": "Write a one-page research plan proposing one source of model discrepancy or uncertainty for a flexible wing, and design a reproducible non-flight validation procedure that specifies calibration, repeated measurements, error propagation, and independent validation data.",
+      "challenge": "Propose at least two competing research hypotheses or models, explain what observations would distinguish them, and discuss failure conditions, sensitivity, and future research directions."
     }
   ]
 }

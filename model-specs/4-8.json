@@ -1,15 +1,15 @@
 {
   "id": "4-8",
   "chapter": 4,
-  "chapterTitle": "休閒機械",
-  "name": "趣味機器人",
-  "detail": "一台以電池供電、經減速齒輪帶動雙輪前進的簡單桌面機器人。模型以可辨識的頭部感測窗、軀幹電源艙與底盤傳動組呈現結構；不加入無法由可見機構解釋的步行或自動手臂動作。",
-  "modelFamily": "電池式輪型玩具機器人概念模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Recreational Machinery",
+  "name": "Fun Robot",
+  "detail": "A simple desktop robot powered by batteries and driven forward on two wheels through reduction gears. The model presents its structure through an identifiable head sensor window, torso power compartment, and chassis drivetrain; it does not include walking or automatic arm movements that cannot be explained by visible mechanisms.",
+  "modelFamily": "Conceptual model of a battery-powered wheeled toy robot",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "torso",
-      "label": "軀幹與底盤外殼",
+      "label": "Torso and chassis housing",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#3C91E6",
-      "function": "承載電池、馬達與傳動件；底部提供車軸支承位置，外殼本身不產生動力。"
+      "function": "Houses the batteries, motor, and transmission components; the bottom provides supports for the axle. The housing itself does not generate power."
     },
     {
       "id": "head",
-      "label": "頭部感測窗",
+      "label": "Head sensor window",
       "geometry": "box",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#F2B544",
-      "function": "作為機器人的視覺化感測器外觀，表示可偵測前方障礙的輸入端；此概念模型不宣稱特定感測器規格或實物存在。"
+      "function": "A visual representation of the robot's sensor, indicating an input that can detect obstacles ahead; this conceptual model does not claim any particular sensor specifications or that a physical sensor is present."
     },
     {
       "id": "battery",
-      "label": "電池組",
+      "label": "Battery pack",
       "geometry": "box",
       "position": [
         0,
@@ -71,11 +71,11 @@
         1.35
       ],
       "color": "#46B978",
-      "function": "儲存化學能並輸出直流電，經內部導線供應馬達；不直接推動車輪。"
+      "function": "Stores chemical energy and outputs direct current, which is supplied to the motor through internal wires; it does not drive the wheels directly."
     },
     {
       "id": "motor",
-      "label": "直流電動馬達",
+      "label": "DC electric motor",
       "geometry": "cylinder",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#D95D5D",
-      "function": "把電池提供的電能轉成旋轉機械能，輸出軸連接減速齒輪組。"
+      "function": "Converts the electrical energy supplied by the battery into rotational mechanical energy; its output shaft is connected to the reduction gear set."
     },
     {
       "id": "gears",
-      "label": "減速齒輪組",
+      "label": "Reduction gear set",
       "geometry": "gear",
       "position": [
         0,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#8B6FC0",
-      "function": "與馬達輸出軸及車軸齒輪嚙合，降低轉速並提高可用扭矩，將旋轉傳至車軸。"
+      "function": "Meshes with the motor output shaft and axle gears, reducing rotational speed and increasing available torque, and transmitting rotation to the axle."
     },
     {
       "id": "axle",
-      "label": "橫向車軸",
+      "label": "Transverse axle",
       "geometry": "rod",
       "position": [
         0,
@@ -137,11 +137,11 @@
         -0.15
       ],
       "color": "#A9B3BE",
-      "function": "橫跨底盤連接左右驅動輪，承接齒輪組的轉矩並使兩輪同軸轉動。"
+      "function": "Spans the chassis to connect the left and right drive wheels, receives torque from the gear set, and makes both wheels rotate on the same axis."
     },
     {
       "id": "wheels",
-      "label": "左右驅動輪",
+      "label": "Left and right drive wheels",
       "geometry": "cylinder",
       "position": [
         0,
@@ -159,11 +159,11 @@
         -1.05
       ],
       "color": "#303844",
-      "function": "左右輪固定於車軸兩端；輪面與地面產生摩擦力，將車軸旋轉轉成機器人向前的平移。"
+      "function": "The left and right wheels are fixed to the two ends of the axle; friction between the wheel surfaces and the ground converts axle rotation into the robot's forward translation."
     },
     {
       "id": "arms",
-      "label": "裝飾手臂",
+      "label": "Decorative arms",
       "geometry": "capsule",
       "position": [
         -0.94,
@@ -181,36 +181,36 @@
         0.85
       ],
       "color": "#F28C52",
-      "function": "提供機器人外形與辨識特徵；固定裝飾件，不參與本模型的動力傳遞或行走。"
+      "function": "Provide the robot's appearance and distinguishing features; these are fixed decorative parts and do not participate in power transmission or locomotion in this model."
     }
   ],
   "energyPath": [
-    "電池組的化學能轉成直流電，沿軀幹內部導線送至直流馬達。",
-    "馬達將電能轉成旋轉機械能，輸出軸帶動減速齒輪組。",
-    "齒輪嚙合降低轉速並提高扭矩，將旋轉傳至橫向車軸。",
-    "車軸帶動左右驅動輪旋轉；輪地摩擦力使機器人向前移動。",
-    "頭部感測窗代表障礙輸入端；若偵測到障礙，概念控制器可切斷馬達供電，但控制器與避障程序未在此模型中細化。"
+    "The battery pack's chemical energy is converted into direct current and delivered to the DC motor through wires inside the torso.",
+    "The motor converts electrical energy into rotational mechanical energy, and its output shaft drives the reduction gear set.",
+    "The meshing gears reduce rotational speed and increase torque, transmitting rotation to the transverse axle.",
+    "The axle drives the left and right wheels to rotate; friction between the wheels and the ground moves the robot forward.",
+    "The head sensor window represents an obstacle-detection input; if an obstacle is detected, a conceptual controller could cut off power to the motor, but the controller and obstacle-avoidance procedure are not detailed in this model."
   ],
-  "principle": "此模型呈現最基本的電動輪式機器人原理：能量由電池供給馬達，馬達輸出的旋轉經減速齒輪傳到車軸與驅動輪。減速齒輪以較低轉速換取較大輸出扭矩；輪子對地施力，地面提供反作用摩擦力，車體因此平移。感測窗只表示可能的輸入來源，並不代表已建立特定感測器、控制器或完整避障功能。手臂是固定裝飾，避免誤解為具有獨立致動機構。",
+  "principle": "This model presents the basic principle of an electric wheeled robot: energy from the battery powers the motor, and the motor's rotation is transmitted through reduction gears to the axle and drive wheels. Reduction gears trade lower speed for greater output torque; the wheels exert force on the ground, and the ground provides a frictional reaction force, causing the body to translate. The sensor window indicates only a possible input source; it does not represent an implemented specific sensor, controller, or complete obstacle-avoidance function. The arms are fixed decorations, avoiding the implication that they have independent actuators.",
   "animationStages": [
     {
-      "title": "儲能與供電",
-      "explanation": "電池組開始向馬達供應直流電；齒輪、車軸與車輪尚未轉動。",
+      "title": "Energy storage and power supply",
+      "explanation": "The battery pack begins supplying direct current to the motor; the gears, axle, and wheels have not yet started rotating.",
       "activeParts": [
         "battery"
       ]
     },
     {
-      "title": "馬達產生旋轉",
-      "explanation": "電能使馬達輸出軸旋轉，機械輸出首先到達與其嚙合的減速齒輪組。",
+      "title": "Motor generates rotation",
+      "explanation": "Electrical energy makes the motor output shaft rotate; the mechanical output first reaches the reduction gear set meshing with it.",
       "activeParts": [
         "battery",
         "motor"
       ]
     },
     {
-      "title": "減速並傳扭矩",
-      "explanation": "齒輪組轉動並將較低轉速、較高扭矩傳到車軸；左右輪隨車軸開始同步轉動。",
+      "title": "Reduce speed and transmit torque",
+      "explanation": "The gear set rotates and transmits lower speed and higher torque to the axle; the left and right wheels begin rotating synchronously with the axle.",
       "activeParts": [
         "motor",
         "gears",
@@ -219,8 +219,8 @@
       ]
     },
     {
-      "title": "輪地作用使機器人前進",
-      "explanation": "驅動輪向後推地面，地面摩擦反作用力推動機器人向前；停止供電後，馬達與傳動件逐步停轉。",
+      "title": "Wheel–ground interaction moves the robot forward",
+      "explanation": "The drive wheels push the ground backward, and the ground's frictional reaction force propels the robot forward; after power is cut off, the motor and transmission components gradually stop rotating.",
       "activeParts": [
         "gears",
         "axle",
@@ -275,180 +275,180 @@
     "arms"
   ],
   "learningObjectives": [
-    "能依序指出電池、馬達、減速齒輪、車軸與驅動輪的能量及動力傳遞關係。",
-    "能說明減速齒輪如何以降低轉速換取較大輸出扭矩，以及輪地摩擦如何推動車體。",
-    "能區分感測器外觀、動力零件與固定裝飾件，並指出模型未實作的控制功能。"
+    "Can identify in sequence the energy and power transmission relationships among the battery, motor, reduction gears, axle, and drive wheels.",
+    "Can explain how reduction gears trade reduced speed for greater output torque, and how wheel–ground friction propels the body.",
+    "Can distinguish sensor appearance, power-transmission components, and fixed decorative parts, and identify control functions not implemented in the model."
   ],
-  "studyQuestion": "若減速齒輪組與車軸脫開，即使電池仍有電且馬達正常旋轉，左右驅動輪會如何反應？請沿能量與動力傳遞鏈說明原因。",
-  "caveat": "這是為教學而設計的概念工程模型，不對應已確認存在的特定商品或實機。感測窗僅示意輸入端；控制器、配線、輪胎細節及實際避障邏輯均未建模。零件位置與比例僅供結構辨識和動畫示意，不是裝配尺寸或製造參數。",
+  "studyQuestion": "If the reduction gear set becomes disconnected from the axle, how will the left and right drive wheels respond even if the battery still has charge and the motor rotates normally? Explain why by following the energy and power transmission chain.",
+  "caveat": "This is a conceptual engineering model designed for teaching and does not correspond to any specific confirmed product or actual machine. The sensor window only illustrates an input; the controller, wiring, tire details, and actual obstacle-avoidance logic are not modeled. Part locations and proportions are for structural identification and animation illustration only; they are not assembly dimensions or manufacturing parameters.",
   "mathCourse": {
     "id": "4-8",
-    "title": "趣味機器人",
+    "title": "Fun Robots",
     "equations": [
       {
-        "name": "齒輪減速與扭矩傳遞",
-        "equation": "τₐ ≈ η i τₘ（i = ωₘ / ωₐ）",
+        "name": "Gear Reduction and Torque Transmission",
+        "equation": "τₐ ≈ η i τₘ(i = ωₘ / ωₐ)",
         "variables": [
           {
             "symbol": "i",
-            "meaning": "減速比，定義為馬達端角速度除以車軸端角速度",
+            "meaning": "Gear ratio, defined as the motor-side angular velocity divided by the axle-side angular velocity",
             "unit": "1"
           },
           {
             "symbol": "τₘ",
-            "meaning": "馬達軸輸入扭矩",
+            "meaning": "Input torque at the motor shaft",
             "unit": "N·m"
           },
           {
             "symbol": "τₐ",
-            "meaning": "傳至車軸的輸出扭矩",
+            "meaning": "Output torque transmitted to the axle",
             "unit": "N·m"
           },
           {
             "symbol": "η",
-            "meaning": "齒輪傳動效率，介於 0 與 1",
+            "meaning": "Gear transmission efficiency, between 0 and 1",
             "unit": "1"
           }
         ],
-        "assumptions": "假設齒輪嚙合穩定、齒數比固定且效率可用單一 η 近似；忽略齒隙、軸承摩擦與啟動瞬態。實際效率會隨負載、潤滑、磨耗及轉速變化；不同齒輪級的方向與齒數需由實際機構確認，不能由概念模型外觀推定。",
+        "assumptions": "Assume steady gear engagement, a fixed tooth-count ratio, and efficiency that can be approximated by a single η; ignore backlash, bearing friction, and startup transients. Actual efficiency varies with load, lubrication, wear, and rotational speed. The direction and tooth counts of each gear stage must be verified from the actual mechanism and cannot be inferred from the appearance of a conceptual model.",
         "workedExample": {
-          "question": "自訂示例中，馬達軸角速度為 12 rad/s，扭矩為 0.020 N·m；減速比 i=5，估計效率 η=0.80。求車軸角速度與輸出扭矩。",
+          "question": "In a made-up example, the motor shaft has an angular velocity of 12 rad/s and a torque of 0.020 N·m; the reduction ratio is i=5 and the estimated efficiency is η=0.80. Find the axle angular velocity and output torque.",
           "steps": [
-            "由 i=ωₘ/ωₐ，得 ωₐ=ωₘ/i=12/5=2.4 rad/s。",
-            "由 τₐ≈ηiτₘ，得 τₐ≈0.80×5×0.020=0.080 N·m。"
+            "From i=ωₘ/ωₐ, we get ωₐ=ωₘ/i=12/5=2.4 rad/s.",
+            "From τₐ≈ηiτₘ, we get τₐ≈0.80×5×0.020=0.080 N·m."
           ],
-          "answer": "車軸角速度為 2.4 rad/s，估計輸出扭矩為 0.080 N·m；此為自訂示例，不代表特定機器人性能。"
+          "answer": "The axle angular velocity is 2.4 rad/s, and the estimated output torque is 0.080 N·m; this is a made-up example and does not represent the performance of any specific robot."
         }
       },
       {
-        "name": "車輪純滾動運動學",
-        "equation": "v = rω；x = vt（ω 恆定時）",
+        "name": "Pure-Rolling Kinematics of a Wheel",
+        "equation": "v = rω;x = vt(when ω is constant)",
         "variables": [
           {
             "symbol": "v",
-            "meaning": "機器人沿直線的平移速度",
+            "meaning": "Robot’s translational velocity in a straight line",
             "unit": "m/s"
           },
           {
             "symbol": "r",
-            "meaning": "驅動輪有效滾動半徑",
+            "meaning": "Effective rolling radius of the drive wheel",
             "unit": "m"
           },
           {
             "symbol": "ω",
-            "meaning": "驅動輪角速度",
+            "meaning": "Drive-wheel angular velocity",
             "unit": "rad/s"
           },
           {
             "symbol": "x",
-            "meaning": "時間 t 內的直線位移",
+            "meaning": "Straight-line displacement over time t",
             "unit": "m"
           },
           {
             "symbol": "t",
-            "meaning": "經過時間",
+            "meaning": "Elapsed time",
             "unit": "s"
           }
         ],
-        "assumptions": "假設輪子在平坦地面純滾動、左右驅動輪同速且機器人直行，輪半徑固定；忽略輪胎變形、打滑、轉向與加減速。若地面摩擦不足、兩輪速度不同或輪胎受壓變形，v=rω 與 x=vt 不再精確描述實際運動。",
+        "assumptions": "Assume the wheels roll without slipping on flat ground, the left and right drive wheels have the same speed, and the robot travels straight with a fixed wheel radius; ignore tire deformation, slipping, steering, and acceleration or deceleration. If ground friction is insufficient, the two wheels have different speeds, or the tires deform under load, v=rω and x=vt no longer describe the actual motion precisely.",
         "workedExample": {
-          "question": "自訂示例中，輪子的有效半徑為 0.030 m，角速度為 4.0 rad/s，持續 3.0 s 純滾動直行。求平移速度與位移。",
+          "question": "In a made-up example, a wheel has an effective radius of 0.030 m and an angular velocity of 4.0 rad/s, and rolls without slipping in a straight line for 3.0 s. Find the translational velocity and displacement.",
           "steps": [
-            "以 v=rω 計算：v=0.030×4.0=0.12 m/s。",
-            "角速度恆定，故 x=vt=0.12×3.0=0.36 m。"
+            "Calculate using v=rω: v=0.030×4.0=0.12 m/s.",
+            "The angular velocity is constant, so x=vt=0.12×3.0=0.36 m."
           ],
-          "answer": "平移速度為 0.12 m/s，3.0 s 位移為 0.36 m；數值為教學自訂假設。"
+          "answer": "The translational velocity is 0.12 m/s, and the displacement over 3.0 s is 0.36 m; these values are made-up instructional assumptions."
         }
       },
       {
-        "name": "直流供電功率與能量",
-        "equation": "P = VI；E = Pt（P 恆定時）",
+        "name": "DC Electrical Power and Energy",
+        "equation": "P = VI;E = Pt(when P is constant)",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "電池向馬達供電的電功率",
+            "meaning": "Electrical power supplied by the battery to the motor",
             "unit": "W"
           },
           {
             "symbol": "V",
-            "meaning": "馬達端直流電壓",
+            "meaning": "DC voltage at the motor terminals",
             "unit": "V"
           },
           {
             "symbol": "I",
-            "meaning": "流入馬達的電流",
+            "meaning": "Current flowing into the motor",
             "unit": "A"
           },
           {
             "symbol": "E",
-            "meaning": "時間 t 內提供的電能",
+            "meaning": "Electrical energy supplied over time t",
             "unit": "J"
           },
           {
             "symbol": "t",
-            "meaning": "供電時間",
+            "meaning": "Power-supply duration",
             "unit": "s"
           }
         ],
-        "assumptions": "P=VI 適用於直流端電壓、電流在所取時刻或平均期間的乘積；E=Pt 假設功率在該期間近似恆定。電池內阻、電壓下陷、馬達反電動勢及轉換損失會使端電量與實際機械輸出不同；此式不直接預測行走距離或續航時間。",
+        "assumptions": "P=VI applies to the product of DC terminal voltage and current at a given instant or averaged over a period; E=Pt assumes power is approximately constant during that period. Battery internal resistance, voltage sag, motor back EMF, and conversion losses make the electrical quantities at the terminals differ from the actual mechanical output; this equation does not directly predict travel distance or operating time.",
         "workedExample": {
-          "question": "自訂示例中，電池向馬達端提供 3.0 V，電流為 0.20 A，並維持 10 s。求電功率與輸入電能。",
+          "question": "In a made-up example, the battery supplies 3.0 V at the motor terminals with a current of 0.20 A for 10 s. Find the electrical power and input energy.",
           "steps": [
-            "由 P=VI，P=3.0×0.20=0.60 W。",
-            "功率恆定時 E=Pt=0.60×10=6.0 J。"
+            "From P=VI, P=3.0×0.20=0.60 W.",
+            "When power is constant, E=Pt=0.60×10=6.0 J."
           ],
-          "answer": "電功率為 0.60 W，10 s 輸入電能為 6.0 J；此為合理的教學假設值，非實機規格。"
+          "answer": "The electrical power is 0.60 W, and the input energy over 10 s is 6.0 J; these are plausible instructional assumptions, not specifications for an actual device."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依序指出電池、馬達、減速齒輪、車軸和左右輪，並分辨頭部感測窗與固定裝飾手臂不是推動機器人的輪子。",
-        "prerequisites": "具備日常電池、玩具車與推拉物體的觀察經驗即可。",
-        "lesson": "觀察機器人模型，追蹤電池把能量送到馬達，再經齒輪、車軸到車輪的路徑。用手輕推輪子感受輪地接觸，理解輪子向後推地面時地面會給車體向前的反作用力。感測窗只是表示可能的輸入位置，並不能證明模型已具備避障功能。",
-        "activity": "以零件圖卡排出能量傳遞順序，並比較輪子轉動一圈與車體前進一段距離的可觀察關係。",
-        "challenge": "假想齒輪與車軸脫開，說明即使馬達可能仍轉動，為何車輪不會由該傳動鏈帶動。"
+        "level": "Elementary School",
+        "objective": "Can identify the battery, motor, reduction gears, axle, and left and right wheels in sequence, and distinguish that the sensor window on the head and the fixed decorative arms are not the wheels that propel the robot.",
+        "prerequisites": "Everyday experience observing batteries, toy cars, and objects being pushed or pulled is sufficient.",
+        "lesson": "Observe the robot model and trace the path of energy from the battery to the motor, then through the gears and axle to the wheels. Gently push the wheel by hand to feel its contact with the ground. Understand that when the wheel pushes the ground backward, the ground exerts a forward reaction force on the body. The sensor window only indicates a possible input location; it does not prove that the model has obstacle-avoidance functionality.",
+        "activity": "Arrange component cards to show the order of energy transfer, and compare the observable relationship between one wheel rotation and a distance traveled by the body.",
+        "challenge": "Imagine the gears are disconnected from the axle, and explain why the wheels would not be driven by that transmission path even if the motor could still turn."
       },
       {
-        "level": "國中",
-        "objective": "能用比例說明減速比如何降低車軸轉速、理想上提高扭矩，並以 v=rω 估算純滾動車輪的速度。",
-        "prerequisites": "理解比值、乘除法、速度與基本力的作用反作用概念。",
-        "lesson": "定義減速比 i=ωₘ/ωₐ，代入簡單數值比較馬達軸與車軸的轉速。再用車輪一圈周長 2πr 連結轉動與前進距離，導出 v=rω。指出齒輪效率小於理想值時，輸出扭矩低於無損估算，且輪胎打滑會破壞純滾動假設。",
-        "activity": "用紙輪或模型輪量測半徑，讓輪子轉固定圈數，記錄理論位移與實測位移並討論差異。",
-        "challenge": "給定自訂輪半徑 0.04 m、角速度 3 rad/s，計算理想線速度，並列出兩種使實測值偏離的原因。"
+        "level": "Middle School",
+        "objective": "Can explain proportionally how the reduction ratio lowers axle speed and ideally increases torque, and use v=rω to estimate the speed of a wheel rolling without slipping.",
+        "prerequisites": "Understand ratios, multiplication and division, speed, and the basic concept of action and reaction forces.",
+        "lesson": "Define the reduction ratio as i=ωₘ/ωₐ, and substitute simple values to compare the speeds of the motor shaft and axle. Then relate rotation to forward distance using the circumference 2πr for one wheel revolution, and derive v=rω. Point out that when gear efficiency is below the ideal value, output torque is lower than the lossless estimate, and that tire slippage invalidates the pure-rolling assumption.",
+        "activity": "Measure the radius of a paper or model wheel, rotate it a fixed number of turns, record the theoretical and measured displacements, and discuss the difference.",
+        "challenge": "Given a made-up wheel radius of 0.04 m and an angular velocity of 3 rad/s, calculate the ideal linear velocity and list two reasons why the measured value might differ."
       },
       {
-        "level": "高中",
-        "objective": "能代數操作齒輪扭矩關係與直流功率式，並以表格或圖表呈現轉速、扭矩及供電功率間的模型關係。",
-        "prerequisites": "理解代數式、角速度、功率、能量及 SI 單位換算。",
-        "lesson": "以 τₐ≈ηiτₘ 分析減速比與效率對輸出扭矩的影響，並區分理想比例與真實損失。以 P=VI 及 E=Pt 計算指定期間的電能，但不把輸入電能直接當成輪軸機械能。建立 v=rω 的線性圖，檢視斜率代表的幾何量及純滾動假設。",
-        "activity": "使用自訂數據表改變 i、η、V 或 I，繪製相應輸出量圖表，並標示哪些是公式推算、哪些需實測。",
-        "challenge": "在固定馬達扭矩的簡化假設下，討論增加減速比對車軸轉速與扭矩的相反影響，並指出效率變動可能造成的限制。"
+        "level": "High School",
+        "objective": "Can algebraically manipulate the gear torque relationship and DC power equation, and present the model relationship between speed, torque, and electrical power in a table or graph.",
+        "prerequisites": "Understand algebraic expressions, angular velocity, power, energy, and SI unit conversions.",
+        "lesson": "Use τₐ≈ηiτₘ to analyze how the reduction ratio and efficiency affect output torque, and distinguish the ideal relationship from real-world losses. Use P=VI and E=Pt to calculate electrical energy over a specified period, but do not treat input electrical energy as wheel-axle mechanical energy. Create a linear graph of v=rω and examine the geometric quantity represented by its slope and the pure-rolling assumption.",
+        "activity": "Use a table of made-up data to vary i, η, V, or I, plot the corresponding output quantities, and label which values are calculated from equations and which require measurement.",
+        "challenge": "Under the simplifying assumption of constant motor torque, discuss the opposite effects of increasing the reduction ratio on axle speed and torque, and point out the limitations that may result from changes in efficiency."
       },
       {
-        "level": "大學",
-        "objective": "能以角速度與線速度的向量／微積分關係描述驅動輪運動，並建構含齒輪損失、車體平移與能量流的工程模型。",
-        "prerequisites": "具備微積分、基礎力學、電路直流功率與向量運動學知識。",
-        "lesson": "由輪緣速度關係建立 v(t)=rω(t)，進一步以 x(t)=∫v(t)dt 描述變速過程；直行模型假設左右輪同速。對傳動鏈寫出 ωₐ=ωₘ/i 與 τₐ≈ηiτₘ，並以功率守恆近似檢查效率造成的能量差。將輪地靜摩擦視為提供牽引的接觸力，而非車輪主動向前拉地面。",
-        "activity": "建立簡化計算表或程式，輸入自訂 ω(t)、輪半徑與齒輪效率，數值積分位移並比較恆速解析解。",
-        "challenge": "提出含輪胎打滑或負載變化的擴充模型，指出現有三式中哪些假設需要修正及應量測哪些量。"
+        "level": "University",
+        "objective": "Can describe drive-wheel motion using the vector/calculus relationship between angular and linear velocity, and construct an engineering model that includes gear losses, body translation, and energy flow.",
+        "prerequisites": "Knowledge of calculus, basic mechanics, DC electrical power, and vector kinematics.",
+        "lesson": "Establish v(t)=rω(t) from the relationship between angular and tangential velocity, then describe changing-speed motion using x(t)=∫v(t)dt; the straight-line model assumes equal speeds for the left and right wheels. For the transmission, write ωₐ=ωₘ/i and τₐ≈ηiτₘ, and use approximate power conservation to check the energy difference caused by efficiency. Treat wheel-ground static friction as the contact force providing traction, rather than as the wheel actively pulling the ground forward.",
+        "activity": "Build a simplified spreadsheet or program, input made-up ω(t), wheel radius, and gear efficiency, numerically integrate displacement, and compare it with the analytical constant-speed solution.",
+        "challenge": "Propose an extended model that includes tire slippage or load variation, identify which assumptions in the three existing equations need to be revised, and state which quantities should be measured."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次參數、數值方法和系統辨識檢驗簡化機器人模型，並量化量測與模型假設對預測的影響。",
-        "prerequisites": "具備動力系統、數值分析、實驗設計與基本統計估計能力。",
-        "lesson": "可用效率 η、相對滑移率及負載與馬達額定尺度之比構造無因次比較量，辨別幾何相似模型是否能代表不同尺度。以時間序列量測馬達轉速、輪速與位移，使用數值積分或狀態空間模型估計傳動延遲與有效效率。必須分開報告感測窗作為概念輸入端的設計意圖，與實際感測器、控制器尚未建模的限制。",
-        "activity": "設計重複試驗，比較不同地面與負載下的輪速—車速資料，擬合有效滾動半徑或滑移模型並呈現殘差。",
-        "challenge": "制定一套系統辨識流程，說明參數可辨識性、資料取樣需求、誤差來源，以及如何避免把輪地滑移誤判為齒輪效率變化。"
+        "level": "Graduate School",
+        "objective": "Can use dimensionless parameters, numerical methods, and system identification to evaluate a simplified robot model and quantify the effects of measurements and model assumptions on predictions.",
+        "prerequisites": "Proficiency in dynamic systems, numerical analysis, experimental design, and basic statistical estimation.",
+        "lesson": "Dimensionless comparison quantities can be constructed using efficiency η, relative slip ratio, and the ratio of load to motor rated scale to determine whether geometrically similar models can represent different scales. Measure motor speed, wheel speed, and displacement over time, and use numerical integration or a state-space model to estimate transmission delay and effective efficiency. The intended role of the sensor window as a conceptual input point must be reported separately from the limitations due to actual sensors and controllers not yet being modeled.",
+        "activity": "Design repeated trials, compare wheel-speed and vehicle-speed data under different ground surfaces and loads, fit an effective rolling-radius or slip model, and present the residuals.",
+        "challenge": "Develop a system-identification procedure that explains parameter identifiability, data-sampling requirements, sources of error, and how to avoid misinterpreting wheel-ground slippage as a change in gear efficiency."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的研究問題，整合機電傳動、輪地接觸與有限感測資訊，並以實驗驗證和不確定度分析界定模型適用範圍。",
-        "prerequisites": "具備機電系統建模、研究方法、參數估計及不確定度傳播的進階背景；可依個人研究方向選擇補足相關專長。",
-        "lesson": "研究可從齒輪損失與接觸滑移的耦合、低成本機器人參數可辨識性，或感測資訊如何改變運動估計等方向延伸，並非唯一學習路徑。建立可反駁的假說，明確列出轉速、扭矩、電量及位移量測的校正、重複性與不確定度傳播方法。透過對照試驗及模型殘差檢驗判斷公式何時失效，並避免把概念感測窗描述成已實作的避障系統。",
-        "activity": "撰寫小型研究計畫：比較一個簡化傳動模型與含滑移或時變效率的替代模型，預先規劃驗證資料、誤差指標及不確定度報告方式。",
-        "challenge": "提出一項可延伸的研究問題，說明其物理機制、可觀測量、識別策略、實驗驗證標準與主要不確定度；論證結果如何界定而非過度外推模型的適用範圍。"
+        "level": "Doctoral Level",
+        "objective": "Formulate testable research questions, integrate electromechanical transmission, wheel–ground contact, and limited sensing information, and define the model’s range of applicability through experimental validation and uncertainty analysis.",
+        "prerequisites": "Have an advanced background in electromechanical system modeling, research methods, parameter estimation, and uncertainty propagation; relevant expertise can be developed further according to individual research interests.",
+        "lesson": "Research can extend in directions such as coupling between gear losses and contact slip, parameter identifiability in low-cost robots, or how sensing information changes motion estimation; these are not the only learning paths. Develop falsifiable hypotheses and clearly specify calibration, repeatability, and uncertainty-propagation methods for measurements of rotational speed, torque, electrical energy, and displacement. Use controlled experiments and model-residual checks to determine when equations fail, and avoid describing a conceptual sensing window as an implemented obstacle-avoidance system.",
+        "activity": "Write a short research proposal comparing a simplified transmission model with an alternative model that includes slip or time-varying efficiency, and plan in advance the validation data, error metrics, and uncertainty-reporting methods.",
+        "challenge": "Propose an extensible research question and explain its physical mechanism, observable quantities, identification strategy, experimental validation criteria, and main uncertainties; discuss how the results would define, rather than overgeneralize, the model’s range of applicability."
       }
     ]
   }

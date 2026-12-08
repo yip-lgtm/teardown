@@ -1,15 +1,15 @@
 {
   "id": "10-3",
   "chapter": 10,
-  "chapterTitle": "環保機械",
-  "name": "史特林引擎",
-  "detail": "以封閉式、熱端與冷端分置的概念工程模型呈現史特林引擎：外部熱源加熱工作氣體，氣體在熱端膨脹、冷端冷卻收縮，透過置換活塞與動力活塞的相位差，帶動曲柄輸出旋轉。模型刻意採用可看清內部作用的剖視佈局；不含蒸汽鍋爐、車輪或蒸汽機車傳動結構。",
-  "modelFamily": "封閉式熱端／冷端史特林引擎（置換活塞—動力活塞型）",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Environmentally friendly machinery",
+  "name": "Stirling engine",
+  "detail": "A conceptual engineering model of a Stirling engine with a closed cycle and separate hot and cold ends: an external heat source warms the working gas, which expands at the hot end and cools and contracts at the cold end. The phase difference between the displacer and power pistons drives the crank to produce rotary motion. The model deliberately uses a cutaway layout that makes the internal operation visible; it does not include a steam boiler, wheels, or steam-locomotive drive components.",
+  "modelFamily": "Closed-Cycle Hot-End/Cold-End Stirling Engine (Displacer–Power Piston Type)",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "hot-cap",
-      "label": "熱端加熱腔",
+      "label": "Hot-End Heating Chamber",
       "geometry": "cylinder",
       "position": [
         -0.8,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#D94A38",
-      "function": "封閉工作空間的熱端；外部熱源將熱傳入腔內氣體，並與置換器移動所形成的空間相連。"
+      "function": "The hot end of the enclosed working space. An external heat source transfers heat to the gas inside the chamber, which is connected to the space created by the movement of the displacer."
     },
     {
       "id": "cold-cap",
-      "label": "冷端冷卻腔",
+      "label": "Cold-End Cooling Chamber",
       "geometry": "cylinder",
       "position": [
         0.8,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#3186C8",
-      "function": "封閉工作空間的冷端，將工作氣體的熱量排向周圍冷源，使氣體冷卻、壓力下降；與熱端共同構成氣體往返的工作腔。"
+      "function": "The cold end of the enclosed working space. It transfers heat from the working gas to the surrounding heat sink, cooling the gas and lowering its pressure. Together with the hot end, it forms the working chamber through which the gas shuttles."
     },
     {
       "id": "transfer-neck",
-      "label": "熱冷端連通通道",
+      "label": "Hot-to-Cold-End Passage",
       "geometry": "pipe",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#B6C2CC",
-      "function": "連接熱端與冷端，讓封閉工作氣體可在兩端間重新分布；不是向外排放氣體的排氣管。"
+      "function": "Connects the hot and cold ends, allowing the enclosed working gas to redistribute between them; it is not an exhaust pipe that discharges gas to the outside."
     },
     {
       "id": "displacer",
-      "label": "置換活塞",
+      "label": "Displacer Piston",
       "geometry": "cylinder",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0.9
       ],
       "color": "#E5A83B",
-      "function": "在工作腔內往復移動，將大部分氣體從熱端推向冷端或反向移置；其主要作用是搬移氣體而非密封並直接輸出功。"
+      "function": "Reciprocates within the working chamber, displacing most of the gas from the hot end to the cold end or vice versa. Its primary function is to move the gas, not to seal it in and directly produce work."
     },
     {
       "id": "power-piston",
-      "label": "動力活塞",
+      "label": "Power Piston",
       "geometry": "cylinder",
       "position": [
         0,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#6E7C8B",
-      "function": "在獨立的動力汽缸中由工作氣體壓力推動上下往復，將氣體壓力變化轉為機械位移。"
+      "function": "Moves up and down in a separate power cylinder under the pressure of the working gas, converting changes in gas pressure into mechanical displacement."
     },
     {
       "id": "crankshaft",
-      "label": "曲軸與曲柄",
+      "label": "Crankshaft and Crank",
       "geometry": "rod",
       "position": [
         0,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#545B66",
-      "function": "承接連桿往復力並繞軸旋轉；曲柄偏置使活塞往復轉為連續角運動，且維持兩活塞所需的相位差。"
+      "function": "Receives the reciprocating force from the connecting rods and rotates about its axis. The crank offset converts piston reciprocation into continuous angular motion while maintaining the required phase difference between the two pistons."
     },
     {
       "id": "displacer-link",
-      "label": "置換器連桿",
+      "label": "Displacer Connecting Rod",
       "geometry": "rod",
       "position": [
         -0.8,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#8A6CB0",
-      "function": "將曲軸的往復輸入傳至置換活塞，使其相對動力活塞保持設計相位；不負責加熱工作氣體。"
+      "function": "Transmits the reciprocating input from the crankshaft to the displacer piston, maintaining its designed phase relative to the power piston; it does not heat the working gas."
     },
     {
       "id": "power-link",
-      "label": "動力活塞連桿",
+      "label": "Power Piston Connecting Rod",
       "geometry": "rod",
       "position": [
         0.55,
@@ -181,20 +181,20 @@
         0
       ],
       "color": "#4E9B78",
-      "function": "將動力活塞的往復運動與力傳至曲柄銷，驅動曲軸旋轉。"
+      "function": "Transmits the power piston's reciprocating motion and force to the crank pin, driving the crankshaft in rotation."
     }
   ],
   "energyPath": [
-    "外部熱源 → 熱端加熱腔壁 → 封閉工作氣體吸熱升溫、膨脹。",
-    "置換活塞移動 → 工作氣體在熱端與冷端間轉移；氣體於冷端放熱降溫並收縮。",
-    "熱端與冷端間的溫度及壓力差 → 動力活塞兩側形成週期性壓力作用 → 活塞往復。",
-    "動力活塞 → 動力活塞連桿 → 曲柄與曲軸 → 輸出旋轉機械功；曲軸亦經置換器連桿維持置換循環。"
+    "External heat source → hot-end heating chamber wall → enclosed working gas absorbs heat, warms, and expands.",
+    "Displacer piston moves → working gas shifts between the hot and cold ends; at the cold end, the gas releases heat, cools, and contracts.",
+    "Temperature and pressure differences between the hot and cold ends → periodic pressure forces act on the two sides of the power piston → the piston reciprocates.",
+    "Power piston → power piston connecting rod → crank and crankshaft → output of rotary mechanical work; the crankshaft also maintains the displacer cycle via the displacer connecting rod."
   ],
-  "principle": "史特林引擎是外燃式熱機：工作氣體封閉在引擎內，不在循環中燃燒或排出。外部熱源加熱熱端氣體，使其升溫膨脹並對動力活塞作功；曲軸轉動時以相位差驅動置換活塞，將氣體移往冷端。氣體在冷端放熱、降溫收縮，壓力降低，動力活塞回程。置換器不是壓縮工作氣體的動力活塞；兩端的加熱／冷卻、氣體置換、壓力變化和活塞相位配合，構成連續循環。實際輸出功取決於熱源、冷源及引擎設計，模型僅表達基本因果關係。",
+  "principle": "A Stirling engine is an external-combustion heat engine: the working gas is enclosed within the engine and is neither burned nor discharged during the cycle. An external heat source warms the gas at the hot end, causing it to heat up and expand and do work on the power piston. As the crankshaft turns, it drives the displacer piston with a phase difference, moving the gas to the cold end. The gas releases heat and cools and contracts at the cold end, lowering its pressure, and the power piston returns. The displacer is not the power piston that compresses the working gas; heating and cooling at the two ends, gas displacement, pressure changes, and piston phasing work together to form a continuous cycle. Actual output depends on the heat source, heat sink, and engine design; this model illustrates only the basic cause-and-effect relationships.",
   "animationStages": [
     {
-      "title": "熱端加熱與膨脹作功",
-      "explanation": "工作氣體主要位於熱端並吸收外部熱量，溫度與壓力上升，推動動力活塞作功；曲軸開始轉動，置換活塞按相位開始移動。",
+      "title": "Hot-End Heating and Expansion Work",
+      "explanation": "The working gas is mainly at the hot end, where it absorbs heat from the external source. Its temperature and pressure rise, driving the power piston to do work; the crankshaft begins to rotate, and the displacer piston starts moving according to the phase relationship.",
       "activeParts": [
         "hot-cap",
         "displacer",
@@ -204,8 +204,8 @@
       ]
     },
     {
-      "title": "置換器將氣體移向冷端",
-      "explanation": "曲軸經置換器連桿帶動置換活塞往復，將工作氣體由熱端推移至冷端；置換器搬移氣體，不把氣體排出引擎。",
+      "title": "Displacer Moves Gas Toward the Cold End",
+      "explanation": "The crankshaft drives the displacer piston back and forth via the displacer connecting rod, moving the working gas from the hot end to the cold end. The displacer moves the gas; it does not discharge gas from the engine.",
       "activeParts": [
         "displacer",
         "displacer-link",
@@ -214,8 +214,8 @@
       ]
     },
     {
-      "title": "冷端放熱與氣體收縮",
-      "explanation": "工作氣體在冷端向外放熱而降溫、收縮，壓力降低；曲軸相位使動力活塞回程，連桿仍與曲柄保持連接。",
+      "title": "Heat Rejection at the Cold End and Gas Contraction",
+      "explanation": "At the cold end, the working gas releases heat to the surroundings, cools, and contracts, lowering its pressure. The crankshaft phase causes the power piston to return, while the connecting rod remains attached to the crank.",
       "activeParts": [
         "cold-cap",
         "transfer-neck",
@@ -226,8 +226,8 @@
       ]
     },
     {
-      "title": "回移至熱端並重啟循環",
-      "explanation": "曲軸繼續轉動，置換活塞將較冷的工作氣體移回熱端；氣體再次吸熱升溫，下一次膨脹作功開始，形成封閉循環。",
+      "title": "Return to the Hot End and Restart the Cycle",
+      "explanation": "The crankshaft continues to turn, and the displacer piston moves the cooler working gas back to the hot end. The gas absorbs heat and warms again, beginning the next expansion work phase and completing the closed cycle.",
       "activeParts": [
         "hot-cap",
         "transfer-neck",
@@ -296,175 +296,175 @@
     "power-link"
   ],
   "learningObjectives": [
-    "指出熱端、冷端及封閉工作氣體的關係，說明史特林引擎為何屬於外燃熱機。",
-    "區分置換活塞與動力活塞的功能，描述氣體在兩端移動、吸熱膨脹及放熱收縮的因果順序。",
-    "追蹤動力活塞經連桿與曲柄將往復運動轉為曲軸旋轉的能量路徑，並解釋活塞相位差的作用。"
+    "Identify the relationship between the hot end, cold end, and enclosed working gas, and explain why a Stirling engine is an external-combustion heat engine.",
+    "Distinguish the functions of the displacer piston and power piston, and describe the causal sequence of gas movement between the two ends, heat absorption and expansion, and heat rejection and contraction.",
+    "Trace the energy path by which the power piston converts reciprocating motion into crankshaft rotation through the connecting rod and crank, and explain the role of the phase difference between the pistons."
   ],
-  "studyQuestion": "若置換活塞把工作氣體由熱端移至冷端，氣體接著如何改變溫度與壓力？動力活塞及曲軸會如何回應？請指出置換活塞與動力活塞在此過程中各自的功能。",
-  "caveat": "此為用於教學拆解與動畫的概念工程模型，採一般封閉式置換活塞—動力活塞史特林引擎原理，不對應特定廠牌、既有機型或可直接製造的尺寸圖。剖視與零件相對位置為示意；簡化模型未呈現回熱器、密封件、軸承、實際熱交換器及熱損失。不可據此推斷所有史特林引擎皆採此幾何配置或具有相同效能。",
+  "studyQuestion": "If the displacer piston moves the working gas from the hot end to the cold end, how do the gas temperature and pressure then change? How do the power piston and crankshaft respond? Identify the respective functions of the displacer piston and power piston during this process.",
+  "caveat": "This is a conceptual engineering model for instructional breakdowns and animation. It follows the general principles of a closed-cycle displacer–power piston Stirling engine and does not correspond to a specific brand, existing engine model, or fabrication-ready dimensioned drawing. The cutaway and relative component positions are illustrative; the simplified model does not show a regenerator, seals, bearings, actual heat exchangers, or heat losses. Do not infer that all Stirling engines use this geometry or have the same performance.",
   "mathCourse": {
     "id": "10-3",
-    "title": "史特林引擎",
+    "title": "Stirling Engine",
     "equations": [
       {
-        "name": "封閉工作氣體理想氣體狀態式",
+        "name": "Ideal Gas Equation of State for a Closed Working Gas",
         "equation": "pV = nRT",
         "variables": [
           {
             "symbol": "p",
-            "meaning": "工作氣體的絕對壓力",
+            "meaning": "Absolute pressure of the working gas",
             "unit": "Pa"
           },
           {
             "symbol": "V",
-            "meaning": "封閉工作氣體所占體積",
+            "meaning": "Volume occupied by the closed working gas",
             "unit": "m³"
           },
           {
             "symbol": "n",
-            "meaning": "工作氣體物質的量",
+            "meaning": "Amount of substance of the working gas",
             "unit": "mol"
           },
           {
             "symbol": "T",
-            "meaning": "工作氣體的絕對溫度",
+            "meaning": "Absolute temperature of the working gas",
             "unit": "K"
           },
           {
             "symbol": "R",
-            "meaning": "理想氣體常數，8.314 J·mol⁻¹·K⁻¹",
+            "meaning": "Ideal gas constant, 8.314 J·mol⁻¹·K⁻¹",
             "unit": "J·mol⁻¹·K⁻¹"
           }
         ],
-        "assumptions": "把工作氣體視為均勻平衡的理想氣體，適用於估算熱端加熱或冷端冷卻時壓力、體積與溫度的關係；若溫度或壓力高度不均、氣體非理想性顯著，或需描述連通腔內瞬態流動，須改用更完整模型。此式不代表氣體離開封閉循環。",
+        "assumptions": "Treat the working gas as a uniform, equilibrium ideal gas. This is suitable for estimating the relationships among pressure, volume, and temperature as the hot end is heated or the cold end is cooled. If temperature or pressure is highly nonuniform, non-ideal behavior is significant, or transient flow in interconnected chambers must be described, a more complete model is required. This equation does not imply that gas leaves the closed cycle.",
         "workedExample": {
-          "question": "某概念計算取封閉工作氣體 n = 0.020 mol、溫度 T = 400 K、體積 V = 0.0010 m³，按理想氣體近似求壓力。這只是自訂教學數值，不代表特定設備。",
+          "question": "For a conceptual calculation, take a closed working gas with n = 0.020 mol, temperature T = 400 K, and volume V = 0.0010 m³, and estimate the pressure using the ideal-gas approximation. These are illustrative values chosen for this example and do not represent any specific equipment.",
           "steps": [
-            "由 pV = nRT 得 p = nRT ÷ V。",
-            "代入 p = (0.020 mol × 8.314 J·mol⁻¹·K⁻¹ × 400 K) ÷ 0.0010 m³ = 66,512 Pa。"
+            "From pV = nRT, we get p = nRT ÷ V.",
+            "Substituting, p = (0.020 mol × 8.314 J·mol⁻¹·K⁻¹ × 400 K) ÷ 0.0010 m³ = 66,512 Pa."
           ],
-          "answer": "p ≈ 6.65 × 10⁴ Pa（約 66.5 kPa，絕對壓力）。"
+          "answer": "p ≈ 6.65 × 10⁴ Pa (about 66.5 kPa, absolute pressure)."
         }
       },
       {
-        "name": "動力活塞的氣體邊界作功（p–V 作功）",
-        "equation": "W_on gas = −∫(V₁→V₂) p dV；W_by gas = ∫(V₁→V₂) p dV",
+        "name": "Gas Boundary Work on the Power Piston (p–V Work)",
+        "equation": "W_on gas = −∫(V₁→V₂) p dV;W_by gas = ∫(V₁→V₂) p dV",
         "variables": [
           {
             "symbol": "W_by gas",
-            "meaning": "氣體膨脹時對動力活塞作的功；膨脹為正",
+            "meaning": "Work done by the gas on the power piston as the gas expands; expansion is positive",
             "unit": "J"
           },
           {
             "symbol": "W_on gas",
-            "meaning": "外界壓縮氣體所作的功；依此符號約定為膨脹時負",
+            "meaning": "Work done by the surroundings to compress the gas; under this sign convention, it is negative during expansion",
             "unit": "J"
           },
           {
             "symbol": "p",
-            "meaning": "活塞邊界處工作氣體壓力",
+            "meaning": "Working-gas pressure at the piston boundary",
             "unit": "Pa"
           },
           {
             "symbol": "V",
-            "meaning": "氣體體積",
+            "meaning": "Gas volume",
             "unit": "m³"
           },
           {
-            "symbol": "V₁、V₂",
-            "meaning": "過程起始與終止體積",
+            "symbol": "V₁, V₂",
+            "meaning": "Initial and final volumes of the process",
             "unit": "m³"
           }
         ],
-        "assumptions": "把氣體對動力活塞的邊界功表示為壓力對體積變化的積分；準靜態情況可用系統壓力，快速且非平衡的活塞運動需考慮邊界壓力與動態效應。單一膨脹行程的作功不是完整循環淨功；必須沿整個循環的 p–V 路徑積分，且實際輸出還受摩擦、熱漏與機械損失影響。",
+        "assumptions": "Express the boundary work done by the gas on the power piston as the integral of pressure with respect to volume change. For quasi-static conditions, the system pressure can be used; rapid, non-equilibrium piston motion requires consideration of boundary pressure and dynamic effects. The work during a single expansion stroke is not the net work for the complete cycle; the p–V path must be integrated over the entire cycle, and actual output is also affected by friction, heat leakage, and mechanical losses.",
         "workedExample": {
-          "question": "一個教學用近似行程中，動力活塞受氣體約 80,000 Pa 的定壓推動，氣體體積由 0.0010 m³ 增至 0.0013 m³。求此膨脹行程中氣體對活塞所作的功；數值為自訂例題。",
+          "question": "In an approximate stroke for teaching purposes, the power piston is pushed by the gas at an approximately constant pressure of 80,000 Pa, while the gas volume increases from 0.0010 m³ to 0.0013 m³. Find the work done by the gas on the piston during this expansion stroke; the values are illustrative and were chosen for this example.",
           "steps": [
-            "定壓下 W_by gas = p(V₂ − V₁)。",
-            "體積變化 ΔV = 0.0013 − 0.0010 = 0.0003 m³；W_by gas = 80,000 Pa × 0.0003 m³ = 24 J，因 1 Pa·m³ = 1 J。"
+            "At constant pressure, W_by gas = p(V₂ − V₁).",
+            "The change in volume is ΔV = 0.0013 − 0.0010 = 0.0003 m³; W_by gas = 80,000 Pa × 0.0003 m³ = 24 J, since 1 Pa·m³ = 1 J."
           ],
-          "answer": "氣體在此膨脹行程對活塞作功 24 J；這不是整個史特林循環的淨功。"
+          "answer": "The gas does 24 J of work on the piston during this expansion stroke; this is not the net work for the entire Stirling cycle."
         }
       },
       {
-        "name": "熱端與冷端間熱機的卡諾效率上限",
+        "name": "Carnot Efficiency Limit for a Heat Engine Operating Between Hot and Cold Ends",
         "equation": "η_C = 1 − T_c / T_h",
         "variables": [
           {
             "symbol": "η_C",
-            "meaning": "在兩個熱庫間運轉的可逆熱機效率上限",
-            "unit": "無因次"
+            "meaning": "Maximum efficiency of a reversible heat engine operating between two reservoirs",
+            "unit": "dimensionless"
           },
           {
             "symbol": "T_h",
-            "meaning": "熱端熱庫的絕對溫度",
+            "meaning": "Absolute temperature of the hot-side reservoir",
             "unit": "K"
           },
           {
             "symbol": "T_c",
-            "meaning": "冷端熱庫的絕對溫度",
+            "meaning": "Absolute temperature of the cold-side reservoir",
             "unit": "K"
           }
         ],
-        "assumptions": "此式是熱端與冷端溫度固定且熱機在兩熱庫間可逆運轉時的效率上限，溫度必須以 K 表示；真實史特林引擎因有限速率傳熱、摩擦、壓降、熱漏及不完全再生等不可逆損失，效率會低於上限。不可將此上限當作概念模型或實機的性能預測。",
+        "assumptions": "This equation gives the maximum efficiency when the hot- and cold-side reservoir temperatures are fixed and the heat engine operates reversibly between the two reservoirs. Temperatures must be expressed in K. A real Stirling engine has an efficiency below this limit because of irreversibilities such as heat transfer at finite rates, friction, pressure drop, heat leakage, and imperfect regeneration. Do not treat this limit as a performance prediction for a conceptual model or an actual machine.",
         "workedExample": {
-          "question": "假設一個純教學熱機模型的熱端熱庫為 500 K、冷端熱庫為 300 K，求卡諾效率上限。這些自訂溫度不代表特定設備。",
+          "question": "Assume a purely instructional heat-engine model with a hot-side reservoir at 500 K and a cold-side reservoir at 300 K. Find the Carnot efficiency limit. These illustrative temperatures do not represent any specific equipment.",
           "steps": [
-            "代入 η_C = 1 − T_c/T_h。",
-            "η_C = 1 − 300 K ÷ 500 K = 1 − 0.60 = 0.40。"
+            "Substitute into η_C = 1 − T_c/T_h.",
+            "η_C = 1 − 300 K ÷ 500 K = 1 − 0.60 = 0.40."
           ],
-          "answer": "可逆熱機效率上限為 0.40，即 40%；實際引擎效率低於此上限。"
+          "answer": "The maximum efficiency of the reversible heat engine is 0.40, or 40%; the actual engine efficiency is below this limit."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出熱端、冷端、置換活塞、動力活塞與曲軸，並用觀察描述熱氣推動活塞、曲軸轉動的能量路徑。",
-        "prerequisites": "具備熱、冷、推、拉、往復與旋轉等日常詞彙的理解即可。",
-        "lesson": "觀察熱端加熱腔與冷端冷卻腔，知道封閉工作氣體在機器裡循環，不會像排氣管那樣排到外面。置換活塞主要把氣體在兩端間搬移，動力活塞則受氣體壓力推動。連桿和曲柄把動力活塞的往復運動轉成曲軸旋轉。",
-        "activity": "用兩種顏色的紙片代表熱端與冷端的氣體位置，依置換活塞方向在紙上移動紙片，再用手轉動曲柄模型觀察動力活塞往復。",
-        "challenge": "畫出外部熱源、熱端氣體、動力活塞、曲軸及冷端的箭頭圖，並說明置換活塞與動力活塞為何不是同一種工作。"
+        "level": "Elementary School",
+        "objective": "Can identify the hot end, cold end, displacer, power piston, and crankshaft, and describe the energy pathway observed as hot gas pushes the piston and turns the crankshaft.",
+        "prerequisites": "An understanding of everyday words such as hot, cold, push, pull, reciprocate, and rotate is sufficient.",
+        "lesson": "Observe the hot-end heating chamber and cold-end cooling chamber, and understand that the closed working gas circulates inside the machine rather than being discharged outside like exhaust from an exhaust pipe. The displacer mainly moves gas between the two ends, while the power piston is driven by gas pressure. The connecting rod and crank convert the reciprocating motion of the power piston into crankshaft rotation.",
+        "activity": "Use two colors of paper pieces to represent the gas at the hot and cold ends. Move the pieces on paper according to the direction of the displacer, then turn a crank model by hand and observe the power piston reciprocating.",
+        "challenge": "Draw an arrow diagram showing the external heat source, hot-end gas, power piston, crankshaft, and cold end, and explain why the displacer and power piston do different jobs."
       },
       {
-        "level": "國中",
-        "objective": "能以成比例的定性推理和簡單代入，說明固定氣體量下溫度、體積與壓力如何關聯，並辨認活塞膨脹行程的作功。",
-        "prerequisites": "理解溫度與體積的基本概念、比例關係及 Pa、m³、J 等單位。",
-        "lesson": "在氣體量固定時，理想氣體狀態式 pV = nRT 將壓力、體積和絕對溫度連起來；若體積暫時不變，升溫會使壓力上升。動力活塞向外移動時，氣體體積增加並對活塞作功，可用定壓近似 W = pΔV 做初步估算。實際循環的壓力與體積同時變動，單一行程的功不等於一圈的淨功。",
-        "activity": "使用自訂的兩組溫度與體積代入 pV = nRT 比較壓力，並以 pΔV 計算一個假想膨脹行程的作功，逐步檢查單位。",
-        "challenge": "在熱端加熱、氣體移往冷端、冷端放熱三個狀態中，畫出你預期的壓力變化方向，並指出哪個推論需要假設體積不變。"
+        "level": "Middle School",
+        "objective": "Can use proportional qualitative reasoning and simple substitution to explain how temperature, volume, and pressure are related for a fixed amount of gas, and identify the work done during the power piston’s expansion stroke.",
+        "prerequisites": "Understand the basic concepts of temperature and volume, proportional relationships, and units such as Pa, m³, and J.",
+        "lesson": "For a fixed amount of gas, the ideal gas equation of state pV = nRT relates pressure, volume, and absolute temperature; if the volume is temporarily constant, heating increases the pressure. As the power piston moves outward, the gas volume increases and the gas does work on the piston. The constant-pressure approximation W = pΔV can be used for an initial estimate. In an actual cycle, pressure and volume change simultaneously, and the work during a single stroke is not the net work for one complete cycle.",
+        "activity": "Substitute two sets of illustrative temperatures and volumes into pV = nRT to compare pressures, and use pΔV to calculate the work during a hypothetical expansion stroke, checking the units step by step.",
+        "challenge": "For three states—heating at the hot end, gas moving to the cold end, and heat rejection at the cold end—draw the direction of the pressure change you expect, and identify which inference requires the assumption of constant volume."
       },
       {
-        "level": "高中",
-        "objective": "能以代數整理理想氣體狀態式、計算 p–V 行程功，並繪製概念性 p–V 圖區分膨脹行程與循環淨功。",
-        "prerequisites": "熟悉代數移項、比例、絕對溫度、功與能量單位，以及基本圖表閱讀。",
-        "lesson": "由 pV = nRT 可整理出任一狀態的壓力，並比較同一封閉氣體在熱端與冷端條件改變時的狀態。動力活塞的氣體邊界功是 W = ∫p dV，定壓時退化為 W = pΔV；p–V 圖下的面積代表該段邊界功。完整循環須沿閉合路徑計算淨功，不能把單次膨脹作功當成引擎每圈輸出。",
-        "activity": "以一組自訂狀態點畫出簡化閉合 p–V 路徑，分別估算膨脹與回程的圖下面積，並按功的符號約定求循環淨功。",
-        "challenge": "比較兩個具有相同熱端、冷端溫度但 p–V 路徑不同的示意循環，說明為何溫度範圍本身不足以決定每圈輸出功。"
+        "level": "High School",
+        "objective": "Can rearrange the ideal gas equation of state algebraically, calculate p–V stroke work, and draw a conceptual p–V diagram to distinguish an expansion stroke from net work over a cycle.",
+        "prerequisites": "Familiarity with algebraic rearrangement, proportions, absolute temperature, units of work and energy, and basic graph reading.",
+        "lesson": "The pressure at any state can be found by rearranging pV = nRT, and the states of the same closed gas can be compared as conditions change between the hot and cold ends. The gas boundary work on the power piston is W = ∫p dV, which reduces to W = pΔV at constant pressure; the area under the p–V curve represents the boundary work over that segment. Net work for a complete cycle must be calculated along the closed path; the work during a single expansion must not be treated as the engine’s output per cycle.",
+        "activity": "Use a set of illustrative state points to draw a simplified closed p–V path, estimate the areas under the curve for the expansion and return paths separately, and find the net work per cycle using the stated sign convention.",
+        "challenge": "Compare two schematic cycles with the same hot- and cold-side temperatures but different p–V paths, and explain why the temperature range alone is not enough to determine the work output per cycle."
       },
       {
-        "level": "大學",
-        "objective": "能以微積分描述 p–V 邊界功、以熱力學第一定律追蹤能量，並用曲柄—活塞相位與熱端冷端溫差建立簡化工程模型。",
-        "prerequisites": "具備微積分、理想氣體、熱力學第一定律、功與基本剛體運動學知識。",
-        "lesson": "對完整一圈的壓力—體積路徑積分可得循環邊界淨功，並可與吸熱及內能變化依第一定律核對能量收支。置換活塞透過相位差搬移工作氣體，動力活塞的壓力力經連桿與曲柄轉成扭矩，因此相位與體積變化時序會影響 p–V 路徑。卡諾式 η_C = 1 − T_c/T_h 僅提供可逆上限，不能取代含熱交換與機械損失的實際模型。",
-        "activity": "建立指定幾何與相位差的理想化活塞位移函數，計算體積隨曲軸角的變化，使用假設壓力資料數值積分一圈的 p–V 功。",
-        "challenge": "列出忽略回熱器、傳熱延遲、氣體流阻與摩擦後的模型誤差方向，並設計一項模型修正來測試其中一種損失。"
+        "level": "University",
+        "objective": "Can describe p–V boundary work using calculus, track energy using the first law of thermodynamics, and build a simplified engineering model using crank–piston phasing and the temperature difference between the hot and cold ends.",
+        "prerequisites": "Knowledge of calculus, ideal gases, the first law of thermodynamics, work, and basic rigid-body kinematics.",
+        "lesson": "Integrating the pressure–volume path over a complete cycle gives the net cycle boundary work, which can be checked against heat input and internal energy change using the first law. The displacer moves the working gas through a phase difference, while the pressure force on the power piston is converted into torque through the connecting rod and crank; therefore, the phase and timing of volume changes affect the p–V path. The Carnot equation η_C = 1 − T_c/T_h gives only a reversible limit and cannot replace an actual model that includes heat transfer and mechanical losses.",
+        "activity": "Define idealized piston-displacement functions with specified geometry and phase difference, calculate volume as a function of crank angle, and numerically integrate the p–V work over one cycle using assumed pressure data.",
+        "challenge": "List the directions of model errors resulting from neglecting the regenerator, heat-transfer delay, gas-flow resistance, and friction, and design one model modification to test one of these losses."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法及系統辨識評估封閉式史特林循環模型的適用性與參數可辨識程度。",
-        "prerequisites": "具備進階熱力學、流體與傳熱概念、常微分方程數值解法及實驗資料分析基礎。",
-        "lesson": "可用特徵時間比、傳熱與流動的無因次群描述氣體穿越連通通道時的熱交換及壓降相對重要性，並檢查集總理想氣體假設何時失效。將熱端、冷端、連通通道和兩活塞耦合成質量、能量與運動方程，再以數值積分求週期狀態及 p–V 功。以輸入熱量、溫度、壓力與曲軸角的量測資料進行系統辨識時，須檢查參數共線與量測頻寬造成的不可辨識。",
-        "activity": "以一組明確標註為合成的壓力—曲軸角資料，擬合簡化週期模型，做網格或時間步長收斂檢查，並比較是否納入有限傳熱速率對預測的影響。",
-        "challenge": "提出至少兩個競爭模型解釋相同的循環壓力曲線，設計額外量測量或改變操作條件的方法，以區分其參數與模型結構。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to evaluate the applicability and parameter identifiability of a closed-cycle Stirling engine model.",
+        "prerequisites": "Background in advanced thermodynamics, fluid mechanics and heat transfer, numerical solution methods for ordinary differential equations, and experimental data analysis.",
+        "lesson": "Dimensionless groups for characteristic time scales, heat transfer, and flow can be used to describe the relative importance of heat exchange and pressure drop as gas passes through interconnected passages, and to check when the lumped ideal-gas assumption fails. Couple the hot end, cold end, connecting passages, and two pistons into mass, energy, and motion equations, then numerically integrate to find the periodic state and p–V work. When using measurements of heat input, temperature, pressure, and crank angle for system identification, check for parameter collinearity and non-identifiability caused by measurement bandwidth.",
+        "activity": "Fit a simplified periodic model to a set of pressure–crank-angle data explicitly labeled as synthetic, perform a mesh or time-step convergence check, and compare the effect on predictions of including a finite heat-transfer rate.",
+        "challenge": "Propose at least two competing models that explain the same cyclic pressure curve, and design additional measurements or changes in operating conditions to distinguish their parameters and model structures."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的史特林引擎熱流—機械耦合研究問題，規劃實驗驗證並量化模型與量測不確定度。",
-        "prerequisites": "具備熱機研究、非平衡傳熱或流固耦合建模經驗，並能制定可重現的資料與誤差分析流程。",
-        "lesson": "研究可探討有限速率再生、熱端與冷端瞬態傳熱、連通通道流阻及曲柄相位如何共同改變週期 p–V 路徑，而非假定理想卡諾循環。可用含不確定參數的耦合模型提出可反駁的預測，並以同步壓力、溫度、曲軸角及扭矩量測檢驗能量收支。應分開報告感測器校正、取樣、邊界條件與模型形式造成的不確定度，避免把概念模型的數值外推為實機性能。",
-        "activity": "撰寫一頁研究方案，列出假說、可控制變因、同步感測配置、能量守恆檢核、重複量測策略，以及以敏感度或蒙地卡羅方法傳播不確定度的步驟。",
-        "challenge": "提出一項可延伸的研究方向，例如再生器有效度與相位耦合、低成本壓力量測的可辨識性，或模型形式不確定度的比較；說明何種實驗結果會支持或否定假說，並指出不同研究路徑皆可成立。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions on heat-flow–mechanical coupling in Stirling engines, plan experimental validation, and quantify model and measurement uncertainties.",
+        "prerequisites": "Experience in heat-engine research, nonequilibrium heat transfer, or fluid–structure interaction modeling, and the ability to establish reproducible data and error-analysis procedures.",
+        "lesson": "Research could investigate how finite-rate regeneration, transient heat transfer at the hot and cold ends, flow resistance in connecting passages, and crank phase jointly alter the cyclic p–V path, rather than assuming an ideal Carnot cycle. A coupled model with uncertain parameters can be used to make falsifiable predictions, which can then be tested against energy balances using synchronized measurements of pressure, temperature, crank angle, and torque. Report separately the uncertainties arising from sensor calibration, sampling, boundary conditions, and model form, and avoid extrapolating numerical results from a conceptual model as actual machine performance.",
+        "activity": "Write a one-page research proposal listing the hypothesis, controllable variables, synchronized sensor setup, energy-conservation checks, repeated-measurement strategy, and steps for propagating uncertainty using sensitivity analysis or Monte Carlo methods.",
+        "challenge": "Propose an extensible research direction, such as coupling between regenerator effectiveness and phase, identifiability with low-cost pressure measurements, or comparison of model-form uncertainty. Explain what experimental results would support or refute the hypothesis, and note that different research paths may all be valid."
       }
     ]
   }

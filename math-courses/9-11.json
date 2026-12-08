@@ -1,112 +1,156 @@
 {
   "id": "9-11",
-  "title": "鏈式帆船",
+  "title": "Chain-Driven Sailboat",
   "equations": [
     {
-      "name": "鏈條線速度與鏈輪角速度",
+      "name": "Chain Linear Speed and Sprocket Angular Speed",
       "equation": "v = rω",
       "variables": [
-        {"symbol": "v", "meaning": "鏈條沿鏈輪節圓切向移動的速度", "unit": "m·s⁻¹"},
-        {"symbol": "r", "meaning": "鏈輪節圓半徑", "unit": "m"},
-        {"symbol": "ω", "meaning": "鏈輪角速度", "unit": "rad·s⁻¹"}
+        {
+          "symbol": "v",
+          "meaning": "The speed at which the chain moves tangentially along the sprocket pitch circle",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Sprocket pitch-circle radius",
+          "unit": "m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Sprocket angular speed",
+          "unit": "rad·s⁻¹"
+        }
       ],
-      "assumptions": "將鏈條視為不可伸長且與鏈輪嚙合不打滑，r 指有效節圓半徑；啟動、鬆鏈、跳齒、彈性變形或鏈節多邊形效應明顯時，局部速度可能偏離此理想關係。此式只描述鏈輪與鏈條的運動學，不指定實機尺寸或輸入來源。",
+      "assumptions": "Treat the chain as inextensible and assume it meshes with the sprocket without slipping; r denotes the effective pitch-circle radius. During startup, with a slack chain, tooth skipping, elastic deformation, or significant polygonal action of the chain links, local speeds may deviate from this ideal relationship. This equation describes only the kinematics of the sprocket and chain; it does not specify the dimensions of a real machine or the source of the input.",
       "workedExample": {
-        "question": "假設一個概念鏈輪的有效半徑為 0.12 m，角速度為 2.5 rad·s⁻¹，理想嚙合時鏈條速度是多少？",
+        "question": "If a conceptual sprocket has an effective radius of 0.12 m and an angular speed of 2.5 rad·s⁻¹, what is the chain speed under ideal meshing conditions?",
         "steps": [
-          "使用 v = rω，代入 r = 0.12 m、ω = 2.5 rad·s⁻¹。",
-          "計算 v = 0.12 × 2.5 = 0.30 m·s⁻¹。"
+          "Use v = rω, substituting r = 0.12 m and ω = 2.5 rad·s⁻¹.",
+          "Calculate v = 0.12 × 2.5 = 0.30 m·s⁻¹."
         ],
-        "answer": "鏈條速度為 0.30 m·s⁻¹。"
+        "answer": "The chain speed is 0.30 m·s⁻¹."
       }
     },
     {
-      "name": "理想鏈傳動的功率與轉矩比",
-      "equation": "P = τω；τ₁ω₁ = τ₂ω₂（理想無損）",
+      "name": "Power and Torque Ratios in an Ideal Chain Drive",
+      "equation": "P = τω;τ₁ω₁ = τ₂ω₂(ideal lossless)",
       "variables": [
-        {"symbol": "P", "meaning": "傳遞的機械功率", "unit": "W"},
-        {"symbol": "τ₁", "meaning": "輸入鏈輪的轉矩", "unit": "N·m"},
-        {"symbol": "ω₁", "meaning": "輸入鏈輪角速度", "unit": "rad·s⁻¹"},
-        {"symbol": "τ₂、ω₂", "meaning": "輸出鏈輪的轉矩及角速度", "unit": "N·m、rad·s⁻¹"}
+        {
+          "symbol": "P",
+          "meaning": "Transmitted mechanical power",
+          "unit": "W"
+        },
+        {
+          "symbol": "τ₁",
+          "meaning": "Input sprocket torque",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ω₁",
+          "meaning": "Input sprocket angular speed",
+          "unit": "rad·s⁻¹"
+        },
+        {
+          "symbol": "τ₂, ω₂",
+          "meaning": "Output sprocket torque and angular speed",
+          "unit": "N·m, rad·s⁻¹"
+        }
       ],
-      "assumptions": "穩態理想模型忽略鏈條、軸承與嚙合損失，故輸入與輸出功率相等；實際效率小於或等於一，且會受摩擦、鏈條振動、潤滑、負載和對準影響。此關係不表示風帆直接提供鏈傳動轉矩；本題概念模型並未指定鏈傳動輸入轉矩來源。",
+      "assumptions": "The steady-state ideal model neglects losses in the chain, bearings, and meshing, so input and output power are equal. Actual efficiency is less than or equal to one and is affected by friction, chain vibration, lubrication, load, and alignment. This relationship does not imply that the sail directly supplies torque to the chain drive; the conceptual model in this problem does not specify the source of the chain-drive input torque.",
       "workedExample": {
-        "question": "假設概念傳動的輸入轉矩為 0.40 N·m、輸入角速度為 3.0 rad·s⁻¹，理想輸出角速度為 2.0 rad·s⁻¹，求理想輸出轉矩。",
+        "question": "Suppose a conceptual drive has an input torque of 0.40 N·m, an input angular speed of 3.0 rad·s⁻¹, and an ideal output angular speed of 2.0 rad·s⁻¹. Find the ideal output torque.",
         "steps": [
-          "先求輸入功率：P = τ₁ω₁ = 0.40 × 3.0 = 1.20 W。",
-          "理想無損時 τ₂ω₂ = 1.20 W，因此 τ₂ = 1.20 ÷ 2.0 = 0.60 N·m。"
+          "First find the input power: P = τ₁ω₁ = 0.40 × 3.0 = 1.20 W.",
+          "For an ideal, lossless drive, τ₂ω₂ = 1.20 W, so τ₂ = 1.20 ÷ 2.0 = 0.60 N·m."
         ],
-        "answer": "理想輸出轉矩為 0.60 N·m；此為自訂教學數值，不是特定設備性能。"
+        "answer": "The ideal output torque is 0.60 N·m; this is a made-up instructional value, not the performance of any specific equipment."
       }
     },
     {
-      "name": "槳輪推水的定常動量流率模型",
+      "name": "Steady Momentum-Flux Model of a Paddle Wheel Pushing Water",
       "equation": "Fₓ = ṁ(vₓ,out − vₓ,in)",
       "variables": [
-        {"symbol": "Fₓ", "meaning": "槳輪對所選水流控制體在前進方向的合力", "unit": "N"},
-        {"symbol": "ṁ", "meaning": "穿越控制面的水質量流率", "unit": "kg·s⁻¹"},
-        {"symbol": "vₓ,in", "meaning": "進入控制體水流在前進方向的速度分量", "unit": "m·s⁻¹"},
-        {"symbol": "vₓ,out", "meaning": "離開控制體水流在前進方向的速度分量", "unit": "m·s⁻¹"}
+        {
+          "symbol": "Fₓ",
+          "meaning": "Resultant force exerted by the paddle wheel on the selected water control volume in the forward direction",
+          "unit": "N"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Mass flow rate of water crossing the control surface",
+          "unit": "kg·s⁻¹"
+        },
+        {
+          "symbol": "vₓ,in",
+          "meaning": "Forward-direction velocity component of the water entering the control volume",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "vₓ,out",
+          "meaning": "Forward-direction velocity component of the water leaving the control volume",
+          "unit": "m·s⁻¹"
+        }
       ],
-      "assumptions": "此為定常、單一主要進出口且控制體動量累積可忽略的簡化模型；忽略壓力合力、重力方向分量及複雜自由液面效應，或將其視為另行計入的外力。槳輪使水向船尾加速時，水的前進方向動量變化為負，水對槳輪及船體的反作用力則向前；實際槳輪流場非均勻且有損失，不能僅由本式預測特定船速。",
+      "assumptions": "This is a simplified model for steady flow with one main inlet and outlet, in which accumulation of momentum within the control volume is negligible. It neglects the resultant pressure force, the component of gravity in the direction of motion, and complex free-surface effects, or treats them as external forces accounted for separately. When the paddle wheel accelerates water toward the stern, the water's momentum change in the forward direction is negative, while the reaction force of the water on the paddle wheel and hull is forward. The actual flow around a paddle wheel is nonuniform and involves losses, so this equation alone cannot predict the speed of a specific boat.",
       "workedExample": {
-        "question": "假設一個教學控制體內水的質量流率為 1.5 kg·s⁻¹，前進方向入口速度為 0.20 m·s⁻¹，出口速度為 −0.60 m·s⁻¹。求槳輪作用於水的前進方向力，並說明反作用方向。",
+        "question": "Suppose the water mass flow rate in an instructional control volume is 1.5 kg·s⁻¹, the inlet velocity component in the forward direction is 0.20 m·s⁻¹, and the outlet velocity is −0.60 m·s⁻¹. Find the force exerted by the paddle wheel on the water in the forward direction, and state the direction of the reaction force.",
         "steps": [
-          "代入動量流率式：Fₓ = 1.5 × (−0.60 − 0.20) = −1.20 N。",
-          "負號表示槳輪對水的力朝船尾；依作用與反作用，水對槳輪及船體的反作用力為 +1.20 N，朝前。"
+          "Substitute into the momentum-flux equation: Fₓ = 1.5 × (−0.60 − 0.20) = −1.20 N.",
+          "The negative sign indicates that the paddle wheel's force on the water is toward the stern. By action and reaction, the water's reaction force on the paddle wheel and hull is +1.20 N, directed forward."
         ],
-        "answer": "槳輪對水施力為 1.20 N 朝船尾；水對槳輪及船體的反作用力為 1.20 N 朝前。數值僅供模型演算。"
+        "answer": "The paddle wheel exerts a force of 1.20 N on the water toward the stern; the water exerts a reaction force of 1.20 N on the paddle wheel and hull toward the bow. The values are for model calculations only."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出主帆、帆桅、船體、鏈輪、閉合鏈條、傳動軸和浸水槳輪各自的位置與作用，並分辨帆受風與槳輪推水是兩條不同的推進路徑。",
-      "prerequisites": "能觀察物件的形狀、方向與運動，並能描述前、後、快、慢等日常概念。",
-      "lesson": "先觀察帆受風時帆桅如何把載荷傳給船體，再觀察概念輸入鏈輪如何帶動鏈條、輸出鏈輪與傳動軸。槳輪轉動會把水向船尾推，水的反作用力使船體受向前的力；帆存在本身不代表鏈條已在轉動。",
-      "activity": "用紙片代表帆、繩圈代表閉合鏈條、兩個紙筒代表鏈輪，逐一扮演零件並用箭頭畫出風、鏈條運動與水流方向。",
-      "challenge": "若輸入鏈輪停止而帆仍受風，指出鏈條與槳輪會如何，以及船體仍可能受到哪一種推進作用。"
+      "level": "Elementary School",
+      "objective": "Identify the locations and functions of the mainsail, mast, hull, sprockets, closed-loop chain, drive shaft, and immersed paddle wheel, and distinguish the two different propulsion paths: wind acting on the sail and the paddle wheel pushing water.",
+      "prerequisites": "Observe the shapes, directions, and motion of objects, and describe everyday concepts such as forward, backward, fast, and slow.",
+      "lesson": "First observe how the mast transfers the load to the hull when wind acts on the sail, then observe how a conceptual input sprocket drives the chain, output sprocket, and drive shaft. The rotating paddle wheel pushes water toward the stern, and the water's reaction force acts forward on the hull. The mere presence of a sail does not mean that the chain is already moving.",
+      "activity": "Use a piece of paper to represent a sail, a loop of string to represent a closed-loop chain, and two paper tubes to represent sprockets. Take the role of each part in turn and draw arrows to show the directions of the wind, chain motion, and water flow.",
+      "challenge": "If the input sprocket stops while the sail is still catching the wind, describe what happens to the chain and paddle wheel, and identify what kind of propulsion may still act on the hull."
     },
     {
-      "level": "國中",
-      "objective": "能以比例代入鏈輪運動與理想功率關係，並以動量改變方向解釋槳輪推水的反作用力。",
-      "prerequisites": "已認識速度、半徑、轉動、力、功率與正負方向的基本概念，並能進行比例計算。",
-      "lesson": "鏈條不打滑時，節圓半徑與角速度共同決定鏈速，可用 v = rω 計算。理想鏈傳動中輸入與輸出功率相等，所以輸出轉矩增加時通常伴隨角速度降低；槳輪使水向後的動量流率改變，水則對槳輪產生向前反作用力。",
-      "activity": "選用自訂半徑與角速度計算鏈速，再以自訂輸入功率及輸出角速度估算理想轉矩，並為水流速度分量標上正負號。",
-      "challenge": "若輸出角速度變成原來的一半而理想功率不變，推算輸出轉矩如何變化，並說明真實損失會使答案如何不同。"
+      "level": "Middle School",
+      "objective": "Substitute values into proportional relationships for sprocket motion and ideal power, and explain the reaction force from the paddle wheel pushing water in terms of the direction of the momentum change.",
+      "prerequisites": "Understand the basic concepts of speed, radius, rotation, force, power, and positive and negative directions, and be able to perform proportional calculations.",
+      "lesson": "When the chain does not slip, its speed is determined by the pitch-circle radius and angular speed and can be calculated using v = rω. In an ideal chain drive, input and output power are equal, so an increase in output torque is usually accompanied by a decrease in angular speed. The paddle wheel changes the momentum flux of water toward the stern, and the water exerts a forward reaction force on the paddle wheel.",
+      "activity": "Choose made-up values for the radius and angular speed to calculate chain speed, then use made-up input power and output angular speed to estimate ideal torque, marking the water-velocity components with positive or negative signs.",
+      "challenge": "If the output angular speed becomes half its original value while ideal power remains constant, determine how the output torque changes and explain how real losses would make the answer different."
     },
     {
-      "level": "高中",
-      "objective": "能以代數整理三個模型，繪製半徑—鏈速、角速度—轉矩及水流速度變化—推力的圖表，並指出符號與適用假設。",
-      "prerequisites": "已能使用代數式、比例圖表、牛頓第三定律與一維動量變化描述物理現象。",
-      "lesson": "從 v = rω 可知固定角速度時鏈速與節圓半徑成正比；由 P = τω 可知固定功率時轉矩與角速度成反比。定常動量流率式的正負號依前進方向選定，槳輪將水加速向後時水受到負向力，船體則受到相反方向作用；公式不包含帆面氣動力的鏈條轉矩來源。",
-      "activity": "在合理自訂範圍內逐點計算 v、τ₂ 與 Fₓ，畫出關係圖並以表格標明固定不變的條件及理想化假設。",
-      "challenge": "比較鏈速加倍與輸出功率加倍兩種情況，分別推導哪個變數必須改變，並說明不能把兩種推進路徑混為一談的理由。"
+      "level": "High School",
+      "objective": "Rearrange the three models algebraically, plot radius versus chain speed, angular speed versus torque, and change in water-flow velocity versus thrust, and identify the sign conventions and assumptions for applicability.",
+      "prerequisites": "Be able to use algebraic expressions, proportional graphs, Newton's third law, and one-dimensional momentum change to describe physical phenomena.",
+      "lesson": "From v = rω, chain speed is proportional to pitch-circle radius at a fixed angular speed. From P = τω, torque is inversely proportional to angular speed at a fixed power. The signs in the steady momentum-flux equation depend on the chosen forward direction. When the paddle wheel accelerates water backward, the water experiences a force in the negative direction, while the hull experiences an action in the opposite direction. The equation does not include a source of chain torque from the aerodynamic force on the sail.",
+      "activity": "Calculate v, τ₂, and Fₓ point by point over reasonable made-up ranges, plot the relationships, and use a table to indicate the conditions held constant and the idealizing assumptions.",
+      "challenge": "Compare the cases of doubling chain speed and doubling output power. Derive which variable must change in each case, and explain why the two propulsion paths must not be conflated."
     },
     {
-      "level": "大學",
-      "objective": "能用角速度、切向速度及向量動量平衡建立概念鏈傳動—槳輪模型，並辨析理想模型與實際流固耦合的差異。",
-      "prerequisites": "已學習向量、轉動運動、功率守恆、控制體動量方程與基本微積分。",
-      "lesson": "把鏈輪角速度向量與節圓切向速度聯繫，並以兩鏈輪有效半徑和鏈條不滑條件描述鏈傳動速度約束。對輸入、輸出端分別列出功率平衡，加入效率因子後便可呈現摩擦與傳動損失。對槳輪選取控制體，積分質量與動量通量可推得簡化推力式；帆面力應另列外力，不可假設它自動形成鏈條輸入轉矩。",
-      "activity": "建立包含輸入鏈輪、鏈條、輸出鏈輪、傳動軸及水流控制體的系統圖，使用向量方向寫出轉矩與動量平衡，再對效率參數做敏感度圖。",
-      "challenge": "加入船體阻力作為外部負載，提出一組聯立方程描述穩態前進條件，並說明目前缺少哪些幾何、阻力與流場資料而不能求得特定船速。"
+      "level": "University",
+      "objective": "Use angular velocity, tangential velocity, and vector momentum balance to build a conceptual chain-drive–paddle-wheel model, and distinguish the ideal model from actual fluid–structure interaction.",
+      "prerequisites": "Have studied vectors, rotational motion, power conservation, the control-volume momentum equation, and basic calculus.",
+      "lesson": "Relate the sprocket angular-velocity vector to the tangential velocity at the pitch circle, and describe the chain-drive velocity constraint using the effective radii of the two sprockets and the no-slip condition for the chain. Write power balances for the input and output separately; adding an efficiency factor can represent friction and transmission losses. Select a control volume around the paddle wheel and integrate mass and momentum flux to derive a simplified thrust equation. List the force on the sail separately as an external force; do not assume it automatically generates input torque in the chain.",
+      "activity": "Create a system diagram that includes the input sprocket, chain, output sprocket, drive shaft, and water-flow control volume. Write torque and momentum balances using vector directions, then plot sensitivity to the efficiency parameter.",
+      "challenge": "Add hull resistance as an external load, propose a set of simultaneous equations describing steady forward motion, and explain which geometric, resistance, and flow-field data are missing and therefore prevent calculation of a specific boat speed."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次參數、數值方法與系統辨識規劃概念模型的分析，並評估鏈傳動和槳輪模型中主要近似的影響。",
-      "prerequisites": "已熟悉流體力學、機械系統建模、常微分方程、量綱分析及基本參數估計。",
-      "lesson": "先由鏈傳動功率與動量控制體建立可辨識的低階模型，再以適當尺度化比較鏈速、槳輪轉速與流速的相對關係。可用數值積分處理啟動暫態，將鏈條彈性、轉動慣量及效率損失逐項加入，而非一開始把所有效應塞入單一係數。系統辨識需區分可觀測量與未知輸入；若外部輸入轉矩來源未定，不能從帆面存在推定該輸入。",
-      "activity": "以無因次化模型設計模擬，對損失係數和流量作參數掃描，並設計可分別量測鏈速、軸轉速與流速的非臨床教學實驗方案。",
-      "challenge": "提出最小狀態空間模型與辨識流程，分析輸入轉矩未知時哪些參數不可辨識，並以合成資料檢查噪聲及模型結構偏差。"
+      "level": "Graduate School",
+      "objective": "Use dimensionless parameters, numerical methods, and system identification to plan an analysis of the conceptual model, and evaluate the effects of the main approximations in the chain-drive and paddle-wheel models.",
+      "prerequisites": "Be familiar with fluid mechanics, mechanical-system modeling, ordinary differential equations, dimensional analysis, and basic parameter estimation.",
+      "lesson": "First build an identifiable low-order model from the chain-drive power relationship and momentum control volume, then use appropriate scaling to compare the relative relationships among chain speed, paddle-wheel rotational speed, and flow speed. Numerical integration can be used to handle startup transients, adding chain elasticity, rotational inertia, and efficiency losses one at a time rather than combining all effects into a single coefficient from the outset. System identification must distinguish observable quantities from unknown inputs; if the source of external input torque is unspecified, its value cannot be inferred from the presence of a sail.",
+      "activity": "Use a nondimensional model to design simulations, sweep loss coefficients and flow rates, and design a non-clinical instructional experiment to measure chain speed, shaft speed, and flow speed separately.",
+      "challenge": "Propose a minimal state-space model and identification procedure, analyze which parameters are unidentifiable when the input torque is unknown, and use synthetic data to check the effects of noise and model-structure bias."
     },
     {
-      "level": "博士",
-      "objective": "能界定鏈式帆船概念模型的可檢驗研究問題，設計驗證策略並量化不確定度，且提出不依賴單一路徑的延伸方向。",
-      "prerequisites": "具備流固耦合、實驗設計、數值建模與不確定度傳播的研究基礎，並能明確界定系統邊界和資料限制。",
-      "lesson": "研究可聚焦於鏈傳動瞬態、槳輪自由液面流場、船體阻力耦合，或帆面氣動力與獨立鏈傳動輸入的系統辨識，而不必假設任何一項是唯一方向。應將簡化動量流率預測與量測或高保真數值結果比較，報告邊界條件、模型偏差和參數不確定度。該模型是概念工程模型，幾何示意不代表製造尺寸，結論須限定在實際驗證過的範圍。",
-      "activity": "撰寫一頁研究計畫，明列假說、控制體、量測量、校正方法、重複試驗與不確定度傳播，並用獨立資料集檢驗低階模型的預測能力。",
-      "challenge": "比較兩種不同的延伸研究設計，例如槳輪自由液面效應與傳動暫態辨識；指出各自可能的可識別性限制、驗證證據與可反駁條件。"
+      "level": "Doctoral Level",
+      "objective": "Define testable research questions for the conceptual model of a chain-driven sailing vessel, design a validation strategy, quantify uncertainty, and propose directions for further work that do not depend on a single approach.",
+      "prerequisites": "Have a research foundation in fluid–structure interaction, experimental design, numerical modeling, and uncertainty propagation, and be able to clearly define system boundaries and data limitations.",
+      "lesson": "Research may focus on chain-drive transients, the paddle wheel’s free-surface flow field, coupling with hull resistance, or system identification of sail aerodynamics with an independent chain-drive input; none need be assumed to be the sole direction. Compare simplified momentum-flux predictions with measurements or high-fidelity numerical results, and report boundary conditions, model bias, and parameter uncertainty. This is a conceptual engineering model; the schematic geometry does not represent manufacturing dimensions, and conclusions must be limited to the range actually validated.",
+      "activity": "Write a one-page research plan that explicitly states the hypotheses, control volume, measured quantities, calibration method, repeated trials, and uncertainty propagation, and use an independent dataset to test the predictive capability of the reduced-order model.",
+      "challenge": "Compare two distinct extended-research designs, such as investigating paddle-wheel free-surface effects and identifying drive-train transients. Identify the potential identifiability limitations, validation evidence, and falsifiable conditions for each."
     }
   ]
 }

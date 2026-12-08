@@ -1,15 +1,15 @@
 {
   "id": "8-14",
   "chapter": 8,
-  "chapterTitle": "奇想機械",
-  "name": "真空地下鐵道",
-  "detail": "以可剖析的概念工程模型呈現真空管運輸：密封地下管道、站端氣閘、列車艙、前後壓力隔板、管內導引軌與抽氣設備。採側向剖切展示管內列車及站端接口，零件按功能分色，拆解時各部件沿不同方向分離。此為原理教學模型，不代表特定已建成的真空地下鐵道。",
-  "modelFamily": "概念真空管運輸系統",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Whimsical Machines",
+  "name": "Vacuum Underground Railway",
+  "detail": "Present vacuum-tube transportation as an analyzable conceptual engineering model: sealed underground tubes, station airlocks, a train cabin, front and rear pressure bulkheads, in-tube guide rails, and pumping equipment. Use a lateral cutaway to show the train inside the tube and the station interface. Color-code parts by function, and have components separate in different directions when disassembled. This is a principle-demonstration model, not a representation of a specific built vacuum underground railway.",
+  "modelFamily": "Conceptual Vacuum-Tube Transportation System",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "tube",
-      "label": "密封真空管道",
+      "label": "Sealed Vacuum Tube",
       "geometry": "pipe",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#4A7890",
-      "function": "構成列車運行的密封低壓通道；以局部剖切外殼露出內部，讓觀者看見列車艙、導引軌與管內空間。"
+      "function": "Forms a sealed, low-pressure passage for train operation. Use a partial cutaway of the casing to reveal the interior, so viewers can see the train cabin, guide rails, and space inside the tube."
     },
     {
       "id": "capsule",
-      "label": "載客列車艙",
+      "label": "Passenger Train Cabin",
       "geometry": "capsule",
       "position": [
         0,
@@ -49,11 +49,11 @@
         1.35
       ],
       "color": "#E6A84A",
-      "function": "承載乘客並在管道內沿軌道方向運行；外形為低阻力艙體，與管壁保留間隙，不把管內空間誤畫成完全無氣體。"
+      "function": "Carries passengers and travels along the track inside the tube. It has a low-drag cabin shape and clearance from the tube wall; do not depict the tube interior as completely devoid of gas."
     },
     {
       "id": "guide",
-      "label": "導引與承載軌",
+      "label": "Guide and Support Rails",
       "geometry": "box",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#697783",
-      "function": "沿管道軸向支承並導引列車艙；以低矮軌梁示意承載路徑，與管道同軸而位於艙體下方。"
+      "function": "Support and guide the train cabin along the tube axis. Represent the load-bearing path with low-profile rail beams, aligned with the tube and positioned beneath the cabin."
     },
     {
       "id": "forebulkhead",
-      "label": "前端壓力隔板",
+      "label": "Front Pressure Bulkhead",
       "geometry": "disc",
       "position": [
         0.88,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#D96B55",
-      "function": "表示艙體前端的壓力隔離與氣流控制界面；在概念方案中可配合旁通流道降低活塞效應，並非宣稱為某一既有車型的實際構造。"
+      "function": "Represents the pressure-isolation and airflow-control interface at the front of the cabin. In a conceptual design, it may work with a bypass flow passage to reduce the piston effect; this is not a claim about the actual construction of any existing train."
     },
     {
       "id": "aftbulkhead",
-      "label": "後端壓力隔板",
+      "label": "Rear Pressure Bulkhead",
       "geometry": "disc",
       "position": [
         -0.88,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#C55647",
-      "function": "與前端隔板共同界定艙體兩端的壓力邊界；配合概念性旁通控制，避免把推進效果錯解為單純由真空吸引列車。"
+      "function": "Together with the front bulkhead, defines the pressure boundaries at both ends of the cabin. Conceptual bypass control helps prevent the propulsion effect from being mistakenly understood as the train being simply pulled by a vacuum."
     },
     {
       "id": "airlock",
-      "label": "站端氣閘艙門",
+      "label": "Station Airlock Door",
       "geometry": "panel",
       "position": [
         2.25,
@@ -137,11 +137,11 @@
         0.45
       ],
       "color": "#69A88D",
-      "function": "位於站端管道接口，以密閉門隔開站台常壓區與低壓管道；列車進出前須依序隔離、均壓或抽氣，不能在門未密封時維持低壓。"
+      "function": "Located at the station-side tube interface, a sealed door separates the station platform at atmospheric pressure from the low-pressure tube. Before the train enters or exits, the spaces must be isolated and then pressure-equalized or pumped down in sequence; low pressure cannot be maintained if the door is not sealed."
     },
     {
       "id": "pump",
-      "label": "站端抽氣泵組",
+      "label": "Station-Side Pumping Unit",
       "geometry": "cylinder",
       "position": [
         2.18,
@@ -159,11 +159,11 @@
         0.4
       ],
       "color": "#6484C2",
-      "function": "示意由外部電力驅動的抽氣設備，經站端管路排出管內部分氣體以建立低壓；抽氣泵不是列車推進器，也不會形成絕對真空。"
+      "function": "Represents pumping equipment powered by external electricity, which vents some of the gas inside the tube through station-side piping to establish low pressure. The pump is not a train propulsor and does not create an absolute vacuum."
     },
     {
       "id": "control",
-      "label": "壓力與行車控制器",
+      "label": "Pressure and Traffic Controller",
       "geometry": "box",
       "position": [
         2.18,
@@ -181,21 +181,21 @@
         -0.45
       ],
       "color": "#B18BC7",
-      "function": "接收管內壓力與列車位置的概念性訊號，協調氣閘、抽氣及允許列車進入的時序；以控制盒表示訊號功能，不暗示特定成熟系統。"
+      "function": "Receives conceptual signals about tube pressure and train position, and coordinates the timing of the airlock, pumping, and permission for the train to enter. A control box represents the signaling function and does not imply a specific mature system."
     }
   ],
   "energyPath": [
-    "外部電力供給站端抽氣泵組與控制器。",
-    "控制器讀取壓力與列車位置狀態，先確認管段及站端氣閘的隔離條件。",
-    "氣閘關閉密封後，抽氣泵排出部分管內氣體，令密封管道達到設計低壓；這是低壓而非絕對真空。",
-    "列車艙在管內由獨立的概念性牽引系統推進，並由導引軌承載；低壓減少空氣阻力，但真空本身不提供推力。",
-    "抵站後列車停穩並隔離管段，站端按程序均壓、開啟氣閘，乘客再由常壓站台出入。"
+    "External power supplies the station-side pumping unit and controller.",
+    "The controller reads the pressure and train-position status, then first verifies that the tube section and station airlock are isolated.",
+    "After the airlock closes and seals, the pump removes some of the gas inside the tube, bringing the sealed tube to its design low pressure. This is low pressure, not an absolute vacuum.",
+    "The train cabin is propelled through the tube by a separate conceptual traction system and supported by the guide rails. Low pressure reduces air resistance, but the vacuum itself does not provide thrust.",
+    "After arriving, the train comes to a complete stop and the tube section is isolated. The station then equalizes pressure and opens the airlock according to procedure, allowing passengers to enter or exit from the platform at atmospheric pressure."
   ],
-  "principle": "真空管運輸的核心是把列車置於密封、低於大氣壓的管道中，以降低空氣阻力；低壓不能等同完全無氣體，列車也不會被真空自行吸走。概念系統須由外部能源驅動牽引裝置提供推力，並以管道、導引承載結構、壓力隔板、抽氣設備、感測控制與站端氣閘共同維持運行條件。列車進站的合理因果順序是減速停穩、隔離相應管段、確認壓力狀態，再均壓開門；離站則先關門密封、抽至目標低壓並獲准後，列車才啟動。此模型著重說明必要功能關係，不指定唯一工程實現。",
+  "principle": "The core principle of vacuum-tube transportation is to place a train in a sealed tube at a pressure below atmospheric pressure to reduce air resistance. Low pressure does not mean that the tube contains no gas, and a vacuum does not pull the train along by itself. A conceptual system requires externally powered traction to provide thrust, while the tube, guide and support structure, pressure bulkheads, pumping equipment, sensing and control systems, and station airlocks work together to maintain operating conditions. A reasonable sequence for a train entering a station is to slow down and stop, isolate the relevant tube section, confirm the pressure state, then equalize pressure and open the door. To depart, the door is first closed and sealed; the tube is pumped down to the target low pressure, and the train starts only after receiving permission. This model focuses on essential functional relationships and does not prescribe a single engineering implementation.",
   "animationStages": [
     {
-      "title": "密封與低壓準備",
-      "explanation": "列車停在站端氣閘內側且保持靜止；氣閘先關閉形成密封，控制器確認隔離條件後啟動抽氣泵，管內壓力逐步下降至概念性運行低壓。",
+      "title": "Sealing and Preparing for Low Pressure",
+      "explanation": "The train is stationary just inside the station airlock. The airlock first closes to form a seal. After the controller confirms the isolation conditions, it starts the pump, and the pressure in the tube gradually falls to a conceptual operating low pressure.",
       "activeParts": [
         "airlock",
         "control",
@@ -204,8 +204,8 @@
       ]
     },
     {
-      "title": "獲准啟動與管內行駛",
-      "explanation": "控制器確認壓力狀態及管段可通行後發出允許訊號；列車由獨立牽引提供推力，沿導引軌前進，低壓管道降低阻力。",
+      "title": "Departure Authorization and Travel Through the Tube",
+      "explanation": "After confirming the pressure state and that the tube section is clear for passage, the controller issues permission to proceed. A separate traction system provides thrust to move the train along the guide rails, while the low-pressure tube reduces resistance.",
       "activeParts": [
         "control",
         "capsule",
@@ -216,8 +216,8 @@
       ]
     },
     {
-      "title": "抵站停車與隔離",
-      "explanation": "列車到站前減速並停穩於氣閘內側；控制器禁止開門並命令隔離，氣閘維持關閉，抽氣設備停止或依系統需要維持管段壓力。",
+      "title": "Arrival, Stopping, and Isolation",
+      "explanation": "Before reaching the station, the train slows down and comes to a complete stop just inside the airlock. The controller prevents the door from opening and commands isolation. The airlock remains closed, and the pumping equipment stops or maintains the tube-section pressure as required by the system.",
       "activeParts": [
         "capsule",
         "control",
@@ -226,8 +226,8 @@
       ]
     },
     {
-      "title": "均壓開門與乘客出入",
-      "explanation": "確認列車停穩且站端已與低壓管段隔離後，進行受控均壓；壓力條件允許時氣閘才開啟，乘客完成出入後關門，系統再回到密封檢查程序。",
+      "title": "Pressure Equalization, Door Opening, and Passenger Transfer",
+      "explanation": "After confirming that the train is stationary and the station has been isolated from the low-pressure tube section, pressure is equalized in a controlled manner. The airlock opens only when pressure conditions permit. After passengers enter or exit, the door closes and the system returns to the seal-check procedure.",
       "activeParts": [
         "control",
         "airlock",
@@ -293,185 +293,185 @@
     "control"
   ],
   "learningObjectives": [
-    "指出密封管道、低壓環境、導引承載軌、列車艙及站端氣閘各自解決的功能問題。",
-    "依正確因果順序說明抽氣建立低壓、外部牽引提供推力，以及低壓降低空氣阻力三者的差異。",
-    "解釋列車停穩、隔離與均壓必須先於開啟站端氣閘，並辨識控制器和抽氣泵的分工。"
+    "Identify the functional problem addressed by each of the following: the sealed tube, low-pressure environment, guide and support rails, train cabin, and station airlock.",
+    "Explain, in the correct causal sequence, the differences between pumping air out to establish low pressure, external traction providing thrust, and low pressure reducing air resistance.",
+    "Explain why the train must come to a complete stop, be isolated, and undergo pressure equalization before the station airlock opens. Also distinguish the roles of the controller and the pump."
   ],
-  "studyQuestion": "若列車艙已抵站但管道仍維持低壓，為何不能立刻打開站端氣閘？請依序說明隔離、均壓、開門的必要條件，並指出列車行駛所需推力從何而來。",
-  "caveat": "本題屬概念工程模型：以真空管運輸的理論構想作教學示意，並非宣稱此配置已作為載客地下鐵道投入營運。實際可行性、壓力等級、材料、結構、救援、能源、控制及安全方案須經專業工程設計與驗證；本規格不提供尺寸或製造參數。模型中的牽引系統只在原理文字中說明其必要性，八個可視零件不把某種尚未指定的推進技術冒充既定實物。",
+  "studyQuestion": "If the train cabin has arrived at the station but the tube is still at low pressure, why can’t the station airlock be opened immediately? Explain the necessary conditions for isolation, pressure equalization, and opening the door in sequence, and identify where the thrust required for train travel comes from.",
+  "caveat": "This is a conceptual engineering model: it uses the theoretical concept of vacuum-tube transportation for instructional illustration and does not claim that this configuration has entered service as a passenger underground railway. Practical feasibility, pressure levels, materials, structures, rescue provisions, energy, control, and safety measures require professional engineering design and verification. This specification provides no dimensions or manufacturing parameters. The model's traction system is explained as a necessity in the principle description only; the eight visible parts do not present any unspecified propulsion technology as an established physical component.",
   "mathCourse": {
     "id": "8-14",
-    "title": "真空地下鐵道",
+    "title": "Vacuum Underground Railway",
     "equations": [
       {
-        "name": "低速空氣阻力模型",
+        "name": "Low-Speed Air-Resistance Model",
         "equation": "Fᴅ = ½ ρ Cᴅ A v²",
         "variables": [
           {
             "symbol": "Fᴅ",
-            "meaning": "列車艙所受空氣阻力大小",
+            "meaning": "Magnitude of the Air Resistance Acting on the Train Capsule",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "管內氣體密度",
+            "meaning": "Gas density inside the tube",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "Cᴅ",
-            "meaning": "與外形及流況有關的阻力係數",
-            "unit": "無因次"
+            "meaning": "Drag coefficient related to shape and flow conditions",
+            "unit": "dimensionless"
           },
           {
             "symbol": "A",
-            "meaning": "迎風投影面積",
+            "meaning": "Frontal projected area",
             "unit": "m²"
           },
           {
             "symbol": "v",
-            "meaning": "列車相對管內氣體的速度",
+            "meaning": "Velocity of the train relative to the gas inside the tube",
             "unit": "m·s⁻¹"
           }
         ],
-        "assumptions": "用於氣體連續介質、阻力可用平方速度近似且 Cᴅ 可視為常數的情況；低壓降低 ρ 時模型預測阻力下降，但高速可壓縮效應、稀薄氣體效應、艙體與管壁間隙造成的活塞效應及流場改變，均可能使此簡式失效或需改用更完整模型。它描述阻力，不代表真空提供推力。",
+        "assumptions": "For a continuum gas, when drag can be approximated as proportional to the square of velocity and Cᴅ can be treated as constant. The model predicts lower drag as ρ decreases at lower pressure, but high-speed compressibility effects, rarefied-gas effects, piston effects caused by the gap between the capsule and tube wall, and changes in the flow field may invalidate this simplified equation or require a more comprehensive model. It describes drag; it does not mean that a vacuum provides thrust.",
         "workedExample": {
-          "question": "某概念列車艙在管內氣體密度 0.30 kg·m⁻³ 時，以 20 m·s⁻¹ 行駛；假設 Cᴅ=0.80、迎風面積 A=4.0 m²，估算阻力。",
+          "question": "A conceptual train capsule travels at 20 m·s⁻¹ in a tube with a gas density of 0.30 kg·m⁻³. Assuming Cᴅ=0.80 and a frontal area A=4.0 m², estimate the drag.",
           "steps": [
-            "代入平方阻力式：Fᴅ=½×0.30×0.80×4.0×(20)²。",
-            "先算 ½×0.30×0.80×4.0=0.48，再乘 400 m²·s⁻²，得 192 N。"
+            "Substitute into the quadratic drag equation: Fᴅ=½×0.30×0.80×4.0×(20)².",
+            "First calculate ½×0.30×0.80×4.0=0.48, then multiply by 400 m²·s⁻² to obtain 192 N."
           ],
-          "answer": "估算空氣阻力為 192 N；此為自訂教學數值，不代表特定設備性能。"
+          "answer": "The estimated air resistance is 192 N; this is a made-up instructional value and does not represent the performance of any specific equipment."
         }
       },
       {
-        "name": "隔板兩側壓差的合力",
+        "name": "Resultant force from the pressure difference across a partition",
         "equation": "F = Δp A = (p₁ − p₂) A",
         "variables": [
           {
             "symbol": "F",
-            "meaning": "壓差作用於隔板的合力大小",
+            "meaning": "Magnitude of the resultant force exerted by the pressure difference on the partition",
             "unit": "N"
           },
           {
             "symbol": "Δp",
-            "meaning": "隔板兩側壓力差",
+            "meaning": "Pressure difference across the partition",
             "unit": "Pa"
           },
           {
             "symbol": "p₁",
-            "meaning": "隔板一側的均勻靜壓",
+            "meaning": "Uniform static pressure on one side of the partition",
             "unit": "Pa"
           },
           {
             "symbol": "p₂",
-            "meaning": "隔板另一側的均勻靜壓",
+            "meaning": "Uniform static pressure on the other side of the partition",
             "unit": "Pa"
           },
           {
             "symbol": "A",
-            "meaning": "受壓面的有效面積",
+            "meaning": "Effective area of the pressure-loaded surface",
             "unit": "m²"
           }
         ],
-        "assumptions": "適用於靜止或近似靜止流體、平面受壓面且壓力在面上近似均勻時；若壓力分布不均、隔板變形顯著、存在瞬態氣流或密封邊界洩漏，應對壓力分布積分並考慮結構耦合。此式只估算壓力載荷，不足以單獨判定材料或結構安全。",
+        "assumptions": "Applicable to stationary or approximately stationary fluids, a flat pressure-loaded surface, and pressure that is approximately uniform across the surface. If the pressure distribution is nonuniform, the partition undergoes significant deformation, transient airflow is present, or the sealed boundary leaks, integrate the pressure distribution and account for structural coupling. This equation estimates the pressure load only; it is not sufficient on its own to determine material or structural safety.",
         "workedExample": {
-          "question": "概念氣閘隔板一側壓力為 100 kPa，另一側為 20 kPa，有效面積 0.50 m²，求壓差造成的合力大小。",
+          "question": "One side of a conceptual airlock partition is at a pressure of 100 kPa and the other at 20 kPa. If the effective area is 0.50 m², find the magnitude of the resultant force caused by the pressure difference.",
           "steps": [
-            "壓差 Δp=100 kPa−20 kPa=80 kPa=80,000 Pa。",
-            "F=ΔpA=80,000 Pa×0.50 m²=40,000 N。"
+            "The pressure difference is Δp=100 kPa−20 kPa=80 kPa=80,000 Pa.",
+            "F=ΔpA=80,000 Pa×0.50 m²=40,000 N."
           ],
-          "answer": "壓差合力大小為 40,000 N（方向由高壓側指向低壓側）；數值僅為自訂教學例題。"
+          "answer": "The resultant force due to the pressure difference has a magnitude of 40,000 N (directed from the high-pressure side toward the low-pressure side); this value is for a made-up instructional example only."
         }
       },
       {
-        "name": "定容、等溫、無漏氣抽氣近似",
+        "name": "Constant-volume, isothermal, leak-free evacuation approximation",
         "equation": "p(t) = p₀ exp(−Sₑ t / V)",
         "variables": [
           {
             "symbol": "p(t)",
-            "meaning": "抽氣 t 時間後的管段絕對壓力",
+            "meaning": "Absolute pressure in the tube section after pumping for time t",
             "unit": "Pa"
           },
           {
             "symbol": "p₀",
-            "meaning": "開始抽氣時的絕對壓力",
+            "meaning": "Absolute pressure at the start of pumping",
             "unit": "Pa"
           },
           {
             "symbol": "Sₑ",
-            "meaning": "折算到管段的有效抽速",
+            "meaning": "Effective pumping speed referred to the tube section",
             "unit": "m³·s⁻¹"
           },
           {
             "symbol": "t",
-            "meaning": "抽氣經過時間",
+            "meaning": "Elapsed pumping time",
             "unit": "s"
           },
           {
             "symbol": "V",
-            "meaning": "被抽氣管段的有效容積",
+            "meaning": "Effective volume of the tube section being evacuated",
             "unit": "m³"
           }
         ],
-        "assumptions": "由固定容積、等溫理想氣體、有效抽速不隨壓力改變且沒有洩漏或氣體放出的簡化質量平衡得到；真實泵組的抽速會隨壓力、管路導通能力與泵特性改變，漏氣、放氣、溫度變化及閥件切換會使指數式不再準確。p 是絕對壓力；模型表示有限抽氣的低壓狀態，不會在有限時間達到絕對真空。",
+        "assumptions": "Derived from a simplified mass balance assuming a fixed volume, an isothermal ideal gas, effective pumping speed independent of pressure, and no leaks or gas release. The pumping speed of a real pump system varies with pressure, pipeline conductance, and pump characteristics. Leakage, outgassing, temperature changes, and valve switching make the exponential equation less accurate. p is absolute pressure; the model describes a low-pressure state achieved by finite pumping and does not reach absolute vacuum in finite time.",
         "workedExample": {
-          "question": "自訂一個容積 V=10 m³ 的封閉管段，起始絕對壓力 p₀=100,000 Pa，假設有效抽速 Sₑ=0.20 m³·s⁻¹ 恆定且無漏氣；抽氣 50 s 後估算壓力。",
+          "question": "Consider a made-up sealed tube section with volume V=10 m³ and initial absolute pressure p₀=100,000 Pa. Assuming a constant effective pumping speed Sₑ=0.20 m³·s⁻¹ and no leaks, estimate the pressure after pumping for 50 s.",
           "steps": [
-            "計算無因次指數：Sₑt/V=(0.20 m³·s⁻¹×50 s)/(10 m³)=1。",
-            "代入得 p(50)=100,000 Pa×exp(−1)=100,000×0.3679 Pa，約為 36,800 Pa。"
+            "Calculate the dimensionless exponent: Sₑt/V=(0.20 m³·s⁻¹×50 s)/(10 m³)=1.",
+            "Substitution gives p(50)=100,000 Pa×exp(−1)=100,000×0.3679 Pa, approximately 36,800 Pa."
           ],
-          "answer": "理想化估算的 50 s 後絕對壓力約為 3.68×10⁴ Pa；此為自訂教學值，非實機參數。"
+          "answer": "The idealized estimate of the absolute pressure after 50 s is approximately 3.68×10⁴ Pa; this is a made-up instructional value, not a real-world equipment parameter."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能從剖面模型指出密封管道、列車艙、導引軌、站端氣閘與抽氣泵，並說出低壓減少阻力而不是把列車吸走。",
-        "prerequisites": "能觀察物體移動與空氣存在，並能比較較大、較小及較快、較慢。",
-        "lesson": "觀察管道剖面，想像列車艙前方的空氣被推開、後方空氣補入，這會形成阻礙運動的空氣阻力。管內抽走部分氣體會降低氣體密度，因此在其他條件相近時阻力較小，但管內仍不是完全沒有氣體。列車要前進仍須由獨立牽引提供推力，導引軌負責支承和導引。",
-        "activity": "用兩張相同紙片，一張平放、一張揉成團，從相同高度落下並觀察空氣作用，再用卡片分別標示模型零件的功能。",
-        "challenge": "畫出列車出站前「氣閘關閉、確認密封、抽氣、獲准行車」的順序，並用一句話說明為何不能把抽氣泵當成列車推進器。"
+        "level": "Elementary School",
+        "objective": "Can identify the sealed tube, train capsule, guide rail, station airlock, and vacuum pump in a cross-sectional model, and explain that low pressure reduces drag rather than sucking the train away.",
+        "prerequisites": "Can observe objects moving and the presence of air, and compare larger with smaller and faster with slower.",
+        "lesson": "Look at a cross-section of the tube and imagine the air in front of the train capsule being pushed aside while air behind it moves in to fill the space. This creates air resistance that opposes motion. Pumping some of the gas out of the tube reduces its gas density, so drag is lower when other conditions are similar; however, the tube is not completely free of gas. The train still needs thrust from a separate propulsion system to move forward, while the guide rail supports and guides it.",
+        "activity": "Use two identical sheets of paper, one flat and one crumpled into a ball. Drop them from the same height and observe the effect of air, then use cards to label the function of each model component.",
+        "challenge": "Draw the sequence before a train leaves the station: “airlock closed, seal confirmed, evacuation, authorization to proceed.” Use one sentence to explain why the vacuum pump cannot be treated as a train propulsion system."
       },
       {
-        "level": "國中",
-        "objective": "能依平方阻力式代入數值，理解氣體密度、迎風面積與速度如何影響阻力，並用壓差乘面積估算隔板載荷。",
-        "prerequisites": "具備比例、平方、面積與常用 SI 單位換算概念，知道力以牛頓、壓力以帕斯卡表示。",
-        "lesson": "在阻力係數與面積固定的簡化條件下，阻力與氣體密度成正比，與速度平方成正比；速度加倍時，模型中的阻力變為四倍。低壓管段密度較低，因而可減少阻力，但列車加速仍依靠牽引力克服阻力。氣閘或前後壓力隔板兩側若有壓差，壓差乘有效面積可估算合力。",
-        "activity": "使用題目提供的自訂數值，分別把速度減半、密度減半，計算阻力變化比例；再以 ΔpA 算一個假想隔板載荷。",
-        "challenge": "說明為何相同壓差施加在較大隔板上會產生較大合力，並指出若門尚未均壓就打開，會出現什麼方向的壓力作用。"
+        "level": "Middle School",
+        "objective": "Can substitute values into the quadratic drag equation, understand how gas density, frontal area, and velocity affect drag, and estimate the load on a partition using pressure difference times area.",
+        "prerequisites": "Understands proportionality, squares, area, and conversion of common SI units, and knows that force is expressed in newtons and pressure in pascals.",
+        "lesson": "With the drag coefficient and area fixed in this simplified model, drag is proportional to gas density and to the square of velocity; when velocity doubles, the modeled drag becomes four times as large. The gas density is lower in a low-pressure tube section, which can reduce drag, but the train still relies on traction force to overcome drag and accelerate. If there is a pressure difference across an airlock or a pressure partition ahead of or behind the train, multiplying the pressure difference by the effective area estimates the resultant force.",
+        "activity": "Using the made-up values provided in the problem, calculate the change in drag when the velocity is halved and when the density is halved; then use ΔpA to calculate the load on a hypothetical partition.",
+        "challenge": "Explain why the same pressure difference produces a greater resultant force on a larger partition, and state the direction of the pressure force if a door is opened before the pressures on both sides have equalized."
       },
       {
-        "level": "高中",
-        "objective": "能以代數及圖表比較阻力對速度、密度的依賴，並運用指數抽氣近似估算壓力隨時間的變化與其限制。",
-        "prerequisites": "理解函數、平方關係、指數函數、對數基本概念及量綱一致性。",
-        "lesson": "以 Fᴅ=½ρCᴅAv² 作為條件化模型，繪製固定參數下 Fᴅ 對 v 的曲線，並辨認其非線性；若密度降低為原來的十分之一且其他條件不變，模型阻力也降為十分之一。固定容積、等溫且無漏氣的抽氣模型給出 p(t)=p₀exp(−Sₑt/V)，其時間尺度由 V/Sₑ 決定。這些公式不指定真實設備尺寸或性能，實際抽速與流況可能偏離理想化假設。",
-        "activity": "用試算表建立速度—阻力曲線及抽氣壓力—時間曲線，標出初始壓力、時間常數 V/Sₑ，並檢查所有代入量的單位。",
-        "challenge": "比較提高抽速與降低管段容積對理想抽氣時間尺度的影響，並列出至少兩項會令實際壓力曲線偏離指數模型的原因。"
+        "level": "High School",
+        "objective": "Can compare how drag depends on velocity and density using algebra and graphs, and use the exponential evacuation approximation to estimate how pressure changes over time and understand its limitations.",
+        "prerequisites": "Understands functions, quadratic relationships, exponential functions, basic logarithm concepts, and dimensional consistency.",
+        "lesson": "Use Fᴅ=½ρCᴅAv² as a conditional model, plot Fᴅ against v with fixed parameters, and identify the nonlinear relationship. If the density falls to one-tenth of its original value while all other conditions remain unchanged, the modeled drag also falls to one-tenth. The constant-volume, isothermal, leak-free evacuation model gives p(t)=p₀exp(−Sₑt/V), with a time scale determined by V/Sₑ. These equations do not specify the dimensions or performance of real equipment; actual pumping speed and flow conditions may differ from the idealized assumptions.",
+        "activity": "Use a spreadsheet to create velocity–drag and evacuation pressure–time curves. Mark the initial pressure and the time constant V/Sₑ, and check the units of every substituted quantity.",
+        "challenge": "Compare how increasing pumping speed and reducing tube-section volume affect the ideal evacuation time scale, and list at least two reasons why the actual pressure curve may deviate from the exponential model."
       },
       {
-        "level": "大學",
-        "objective": "能由流體阻力與控制體質量平衡的觀點推導簡化模型，並將其與列車受力、隔板載荷及站端操作條件連結。",
-        "prerequisites": "具備微積分、牛頓運動定律、理想氣體概念及微分方程入門知識。",
-        "lesson": "平方阻力可視為特定流況下對動量交換的工程近似，且列車沿軌運動的合力還包含獨立牽引力、阻力及其他未建模損失；低壓只改變阻力環境，不直接產生推力。對定容等溫控制體，理想氣體質量平衡在固定有效抽速下可化為 dp/dt=−(Sₑ/V)p，積分即得指數式。隔板壓力載荷原則上由面積分 F=∫Δp dA 決定，均勻壓力時才化為 ΔpA；進出站的隔離與均壓是維持壓力邊界的必要邏輯。",
-        "activity": "建立一維列車受力圖，將牽引力與空氣阻力分開；以簡單數值積分模擬固定牽引下速度變化，另對比均勻與非均勻隔板壓力分布的積分結果。",
-        "challenge": "提出一個能同時描述有效抽速隨壓力變化與有限漏氣的修正質量平衡式，說明初始條件、邊界條件及哪些參數需量測。"
+        "level": "University",
+        "objective": "Can derive simplified models from the perspectives of fluid drag and control-volume mass balance, and relate them to the forces acting on the train, partition loads, and station-end operating conditions.",
+        "prerequisites": "Has introductory knowledge of calculus, Newton’s laws of motion, ideal-gas concepts, and differential equations.",
+        "lesson": "Quadratic drag can be treated as an engineering approximation of momentum exchange under specific flow conditions. The net force on a train moving along a track also includes independent traction force, drag, and other unmodeled losses; low pressure changes the drag environment but does not directly produce thrust. For an isothermal control volume of constant volume, the ideal-gas mass balance with fixed effective pumping speed reduces to dp/dt=−(Sₑ/V)p; integration gives the exponential equation. In principle, the pressure load on a partition is determined by the surface integral F=∫Δp dA; this reduces to ΔpA only when the pressure is uniform. Isolation and pressure equalization during entry and exit are necessary to maintain the pressure boundary.",
+        "activity": "Construct a one-dimensional free-body diagram for the train, separating traction force from air resistance. Use simple numerical integration to simulate how velocity changes under constant traction, and separately compare the integral results for uniform and nonuniform pressure distributions across a partition.",
+        "challenge": "Propose a modified mass-balance equation that accounts for both effective pumping speed varying with pressure and finite leakage. Specify the initial and boundary conditions and which parameters need to be measured."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次參數、數值方法與系統辨識檢視低壓管內阻力及抽氣模型的有效範圍，並評估模型參數可識別性。",
-        "prerequisites": "具備流體力學、常微分方程、數值分析及實驗資料處理基礎。",
-        "lesson": "平方阻力模型需與雷諾數、馬赫數及稀薄程度等流況尺度共同檢視；當可壓縮效應或分子平均自由程相對管道尺度不可忽略時，固定 Cᴅ 的連續流近似可能不適用。抽氣模型可擴充為 dp/dt=−[S_eff(p)/V]p+Q_leak/V，其中 Q_leak 表示等效氣體負荷，且需一致採用壓力—體積流率單位。以實測壓力—時間資料反算 S_eff(p) 與洩漏項時，兩者可能互相混淆，須設計不同工況或獨立量測來提升可識別性。",
-        "activity": "以合成但自訂的壓力時間序列，比較固定抽速指數模型與壓力相依抽速模型的殘差，並以無因次化座標呈現不同管段容積的曲線。",
-        "challenge": "設計一項能區分抽速不足與微漏氣影響的辨識實驗，說明感測器量程、取樣頻率、擬合方法及模型不確定度來源。"
+        "level": "Graduate School",
+        "objective": "Can use dimensionless parameters, numerical methods, and system identification to examine the range of validity of drag and evacuation models inside low-pressure tubes, and assess whether model parameters are identifiable.",
+        "prerequisites": "Has a foundation in fluid mechanics, ordinary differential equations, numerical analysis, and experimental data processing.",
+        "lesson": "The quadratic drag model should be assessed alongside flow-regime parameters such as Reynolds number, Mach number, and degree of rarefaction. When compressibility effects or the molecular mean free path relative to the pipe dimensions cannot be neglected, the continuum-flow approximation with a fixed Cᴅ may not apply. The pumping model can be extended to dp/dt=−[S_eff(p)/V]p+Q_leak/V, where Q_leak represents the equivalent gas load, and pressure–volume flow-rate units must be used consistently. When inferring S_eff(p) and the leak term from measured pressure–time data, the two may be confounded; different operating conditions or independent measurements are needed to improve identifiability.",
+        "activity": "Using a synthetic but custom pressure time series, compare the residuals of a fixed-speed pumping exponential model and a pressure-dependent pumping-speed model, and plot the curves using dimensionless coordinates for pipe sections with different volumes.",
+        "challenge": "Design an identification experiment that can distinguish insufficient pumping speed from the effects of a small leak. Explain the sensor range, sampling frequency, fitting method, and sources of model uncertainty."
       },
       {
-        "level": "博士",
-        "objective": "能界定真空管運輸概念模型中的未解耦合問題，提出可驗證的研究假說、實驗或模擬方案，並量化結論的不確定度。",
-        "prerequisites": "具備進階流體、熱力學、結構或控制建模能力，並能閱讀與評估多物理場研究方法。",
-        "lesson": "研究可探討列車艙與管壁間隙的活塞效應如何與可壓縮流場、壓差載荷及牽引需求耦合，並比較連續介質模型、稀薄氣體修正與高保真數值方法的適用範圍。另一方向是將抽氣泵特性、管路導通、氣閘切換、洩漏與感測器延遲納入混合動態系統，分析壓力管理與行車許可邏輯的穩健性；模型中的零件配置僅表示功能，不預設唯一工程實現。博士研究路徑可依問題選擇，不必沿單一路線發展；所有推論都應由可重現的量測或可信模擬驗證，並報告參數與模型形式的不確定度。",
-        "activity": "撰寫一頁研究計畫摘要，選擇一項可測假說，提出控制變因、感測配置、模型驗證指標及不確定度傳遞方法。",
-        "challenge": "提出至少兩種可互相競爭的研究模型來解釋低壓下阻力或抽氣曲線偏差，規劃能辨別兩者的實驗，並說明結果如何改變對概念系統可行性的認知而不把理論示意誤稱為已建成設備。"
+        "level": "Doctoral Level",
+        "objective": "Be able to define unresolved coupling problems in conceptual models of vacuum-tube transport, propose testable research hypotheses and experimental or simulation plans, and quantify the uncertainty in the conclusions.",
+        "prerequisites": "Have advanced modeling skills in fluids, thermodynamics, structures, or control, and be able to read and evaluate multiphysics research methods.",
+        "lesson": "Research could investigate how the piston effect in the gap between the vehicle and tube wall couples with compressible flow fields, pressure-difference loads, and traction requirements, and compare the applicability of continuum models, rarefied-gas corrections, and high-fidelity numerical methods. Another direction is to incorporate pump characteristics, pipeline conductance, airlock switching, leakage, and sensor delays into a hybrid dynamic system, and analyze the robustness of pressure-management and travel-authorization logic. Component arrangements in the model indicate function only and do not imply a unique engineering implementation. Doctoral research can follow different paths according to the problem; it need not develop along a single route. All inferences should be validated using reproducible measurements or credible simulations, and the uncertainty in parameters and model form should be reported.",
+        "activity": "Write a one-page research proposal summary. Select a testable hypothesis and propose control variables, sensor configuration, model-validation metrics, and an uncertainty-propagation method.",
+        "challenge": "Propose at least two competing research models to explain deviations in drag or pumping curves at low pressure, plan an experiment that can distinguish between them, and explain how the results would change perceptions of the conceptual system’s feasibility—without misrepresenting theoretical illustrations as equipment that has already been built."
       }
     ]
   }

@@ -1,15 +1,15 @@
 {
   "id": "2-5",
   "chapter": 2,
-  "chapterTitle": "生活中的機械",
-  "name": "廚餘處理機",
-  "detail": "以家用廚餘處理設備的概念剖面示意，拆解進料、旋轉粉碎、篩分排液與固體排出之間的關係。聚焦可視化的粉碎轉子與脫水篩籃，不呈現為特定品牌或型號的實物複製品。",
-  "modelFamily": "廚餘粉碎脫水機械原理剖面模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Machines in Everyday Life",
+  "name": "Food Waste Disposer",
+  "detail": "A conceptual cross-sectional schematic of a household food waste processing device, breaking down the relationships among feeding, rotary grinding, screening and liquid drainage, and solids discharge. Focus on a visualized grinding rotor and dewatering screen basket; do not present it as a physical replica of a specific brand or model.",
+  "modelFamily": "Cross-Sectional Model of Food Waste Grinding and Dewatering Mechanisms",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "feed-hopper",
-      "label": "進料斗",
+      "label": "Feed Hopper",
       "geometry": "cone",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#6C8790",
-      "function": "位於處理腔上方，引導廚餘落入粉碎區；本身不負責粉碎。"
+      "function": "Located above the processing chamber, it guides food waste into the grinding zone; it does not grind the waste itself."
     },
     {
       "id": "cutting-chamber",
-      "label": "粉碎腔",
+      "label": "Grinding Chamber",
       "geometry": "cylinder",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#53666C",
-      "function": "包圍轉子並限制廚餘在粉碎區內運動；以局部剖開外殼呈現內部零件。"
+      "function": "It encloses the rotor and confines food waste to the grinding zone; a partial cutaway of the housing reveals the internal components."
     },
     {
       "id": "rotor-shaft",
-      "label": "驅動軸",
+      "label": "Drive Shaft",
       "geometry": "rod",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#AAB5B8",
-      "function": "由下方馬達傳遞旋轉扭矩至刀盤，軸線垂直穿過粉碎腔中央。"
+      "function": "It transmits rotational torque from the motor below to the cutter plate; its axis runs vertically through the center of the grinding chamber."
     },
     {
       "id": "cutter-disc",
-      "label": "旋轉刀盤",
+      "label": "Rotating Cutter Plate",
       "geometry": "disc",
       "position": [
         0,
@@ -93,11 +93,11 @@
         1.25
       ],
       "color": "#D48A3A",
-      "function": "固定於驅動軸並水平旋轉；刀盤上的鈍化示意切削凸齒對廚餘施加剪切與撞擊，使塊料變小。"
+      "function": "Mounted on the drive shaft and rotating horizontally; the blunted, schematic cutting teeth on the plate apply shear and impact to the food waste, reducing the size of the pieces."
     },
     {
       "id": "screen-basket",
-      "label": "穿孔脫水篩籃",
+      "label": "Perforated Dewatering Screen Basket",
       "geometry": "cylinder",
       "position": [
         0,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#4BA6A0",
-      "function": "環繞粉碎腔下部並以穿孔壁分離較大固體與液體；細碎固體留在籃內或隨固體出口排出，液體可穿孔流出。"
+      "function": "It surrounds the lower part of the grinding chamber and uses a perforated wall to separate larger solids from liquid. Fine solids remain in the basket or leave through the solids outlet, while liquid can flow through the perforations."
     },
     {
       "id": "drain-outlet",
-      "label": "液體排出口",
+      "label": "Liquid Outlet",
       "geometry": "pipe",
       "position": [
         1.12,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#45B9C6",
-      "function": "接在篩籃外側的低位排液通道；導出穿過篩孔的水分，不承接未分離的整塊廚餘。"
+      "function": "A low-level drainage channel connected to the outside of the screen basket; it carries away water that passes through the screen openings and does not receive unscreened, intact pieces of food waste."
     },
     {
       "id": "solids-chute",
-      "label": "固體排出槽",
+      "label": "Solids Discharge Chute",
       "geometry": "pipe",
       "position": [
         0,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#B88448",
-      "function": "位於篩籃下方，示意將脫水後仍留在篩籃內的碎固體導向收集端；其排出方式依實際設備設計而異。"
+      "function": "Located below the screen basket, it schematically directs the fragmented solids remaining in the basket after dewatering toward a collection point; the discharge method varies with the actual equipment design."
     },
     {
       "id": "motor",
-      "label": "電動馬達",
+      "label": "Electric Motor",
       "geometry": "cylinder",
       "position": [
         0,
@@ -181,29 +181,29 @@
         0
       ],
       "color": "#536F91",
-      "function": "提供旋轉動力，經驅動軸帶動刀盤；此剖面未指定馬達型式或額定規格。"
+      "function": "It provides rotational power and drives the cutter plate through the drive shaft; this cross-section does not specify the motor type or rated specifications."
     }
   ],
   "energyPath": [
-    "電源供電至電動馬達，電能轉為旋轉機械能。",
-    "馬達輸出扭矩沿驅動軸傳至刀盤，使刀盤在粉碎腔內旋轉。",
-    "進料斗中的廚餘受重力進入粉碎腔；旋轉刀盤對其施加剪切與撞擊，形成較小碎料與混合液。",
-    "碎料與液體到達穿孔脫水篩籃，液體穿孔流向外側並由液體排出口導出，較大固體受孔徑阻隔。",
-    "留在篩籃內的碎固體再由固體排出槽示意導出；此分流及固體排出機制依實際產品配置而異。"
+    "Electrical power is supplied to the motor and converted into rotational mechanical energy.",
+    "The motor’s output torque is transmitted along the drive shaft to the cutter plate, causing it to rotate inside the grinding chamber.",
+    "Food waste in the feed hopper falls into the grinding chamber under gravity. The rotating cutter plate applies shear and impact to it, producing smaller fragments and a liquid mixture.",
+    "The fragments and liquid reach the perforated dewatering screen basket. Liquid flows through the perforations to the outside and is carried away by the liquid outlet, while larger solids are retained by the openings.",
+    "The fragmented solids remaining in the basket are then schematically directed out through the solids discharge chute. This separation and solids discharge mechanism varies with the actual product configuration."
   ],
-  "principle": "此教學剖面以旋轉粉碎和穿孔篩分兩個連續但不同的作用說明廚餘處理：馬達經軸驅動刀盤，刀盤與腔體約束下的剪切、撞擊使廚餘顆粒變小；隨後混合物接觸穿孔篩籃，液體可穿孔排出而較大固體被阻留，因而降低固體含水量。篩籃只負責分離，不會自行把固體中的水「擠乾」；若實際設備另有離心或壓榨機構，本模型並未假定其存在。",
+  "principle": "This instructional cross-section explains food waste processing through two continuous but distinct actions: rotary grinding and perforated screening. The motor drives the cutter plate through the shaft; shear and impact, constrained by the cutter plate and chamber, reduce the size of the food waste particles. The mixture then contacts the perforated screen basket, allowing liquid to drain through the perforations while larger solids are retained, thereby reducing the moisture content of the solids. The screen basket only separates; it does not itself “squeeze” water out of the solids. If an actual device has a separate centrifugal or pressing mechanism, this model does not assume its presence.",
   "animationStages": [
     {
-      "title": "進料",
-      "explanation": "廚餘由進料斗在重力作用下落入粉碎腔；馬達尚未被動畫表現為已切碎物料。",
+      "title": "Feeding",
+      "explanation": "Food waste falls from the feed hopper into the grinding chamber under gravity; the animation does not depict the motor as having already chopped the material.",
       "activeParts": [
         "feed-hopper",
         "cutting-chamber"
       ]
     },
     {
-      "title": "旋轉粉碎",
-      "explanation": "馬達帶動驅動軸與刀盤旋轉，刀盤對腔內廚餘施加剪切與撞擊，將較大塊料變成較小碎料。",
+      "title": "Rotary Grinding",
+      "explanation": "The motor rotates the drive shaft and cutter plate. The cutter plate applies shear and impact to the food waste in the chamber, reducing larger pieces to smaller fragments.",
       "activeParts": [
         "motor",
         "rotor-shaft",
@@ -212,8 +212,8 @@
       ]
     },
     {
-      "title": "篩分脫水",
-      "explanation": "粉碎後的固液混合物到達穿孔篩籃；液體穿過篩孔流向外側排液口，較大固體留在籃內。此處呈現分離，不暗示篩籃本身施加壓榨力。",
+      "title": "Screening and Dewatering",
+      "explanation": "The ground solid-liquid mixture reaches the perforated screen basket. Liquid passes through the screen openings and flows outward to the liquid outlet, while larger solids remain in the basket. This depicts separation and does not imply that the basket itself applies pressing force.",
       "activeParts": [
         "cutter-disc",
         "screen-basket",
@@ -221,8 +221,8 @@
       ]
     },
     {
-      "title": "分流排出",
-      "explanation": "分離出的液體沿液體排出口離開，篩籃內的脫水碎固體則由固體排出槽示意導出，完成一輪處理。",
+      "title": "Separate Discharge Paths",
+      "explanation": "The separated liquid leaves through the liquid outlet, while the dewatered fragmented solids in the screen basket are schematically directed out through the solids discharge chute, completing one processing cycle.",
       "activeParts": [
         "screen-basket",
         "drain-outlet",
@@ -287,165 +287,165 @@
     "motor"
   ],
   "learningObjectives": [
-    "辨認進料斗、粉碎腔、刀盤與驅動軸各自功能，並說明馬達如何把旋轉動力傳至刀盤。",
-    "依序描述廚餘由進料、剪切粉碎到穿孔篩分與兩路排出的因果流程。",
-    "區分粉碎造成顆粒變小與篩分造成固液分流，並指出本模型沒有假設篩籃具備壓榨功能。"
+    "Identify the functions of the feed hopper, grinding chamber, cutter plate, and drive shaft, and explain how the motor transmits rotational power to the cutter plate.",
+    "Describe in sequence the causal process from feeding food waste through shear grinding and perforated screening to discharge along two paths.",
+    "Distinguish particle-size reduction by grinding from solid-liquid separation by screening, and note that this model does not assume the screen basket has a pressing function."
   ],
-  "studyQuestion": "若刀盤能正常旋轉但穿孔篩籃的孔被堵住，粉碎與固液分流各會如何受影響？請根據零件功能說明液體與碎固體可能的去向。",
-  "caveat": "本件為概念工程模型，以常見的旋轉粉碎及穿孔篩分原理組成教學剖面，並非特定已上市廚餘處理機的實物或尺寸複製。不同產品可能採不同刀具、脫水方式、排料路徑或控制配置；本模型未主張所有家用設備皆有獨立固體排出槽，也未將離心、加熱或壓榨機制當作既定事實。",
+  "studyQuestion": "If the cutter plate can rotate normally but the perforations in the screen basket are blocked, how would grinding and solid-liquid separation each be affected? Based on the functions of the components, explain where the liquid and fragmented solids might go.",
+  "caveat": "This is a conceptual engineering model that presents an instructional cross-section based on common rotary grinding and perforated screening principles; it is not a physical or dimensional replica of a specific commercially available food waste processor. Different products may use different cutting tools, dewatering methods, discharge paths, or control configurations. This model does not claim that all household devices have a separate solids discharge chute, nor does it assume that centrifugal, heating, or pressing mechanisms are present.",
   "mathCourse": {
     "id": "2-5",
-    "title": "廚餘處理機",
+    "title": "Food Waste Disposer",
     "equations": [
       {
-        "name": "刀盤旋轉功率與扭矩關係",
+        "name": "Relationship Between Rotating Blade-Disc Power and Torque",
         "equation": "P = τω",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "傳至旋轉刀盤的機械功率",
+            "meaning": "Mechanical power transmitted to the rotating blade disc",
             "unit": "W"
           },
           {
             "symbol": "τ",
-            "meaning": "驅動軸傳遞的扭矩",
+            "meaning": "Torque transmitted by the drive shaft",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "刀盤角速度",
+            "meaning": "Angular velocity of the blade disc",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "適用於軸上扭矩與角速度可定義的旋轉傳動；此式是軸端機械功率關係，不等同馬達輸入電功率，忽略或另行計入軸承、傳動與馬達損失。廚餘切削負載若隨時間變化，τ與ω應使用同一時刻的值。",
+        "assumptions": "Applies to rotating drives for which shaft torque and angular velocity can be defined; this is a shaft-end mechanical power relationship and is not equivalent to the motor's electrical input power. Bearing, transmission, and motor losses are neglected or must be accounted for separately. If the food-waste cutting load varies over time, τ and ω should be values from the same instant.",
         "workedExample": {
-          "question": "假設某教學計算情境中刀盤軸扭矩為 0.80 N·m、角速度為 12 rad/s，軸端機械功率是多少？",
+          "question": "In a hypothetical instructional calculation, the blade-disc shaft torque is 0.80 N·m and its angular velocity is 12 rad/s. What is the shaft-end mechanical power?",
           "steps": [
-            "使用 P = τω，將數值代入：P = 0.80 N·m × 12 rad/s。",
-            "計算得 P = 9.6 N·m·rad/s；弧度為無因次，因此單位為 W。"
+            "Use P = τω and substitute the values: P = 0.80 N·m × 12 rad/s.",
+            "The calculation gives P = 9.6 N·m·rad/s; radians are dimensionless, so the unit is W."
           ],
-          "answer": "軸端機械功率為 9.6 W；此為自訂示例值，不代表任何實機規格。"
+          "answer": "The shaft-end mechanical power is 9.6 W; this is a made-up example value and does not represent the specifications of any actual machine."
         }
       },
       {
-        "name": "穿孔篩籃的達西定律近似",
-        "equation": "Q = GΔp，其中 G = kA／(μL)",
+        "name": "Darcy's Law Approximation for a Perforated Screen Basket",
+        "equation": "Q = GΔp, where G = kA/(μL)",
         "variables": [
           {
             "symbol": "Q",
-            "meaning": "穿過篩籃等效多孔層的液體體積流率",
+            "meaning": "Volumetric flow rate of liquid through the equivalent porous layer of the screen basket",
             "unit": "m³/s"
           },
           {
             "symbol": "Δp",
-            "meaning": "篩籃兩側壓力差",
+            "meaning": "Pressure difference across the screen basket",
             "unit": "Pa"
           },
           {
             "symbol": "G",
-            "meaning": "由滲透率、有效面積、黏度及等效厚度合併而成的導流係數",
+            "meaning": "Conductance coefficient combining permeability, effective area, viscosity, and equivalent thickness",
             "unit": "m³/(s·Pa)"
           }
         ],
-        "assumptions": "此式只作穿孔篩籃的等效多孔介質、穩態層流近似；假設液體近似牛頓流體且k、μ、A、L固定。實際篩孔是離散孔洞，固體顆粒、堵塞、自由液面、非穩態流及複雜流道會使等效滲透率改變；若兩側沒有壓力差，不能據此推論出顯著流量。本模型不代表篩籃會施加壓榨力。",
+        "assumptions": "This equation is only a steady laminar-flow approximation for a perforated screen basket treated as an equivalent porous medium; it assumes that the liquid is approximately Newtonian and that k, μ, A, and L are fixed. Actual screen openings are discrete holes, and solid particles, clogging, a free surface, unsteady flow, and complex flow paths can change the equivalent permeability. If there is no pressure difference across the two sides, a significant flow rate cannot be inferred from this equation. This model does not imply that the screen basket applies a pressing force.",
         "workedExample": {
-          "question": "在一組自訂的理想化篩籃示例中，合併導流係數 G = 7.5×10⁻⁷ m³/(s·Pa)，兩側壓力差 Δp = 120 Pa，求液體流率 Q。",
+          "question": "In a made-up, idealized screen-basket example, the combined conductance coefficient is G = 7.5×10⁻⁷ m³/(s·Pa), and the pressure difference across the two sides is Δp = 120 Pa. Find the liquid flow rate Q.",
           "steps": [
-            "代入 Q = GΔp：Q = (7.5×10⁻⁷ m³/(s·Pa))(120 Pa)。",
-            "計算得 Q = 9.0×10⁻⁵ m³/s，且 Pa 約去後量綱為 m³/s。"
+            "Substitute into Q = GΔp: Q = (7.5×10⁻⁷ m³/(s·Pa))(120 Pa).",
+            "The calculation gives Q = 9.0×10⁻⁵ m³/s, and after Pa cancels, the dimension is m³/s."
           ],
-          "answer": "理想化穩態估算流率為 9.0×10⁻⁵ m³/s；這是示例模型結果，不是設備性能宣稱。"
+          "answer": "The idealized steady-state estimated flow rate is 9.0×10⁻⁵ m³/s; this is the result of an example model, not a claim about equipment performance."
         }
       },
       {
-        "name": "固液分流的質量守恆",
-        "equation": "ṁ進 = ṁ固 + ṁ液 + dM系統／dt",
+        "name": "Mass Conservation for Solid-Liquid Separation",
+        "equation": "ṁ_in = ṁ_solid + ṁ_liquid + dM_system/dt",
         "variables": [
           {
-            "symbol": "ṁ進",
-            "meaning": "進入粉碎與篩分控制體的總質量流率",
+            "symbol": "ṁ_in",
+            "meaning": "Total mass flow rate entering the grinding and screening control volume",
             "unit": "kg/s"
           },
           {
-            "symbol": "ṁ固",
-            "meaning": "由固體路徑排出的質量流率",
+            "symbol": "ṁ_solid",
+            "meaning": "Mass flow rate discharged through the solids path",
             "unit": "kg/s"
           },
           {
-            "symbol": "ṁ液",
-            "meaning": "由液體排出口排出的質量流率",
+            "symbol": "ṁ_liquid",
+            "meaning": "Mass flow rate discharged through the liquid outlet",
             "unit": "kg/s"
           },
           {
-            "symbol": "M系統",
-            "meaning": "控制體內累積的物料質量",
+            "symbol": "M_system",
+            "meaning": "Mass of material accumulated within the control volume",
             "unit": "kg"
           },
           {
             "symbol": "t",
-            "meaning": "時間",
+            "meaning": "Time",
             "unit": "s"
           }
         ],
-        "assumptions": "適用於選定的控制體，且應把所有進出質量流及累積量納入；忽略蒸發、飛濺等未建模支流時，穩態才可簡化為ṁ進 = ṁ固 + ṁ液。粉碎只改變粒徑而不會憑空消滅質量；篩分的分配比例取決於物料與篩孔，不可將全部進料都當成液體或固體出口。",
+        "assumptions": "Applies to a selected control volume, and all incoming and outgoing mass flows and accumulation must be included. If unmodeled side streams such as evaporation and splashing are neglected, the steady-state balance can be simplified to ṁ_in = ṁ_solid + ṁ_liquid. Grinding changes particle size but does not make mass disappear; the partitioning during screening depends on the material and the screen openings, so the entire feed must not be treated as either liquid or solids discharge.",
         "workedExample": {
-          "question": "一個自訂穩態教學例中，進料平均質量流率為 0.030 kg/s，液體排出為 0.012 kg/s，忽略其他支流與系統累積，固體排出流率為多少？",
+          "question": "In a made-up steady-state instructional example, the average feed mass flow rate is 0.030 kg/s and the liquid discharge is 0.012 kg/s. Neglecting other side streams and system accumulation, what is the solids discharge flow rate?",
           "steps": [
-            "穩態時 dM系統／dt = 0，因此 ṁ固 = ṁ進 − ṁ液。",
-            "代入得 ṁ固 = 0.030 kg/s − 0.012 kg/s = 0.018 kg/s。"
+            "At steady state, dM_system/dt = 0, so ṁ_solid = ṁ_in − ṁ_liquid.",
+            "Substituting gives ṁ_solid = 0.030 kg/s − 0.012 kg/s = 0.018 kg/s."
           ],
-          "answer": "固體排出質量流率為 0.018 kg/s；示例僅用於質量守恆練習。"
+          "answer": "The solids discharge mass flow rate is 0.018 kg/s; this example is for practicing mass conservation only."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依序指出進料斗、粉碎腔、旋轉刀盤、穿孔篩籃與兩個出口，並用觀察說明它們各自做什麼。",
-        "prerequisites": "能辨認固體與液體，並理解馬達通電後可以帶動物體轉動。",
-        "lesson": "廚餘先由進料斗落入粉碎腔，馬達透過驅動軸讓刀盤旋轉，刀盤的凸齒使塊料變小。之後混合物接觸穿孔篩籃，液體可穿孔流向液體排出口，較大的固體則可能留在籃內再導向固體排出槽。篩籃負責分開固液，不等於把固體壓乾。",
-        "activity": "用乾淨的大孔與小孔篩網、不同尺寸的紙片和水滴作安全桌上模型，先預測哪些會通過，再記錄固體與液體路徑；不操作真實刀盤或通電機器。",
-        "challenge": "若篩孔被紙屑遮住，指出粉碎仍可能發生但液體分流會受阻，並畫出兩種物料的可能去向。"
+        "level": "Elementary School",
+        "objective": "Can identify the feed hopper, grinding chamber, rotating blade disc, perforated screen basket, and two outlets in sequence, and use observations to explain what each part does.",
+        "prerequisites": "Can distinguish solids from liquids and understand that an energized motor can cause an object to rotate.",
+        "lesson": "Food waste first falls from the feed hopper into the grinding chamber. The motor turns the blade disc through the drive shaft, and the disc's protruding teeth break the material into smaller pieces. The mixture then contacts the perforated screen basket. Liquid can flow through the holes to the liquid outlet, while larger solid pieces may remain in the basket and then be directed to the solids discharge chute. The screen basket separates solids from liquids; it does not press the solids dry.",
+        "activity": "Use clean screens with large and small openings, paper pieces of different sizes, and drops of water to make a safe tabletop model. First predict what will pass through, then record the paths of the solids and liquid. Do not operate a real blade disc or an energized machine.",
+        "challenge": "If paper scraps cover the screen openings, explain that grinding may still occur but liquid separation will be impeded, and draw the possible paths of the two types of material."
       },
       {
-        "level": "國中",
-        "objective": "能以比例和單位代入旋轉功率式，並以質量流率守恆檢查固液分流。",
-        "prerequisites": "理解乘除比例、基本單位換算、質量與每秒流率的意義，並已熟悉機械能由馬達傳至軸的概念。",
-        "lesson": "刀盤軸端的機械功率可用 P = τω 估算：扭矩或角速度增加時，在另一量不變的條件下功率按比例增加。穿孔篩籃可用簡化的達西關係理解，壓力差或有效面積增加會提高理想液流，黏度或流動厚度增加則會降低它。穩態時進料質量流率等於固體與液體排出流率之和。",
-        "activity": "使用公式中的自訂數據分別計算軸端功率與固體排出流率，將單位寫在每一步，並比較把扭矩加倍或液體流率改變後的比例結果。",
-        "challenge": "若計算得出的液體流率增加但篩孔已堵塞，解釋為何理想比例模型不再可靠，並指出需要重新估計哪個等效參數。"
+        "level": "Middle School",
+        "objective": "Can substitute ratios and units into the rotational power equation and use mass-flow conservation to check solid-liquid separation.",
+        "prerequisites": "Understands multiplication and division of ratios, basic unit conversions, the meaning of mass and flow rate per second, and the concept that mechanical energy is transmitted from a motor to a shaft.",
+        "lesson": "Mechanical power at the blade-disc shaft end can be estimated using P = τω: if torque or angular velocity increases, power increases proportionally when the other quantity is held constant. A perforated screen basket can be understood using a simplified Darcy relationship: increasing the pressure difference or effective area increases the ideal liquid flow, while increasing viscosity or flow-path thickness decreases it. At steady state, the feed mass flow rate equals the sum of the solids and liquid discharge flow rates.",
+        "activity": "Use the made-up data in the equations to calculate shaft-end power and solids discharge flow rate separately. Write the units at each step, and compare the proportional results when torque is doubled or the liquid flow rate changes.",
+        "challenge": "If the calculated liquid flow rate increases even though the screen openings are clogged, explain why the ideal proportional model is no longer reliable and identify which equivalent parameter needs to be re-estimated."
       },
       {
-        "level": "高中",
-        "objective": "能以代數重排三個模型、繪製變數關係圖，並辨識篩分堵塞造成的非理想偏差。",
-        "prerequisites": "具備代數式重排、線性圖表判讀、科學記號與基本量綱檢查能力。",
-        "lesson": "由 P = τω 可解出 τ = P／ω，並在固定扭矩時預測功率對角速度的線性圖形。達西近似在其他量固定時表示 Q 與 k、A、Δp 成正比，與 μ、L 成反比。質量守恆則可用時間序列檢查系統是否穩態；若出口總量短暫小於進料，差額代表可能有物料累積，而非質量消失。",
-        "activity": "用試算表建立自訂參數表，分別繪製P對ω及Q對Δp的圖，並用進料、液流與固流資料計算每個時間區間的累積量。",
-        "challenge": "假設篩籃逐漸堵塞，提出k隨時間下降的圖形假設，並說明單次流量測量不足以區分堵塞與壓力差變化。"
+        "level": "High School",
+        "objective": "Can rearrange the three models algebraically, plot relationships between variables, and identify non-ideal deviations caused by screen clogging.",
+        "prerequisites": "Can rearrange algebraic expressions, interpret linear graphs, use scientific notation, and perform basic dimensional checks.",
+        "lesson": "From P = τω, solve for τ = P/ω, and predict a linear plot of power versus angular velocity when torque is fixed. The Darcy approximation indicates that, with other quantities held constant, Q is proportional to k, A, and Δp, and inversely proportional to μ and L. Mass conservation can be used to check whether the system is at steady state over time; if the total outlet flow is briefly less than the feed flow, the difference indicates possible material accumulation rather than mass disappearing.",
+        "activity": "Use a spreadsheet to create a table of made-up parameters, plot P against ω and Q against Δp separately, and use feed, liquid-flow, and solids-flow data to calculate the accumulation in each time interval.",
+        "challenge": "Assume the screen basket gradually clogs, propose a graph showing k decreasing over time, and explain why a single flow-rate measurement is insufficient to distinguish clogging from a change in pressure difference."
       },
       {
-        "level": "大學",
-        "objective": "能以角速度與扭矩向量觀念、控制體守恆及微分模型描述粉碎與篩分的耦合流程。",
-        "prerequisites": "具備微積分、向量與力矩、流體黏度、控制體質量平衡及基本實驗誤差概念。",
-        "lesson": "馬達—驅動軸—刀盤可建立旋轉功率與負載模型，當負載扭矩改變時，功率與角速度必須在同一時刻配對評估。對篩籃可將達西式視為均質多孔介質近似，並與 dM系統／dt = ṁ進 − ṁ固 − ṁ液 的動態質量平衡聯立。該近似不描述粒子切削破碎的微觀過程，也不應把篩籃假定為壓濾機。",
-        "activity": "以安全的非旋轉桌上篩分裝置收集時間—質量資料，估算液流率與系統累積率，再用所給自訂扭矩和角速度計算假想刀盤軸功率，將量測模型與概念剖面對照。",
-        "challenge": "建立一個包含進料延遲、篩孔阻力及出口累積的簡化常微分方程，並指出哪些狀態量可直接量測、哪些只能估算。"
+        "level": "University",
+        "objective": "Can describe the coupled grinding and screening process using angular-velocity and torque vectors, control-volume conservation, and differential models.",
+        "prerequisites": "Has a foundation in calculus, vectors and moments, fluid viscosity, control-volume mass balances, and basic experimental error.",
+        "lesson": "A motor-drive shaft-blade disc system can be modeled in terms of rotational power and load. When the load torque changes, power and angular velocity must be evaluated as a pair at the same instant. For the screen basket, the Darcy equation can be treated as a homogeneous porous-medium approximation and coupled with the dynamic mass balance dM_system/dt = ṁ_in − ṁ_solid − ṁ_liquid. This approximation does not describe the microscopic process of particle cutting and breakage, and the screen basket should not be assumed to be a filter press.",
+        "activity": "Use a safe, non-rotating tabletop screening apparatus to collect time-mass data and estimate liquid flow rate and system accumulation rate. Then calculate the hypothetical blade-disc shaft power using the given made-up torque and angular velocity, and compare the measurement model with a conceptual cross-section.",
+        "challenge": "Develop a simplified ordinary differential equation that includes feed delay, screen-opening resistance, and outlet accumulation, and identify which state variables can be measured directly and which can only be estimated."
       },
       {
-        "level": "研究所",
-        "objective": "能用無因次分析、數值方法與系統辨識檢驗旋轉粉碎—篩分簡化模型的可辨識性與適用範圍。",
-        "prerequisites": "具備流體力學、數值計算、實驗設計、參數估計與誤差傳播的基礎。",
-        "lesson": "可用雷諾數等無因次量判斷液流慣性與黏性效應的相對重要性，但離散篩孔與固體堵塞仍需額外表徵。把等效滲透率寫成隨固體負載變動的狀態參數，再用質量平衡的數值積分評估暫態累積。系統辨識時應檢查輸入激勵是否足以分辨壓差變動、堵塞與物料性質改變造成的相似流量響應。",
-        "activity": "對一組明確標註為教學模擬的壓差—流量—時間資料，以最小平方法估計等效k，執行殘差檢查與參數敏感度分析，並比較固定k和時變k兩種模型。",
-        "challenge": "設計能區分篩孔堵塞與進料含水比例改變的量測方案，列出觀測量、校正方法、辨識限制及可能的模型失配。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to examine the identifiability and range of applicability of a simplified rotating grinding-and-screening model.",
+        "prerequisites": "Has a foundation in fluid mechanics, numerical computation, experimental design, parameter estimation, and error propagation.",
+        "lesson": "Dimensionless quantities such as the Reynolds number can be used to judge the relative importance of inertial and viscous effects in liquid flow, but discrete screen openings and solids clogging still require additional characterization. Express equivalent permeability as a state parameter that varies with solids loading, then use numerical integration of the mass balance to evaluate transient accumulation. In system identification, check whether the input excitation is sufficient to distinguish similar flow-rate responses caused by changes in pressure difference, clogging, and material properties.",
+        "activity": "For a dataset of pressure difference, flow rate, and time explicitly labeled as an instructional simulation, estimate equivalent k using least squares, perform residual checks and parameter sensitivity analysis, and compare models with fixed k and time-varying k.",
+        "challenge": "Design a measurement plan that can distinguish screen-opening clogging from a change in the feed's moisture content. List the observable quantities, calibration methods, identification limitations, and possible model mismatch."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的廚餘粉碎與穿孔篩分研究問題，建立可反駁模型，並量化實驗不確定度與外推限制。",
-        "prerequisites": "具備旋轉機械、兩相／多相流、統計推論與研究倫理所需的專業基礎，並能區分概念模型與實機證據。",
-        "lesson": "可延伸研究旋轉切削負載、顆粒尺寸分布與篩籃有效滲透率如何共同影響固液分流，但應將粉碎與分離機制分開建模後再檢驗耦合。研究者可比較離散孔隙模型、等效多孔介質模型及資料驅動替代模型，明確報告尺度、邊界條件與可辨識參數。任何由概念模型推得的結果都需經獨立實驗驗證，並傳播扭矩、流率、質量與壓差的量測不確定度。",
-        "activity": "提出一項可在非臨床、非特定產品條件下驗證的研究假說，預先規劃重複試驗、感測器校正、誤差傳播、模型比較及可重現資料紀錄。",
-        "challenge": "比較至少兩種可延伸研究方向，例如顆粒粒徑分布對篩分的影響，或堵塞狀態的線上辨識；說明各方向可否由實驗否證、主要不確定度與避免過度外推的界線。"
+        "level": "Doctoral Level",
+        "objective": "Formulate testable research questions about food-waste grinding and perforated-screen separation, establish falsifiable models, and quantify experimental uncertainty and limits on extrapolation.",
+        "prerequisites": "Demonstrate the professional foundation required in rotating machinery, two-phase/multiphase flow, statistical inference, and research ethics, and distinguish conceptual models from evidence from actual equipment.",
+        "lesson": "Extend the research to examine how rotary cutting loads, particle size distribution, and the screen basket’s effective permeability jointly affect solid–liquid separation, while modeling the grinding and separation mechanisms separately before testing their coupling. Researchers may compare discrete-pore models, equivalent porous-medium models, and data-driven surrogate models, and clearly report the scale, boundary conditions, and identifiable parameters. Any results derived from conceptual models must be validated through independent experiments, and measurement uncertainties in torque, flow rate, mass, and pressure difference must be propagated.",
+        "activity": "Propose a research hypothesis that can be tested under non-clinical conditions and without reference to a specific product, and plan in advance for repeated trials, sensor calibration, error propagation, model comparison, and reproducible data recording.",
+        "challenge": "Compare at least two potential research directions, such as the effect of particle size distribution on screening or online identification of clogging conditions. Explain whether each direction can be experimentally falsified, its main uncertainties, and the boundaries needed to avoid over-extrapolation."
       }
     ]
   }

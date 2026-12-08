@@ -1,114 +1,166 @@
 {
   "id": "10-5",
-  "title": "發酵動力",
+  "title": "Fermentation Dynamics",
   "equations": [
     {
-      "name": "生物氣理想氣體狀態方程",
+      "name": "Ideal Gas Law for Biogas",
       "equation": "pV = nRT",
       "variables": [
-        { "symbol": "p", "meaning": "生物氣的絕對壓力", "unit": "Pa" },
-        { "symbol": "V", "meaning": "氣體所佔體積", "unit": "m³" },
-        { "symbol": "n", "meaning": "氣體物質的量", "unit": "mol" },
-        { "symbol": "T", "meaning": "絕對溫度", "unit": "K" },
-        { "symbol": "R", "meaning": "理想氣體常數，取 8.314", "unit": "J·mol⁻¹·K⁻¹" }
+        {
+          "symbol": "p",
+          "meaning": "Absolute Pressure of Biogas",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "V",
+          "meaning": "Volume Occupied by the Gas",
+          "unit": "m³"
+        },
+        {
+          "symbol": "n",
+          "meaning": "Amount of Gas",
+          "unit": "mol"
+        },
+        {
+          "symbol": "T",
+          "meaning": "Absolute Temperature",
+          "unit": "K"
+        },
+        {
+          "symbol": "R",
+          "meaning": "Ideal gas constant, taken as 8.314",
+          "unit": "J·mol⁻¹·K⁻¹"
+        }
       ],
-      "assumptions": "適合把集氣管或低壓儲氣囊內的生物氣近似為均勻理想氣體，且使用絕對壓力與絕對溫度；高壓、強非理想性、明顯溫度梯度或氣體組成變動時需採更適切的狀態模型。",
+      "assumptions": "This is suitable for approximating biogas in a gas-collection pipe or low-pressure gas holder as a uniform ideal gas, using absolute pressure and absolute temperature. A more appropriate state model is needed at high pressure, under strongly non-ideal conditions, with significant temperature gradients, or when the gas composition varies.",
       "workedExample": {
-        "question": "教學情境假設一份氣體在 300 K、1.05×10⁵ Pa 下佔 0.024 m³，估算其物質的量。",
+        "question": "In a teaching example, assume a quantity of gas occupies 0.024 m³ at 300 K and 1.05×10⁵ Pa. Estimate the amount of gas.",
         "steps": [
-          "由 pV=nRT 得 n=pV/(RT)。",
-          "代入 n=(1.05×10⁵ Pa×0.024 m³)/(8.314 J·mol⁻¹·K⁻¹×300 K)=2.400×10³ J/(2494.2 J·mol⁻¹)≈0.962 mol。"
+          "From pV=nRT, n=pV/(RT).",
+          "Substituting gives n=(1.05×10⁵ Pa×0.024 m³)/(8.314 J·mol⁻¹·K⁻¹×300 K)=2.400×10³ J/(2494.2 J·mol⁻¹)≈0.962 mol."
         ],
-        "answer": "約 0.962 mol；此為自行設定的理想氣體教學例，不代表特定設備的實際儲氣量。"
+        "answer": "Approximately 0.962 mol; this is a self-designed ideal-gas teaching example and does not represent the actual gas-storage amount of any particular equipment."
       }
     },
     {
-      "name": "低壓儲氣囊氣體物質量收支",
+      "name": "Gas Mole Balance in a Low-Pressure Gas Holder",
       "equation": "dnₛ/dt = ṅᵢₙ − ṅₒᵤₜ",
       "variables": [
-        { "symbol": "nₛ", "meaning": "儲氣囊內氣體物質的量", "unit": "mol" },
-        { "symbol": "t", "meaning": "時間", "unit": "s" },
-        { "symbol": "ṅᵢₙ", "meaning": "進入儲氣囊的氣體莫耳流率", "unit": "mol·s⁻¹" },
-        { "symbol": "ṅₒᵤₜ", "meaning": "離開儲氣囊供後段使用的氣體莫耳流率", "unit": "mol·s⁻¹" }
+        {
+          "symbol": "nₛ",
+          "meaning": "Amount of Gas in the Gas Holder",
+          "unit": "mol"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Time",
+          "unit": "s"
+        },
+        {
+          "symbol": "ṅᵢₙ",
+          "meaning": "Molar flow rate of gas entering the gas holder",
+          "unit": "mol·s⁻¹"
+        },
+        {
+          "symbol": "ṅₒᵤₜ",
+          "meaning": "Molar flow rate of gas leaving the gas holder for downstream use",
+          "unit": "mol·s⁻¹"
+        }
       ],
-      "assumptions": "把儲氣囊視為充分混合的單一控制體，忽略洩漏、反應與量測延遲；流率需以一致的莫耳基準表示。真實系統若有洩漏、氣體成分分離、壓力限制或安全控制，須增加相應項目，且此式不是操作或設計指引。",
+      "assumptions": "Treat the gas holder as a single, well-mixed control volume, and neglect leakage, reactions, and measurement delays; flow rates must use a consistent molar basis. For a real system with leakage, gas-component separation, pressure limits, or safety controls, add the corresponding terms. This equation is not an operating or design guide.",
       "workedExample": {
-        "question": "假設一段 600 s 的教學時間內，進氣率固定為 0.020 mol·s⁻¹，出氣率固定為 0.014 mol·s⁻¹；若開始時為 1.50 mol，忽略其他收支，求結束時的氣量。",
+        "question": "Assume that during a 600 s teaching interval, the inlet flow rate is constant at 0.020 mol·s⁻¹ and the outlet flow rate is constant at 0.014 mol·s⁻¹. If the initial amount is 1.50 mol, find the amount of gas at the end, neglecting other inputs and outputs.",
         "steps": [
-          "淨累積率為 0.020−0.014=0.006 mol·s⁻¹。",
-          "累積量為 0.006 mol·s⁻¹×600 s=3.60 mol；故末態為 1.50+3.60=5.10 mol。"
+          "The net accumulation rate is 0.020−0.014=0.006 mol·s⁻¹.",
+          "The accumulated amount is 0.006 mol·s⁻¹×600 s=3.60 mol; therefore, the final amount is 1.50+3.60=5.10 mol."
         ],
-        "answer": "儲氣囊內為 5.10 mol。流率與初始量均為假設值，僅用來說明供需緩衝。"
+        "answer": "There are 5.10 mol in the gas holder. The flow rates and initial amount are assumed values used only to illustrate supply-demand buffering."
       }
     },
     {
-      "name": "甲烷燃燒可用熱量的理想化估算",
+      "name": "Idealized Estimate of Usable Heat from Methane Combustion",
       "equation": "Qᵤ = η n꜀ ΔH꜀",
       "variables": [
-        { "symbol": "Qᵤ", "meaning": "轉移至指定用途的熱量", "unit": "J" },
-        { "symbol": "η", "meaning": "所考慮系統的熱利用比例，介於 0 與 1", "unit": "1" },
-        { "symbol": "n꜀", "meaning": "燃燒的甲烷物質的量", "unit": "mol" },
-        { "symbol": "ΔH꜀", "meaning": "每莫耳甲烷燃燒釋放的能量大小（本例自行假設）", "unit": "J·mol⁻¹" }
+        {
+          "symbol": "Qᵤ",
+          "meaning": "Heat transferred to the intended use",
+          "unit": "J"
+        },
+        {
+          "symbol": "η",
+          "meaning": "Fraction of heat utilized by the system under consideration, between 0 and 1",
+          "unit": "1"
+        },
+        {
+          "symbol": "n꜀",
+          "meaning": "Amount of methane combusted",
+          "unit": "mol"
+        },
+        {
+          "symbol": "ΔH꜀",
+          "meaning": "Energy released per mole of methane combusted (assumed for this example)",
+          "unit": "J·mol⁻¹"
+        }
       ],
-      "assumptions": "適用於把燃料視作甲烷、燃燒完全且以單一平均熱利用比例估算的能量核算；真實生物氣含二氧化碳、水氣及可能雜質，甲烷比例、燃燒狀態與設備熱損會改變結果。方程只描述熱能估算，不可推論發電量；發電還需另有轉換設備。",
+      "assumptions": "This applies to an energy balance that treats the fuel as methane, assumes complete combustion, and estimates using a single average heat-utilization fraction. Real biogas contains carbon dioxide, water vapor, and possibly impurities; the methane fraction, combustion conditions, and equipment heat losses will affect the result. The equation describes only an estimate of thermal energy and cannot be used to infer electricity generation; electricity generation requires additional conversion equipment.",
       "workedExample": {
-        "question": "假設某教學情境取 n꜀=0.80 mol、ΔH꜀=8.0×10⁵ J·mol⁻¹、η=0.60，估算有用熱量。",
+        "question": "Assume a teaching scenario with n꜀=0.80 mol, ΔH꜀=8.0×10⁵ J·mol⁻¹, and η=0.60. Estimate the useful heat.",
         "steps": [
-          "代入 Qᵤ=ηn꜀ΔH꜀。",
-          "Qᵤ=0.60×0.80 mol×8.0×10⁵ J·mol⁻¹=3.84×10⁵ J。"
+          "Substitute into Qᵤ=ηn꜀ΔH꜀.",
+          "Qᵤ=0.60×0.80 mol×8.0×10⁵ J·mol⁻¹=3.84×10⁵ J."
         ],
-        "answer": "3.84×10⁵ J（384 kJ）。各數值為明確設定的教學假設，並非任何實機性能或生物氣熱值宣稱。"
+        "answer": "3.84×10⁵ J (384 kJ). All values are explicitly defined teaching assumptions, not claims about the performance of any actual equipment or the heating value of biogas."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能用觀察描述有機料進入密閉槽後，氣體走集氣管、液體走出料管，並指出攪拌只幫助混合。",
-      "prerequisites": "知道物質可有液體與氣體等不同狀態，並能辨認簡單管線與容器。",
-      "lesson": "觀察模型中的進料管、厭氧消化槽、攪拌器與消化液出料管，追蹤有機漿料的去向。接著沿槽頂集氣管找出氣體通過淨化器、進入儲氣囊，再送往熱能利用器的路徑。用箭頭表示物質流，辨別攪拌器是輔助設備而不是產氣或產能來源。",
-      "activity": "用不同顏色箭頭在簡圖標出進料、消化液、生物氣三條路徑，並口述氣體與液體在哪裡分流。",
-      "challenge": "若儲氣囊出口暫時不通，指出哪一段氣體路徑受到阻礙，並說明攪拌器是否因此直接供熱。"
+      "level": "Elementary School",
+      "objective": "Can describe through observation that after organic material enters a sealed tank, gas flows through the gas-collection pipe and liquid flows through the outlet pipe, and can point out that mixing only helps with blending.",
+      "prerequisites": "Knows that matter can exist in different states, such as liquid and gas, and can identify simple pipes and containers.",
+      "lesson": "Observe the model's feed pipe, anaerobic digester, mixer, and digestate outlet pipe, and trace where the organic slurry goes. Then follow the gas-collection pipe at the top of the tank to identify the route by which gas passes through the purifier, enters the gas holder, and is sent to the thermal energy utilization unit. Use arrows to show material flows, and distinguish the mixer as auxiliary equipment rather than a source of gas or energy.",
+      "activity": "Use arrows in different colors on a simple diagram to mark the three pathways for feed, digestate, and biogas, and verbally describe where the gas and liquid separate.",
+      "challenge": "If the gas-holder outlet is temporarily blocked, identify which part of the gas pathway is obstructed and explain whether the mixer directly supplies heat as a result."
     },
     {
-      "level": "國中",
-      "objective": "能以比例關係理解儲氣收支與甲烷能量估算，並正確代入帶單位的簡單數值。",
-      "prerequisites": "能進行小數乘除、讀取流程圖，並理解流率是單位時間的量。",
-      "lesson": "以 ṅᵢₙ−ṅₒᵤₜ 說明儲氣囊內氣體增加或減少的方向，觀察相同淨流率持續越久，累積改變越大。練習以 Qᵤ=ηn꜀ΔH꜀ 進行單位換算，理解燃燒甲烷所含化學能可轉成熱，但淨化與儲存本身不會創造能量。",
-      "activity": "給定自訂的進出氣莫耳流率和時間，計算儲氣量改變，再以自訂甲烷量與熱利用比例計算熱量。",
-      "challenge": "比較進氣率大於與小於出氣率的兩種情境，畫出氣量隨時間增加或減少的示意圖並解釋斜率。"
+      "level": "Middle School",
+      "objective": "Can understand gas-storage balances and methane-energy estimates through proportional relationships, and correctly substitute simple numerical values with units.",
+      "prerequisites": "Can perform decimal multiplication and division, read process diagrams, and understand that flow rate is an amount per unit time.",
+      "lesson": "Use ṅᵢₙ−ṅₒᵤₜ to describe whether the amount of gas in the gas holder increases or decreases, and observe that the longer the same net flow rate continues, the greater the accumulated change. Practice unit conversions using Qᵤ=ηn꜀ΔH꜀, and understand that the chemical energy in methane can be converted to heat through combustion, but purification and storage do not themselves create energy.",
+      "activity": "Given custom molar flow rates into and out of the gas holder and a time interval, calculate the change in stored gas, then calculate heat using a custom methane amount and heat-utilization fraction.",
+      "challenge": "Compare two scenarios in which the inlet flow rate is greater than or less than the outlet flow rate. Sketch a graph showing the amount of gas increasing or decreasing over time, and explain the slope."
     },
     {
-      "level": "高中",
-      "objective": "能整理理想氣體方程與儲氣收支的代數形式，繪製變數關係圖並檢查量綱。",
-      "prerequisites": "熟悉代數移項、比例圖、莫耳概念、溫度換算及 SI 單位。",
-      "lesson": "將 pV=nRT 改寫為 n=pV/(RT)，分析固定體積與溫度時壓力、莫耳數的比例關係，並以絕對壓力與絕對溫度代入。把儲氣收支視為流率差造成的累積量，從斜率讀出進出氣不平衡。再以能量式核對 mol 與 J·mol⁻¹ 相乘後得到 J，並說明生物氣組成不固定會限制甲烷熱量估算。",
-      "activity": "建立一張自訂 p、V、T 資料表，計算 n 並繪製指定兩變數的關係圖；另繪製不同淨流率下的儲氣量—時間直線。",
-      "challenge": "指出若使用表壓取代絕對壓力，或把整份生物氣當成純甲烷，計算會如何偏離模型假設。"
+      "level": "High School",
+      "objective": "Can organize the algebraic forms of the ideal gas equation and gas-storage balance, plot relationships between variables, and check dimensions.",
+      "prerequisites": "Familiar with rearranging algebraic equations, proportionality graphs, the mole concept, temperature conversions, and SI units.",
+      "lesson": "Rearrange pV=nRT as n=pV/(RT), analyze the proportional relationship between pressure and number of moles at fixed volume and temperature, and substitute absolute pressure and absolute temperature. Treat the gas-storage balance as an accumulation caused by the difference in flow rates, and infer the imbalance between inflow and outflow from the slope. Then use the energy equation to verify that multiplying mol by J·mol⁻¹ gives J, and explain how variable biogas composition limits estimates of methane heat.",
+      "activity": "Create a table of custom p, V, and T data, calculate n, and plot the relationship between two specified variables. Also plot straight lines of gas amount versus time for different net flow rates.",
+      "challenge": "Identify how the calculation would deviate from the model assumptions if gauge pressure were used instead of absolute pressure, or if the entire biogas stream were treated as pure methane."
     },
     {
-      "level": "大學",
-      "objective": "能以控制體、微分方程與能量平衡建立厭氧消化後段氣體緩衝及熱能轉換的工程化簡模型。",
-      "prerequisites": "具備微積分、向量與基本熱力學概念，並能處理常微分方程及量綱分析。",
-      "lesson": "將儲氣囊視為控制體，寫出 dnₛ/dt=ṅᵢₙ−ṅₒᵤₜ，對時間積分即可得到氣體存量變化，並可用理想氣體關係把莫耳數連結至壓力與體積。以化學能輸入、熱利用比例與熱損作為能量建模的邊界，說明燃燒器只代表能量轉換鏈的一段。若要估算電力，必須明列後續熱機或發電設備，而不可把熱量直接等同電量。",
-      "activity": "使用自行設定的分段進氣與出氣資料，以數值積分更新儲氣莫耳數，再透過狀態方程估算各時段的理想化 p 或 V。",
-      "challenge": "提出模型如何加入生物氣甲烷莫耳分率、淨化前後組成差異及熱損，並指出各新增狀態量或量測需求。"
+      "level": "University",
+      "objective": "Can develop an engineering simplified model of gas buffering and thermal energy conversion downstream of anaerobic digestion using control volumes, differential equations, and energy balances.",
+      "prerequisites": "Has a foundation in calculus, vectors, and basic thermodynamics, and can work with ordinary differential equations and dimensional analysis.",
+      "lesson": "Treat the gas holder as a control volume and write dnₛ/dt=ṅᵢₙ−ṅₒᵤₜ. Integrating over time gives the change in gas inventory, which can be related to pressure and volume using the ideal gas relationship. Define the boundaries of the energy model using chemical energy input, heat-utilization fraction, and heat loss, and explain that the burner represents only one stage of the energy-conversion chain. To estimate electricity, subsequent heat-engine or power-generation equipment must be explicitly specified; heat must not be directly equated with electrical energy.",
+      "activity": "Use self-defined piecewise inlet and outlet flow data to update the stored amount in moles by numerical integration, then estimate the idealized p or V for each time interval using the equation of state.",
+      "challenge": "Propose how to incorporate the methane mole fraction of biogas, composition differences before and after purification, and heat loss into the model, and identify the additional state variables or measurements required."
     },
     {
-      "level": "研究所",
-      "objective": "能評估理想化生物氣系統模型的尺度適用性，採無因次分析、數值方法及系統辨識檢視預測能力。",
-      "prerequisites": "具備反應工程、傳輸現象、數值計算及基本統計估計能力。",
-      "lesson": "以氣體停留或緩衝時間與產用氣變化時間尺度之比，建立無因次比較，判斷儲氣緩衝是否可能平滑供需波動。把厭氧生物反應造成的產氣視為可能隨時間變化的輸入，與出氣需求共同耦合到儲氣狀態方程。使用數值積分或參數估計時，需區分觀測資料、模型假設與不可識別參數；理想氣體與固定熱利用率是否適用，也要用資料檢查。",
-      "activity": "用一組自行產生的合成時間序列辨識進氣平均值與儲氣模型參數，並比較固定流率解析解與數值積分結果。",
-      "challenge": "設計一個能區分進氣波動、洩漏與出氣變化影響的辨識方案，並討論資料不足時的參數共線性。"
+      "level": "Graduate School",
+      "objective": "Can assess the scale applicability of an idealized biogas-system model and examine its predictive capability using dimensionless analysis, numerical methods, and system identification.",
+      "prerequisites": "Has skills in reaction engineering, transport phenomena, numerical computation, and basic statistical estimation.",
+      "lesson": "Establish a dimensionless comparison using the ratio of the gas residence or buffering time scale to the time scale of changes in gas production and use, and determine whether gas storage could smooth supply-demand fluctuations. Treat gas production resulting from anaerobic biological reactions as a potentially time-varying input, coupled with outlet demand through the gas-storage state equation. When using numerical integration or parameter estimation, distinguish observed data, model assumptions, and unidentifiable parameters; also use data to check whether the ideal-gas assumption and fixed heat-utilization rate are appropriate.",
+      "activity": "Use a self-generated synthetic time series to identify the mean inlet flow rate and gas-storage model parameters, and compare the fixed-flow-rate analytical solution with the numerical integration result.",
+      "challenge": "Design an identification scheme that can distinguish the effects of inlet-flow fluctuations, leakage, and changes in outlet flow, and discuss parameter collinearity when data are insufficient."
     },
     {
-      "level": "博士",
-      "objective": "能提出與厭氧消化—生物氣處理—能源轉換系統相關且可檢驗的研究問題，評估模型、實驗與不確定度。",
-      "prerequisites": "具備反應系統建模、實驗設計、量測誤差分析及研究倫理與安全規範知識。",
-      "lesson": "可延伸研究微生物產氣動態、氣體組成與淨化對有效甲烷流率的耦合，或探討低壓儲氣如何緩衝間歇供需；這些是多種可能方向，而非唯一學習路徑。建立包含質量收支、氣體狀態與能量轉換的可否證模型，明確界定模型尺度、假設和適用範圍。規劃實驗時需對流率、壓力、溫度、組成及熱量作校正與重複量測，傳播測量不確定度並報告置信範圍；不得把概念模型當作設備建造或操作指南。",
-      "activity": "撰寫一頁研究設計，提出可檢驗假說、控制變數、必要量測、模型比較基準、重複試驗安排與不確定度傳播方法。",
-      "challenge": "選擇產氣動態、淨化效果或熱利用其中一個方向，說明可否證的研究問題、可能的替代解釋，以及如何用獨立資料驗證模型外推能力。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate testable research questions related to anaerobic digestion, biogas treatment, and energy-conversion systems, and evaluate models, experiments, and uncertainty.",
+      "prerequisites": "Knowledge of reaction-system modeling, experimental design, measurement-error analysis, and research ethics and safety standards.",
+      "lesson": "Research could be extended to microbial gas-production dynamics, the coupling of gas composition and purification with effective methane flow rate, or how low-pressure gas storage can buffer intermittent supply and demand. These are several possible directions, not the only learning path. Develop a falsifiable model incorporating mass balances, gas states, and energy conversion, and clearly define its scale, assumptions, and scope of applicability. When planning experiments, calibrate and take repeated measurements of flow rate, pressure, temperature, composition, and heat; propagate measurement uncertainty and report confidence intervals. Do not treat a conceptual model as a guide to equipment construction or operation.",
+      "activity": "Write a one-page research design proposing a testable hypothesis, control variables, required measurements, model-comparison criteria, a plan for repeated trials, and a method for propagating uncertainty.",
+      "challenge": "Choose one direction—gas-production dynamics, purification performance, or heat utilization—and describe a falsifiable research question, possible alternative explanations, and how independent data could be used to validate the model’s ability to extrapolate."
     }
   ]
 }

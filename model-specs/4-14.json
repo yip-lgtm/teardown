@@ -1,15 +1,15 @@
 {
   "id": "4-14",
   "chapter": 4,
-  "chapterTitle": "休閒機械",
-  "name": "舞台裝置",
-  "detail": "以舞台升降平台和上方橫向移動吊車組成的概念工程教學模型。模型採用門式支承架、橫向軌道與可移動小車；小車上的捲揚機透過鋼索提升平台，平台沿導向件垂直運動。構件以分離的可視零件呈現，避免將概念示意誤認為特定劇院的實際設備。",
-  "modelFamily": "舞台升降平台與橫向吊車概念機械",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Recreational Machinery",
+  "name": "Stage Mechanism",
+  "detail": "A conceptual engineering teaching model comprising a stage lift platform and an overhead trolley that moves laterally. The model uses a portal support frame, a transverse track, and a movable trolley; a hoist on the trolley lifts the platform via steel cables, while the platform moves vertically along guides. Components are shown as separate, visible parts to avoid mistaking this conceptual illustration for actual equipment in a particular theater.",
+  "modelFamily": "Conceptual Stage Lift Platform and Overhead Trolley Mechanism",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "portal_frame",
-      "label": "門式支承架",
+      "label": "Portal Support Frame",
       "geometry": "panel",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#465568",
-      "function": "構成舞台設備的左右支承與上部結構，承接軌道、吊車與升降載荷；此處以整體門架表示，不細分螺栓或接頭。"
+      "function": "Forms the left and right supports and upper structure of the stage equipment, carrying the track, trolley, and lifted load; shown here as a single frame without detailing bolts or joints."
     },
     {
       "id": "runway_beam",
-      "label": "橫向行走軌道",
+      "label": "Transverse Travel Track",
       "geometry": "box",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#78899A",
-      "function": "跨接門架上部，提供吊車小車沿舞台左右方向行走的承載路徑。"
+      "function": "Spans the upper part of the frame and provides a load-bearing path for the trolley to travel laterally across the stage."
     },
     {
       "id": "trolley",
-      "label": "行走小車",
+      "label": "Traveling Trolley",
       "geometry": "box",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#E6A23C",
-      "function": "承載捲揚機並沿橫向行走軌道移動，改變吊點在舞台平面上的位置。"
+      "function": "Carries the hoist and moves along the transverse track, changing the position of the suspension point in the stage plane."
     },
     {
       "id": "hoist_drum",
-      "label": "鋼索捲筒與減速驅動",
+      "label": "Cable Drum and Geared Drive",
       "geometry": "cylinder",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0.8
       ],
       "color": "#C45D43",
-      "function": "由驅動端帶動捲筒旋轉，收放承載鋼索，將旋轉轉換為平台的垂直升降。"
+      "function": "The drive turns the drum, which winds in or pays out the load-bearing cable, converting rotation into the platform's vertical motion."
     },
     {
       "id": "lifting_cables",
-      "label": "承載鋼索組",
+      "label": "Load-Bearing Cable Assembly",
       "geometry": "rod",
       "position": [
         0,
@@ -115,11 +115,11 @@
         0.8
       ],
       "color": "#D6D9DE",
-      "function": "由捲筒向下連接升降平台的吊點，傳遞拉力；以簡化直桿表示鋼索路徑，不代表實際繞繩倍率或配置。"
+      "function": "Connects the drum to the suspension points on the lift platform below and transmits tension; shown as simplified straight rods to indicate the cable path, not the actual reeving ratio or arrangement."
     },
     {
       "id": "stage_platform",
-      "label": "舞台升降平台",
+      "label": "Stage Lift Platform",
       "geometry": "panel",
       "position": [
         0,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#6B8E71",
-      "function": "承載布景或表演者的可升降台面；在鋼索張力作用下沿導向件升降。"
+      "function": "A liftable deck that carries scenery or performers; it moves along the guides under cable tension."
     },
     {
       "id": "guide_rails",
-      "label": "平台導向軌",
+      "label": "Platform Guide Rail",
       "geometry": "rod",
       "position": [
         -1.55,
@@ -159,11 +159,11 @@
         0.8
       ],
       "color": "#55A6A1",
-      "function": "沿平台升降方向提供側向導引，限制平台偏擺；示意為一側的導向構件，另一側的對稱導引由概念模型省略。"
+      "function": "Provides lateral guidance along the platform's direction of travel and limits platform sway; one guide member is shown, while the symmetrical guide on the other side is omitted from this conceptual model."
     },
     {
       "id": "control_station",
-      "label": "操作與控制箱",
+      "label": "Operation and Control Box",
       "geometry": "box",
       "position": [
         2.35,
@@ -181,21 +181,21 @@
         0.7
       ],
       "color": "#4D78A8",
-      "function": "提供升降與橫移的操作命令，向驅動系統送出方向及停止訊號；不呈現感測器、制動器或安全聯鎖細節。"
+      "function": "Provides commands for lifting and lateral travel, sending direction and stop signals to the drive system; sensor, brake, and safety interlock details are not shown."
     }
   ],
   "energyPath": [
-    "操作員在控制箱發出升降或橫移命令，控制訊號送往相應驅動端。",
-    "升降命令使捲筒驅動旋轉；捲筒收繩或放繩，改變鋼索有效懸垂長度與張力。",
-    "鋼索將拉力傳至平台，平台在導向軌限制側向偏移下升高或降低。",
-    "橫移命令使行走小車沿上部軌道移動，帶著捲揚機與吊點改變平面位置。",
-    "停止命令使驅動停止；概念模型未指定煞車與安全冗餘架構。"
+    "The operator issues a lift or lateral-travel command at the control box, and the control signal is sent to the corresponding drive.",
+    "A lift command causes the drum drive to rotate; the drum winds in or pays out cable, changing the effective suspended cable length and tension.",
+    "The cable transmits tension to the platform, which rises or lowers while the guide rails limit lateral movement.",
+    "A lateral-travel command moves the traveling trolley along the overhead track, shifting the hoist and suspension point in the stage plane.",
+    "A stop command stops the drive; the conceptual model does not specify a brake or safety redundancy architecture."
   ],
-  "principle": "此模型示範兩個互相區分的運動自由度：捲筒收放鋼索造成平台垂直升降；小車沿橫向軌道行走造成吊點橫移。能量由驅動端傳至捲筒，再由鋼索以拉力傳給平台；導向軌承受側向作用並抑制平台偏擺。控制箱提供動作命令，但模型不推定特定實際設備的傳動、制動或安全設計。",
+  "principle": "This model demonstrates two distinct degrees of freedom: winding in or paying out cable from the drum causes the platform to rise or lower vertically; trolley travel along the transverse track causes the suspension point to move laterally. Energy is transmitted from the drive to the drum, then transferred to the platform as cable tension; the guide rails resist lateral forces and suppress platform sway. The control box provides motion commands, but the model does not assume the transmission, braking, or safety design of any particular real-world equipment.",
   "animationStages": [
     {
-      "title": "待命與定位",
-      "explanation": "平台由鋼索懸吊並受導向軌約束，小車停在軌道上的初始位置；控制箱尚未發出動作命令。",
+      "title": "Standby and Positioning",
+      "explanation": "The platform is suspended by the cable and constrained by the guide rails, while the trolley is stationary at its initial position on the track; the control box has not yet issued a motion command.",
       "activeParts": [
         "portal_frame",
         "runway_beam",
@@ -208,8 +208,8 @@
       ]
     },
     {
-      "title": "平台升起",
-      "explanation": "控制箱送出升降命令，捲筒沿收繩方向旋轉，鋼索有效懸垂長度縮短並拉起平台；平台沿導向軌垂直上行。",
+      "title": "Platform Raised",
+      "explanation": "The control box sends a lift command, and the drum rotates in the cable-winding direction. The effective suspended cable length shortens and lifts the platform, which travels vertically upward along the guide rails.",
       "activeParts": [
         "control_station",
         "hoist_drum",
@@ -219,8 +219,8 @@
       ]
     },
     {
-      "title": "吊點橫向移動",
-      "explanation": "平台停止升降後，控制命令使行走小車沿橫向軌道移動；捲揚機及其吊點隨小車改變位置，鋼索仍連接平台。",
+      "title": "Lateral Movement of the Suspension Point",
+      "explanation": "After the platform stops moving vertically, a control command moves the traveling trolley along the transverse track; the hoist and its suspension point move with the trolley, while the cable remains connected to the platform.",
       "activeParts": [
         "control_station",
         "runway_beam",
@@ -231,8 +231,8 @@
       ]
     },
     {
-      "title": "下降與停止",
-      "explanation": "捲筒反向放繩，平台在鋼索承載下沿導向軌下降至示意位置；控制命令停止後，平台與小車保持不動。",
+      "title": "Lowering and Stopping",
+      "explanation": "The drum reverses and pays out cable, lowering the platform under cable support along the guide rails to the illustrated position; after the control command stops, the platform and trolley remain stationary.",
       "activeParts": [
         "control_station",
         "hoist_drum",
@@ -300,175 +300,175 @@
     "control_station"
   ],
   "learningObjectives": [
-    "辨認門式支承架、橫向軌道、行走小車、捲筒、鋼索、平台、導向軌與控制箱各自的功能。",
-    "說明捲筒旋轉如何透過收放鋼索轉換成平台垂直運動，以及導向軌如何限制側向偏移。",
-    "區分平台升降與小車橫移兩種運動，並按訊號、驅動、傳力、平台反應的順序描述因果流程。"
+    "Identify the respective functions of the portal support frame, transverse track, traveling trolley, drum, cable, platform, guide rails, and control box.",
+    "Explain how drum rotation is converted into vertical platform motion by winding in or paying out cable, and how the guide rails limit lateral movement.",
+    "Distinguish between platform lifting/lowering and trolley lateral travel, and describe the causal sequence in the order of signal, drive, force transmission, and platform response."
   ],
-  "studyQuestion": "若捲筒保持不轉而小車沿軌道橫移，平台會產生哪一種主要位移？若要使平台垂直上升，哪個零件必須如何動作，鋼索與導向軌各自扮演什麼角色？",
-  "caveat": "這是為教學而建立的概念工程模型，不是對某一已建成舞台設備的寫實復原。其鋼索佈置、小車驅動、導向配置與控制方式均為原理層級示意；真實舞台機械須依專業設計納入負載計算、制動、限位、冗餘與安全聯鎖，本模型不構成施工或安全操作指引。",
+  "studyQuestion": "If the drum remains stationary while the trolley moves laterally along the track, what is the platform's primary displacement? To make the platform rise vertically, which component must move, and how do the cable and guide rails each function?",
+  "caveat": "This is a conceptual engineering model created for teaching, not a realistic reproduction of any particular built stage installation. Its cable arrangement, trolley drive, guide configuration, and control method are principle-level illustrations. Real stage machinery must be professionally designed to account for load calculations, braking, travel limits, redundancy, and safety interlocks. This model is not a construction or safe-operation guide.",
   "mathCourse": {
     "id": "4-14",
-    "title": "舞台升降平台與橫向吊車概念機械",
+    "title": "Conceptual Mechanical Model of a Stage Lift Platform and Transverse Trolley",
     "equations": [
       {
-        "name": "捲筒轉角與平台升降位移（無滑動繞繩近似）",
-        "equation": "Δy = r Δθ；v = rω",
+        "name": "Drum Rotation and Platform Lift Displacement (No-Slip Rope-Winding Approximation)",
+        "equation": "Δy = r Δθ;v = rω",
         "variables": [
           {
             "symbol": "Δy",
-            "meaning": "平台垂直位移（以收繩上升為正）",
+            "meaning": "Platform vertical displacement (positive when the rope is reeled in and the platform rises)",
             "unit": "m"
           },
           {
             "symbol": "r",
-            "meaning": "鋼索在捲筒上的有效半徑",
+            "meaning": "Effective radius of the rope on the drum",
             "unit": "m"
           },
           {
             "symbol": "Δθ",
-            "meaning": "捲筒轉角",
+            "meaning": "Drum angle",
             "unit": "rad"
           },
           {
             "symbol": "ω",
-            "meaning": "捲筒角速度",
+            "meaning": "Drum angular velocity",
             "unit": "rad/s"
           },
           {
             "symbol": "v",
-            "meaning": "鋼索收放速率的大小（等於平台速率大小）",
+            "meaning": "Magnitude of the rope take-up/pay-out rate (equal to the magnitude of the platform speed)",
             "unit": "m/s"
           }
         ],
-        "assumptions": "假設鋼索在有效半徑固定的捲筒上不打滑、鋼索伸長可忽略，且平台垂直運動與鋼索收放一比一；多層繞繩會使有效半徑改變，滑輪倍率、鬆弛、彈性或幾何偏角均會使此關係需修正。此概念模型未指定實際繞繩配置。",
+        "assumptions": "Assume the rope does not slip on a drum with a fixed effective radius, rope stretch is negligible, and the platform's vertical motion is one-to-one with rope take-up/pay-out. Multiple rope layers change the effective radius; pulley ratios, slack, elasticity, or geometric misalignment require this relationship to be adjusted. This conceptual model does not specify an actual rope configuration.",
         "workedExample": {
-          "question": "某教學假設捲筒有效半徑為0.12 m，轉過1.5 rad，忽略滑動與鋼索伸長。平台上升多少？若角速度為0.8 rad/s，平台速率為多少？",
+          "question": "Suppose, for a teaching example, that the drum's effective radius is 0.12 m and it rotates through 1.5 rad, with slipping and rope stretch neglected. How far does the platform rise? If its angular velocity is 0.8 rad/s, what is the platform speed?",
           "steps": [
-            "位移代入 Δy = rΔθ = 0.12 m × 1.5 rad = 0.18 m。",
-            "速率代入 v = rω = 0.12 m × 0.8 rad/s = 0.096 m/s。"
+            "Substitute into the displacement equation: Δy = rΔθ = 0.12 m × 1.5 rad = 0.18 m.",
+            "Substitute into the speed equation: v = rω = 0.12 m × 0.8 rad/s = 0.096 m/s."
           ],
-          "answer": "平台上升0.18 m，速率大小為0.096 m/s；這是自訂教學數值，不代表任何特定舞台設備性能。"
+          "answer": "The platform rises 0.18 m, and its speed magnitude is 0.096 m/s; these are custom teaching values and do not represent the performance of any specific stage equipment."
         }
       },
       {
-        "name": "平台垂直方向牛頓第二定律（等效承載鋼索張力）",
-        "equation": "T − mg = ma；T = m(g + a)",
+        "name": "Newton's Second Law in the Platform's Vertical Direction (Equivalent Supporting Rope Tension)",
+        "equation": "T − mg = ma;T = m(g + a)",
         "variables": [
           {
             "symbol": "T",
-            "meaning": "所有承載鋼索張力的垂直合力",
+            "meaning": "Net vertical force from all supporting rope tensions",
             "unit": "N"
           },
           {
             "symbol": "m",
-            "meaning": "平台與其載荷的等效總質量",
+            "meaning": "Equivalent total mass of the platform and its load",
             "unit": "kg"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度（教學計算取9.81）",
+            "meaning": "Gravitational acceleration (use 9.81 for teaching calculations)",
             "unit": "m/s²"
           },
           {
             "symbol": "a",
-            "meaning": "平台垂直加速度（向上為正）",
+            "meaning": "Platform vertical acceleration (upward is positive)",
             "unit": "m/s²"
           }
         ],
-        "assumptions": "將平台及載荷視為質點，取向上為正，將全部鋼索張力合併為一個垂直等效力，忽略導向軌摩擦、平台轉動、鋼索彈性與其他動態作用。若鋼索不垂直、張力分布不均、平台偏擺或導向接觸力不可忽略，必須改用完整受力與多體模型；靜止或等速時 a=0。",
+        "assumptions": "Treat the platform and its load as a point mass, take upward as positive, and combine all rope tensions into one equivalent vertical force. Neglect guide-rail friction, platform rotation, rope elasticity, and other dynamic effects. If the ropes are not vertical, tension is unevenly distributed, the platform sways, or guide contact forces cannot be neglected, use a complete force analysis and a multibody model instead; when stationary or moving at constant speed, a=0.",
         "workedExample": {
-          "question": "假設平台與教學載荷的總質量為80 kg，向上加速度為0.25 m/s²，取 g=9.81 m/s²，所需等效總張力為多少？",
+          "question": "Suppose the total mass of the platform and its teaching load is 80 kg, its upward acceleration is 0.25 m/s², and g=9.81 m/s². What equivalent total tension is required?",
           "steps": [
-            "以向上為正，列式 T=m(g+a)。",
-            "代入 T=80 kg × (9.81+0.25) m/s²=80×10.06 N=804.8 N。"
+            "Taking upward as positive, write T=m(g+a).",
+            "Substitute: T=80 kg × (9.81+0.25) m/s²=80×10.06 N=804.8 N."
           ],
-          "answer": "等效總張力為804.8 N。這是忽略導向摩擦等作用的教學例題值，不是設備規格或設計載荷。"
+          "answer": "The equivalent total tension is 804.8 N. This is a teaching-example value that neglects effects such as guide friction; it is not an equipment specification or design load."
         }
       },
       {
-        "name": "行走小車沿橫向軌道的牛頓第二定律",
+        "name": "Newton's Second Law for a Traveling Trolley on a Transverse Track",
         "equation": "Fₓ − Fᵣ = mₜ aₓ",
         "variables": [
           {
             "symbol": "Fₓ",
-            "meaning": "驅動小車的橫向合力",
+            "meaning": "Net transverse force driving the trolley",
             "unit": "N"
           },
           {
             "symbol": "Fᵣ",
-            "meaning": "與運動方向相反的等效阻力",
+            "meaning": "Equivalent resistance acting opposite to the direction of motion",
             "unit": "N"
           },
           {
             "symbol": "mₜ",
-            "meaning": "小車及其所承載部件的等效質量",
+            "meaning": "Equivalent mass of the trolley and the components it carries",
             "unit": "kg"
           },
           {
             "symbol": "aₓ",
-            "meaning": "小車沿橫向軌道的加速度",
+            "meaning": "Trolley acceleration along the transverse track",
             "unit": "m/s²"
           }
         ],
-        "assumptions": "假設小車沿水平直線軌道平移，將行走輪、軌道接觸與驅動作用簡化為一維合力，且等效質量固定。忽略軌道變形、輪軌振動、吊載擺動、坡度及速度相關阻力；若小車加減速造成吊載明顯擺動或多軸耦合，需使用耦合動力學模型。",
+        "assumptions": "Assume the trolley translates along a straight, horizontal track, with the traveling wheels, track contact, and drive action simplified as a one-dimensional net force, and with a constant equivalent mass. Neglect track deformation, wheel–track vibration, suspended-load sway, slope, and speed-dependent resistance. If trolley acceleration or deceleration causes significant load sway or multi-axis coupling, use a coupled dynamics model.",
         "workedExample": {
-          "question": "假設小車等效質量為120 kg，教學例題中驅動力為90 N、反向阻力為30 N，求橫向加速度。",
+          "question": "Suppose the trolley's equivalent mass is 120 kg, and in a teaching example its driving force is 90 N and the opposing resistance is 30 N. Find its transverse acceleration.",
           "steps": [
-            "整理方程得 aₓ=(Fₓ−Fᵣ)/mₜ。",
-            "代入 aₓ=(90−30) N ÷ 120 kg=60/120 m/s²=0.50 m/s²。"
+            "Rearranging the equation gives aₓ=(Fₓ−Fᵣ)/mₜ.",
+            "Substitute: aₓ=(90−30) N ÷ 120 kg=60/120 m/s²=0.50 m/s²."
           ],
-          "answer": "小車橫向加速度為0.50 m/s²。數值為自訂教學例題，不代表特定小車性能。"
+          "answer": "The trolley's transverse acceleration is 0.50 m/s². This is a custom teaching-example value and does not represent the performance of any specific trolley."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出門式支承架、橫向軌道、小車、捲筒、鋼索、升降平台、導向軌與控制箱的可見位置，並說出平台上下與小車左右是兩種不同運動。",
-        "prerequisites": "具備上下、左右、快慢等日常方向與運動觀察經驗即可。",
-        "lesson": "觀察模型中捲筒收繩時，鋼索連接的平台沿導向軌向上；放繩時平台向下。小車沿上方軌道左右移動會改變吊點位置，但不等同於平台升降。控制箱發出命令，門架與軌道承受並傳遞作用。",
-        "activity": "用紙片代表平台、線代表鋼索，手動轉動紙捲筒並分別移動小車，記錄哪個動作造成上下位移、哪個造成左右位移。",
-        "challenge": "畫出從控制箱命令、捲筒運動、鋼索拉力到平台上升的箭頭流程，並指出導向軌如何減少平台側向偏移。"
+        "level": "Elementary School",
+        "objective": "Can identify the visible locations of the gantry support frame, transverse track, trolley, drum, rope, lift platform, guide rails, and control box, and explain that the platform moving up and down and the trolley moving left and right are two different motions.",
+        "prerequisites": "Everyday experience observing directions and motion—up and down, left and right, fast and slow—is sufficient.",
+        "lesson": "Observe that when the drum in the model reels in the rope, the platform attached to the rope moves upward along the guide rails; when the rope pays out, the platform moves downward. The trolley's movement left and right along the overhead track changes the suspension point, but is not the same as raising or lowering the platform. The control box issues commands, while the gantry and track bear and transmit forces.",
+        "activity": "Use a piece of paper to represent the platform and a string to represent the rope. Turn a paper-roll drum by hand and move the trolley separately; record which action causes vertical displacement and which causes horizontal displacement.",
+        "challenge": "Draw an arrow flow from the control-box command, through drum motion and rope tension, to the platform rising, and indicate how the guide rails reduce lateral platform displacement."
       },
       {
-        "level": "國中",
-        "objective": "能以比例說明固定有效半徑下捲筒轉角與鋼索收放量的關係，並區分升降位移和小車橫移位移。",
-        "prerequisites": "理解圓周長、比例、速度與基本單位換算，並能辨認力與質量的差別。",
-        "lesson": "把捲筒表面展開，可看出鋼索收放長度約等於半徑乘轉角，即 Δy=rΔθ。若半徑不變，角速度加倍，線速度也加倍；平台的垂直位置與小車的橫向位置是兩個獨立座標。此比例只適用於不滑動且有效半徑近似固定的簡化情況。",
-        "activity": "選取自訂半徑和轉角，計算收繩長度，再用表格比較半徑或轉角改變時位移如何成比例改變。",
-        "challenge": "若小車沿軌道移動而捲筒不轉，說明平台主要位移方向；再列出使平台向上運動所需的捲筒、鋼索與導向軌作用次序。"
+        "level": "Middle School",
+        "objective": "Can explain proportionally the relationship between drum angle and rope take-up/pay-out at a fixed effective radius, and distinguish lift displacement from trolley transverse displacement.",
+        "prerequisites": "Understand circumference, proportions, speed, and basic unit conversions, and be able to distinguish force from mass.",
+        "lesson": "Unwrap the drum surface to see that the length of rope taken up or paid out is approximately the radius times the angle, that is, Δy=rΔθ. If the radius remains constant, doubling the angular velocity also doubles the linear speed. The platform's vertical position and the trolley's transverse position are two independent coordinates. This proportional relationship applies only to the simplified case of no slipping and an approximately constant effective radius.",
+        "activity": "Choose a custom radius and angle, calculate the rope take-up length, then use a table to compare how displacement changes in proportion when the radius or angle changes.",
+        "challenge": "If the trolley moves along the track while the drum remains stationary, explain the platform's primary direction of displacement; then list the sequence of actions of the drum, rope, and guide rails required to move the platform upward."
       },
       {
-        "level": "高中",
-        "objective": "能建立平台垂直方向受力圖與小車橫向受力方程，使用代數計算張力或加速度，並以圖表呈現變數關係。",
-        "prerequisites": "理解牛頓第二定律、重力、向量方向、角速度與線速度，能整理方程並使用SI單位。",
-        "lesson": "將平台及載荷簡化為等效質量，取向上為正，可得 T−mg=ma；靜止或等速時平台加速度為零。對小車取軌道方向為正，驅動力扣除阻力等於等效質量乘加速度。可繪製張力對加速度或驅動合力對小車加速度的圖，檢查模型預測的線性關係。",
-        "activity": "以自訂質量和數個加速度值計算等效張力，並以試算表繪製 T 對 a 的直線；另以不同驅動力估算小車加速度。",
-        "challenge": "比較平台等速上升與向上加速時的等效張力，解釋兩者差異，並列出導向摩擦、鋼索偏斜等會造成受力圖偏離簡化模型的因素。"
+        "level": "High School",
+        "objective": "Can draw a free-body diagram for the platform's vertical direction and write a force equation for the trolley's transverse direction, use algebra to calculate tension or acceleration, and present relationships between variables in a graph.",
+        "prerequisites": "Understand Newton's Second Law, gravity, vector directions, angular and linear velocity, and how to rearrange equations and use SI units.",
+        "lesson": "Simplify the platform and its load as an equivalent mass and take upward as positive to obtain T−mg=ma; when stationary or moving at constant speed, the platform's acceleration is zero. For the trolley, take the track direction as positive: the driving force minus resistance equals the equivalent mass times acceleration. Plot tension against acceleration or net driving force against trolley acceleration to check the linear relationship predicted by the model.",
+        "activity": "Use a custom mass and several acceleration values to calculate equivalent tension, then plot T against a as a straight line in a spreadsheet; also estimate trolley acceleration for different driving forces.",
+        "challenge": "Compare equivalent tension when the platform rises at constant speed and when it accelerates upward, explain the difference, and list factors such as guide friction and rope misalignment that cause the forces to differ from the simplified model."
       },
       {
-        "level": "大學",
-        "objective": "能以廣義座標分離升降與橫移自由度，從幾何運動關係推導速度、加速度，並建立包含力矩與功率的工程模型。",
-        "prerequisites": "熟悉微積分、向量與剛體平移／轉動、牛頓定律、功率及基本微分方程。",
-        "lesson": "可令平台高度 y 與小車位置 x 為兩個廣義座標，在固定捲筒半徑、無滑動條件下由 y=rθ 得 v=rω，進一步微分得到 a=rα。捲筒所需理想力矩可由等效鋼索張力乘有效半徑估算，但實際驅動還涉及轉動慣量與損失。導向軌的側向反力限制偏移，卻不應在未建模前混入理想垂直張力式。",
-        "activity": "建立含平台質量、捲筒轉動慣量與小車等效質量的簡化自由體圖，推導升降軸和橫移軸各自的運動方程，並用數值積分比較定速與加速命令。",
-        "challenge": "加入捲筒有效半徑隨繞層改變的幾何關係，分析固定角速度下平台線速度如何改變，並說明何時需以分段或狀態相依模型取代常係數模型。"
+        "level": "University",
+        "objective": "Can separate the lift and transverse-motion degrees of freedom using generalized coordinates, derive velocity and acceleration from geometric motion relationships, and build an engineering model that includes torque and power.",
+        "prerequisites": "Proficiency in calculus, vectors, rigid-body translation and rotation, Newton's laws, power, and basic differential equations.",
+        "lesson": "Let platform height y and trolley position x be two generalized coordinates. With a fixed drum radius and no slipping, y=rθ gives v=rω; differentiating further gives a=rα. The ideal torque required at the drum can be estimated as the equivalent rope tension multiplied by the effective radius, but actual drive requirements also involve rotational inertia and losses. The guide rails' lateral reaction forces limit displacement, but should not be included in the ideal vertical tension equation without modeling them.",
+        "activity": "Create a simplified free-body diagram including platform mass, drum rotational inertia, and trolley equivalent mass. Derive separate equations of motion for the lift and transverse axes, then use numerical integration to compare constant-speed and acceleration commands.",
+        "challenge": "Add a geometric relationship in which the drum's effective radius changes with the rope layers. Analyze how the platform's linear speed changes at a fixed angular velocity, and explain when a piecewise or state-dependent model should replace a constant-coefficient model."
       },
       {
-        "level": "研究所",
-        "objective": "能分析模型的無因次參數、建立包含鋼索彈性或吊載耦合的數值模型，並以可辨識的量測設計進行系統辨識。",
-        "prerequisites": "具備常微分方程、數值計算、振動或控制基礎，並了解參數估計與量測雜訊概念。",
-        "lesson": "可用升降時間尺度、固有頻率與無因次加速度比，評估平台慣性、重力及鋼索彈性效應的相對重要性；也可用小車加速度與吊載長度構造擺動耦合尺度。數值模型可逐步增加鋼索軸向彈性、阻尼與導向接觸，而不把概念示意的單一張力假設當成實機配置。系統辨識應明確區分可量測的捲筒角度、平台位移、小車位置與未知摩擦或等效剛度參數。",
-        "activity": "設計僅用低能量教學模型或模擬資料的辨識流程，分別改變升降與橫移命令，估計線性運動關係、等效阻力及延遲，並檢查參數可辨識性。",
-        "challenge": "比較固定半徑剛性鋼索模型與變半徑彈性鋼索模型的殘差與計算成本，提出如何用交叉驗證避免模型只符合單一運動軌跡。"
+        "level": "Graduate School",
+        "objective": "Can analyze dimensionless model parameters, build numerical models that include rope elasticity or suspended-load coupling, and perform system identification using identifiable measurements.",
+        "prerequisites": "Background in ordinary differential equations, numerical computation, vibrations or control, and an understanding of parameter estimation and measurement noise.",
+        "lesson": "Use the lift time scale, natural frequency, and dimensionless acceleration ratio to assess the relative importance of platform inertia, gravity, and rope elasticity; a sway-coupling scale can also be constructed from trolley acceleration and suspended-load length. A numerical model can progressively add rope axial elasticity, damping, and guide contact, without treating the single-tension assumption in the conceptual illustration as an actual machine configuration. System identification should clearly distinguish measurable drum angle, platform displacement, and trolley position from unknown friction or equivalent stiffness parameters.",
+        "activity": "Design an identification procedure using only a low-energy teaching model or simulated data. Vary the lift and transverse commands separately, estimate the linear motion relationships, equivalent resistance, and delay, and check parameter identifiability.",
+        "challenge": "Compare the residuals and computational costs of a fixed-radius rigid-cable model and a variable-radius elastic-cable model, and propose how cross-validation can prevent a model from fitting only a single motion trajectory."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證且具明確不確定度界限的舞台機械建模研究問題，設計適當實驗或高保真模擬，並評估模型外推限制。",
-        "prerequisites": "具備多體系統、非線性動力學、實驗設計與不確定度量化經驗，並能批判性界定教學模型與工程實體的差異。",
-        "lesson": "研究可探討捲筒多層繞繩、鋼索黏彈性、導向接觸非線性與小車加速誘發平台擺動之間的耦合，或比較不同降階模型在位置預測上的適用範圍。應將質量、有效半徑、摩擦、感測解析度及時間同步誤差視為具有不確定度的量，透過敏感度分析與信賴區間呈現結論。研究方向可依可用資料與設備選擇，不存在唯一必經路徑；任何概念模型推論都不能取代真實舞台設備的專業安全設計與驗證。",
-        "activity": "提出一份研究方案，定義可檢驗假說、觀測量、校正步驟、重複試驗及誤差傳播方法，並以模擬或安全的縮尺教學裝置驗證至少一項模型預測。",
-        "challenge": "比較以物理先驗為主的混合模型與純資料驅動模型，評估它們在未見速度或載荷條件下的外推不確定度，並說明哪些額外量測可區分模型錯誤與參數不確定性。"
+        "level": "Doctoral Level",
+        "objective": "Formulate research questions in stage machinery modeling that are verifiable and have clearly defined uncertainty bounds; design suitable experiments or high-fidelity simulations; and assess the limitations on model extrapolation.",
+        "prerequisites": "Have experience in multibody systems, nonlinear dynamics, experimental design, and uncertainty quantification, and be able to critically distinguish instructional models from real engineering systems.",
+        "lesson": "Research could investigate the coupling among multilayer cable winding on a drum, cable viscoelasticity, nonlinear guide contact, and platform sway induced by trolley acceleration, or compare the applicability of different reduced-order models for position prediction. Mass, effective radius, friction, sensor resolution, and time-synchronization error should be treated as quantities with uncertainty, with conclusions presented through sensitivity analysis and confidence intervals. Research directions can be chosen according to available data and equipment; there is no single required path. Inferences from conceptual models cannot replace professional safety design and validation of actual stage equipment.",
+        "activity": "Propose a research plan that defines testable hypotheses, observables, calibration procedures, repeated trials, and methods for error propagation, and validate at least one model prediction through simulation or a safe, scaled-down instructional apparatus.",
+        "challenge": "Compare a hybrid model primarily informed by physical priors with a purely data-driven model, assess their extrapolation uncertainty under unseen speed or load conditions, and explain what additional measurements could distinguish model error from parameter uncertainty."
       }
     ]
   }

@@ -1,15 +1,15 @@
 {
   "id": "2-14",
   "chapter": 2,
-  "chapterTitle": "生活中的機械",
-  "name": "自動黏殼器",
-  "detail": "以包裝用上下殼片為對象的概念工程模型：下殼片沿輸送帶進入定位區，上殼片由料匣供料並由擺臂移載；噴嘴在指定黏合邊施膠，最後由壓合板將兩片殼體的接合邊壓合。模型著重呈現包裝機構中供料、移載、施膠、定位及壓合的因果順序。",
-  "modelFamily": "間歇式包裝殼片上膠與壓合機構",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Machines in Everyday Life",
+  "name": "Automatic Shell Bonder",
+  "detail": "A conceptual engineering model of packaging upper and lower shell pieces: the lower shell piece enters the positioning area on a conveyor belt, while the upper shell piece is fed from a magazine and transferred by a swing arm. A nozzle applies adhesive to the designated bonding edge, and finally a press plate presses the joining edges of the two shell pieces together. The model focuses on the causal sequence of feeding, transferring, applying adhesive, positioning, and pressing in packaging machinery.",
+  "modelFamily": "Intermittent Packaging Shell Adhesive-Application and Pressing Mechanism",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "frame",
-      "label": "機架與工作台",
+      "label": "Frame and Worktable",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#46566A",
-      "function": "承載並保持輸送帶、料匣、定位區及壓合機構的相對位置；為各作動件提供固定基準。"
+      "function": "Supports and maintains the relative positions of the conveyor belt, magazine, positioning area, and pressing mechanism, and provides fixed reference points for the moving components."
     },
     {
       "id": "infeedBelt",
-      "label": "下殼片進料輸送帶",
+      "label": "Lower Shell Infeed Conveyor Belt",
       "geometry": "belt",
       "position": [
         0,
@@ -49,11 +49,11 @@
         1.2
       ],
       "color": "#278C87",
-      "function": "將待黏合的下殼片送至定位區；循環示意中只在進料階段前進，定位後停止以免壓合時殼片滑移。"
+      "function": "Conveys the lower shell piece to be bonded to the positioning area. In the cycle illustration, it advances only during the infeed stage and stops after positioning to prevent the shell piece from slipping during pressing."
     },
     {
       "id": "shellMagazine",
-      "label": "上殼片料匣",
+      "label": "Upper Shell Magazine",
       "geometry": "panel",
       "position": [
         -1.75,
@@ -71,11 +71,11 @@
         -0.55
       ],
       "color": "#D8A24A",
-      "function": "以堆疊方式暫存尚未黏合的上殼片，出口朝向移載位置；每一循環提供一片殼片。"
+      "function": "Temporarily stores unbonded upper shell pieces in a stack, with the outlet facing the transfer position; it supplies one shell piece per cycle."
     },
     {
       "id": "transferArm",
-      "label": "上殼片移載擺臂",
+      "label": "Upper Shell Transfer Swing Arm",
       "geometry": "rod",
       "position": [
         -0.78,
@@ -93,11 +93,11 @@
         0.55
       ],
       "color": "#5B9BD5",
-      "function": "從料匣出口取出一片上殼片，擺轉至下殼片上方並將其放到黏合位置；此概念模型以擺臂表示移載，不宣稱特定真空或夾持構造。"
+      "function": "Takes one upper shell piece from the magazine outlet, swings it over the lower shell piece, and places it in the bonding position. This conceptual model represents transfer with a swing arm and does not claim a specific vacuum or clamping mechanism."
     },
     {
       "id": "glueNozzle",
-      "label": "黏著劑塗佈噴嘴",
+      "label": "Adhesive Application Nozzle",
       "geometry": "cone",
       "position": [
         0.05,
@@ -115,11 +115,11 @@
         -0.8
       ],
       "color": "#E05B4B",
-      "function": "在下殼片或其接合邊的指定區域定量塗布黏著劑；施膠發生於上殼片完全覆合之前。"
+      "function": "Applies a metered amount of adhesive to a designated area of the lower shell piece or its joining edge. Adhesive is applied before the upper shell piece is fully placed over it."
     },
     {
       "id": "alignmentNest",
-      "label": "殼片定位座",
+      "label": "Shell Positioning Seat",
       "geometry": "panel",
       "position": [
         0.38,
@@ -137,11 +137,11 @@
         0.4
       ],
       "color": "#8C7AB8",
-      "function": "承接並限制下殼片的位置，提供與上殼片對準的基準；使塗膠與壓合區域保持相對一致。"
+      "function": "Receives and constrains the position of the lower shell piece, providing a reference for alignment with the upper shell piece and maintaining consistent relative positioning of the adhesive-application and pressing areas."
     },
     {
       "id": "pressPlaten",
-      "label": "垂直壓合板",
+      "label": "Vertical Press Plate",
       "geometry": "box",
       "position": [
         0.38,
@@ -159,11 +159,11 @@
         0.8
       ],
       "color": "#E6B94A",
-      "function": "在上殼片已覆到下殼片且黏著劑已塗佈後向下壓合，使接合邊貼合；壓合完成後抬起以釋放包裝件。"
+      "function": "Moves downward to press the joining edges together after the upper shell piece has been placed over the lower shell piece and adhesive has been applied. It rises after pressing to release the package."
     },
     {
       "id": "driveUnit",
-      "label": "循環驅動單元",
+      "label": "Cycle Drive Unit",
       "geometry": "cylinder",
       "position": [
         -1.72,
@@ -181,21 +181,21 @@
         0.9
       ],
       "color": "#687A8F",
-      "function": "代表提供輸送與作動所需動力的驅動源，並以概念性控制訊號協調停止定位、塗膠、移載及壓合；模型不指定實際馬達、控制器或傳動細節。"
+      "function": "Represents the power source for the conveyor and other operations, and coordinates positioning stops, adhesive application, transfer, and pressing through conceptual control signals. The model does not specify an actual motor, controller, or transmission details."
     }
   ],
   "energyPath": [
-    "外部電能進入循環驅動單元，轉為輸送帶與移載、壓合作動所需的機械能。",
-    "循環控制訊號先令進料輸送帶前進，再令其停止，使下殼片到達定位座。",
-    "上殼片由料匣供料，移載擺臂將其放至已定位且完成施膠的下殼片上方。",
-    "黏著劑由噴嘴流至接合邊；物料流向為分離的上下殼片與黏著劑，匯合成待黏合組件。",
-    "驅動單元令壓合板下行施壓，黏合接合邊；壓合板回升後，完成的包裝件可離開工作區。"
+    "External electrical energy enters the cycle drive unit and is converted into the mechanical energy required by the conveyor belt and the transfer and pressing operations.",
+    "The cycle control signal first commands the infeed conveyor belt to advance, then stops it so the lower shell piece reaches the positioning seat.",
+    "The upper shell piece is fed from the magazine, and the transfer swing arm places it over the positioned lower shell piece after adhesive has been applied.",
+    "Adhesive flows from the nozzle to the joining edge. The material flow combines the separate upper and lower shell pieces with the adhesive to form an assembly ready for bonding.",
+    "The drive unit moves the press plate downward to apply pressure and bond the joining edges. After the press plate rises, the completed package can leave the work area."
   ],
-  "principle": "本機構以間歇式節拍完成殼片黏合。先由輸送帶把下殼片送到定位座並停住，定位座提供基準；噴嘴在接合邊施膠，移載擺臂再把料匣中的上殼片覆合到下殼片上。最後壓合板垂直下行，使接合面在壓力下貼合，隨後抬起以便取出成品。關鍵因果是「先定位、再施膠及覆合、後壓合」；若殼片未對準或黏著劑尚未到位就壓合，接合品質可能不佳。動畫將壓力效果作示意，並不模擬黏著劑固化或實際製程參數。",
+  "principle": "This mechanism bonds shell pieces in an intermittent cycle. First, the conveyor belt moves the lower shell piece to the positioning seat and stops; the seat provides a reference. The nozzle applies adhesive to the joining edge, and the transfer swing arm then places the upper shell piece from the magazine over the lower shell piece. Finally, the press plate moves vertically downward so the joining surfaces are pressed together, then rises to allow the finished product to be removed. The key causal sequence is “position first, then apply adhesive and place the upper shell, then press”; pressing before the shell pieces are aligned or the adhesive is in place may result in poor bonding quality. The animation illustrates the effect of pressure and does not simulate adhesive curing or actual process parameters.",
   "animationStages": [
     {
-      "title": "進料與定位",
-      "explanation": "輸送帶帶動下殼片進入定位座，抵達工作位置後停止；定位座保持其姿態與位置，為後續施膠、覆合建立基準。",
+      "title": "Infeed and Positioning",
+      "explanation": "The conveyor belt moves the lower shell piece into the positioning seat and stops when it reaches the work position. The seat maintains its orientation and position, establishing a reference for subsequent adhesive application and placement of the upper shell.",
       "activeParts": [
         "infeedBelt",
         "alignmentNest",
@@ -203,8 +203,8 @@
       ]
     },
     {
-      "title": "接合邊施膠",
-      "explanation": "下殼片維持靜止，噴嘴在預定接合邊施出黏著劑；只有完成塗布後才進入上殼片覆合階段。",
+      "title": "Applying Adhesive to the Joining Edge",
+      "explanation": "The lower shell piece remains stationary while the nozzle applies adhesive to the predetermined joining edge. The upper shell placement stage begins only after application is complete.",
       "activeParts": [
         "glueNozzle",
         "alignmentNest",
@@ -212,8 +212,8 @@
       ]
     },
     {
-      "title": "取殼與覆合",
-      "explanation": "移載擺臂從料匣取出一片上殼片並擺至下殼片上方，使上下殼片的接合區對齊；此時壓合板保持抬起。",
+      "title": "Picking and Placing the Shell",
+      "explanation": "The transfer swing arm takes one upper shell piece from the magazine and swings it over the lower shell piece, aligning the joining areas of the upper and lower shell pieces. The press plate remains raised at this point.",
       "activeParts": [
         "shellMagazine",
         "transferArm",
@@ -222,8 +222,8 @@
       ]
     },
     {
-      "title": "壓合與釋放",
-      "explanation": "壓合板向下壓住已覆合的殼片接合區，令黏著面貼合；完成示意壓合後壓板抬起，成品準備離開定位區並開始下一循環。",
+      "title": "Pressing and Release",
+      "explanation": "The press plate presses down on the joining area of the shell pieces placed together, bringing the adhesive-coated surfaces into contact. After the illustrative pressing is complete, the press plate rises, and the finished product is ready to leave the positioning area as the next cycle begins.",
       "activeParts": [
         "pressPlaten",
         "alignmentNest",
@@ -289,155 +289,155 @@
     "driveUnit"
   ],
   "learningObjectives": [
-    "能指出料匣、移載擺臂、噴嘴、定位座與壓合板各自如何完成供料、移載、施膠、對位及接合。",
-    "能依因果順序說明下殼片定位、接合邊施膠、上殼片覆合與壓合釋放的循環，並說明壓合前定位及施膠的重要性。",
-    "能區分驅動能量、控制訊號與殼片／黏著劑等物料流，並指出它們如何共同完成包裝黏合。"
+    "Identify how the magazine, transfer swing arm, nozzle, positioning seat, and press plate each perform feeding, transfer, adhesive application, alignment, and joining.",
+    "Explain the cycle in causal order: positioning the lower shell piece, applying adhesive to the joining edge, placing the upper shell piece, and pressing and release. Explain why positioning and adhesive application are important before pressing.",
+    "Distinguish the drive energy, control signals, and material flows such as shell pieces and adhesive, and explain how they work together to complete package bonding."
   ],
-  "studyQuestion": "若上殼片尚未覆到下殼片時壓合板就下行，或下殼片尚未停在定位座便開始施膠，分別會破壞循環中的哪個因果條件？請用零件名稱說明正確的先後順序。",
-  "caveat": "本題名稱未提供可核實的特定實機構造或規格；本模型因此標示為「概念工程模型」，以常見包裝黏合功能關係構成教學示意，並非宣稱存在名為「自動黏殼器」的標準機型。擺臂取放、黏著劑供應及控制方式均為概念化表示，不代表特定產品、工程設計或可直接製造的方案。",
+  "studyQuestion": "If the press plate moves down before the upper shell piece has been placed over the lower shell piece, or adhesive application begins before the lower shell piece has stopped at the positioning seat, which causal condition in the cycle is violated in each case? Use component names to explain the correct sequence.",
+  "caveat": "The name in this question does not provide verifiable details or specifications for a particular real machine. This model is therefore labeled a “Conceptual Engineering Model,” illustrating common functional relationships in packaging bonding; it does not claim that a standard machine called an “Automatic Shell Bonding Machine” exists. The swing-arm picking and placement, adhesive supply, and control methods are conceptual representations and do not represent a specific product, engineering design, or directly manufacturable solution.",
   "mathCourse": {
     "id": "2-14",
-    "title": "自動黏殼器",
+    "title": "Automatic Shell-Bonding Machine",
     "equations": [
       {
-        "name": "進料輸送位移（定速近似）",
+        "name": "Feed Conveyor Displacement (Constant-Speed Approximation)",
         "equation": "Δx = vΔt",
         "variables": [
           {
             "symbol": "Δx",
-            "meaning": "下殼片在輸送帶上的位移",
+            "meaning": "Displacement of the Lower Shell on the Conveyor Belt",
             "unit": "m"
           },
           {
             "symbol": "v",
-            "meaning": "輸送帶前進期間的平均線速度",
+            "meaning": "Average Linear Speed of the Conveyor Belt During Forward Motion",
             "unit": "m/s"
           },
           {
             "symbol": "Δt",
-            "meaning": "輸送帶前進的時間",
+            "meaning": "Duration of Conveyor Belt Forward Motion",
             "unit": "s"
           }
         ],
-        "assumptions": "輸送帶在所考慮的進料區間以近似固定速度運動，且殼片與帶面間無顯著滑動；速度變化、啟停加速度、打滑或殼片碰到定位座後，不能用此式直接預測完整位置。定位後的停留階段應另視為 v≈0。",
+        "assumptions": "The conveyor belt moves at an approximately constant speed over the feed interval considered, and there is no significant slipping between the shell and the belt surface. This equation cannot be used directly to predict the complete position when speed changes, during startup or stopping acceleration, if slipping occurs, or after the shell contacts the locating stop. Treat the post-positioning dwell phase separately as v≈0.",
         "workedExample": {
-          "question": "概念示例中，下殼片隨輸送帶以 0.12 m/s 前進 2.5 s，定速近似下位移為多少？",
+          "question": "In a conceptual example, the lower shell moves with the conveyor belt at 0.12 m/s for 2.5 s. What is its displacement under the constant-speed approximation?",
           "steps": [
-            "使用 Δx = vΔt，代入 v = 0.12 m/s、Δt = 2.5 s。",
-            "計算 Δx = 0.12 × 2.5 = 0.30 m；單位為 (m/s)×s = m。"
+            "Use Δx = vΔt, substituting v = 0.12 m/s and Δt = 2.5 s.",
+            "Calculate Δx = 0.12 × 2.5 = 0.30 m; the units are (m/s)×s = m."
           ],
-          "answer": "下殼片位移為 0.30 m。這是自訂教學數值，不代表特定設備規格。"
+          "answer": "The lower shell displacement is 0.30 m. This is an invented instructional value and does not represent the specifications of any particular machine."
         }
       },
       {
-        "name": "黏著劑體積流率",
+        "name": "Adhesive Volumetric Flow Rate",
         "equation": "Q = ΔV/Δt",
         "variables": [
           {
             "symbol": "Q",
-            "meaning": "黏著劑的平均體積流率",
+            "meaning": "Average Volumetric Flow Rate of the Adhesive",
             "unit": "m³/s"
           },
           {
             "symbol": "ΔV",
-            "meaning": "指定施膠期間流出的黏著劑體積",
+            "meaning": "Volume of Adhesive Dispensed During the Specified Application Period",
             "unit": "m³"
           },
           {
             "symbol": "Δt",
-            "meaning": "施膠期間",
+            "meaning": "Adhesive Application Period",
             "unit": "s"
           }
         ],
-        "assumptions": "此式描述一段時間內的平均供膠量，不假設噴嘴內部流場或黏著劑的本構性質；若流量脈動、黏度隨溫度或剪切改變、噴嘴堵塞，平均值不能代表瞬時流量，也不能單獨判定黏合品質。",
+        "assumptions": "This equation describes the average amount of adhesive dispensed over a period of time. It makes no assumptions about the flow field inside the nozzle or the constitutive properties of the adhesive. If the flow pulsates, viscosity changes with temperature or shear, or the nozzle becomes clogged, the average value does not represent the instantaneous flow rate and cannot by itself determine bond quality.",
         "workedExample": {
-          "question": "概念示例中，噴嘴在 4.0 s 內供出 1.2 mL 黏著劑，平均體積流率是多少？",
+          "question": "In a conceptual example, a nozzle dispenses 1.2 mL of adhesive in 4.0 s. What is the average volumetric flow rate?",
           "steps": [
-            "先換算體積：1.2 mL = 1.2 × 10⁻⁶ m³。",
-            "代入 Q = ΔV/Δt：Q = (1.2 × 10⁻⁶ m³)/(4.0 s) = 3.0 × 10⁻⁷ m³/s。"
+            "First convert the volume: 1.2 mL = 1.2 × 10⁻⁶ m³.",
+            "Substitute into Q = ΔV/Δt: Q = (1.2 × 10⁻⁶ m³)/(4.0 s) = 3.0 × 10⁻⁷ m³/s."
           ],
-          "answer": "平均體積流率為 3.0 × 10⁻⁷ m³/s（等於 0.30 mL/s）。此為自訂教學數值，並非特定噴嘴參數。"
+          "answer": "The average volumetric flow rate is 3.0 × 10⁻⁷ m³/s (equal to 0.30 mL/s). This is an invented instructional value, not a parameter for any particular nozzle."
         }
       },
       {
-        "name": "壓合接觸面的平均壓力",
+        "name": "Average Pressure on the Pressed Contact Surface",
         "equation": "p = F/A",
         "variables": [
           {
             "symbol": "p",
-            "meaning": "壓合接觸面的平均法向壓力",
+            "meaning": "Average Normal Pressure on the Pressed Contact Surface",
             "unit": "Pa"
           },
           {
             "symbol": "F",
-            "meaning": "壓合板施於接合區的法向力",
+            "meaning": "Normal Force Applied by the Pressing Plate to the Bonding Area",
             "unit": "N"
           },
           {
             "symbol": "A",
-            "meaning": "承受該力的有效接觸面積",
+            "meaning": "Effective Contact Area Supporting That Force",
             "unit": "m²"
           }
         ],
-        "assumptions": "假設接觸面積明確且壓力可用均勻分布的平均值代表；壓板傾斜、殼片翹曲、局部接觸、材料變形或黏著層厚薄不均時，局部壓力可能與平均值相差很大。此式不推算黏著劑固化、接合強度或任何特定製程規格。",
+        "assumptions": "Assume the contact area is clearly defined and that pressure can be represented by a uniformly distributed average value. If the press plate is tilted, the shells are warped, contact is localized, the material deforms, or the adhesive layer has uneven thickness, local pressure may differ greatly from the average. This equation does not predict adhesive curing, bond strength, or any specific process specifications.",
         "workedExample": {
-          "question": "概念示例中，壓合板對接合區施加 18 N 法向力，假設有效接觸面積為 0.0060 m²，平均壓力為多少？",
+          "question": "In a conceptual example, a pressing plate applies a normal force of 18 N to the bonding area. Assuming an effective contact area of 0.0060 m², what is the average pressure?",
           "steps": [
-            "使用 p = F/A，代入 F = 18 N、A = 0.0060 m²。",
-            "計算 p = 18/0.0060 = 3000 N/m²；而 1 Pa = 1 N/m²。"
+            "Use p = F/A, substituting F = 18 N and A = 0.0060 m².",
+            "Calculate p = 18/0.0060 = 3000 N/m²; and 1 Pa = 1 N/m²."
           ],
-          "answer": "平均壓力為 3000 Pa（3.0 kPa）。數值僅為自訂教學示例，不代表實機性能或建議設定。"
+          "answer": "The average pressure is 3000 Pa (3.0 kPa). This value is an invented instructional example and does not represent actual machine performance or a recommended setting."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能觀察自動黏殼器各零件的工作，並依序說出下殼片進料定位、噴嘴施膠、擺臂放上殼片及壓板壓合。",
-        "prerequisites": "能辨認前後、上下與快慢，並知道物體受推或受壓會移動或貼在一起。",
-        "lesson": "觀察輸送帶把下殼片送到定位座後停下，定位座像對齊用的邊界，讓後續動作有固定位置。接著噴嘴把黏著劑送到接合邊，擺臂再放上上殼片，最後壓板向下使兩片貼合。用「先定位、再施膠與覆合、後壓合」說明各步不能任意顛倒。",
-        "activity": "用紙片、紙盒和可移除膠帶排演循環，一位同學操作進料、一位操作擺臂、一位扮演壓板，並在每一步說出對應零件名稱。",
-        "challenge": "如果下殼片還在移動時就施膠，或上殼片尚未放好就壓合，指出哪個步驟的條件尚未完成，並說明可能看到的結果。"
+        "level": "Elementary School",
+        "objective": "Can observe how the parts of an automatic shell-bonding machine work and describe in order how the lower shell is fed and positioned, adhesive is dispensed by the nozzle, the upper shell is placed by the swing arm, and the shells are pressed together by the press plate.",
+        "prerequisites": "Can identify front and back, up and down, and fast and slow, and understand that an object moves or sticks to another when pushed or pressed.",
+        "lesson": "Observe the conveyor belt carrying the lower shell to the locating stop and then stopping. The stop acts like an alignment boundary, providing a fixed position for the next actions. Next, the nozzle dispenses adhesive along the bonding edge, the swing arm places the upper shell on top, and finally the press plate moves down to join the two shells. Explain why the steps must not be arbitrarily reordered: “position first, then apply adhesive and place the upper shell, and press them together last.”",
+        "activity": "Act out the cycle using paper, a cardboard box, and removable tape. One student operates the feed, one operates the swing arm, and one plays the role of the press plate. At each step, say the name of the corresponding part.",
+        "challenge": "If adhesive is dispensed while the lower shell is still moving, or the shells are pressed together before the upper shell is in place, identify which step’s conditions have not yet been met and explain what might happen."
       },
       {
-        "level": "國中",
-        "objective": "能用比例與代入計算簡化的輸送位移、平均施膠流率及平均壓力，並解釋各量與機構步驟的關係。",
-        "prerequisites": "能使用長度、時間、體積、面積、力的常用單位，進行小數乘除與基本單位換算。",
-        "lesson": "在輸送帶近似等速且殼片不打滑時，位移與前進時間成正比，可用 Δx = vΔt 描述進料段；定位停住時則不再前進。噴嘴平均供膠量可用 Q = ΔV/Δt 表示，壓板在接觸區的平均壓力可用 p = F/A 表示。練習代入數值並檢查單位，理解這些平均模型不會描述打滑、瞬間流量或局部壓力。",
-        "activity": "以自訂的輸送速度與時間算出位移，再把一個假想供膠體積除以施膠時間、把假想壓合力除以接觸面積；將三個答案及單位填入循環流程圖。",
-        "challenge": "在其他條件不變的簡化前提下，若輸送時間加倍、施膠時間加倍或接觸面積加倍，各公式中的對應結果如何改變？分別指出所用公式及其前提。"
+        "level": "Middle School",
+        "objective": "Can use proportions and substitution to calculate simplified conveyor displacement, average adhesive flow rate, and average pressure, and explain how each quantity relates to the mechanism’s steps.",
+        "prerequisites": "Can use common units for length, time, volume, area, and force, and perform decimal multiplication and division and basic unit conversions.",
+        "lesson": "When the conveyor belt moves at approximately constant speed and the shell does not slip, displacement is proportional to forward-motion time and can be described by Δx = vΔt during the feed phase; when the shell stops at the locating stop, it no longer advances. The average adhesive delivery rate from the nozzle can be expressed as Q = ΔV/Δt, and the average pressure in the press plate’s contact area can be expressed as p = F/A. Practice substituting values and checking units, and understand that these average models do not describe slipping, instantaneous flow rate, or local pressure.",
+        "activity": "Use an invented conveyor speed and time to calculate displacement. Then divide a hypothetical adhesive volume by the application time, and divide a hypothetical pressing force by the contact area. Enter the three answers and their units in a cycle flowchart.",
+        "challenge": "Under the simplified assumption that all other conditions remain unchanged, how would the corresponding result in each formula change if the conveyor time, adhesive application time, or contact area doubled? Identify the formula used in each case and its assumptions."
       },
       {
-        "level": "高中",
-        "objective": "能以代數重排三個模型、分析變數比例關係，並用表格或圖表辨別理想平均關係與實際循環偏差。",
-        "prerequisites": "熟悉代數式移項、比例圖表、平均速度與壓力的物理意義，並能將毫升等單位換算為 SI 單位。",
-        "lesson": "將 Δx = vΔt 改寫為 v = Δx/Δt，可用位移—時間圖的斜率表示進料期間的平均速度；停帶階段的斜率接近零。將 Q = ΔV/Δt 與 p = F/A 分別改寫，可看出固定供膠體積下施膠時間延長會降低平均流率，而固定法向力下接觸面積增加會降低平均壓力。以分段表格表示進料、停留、施膠、覆合與壓合，注意三個式子不等於完整的黏合品質模型。",
-        "activity": "建立一組自訂的分段循環資料，繪製位移—時間圖，計算一段施膠的平均流率與一段壓合的平均壓力，並在圖表註記模型失效的可能時點。",
-        "challenge": "假設輸送帶在進料期間並非定速，說明為何端點位移除以時間只能得到平均速度；提出需要額外收集哪些時間序列資料，才能比較平均模型與變速運動。"
+        "level": "High School",
+        "objective": "Can rearrange the three models algebraically, analyze proportional relationships between variables, and use tables or graphs to distinguish ideal average relationships from deviations in an actual cycle.",
+        "prerequisites": "Familiar with rearranging algebraic equations, proportionality graphs, and the physical meanings of average speed and pressure, and able to convert units such as milliliters to SI units.",
+        "lesson": "Rearrange Δx = vΔt as v = Δx/Δt; the slope of a displacement–time graph represents the average speed during feeding, while the slope during the stopped-belt phase is close to zero. Rearranging Q = ΔV/Δt and p = F/A shows that, for a fixed adhesive volume, extending the application time lowers the average flow rate, while, for a fixed normal force, increasing the contact area lowers the average pressure. Use a segmented table to represent feeding, dwell, adhesive application, placement of the upper shell, and pressing, and note that the three equations do not constitute a complete model of bond quality.",
+        "activity": "Create an invented set of segmented cycle data, plot a displacement–time graph, calculate the average flow rate for an adhesive application interval and the average pressure for a pressing interval, and annotate the graph to indicate possible points where the model fails.",
+        "challenge": "Suppose the conveyor belt does not move at constant speed during feeding. Explain why dividing the endpoint displacement by the time gives only the average speed. Propose what additional time-series data would need to be collected to compare the average model with variable-speed motion."
       },
       {
-        "level": "大學",
-        "objective": "能以微積分、向量與工程建模語言擴充平均公式，建立包含定位與作動時序的簡化循環模型。",
-        "prerequisites": "具備微積分、向量分解、基本流體量綱概念與工程實驗資料繪圖能力。",
-        "lesson": "將進料運動一般化為 Δx = ∫v(t)dt，並將平均流率寫成 Q̄ = (1/Δt)∫Q(t)dt，以區分瞬時變化與週期平均。壓合時以法向力向量在接觸面法線方向的分量定義 Fₙ，再以 p̄ = Fₙ/A 建立面平均量；遇到非均勻接觸時需考慮局部場 p(x,y)。把輸送停止條件、施膠完成、擺臂覆合與壓板下行視為有先後限制的事件，建模時明確標出假設及可觀測輸出。",
-        "activity": "用自訂的離散時間資料近似積分，重建一個循環的輸送位移與平均供膠量，再以力與接觸面積估算平均壓力；比較時間步長改變對結果的影響。",
-        "challenge": "提出一個可檢驗的模型，研究定位誤差如何傳遞到施膠區與壓合接觸區；指出應量測的位移、力或流量訊號，以及模型未涵蓋的黏彈性或固化效應。"
+        "level": "University",
+        "objective": "Can extend the average equations using the language of calculus, vectors, and engineering modeling to build a simplified cycle model that includes positioning and actuation timing.",
+        "prerequisites": "Has skills in calculus, vector decomposition, basic fluid dimensional analysis, and plotting engineering experimental data.",
+        "lesson": "Generalize feed motion as Δx = ∫v(t)dt and write average flow rate as Q̄ = (1/Δt)∫Q(t)dt to distinguish instantaneous variation from the cycle average. During pressing, define Fₙ as the component of the force vector in the normal direction to the contact surface, then use p̄ = Fₙ/A to define the area-averaged quantity; for nonuniform contact, account for the local field p(x,y). Treat the conveyor stop condition, completion of adhesive application, placement of the upper shell by the swing arm, and downward motion of the press plate as events with precedence constraints. Clearly state assumptions and observable outputs in the model.",
+        "activity": "Use invented discrete-time data to approximate the integrals, reconstruct the conveyor displacement and average adhesive delivery over one cycle, and estimate average pressure from force and contact area. Compare how changing the time step affects the results.",
+        "challenge": "Propose a testable model to study how positioning error propagates to the adhesive application area and the pressing contact area. Identify the displacement, force, or flow signals that should be measured, as well as viscoelastic or curing effects not covered by the model."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法與系統辨識檢視簡化輸送、施膠與壓合模型的適用域，並量化模型殘差。",
-        "prerequisites": "具備常微分方程、數值積分、量測誤差與基本系統辨識知識，能區分模型參數、輸入與輸出。",
-        "lesson": "對輸送段可將距離、速度與時間以特徵尺度無因次化，檢查無因次位移與無因次時間在不同節拍下是否相似；對施膠則以無因次流量比較週期尺度與供膠尺度，但不在缺少流變資料時推定噴嘴內流場。壓合平均式 p = F/A 可作基準模型，再以接觸面分布及結構柔度的量測或數值模型檢視偏差。透過系統辨識估計可辨識參數，使用殘差、重複試驗與敏感度分析確認模型能否支援循環層級預測，而非宣稱黏合強度。",
-        "activity": "以明確標示為教學用的模擬訊號進行參數擬合，分別估計等效輸送速度、平均施膠流率及有效壓合面積，並用留出資料及殘差圖檢查模型。",
-        "challenge": "設計一個比較平均壓力與局部接觸壓力模型的研究方案，說明需要哪些感測量、哪些參數可能不可辨識，以及如何以無因次群或尺度分析選擇對照條件。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to examine the range of applicability of simplified conveyor, adhesive application, and pressing models, and quantify model residuals.",
+        "prerequisites": "Has knowledge of ordinary differential equations, numerical integration, measurement error, and basic system identification, and can distinguish model parameters, inputs, and outputs.",
+        "lesson": "For the conveyor segment, nondimensionalize distance, speed, and time using characteristic scales, and check whether the nondimensional displacement and nondimensional time remain similar at different cycle times. For adhesive application, compare cycle and dispensing scales using a nondimensional flow rate, but do not infer the flow field inside the nozzle without rheological data. The average pressing equation p = F/A can serve as a baseline model; then use measurements or numerical models of the contact pressure distribution and structural compliance to examine deviations. Estimate identifiable parameters through system identification, and use residuals, repeated trials, and sensitivity analysis to determine whether the model can support cycle-level predictions, rather than claiming to predict bond strength.",
+        "activity": "Fit parameters to simulated signals clearly labeled as instructional, estimating the equivalent conveyor speed, average adhesive flow rate, and effective pressing area separately, then check the model using held-out data and residual plots.",
+        "challenge": "Design a study comparing average-pressure and local-contact-pressure models. Explain what measurements are needed, which parameters may be unidentifiable, and how to select comparison conditions using dimensionless groups or scaling analysis."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證的研究問題，界定自動黏殼器概念模型的可推論範圍，並以實驗設計與不確定度分析評估機構循環模型。",
-        "prerequisites": "具備機電系統建模、實驗設計、統計推論與不確定度傳遞基礎，並能批判性評估理想化假設。",
-        "lesson": "研究可由一個可反駁的問題開始，例如定位偏差與施膠時序變異是否共同改變壓合期間的接觸分布；此問題須以可觀測量定義，且不把概念模型當作已驗證的實機。可將輸送積分、施膠體積平衡及壓力面平均式嵌入混合事件模型，對連續運動與離散控制狀態進行數值分析。藉由校正、重複量測、誤差傳遞及模型比較，報告參數與預測的不確定度、失效情境和可重現性。可延伸探索流變耦合、柔性殼片接觸、感測器配置或控制時序的辨識，不預設唯一研究路徑。",
-        "activity": "撰寫一頁研究預案，列出假設、輸入輸出、可量測指標、對照條件、估計方法、驗證資料及不確定度來源；以模擬或安全的非臨床教學量測示範一項驗證，不設定真實生產參數。",
-        "challenge": "提出至少兩種競爭模型解釋定位偏差、供膠波動與壓力分布之間的關聯，設計能區分它們的實驗，並說明樣本變異、儀器解析度與結構性模型誤差如何限制結論。"
+        "level": "Doctoral Level",
+        "objective": "Formulate verifiable research questions, define the inferential scope of the conceptual model of an automatic shell-bonding machine, and evaluate its mechanism-cycle model through experimental design and uncertainty analysis.",
+        "prerequisites": "Have a foundation in electromechanical system modeling, experimental design, statistical inference, and uncertainty propagation, and be able to critically evaluate idealized assumptions.",
+        "lesson": "A study can begin with a falsifiable question—for example, whether positioning error and variation in adhesive-application timing jointly change the contact distribution during pressing. Define the question in terms of observable quantities, and do not treat the conceptual model as a validated machine. The conveyor integral, adhesive-volume balance, and pressure-surface averaging equation can be embedded in a hybrid event model to numerically analyze continuous motion and discrete control states. Through calibration, repeated measurements, error propagation, and model comparison, report uncertainty in parameters and predictions, failure scenarios, and reproducibility. Further investigations could examine rheological coupling, contact with flexible shell pieces, sensor placement, or identification of control timing, without assuming a single research path.",
+        "activity": "Write a one-page research plan listing assumptions, inputs and outputs, measurable metrics, control conditions, estimation methods, validation data, and sources of uncertainty. Demonstrate one validation using simulation or safe, nonclinical instructional measurements; do not specify real production parameters.",
+        "challenge": "Propose at least two competing models to explain the relationships among positioning error, adhesive-supply fluctuations, and pressure distribution; design an experiment that can distinguish between them; and explain how sample variability, instrument resolution, and structural model error limit the conclusions."
       }
     ]
   }

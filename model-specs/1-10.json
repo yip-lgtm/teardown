@@ -1,15 +1,15 @@
 {
   "id": "1-10",
   "chapter": 1,
-  "chapterTitle": "劃時代的機械",
-  "name": "滾珠螺桿",
-  "detail": "以剖視教學模型呈現滾珠螺桿的傳動關係：馬達經聯軸器使螺桿軸旋轉；螺帽內的滾珠在軸與螺帽相配的螺旋滾道間承載並滾動，螺帽因受導向而不能跟著旋轉，遂沿軸向移動。回珠管讓滾珠離開承載區後返回循環起點。支承座定位螺桿端部，直線導軌及滑座示意限制螺帽總成的旋轉並承受側向力。零件以分層、局部剖視方式展示，螺旋滾道用軸與螺帽上的色帶及可見滾珠示意，不將基礎幾何誤稱為精確螺紋模型。",
-  "modelFamily": "滾珠螺桿直線傳動機構",
-  "designStatus": "機械原理模型",
+  "chapterTitle": "Revolutionary Machines",
+  "name": "Ball Screw",
+  "detail": "A cutaway teaching model illustrates the drive relationship of a ball screw: the motor rotates the screw shaft through a coupling; balls inside the nut carry load and roll between the matching helical raceways on the shaft and nut. Because it is guided against rotation, the nut moves axially instead. The return tube carries the balls back to the start of the circulation path after they leave the load-carrying zone. The support block locates the end of the screw, while the linear guide and carriage illustrate how rotation of the nut assembly is constrained and lateral forces are supported. Components are shown in layers and with partial cutaways. The helical raceways are illustrated using colored bands on the shaft and nut and visible balls; the basic geometry is not misrepresented as a precise thread model.",
+  "modelFamily": "Ball-Screw Linear Drive Mechanism",
+  "designStatus": "Mechanical Principles Model",
   "parts": [
     {
       "id": "screw_shaft",
-      "label": "螺桿軸（螺旋滾道）",
+      "label": "Screw Shaft (Helical Raceway)",
       "geometry": "cylinder",
       "position": [
         0,
@@ -27,11 +27,11 @@
         -1
       ],
       "color": "#70839A",
-      "function": "沿模型 Y 軸布置並繞自身軸線旋轉；外周螺旋滾道與螺帽滾道共同形成滾珠運行路徑，將輸入轉動轉為螺帽的軸向位移。"
+      "function": "Arranged along the model’s Y-axis and rotating about its own axis. The helical raceway on its outer surface and the nut raceway jointly form the ball path, converting the input rotation into axial displacement of the nut."
     },
     {
       "id": "ball_nut",
-      "label": "滾珠螺帽",
+      "label": "Ball Nut",
       "geometry": "cylinder",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#D69A45",
-      "function": "包覆螺桿軸的螺帽本體，內部滾道容納承載滾珠；在導向限制下不隨軸旋轉，而沿軸線平移並輸出推力。"
+      "function": "The nut body surrounds the screw shaft, and its internal raceway accommodates the load-carrying balls. Constrained by the guide, it does not rotate with the shaft; instead, it translates along the axis and delivers thrust."
     },
     {
       "id": "balls",
-      "label": "承載滾珠組",
+      "label": "Load-Carrying Balls",
       "geometry": "sphere",
       "position": [
         0.38,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#E8EDF2",
-      "function": "多顆滾珠位於螺桿軸與螺帽的配合滾道之間，承受接觸載荷並以滾動取代大部分滑動摩擦；沿循環路徑運行。"
+      "function": "Multiple balls sit between the matching raceways of the screw shaft and nut, carrying contact loads and replacing most sliding friction with rolling friction as they travel along the circulation path."
     },
     {
       "id": "return_tube",
-      "label": "滾珠回流管",
+      "label": "Ball Return Tube",
       "geometry": "pipe",
       "position": [
         0.58,
@@ -93,11 +93,11 @@
         0.75
       ],
       "color": "#59A6A2",
-      "function": "連接螺帽滾道循環的兩端，使滾珠離開主要承載區後回到循環起點；其作用是回珠，不是驅動螺帽。"
+      "function": "Connects the two ends of the circulation path in the nut raceway, returning the balls to the start of the path after they leave the main load-carrying zone. Its function is to return the balls, not to drive the nut."
     },
     {
       "id": "bearing_support",
-      "label": "軸端支承座",
+      "label": "Shaft-End Support Block",
       "geometry": "box",
       "position": [
         0,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#52677C",
-      "function": "支承並定位螺桿軸端，讓軸可在受支承狀態下旋轉；示意承受軸向及徑向反力，不代表特定軸承內部構造。"
+      "function": "Supports and locates the end of the screw shaft, allowing the shaft to rotate while supported. It illustrates the support of axial and radial reaction forces and does not represent the internal construction of any specific bearing."
     },
     {
       "id": "motor_coupling",
-      "label": "馬達聯軸器",
+      "label": "Motor Coupling",
       "geometry": "cylinder",
       "position": [
         0,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#E07A55",
-      "function": "連接外部旋轉輸入端與螺桿軸端並傳遞扭矩；模型用短圓柱代表聯接關係，不指定聯軸器型式。"
+      "function": "Connects the external rotary input to the end of the screw shaft and transmits torque. A short cylinder represents the connection in the model; no specific coupling type is indicated."
     },
     {
       "id": "linear_guide",
-      "label": "直線導軌與滑座",
+      "label": "Linear Guide and Carriage",
       "geometry": "rod",
       "position": [
         0.9,
@@ -159,11 +159,11 @@
         1
       ],
       "color": "#567C91",
-      "function": "與螺桿軸平行，滑座連接螺帽總成並限制其繞軸旋轉，使螺帽主要只能沿 Y 軸移動；亦示意承受側向導引力。"
+      "function": "Parallel to the screw shaft, the carriage connects to the nut assembly and prevents it from rotating about the shaft, so the nut can move primarily along the Y-axis. It also illustrates support of lateral guiding forces."
     },
     {
       "id": "carriage",
-      "label": "輸出滑台",
+      "label": "Output Slide",
       "geometry": "box",
       "position": [
         1.18,
@@ -181,21 +181,21 @@
         0
       ],
       "color": "#9A78B5",
-      "function": "與滾珠螺帽及導向滑座相連，隨螺帽沿軸向平移，將直線位移與推力傳給外部負載。"
+      "function": "Connected to the ball nut and guide carriage, it translates axially with the nut, transmitting linear displacement and thrust to an external load."
     }
   ],
   "energyPath": [
-    "外部馬達提供旋轉能量與扭矩，經聯軸器傳至螺桿軸。",
-    "螺桿軸旋轉，使螺旋滾道相對螺帽滾道運動；滾道接觸力推動滾珠滾動。",
-    "承載滾珠把接觸力傳給螺帽，形成沿螺桿軸線的軸向推力。",
-    "直線導軌限制螺帽總成旋轉，故螺帽與輸出滑台沿軸向平移。",
-    "滾珠離開承載段後經回流管返回循環起點；能量則由滑台傳至外部負載。"
+    "An external motor supplies rotational energy and torque, which are transmitted to the screw shaft through the coupling.",
+    "The screw shaft rotates, moving its helical raceway relative to the nut raceway; contact forces between the raceways cause the balls to roll.",
+    "The load-carrying balls transmit contact forces to the nut, producing axial thrust along the screw shaft.",
+    "The linear guide prevents the nut assembly from rotating, so the nut and output slide translate axially.",
+    "After leaving the load-carrying section, the balls return to the start of the circulation path through the return tube; energy is transmitted from the slide to the external load."
   ],
-  "principle": "滾珠螺桿是螺旋副的滾動式傳動：螺桿旋轉時，螺旋滾道迫使介於螺桿與螺帽之間的滾珠沿滾道運動，滾珠的接觸力對螺帽產生軸向分力。若螺帽被導軌防止旋轉，它便沿螺桿軸線平移；反過來固定螺桿並旋轉螺帽，也可得到相對直線運動。滾珠循環回流以維持連續運轉。理想運動方向由旋轉方向及螺旋旋向決定，每轉位移與螺桿導程相關；本模型不設定導程或尺寸。滾動接觸通常可降低摩擦、提高傳動效率，但仍需潤滑、預壓與適當支承才能維持性能。",
+  "principle": "A ball screw is a rolling-contact transmission based on a screw pair: as the screw rotates, its helical raceway drives the balls between the screw and nut along the raceways, and the contact forces exert an axial component on the nut. If the nut is prevented from rotating by a guide, it translates along the screw axis. Conversely, fixing the screw and rotating the nut can also produce relative linear motion. The balls circulate back through the return path to maintain continuous operation. The ideal direction of motion is determined by the direction of rotation and the handedness of the helix, and the displacement per revolution is related to the screw lead; no lead or dimensions are specified for this model. Rolling contact can generally reduce friction and improve transmission efficiency, but lubrication, preload, and appropriate support are still needed to maintain performance.",
   "animationStages": [
     {
-      "title": "旋轉輸入",
-      "explanation": "外部馬達透過聯軸器向螺桿軸輸入扭矩；支承座固定軸端位置，軸繞自身 Y 軸旋轉。",
+      "title": "Rotary Input",
+      "explanation": "An external motor inputs torque to the screw shaft through the coupling. The support block fixes the shaft-end position, and the shaft rotates about its own Y-axis.",
       "activeParts": [
         "motor_coupling",
         "screw_shaft",
@@ -203,8 +203,8 @@
       ]
     },
     {
-      "title": "滾道推動滾珠",
-      "explanation": "螺桿與螺帽的螺旋滾道相對運動，接觸力令承載滾珠沿螺旋路徑滾動，並把力傳到螺帽。",
+      "title": "Raceways Drive the Balls",
+      "explanation": "The helical raceways of the screw and nut move relative to each other. Contact forces cause the load-carrying balls to roll along the helical path and transmit force to the nut.",
       "activeParts": [
         "screw_shaft",
         "balls",
@@ -212,8 +212,8 @@
       ]
     },
     {
-      "title": "螺帽與滑台直線輸出",
-      "explanation": "導軌阻止螺帽總成跟著螺桿旋轉；螺旋運動轉為螺帽及滑台沿 Y 軸的平移，輸出直線推力。",
+      "title": "Linear Output from the Nut and Slide",
+      "explanation": "The guide prevents the nut assembly from rotating with the screw. The helical motion is converted into translation of the nut and slide along the Y-axis, producing linear thrust.",
       "activeParts": [
         "ball_nut",
         "linear_guide",
@@ -221,8 +221,8 @@
       ]
     },
     {
-      "title": "滾珠回流並連續循環",
-      "explanation": "滾珠離開承載滾道的一端後經回流管返回另一端，再進入承載區；螺桿持續旋轉即可維持連續的直線進給。",
+      "title": "Ball Return and Continuous Circulation",
+      "explanation": "After leaving one end of the load-carrying raceway, the balls return through the return tube to the other end and re-enter the load-carrying zone. Continuous screw rotation maintains continuous linear feed.",
       "activeParts": [
         "balls",
         "return_tube",
@@ -299,160 +299,160 @@
     "carriage"
   ],
   "learningObjectives": [
-    "指出螺桿軸、滾珠、螺帽、回流管、支承座與直線導軌各自的功能及相互位置。",
-    "解釋螺桿旋轉如何經滾道接觸力與滾珠轉成螺帽軸向推力，並說明防止螺帽旋轉為何重要。",
-    "描述滾珠由承載滾道進入回流管再返回的循環，並辨別旋轉輸入、直線輸出及負載路徑。"
+    "Identify the functions and relative positions of the screw shaft, balls, nut, return tube, support block, and linear guide.",
+    "Explain how screw rotation is converted through raceway contact forces and the balls into axial thrust on the nut, and why it is important to prevent the nut from rotating.",
+    "Describe how the balls circulate from the load-carrying raceway into the return tube and back, and distinguish the rotary input, linear output, and load path."
   ],
-  "studyQuestion": "若移除直線導軌的防轉作用，螺桿仍由馬達旋轉時，螺帽總成可能出現什麼不同運動？請依滾道、滾珠受力及螺帽約束說明原因；再指出回流管在其中負責什麼、又不負責什麼。",
-  "caveat": "此為機械原理示意模型，使用基礎幾何簡化螺旋滾道、軸承支承及回珠通道，並非可製造的精確 CAD 或特定廠牌實物。滾珠位置與回流管形狀僅用於解說循環概念；實際產品的滾珠數量、回流結構、預壓與支承配置依設計而異。動畫中的轉角與位移為示意，未按特定導程建立比例關係。",
+  "studyQuestion": "If the linear guide’s anti-rotation function were removed while the motor continued to rotate the screw, what different motion might the nut assembly undergo? Explain why in terms of the raceways, forces on the balls, and constraints on the nut. Then state what the return tube does and does not do in this process.",
+  "caveat": "This is a mechanical-principle demonstration model. It uses simplified basic geometry for the helical raceways, bearing supports, and ball-return passage; it is not a precise, manufacturable CAD model or a model of any specific brand’s product. The ball positions and return-tube shape are for explaining the circulation concept only. The number of balls, return structure, preload, and support arrangement vary by product design. The rotation angle and displacement in the animation are illustrative and are not scaled according to any specific lead.",
   "mathCourse": {
     "id": "1-10",
-    "title": "滾珠螺桿直線傳動機構",
+    "title": "Ball Screw Linear Drive Mechanism",
     "equations": [
       {
-        "name": "旋轉角與軸向位移的導程關係",
+        "name": "Relationship Between Rotation Angle and Axial Displacement via Lead",
         "equation": "x = Lθ/(2π)",
         "variables": [
           {
             "symbol": "x",
-            "meaning": "螺帽沿軸線的位移",
+            "meaning": "Nut displacement along the axis",
             "unit": "m"
           },
           {
             "symbol": "L",
-            "meaning": "螺桿每轉一圈的導程",
+            "meaning": "Screw lead per revolution",
             "unit": "m"
           },
           {
             "symbol": "θ",
-            "meaning": "螺桿相對轉角",
+            "meaning": "Relative rotation angle of the screw",
             "unit": "rad"
           }
         ],
-        "assumptions": "假設螺帽由直線導軌防止旋轉、螺桿與螺帽無相對滑移，且導程固定；忽略彈性變形、間隙、回程誤差及瞬態。若螺帽可跟轉、存在失步或機構變形，此式不再準確描述實際位移。",
+        "assumptions": "Assume the linear guide prevents the nut from rotating, there is no relative slip between the screw and nut, and the lead is constant; neglect elastic deformation, backlash, return error, and transients. If the nut can rotate along with the screw, step loss occurs, or the mechanism deforms, this equation no longer accurately describes the actual displacement.",
         "workedExample": {
-          "question": "某假想滾珠螺桿導程為 0.008 m，螺桿轉過 3π rad；理想情況下螺帽移動多少？",
+          "question": "A hypothetical ball screw has a lead of 0.008 m, and the screw rotates through 3π rad. How far does the nut move under ideal conditions?",
           "steps": [
-            "代入 x = Lθ/(2π)：x = 0.008 m × 3π rad/(2π rad)。",
-            "約去 π 並計算：x = 0.008 × 1.5 m = 0.012 m。"
+            "Substitute into x = Lθ/(2π): x = 0.008 m × 3π rad/(2π rad).",
+            "Cancel π and calculate: x = 0.008 × 1.5 m = 0.012 m."
           ],
-          "answer": "螺帽沿軸線移動 0.012 m（12 mm）；方向由螺旋旋向及轉動方向決定。"
+          "answer": "The nut moves 0.012 m (12 mm) along the axis; the direction depends on the screw's helix hand and direction of rotation."
         }
       },
       {
-        "name": "轉速與理想直線速度換算",
+        "name": "Conversion Between Rotational Speed and Ideal Linear Speed",
         "equation": "v = Ln/60",
         "variables": [
           {
             "symbol": "v",
-            "meaning": "螺帽軸向速度",
+            "meaning": "Nut axial velocity",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "L",
-            "meaning": "螺桿導程",
+            "meaning": "Screw lead",
             "unit": "m·rev⁻¹"
           },
           {
             "symbol": "n",
-            "meaning": "螺桿轉速",
+            "meaning": "Screw rotational speed",
             "unit": "rev·min⁻¹"
           }
         ],
-        "assumptions": "假設轉速穩定、每轉軸向位移等於固定導程，且導軌約束螺帽不轉；使用 60 s/min 將分鐘換算為秒。此關係不包含加減速、負載造成的變形、間隙或控制誤差。",
+        "assumptions": "Assume a steady rotational speed, an axial displacement equal to the fixed lead per revolution, and a guide that constrains the nut against rotation; use 60 s/min to convert minutes to seconds. This relationship does not include acceleration or deceleration, load-induced deformation, backlash, or control error.",
         "workedExample": {
-          "question": "以假想導程 0.006 m·rev⁻¹ 和轉速 120 rev·min⁻¹ 運轉，理想軸向速度是多少？",
+          "question": "For a hypothetical lead of 0.006 m·rev⁻¹ and a rotational speed of 120 rev·min⁻¹, what is the ideal axial velocity?",
           "steps": [
-            "使用 v = Ln/60：v = (0.006 m·rev⁻¹)(120 rev·min⁻¹)/(60 s·min⁻¹)。",
-            "轉數與分鐘單位約去，計算 0.006 × 120/60 = 0.012。"
+            "Use v = Ln/60: v = (0.006 m·rev⁻¹)(120 rev·min⁻¹)/(60 s·min⁻¹).",
+            "Cancel the revolution and minute units, then calculate 0.006 × 120/60 = 0.012."
           ],
-          "answer": "理想軸向速度為 0.012 m·s⁻¹（12 mm·s⁻¹）。"
+          "answer": "The ideal axial velocity is 0.012 m·s⁻¹ (12 mm·s⁻¹)."
         }
       },
       {
-        "name": "含效率的扭矩—軸向推力關係",
+        "name": "Torque–Axial Thrust Relationship Including Efficiency",
         "equation": "T = FL/(2πη)",
         "variables": [
           {
             "symbol": "T",
-            "meaning": "螺桿輸入扭矩",
+            "meaning": "Screw input torque",
             "unit": "N·m"
           },
           {
             "symbol": "F",
-            "meaning": "螺帽輸出的軸向推力",
+            "meaning": "Axial thrust output by the nut",
             "unit": "N"
           },
           {
             "symbol": "L",
-            "meaning": "螺桿導程",
+            "meaning": "Screw lead",
             "unit": "m·rev⁻¹"
           },
           {
             "symbol": "η",
-            "meaning": "由旋轉輸入至直線輸出的能量效率",
-            "unit": "1（無因次）"
+            "meaning": "Energy efficiency from rotary input to linear output",
+            "unit": "1 (dimensionless)"
           }
         ],
-        "assumptions": "由每轉輸出功 F L 與輸入功 2πT 定義效率 η，適用於穩態、單一方向傳動且效率可視為常數的近似估算；0 < η ≤ 1。忽略慣性、啟動峰值、預壓、潤滑狀態變化及支承／導軌損失的分項影響；實際效率須由具體機構及工況取得，本文不指定設備參數。",
+        "assumptions": "Define efficiency η using the output work per revolution FL and input work 2πT. This is an approximate estimate applicable to steady-state transmission in a single direction when efficiency can be treated as constant; 0 < η ≤ 1. The separate effects of inertia, startup peaks, preload, changes in lubrication conditions, and support/guide losses are neglected. Actual efficiency must be determined for the specific mechanism and operating conditions; no equipment parameters are specified here.",
         "workedExample": {
-          "question": "假設一個教學用理想化例子的軸向推力為 150 N、導程為 0.010 m·rev⁻¹，估算效率取 0.75，所需螺桿輸入扭矩是多少？",
+          "question": "In a hypothetical teaching example, suppose the axial thrust is 150 N, the lead is 0.010 m·rev⁻¹, and the estimated efficiency is 0.75. What screw input torque is required?",
           "steps": [
-            "代入 T = FL/(2πη)：T = (150 N)(0.010 m)/(2π × 0.75)。",
-            "分子為 1.50 N·m，分母約為 4.712；因此 T ≈ 1.50/4.712 = 0.318 N·m。"
+            "Substitute into T = FL/(2πη): T = (150 N)(0.010 m)/(2π × 0.75).",
+            "The numerator is 1.50 N·m, and the denominator is approximately 4.712; therefore T ≈ 1.50/4.712 = 0.318 N·m."
           ],
-          "answer": "估算輸入扭矩約為 0.318 N·m。此為自訂教學數值的穩態近似，不代表任何特定產品性能。"
+          "answer": "The estimated input torque is approximately 0.318 N·m. This is a steady-state approximation using custom teaching values and does not represent the performance of any specific product."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能用觀察說明馬達帶動螺桿旋轉時，受導軌限制的螺帽和滑台會沿軸移動，並指出滾珠回流管負責讓滾珠循環。",
-        "prerequisites": "能辨認旋轉、直線移動、推拉力及一圈的概念。",
-        "lesson": "觀察螺桿軸、滾珠螺帽、滾珠、回流管、支承座、聯軸器、直線導軌與滑台的相對位置。用手勢模擬螺桿轉動，理解導軌阻止螺帽跟著轉，因此螺帽只能平移。注意回流管讓滾珠回到循環起點，不是推動滑台的動力來源。",
-        "activity": "用紙條畫出螺旋滾道與回流段，再以一顆珠子沿路徑移動，口述承載區與回流區的差別。",
-        "challenge": "想像移除直線導軌，描述螺帽為何可能跟著旋轉，以及滑台直線移動會如何改變。"
+        "level": "Elementary School",
+        "objective": "Can explain, based on observation, that when a motor drives the screw to rotate, the nut and slide table constrained by the guide move along the axis, and identify the ball return tube as the component that allows the balls to circulate.",
+        "prerequisites": "Can identify the concepts of rotation, linear motion, push/pull force, and one revolution.",
+        "lesson": "Observe the relative positions of the screw shaft, ball nut, balls, return tube, support blocks, coupling, linear guide, and slide table. Use hand gestures to simulate screw rotation and understand that the guide prevents the nut from rotating along with the screw, so the nut can only translate. Note that the return tube allows the balls to return to the start of the circulation path; it is not the power source that drives the slide table.",
+        "activity": "Draw a helical ball track and return section on a strip of paper, then move a bead along the path and describe the difference between the load-carrying section and the return section.",
+        "challenge": "Imagine removing the linear guide. Describe why the nut might rotate along with the screw and how this would change the slide table's linear motion."
       },
       {
-        "level": "國中",
-        "objective": "能使用導程與轉數的比例關係，計算理想位移或速度，並解釋導程變大時每轉位移也變大。",
-        "prerequisites": "具備比例、單位換算、轉數及速度的基本概念，並理解螺帽受導向而不轉。",
-        "lesson": "將導程 L 視為螺桿每轉一圈的軸向前進量，N 圈的理想位移為 x = LN。角度以弧度表示時，使用 x = Lθ/(2π)；穩定轉速 n 以 rev/min 表示時，速度為 v = Ln/60。這些比例式建立在固定導程與有效防轉條件上。",
-        "activity": "自訂兩組導程和轉數，計算每組位移並繪製位移對轉數的直線圖，標出斜率代表導程。",
-        "challenge": "若轉速固定而導程加倍，根據 v = Ln/60 預測速度變化，並指出此簡化預測未包含哪些真實摩擦或負載因素。"
+        "level": "Middle School",
+        "objective": "Can use the proportional relationship between lead and revolutions to calculate ideal displacement or velocity, and explain that a larger lead means greater displacement per revolution.",
+        "prerequisites": "Has a basic understanding of ratios, unit conversions, revolutions, and velocity, and understands that the nut is guided against rotation.",
+        "lesson": "Treat lead L as the axial advance of the screw per revolution. The ideal displacement over N revolutions is x = LN. When the angle is expressed in radians, use x = Lθ/(2π); when the steady rotational speed n is expressed in rev/min, the velocity is v = Ln/60. These proportional relationships assume a constant lead and effective restraint against rotation.",
+        "activity": "Choose two sets of lead and revolution values, calculate the displacement for each, and plot a straight-line graph of displacement versus revolutions, indicating that the slope represents the lead.",
+        "challenge": "If the rotational speed is fixed and the lead is doubled, predict the change in velocity using v = Ln/60, and identify which real-world friction or load factors this simplified prediction does not include."
       },
       {
-        "level": "高中",
-        "objective": "能以代數重排位移、速度及扭矩—推力公式，檢查單位並用圖表比較導程與效率對輸出的影響。",
-        "prerequisites": "具備代數變形、圓周角、功與功率概念，並能使用 SI 單位。",
-        "lesson": "比較 x = Lθ/(2π) 與 v = Ln/60，理解轉角和轉速分別決定累積位移與位移速率。每轉輸出功近似為 FL，輸入旋轉功為 2πT，因此效率 η = FL/(2πT)，可重排為 T = FL/(2πη)。利用量綱檢查可見 FL 與 T 皆為 N·m，但模型沒有把加速慣性或導軌側向力納入。",
-        "activity": "選定自訂的推力和導程，製作效率為 0.6、0.8、1.0 的扭矩對效率圖，並以文字說明效率下降對所需扭矩的影響。",
-        "challenge": "在自訂固定轉速下，以不同導程計算直線速度，再討論速度提高是否必然代表同一扭矩下可輸出更大推力。"
+        "level": "High School",
+        "objective": "Can rearrange the displacement, velocity, and torque–thrust equations algebraically, check units, and use graphs to compare the effects of lead and efficiency on the output.",
+        "prerequisites": "Has an understanding of algebraic manipulation, angular displacement, work, and power, and can use SI units.",
+        "lesson": "Compare x = Lθ/(2π) with v = Ln/60 to understand that rotation angle and rotational speed determine cumulative displacement and displacement rate, respectively. The output work per revolution is approximately FL, and the input rotational work is 2πT; therefore, efficiency η = FL/(2πT), which can be rearranged as T = FL/(2πη). Dimensional analysis shows that both FL and T have units of N·m, but the model does not include acceleration inertia or lateral guide forces.",
+        "activity": "Choose custom thrust and lead values, create a torque-versus-efficiency graph for efficiencies of 0.6, 0.8, and 1.0, and explain in writing how decreasing efficiency affects the required torque.",
+        "challenge": "For a chosen fixed rotational speed, calculate linear velocity for different leads, then discuss whether a higher speed necessarily means greater thrust at the same torque."
       },
       {
-        "level": "大學",
-        "objective": "能以向量與微積分描述螺桿旋轉和螺帽平移的瞬時運動，並建立含效率及負載的基本工程模型。",
-        "prerequisites": "熟悉微積分、角速度、線速度、功率、牛頓力學及基本工程單位。",
-        "lesson": "令導程 L 固定，位移約束 x = Lθ/(2π) 對時間微分，得到 v = Lω/(2π)，其中 ω 為 rad·s⁻¹；加速度同理為 a = Lα/(2π)。沿軸向的推力與旋轉扭矩由每轉功及效率連結，穩態近似使用 T = FL/(2πη)。對實際總成應分別畫出螺桿軸、螺帽滑台與負載的自由體圖，避免把導軌的側向導引力誤算為軸向輸出。",
-        "activity": "以自訂的導程、角速度及角加速度建立 x(t)、v(t) 圖，並加入一個常值負載估算穩態輸入扭矩。",
-        "challenge": "擴充模型納入等效旋轉慣量與直線質量，推導啟動期間扭矩需求，並指出需要哪些邊界條件及損失資料。"
+        "level": "University",
+        "objective": "Can describe the instantaneous motion of screw rotation and nut translation using vectors and calculus, and develop a basic engineering model that includes efficiency and load.",
+        "prerequisites": "Is familiar with calculus, angular velocity, linear velocity, power, Newtonian mechanics, and basic engineering units.",
+        "lesson": "Let the lead L be constant. Differentiate the displacement constraint x = Lθ/(2π) with respect to time to obtain v = Lω/(2π), where ω is in rad·s⁻¹; similarly, the acceleration is a = Lα/(2π). Axial thrust and rotational torque are related through work per revolution and efficiency; use T = FL/(2πη) for a steady-state approximation. For an actual assembly, draw separate free-body diagrams for the screw shaft, nut/slide table, and load to avoid miscalculating the guide's lateral guiding force as axial output.",
+        "activity": "Use custom lead, angular velocity, and angular acceleration values to create x(t) and v(t) graphs, and include a constant load to estimate the steady-state input torque.",
+        "challenge": "Extend the model to include equivalent rotational inertia and linear mass, derive the torque requirement during startup, and identify the necessary boundary conditions and loss data."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法或系統辨識檢驗理想導程模型與實際滾珠螺桿總成之間的差異。",
-        "prerequisites": "具備機械振動或控制、工程數值分析、量測誤差與基本參數估計知識。",
-        "lesson": "理想運動學以 x 對 θ 的斜率 L/(2π) 表示，可將位移誤差除以導程尺度形成無因次誤差，並比較不同導程或負載條件。可用離散資料擬合位移—轉角斜率來辨識有效導程，同時檢查回差、彈性、摩擦和週期性誤差是否造成殘差結構。數值模型宜把螺桿、滾珠接觸、螺帽、回流管、支承與導軌的功能分層，並清楚標示未量測的參數而不臆造其值。",
-        "activity": "以自製低風險教學裝置或模擬資料記錄多個轉角—位移點，使用線性回歸估計斜率與有效導程，並檢查殘差及重複量測差異。",
-        "challenge": "提出能區分固定導程偏差、回差與負載彈性效應的辨識實驗，說明感測器解析度、取樣及校正如何影響結論。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, or system identification to examine the differences between the ideal lead model and an actual ball screw assembly.",
+        "prerequisites": "Has knowledge of mechanical vibration or control, engineering numerical analysis, measurement error, and basic parameter estimation.",
+        "lesson": "The ideal kinematics are represented by the slope L/(2π) of displacement with respect to θ. Displacement error can be normalized by the lead scale to form a dimensionless error and compared across different leads or load conditions. The effective lead can be identified by fitting the slope of discrete displacement–angle data, while checking whether backlash, elasticity, friction, and periodic errors produce structured residuals. A numerical model should separate the functions of the screw, ball contacts, nut, return tube, supports, and guide, and clearly identify unmeasured parameters without inventing their values.",
+        "activity": "Using a self-built, low-risk teaching device or simulated data, record multiple rotation angle–displacement points, use linear regression to estimate the slope and effective lead, and examine the residuals and differences between repeated measurements.",
+        "challenge": "Propose an identification experiment that can distinguish fixed lead error, backlash, and load-induced elastic effects, and explain how sensor resolution, sampling, and calibration affect the conclusions."
       },
       {
-        "level": "博士",
-        "objective": "能提出滾珠螺桿非理想運動或能量轉換的可檢驗研究問題，規劃實驗與模型驗證並量化不確定度。",
-        "prerequisites": "具備機電系統建模、實驗設計、統計推論及相關滾動接觸或精密定位研究基礎；可依研究問題跨領域補充知識。",
-        "lesson": "研究可把導程運動學作為零階基準，再探討預壓、潤滑、滾道接觸、回流循環、軸端支承或導軌約束如何共同改變定位、效率與動態響應。研究者應明確區分直接量測量與模型推估量，以可追溯的參數、邊界條件和數值收斂檢查建立驗證鏈。這些方向是可選的研究路徑，不構成唯一必經學習次序。",
-        "activity": "設計一項比較理想模型與實測位移、扭矩或速度的實驗，預先規定校正、重複次數、環境記錄、殘差診斷及不確定度傳遞方法。",
-        "challenge": "提出一個聚焦於滾珠循環或負載下定位誤差的原創研究問題，界定可否證假說，評估替代模型與系統性誤差，並說明結果如何支持或推翻模型。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions about non-ideal motion or energy conversion in ball screws, plan experiments and model validation, and quantify uncertainty.",
+        "prerequisites": "A foundation in electromechanical system modeling, experimental design, statistical inference, and related research on rolling contact or precision positioning; knowledge from other fields can be added as needed to address the research question.",
+        "lesson": "A study can use lead kinematics as a zeroth-order reference, then investigate how preload, lubrication, raceway contact, recirculation, end-support bearings, or guide constraints jointly affect positioning, efficiency, and dynamic response. Researchers should clearly distinguish directly measured quantities from model-estimated quantities, and establish a validation chain using traceable parameters, boundary conditions, and numerical convergence checks. These directions are optional research paths and do not constitute a single mandatory sequence of study.",
+        "activity": "Design an experiment comparing an ideal model with measured displacement, torque, or speed. Specify in advance the calibration, number of repetitions, environmental records, residual diagnostics, and uncertainty-propagation methods.",
+        "challenge": "Propose an original research question focused on ball recirculation or positioning error under load, define a falsifiable hypothesis, evaluate alternative models and systematic errors, and explain how the results would support or refute the model."
       }
     ]
   }

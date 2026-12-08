@@ -1,112 +1,152 @@
 {
   "id": "4-15",
-  "title": "立體影像顯示",
+  "title": "Stereoscopic Image Display",
   "equations": [
     {
-      "name": "薄透鏡成像關係（近軸模型）",
+      "name": "Thin-Lens Imaging Relation (Paraxial Model)",
       "equation": "1/f = 1/s + 1/s′",
       "variables": [
-        { "symbol": "f", "meaning": "透鏡的等效焦距", "unit": "m" },
-        { "symbol": "s", "meaning": "物距；此處指像素面至等效透鏡主平面的距離", "unit": "m" },
-        { "symbol": "s′", "meaning": "像距；以透鏡另一側的實像距離為正", "unit": "m" }
+        {
+          "symbol": "f",
+          "meaning": "Effective Focal Length of a Lens",
+          "unit": "m"
+        },
+        {
+          "symbol": "s",
+          "meaning": "Object distance; here, the distance from the pixel plane to the principal plane of the equivalent lens",
+          "unit": "m"
+        },
+        {
+          "symbol": "s′",
+          "meaning": "Image distance; positive for a real image on the other side of the lens",
+          "unit": "m"
+        }
       ],
-      "assumptions": "以單一等效薄透鏡及近軸光線近似柱狀透鏡的截面光學；透鏡厚度、像差、色散、實際柱面曲率及多層介面均忽略。真實柱狀透鏡片須用其材料與幾何的折射模型，不能將本式視為其完整設計規格。",
+      "assumptions": "Approximate the cross-sectional optics of a lenticular lens using a single equivalent thin lens and paraxial rays; lens thickness, aberrations, dispersion, the actual cylindrical curvature, and multiple interfaces are ignored. A real lenticular lens sheet requires a refraction model based on its material and geometry; do not treat this equation as a complete design specification for one.",
       "workedExample": {
-        "question": "概念例中，像素面到等效透鏡的距離 s = 0.020 m，等效焦距 f = 0.050 m。依薄透鏡式求像距 s′。",
+        "question": "In a conceptual example, the distance from the pixel plane to the equivalent lens is s = 0.020 m, and the effective focal length is f = 0.050 m. Use the thin-lens equation to find the image distance s′.",
         "steps": [
-          "由 1/f = 1/s + 1/s′，整理得 1/s′ = 1/f − 1/s。",
-          "代入 1/s′ = 1/0.050 m − 1/0.020 m = 20 m⁻¹ − 50 m⁻¹ = −30 m⁻¹。",
-          "取倒數得 s′ = −1/30 m ≈ −0.0333 m；負號表示此近軸薄透鏡慣例下為虛像。"
+          "From 1/f = 1/s + 1/s′, rearrange to obtain 1/s′ = 1/f − 1/s.",
+          "Substitute to obtain 1/s′ = 1/0.050 m − 1/0.020 m = 20 m⁻¹ − 50 m⁻¹ = −30 m⁻¹.",
+          "Taking the reciprocal gives s′ = −1/30 m ≈ −0.0333 m; the negative sign indicates a virtual image under this paraxial thin-lens convention."
         ],
-        "answer": "s′ ≈ −0.0333 m（−3.33 cm，虛像）；數值僅為自訂教學例。"
+        "answer": "s′ ≈ −0.0333 m (−3.33 cm, virtual image); the values are for an illustrative example with chosen parameters only."
       }
     },
     {
-      "name": "小角度光線偏轉與視點方向",
+      "name": "Small-Angle Ray Deflection and Viewing Direction",
       "equation": "θ ≈ x/f",
       "variables": [
-        { "symbol": "θ", "meaning": "相對光軸的出射角，採弧度表示", "unit": "rad" },
-        { "symbol": "x", "meaning": "像素位置相對透鏡光軸的橫向位移", "unit": "m" },
-        { "symbol": "f", "meaning": "用於方向估算的等效焦距", "unit": "m" }
+        {
+          "symbol": "θ",
+          "meaning": "Emergent angle relative to the optical axis, expressed in radians",
+          "unit": "rad"
+        },
+        {
+          "symbol": "x",
+          "meaning": "Lateral displacement of the pixel position relative to the lens optical axis",
+          "unit": "m"
+        },
+        {
+          "symbol": "f",
+          "meaning": "Effective focal length used to estimate direction",
+          "unit": "m"
+        }
       ],
-      "assumptions": "採近軸、小角度條件 sin θ ≈ tan θ ≈ θ，且以薄透鏡的等效焦距近似光線角度；僅用來理解不同橫向像素位置對應不同方向。實際柱狀透鏡光線還受折射率、表面形狀、像素與透鏡對位及面板間距影響；大角度或像差明顯時此式失效。",
+      "assumptions": "Assume the paraxial, small-angle conditions sin θ ≈ tan θ ≈ θ, and use the effective focal length of a thin lens to approximate the ray angle. This is only for understanding how different lateral pixel positions correspond to different directions. Rays in an actual lenticular lens are also affected by refractive index, surface shape, pixel-to-lens alignment, and panel spacing; this equation is invalid at large angles or when aberrations are significant.",
       "workedExample": {
-        "question": "概念例中，某像素相對光軸偏移 x = 0.00060 m，等效焦距 f = 0.030 m。估算其出射角 θ。",
+        "question": "In a conceptual example, a pixel is displaced by x = 0.00060 m from the optical axis, and the effective focal length is f = 0.030 m. Estimate its emergent angle θ.",
         "steps": [
-          "使用小角度近似 θ ≈ x/f，代入 θ ≈ 0.00060 m ÷ 0.030 m。",
-          "相除得 θ ≈ 0.020 rad；換算角度約為 0.020 × 180/π ≈ 1.15°。"
+          "Use the small-angle approximation θ ≈ x/f, and substitute θ ≈ 0.00060 m ÷ 0.030 m.",
+          "Division gives θ ≈ 0.020 rad; converted to degrees, this is approximately 0.020 × 180/π ≈ 1.15°."
         ],
-        "answer": "θ ≈ 0.020 rad（約 1.15°），為自訂參數下的方向估算。"
+        "answer": "θ ≈ 0.020 rad (approximately 1.15°), an estimate of direction for the chosen parameters."
       }
     },
     {
-      "name": "雙眼視差與幾何深度估算",
+      "name": "Binocular Parallax and Geometric Depth Estimation",
       "equation": "Δx ≈ b z / Z",
       "variables": [
-        { "symbol": "Δx", "meaning": "左右眼影像在顯示面上的水平視差量值", "unit": "m" },
-        { "symbol": "b", "meaning": "左右眼觀察位置的水平間距", "unit": "m" },
-        { "symbol": "z", "meaning": "眼睛至顯示面的觀看距離", "unit": "m" },
-        { "symbol": "Z", "meaning": "虛擬物點相對觀察者的軸向距離；本簡化幾何採 Z 遠大於 b", "unit": "m" }
+        {
+          "symbol": "Δx",
+          "meaning": "Magnitude of the horizontal parallax between the left- and right-eye images on the display surface",
+          "unit": "m"
+        },
+        {
+          "symbol": "b",
+          "meaning": "Horizontal separation between the left- and right-eye viewing positions",
+          "unit": "m"
+        },
+        {
+          "symbol": "z",
+          "meaning": "Viewing distance from the eyes to the display",
+          "unit": "m"
+        },
+        {
+          "symbol": "Z",
+          "meaning": "Axial distance of the virtual object point relative to the observer; this simplified geometry assumes Z is much greater than b",
+          "unit": "m"
+        }
       ],
-      "assumptions": "由遠距小角度立體幾何的相似三角形得到視差量級，假設左右觀察位置對稱、視線角小，且顯示影像已正確映射到兩眼。此式不含透鏡分光、顯示面映射比例與視覺融合閾值；近距離、大視差或多視點串擾時不可直接用來預測感知深度。",
+      "assumptions": "The order of magnitude of the parallax is obtained from similar triangles in far-field, small-angle stereoscopic geometry, assuming symmetric left- and right-eye viewing positions, small viewing angles, and that the display images are correctly mapped to the two eyes. This equation does not include lens-based view separation, display-surface mapping scale, or the visual fusion threshold; it cannot be used directly to predict perceived depth at close range, with large parallax, or when there is crosstalk between multiple views.",
       "workedExample": {
-        "question": "自訂幾何例取眼間距 b = 0.064 m、觀看距離 z = 0.60 m、虛擬物點軸向距離 Z = 2.4 m。用簡化式估算視差量值 Δx。",
+        "question": "For a custom geometric example, take an interpupillary distance b = 0.064 m, a viewing distance z = 0.60 m, and an axial distance to the virtual object point Z = 2.4 m. Use the simplified equation to estimate the magnitude of the parallax Δx.",
         "steps": [
-          "代入 Δx ≈ bz/Z = (0.064 m × 0.60 m) ÷ 2.4 m。",
-          "分子為 0.0384 m²；除以 2.4 m 得 Δx ≈ 0.016 m。"
+          "Substitute to obtain Δx ≈ bz/Z = (0.064 m × 0.60 m) ÷ 2.4 m.",
+          "The numerator is 0.0384 m²; dividing by 2.4 m gives Δx ≈ 0.016 m."
         ],
-        "answer": "Δx ≈ 0.016 m（1.6 cm），僅為自訂幾何下的教學估算。"
+        "answer": "Δx ≈ 0.016 m (1.6 cm), an illustrative estimate for the chosen geometry only."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能觀察並說出背光板負責照明、影像面板顯示圖樣、柱狀透鏡片改變光的方向，以及左右眼標記代表不同觀看位置。",
-      "prerequisites": "能分辨明暗、顏色與左右方向，並知道光會從光源傳到眼睛。",
-      "lesson": "先用手電筒照亮印有兩種圖樣的透明片，觀察有光不等於已有立體影像。再用簡單透鏡片模型比較不同位置的光線方向，認識透鏡片負責分配而不是發光。左右眼接收稍有差別的畫面時，大腦可能感到深度。",
-      "activity": "以紙板標出背光、影像面板、透鏡片與左右眼位置，移動觀察者並畫出兩條不同方向的示意光路。",
-      "challenge": "若保留背光和影像面板卻拿掉透鏡片，指出哪個環節仍能發光、哪個方向分配環節不再由原配置完成。"
+      "level": "Elementary School",
+      "objective": "Can observe and explain that the backlight provides illumination, the image panel displays patterns, the lenticular lens sheet changes the direction of light, and the left- and right-eye markers represent different viewing positions.",
+      "prerequisites": "Can distinguish light and dark, colors, and left and right, and understand that light travels from a light source to the eyes.",
+      "lesson": "First, use a flashlight to illuminate a transparent sheet printed with two patterns, and observe that having light does not necessarily mean a 3D image is present. Then use a simple lens-sheet model to compare ray directions at different positions, and learn that the lens sheet directs light rather than emitting it. When the left and right eyes receive slightly different images, the brain may perceive depth.",
+      "activity": "Use cardboard to mark the backlight, image panel, lens sheet, and left- and right-eye positions. Move the observer and draw two schematic light paths in different directions.",
+      "challenge": "If the backlight and image panel are kept but the lens sheet is removed, identify which part can still emit light and which direction-distribution function is no longer performed by the original arrangement."
     },
     {
-      "level": "國中",
-      "objective": "能以比例與簡單代入說明像素位置改變會影響出射方向，並解釋左右眼影像差異與視差的關係。",
-      "prerequisites": "具備比例、單位換算與光線反射／折射的基本概念，並理解水平位置可用座標表示。",
-      "lesson": "把柱狀透鏡的局部作用簡化成等效焦距，使用 θ ≈ x/f 比較像素位移或焦距改變時角度如何變化。角度以弧度表示時，位移與焦距同為長度，兩者相除為無因次量。再用 Δx ≈ bz/Z 的相似三角形模型，討論眼間距、觀看距離與虛擬物點距離的比例影響。",
-      "activity": "以自訂的 x 與 f 數值計算兩個像素位置的近似角度，整理成表格並比較；不得把結果當成特定顯示器規格。",
-      "challenge": "在其他量固定下，分別將 x 加倍及 Z 加倍，預測模型中的 θ 或 Δx 如何改變，並指出這些比例結論成立的近似條件。"
+      "level": "Middle School",
+      "objective": "Can use proportions and simple substitution to explain how pixel position affects the emergent direction, and explain the relationship between left–right image differences and parallax.",
+      "prerequisites": "Has a basic understanding of proportions, unit conversions, and reflection/refraction of light, and understands that horizontal position can be represented by a coordinate.",
+      "lesson": "Simplify the local effect of the lenticular lens as an effective focal length, and use θ ≈ x/f to compare how the angle changes when pixel displacement or focal length changes. When the angle is expressed in radians, displacement and focal length are both lengths, so their ratio is dimensionless. Then use the similar-triangle model Δx ≈ bz/Z to discuss the proportional effects of interpupillary distance, viewing distance, and distance to the virtual object point.",
+      "activity": "Calculate the approximate angles for two pixel positions using chosen values of x and f, organize the results in a table, and compare them; do not treat the results as specifications for a particular display.",
+      "challenge": "With all other quantities held constant, separately double x and Z, predict how θ or Δx in the model changes, and state the approximation conditions under which these proportional relationships hold."
     },
     {
-      "level": "高中",
-      "objective": "能代數整理薄透鏡方程、繪製位置與角度關係圖，並辨認負像距及小角度模型的物理解讀。",
-      "prerequisites": "熟悉代數移項、倒數運算、座標圖與基本三角函數，知道量值必須附單位。",
-      "lesson": "從 1/f = 1/s + 1/s′ 推出 s′ = fs/(s−f)，用正負號判讀簡化薄透鏡模型中的像別。以 θ ≈ x/f 作線性關係圖，斜率為 1/f，並檢查橫軸與縱軸單位。將雙眼視差公式作參數圖，觀察 b、z、Z 改變對預估視差的影響，再說明感知深度不等於幾何公式本身。",
-      "activity": "用試算表建立自訂參數表，繪製 θ 對 x 的圖與 Δx 對 Z 的圖，標出小角度或遠距近似可能失效的區域。",
-      "challenge": "對薄透鏡例題求出 s′，並檢查當 s 接近 f 時公式的敏感性；解釋此數學發散為何不能直接視為實際裝置的無限遠性能。"
+      "level": "High School",
+      "objective": "Can rearrange the thin-lens equation algebraically, plot the relationship between position and angle, and interpret the physical meaning of a negative image distance and the small-angle model.",
+      "prerequisites": "Is familiar with algebraic rearrangement, reciprocals, coordinate graphs, and basic trigonometric functions, and knows that quantities must be accompanied by units.",
+      "lesson": "Derive s′ = fs/(s−f) from 1/f = 1/s + 1/s′, and use the sign to identify image type in the simplified thin-lens model. Plot θ ≈ x/f as a linear relationship, with slope 1/f, and check the units of the horizontal and vertical axes. Plot the binocular parallax equation as a function of its parameters, observe how changes in b, z, and Z affect the estimated parallax, and then explain that perceived depth is not the same as the geometric formula itself.",
+      "activity": "Create a table of chosen parameters in a spreadsheet, plot θ against x and Δx against Z, and mark the regions where the small-angle or far-field approximations may fail.",
+      "challenge": "Solve for s′ in a thin-lens example and examine the sensitivity of the equation as s approaches f; explain why this mathematical divergence cannot be directly interpreted as infinite-distance performance in a real device."
     },
     {
-      "level": "大學",
-      "objective": "能以向量光線與近軸微分模型連結影像面像素、柱狀透鏡方向分配及雙眼視差，並提出可檢驗的工程假設。",
-      "prerequisites": "具備幾何光學、向量、微積分、誤差傳播及量綱分析基礎。",
-      "lesson": "將光線表示為位置與方向向量，在折射介面使用斯涅耳定律，並在近軸範圍線性化成薄透鏡映射。柱狀透鏡主要在水平截面改變方向，因此可先建立二維光路，再說明垂直方向與真實像差需另行處理。以 Δx ≈ bz/Z 分析幾何視差，並加入透鏡—面板對位偏差作為模型輸入。",
-      "activity": "建立二維光線追跡表或短程式，掃描像素橫向座標並記錄出射角，與 θ ≈ x/f 的線性近似比較其適用範圍。",
-      "challenge": "提出一組不依賴產品參數的桌上型量測設計，估算角度與視差對像素位置、眼位的偏導數，並列出主要量測誤差來源。"
+      "level": "University",
+      "objective": "Can connect image-plane pixels, directional light distribution by a lenticular lens, and binocular parallax using vector rays and paraxial differential models, and formulate testable engineering hypotheses.",
+      "prerequisites": "Has a foundation in geometrical optics, vectors, calculus, error propagation, and dimensional analysis.",
+      "lesson": "Represent rays as position and direction vectors, apply Snell’s law at refracting interfaces, and linearize the model in the paraxial range as a thin-lens mapping. A lenticular lens primarily changes ray direction in the horizontal cross-section, so a two-dimensional ray path can be established first; vertical behavior and actual aberrations should be addressed separately. Analyze geometric parallax using Δx ≈ bz/Z, and include lens-to-panel alignment error as a model input.",
+      "activity": "Create a two-dimensional ray-tracing spreadsheet or short program, scan the lateral pixel coordinate, and record the emergent angle; compare the results with the linear approximation θ ≈ x/f to determine its range of applicability.",
+      "challenge": "Propose a tabletop measurement design that does not depend on product parameters, estimate the partial derivatives of angle and parallax with respect to pixel position and eye position, and list the main sources of measurement error."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次化、數值光線追跡與系統辨識分析柱狀透鏡多視點顯示的分光、對位誤差及視點串擾。",
-      "prerequisites": "具備傅立葉光學或進階幾何光學、數值計算、實驗設計與參數估計的先備知識。",
-      "lesson": "將角度尺度與像素位移除以特徵尺度，整理出小角度參數及相對對位偏差等無因次量，以比較不同概念配置。數值模型可逐介面追蹤光線並加入折射率色散與製造偏差，但必須明確區分假設與量測資料。可把觀察方向亮度或視點串擾視為輸出，透過系統辨識估計有效焦距、偏移量等參數並評估可識別性。",
-      "activity": "設計多個像素位置與觀察角度的量測矩陣，以自訂模擬資料擬合等效焦距與角度偏移，並用殘差圖檢查模型不足。",
-      "challenge": "比較近軸解析模型與數值追跡在不同無因次角度下的差異，提出參數可識別性分析及不確定度傳播方法。"
+      "level": "Graduate School",
+      "objective": "Can use nondimensionalization, numerical ray tracing, and system identification to analyze light separation, alignment errors, and view crosstalk in lenticular multi-view displays.",
+      "prerequisites": "Has prior knowledge of Fourier optics or advanced geometrical optics, numerical computation, experimental design, and parameter estimation.",
+      "lesson": "Divide angular scale and pixel displacement by characteristic scales to formulate dimensionless quantities such as small-angle parameters and relative alignment deviations, enabling comparison across different conceptual configurations. A numerical model can trace rays through each interface and include refractive-index dispersion and manufacturing deviations, but assumptions must be clearly distinguished from measurement data. Treat brightness by viewing direction or view crosstalk as outputs, use system identification to estimate parameters such as effective focal length and offset, and evaluate identifiability.",
+      "activity": "Design a measurement matrix covering multiple pixel positions and viewing angles, fit the effective focal length and angular offset using custom simulated data, and use residual plots to check for model deficiencies.",
+      "challenge": "Compare the paraxial analytical model with numerical tracing at different dimensionless angles, and propose a parameter-identifiability analysis and an uncertainty-propagation method."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證且具原創性的多視點柱狀透鏡顯示研究問題，量化模型不確定度，並比較不同研究路徑的證據強度。",
-      "prerequisites": "具備獨立研究能力、光學建模、量測統計、可重現計算與學術論證基礎；相關專長可依研究方向補足。",
-      "lesson": "研究問題可聚焦於有限孔徑與像差如何改變角度分配、對位誤差如何造成視點串擾，或視差幾何如何與觀察者位置分布耦合。建立層級模型時，應將薄透鏡、小角度及遠距公式視為可檢驗的基線，而非預設真實裝置服從的定律。透過校正樣本、獨立驗證、殘差結構與不確定度區間判斷模型何時失效；博士研究可延伸至其他問題，不必循單一研究路徑。",
-      "activity": "規劃可重現的光學台架或經校正模擬研究，預先定義像素位置、觀察角度與亮度量測、誤差預算、資料排除準則及獨立驗證集。",
-      "challenge": "提出一項可反駁的研究假說，說明如何以敏感度與不確定度分析區分幾何視差、透鏡分光及對位偏差的貢獻，並指出可能推翻假說的實驗結果。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate verifiable, original research questions on multiview lenticular displays, quantify model uncertainty, and compare the strength of evidence for different research approaches.",
+      "prerequisites": "Has a foundation in independent research, optical modeling, measurement statistics, reproducible computation, and academic argumentation; relevant expertise can be developed further according to the research direction.",
+      "lesson": "Research questions may focus on how finite aperture and aberrations affect angular distribution, how alignment errors cause view crosstalk, or how parallax geometry couples with the distribution of observer positions. When building hierarchical models, treat thin-lens, small-angle, and far-field formulas as testable baselines, not as laws that real devices are assumed to obey. Use calibration samples, independent validation, residual structure, and uncertainty intervals to determine when a model fails; doctoral research may extend to other questions and need not follow a single research path.",
+      "activity": "Plan a reproducible optical bench study or calibrated simulation study, defining in advance pixel positions, viewing angles and luminance measurements, an error budget, data exclusion criteria, and an independent validation set.",
+      "challenge": "Propose a falsifiable research hypothesis, explain how sensitivity and uncertainty analyses can distinguish the contributions of geometric parallax, lens-based light splitting, and alignment deviations, and identify experimental results that could refute the hypothesis."
     }
   ]
 }

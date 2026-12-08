@@ -1,110 +1,146 @@
 {
   "id": "2-8",
-  "title": "折疊式嬰兒車",
+  "title": "Folding stroller",
   "equations": [
     {
-      "name": "交叉連桿的幾何跨度關係",
+      "name": "Geometric span relationship for crossed links",
       "equation": "w = 2L cos θ",
       "variables": [
-        {"symbol":"w","meaning":"理想對稱剪刀連桿兩端的橫向跨度","unit":"m"},
-        {"symbol":"L","meaning":"中央樞軸至端點的連桿半長","unit":"m"},
-        {"symbol":"θ","meaning":"連桿與跨度方向的夾角","unit":"rad"}
+        {
+          "symbol": "w",
+          "meaning": "Lateral span between the ends of an ideal symmetric scissor linkage",
+          "unit": "m"
+        },
+        {
+          "symbol": "L",
+          "meaning": "Half-length of a link from the central pivot to an endpoint",
+          "unit": "m"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Angle between the link and the span direction",
+          "unit": "rad"
+        }
       ],
-      "assumptions": "假設兩段等長剛性連桿在同一平面、中央以理想樞軸連接，且跨度方向投影為 2L cos θ。實際嬰兒車具有多個連接點、偏置及有限行程，並非所有折疊構造皆可由此單一幾何式完整描述；若角度定義不同須相應改式。",
+      "assumptions": "Assume two equal-length rigid links lie in the same plane and are joined at the center by an ideal pivot, with a projected span of 2L cos θ. Actual strollers have multiple connection points, offsets, and limited travel, so this single geometric equation cannot fully describe every folding mechanism. If the angle is defined differently, the equation must be adjusted accordingly.",
       "workedExample": {
-        "question": "一個教學用對稱連桿模型的半長 L=0.30 m，連桿與跨度方向夾角 θ=60°，求端點跨度 w。",
+        "question": "In a teaching model of a symmetric linkage, the half-length is L=0.30 m and the angle between the link and the span direction is θ=60°. Find the endpoint span w.",
         "steps": [
-          "代入 w=2L cos θ：w=2×0.30 m×cos 60°。",
-          "cos 60°=0.5，因此 w=0.60 m×0.5=0.30 m。"
+          "Substitute into w=2L cos θ: w=2×0.30 m×cos 60°.",
+          "cos 60°=0.5, so w=0.60 m×0.5=0.30 m."
         ],
-        "answer": "端點跨度為 0.30 m。這是理想幾何例題，不代表任何實際嬰兒車尺寸。"
+        "answer": "The endpoint span is 0.30 m. This is an idealized geometry example and does not represent the dimensions of any actual stroller."
       }
     },
     {
-      "name": "手把施力的轉矩平衡",
-      "equation": "τ = F r⊥；靜力平衡時 Στ = 0",
+      "name": "Torque balance for a force applied to the handle",
+      "equation": "τ = F r⊥;at static equilibrium Στ = 0",
       "variables": [
-        {"symbol":"τ","meaning":"相對指定樞軸的力矩","unit":"N·m"},
-        {"symbol":"F","meaning":"施加於手把的力","unit":"N"},
-        {"symbol":"r⊥","meaning":"樞軸至作用力作用線的垂直力臂","unit":"m"}
+        {
+          "symbol": "τ",
+          "meaning": "Moment about a specified pivot",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "F",
+          "meaning": "Force applied to the handle",
+          "unit": "N"
+        },
+        {
+          "symbol": "r⊥",
+          "meaning": "Perpendicular moment arm from the pivot to the force’s line of action",
+          "unit": "m"
+        }
       ],
-      "assumptions": "適用於平面剛體的基本力矩計算；r⊥須為作用線至樞軸的垂直距離。Στ=0 僅描述準靜態平衡或瞬時忽略角加速度的近似；實際折疊會受多連桿幾何、摩擦、構件彈性、重力及動態影響，不能僅靠此式預測所需操作力或安全性能。",
+      "assumptions": "This is a basic moment calculation for a planar rigid body; r⊥ must be the perpendicular distance from the line of action to the pivot. Στ=0 describes only quasi-static equilibrium or an approximation that neglects angular acceleration instantaneously. Actual folding is affected by multi-link geometry, friction, component elasticity, gravity, and dynamics, so this equation alone cannot predict the required operating force or safety performance.",
       "workedExample": {
-        "question": "在純教學的準靜態示例中，手把作用力 F=8.0 N，作用線對某樞軸的垂直力臂 r⊥=0.25 m，求該力矩大小。",
+        "question": "In a purely instructional quasi-static example, a handle force F=8.0 N acts with a perpendicular moment arm r⊥=0.25 m about a pivot. Find the magnitude of the moment.",
         "steps": [
-          "使用 τ=F r⊥，代入 τ=8.0 N×0.25 m。",
-          "相乘得 τ=2.0 N·m；此為單一外力造成的力矩，不是整車操作力規格。"
+          "Use τ=F r⊥ and substitute τ=8.0 N×0.25 m.",
+          "Multiplying gives τ=2.0 N·m. This is the moment caused by a single external force, not an operating-force specification for a complete stroller."
         ],
-        "answer": "力矩大小為 2.0 N·m。"
+        "answer": "The moment magnitude is 2.0 N·m."
       }
     },
     {
-      "name": "輪組純滾動運動學",
+      "name": "Pure-rolling kinematics of a wheel assembly",
       "equation": "v = rω",
       "variables": [
-        {"symbol":"v","meaning":"輪心沿地面方向的線速度","unit":"m/s"},
-        {"symbol":"r","meaning":"輪子的有效滾動半徑","unit":"m"},
-        {"symbol":"ω","meaning":"輪子的角速度","unit":"rad/s"}
+        {
+          "symbol": "v",
+          "meaning": "Linear velocity of the wheel center along the ground",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Effective rolling radius of the wheel",
+          "unit": "m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Angular velocity of the wheel",
+          "unit": "rad/s"
+        }
       ],
-      "assumptions": "適用於剛性圓輪在平坦表面無滑動的純滾動條件，且 r 為接觸狀態下有效半徑。轉向時輪向量須沿瞬時滾動方向解讀；滑動、輪胎變形或越過障礙時，簡單標量關係不足以描述運動。此式只描述輪與地面的運動學，不推論嬰兒車折疊機構的動力來源。",
+      "assumptions": "This applies to a rigid circular wheel rolling without slipping on a flat surface, where r is the effective radius under the contact conditions. When turning, interpret the wheel’s velocity vector along the instantaneous rolling direction. This simple scalar relationship is insufficient to describe motion involving slipping, tire deformation, or crossing obstacles. It describes only the kinematics of the wheel and ground; it does not imply anything about the power source of a stroller’s folding mechanism.",
       "workedExample": {
-        "question": "教學模型中的一個理想輪半徑 r=0.12 m，以 ω=2.5 rad/s 在平面上無滑動滾動，求輪心速度。",
+        "question": "In a teaching model, an ideal wheel with radius r=0.12 m rolls without slipping on a flat surface at ω=2.5 rad/s. Find the wheel-center velocity.",
         "steps": [
-          "使用 v=rω，代入 v=0.12 m×2.5 rad/s。",
-          "計算得 v=0.30 m/s；弧度為無因次量，量綱為 m/s。"
+          "Use v=rω and substitute v=0.12 m×2.5 rad/s.",
+          "The result is v=0.30 m/s; radians are dimensionless, so the unit is m/s."
         ],
-        "answer": "輪心速度為 0.30 m/s，前提是純滾動。"
+        "answer": "The wheel-center velocity is 0.30 m/s, assuming pure rolling."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出推行手把、側架、底架、交叉連桿、樞軸、鎖扣和輪組，並以觀察描述展開與收合的差異。",
-      "prerequisites": "具備日常物件觀察經驗，知道推或拉會使物體移動。",
-      "lesson": "先觀察模型展開鎖定、解除鎖扣及手動推動手把後的變化。交叉連桿像剪刀轉動，讓車架靠攏；鎖扣只負責保持，不會自己把車架折起來。",
-      "activity": "在教師提供的安全教學模型或示意圖上，依序標出鎖扣、樞軸與交叉連桿，並畫箭頭表示手把輸入如何傳到車架。",
-      "challenge": "不推手把、只解除鎖扣時，模型會否自行折疊？用能量來源與零件作用說明觀察結果。"
+      "level": "Elementary School",
+      "objective": "Can identify the push handle, side frame, base frame, crossed links, pivots, latch, and wheel assembly, and describe the differences between the unfolded and folded states based on observation.",
+      "prerequisites": "Has experience observing everyday objects and understands that pushing or pulling can make an object move.",
+      "lesson": "First observe what happens when the model is unfolded and locked, the latch is released, and the handle is pushed manually. The crossed links rotate like scissors, bringing the frame together; the latch only holds the frame in place and does not fold it by itself.",
+      "activity": "On a safe teaching model or diagram provided by the teacher, label the latch, pivot, and crossed links in order, then draw arrows to show how input at the handle is transmitted to the frame.",
+      "challenge": "If the handle is not pushed and only the latch is released, will the model fold by itself? Explain what you observe in terms of the energy source and the function of each component."
     },
     {
-      "level": "國中",
-      "objective": "能用長度、角度與比例估算理想交叉連桿跨度，並理解輪半徑與角速度如何決定純滾動速度。",
-      "prerequisites": "了解長度單位、角度、比例及基本三角比，並會代入簡單公式。",
-      "lesson": "把交叉連桿簡化成等長線段，依 w=2L cos θ 比較角度改變時的跨度變化。再以 v=rω 代入自訂半徑和角速度，說明輪組滾動與車架收合是不同的運動問題。",
-      "activity": "用紙條和釘點製作低負載剪刀連桿示意，量測兩個角度下的跨度，與公式估值比較並記錄差異。",
-      "challenge": "若 L 固定而 θ 從 60°變為 45°，不必指定實車尺寸，先預測跨度增加或減少，再以公式計算比例。"
+      "level": "Middle School",
+      "objective": "Can estimate the span of an ideal crossed linkage using length, angle, and proportion, and understand how wheel radius and angular velocity determine pure-rolling speed.",
+      "prerequisites": "Understands units of length, angles, proportions, and basic trigonometric ratios, and can substitute values into simple equations.",
+      "lesson": "Simplify the crossed links as equal-length line segments and use w=2L cos θ to compare how the span changes with angle. Then substitute chosen values of radius and angular velocity into v=rω, explaining that wheel rolling and frame folding are different motion problems.",
+      "activity": "Use strips of paper and a pin joint to make a low-load scissor-linkage model. Measure the span at two angles, compare it with the formula’s estimate, and record the differences.",
+      "challenge": "If L is fixed and θ changes from 60° to 45°, first predict whether the span will increase or decrease without specifying the dimensions of a real stroller, then calculate the ratio using the formula."
     },
     {
-      "level": "高中",
-      "objective": "能以代數、三角函數及圖表分析連桿跨度對角度的非線性變化，並辨識手把力矩的力臂依賴。",
-      "prerequisites": "熟悉三角函數、函數圖形、單位換算及力矩的基本概念。",
-      "lesson": "將 w(θ)=2L cos θ 繪成角度—跨度圖，指出跨度不是隨角度等量改變。運用 τ=Fr⊥ 解釋相同施力在不同力臂下造成的力矩不同，並說明靜力平衡 Στ=0 不能完整描述正在收合的動態車架。",
-      "activity": "選取一組自訂 L 值，以表格計算數個 θ 對應的 w，繪圖並標出模型假設；另以自訂 F 和 r⊥ 比較力矩。",
-      "challenge": "指出接近連桿行程端點時，真實操作感受可能與簡化力矩估算不同的至少兩個原因，例如摩擦、連接幾何或重力。"
+      "level": "High School",
+      "objective": "Can analyze the nonlinear variation of linkage span with angle using algebra, trigonometric functions, and graphs, and identify how the moment arm affects handle torque.",
+      "prerequisites": "Is familiar with trigonometric functions, function graphs, unit conversions, and basic concepts of torque.",
+      "lesson": "Plot w(θ)=2L cos θ as an angle–span graph and point out that the span does not change by equal amounts for equal changes in angle. Use τ=Fr⊥ to explain how the same applied force produces different moments with different moment arms, and explain that static equilibrium Στ=0 cannot fully describe a frame while it is folding dynamically.",
+      "activity": "Choose a value of L, calculate the corresponding w values for several θ values in a table, plot them, and indicate the model assumptions. Also compare moments using chosen values of F and r⊥.",
+      "challenge": "Identify at least two reasons why the feel of actual operation near the ends of the linkage’s travel may differ from a simplified torque estimate, such as friction, connection geometry, or gravity."
     },
     {
-      "level": "大學",
-      "objective": "能以向量與微積分建立平面連桿運動的局部模型，並將力矩、角運動與輪組純滾動運動學區分後耦合。",
-      "prerequisites": "具備微積分、向量力學、剛體運動學及基礎工程圖學知識。",
-      "lesson": "由連桿端點位置向量建立幾何約束，對 w(θ) 微分以求跨度對角度的瞬時靈敏度。再建立樞軸力矩平衡或角動量方程，明確列出忽略慣性、摩擦或構件彈性的條件；輪組只在接觸無滑動時另加 v=rω 約束。",
-      "activity": "以符號或試算表建立一個對稱單自由度剪刀連桿模型，計算跨度及其對角度導數，並比較加入簡單摩擦假設前後的定性差異。",
-      "challenge": "說明鎖扣解除如何改變機構可動性而非提供能量，並繪製從手把輸入、樞軸傳力到車架靠攏的自由體圖或運動約束圖。"
+      "level": "University",
+      "objective": "Can use vectors and calculus to develop a local model of planar linkage motion, and distinguish torque, angular motion, and wheel pure-rolling kinematics before coupling them.",
+      "prerequisites": "Has a background in calculus, vector mechanics, rigid-body kinematics, and basic engineering drawing.",
+      "lesson": "Establish geometric constraints from the position vectors of the link endpoints, then differentiate w(θ) to find the instantaneous sensitivity of span to angle. Next, formulate a moment balance about a pivot or an angular-momentum equation, explicitly stating the conditions under which inertia, friction, or component elasticity are neglected. Add the constraint v=rω for the wheel assembly only when contact occurs without slipping.",
+      "activity": "Build a symmetric, single-degree-of-freedom scissor-linkage model using symbolic tools or a spreadsheet. Calculate the span and its derivative with respect to angle, and compare the qualitative differences before and after adding a simple friction assumption.",
+      "challenge": "Explain how releasing the latch changes the mechanism’s mobility rather than supplying energy, and draw a free-body diagram or motion-constraint diagram showing the path from handle input, through force transmission at the pivots, to the frame coming together."
     },
     {
-      "level": "研究所",
-      "objective": "能透過無因次化、數值方法與系統辨識評估理想連桿模型對實際簡化量測的適用範圍。",
-      "prerequisites": "具備機構學、數值分析、實驗設計與工程測量誤差的基礎。",
-      "lesson": "將連桿跨度按 L 正規化，檢視 w/L=2cos θ 的無因次形式及角度定義對模型的影響。可用數值求解帶有偏置或多連桿約束的示意模型，並以影像追蹤辨識幾何參數；不得把示意量測當作特定產品規格。",
-      "activity": "用低負載教學機構記錄多個折疊位置的角度與跨度，以最小平方擬合簡化模型，保留部分資料作殘差檢查。",
-      "challenge": "提出至少一種可辨識模型偏差的量測指標，並分析樞軸間隙、視角誤差或摩擦如何影響參數估計。"
+      "level": "Graduate School",
+      "objective": "Can use dimensionless analysis, numerical methods, and system identification to assess the applicability of an ideal linkage model to simplified measurements of a real mechanism.",
+      "prerequisites": "Has a background in kinematics of mechanisms, numerical analysis, experimental design, and engineering measurement error.",
+      "lesson": "Normalize the linkage span by L and examine the dimensionless form w/L=2cos θ and the effect of the angle definition on the model. A demonstration model with offsets or multiple linkage constraints can be solved numerically, and geometric parameters can be identified using video tracking; demonstration measurements must not be treated as specifications for a particular product.",
+      "activity": "Use a low-load teaching mechanism to record the angle and span at multiple folding positions, fit a simplified model by least squares, and reserve some data for residual checks.",
+      "challenge": "Propose at least one measurement metric for identifying model bias, and analyze how pivot clearance, viewing-angle error, or friction affects parameter estimates."
     },
     {
-      "level": "博士",
-      "objective": "能界定一項可驗證的連桿機構研究問題，設計實驗或多體模型比較假設，並以不確定度與可重現性報告結論。",
-      "prerequisites": "具備進階機構動力學、實驗方法、統計推論及科學研究倫理知識；研究方向可依興趣調整。",
-      "lesson": "可延伸探討連桿幾何與操作力變化、樞軸摩擦的遲滯、構件柔度對收合路徑的影響，或鎖扣保持作用的非操作性力學表徵。研究須將模型預測與獨立量測比較，報告感測器校正、重複性、參數相關性及不確定度；簡化模型的吻合不等於產品安全認證。",
-      "activity": "撰寫一頁研究計畫，明訂問題、可檢驗假設、幾何或力學模型、非臨床且低負載的量測方案、對照組與不確定度傳播方法。",
-      "challenge": "設計一個能區分幾何模型誤差與摩擦效應的實驗，並說明若兩種效應在資料中不可辨識，應如何修正研究問題或增加獨立量測。"
+      "level": "Doctoral Level",
+      "objective": "Can define a testable research question about a linkage mechanism, design an experiment or multibody model to compare assumptions, and report conclusions with uncertainty and reproducibility in mind.",
+      "prerequisites": "Has knowledge of advanced mechanism dynamics, experimental methods, statistical inference, and research ethics; the research direction can be adjusted to suit individual interests.",
+      "lesson": "Possible extensions include investigating the relationship between linkage geometry and operating force, hysteresis due to pivot friction, the effect of component flexibility on the folding path, or a non-operational mechanical characterization of the latch’s retention function. Research should compare model predictions with independent measurements and report sensor calibration, repeatability, parameter correlation, and uncertainty; agreement with a simplified model does not constitute product safety certification.",
+      "activity": "Write a one-page research proposal that specifies the question, testable hypothesis, geometric or mechanical model, a nonclinical, low-load measurement plan, control group, and method for propagating uncertainty.",
+      "challenge": "Design an experiment that can distinguish geometric model errors from friction effects, and explain how to revise the research question or add independent measurements if the two effects cannot be identified from the data."
     }
   ]
 }

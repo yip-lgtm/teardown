@@ -1,115 +1,171 @@
 {
   "id": "5-14",
-  "title": "渦輪式噴射泵",
+  "title": "Waterjet propulsion pump",
   "equations": [
     {
-      "name": "控制體軸向動量推力",
+      "name": "Axial momentum thrust on a control volume",
       "equation": "Fₓ = ṁ (Vₓ,out − Vₓ,in)",
       "variables": [
-        { "symbol": "Fₓ", "meaning": "水流對推進裝置的軸向反作用力（正向取船前方）", "unit": "N" },
-        { "symbol": "ṁ", "meaning": "通過噴水推進流道的質量流率", "unit": "kg/s" },
-        { "symbol": "Vₓ,out", "meaning": "出口水流相對裝置的軸向速度", "unit": "m/s" },
-        { "symbol": "Vₓ,in", "meaning": "入口水流相對裝置的軸向速度", "unit": "m/s" }
+        {
+          "symbol": "Fₓ",
+          "meaning": "Axial reaction force of the water on the propulsion device (forward, toward the bow, is positive)",
+          "unit": "N"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Mass flow rate through the waterjet propulsion passage",
+          "unit": "kg/s"
+        },
+        {
+          "symbol": "Vₓ,out",
+          "meaning": "Axial velocity of the outlet water relative to the device",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "Vₓ,in",
+          "meaning": "Axial velocity of the inlet water relative to the device",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "為穩態一維控制體的動量近似，將出口及入口速度視為截面平均值，並把噴流動量變化視為主要推力來源；若入口／出口壓力推力、重力、非均勻流場、船體運動參考系或側向分量不可忽略，須納入完整動量通量與壓力項。負的出口軸向速度可代表反向噴流，正向定義須保持一致。",
+      "assumptions": "This is a momentum approximation for a steady, one-dimensional control volume. Treat the inlet and outlet velocities as cross-sectional averages, and consider the change in jet momentum to be the primary source of thrust. If inlet/outlet pressure thrust, gravity, a nonuniform flow field, the reference frame of the vessel’s motion, or lateral components cannot be neglected, include the full momentum-flux and pressure terms. A negative outlet axial velocity can represent a reverse jet; keep the positive direction consistent throughout.",
       "workedExample": {
-        "question": "某概念教學流道的質量流率為 4.0 kg/s，水由入口以 1.0 m/s 向船尾流入、由出口以 6.0 m/s 向船尾噴出。若向船前為正，估算軸向推力。",
+        "question": "A conceptual teaching passage has a mass flow rate of 4.0 kg/s. Water flows into the inlet toward the stern at 1.0 m/s and exits toward the stern at 6.0 m/s. Taking forward, toward the bow, as positive, estimate the axial thrust.",
         "steps": [
-          "取船前為正，向船尾的速度為負，因此 Vₓ,in = −1.0 m/s、Vₓ,out = −6.0 m/s。",
-          "代入 Fₓ = 4.0 kg/s × [−6.0 − (−1.0)] m/s = −20 kg·m/s²。"
+          "Take forward, toward the bow, as positive, so velocity toward the stern is negative: Vₓ,in = −1.0 m/s and Vₓ,out = −6.0 m/s.",
+          "Substitute into Fₓ = 4.0 kg/s × [−6.0 − (−1.0)] m/s = −20 kg·m/s²."
         ],
-        "answer": "水流對裝置的軸向反作用力為 −20 N，即大小 20 N、方向向船尾。此為自訂教學數值，不代表特定設備性能。"
+        "answer": "The axial reaction force of the water on the device is −20 N, that is, a magnitude of 20 N directed toward the stern. These are custom teaching values and do not represent the performance of any specific equipment."
       }
     },
     {
-      "name": "不可壓縮流連續方程",
-      "equation": "Q = A v = 常數；ṁ = ρQ",
+      "name": "Continuity equation for incompressible flow",
+      "equation": "Q = A v = constant;ṁ = ρQ",
       "variables": [
-        { "symbol": "Q", "meaning": "體積流率", "unit": "m³/s" },
-        { "symbol": "A", "meaning": "流道截面積", "unit": "m²" },
-        { "symbol": "v", "meaning": "截面平均流速", "unit": "m/s" },
-        { "symbol": "ρ", "meaning": "流體密度", "unit": "kg/m³" },
-        { "symbol": "ṁ", "meaning": "質量流率", "unit": "kg/s" }
+        {
+          "symbol": "Q",
+          "meaning": "Volumetric flow rate",
+          "unit": "m³/s"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Flow-passage cross-sectional area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Cross-sectional mean velocity",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Fluid density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Mass flow rate",
+          "unit": "kg/s"
+        }
       ],
-      "assumptions": "適用於穩態、單一入口至出口且水可近似不可壓縮的流動；截面速度以平均值表示。噴嘴收縮時若流量不變，面積減小會使平均速度增加。若有洩漏、蓄積、氣泡／空化造成顯著密度變化、多支流，或流況非穩態，須改用一般質量守恆式並分別處理各支流。",
+      "assumptions": "Applies to steady flow from a single inlet to a single outlet when water can be approximated as incompressible; cross-sectional velocities are represented by their mean values. If the flow rate remains constant as the nozzle contracts, the reduced area increases the mean velocity. If there is leakage, accumulation, significant density variation due to bubbles/cavitation, multiple streams, or unsteady flow, use the general mass conservation equation and account for each stream separately.",
       "workedExample": {
-        "question": "自訂教學流道的體積流率為 0.030 m³/s，噴嘴入口面積為 0.0060 m²、出口面積為 0.0030 m²。求兩處平均速度；再以 ρ = 1000 kg/m³ 求質量流率。",
+        "question": "A custom teaching passage has a volumetric flow rate of 0.030 m³/s, a nozzle inlet area of 0.0060 m², and an outlet area of 0.0030 m². Find the mean velocities at both locations, then find the mass flow rate using ρ = 1000 kg/m³.",
         "steps": [
-          "入口速度 v₁ = Q/A₁ = 0.030/0.0060 = 5.0 m/s；出口速度 v₂ = Q/A₂ = 0.030/0.0030 = 10 m/s。",
-          "ṁ = ρQ = 1000 kg/m³ × 0.030 m³/s = 30 kg/s。"
+          "Inlet velocity v₁ = Q/A₁ = 0.030/0.0060 = 5.0 m/s; outlet velocity v₂ = Q/A₂ = 0.030/0.0030 = 10 m/s.",
+          "ṁ = ρQ = 1000 kg/m³ × 0.030 m³/s = 30 kg/s."
         ],
-        "answer": "入口平均速度 5.0 m/s、出口平均速度 10 m/s、質量流率 30 kg/s。數值僅為自訂例題，非實機規格。"
+        "answer": "The inlet mean velocity is 5.0 m/s, the outlet mean velocity is 10 m/s, and the mass flow rate is 30 kg/s. These values are for a custom example and are not specifications for real equipment."
       }
     },
     {
-      "name": "泵浦軸功率與水力功率效率模型",
-      "equation": "Pₕ = Δp Q；η = Pₕ/Pₛₕₐfₜ；Pₛₕₐfₜ = τ ω",
+      "name": "Pump shaft power and hydraulic power efficiency model",
+      "equation": "Pₕ = Δp Q;η = Pₕ/Pₛₕₐfₜ;Pₛₕₐfₜ = τ ω",
       "variables": [
-        { "symbol": "Pₕ", "meaning": "傳給流體的理想水力功率", "unit": "W" },
-        { "symbol": "Δp", "meaning": "泵段流體壓力增加量", "unit": "Pa" },
-        { "symbol": "Q", "meaning": "體積流率", "unit": "m³/s" },
-        { "symbol": "η", "meaning": "軸功率轉為水力功率的效率比例", "unit": "1（無因次）" },
-        { "symbol": "Pₛₕₐfₜ", "meaning": "驅動軸輸入功率；τ 為軸扭矩、ω 為角速度", "unit": "W" }
+        {
+          "symbol": "Pₕ",
+          "meaning": "Ideal hydraulic power transferred to the fluid",
+          "unit": "W"
+        },
+        {
+          "symbol": "Δp",
+          "meaning": "Pressure increase in the pump section",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "Volumetric flow rate",
+          "unit": "m³/s"
+        },
+        {
+          "symbol": "η",
+          "meaning": "Efficiency factor for converting shaft power into hydraulic power",
+          "unit": "1 (dimensionless)"
+        },
+        {
+          "symbol": "Pₛₕₐfₜ",
+          "meaning": "Input power to the drive shaft; τ is shaft torque and ω is angular velocity",
+          "unit": "W"
+        }
       ],
-      "assumptions": "Pₕ = ΔpQ 是以壓力升為主的穩態水力功率近似；若流速或高度改變顯著，應以完整機械能方程計入動能及位能變化。效率模型將損失合併為 η，且 0 < η ≤ 1；實際效率隨流量、轉速與幾何而變，本例不指定實機效率。功率關係 Pₛₕₐfₜ = τω 適用於軸的旋轉機械功率。",
+      "assumptions": "Pₕ = ΔpQ is a steady-flow hydraulic power approximation in which the pressure rise is dominant. If changes in velocity or elevation are significant, use the full mechanical energy equation to account for changes in kinetic and potential energy. The efficiency model combines losses into η, where 0 < η ≤ 1; actual efficiency varies with flow rate, rotational speed, and geometry, and no real-equipment efficiency is specified in this example. The power relation Pₛₕₐfₜ = τω applies to the rotational mechanical power of a shaft.",
       "workedExample": {
-        "question": "假設一個概念泵段的壓力升為 20,000 Pa、體積流率為 0.020 m³/s，且教學用效率假設為 0.80。求水力功率及所需軸功率。",
+        "question": "Assume a conceptual pump section has a pressure rise of 20,000 Pa, a volumetric flow rate of 0.020 m³/s, and a teaching-assumption efficiency of 0.80. Find the hydraulic power and the required shaft power.",
         "steps": [
-          "Pₕ = ΔpQ = 20,000 Pa × 0.020 m³/s = 400 W。",
-          "η = Pₕ/Pₛₕₐfₜ，因此 Pₛₕₐfₜ = Pₕ/η = 400 W/0.80 = 500 W。"
+          "Pₕ = ΔpQ = 20,000 Pa × 0.020 m³/s = 400 W.",
+          "η = Pₕ/Pₛₕₐfₜ, therefore Pₛₕₐfₜ = Pₕ/η = 400 W/0.80 = 500 W."
         ],
-        "answer": "水力功率為 400 W，對應的教學假設軸功率為 500 W；效率與壓力升均是自訂例題數值，不代表特定設備性能。"
+        "answer": "The hydraulic power is 400 W, corresponding to a teaching-assumption shaft power of 500 W. The efficiency and pressure rise are custom example values and do not represent the performance of any specific equipment."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能沿水流方向指出進水口與格柵、導管、轉子、導葉、噴嘴，並用觀察描述水向後噴出時裝置受到相反方向的推動。",
-      "prerequisites": "具備前後方向、快慢與推拉力的日常觀察經驗即可，不要求使用公式。",
-      "lesson": "水從船底進水口進入泵殼，轉子像在水中做功的葉片，把能量交給水。固定導葉整理轉子留下的旋轉水流，收縮噴嘴讓水束向船尾流出；水向後得到動量，裝置便受到向前的反作用。轉向噴口改變水束方向，倒車導流罩則把水束折向前方，兩者都不是取代轉子輸能的零件。",
-      "activity": "用紙製流道模型和箭頭卡標出入口、轉子、導葉及噴嘴，沿箭頭排列水流步驟，再用手推充氣氣球觀察氣體向後排出與氣球移動方向相反。",
-      "challenge": "假設導葉沒有把旋流整理好，畫出可能的出口水流箭頭，並說明為何只有向後的軸向動量才直接對應前後推力。"
+      "level": "Elementary School",
+      "objective": "Can point out the water inlet and grate, duct, rotor, stator vanes, and nozzle in the direction of flow, and describe through observation how the device is pushed in the opposite direction when water jets backward.",
+      "prerequisites": "Everyday experience observing forward and backward directions, speed, and pushing and pulling forces is sufficient; formulas are not required.",
+      "lesson": "Water enters the pump casing through an inlet in the bottom of the vessel. The rotor acts like blades doing work on the water, transferring energy to it. The stationary stator vanes straighten the swirling flow left by the rotor, and the converging nozzle directs a stream of water out toward the stern. As the water gains backward momentum, the device experiences a forward reaction. A steering nozzle changes the direction of the water stream, while a reversing bucket deflects it forward; neither replaces the rotor as the component that transfers energy to the water.",
+      "activity": "Use a paper flow-passage model and arrow cards to label the inlet, rotor, stator vanes, and nozzle. Arrange the water-flow steps along the arrows, then push an inflated balloon by hand and observe that the gas exits backward while the balloon moves in the opposite direction.",
+      "challenge": "Suppose the stator vanes do not straighten the swirl. Draw possible outlet-flow arrows and explain why only backward axial momentum directly corresponds to forward-and-backward thrust."
     },
     {
-      "level": "國中",
-      "objective": "能以流量連續與動量變化的比例關係，代入數值估算噴嘴速度與推力方向，並分辨轉向和倒車控制的功能。",
-      "prerequisites": "理解面積、速度、質量與力的基本概念，能進行比例、單位換算及帶正負號的四則運算。",
-      "lesson": "穩定流動且水近似不可壓縮時，Q = Av，收縮噴嘴在流量相同下會提高截面平均速度。質量流率為 ṁ = ρQ，而推力方向可由水流軸向動量變化判斷：Fₓ = ṁ(Vₓ,out − Vₓ,in)。計算前先選定向前為正、向後為負；偏轉噴流改變力的方向，不能與泵浦給水增加能量混為一談。",
-      "activity": "取自訂流量 0.012 m³/s 和兩個截面積，分別計算 Q/A 的速度，再用自訂入口、出口軸向速度及質量流率求推力，逐項檢查 N 的單位。",
-      "challenge": "比較相同流量下出口面積減半的理想速度變化，並解釋此推論在洩漏、非穩態流動或空化影響明顯時為何需要修正。"
+      "level": "Middle School",
+      "objective": "Can use the proportional relationships in flow continuity and momentum change to substitute values and estimate nozzle velocity and thrust direction, and distinguish the functions of steering and reversing controls.",
+      "prerequisites": "Understands basic concepts of area, velocity, mass, and force, and can perform proportions, unit conversions, and arithmetic with positive and negative signs.",
+      "lesson": "For steady flow in which water can be approximated as incompressible, Q = Av; at the same flow rate, a converging nozzle increases the cross-sectional mean velocity. The mass flow rate is ṁ = ρQ, and the thrust direction can be determined from the change in axial momentum of the water: Fₓ = ṁ(Vₓ,out − Vₓ,in). Before calculating, define forward as positive and backward as negative. Deflecting the jet changes the force direction and must not be confused with the pump adding energy to the water.",
+      "activity": "Use a custom flow rate of 0.012 m³/s and two cross-sectional areas to calculate the velocities using Q/A. Then use custom inlet and outlet axial velocities and the mass flow rate to find the thrust, checking the units of N at each step.",
+      "challenge": "Compare the ideal velocity change when the outlet area is halved at the same flow rate, and explain why this inference needs revision when leakage, unsteady flow, or significant cavitation effects are present."
     },
     {
-      "level": "高中",
-      "objective": "能整理連續方程、軸向動量方程與功率／效率模型，透過代數和圖表分析截面、出口速度、推力及輸入功率的關係。",
-      "prerequisites": "熟悉向量分量、牛頓第二定律、功率、密度、壓力、圖表斜率與代數移項。",
-      "lesson": "把入口、泵段與出口視為控制體，可由 ṁ = ρAv 串接連續方程和推力方程，並以軸向速度分量處理偏流。泵轉子由軸輸入功率，理想壓力功率可寫成 Pₕ = ΔpQ；以 η = Pₕ/Pₛₕₐfₜ 表示損失的合併效果。繪製截面積與平均速度、或出口速度與推力的關係圖時，須標示固定流量等條件，避免把趨勢誤當成普遍性能定律。",
-      "activity": "建立小型試算表，以自訂的多組 A、Q、Δp 和 η 計算 v、ṁ、Fₓ 與 Pₛₕₐfₜ，繪出固定其他條件時速度對截面積、推力對出口速度的圖。",
-      "challenge": "在同一控制體圖上標出入口、出口的速度方向與可能的壓力作用，指出何時單用動量差不足以估算推力，並列出缺少的測量量。"
+      "level": "High School",
+      "objective": "Can combine the continuity equation, axial momentum equation, and power/efficiency model, using algebra and graphs to analyze relationships among cross section, outlet velocity, thrust, and input power.",
+      "prerequisites": "Familiar with vector components, Newton’s second law, power, density, pressure, graph slopes, and algebraic rearrangement.",
+      "lesson": "Treating the inlet, pump section, and outlet as a control volume, the continuity and thrust equations can be linked using ṁ = ρAv, with axial velocity components used to handle a deflected flow. The pump rotor receives power from the shaft, and ideal pressure power can be written as Pₕ = ΔpQ; η = Pₕ/Pₛₕₐfₜ represents the combined effect of losses. When plotting cross-sectional area against mean velocity, or outlet velocity against thrust, state conditions such as fixed flow rate to avoid mistaking a trend for a universal performance law.",
+      "activity": "Build a small spreadsheet that uses several custom sets of A, Q, Δp, and η to calculate v, ṁ, Fₓ, and Pₛₕₐfₜ. Plot velocity against cross-sectional area and thrust against outlet velocity while holding the other conditions fixed.",
+      "challenge": "Mark inlet and outlet velocity directions and possible pressure forces on the same control-volume diagram. Identify when the momentum difference alone is insufficient to estimate thrust, and list the missing measurements."
     },
     {
-      "level": "大學",
-      "objective": "能以向量控制體與能量平衡建模噴水推進泵，辨識轉子輸能、導葉旋流整理、噴嘴加速及轉向機構對各物理量的不同作用。",
-      "prerequisites": "具備微積分、向量、流體靜力與基本流體力學、控制體質量／動量守恆及機械功率概念。",
-      "lesson": "從雷諾輸運定理出發，可將控制面動量通量寫成各開口 ṁV，並投影到船體軸向；在非均勻流場應以截面積分取代單一平均速度。理想噴嘴可用能量方程連結壓力能與速度能，但泵浦對流體作功和沿程、局部損失必須分開記帳。轉子增加流體總能量，固定導葉主要調整旋流分量，轉向噴口與倒車導流罩主要改變出口動量方向。",
-      "activity": "為泵殼畫控制體圖，列出入口和出口的質量、軸向與切向速度分量，使用符號表推導穩態軸向力，再以數值積分比較均勻出口與有速度剖面的出口。",
-      "challenge": "提出一個不違反能量守恆的解釋，說明導葉即使不輸入軸功，仍能改變出口軸向動量；指出所需的速度分量、反作用力或壓力資料。"
+      "level": "University",
+      "objective": "Can model a waterjet propulsion pump using vector control volumes and energy balances, and distinguish the different effects of rotor energy transfer, stator-vane flow straightening, nozzle acceleration, and steering mechanisms on physical quantities.",
+      "prerequisites": "Background in calculus, vectors, fluid statics and basic fluid mechanics, control-volume mass/momentum conservation, and mechanical power.",
+      "lesson": "Starting from the Reynolds transport theorem, the control-surface momentum flux can be expressed as ṁV at each opening and projected onto the vessel axis; for a nonuniform flow field, use cross-sectional integration instead of a single mean velocity. The energy equation for an ideal nozzle can relate pressure energy to velocity energy, but work done by the pump on the fluid must be accounted for separately from major and minor losses. The rotor increases the fluid’s total energy, fixed stator vanes mainly adjust the swirl component, and the steering nozzle and reversing bucket mainly change the direction of the outlet momentum.",
+      "activity": "Draw a control-volume diagram for the pump casing, showing the mass flow and axial and tangential velocity components at the inlet and outlet. Use a symbol table to derive the steady axial force, then compare a uniform outlet with an outlet having a velocity profile using numerical integration.",
+      "challenge": "Propose an explanation consistent with conservation of energy for how stator vanes can change the outlet axial momentum even without supplying shaft power. Identify the velocity components, reaction forces, or pressure data required."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法和系統辨識檢查概念噴水泵模型，評估流道縮放、損失與測量誤差對預測結果的影響。",
-      "prerequisites": "具備流體力學、數值計算、實驗量測與誤差傳播基礎，並能判讀守恆方程和無因次參數。",
-      "lesson": "可用雷諾數、流量係數及以轉子特徵速度和尺寸構成的無因次量，檢查不同尺度模型是否處於可比較流況；相似條件不成立時不能直接外推性能。數值模型應分辨泵殼、轉子、導葉和噴嘴的作用，並檢查質量與能量殘差及網格敏感性。實驗系統辨識可用同步流量、壓差、軸扭矩和出口速度資料估計等效損失或效率，但推估結果必須附帶量測不確定度與模型假設。",
-      "activity": "規劃低風險水流台架的量測矩陣，使用自訂幾何與操作條件進行無因次化；以簡化控制體程式計算推力，並對速度剖面、壓差及流量誤差做敏感度分析。",
-      "challenge": "比較兩種不同出口速度剖面的模型是否能同時符合相同平均流量和壓差，設計額外量測以辨識不可唯一確定的參數，並報告不確定度如何傳遞到軸向力。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to check a conceptual waterjet pump model and evaluate how passage scaling, losses, and measurement errors affect predictions.",
+      "prerequisites": "Background in fluid mechanics, numerical computation, experimental measurement, and error propagation, with the ability to interpret conservation equations and dimensionless parameters.",
+      "lesson": "Use the Reynolds number, flow coefficient, and dimensionless quantities based on characteristic rotor speed and size to check whether models at different scales have comparable flow conditions. If the similarity conditions are not met, performance cannot be extrapolated directly. The numerical model should distinguish the effects of the pump casing, rotor, guide vanes, and nozzle, and check mass and energy residuals as well as mesh sensitivity. System identification using experiments can estimate equivalent losses or efficiency from synchronized measurements of flow rate, pressure difference, shaft torque, and outlet velocity, but estimates must be accompanied by measurement uncertainty and model assumptions.",
+      "activity": "Plan a measurement matrix for a low-risk water-flow test rig, and nondimensionalize using custom geometries and operating conditions. Use a simplified control-volume program to calculate thrust, and perform sensitivity analysis for errors in the velocity profile, pressure difference, and flow rate.",
+      "challenge": "Compare whether two models with different outlet velocity profiles can both match the same mean flow rate and pressure difference. Design additional measurements to identify parameters that cannot be uniquely determined, and report how uncertainty propagates to the axial force."
     },
     {
-      "level": "博士",
-      "objective": "能從可檢驗的研究問題出發，提出噴水泵轉子—導葉—噴嘴耦合流動的實驗或計算研究，並透明報告模型限制、驗證結果與不確定度。",
-      "prerequisites": "具備進階流體機械、湍流／實驗方法或計算流體力學知識，能設計驗證研究並進行統計與不確定度分析。",
-      "lesson": "研究問題可聚焦於導葉出口旋流與噴嘴軸向動量、非均勻入口流對推力估算的影響，或轉向／倒車狀態下控制體邊界與力分解的可辨識性。可組合流場量測、軸功量測和經驗證的數值模型，先做守恆閉合，再用獨立資料驗證預測並量化參數與模型不確定度。研究結論應清楚區分概念模型推論、特定試驗觀察與可外推範圍；選擇研究路徑取決於問題與資源，並非唯一階序。",
-      "activity": "撰寫一頁研究計畫，明確定義控制體、假設和假說，規劃可同步取得速度場、流量、壓差與軸功的測量方案，並預先指定守恆殘差、重複性及不確定度的驗證標準。",
-      "challenge": "提出一項可被反證的研究問題，設計能區分「導葉降低旋流」與「噴嘴幾何主導出口軸向動量」兩種解釋的對照實驗或數值研究，說明混淆因子、驗證資料及結果不確定度的呈現方式。"
+      "level": "Doctoral Level",
+      "objective": "Starting from a testable research question, propose an experimental or computational study of coupled rotor–guide-vane–nozzle flow in a waterjet pump, and transparently report model limitations, validation results, and uncertainty.",
+      "prerequisites": "Have advanced knowledge of fluid machinery, turbulence/experimental methods, or computational fluid dynamics, and be able to design validation studies and conduct statistical and uncertainty analyses.",
+      "lesson": "The research question may focus on the effects of guide-vane exit swirl and nozzle axial momentum, the effects of nonuniform inlet flow on thrust estimates, or the identifiability of control-volume boundaries and force decomposition under steering or reverse-thrust conditions. Flow-field measurements, shaft-power measurements, and validated numerical models can be combined: first establish conservation closure, then validate predictions against independent data and quantify parameter and model uncertainty. Conclusions should clearly distinguish inferences from conceptual models, observations from specific tests, and the range over which results can be extrapolated. The choice of research path depends on the question and available resources; there is no single prescribed progression.",
+      "activity": "Write a one-page research proposal that clearly defines the control volume, assumptions, and hypothesis; plans a measurement scheme for simultaneously acquiring the velocity field, flow rate, pressure difference, and shaft power; and specifies in advance the validation criteria for conservation residuals, repeatability, and uncertainty.",
+      "challenge": "Propose a falsifiable research question and design a comparative experiment or numerical study that can distinguish between the explanations that “the guide vanes reduce swirl” and that “the nozzle geometry governs the outlet axial momentum.” Explain confounding factors, validation data, and how result uncertainty will be presented."
     }
   ]
 }

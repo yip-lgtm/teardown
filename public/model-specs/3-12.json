@@ -1,15 +1,15 @@
 {
   "id": "3-12",
   "chapter": 3,
-  "chapterTitle": "工廠生產機械",
-  "name": "牆壁上的工業機器人",
-  "detail": "以壁掛式多軸機械臂為核心的概念工程模型。模型由固定於牆面的承力板、可迴轉的底座、肩部與肘部連桿、腕部工具法蘭、夾爪及外露訊號／動力線束組成；各關節以示意性轉軸呈現，清楚展示固定支撐、串聯連桿與末端工具之間的關係。所有零件均為示意幾何，並非尺寸化產品複製。",
-  "modelFamily": "壁掛式多軸串聯關節工業機械臂",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Factory Production Machinery",
+  "name": "Wall-Mounted Industrial Robot",
+  "detail": "A conceptual engineering model centered on a wall-mounted multi-axis robotic arm. The model consists of a load-bearing plate fixed to the wall, a rotating base, shoulder and elbow links, a wrist tool flange, a gripper, and exposed signal/power cable bundles. The joints are shown with illustrative rotation axes, clearly demonstrating the relationship between the fixed support, serial links, and end tool. All parts are illustrative geometry and are not dimensionally accurate copies of a product.",
+  "modelFamily": "Wall-Mounted Multi-Axis Serial-Joint Industrial Robotic Arm",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "wall_mount",
-      "label": "牆面承力安裝板",
+      "label": "Wall Load-Bearing Mounting Plate",
       "geometry": "panel",
       "position": [
         0,
@@ -27,11 +27,11 @@
         -0.45
       ],
       "color": "#596675",
-      "function": "固定於牆面並承受機械臂及作業負載，是整套機構相對廠房的靜止基準；迴轉底座安裝在其正面。"
+      "function": "Fixed to the wall, it supports the robotic arm and its operational loads and serves as the stationary reference for the entire mechanism relative to the factory building. The rotating base is mounted on its front face."
     },
     {
       "id": "rotary_base",
-      "label": "底座迴轉座",
+      "label": "Base Rotary Mount",
       "geometry": "cylinder",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0.35
       ],
       "color": "#E3A126",
-      "function": "承接牆板並提供第一軸垂直迴轉，使整支手臂可在水平面改變工作方向；肩部連桿由此向外伸出。"
+      "function": "Supports the wall plate and provides the first axis of vertical rotation, allowing the entire arm to change its working direction in the horizontal plane. The shoulder link extends outward from here."
     },
     {
       "id": "shoulder_link",
-      "label": "肩部關節殼體",
+      "label": "Shoulder Joint Housing",
       "geometry": "sphere",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0.2
       ],
       "color": "#D9573B",
-      "function": "表示肩部俯仰軸的關節總成，連接底座與上臂；其轉動改變上臂仰角，並承受上臂及其外側部件的力矩。"
+      "function": "Represents the shoulder pitch-axis joint assembly, connecting the base to the upper arm. Its rotation changes the upper arm's elevation angle and bears the moments from the upper arm and its outboard components."
     },
     {
       "id": "upper_arm",
-      "label": "上臂連桿",
+      "label": "Upper Arm Link",
       "geometry": "rod",
       "position": [
         0.55,
@@ -93,11 +93,11 @@
         0.5
       ],
       "color": "#D9573B",
-      "function": "連接肩部與肘部，將肩軸的角位移傳遞至前臂並延伸可達範圍；它本身不代表獨立動力來源。"
+      "function": "Connects the shoulder to the elbow, transmitting angular displacement from the shoulder axis to the forearm and extending the reach. It does not itself represent an independent power source."
     },
     {
       "id": "elbow_joint",
-      "label": "肘部關節總成",
+      "label": "Elbow Joint Assembly",
       "geometry": "cylinder",
       "position": [
         1.18,
@@ -115,11 +115,11 @@
         0.65
       ],
       "color": "#F0B84B",
-      "function": "在上臂與前臂之間提供彎折軸；肘部改變兩連桿夾角，與肩部共同定位腕部的大致位置。"
+      "function": "Provides a bending axis between the upper arm and forearm. The elbow changes the angle between the two links and, together with the shoulder, positions the wrist approximately."
     },
     {
       "id": "forearm_wrist",
-      "label": "前臂與腕部連桿",
+      "label": "Forearm and Wrist Links",
       "geometry": "rod",
       "position": [
         1.67,
@@ -137,11 +137,11 @@
         0.7
       ],
       "color": "#E3A126",
-      "function": "由肘部延伸至末端腕部，傳遞前段關節的定位運動；腕端示意姿態軸可調整工具朝向，以配合作業方向。"
+      "function": "Extends from the elbow to the terminal wrist, transmitting positioning motion from the preceding joints. The illustrative wrist-end orientation axes can adjust the tool direction to suit the task."
     },
     {
       "id": "gripper",
-      "label": "末端平行夾爪",
+      "label": "End-Effector Parallel Gripper",
       "geometry": "box",
       "position": [
         2.42,
@@ -159,11 +159,11 @@
         0.9
       ],
       "color": "#4D9A8A",
-      "function": "安裝於腕端法蘭的示意抓取工具，夾持或釋放工件；夾爪開合由控制訊號驅動，並非手臂定位關節。"
+      "function": "An illustrative gripping tool mounted on the wrist-end flange for gripping or releasing workpieces. The gripper opens and closes in response to control signals; it is not a positioning joint of the arm."
     },
     {
       "id": "cable_harness",
-      "label": "關節動力與訊號線束",
+      "label": "Joint Power and Signal Cable Bundle",
       "geometry": "pipe",
       "position": [
         0.95,
@@ -181,20 +181,20 @@
         1.15
       ],
       "color": "#354A5F",
-      "function": "沿機械臂外側以彎曲線束示意電力與控制訊號通往關節驅動器及夾爪；線束隨連桿姿態改變而彎曲，不是承力連桿。"
+      "function": "A curved cable bundle along the outside of the robotic arm illustrates the routing of electrical power and control signals to the joint actuators and gripper. The bundle bends as the links change pose; it is not a load-bearing link."
     }
   ],
   "energyPath": [
-    "外部電源供電至控制器與各關節驅動器；本模型以外露線束表示電力及控制訊號的路徑。",
-    "控制器依作業指令發出關節位置／速度命令，驅動器將電能轉為各軸馬達的受控轉矩。",
-    "底座迴轉、肩軸與肘軸依序帶動串聯連桿，使腕端到達目標位置；腕部調整工具姿態。",
-    "控制訊號到達末端夾爪後使其開合，夾爪與工件接觸並完成抓取或釋放；工件運動是末端作業結果。"
+    "An external power supply provides power to the controller and each joint actuator. In this model, exposed cable bundles illustrate the routing of electrical power and control signals.",
+    "The controller issues joint position/speed commands based on task instructions, and the actuators convert electrical energy into controlled torque at each axis motor.",
+    "The rotating base, shoulder axis, and elbow axis sequentially drive the serial links to bring the wrist to the target position; the wrist adjusts the tool orientation.",
+    "When control signals reach the end gripper, it opens or closes. The gripper contacts the workpiece and completes the grasp or release; movement of the workpiece is the result of the end-effector operation."
   ],
-  "principle": "此壁掛機械臂以固定牆板提供反力基準，串聯的迴轉底座、肩軸、肘軸與腕端形成多自由度定位鏈。控制器把目標作業位置轉為各軸命令，關節驅動器產生轉矩，轉矩經連桿傳至腕端；多軸協同決定工具的位置與方向。夾爪是末端執行器，依控制訊號夾持工件，與負責定位的關節功能不同。壁掛配置節省地面空間，但安裝支撐必須承受機械臂及負載造成的反力與力矩。",
+  "principle": "This wall-mounted robotic arm uses a fixed wall plate as a reaction reference, while the serial rotating base, shoulder axis, elbow axis, and wrist form a multi-degree-of-freedom positioning chain. The controller converts the target task position into commands for each axis, and the joint actuators generate torque that is transmitted through the links to the wrist. Coordinated motion of the multiple axes determines the tool's position and orientation. The gripper is an end effector that grips the workpiece in response to control signals; its function differs from that of the positioning joints. The wall-mounted configuration saves floor space, but the mounting support must withstand the reactions and moments caused by the robotic arm and its load.",
   "animationStages": [
     {
-      "title": "待命與接收作業命令",
-      "explanation": "牆面安裝板固定不動；控制命令沿線束送至關節驅動器，機械臂保持待命姿態，夾爪張開等待工件。",
+      "title": "Standby and Receive Task Commands",
+      "explanation": "The wall mounting plate remains stationary. Commands are sent along the cable bundle to the joint actuators, while the robotic arm holds its standby pose and the gripper remains open, waiting for a workpiece.",
       "activeParts": [
         "wall_mount",
         "cable_harness",
@@ -202,8 +202,8 @@
       ]
     },
     {
-      "title": "多軸移動至工件上方",
-      "explanation": "底座先迴轉選定水平方向，肩軸與肘軸協同改變連桿姿態，使腕端接近工件；線束隨關節姿態彎曲。",
+      "title": "Multi-Axis Motion to Above the Workpiece",
+      "explanation": "The base first rotates to select a horizontal direction. The shoulder and elbow axes work together to change the link pose, bringing the wrist close to the workpiece; the cable bundle bends as the joints move.",
       "activeParts": [
         "rotary_base",
         "shoulder_link",
@@ -214,8 +214,8 @@
       ]
     },
     {
-      "title": "腕端對位並夾取",
-      "explanation": "腕部調整夾爪朝向並完成末端對位，夾爪閉合接觸工件；只有在已對位且夾持確認後，工件才隨手臂移動。",
+      "title": "Align the Wrist and Grip",
+      "explanation": "The wrist adjusts the gripper orientation and completes end-effector alignment. The gripper closes and contacts the workpiece; the workpiece moves with the arm only after alignment is complete and gripping is confirmed.",
       "activeParts": [
         "forearm_wrist",
         "gripper",
@@ -223,8 +223,8 @@
       ]
     },
     {
-      "title": "搬運、放置與釋放",
-      "explanation": "肩、肘與底座按受控軌跡將夾持的工件搬至目標位置，腕端修正朝向；夾爪張開釋放後，手臂返回待命姿態。",
+      "title": "Transfer, Place, and Release",
+      "explanation": "The shoulder, elbow, and base move the gripped workpiece along a controlled trajectory to the target location, while the wrist corrects its orientation. After the gripper opens and releases the workpiece, the arm returns to its standby pose.",
       "activeParts": [
         "rotary_base",
         "shoulder_link",
@@ -293,175 +293,175 @@
     "cable_harness"
   ],
   "learningObjectives": [
-    "辨認牆面承力支撐、串聯連桿、各關節與末端夾爪的不同功能，並說明它們的連接順序。",
-    "解釋底座、肩軸與肘軸如何協同改變腕端位置，以及腕端姿態調整和夾爪開合的差異。",
-    "依序描述控制訊號、驅動轉矩、連桿運動、工件接觸與搬運結果之間的因果關係。"
+    "Identify the different functions of the wall load-bearing support, serial links, joints, and end gripper, and describe their connection sequence.",
+    "Explain how the base, shoulder axis, and elbow axis work together to change the wrist position, and distinguish wrist orientation adjustment from gripper opening and closing.",
+    "Describe in sequence the causal relationships among control signals, actuator torque, link motion, workpiece contact, and the resulting transfer."
   ],
-  "studyQuestion": "若底座不迴轉而只改變肩軸與肘軸，腕端仍可在多大程度上接近不同方向的工件？請用連桿幾何與自由度說明限制；並指出為何夾爪閉合不能代替關節定位。",
-  "caveat": "本件為教學用概念工程模型，僅呈現壁掛多軸機械臂常見的功能關係與作業因果，不代表特定廠牌、型號或已存在實物的精確構造。關節數、工具形式、內部傳動與控制配置會因實際機種而異；圖中線束、關節與運動幅度均為示意，不作為安裝、安全或製造依據。",
+  "studyQuestion": "If the base does not rotate and only the shoulder and elbow axes move, to what extent can the wrist still approach workpieces in different directions? Explain the limitations using link geometry and degrees of freedom, and state why closing the gripper cannot replace joint positioning.",
+  "caveat": "This is a conceptual engineering model for teaching. It presents only common functional relationships and operational causality of wall-mounted multi-axis robotic arms; it does not represent the precise construction of a particular brand, model, or existing physical product. The number of joints, tool form, internal transmission, and control configuration vary by actual machine. The cable bundles, joints, and ranges of motion shown are illustrative and must not be used as a basis for installation, safety, or manufacturing.",
   "mathCourse": {
     "id": "3-12",
-    "title": "牆壁上的工業機器人",
+    "title": "An industrial robot mounted on a wall",
     "equations": [
       {
-        "name": "平面二連桿腕端正向運動學",
-        "equation": "x = L₁ cos θ₁ + L₂ cos(θ₁ + θ₂)； y = L₁ sin θ₁ + L₂ sin(θ₁ + θ₂)",
+        "name": "Forward kinematics of a planar two-link arm to the wrist endpoint",
+        "equation": "x = L₁ cos θ₁ + L₂ cos(θ₁ + θ₂); y = L₁ sin θ₁ + L₂ sin(θ₁ + θ₂)",
         "variables": [
           {
             "symbol": "L₁",
-            "meaning": "肩至肘的上臂連桿長度",
+            "meaning": "Length of the upper-arm link from shoulder to elbow",
             "unit": "m"
           },
           {
             "symbol": "L₂",
-            "meaning": "肘至腕端的前臂等效連桿長度",
+            "meaning": "Equivalent forearm link length from elbow to wrist endpoint",
             "unit": "m"
           },
           {
             "symbol": "θ₁",
-            "meaning": "上臂相對水平軸的肩關節角",
+            "meaning": "Shoulder joint angle of the upper arm relative to the horizontal axis",
             "unit": "rad"
           },
           {
             "symbol": "θ₂",
-            "meaning": "前臂相對上臂的肘關節角",
+            "meaning": "Elbow joint angle of the forearm relative to the upper arm",
             "unit": "rad"
           },
           {
             "symbol": "(x, y)",
-            "meaning": "腕端相對肩關節原點的位置座標",
+            "meaning": "Position coordinates of the wrist endpoint relative to the shoulder joint origin",
             "unit": "m"
           }
         ],
-        "assumptions": "假設肩、肘是平面內理想轉軸，連桿剛直且長度固定，角度以同一平面慣例量測，忽略關節偏置、連桿彈性與腕端尺寸。壁掛機械臂的底座迴轉、腕部姿態與三維空間須另加座標轉換及關節自由度，不能由此平面式單獨描述。",
+        "assumptions": "Assume the shoulder and elbow are ideal revolute joints in a plane, the links are rigid and have fixed lengths, and angles are measured using the same planar convention. Ignore joint offsets, link elasticity, and wrist-end dimensions. The wall-mounted robot arm's base rotation, wrist orientation, and three-dimensional motion require additional coordinate transformations and joint degrees of freedom; they cannot be described by this planar formulation alone.",
         "workedExample": {
-          "question": "一個假想平面機械臂的上臂長 L₁ = 0.40 m、前臂長 L₂ = 0.30 m，肩角 θ₁ = 0 rad、肘角 θ₂ = π/2 rad。求腕端相對肩部的位置。",
+          "question": "A hypothetical planar robot arm has an upper-arm length L₁ = 0.40 m, a forearm length L₂ = 0.30 m, a shoulder angle θ₁ = 0 rad, and an elbow angle θ₂ = π/2 rad. Find the wrist endpoint position relative to the shoulder.",
           "steps": [
-            "代入 x 式：x = 0.40 cos 0 + 0.30 cos(π/2) = 0.40 × 1 + 0.30 × 0 = 0.40 m。",
-            "代入 y 式：y = 0.40 sin 0 + 0.30 sin(π/2) = 0.40 × 0 + 0.30 × 1 = 0.30 m。"
+            "Substitute into the x equation: x = 0.40 cos 0 + 0.30 cos(π/2) = 0.40 × 1 + 0.30 × 0 = 0.40 m.",
+            "Substitute into the y equation: y = 0.40 sin 0 + 0.30 sin(π/2) = 0.40 × 0 + 0.30 × 1 = 0.30 m."
           ],
-          "answer": "腕端位置為 (x, y) = (0.40 m, 0.30 m)。此為自訂教學數值，不代表特定實機性能。"
+          "answer": "The wrist endpoint position is (x, y) = (0.40 m, 0.30 m). These are illustrative values created for teaching and do not represent the performance of any specific real robot."
         }
       },
       {
-        "name": "重力負載對關節的力矩",
+        "name": "Torque on a joint due to a gravitational load",
         "equation": "τ = r F sin φ = r m g sin φ",
         "variables": [
           {
             "symbol": "τ",
-            "meaning": "負載對所選關節軸造成的力矩大小",
+            "meaning": "Magnitude of the torque exerted by the load about the selected joint axis",
             "unit": "N·m"
           },
           {
             "symbol": "r",
-            "meaning": "關節軸至負載重心的距離",
+            "meaning": "Distance from the joint axis to the load's center of gravity",
             "unit": "m"
           },
           {
             "symbol": "m",
-            "meaning": "負載質量",
+            "meaning": "Load mass",
             "unit": "kg"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度；例題採用的近似值",
+            "meaning": "Gravitational acceleration; approximate value used in the example",
             "unit": "m/s²"
           },
           {
             "symbol": "φ",
-            "meaning": "位置向量 r 與重力方向之夾角",
+            "meaning": "Angle between position vector r and the direction of gravity",
             "unit": "rad"
           }
         ],
-        "assumptions": "此式計算單一靜止負載的重力矩大小，視關節軸為固定轉軸，且不含連桿本身重量、其他連接件、慣性、摩擦或加速度效應。多連桿機械臂須對各部件重心的力矩作向量合成；壁板承受的支反力與支撐力矩也須另外作整體靜力平衡，不能把此單一負載式視為安裝設計依據。",
+        "assumptions": "This equation calculates the magnitude of the gravitational torque due to a single stationary load, treating the joint axis as a fixed axis. It excludes the weight of the links themselves, other attached components, inertia, friction, and acceleration effects. For a multi-link robot arm, the torque vectors due to the centers of gravity of all components must be combined. The reaction forces and support moments on the wall plate must also be determined separately using overall static equilibrium. This single-load equation must not be treated as a basis for installation design.",
         "workedExample": {
-          "question": "假設某教學情境中，質量 m = 1.2 kg 的負載重心距關節 r = 0.25 m，重力方向與 r 垂直，取 g = 9.81 m/s²。求負載造成的重力矩大小。",
+          "question": "In a hypothetical teaching scenario, a load of mass m = 1.2 kg has its center of gravity a distance r = 0.25 m from the joint, and the direction of gravity is perpendicular to r. Take g = 9.81 m/s². Find the magnitude of the gravitational torque due to the load.",
           "steps": [
-            "因兩方向垂直，φ = π/2 rad，故 sin φ = 1。",
-            "τ = r m g sin φ = 0.25 m × 1.2 kg × 9.81 m/s² × 1 = 2.943 N·m。"
+            "Because the two directions are perpendicular, φ = π/2 rad, so sin φ = 1.",
+            "τ = r m g sin φ = 0.25 m × 1.2 kg × 9.81 m/s² × 1 = 2.943 N·m."
           ],
-          "answer": "負載造成的重力矩大小為 2.943 N·m（約 2.94 N·m）。此為自訂教學數值，不代表特定實機性能。"
+          "answer": "The magnitude of the gravitational torque due to the load is 2.943 N·m (approximately 2.94 N·m). These are illustrative values created for teaching and do not represent the performance of any specific real robot."
         }
       },
       {
-        "name": "關節轉動的機械功率",
+        "name": "Mechanical power of joint rotation",
         "equation": "P = τ ω",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "關節軸上的機械功率",
+            "meaning": "Mechanical power at the joint shaft",
             "unit": "W"
           },
           {
             "symbol": "τ",
-            "meaning": "沿轉軸方向的關節力矩",
+            "meaning": "Joint torque along the axis of rotation",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "關節角速度",
+            "meaning": "Joint angular velocity",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "適用於單一轉軸且力矩與角速度取同一軸向的瞬時機械功率；若角速度或力矩改變，仍可逐時使用瞬時值，或對功率積分求能量。它不等於電源輸入功率，實際驅動還涉及效率、損耗、控制及多軸耦合；靜止保持時 ω = 0，理想機械功率為零，但關節仍可能承受非零保持力矩。",
+        "assumptions": "This applies to instantaneous mechanical power about a single axis, with torque and angular velocity taken along the same axis. If angular velocity or torque changes, the equation can still be applied at each instant using instantaneous values, or power can be integrated over time to obtain energy. It is not the same as electrical input power; actual actuation also involves efficiency, losses, control, and multi-axis coupling. When the joint is stationary, ω = 0 and ideal mechanical power is zero, although the joint may still be subject to a nonzero holding torque.",
         "workedExample": {
-          "question": "假設某關節在一瞬間提供 τ = 3.0 N·m 的同軸力矩，角速度為 ω = 2.0 rad/s。求該瞬間的軸上機械功率。",
+          "question": "Suppose a joint momentarily produces a torque τ = 3.0 N·m about the same axis as its angular velocity, which is ω = 2.0 rad/s. Find the mechanical power at the shaft at that instant.",
           "steps": [
-            "使用同軸轉動的瞬時功率式 P = τω。",
-            "P = 3.0 N·m × 2.0 rad/s = 6.0 N·m·rad/s；因 rad 為無因次，單位為 W。"
+            "Use the instantaneous power equation for rotation about the same axis, P = τω.",
+            "P = 3.0 N·m × 2.0 rad/s = 6.0 N·m·rad/s; since rad is dimensionless, the unit is W."
           ],
-          "answer": "該瞬間的軸上機械功率為 6.0 W。此為自訂教學數值，不代表特定實機性能。"
+          "answer": "The mechanical power at the shaft at that instant is 6.0 W. This is an illustrative value created for teaching and does not represent the performance of any specific real robot."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出牆面承力板、底座、肩肘連桿、腕部、夾爪與線束各自做什麼，並分辨手臂移動和夾爪開合。",
-        "prerequisites": "能觀察物體的位置與方向，並理解推、拉和支撐的日常意思。",
-        "lesson": "把承力板想成固定的牆上支架，肩部與肘部連桿像可轉動的兩段手臂。底座改變整支手臂面向的方向，腕端調整工具朝向，夾爪則負責接觸工件而不是把手臂移到工件旁。",
-        "activity": "以紙條代表上臂與前臂、兩個活動接點代表肩肘，固定第一端並依序折動關節，觀察腕端位置如何改變；另用小夾子示範夾爪功能。",
-        "challenge": "保持夾爪張開，試著只轉動肩與肘讓腕端靠近桌上的標記，再說明為什麼夾爪本身不能代替關節定位。"
+        "level": "Elementary School",
+        "objective": "Can identify the roles of the wall load-bearing plate, base, shoulder and elbow links, wrist, gripper, and cable harness, and distinguish arm movement from gripper opening and closing.",
+        "prerequisites": "Can observe the position and orientation of an object and understand the everyday meanings of pushing, pulling, and supporting.",
+        "lesson": "Think of the load-bearing plate as a fixed wall bracket and the shoulder and elbow links as two sections of an arm that can rotate. The base changes the direction the whole arm faces, the wrist endpoint adjusts the tool's orientation, and the gripper contacts the workpiece rather than moving the arm next to it.",
+        "activity": "Use two strips of paper to represent the upper arm and forearm, and two movable joints to represent the shoulder and elbow. Fix one end and bend the joints in sequence to observe how the wrist endpoint position changes. Use a small clip to demonstrate the function of the gripper.",
+        "challenge": "Keep the gripper open and try rotating only the shoulder and elbow to move the wrist endpoint toward a mark on the table. Then explain why the gripper itself cannot replace joint positioning."
       },
       {
-        "level": "國中",
-        "objective": "能用連桿長度與角度的簡單比例或數值代入，預測平面腕端位置，並定性比較負載離關節遠近對力矩的影響。",
-        "prerequisites": "具備長度、角度、比例及基本乘法概念，並能辨認直角三角形的水平與垂直分量。",
-        "lesson": "在平面簡化模型中，上臂與前臂的水平、垂直投影可由三角函數求出，再相加得到腕端座標。當負載重量不變時，重心離關節越遠，重力造成的轉動效果通常越大；力臂方向也會影響力矩。",
-        "activity": "用兩段已知長度的紙條設定不同肩角與肘角，量取或計算腕端座標，將預測值和實際觀察記錄在表格中。",
-        "challenge": "使用本課的 0.40 m 與 0.30 m 連桿例題作基準，改變肘角為 0 rad，計算腕端位置，並解釋伸直時位置為何與彎折時不同。"
+        "level": "Middle School",
+        "objective": "Can use simple proportions or substitute numerical values for link lengths and angles to predict the planar wrist endpoint position, and qualitatively compare how the distance of a load from the joint affects torque.",
+        "prerequisites": "Understands length, angle, proportion, and basic multiplication, and can identify the horizontal and vertical components of a right triangle.",
+        "lesson": "In a simplified planar model, the horizontal and vertical projections of the upper arm and forearm can be found using trigonometric functions, then added to obtain the wrist endpoint coordinates. When the load's weight is unchanged, the farther its center of gravity is from the joint, the greater the rotational effect of gravity is usually. The direction of the moment arm also affects torque.",
+        "activity": "Use two strips of known lengths to represent the links. Set different shoulder and elbow angles, measure or calculate the wrist endpoint coordinates, and record the predicted values and actual observations in a table.",
+        "challenge": "Use the lesson's 0.40 m and 0.30 m link example as a baseline. Change the elbow angle to 0 rad, calculate the wrist endpoint position, and explain why the position differs from that in the bent configuration when the arm is straight."
       },
       {
-        "level": "高中",
-        "objective": "能代數運用二連桿正向運動學、重力力矩及功率式，檢查量綱並以圖表比較姿態與負載變化。",
-        "prerequisites": "熟悉弧度制、正弦餘弦、向量分量、牛頓第二定律的基本概念及 SI 單位。",
-        "lesson": "把正向運動學視為肩肘角度到腕端座標的映射，並以座標圖比較不同姿態。重力力矩由力臂與重力的垂直分量決定，關節轉動功率則由同軸力矩和角速度相乘。三式分別描述幾何位置、靜態負載效果與運動中的能量傳遞率，不能互相替代。",
-        "activity": "自行選取數組角度，以試算表繪出二連桿腕端位置；另固定負載質量，繪製力臂長度對重力矩的關係圖，並標示各量單位。",
-        "challenge": "在指定力臂方向下比較 φ = π/2 與 φ = π/6 的重力矩，並用圖表或代數說明為何同一負載在不同姿態所需平衡力矩不同。"
+        "level": "High School",
+        "objective": "Can apply the two-link forward kinematics, gravitational torque, and power equations algebraically, check dimensions, and use graphs to compare changes in configuration and load.",
+        "prerequisites": "Familiar with radians, sine and cosine, vector components, basic concepts of Newton's second law, and SI units.",
+        "lesson": "Treat forward kinematics as a mapping from shoulder and elbow angles to wrist endpoint coordinates, and use coordinate plots to compare different configurations. Gravitational torque is determined by the moment arm and the component of gravity perpendicular to it, while joint rotational power is the product of torque and angular velocity about the same axis. The three equations describe geometric position, the effect of a static load, and the rate of energy transfer during motion, respectively; they are not interchangeable.",
+        "activity": "Choose several sets of angles and use a spreadsheet to plot the two-link wrist endpoint positions. Then, for a fixed load mass, plot the relationship between moment-arm length and gravitational torque, and label the units of all quantities.",
+        "challenge": "For a specified moment-arm direction, compare the gravitational torques for φ = π/2 and φ = π/6. Use a graph or algebra to explain why the same load requires different balancing torques in different configurations."
       },
       {
-        "level": "大學",
-        "objective": "能以向量與微積分描述平面連桿的速度、負載力矩及瞬時功率，並建立壁掛串聯機械臂的基本工程模型。",
-        "prerequisites": "具備微分、向量運算、剛體運動學及靜力學入門知識，能處理角速度與力矩。",
-        "lesson": "將二連桿位置方程對時間微分，可由關節角速度得到腕端速度，並以雅可比矩陣表達局部運動映射。靜力時可將每個部件重心的重力矩向量加總，分析關節承載與牆面支撐的反力路徑。運動時可用 P = τω 連結軸上功率，但不能直接視為電源端功率。",
-        "activity": "建立平面二連桿的符號運動學模型，以數值差分檢查解析速度，並對一個假設負載姿態計算重力矩及瞬時機械功率。",
-        "challenge": "分析接近手臂伸直姿態時雅可比矩陣的可逆性與速度放大問題，說明模型簡化、關節限制和安裝支撐考量如何影響可行軌跡。"
+        "level": "University",
+        "objective": "Can use vectors and calculus to describe the velocity, load torque, and instantaneous power of planar links, and develop a basic engineering model of a wall-mounted serial robot arm.",
+        "prerequisites": "Has introductory knowledge of differentiation, vector operations, rigid-body kinematics, and statics, and can work with angular velocity and torque.",
+        "lesson": "Differentiating the two-link position equations with respect to time gives the wrist endpoint velocity from the joint angular velocities; the local motion mapping can be expressed using a Jacobian matrix. For static conditions, the gravitational torque vectors about the centers of gravity of all components can be summed to analyze joint loads and the reaction-force path through the wall support. During motion, P = τω relates torque and angular velocity to shaft power, but this cannot be treated directly as electrical input power.",
+        "activity": "Develop a symbolic kinematic model of a planar two-link arm, check the analytical velocity using numerical differences, and calculate the gravitational torque and instantaneous mechanical power for a hypothetical load configuration.",
+        "challenge": "Analyze the invertibility of the Jacobian matrix and the velocity amplification problem near an arm-straight configuration. Explain how model simplifications, joint limits, and mounting support considerations affect feasible trajectories."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次參數、數值方法與系統辨識觀點評估串聯手臂模型的適用範圍及量測誤差影響。",
-        "prerequisites": "具備機器人學、數值線性代數、動力學及基本實驗資料分析能力。",
-        "lesson": "可用連桿長度比、負載與連桿質量比等無因次群比較不同尺度的幾何或負載情況，而非臆測模型的實機數值。對角度到座標的非線性映射，可用數值求解及雅可比條件數檢查局部敏感度。若以實驗資料辨識等效幾何或摩擦參數，須區分模型誤差、感測誤差與重複量測變異。",
-        "activity": "以自訂模擬資料建立二連桿座標預測器，使用最小平方法估計連桿長度，並對角度與座標加入小幅量測擾動，報告參數偏差及殘差。",
-        "challenge": "比較不同姿態下的雅可比條件數和預測誤差，提出一種改善參數可辨識性的量測姿態選擇方法，並說明其限制。"
+        "level": "Graduate School",
+        "objective": "Can evaluate the applicability range of a serial-arm model and the effects of measurement error using dimensionless parameters, numerical methods, and system identification.",
+        "prerequisites": "Has skills in robotics, numerical linear algebra, dynamics, and basic experimental data analysis.",
+        "lesson": "Use dimensionless groups such as link-length ratios and load-to-link mass ratios to compare geometric or loading conditions at different scales, rather than speculating about real-robot values for the model. For the nonlinear mapping from angles to coordinates, use numerical solution methods and the Jacobian condition number to assess local sensitivity. When identifying equivalent geometry or friction parameters from experimental data, distinguish model error, sensor error, and variation in repeated measurements.",
+        "activity": "Use self-generated simulation data to build a two-link coordinate predictor, estimate link lengths using the least-squares method, add small measurement perturbations to angles and coordinates, and report parameter bias and residuals.",
+        "challenge": "Compare Jacobian condition numbers and prediction errors across different configurations. Propose a method for selecting measurement configurations to improve parameter identifiability, and explain its limitations."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的壁掛多軸機械臂研究問題，設計實驗或數值驗證，並量化模型不確定度及其工程意義。",
-        "prerequisites": "具備機器人運動學與動力學、實驗設計、統計推論及研究倫理與安全實作能力；研究方向可依專長調整。",
-        "lesson": "可由固定牆板的柔順性、線束姿態造成的附加力、關節摩擦或負載變化等切入，檢驗理想剛體串聯模型何時不足。研究應將正向運動學、力矩平衡及軸功率作為可比較的基準模型，明確區分觀測量、待估參數與假設。博士級工作可採解析推導、數值方法或實驗驗證等不同路徑，並報告不確定度、可重現性與適用界線。",
-        "activity": "提出一個可否證的研究假設，例如線束彎曲是否會造成腕端定位殘差的姿態依賴；設計安全的低負載量測方案，以校正、重複試驗、殘差分析及不確定度傳播檢驗假設。",
-        "challenge": "規劃一項比較理想運動學與含支撐柔順或線束效應模型的研究，說明如何選擇辨識資料、建立驗證集、量化信賴區間，並指出結果不可外推到哪些未測條件。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions about wall-mounted multi-axis robotic arms, design experiments or numerical validations, and quantify model uncertainty and its engineering significance.",
+        "prerequisites": "Has skills in robot kinematics and dynamics, experimental design, statistical inference, and research ethics and safety practices; research directions can be tailored to areas of expertise.",
+        "lesson": "Possible starting points include the compliance of the fixed wall plate, additional forces caused by cable-harness configuration, joint friction, or load variations, to test when an ideal rigid-body serial-chain model is insufficient. The research should use forward kinematics, torque balance, and shaft power as comparable baseline models, clearly distinguishing measured quantities, parameters to be estimated, and assumptions. Doctoral-level work may follow different approaches, such as analytical derivation, numerical methods, or experimental validation, and should report uncertainty, reproducibility, and limits of applicability.",
+        "activity": "Propose a falsifiable research hypothesis—for example, whether cable-harness bending causes pose-dependent positioning residuals at the wrist—and design a safe, low-load measurement procedure to test it using calibration, repeated trials, residual analysis, and uncertainty propagation.",
+        "challenge": "Plan a study comparing ideal kinematics with models that include support compliance or cable-harness effects. Explain how identification data will be selected, a validation set established, and confidence intervals quantified, and specify which untested conditions the results cannot be extrapolated to."
       }
     ]
   }

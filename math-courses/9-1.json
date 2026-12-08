@@ -1,116 +1,172 @@
 {
   "id": "9-1",
-  "title": "變形垂直起降飛機",
+  "title": "Transformable vertical takeoff and landing aircraft",
   "equations": [
     {
-      "name": "轉換飛行的垂直力平衡",
+      "name": "Vertical force balance during transition flight",
       "equation": "L + T cos θ − mg = m a_z",
       "variables": [
-        {"symbol": "L", "meaning": "固定機翼等氣動面提供的向上升力", "unit": "N"},
-        {"symbol": "T", "meaning": "傾轉推進器合推力大小", "unit": "N"},
-        {"symbol": "θ", "meaning": "推力相對垂直向上方向的傾轉角", "unit": "rad"},
-        {"symbol": "m", "meaning": "飛機總質量", "unit": "kg"},
-        {"symbol": "a_z", "meaning": "垂直向上為正的加速度", "unit": "m/s²"}
+        {
+          "symbol": "L",
+          "meaning": "Upward lift provided by fixed wings and other aerodynamic surfaces",
+          "unit": "N"
+        },
+        {
+          "symbol": "T",
+          "meaning": "Magnitude of the combined thrust from the tilting propulsors",
+          "unit": "N"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Tilt angle of the thrust relative to the vertically upward direction",
+          "unit": "rad"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Total mass of the aircraft",
+          "unit": "kg"
+        },
+        {
+          "symbol": "a_z",
+          "meaning": "Acceleration, positive in the vertically upward direction",
+          "unit": "m/s²"
+        }
       ],
-      "assumptions": "採用垂直方向牛頓第二定律，假設推力可視為集中合力且角度定義為相對垂直方向；忽略推進器氣流對翼面的複雜干擾及其他小型垂直力。此式不能單獨描述旋翼流場、姿態耦合或真實轉換控制律。",
+      "assumptions": "Apply Newton's second law in the vertical direction, assuming that thrust can be treated as a concentrated resultant force and that the angle is defined relative to the vertical. Ignore complex interactions between propulsor airflow and the wings, as well as other small vertical forces. This equation alone cannot describe rotor flow fields, attitude coupling, or actual transition control laws.",
       "workedExample": {
-        "question": "教學假設一架質量 8.0 kg 的模型在某轉換瞬間，機翼升力為 40 N，傾轉推進器推力為 50 N，推力與垂直方向夾角為 30°。若取 g = 9.8 m/s²，求垂直加速度。",
+        "question": "For a teaching example, consider an 8.0 kg model aircraft at an instant during transition. The wing lift is 40 N, the tilting propulsors produce 50 N of thrust, and the thrust is at an angle of 30° to the vertical. Taking g = 9.8 m/s², find the vertical acceleration.",
         "steps": [
-          "先求垂直推力分量：T cos θ = 50 N × cos 30° ≈ 43.3 N。",
-          "代入垂直力平衡：a_z = (L + T cos θ − mg) / m = (40 N + 43.3 N − 8.0 kg × 9.8 m/s²) / 8.0 kg。",
-          "計算合垂直力為 4.9 N，再除以 8.0 kg。"
+          "First find the vertical thrust component: T cos θ = 50 N × cos 30° ≈ 43.3 N.",
+          "Substitute into the vertical force balance: a_z = (L + T cos θ − mg) / m = (40 N + 43.3 N − 8.0 kg × 9.8 m/s²) / 8.0 kg.",
+          "The net vertical force is 4.9 N; divide this by 8.0 kg."
         ],
-        "answer": "a_z ≈ 0.61 m/s²，方向向上；數值是自訂教學假設，不代表特定飛機性能。"
+        "answer": "a_z ≈ 0.61 m/s², directed upward; these values are illustrative assumptions and do not represent the performance of a specific aircraft."
       }
     },
     {
-      "name": "理想旋翼盤動量理論的懸停誘導速度",
-      "equation": "T = 2ρA vᵢ²；因此 vᵢ = √(T / (2ρA))",
+      "name": "Induced velocity in hover according to ideal rotor-disk momentum theory",
+      "equation": "T = 2ρA vᵢ²;therefore vᵢ = √(T / (2ρA))",
       "variables": [
-        {"symbol": "T", "meaning": "旋翼產生的垂直推力", "unit": "N"},
-        {"symbol": "ρ", "meaning": "旋翼盤遠前方空氣密度", "unit": "kg/m³"},
-        {"symbol": "A", "meaning": "旋翼盤掃掠面積", "unit": "m²"},
-        {"symbol": "vᵢ", "meaning": "理想懸停時旋翼盤處的誘導空氣速度", "unit": "m/s"}
+        {
+          "symbol": "T",
+          "meaning": "Vertical thrust produced by the rotor",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Air density far upstream of the rotor disk",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Rotor-disk swept area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "vᵢ",
+          "meaning": "Induced air velocity at the rotor disk in ideal hover",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "適用於穩態、均勻、不可壓縮的理想懸停致動盤模型，假設遠場垂直流動且忽略旋翼葉片剖面損失、旋流、地面效應、機身干擾與多個旋翼的尾流交互作用。真實折疊升力旋翼或傾轉推進器的推力與功率不能僅以此理想式精確預測。",
+      "assumptions": "Applicable to a steady, uniform, incompressible ideal actuator-disk model in hover, assuming vertical far-field flow and neglecting rotor-blade profile losses, swirl, ground effect, fuselage interference, and wake interactions between multiple rotors. The thrust and power of actual lift-and-cruise rotors or tilting propulsors cannot be predicted accurately using this ideal equation alone.",
       "workedExample": {
-        "question": "假設一組教學用理想旋翼在懸停時承擔 120 N 推力，掃掠面積為 0.80 m²，空氣密度取 1.20 kg/m³，求誘導速度。",
+        "question": "Assume an ideal rotor for a teaching example produces 120 N of thrust in hover, with a swept area of 0.80 m² and an air density of 1.20 kg/m³. Find the induced velocity.",
         "steps": [
-          "由 vᵢ = √(T / (2ρA))，分母為 2 × 1.20 kg/m³ × 0.80 m² = 1.92 kg/m。",
-          "計算 vᵢ = √(120 N / 1.92 kg/m) = √(62.5 m²/s²)。"
+          "From vᵢ = √(T / (2ρA)), the denominator is 2 × 1.20 kg/m³ × 0.80 m² = 1.92 kg/m.",
+          "Calculate vᵢ = √(120 N / 1.92 kg/m) = √(62.5 m²/s²)."
         ],
-        "answer": "vᵢ ≈ 7.91 m/s。推力與面積均為自訂教學值，不是實機參數。"
+        "answer": "vᵢ ≈ 7.91 m/s. The thrust and area are illustrative values, not parameters for an actual aircraft."
       }
     },
     {
-      "name": "前飛機翼升力模型",
+      "name": "Wing lift model in forward flight",
       "equation": "L = ½ ρ V² S C_L",
       "variables": [
-        {"symbol": "L", "meaning": "機翼氣動升力", "unit": "N"},
-        {"symbol": "ρ", "meaning": "未受擾動的來流空氣密度", "unit": "kg/m³"},
-        {"symbol": "V", "meaning": "相對來流速度", "unit": "m/s"},
-        {"symbol": "S", "meaning": "機翼參考面積", "unit": "m²"},
-        {"symbol": "C_L", "meaning": "依迎角與構型等條件決定的升力係數", "unit": "無因次"}
+        {
+          "symbol": "L",
+          "meaning": "Aerodynamic lift of the wing",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Undisturbed freestream air density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "V",
+          "meaning": "Freestream velocity",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "S",
+          "meaning": "Wing reference area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "Lift coefficient determined by conditions such as angle of attack and configuration",
+          "unit": "dimensionless"
+        }
       ],
-      "assumptions": "以準定常氣流與選定參考面積表示升力，C_L 須對應當下迎角、雷諾數及構型；在失速、強非定常流、顯著旋翼尾流干擾或壓縮性效應時，簡單模型可能失準。此式用來說明前飛速度增加可使機翼升力增長，不足以單獨確定安全轉換速度。",
+      "assumptions": "Lift is expressed using quasi-steady airflow and a selected reference area. C_L must correspond to the current angle of attack, Reynolds number, and configuration; the simple model may be inaccurate in stall, strongly unsteady flow, significant rotor-wake interference, or compressibility effects. This equation illustrates how increasing forward speed can increase wing lift; it is not sufficient by itself to determine a safe transition speed.",
       "workedExample": {
-        "question": "教學假設某機翼在來流速度 12 m/s 時，空氣密度為 1.20 kg/m³，參考面積為 0.60 m²，升力係數為 0.50，估算升力。",
+        "question": "For a teaching example, estimate the lift of a wing at a freestream velocity of 12 m/s, with an air density of 1.20 kg/m³, a reference area of 0.60 m², and a lift coefficient of 0.50.",
         "steps": [
-          "先算動壓：½ρV² = 0.5 × 1.20 kg/m³ × (12 m/s)² = 86.4 N/m²。",
-          "再乘參考面積與升力係數：L = 86.4 N/m² × 0.60 m² × 0.50。"
+          "First calculate the dynamic pressure: ½ρV² = 0.5 × 1.20 kg/m³ × (12 m/s)² = 86.4 N/m².",
+          "Then multiply by the reference area and lift coefficient: L = 86.4 N/m² × 0.60 m² × 0.50."
         ],
-        "answer": "L = 25.92 N，約 25.9 N；所有輸入均為自訂教學值，不代表實機性能。"
+        "answer": "L = 25.92 N, or approximately 25.9 N; all inputs are illustrative values and do not represent actual aircraft performance."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出機身、固定機翼、傾轉推進器、折疊升力旋翼與尾翼，並用觀察說明它們在垂直起降和前飛時各自做什麼。",
-      "prerequisites": "能辨認上、下、前、後方向，並知道旋轉的槳葉會推動周圍空氣。",
-      "lesson": "觀察垂直構型時，向下吹動的空氣伴隨飛機受到向上的支撐力。觀察前飛構型時，固定機翼迎向來流，逐漸承擔支撐飛機的工作。傾轉推進器改變推力方向，中央折疊升力旋翼則在不需要垂直升力後收折以減少阻力。",
-      "activity": "用紙卡分別代表固定翼、傾轉推進器和升力旋翼，依序擺出懸停、轉換、前飛三種狀態，並用箭頭畫出推力、氣流和升力方向。",
-      "challenge": "說明為什麼機翼尚未形成足夠升力時，不應突然撤掉全部垂直支撐。"
+      "level": "Elementary School",
+      "objective": "Can identify the fuselage, fixed wings, tilting propulsors, folding lift rotors, and tail surfaces, and use observations to explain what each does during vertical takeoff and landing and in forward flight.",
+      "prerequisites": "Can identify up, down, forward, and backward, and understand that rotating blades move the surrounding air.",
+      "lesson": "When observing the vertical configuration, note that air blown downward accompanies an upward supporting force on the aircraft. In the forward-flight configuration, the fixed wings face the incoming airflow and gradually take on the task of supporting the aircraft. The tilting propulsors change the direction of thrust, while the central folding lift rotors fold away once vertical lift is no longer needed to reduce drag.",
+      "activity": "Use cards to represent the fixed wings, tilting propulsors, and lift rotors. Arrange them in turn to show three states—hover, transition, and forward flight—and draw arrows to indicate the directions of thrust, airflow, and lift.",
+      "challenge": "Explain why all vertical support should not be removed suddenly before the wings generate sufficient lift."
     },
     {
-      "level": "國中",
-      "objective": "能以力的方向分解和簡單比例，解釋傾轉推進器垂直分力如何與機翼升力共同支撐重量。",
-      "prerequisites": "理解質量、重量、力的單位牛頓，以及用圖示表示力的方向。",
-      "lesson": "將傾轉推力依角度分解為垂直與水平分量，垂直分量與機翼升力相加後對照重量。由 L + T cos θ − mg = m a_z 可看出，支撐力不足時飛機會向下加速，支撐力較大則可向上加速。前飛機翼升力隨動壓 ½ρV² 增長；若其他條件不變，速度加倍會使理想模型的升力變為四倍。",
-      "activity": "以自訂的質量、推力和傾轉角代入力平衡式，分別計算垂直及水平推力分量，將速度與升力資料繪成表格。",
-      "challenge": "在機翼升力固定而傾轉角逐漸增大的假設下，判斷垂直支撐是增加或減少，並用 cos θ 解釋。"
+      "level": "Middle School",
+      "objective": "Can use force directions and simple proportions to explain how the vertical component of tilting-propulsor thrust works with wing lift to support the aircraft's weight.",
+      "prerequisites": "Understand mass, weight, the newton as a unit of force, and how to represent force directions in a diagram.",
+      "lesson": "Resolve tilting thrust into vertical and horizontal components according to its angle. Add the vertical component to wing lift and compare the result with weight. From L + T cos θ − mg = m a_z, we can see that the aircraft accelerates downward when the supporting force is insufficient and accelerates upward when the supporting force is greater. Wing lift in forward flight increases with dynamic pressure ½ρV²; with other conditions unchanged, doubling the speed makes the lift in the ideal model four times as great.",
+      "activity": "Use chosen values for mass, thrust, and tilt angle in the force-balance equation. Calculate the vertical and horizontal thrust components, and organize speed and lift data in a table.",
+      "challenge": "Assuming wing lift is fixed while the tilt angle gradually increases, determine whether vertical support increases or decreases, and explain using cos θ."
     },
     {
-      "level": "高中",
-      "objective": "能代數整理垂直力平衡、理想旋翼誘導速度與機翼升力式，並以表格或圖表比較轉換階段不同升力來源。",
-      "prerequisites": "熟悉牛頓第二定律、三角函數、平方根、比例關係與基本座標圖。",
-      "lesson": "由牛頓第二定律可求不同推力分配下的垂直加速度，並辨識傾轉角是相對垂直方向定義。致動盤模型顯示懸停推力與空氣密度、旋翼面積及誘導速度平方相關；在同一推力下，較大的盤面可降低理想誘導速度。機翼升力式則指出來流速度、參考面積與升力係數共同決定氣動支撐，轉換時必須連續檢視總垂直力而非只看單一部件。",
-      "activity": "以三組自訂傾轉角和前飛速度計算垂直推力分量、機翼升力及總垂直支撐，繪製角度或速度對支撐力的圖並標明模型假設。",
-      "challenge": "為一組假設的質量與機翼參數解出機翼升力等於重量時的模型速度，並說明為何該速度不能直接當作真實轉換界限。"
+      "level": "High School",
+      "objective": "Can rearrange the vertical force balance, ideal rotor induced-velocity equation, and wing lift equation algebraically, and compare different sources of lift during transition using a table or graph.",
+      "prerequisites": "Familiar with Newton's second law, trigonometric functions, square roots, proportional relationships, and basic coordinate graphs.",
+      "lesson": "Newton's second law can be used to find vertical acceleration for different thrust distributions, and the tilt angle is defined relative to the vertical. The actuator-disk model shows that hover thrust is related to air density, rotor area, and the square of induced velocity; for the same thrust, a larger disk area reduces the ideal induced velocity. The wing lift equation shows that freestream velocity, reference area, and lift coefficient jointly determine aerodynamic support. During transition, the total vertical force must be monitored continuously rather than focusing on a single component.",
+      "activity": "For three chosen tilt angles and forward speeds, calculate the vertical thrust component, wing lift, and total vertical support. Plot support force against angle or speed and state the model assumptions.",
+      "challenge": "For a set of assumed mass and wing parameters, solve for the model speed at which wing lift equals weight, and explain why this speed cannot be used directly as the transition limit for a real aircraft."
     },
     {
-      "level": "大學",
-      "objective": "能以向量與微積分觀點建立簡化轉換飛行模型，分析推力分解、機翼升力增長與垂直運動之間的耦合。",
-      "prerequisites": "具備微積分、向量分解、常微分方程及基礎流體力學概念。",
-      "lesson": "將推進器推力寫成隨時間變化的向量，配合機翼升力與重力建立質心平動方程。以 V(t)、θ(t) 及 C_L(迎角) 表示狀態依賴，可比較推力垂直分量降低與機翼升力增加的速率。理想致動盤式提供懸停流場的一階估算，但真實旋翼與翼面互相干擾時需更高保真氣動模型。",
-      "activity": "建立二維質點模型，以數值積分比較不同傾轉角時間歷程下的水平速度和垂直加速度，並檢查總垂直力是否連續。",
-      "challenge": "指出固定升力係數假設在迎角改變或失速附近的限制，提出一項需要加入模型的氣動狀態或耦合效應。"
+      "level": "University",
+      "objective": "Can develop a simplified transition-flight model using vectors and calculus, and analyze the coupling between thrust resolution, the growth of wing lift, and vertical motion.",
+      "prerequisites": "Knowledge of calculus, vector resolution, ordinary differential equations, and basic fluid mechanics.",
+      "lesson": "Represent propulsor thrust as a time-varying vector and combine it with wing lift and gravity to establish the equations of motion for the center of mass. Express state dependence using V(t), θ(t), and C_L(angle of attack) to compare the rate of decrease in the vertical thrust component with the rate of increase in wing lift. The ideal actuator-disk equation provides a first-order estimate of the flow in hover, but higher-fidelity aerodynamic models are needed when real rotors interact with wing surfaces.",
+      "activity": "Build a two-dimensional point-mass model and use numerical integration to compare horizontal velocity and vertical acceleration under different tilt-angle histories, checking that the total vertical force remains continuous.",
+      "challenge": "Identify the limitations of the fixed-lift-coefficient assumption when the angle of attack changes or near stall, and propose one aerodynamic state or coupling effect to add to the model."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法及系統辨識檢視轉換模型的尺度效應、參數敏感度與可觀測性。",
-      "prerequisites": "具備飛行力學、數值計算、無因次分析與基本參數估測知識。",
-      "lesson": "可用雷諾數、推力係數及推力比等無因次量整理不同尺度的翼面與旋翼工況，但相似性仍受尾流干擾與可壓縮效應影響。對狀態方程作數值積分時，應檢查步長、模型邊界條件以及質量與力的單位一致性。系統辨識可從姿態、空速與加速度觀測估計等效升力係數或作動延遲，但須辨別參數之間的相關性。",
-      "activity": "用合成且明確標為教學資料的時間序列，估計簡化模型中的等效升力斜率，並以留出資料檢查預測殘差與數值穩定性。",
-      "challenge": "設計一個無因次參數掃描，判斷哪些參數組合會令垂直力平衡模型對空速或傾轉速率最敏感，並說明其模型適用範圍。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to examine scale effects, parameter sensitivity, and observability in transition models.",
+      "prerequisites": "Knowledge of flight mechanics, numerical computation, dimensional analysis, and basic parameter estimation.",
+      "lesson": "Dimensionless quantities such as Reynolds number, thrust coefficient, and thrust ratio can be used to organize wing and rotor operating conditions across different scales, but similarity is still affected by wake interference and compressibility effects. When numerically integrating the equations of state, check the time step, model boundary conditions, and consistency of mass and force units. System identification can use observations of attitude, airspeed, and acceleration to estimate an effective lift coefficient or actuator delay, but correlations among parameters must be distinguished.",
+      "activity": "Use a synthetic time series explicitly labeled as instructional data to estimate the effective lift-curve slope in a simplified model, and use held-out data to check prediction residuals and numerical stability.",
+      "challenge": "Design a dimensionless parameter sweep to determine which parameter combinations make the vertical-force balance model most sensitive to airspeed or tilt rate, and explain the model's range of applicability."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證的轉換飛行研究問題，整合多物理模型與實驗設計，並以不確定度量化結論邊界。",
-      "prerequisites": "具備飛行器氣動與動力學建模、實驗方法、統計估計及不確定度傳播能力；研究方向可依專長調整。",
-      "lesson": "可延伸探討折疊升力旋翼收折過程中尾流與固定翼升力的非定常耦合，或研究推進器傾轉與機翼承載交接的可辨識條件。提出模型時須清楚界定參考座標、流場假設與適用尺度，並以風洞、旋翼台架或其他合適的非載人實驗資料驗證。報告需傳播質量、空速、推力與升力係數的不確定度，區分模型誤差、量測誤差及可外推範圍；不同研究問題可以形成不同的有效路徑。",
-      "activity": "擬定一份研究計畫：選定一個可量測的尾流干擾假設，配置同步量測推力、速度場與翼面載荷的實驗，並預先定義校正、重複次數及不確定度分析方法。",
-      "challenge": "提出一項能區分「理想致動盤預測偏差」與「機翼非定常升力偏差」的研究問題，設計驗證量測並說明主要不確定度來源與可能的替代解釋。"
+      "level": "Doctoral Level",
+      "objective": "Able to formulate testable research questions on transition flight, integrate multiphysics models with experimental design, and quantify the bounds of conclusions through uncertainty analysis.",
+      "prerequisites": "Proficient in aircraft aerodynamics and dynamics modeling, experimental methods, statistical estimation, and uncertainty propagation; research direction can be tailored to areas of expertise.",
+      "lesson": "Possible extensions include investigating the unsteady coupling between the wake and fixed-wing lift during folding of a lift-rotor, or studying the conditions under which the handoff between propulsor tilting and wing load bearing is identifiable. When proposing a model, clearly define the reference frame, flow-field assumptions, and applicable scale, and validate it using wind-tunnel, rotor-stand, or other suitable uncrewed experimental data. Reports should propagate uncertainty in mass, airspeed, thrust, and lift coefficients; distinguish model error from measurement error; and specify the range over which results may be extrapolated. Different research questions can lead to different viable approaches.",
+      "activity": "Draft a research plan: select a measurable hypothesis about wake interference, configure an experiment with synchronized measurements of thrust, velocity fields, and wing loads, and define the calibration procedure, number of repetitions, and uncertainty-analysis method in advance.",
+      "challenge": "Propose a research question that can distinguish between 'ideal actuator-disk prediction error' and 'unsteady wing-lift prediction error'; design validation measurements and explain the main sources of uncertainty and possible alternative explanations."
     }
   ]
 }

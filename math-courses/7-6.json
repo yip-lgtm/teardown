@@ -1,115 +1,171 @@
 {
   "id": "7-6",
-  "title": "背負式飛人機",
+  "title": "Jetpack",
   "equations": [
     {
-      "name": "控制體噴流軸向推力（動量方程）",
+      "name": "Axial thrust of a jet from a control volume (momentum equation)",
       "equation": "Fₓ = ṁ(Vₑₓ − V₀ₓ) + (pₑ − pₐ)Aₑ",
       "variables": [
-        { "symbol": "Fₓ", "meaning": "噴流對飛行器的軸向反作用力；方向依控制體正向約定", "unit": "N" },
-        { "symbol": "ṁ", "meaning": "排氣質量流率", "unit": "kg·s⁻¹" },
-        { "symbol": "Vₑₓ、V₀ₓ", "meaning": "出口與入口氣體在軸向的速度分量", "unit": "m·s⁻¹" },
-        { "symbol": "pₑ、pₐ", "meaning": "出口靜壓與周圍壓力", "unit": "Pa" },
-        { "symbol": "Aₑ", "meaning": "出口截面積", "unit": "m²" }
+        {
+          "symbol": "Fₓ",
+          "meaning": "Axial reaction force of the jet on the vehicle; direction depends on the control-volume sign convention",
+          "unit": "N"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Exhaust mass flow rate",
+          "unit": "kg·s⁻¹"
+        },
+        {
+          "symbol": "Vₑₓ, V₀ₓ",
+          "meaning": "Axial velocity components of the gas at the outlet and inlet",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "pₑ, pₐ",
+          "meaning": "Outlet static pressure and ambient pressure",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "Aₑ",
+          "meaning": "Outlet cross-sectional area",
+          "unit": "m²"
+        }
       ],
-      "assumptions": "以穩態控制體的軸向動量守恆描述噴流與壓力推力；入口與出口狀態需可代表截面平均值，且忽略側向力、非定常儲存及外壁剪力。若流場強烈脈動、分離或三維不均勻，需使用更完整的控制體積分模型。本例為自訂教學數值，不代表任何實機。",
+      "assumptions": "Describe the jet and pressure thrust using axial momentum conservation for a steady control volume; the inlet and outlet states must be representative cross-sectional averages, and lateral forces, unsteady accumulation, and shear forces on the outer wall are neglected. If the flow is strongly pulsating, separated, or three-dimensionally nonuniform, a more complete control-volume integral model is required. The values in this example are custom educational values and do not represent any real device.",
       "workedExample": {
-        "question": "假設一個教學用噴流的質量流率為 0.80 kg·s⁻¹，軸向出口速度為 120 m·s⁻¹、入口軸向速度為 20 m·s⁻¹；出口與周圍壓力相同。軸向反作用力大小為何？",
+        "question": "Assume an educational jet has a mass flow rate of 0.80 kg·s⁻¹, an axial outlet velocity of 120 m·s⁻¹, and an axial inlet velocity of 20 m·s⁻¹; the outlet pressure is equal to the ambient pressure. What is the magnitude of the axial reaction force?",
         "steps": [
-          "壓力項為零，因 pₑ − pₐ = 0；速度差為 120 − 20 = 100 m·s⁻¹。",
-          "代入動量項：Fₓ = 0.80 kg·s⁻¹ × 100 m·s⁻¹ = 80 kg·m·s⁻²。"
+          "The pressure term is zero because pₑ − pₐ = 0; the velocity difference is 120 − 20 = 100 m·s⁻¹.",
+          "Substitute into the momentum term: Fₓ = 0.80 kg·s⁻¹ × 100 m·s⁻¹ = 80 kg·m·s⁻²."
         ],
-        "answer": "軸向反作用力大小為 80 N，方向與排氣動量增加方向相反。"
+        "answer": "The magnitude of the axial reaction force is 80 N, in the direction opposite to the increase in exhaust momentum."
       }
     },
     {
-      "name": "燃氣渦輪軸功率平衡（穩態簡化）",
+      "name": "Gas-turbine shaft power balance (steady-state simplification)",
       "equation": "ηₘ ṁg cₚ(Tₜ,in − Tₜ,out) = ṁa cₚ(T꜀,out − T꜀,in) + Pₗ",
       "variables": [
-        { "symbol": "ηₘ", "meaning": "渦輪至壓縮段傳動的機械效率", "unit": "1" },
-        { "symbol": "ṁg、ṁa", "meaning": "流經渦輪的燃氣與壓縮空氣質量流率", "unit": "kg·s⁻¹" },
-        { "symbol": "cₚ", "meaning": "定壓比熱的簡化代表值", "unit": "J·kg⁻¹·K⁻¹" },
-        { "symbol": "Tₜ,in、Tₜ,out、T꜀,in、T꜀,out", "meaning": "渦輪入口／出口及壓縮段入口／出口的代表總溫", "unit": "K" },
-        { "symbol": "Pₗ", "meaning": "軸承、附件等以功率表示的機械損失", "unit": "W" }
+        {
+          "symbol": "ηₘ",
+          "meaning": "Mechanical efficiency of the turbine-to-compressor drive",
+          "unit": "1"
+        },
+        {
+          "symbol": "ṁg, ṁa",
+          "meaning": "Mass flow rates of the gas through the turbine and the compressed air",
+          "unit": "kg·s⁻¹"
+        },
+        {
+          "symbol": "cₚ",
+          "meaning": "Simplified representative value of specific heat at constant pressure",
+          "unit": "J·kg⁻¹·K⁻¹"
+        },
+        {
+          "symbol": "Tₜ,in, Tₜ,out, T꜀,in, T꜀,out",
+          "meaning": "Representative total temperatures at the turbine inlet/outlet and compressor inlet/outlet",
+          "unit": "K"
+        },
+        {
+          "symbol": "Pₗ",
+          "meaning": "Mechanical losses, such as those in bearings and accessories, expressed as power",
+          "unit": "W"
+        }
       ],
-      "assumptions": "這是穩態、單軸、忽略動能與位能變化的能量平衡示意；以定比熱近似氣體焓差，且不解析燃燒室、冷卻、洩漏或各部件效率細節。實際氣體比熱會隨溫度與組成改變，非穩態或多軸配置須另建模型。數值僅為自訂教學例，不是實機參數。",
+      "assumptions": "This is an illustrative steady-state, single-shaft energy balance that neglects changes in kinetic and potential energy. It approximates gas enthalpy changes using constant specific heat and does not resolve details of the combustor, cooling, leakage, or individual component efficiencies. The specific heat of real gases varies with temperature and composition; unsteady operation or a multi-shaft configuration requires a separate model. The values are custom educational examples, not parameters of a real device.",
       "workedExample": {
-        "question": "自訂一組簡化例：燃氣流率 0.10 kg·s⁻¹、空氣流率 0.12 kg·s⁻¹，兩者採 cₚ = 1000 J·kg⁻¹·K⁻¹；渦輪溫降 300 K，機械效率 0.90，機械損失 1.0 kW。求可供壓縮段的功率及相應溫升。",
+        "question": "Define a simplified example: gas flow rate 0.10 kg·s⁻¹, air flow rate 0.12 kg·s⁻¹, and cₚ = 1000 J·kg⁻¹·K⁻¹ for both; turbine temperature drop 300 K, mechanical efficiency 0.90, and mechanical losses 1.0 kW. Find the power available to the compressor and the corresponding temperature rise.",
         "steps": [
-          "渦輪氣體焓降功率為 0.10 × 1000 × 300 = 30,000 W；傳動後可用功率為 0.90 × 30,000 = 27,000 W。",
-          "扣除 1,000 W 損失，壓縮段功率為 26,000 W；由 26,000 = 0.12 × 1000 × ΔT，得 ΔT = 26,000 ÷ 120 = 216.7 K。"
+          "The gas enthalpy-drop power in the turbine is 0.10 × 1000 × 300 = 30,000 W; the power available after transmission is 0.90 × 30,000 = 27,000 W.",
+          "After subtracting 1,000 W of losses, the compressor power is 26,000 W; from 26,000 = 0.12 × 1000 × ΔT, we get ΔT = 26,000 ÷ 120 = 216.7 K."
         ],
-        "answer": "簡化模型中，壓縮段可用功率為 26 kW，壓縮空氣溫升約 217 K。"
+        "answer": "In the simplified model, the power available to the compressor is 26 kW, and the compressed-air temperature rise is about 217 K."
       }
     },
     {
-      "name": "垂直方向推力與重量平衡",
+      "name": "Vertical thrust and weight balance",
       "equation": "m aᵧ = Tᵧ − mg",
       "variables": [
-        { "symbol": "m", "meaning": "飛行者與所背概念裝置的合計質量", "unit": "kg" },
-        { "symbol": "aᵧ", "meaning": "垂直方向加速度，向上為正", "unit": "m·s⁻²" },
-        { "symbol": "Tᵧ", "meaning": "所有噴流推力在垂直方向的合力分量", "unit": "N" },
-        { "symbol": "g", "meaning": "重力加速度", "unit": "m·s⁻²" }
+        {
+          "symbol": "m",
+          "meaning": "Combined mass of the flyer and the conceptual device carried on their back",
+          "unit": "kg"
+        },
+        {
+          "symbol": "aᵧ",
+          "meaning": "Vertical acceleration, positive upward",
+          "unit": "m·s⁻²"
+        },
+        {
+          "symbol": "Tᵧ",
+          "meaning": "Resultant vertical component of all jet thrusts",
+          "unit": "N"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Gravitational acceleration",
+          "unit": "m·s⁻²"
+        }
       ],
-      "assumptions": "將人與背負裝置視為單一質點，忽略空氣阻力、繫留力及姿態轉動；只描述垂直平移。若推力方向改變，必須取其垂直分量，且真實人體姿態與控制需用更完整的剛體及多體模型。本例的質量、推力與 g 均為教學假設，不代表特定設備或操作建議。",
+      "assumptions": "Treat the person and carried device as a single particle, neglecting aerodynamic drag, tether forces, and rotational motion; describe vertical translation only. If the thrust direction changes, its vertical component must be used, and modeling real human posture and control requires a more complete rigid-body and multibody model. The mass, thrust, and g in this example are educational assumptions and do not represent any specific device or operating recommendation.",
       "workedExample": {
-        "question": "假設合計質量為 60 kg，取 g = 9.8 m·s⁻²，垂直推力分量為 620 N。模型預測的垂直加速度為何？",
+        "question": "Assume a combined mass of 60 kg, take g = 9.8 m·s⁻², and let the vertical thrust component be 620 N. What vertical acceleration does the model predict?",
         "steps": [
-          "重量為 mg = 60 × 9.8 = 588 N。",
-          "由 m aᵧ = Tᵧ − mg，得 aᵧ = (620 − 588) ÷ 60 = 32 ÷ 60 m·s⁻²。"
+          "The weight is mg = 60 × 9.8 = 588 N.",
+          "From m aᵧ = Tᵧ − mg, we get aᵧ = (620 − 588) ÷ 60 = 32 ÷ 60 m·s⁻²."
         ],
-        "answer": "垂直加速度約為 0.53 m·s⁻²，方向向上。"
+        "answer": "The vertical acceleration is about 0.53 m·s⁻², upward."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能沿著空氣與燃料的路徑，指出壓縮段、燃燒室、渦輪、雙側導管與背架各自做什麼。",
-      "prerequisites": "能觀察物體運動方向，並知道推與反推可以方向相反。",
-      "lesson": "空氣先進入壓縮段，再到燃燒室；熱燃氣帶動渦輪，渦輪又連接壓縮段。剩餘氣體經雙側導管向下噴出，向上的反作用力才是推力；背架負責承載，不會自己產生推力。",
-      "activity": "用箭頭卡片排出進氣、壓縮、燃燒、渦輪取功、向下排氣的順序，並將燃料箱、控制器與承載背架放到各自功能欄。",
-      "challenge": "若兩股排氣改為斜向下，請畫出排氣方向及反作用力方向，並說明哪個方向分量可能改變。"
+      "level": "Elementary School",
+      "objective": "Can trace the paths of air and fuel and identify the function of the compressor, combustor, turbine, two side ducts, and backpack frame.",
+      "prerequisites": "Can observe the direction of an object's motion and understand that a push and its reaction can act in opposite directions.",
+      "lesson": "Air first enters the compressor and then the combustor; hot gas drives the turbine, which is connected to the compressor. The remaining gas is expelled downward through two side ducts, and the upward reaction force is the thrust; the backpack frame carries the load and does not generate thrust by itself.",
+      "activity": "Arrange arrow cards in the sequence intake, compression, combustion, power extraction by the turbine, and downward exhaust; place the fuel tank, controller, and load-bearing backpack frame in their respective function columns.",
+      "challenge": "If the two exhaust streams were redirected diagonally downward, draw the exhaust and reaction-force directions, and explain which directional component might change."
     },
     {
-      "level": "國中",
-      "objective": "能以動量流率的比例關係理解噴流反作用力，並代入簡化公式計算重量平衡。",
-      "prerequisites": "理解質量、速度、力與加速度的基本單位，並能進行比例及單位換算。",
-      "lesson": "質量流率與排氣速度改變量相乘，給出簡化的動量推力；出口壓力不同時還有壓力推力項。垂直推力與重量相等時，這個質點模型的垂直加速度為零；推力較大或較小則分別向上或向下加速。",
-      "activity": "使用公式一的自訂例逐項標出 kg·s⁻¹ 與 m·s⁻¹ 如何相乘成 N，再以公式三計算兩組假設質量與推力的加速度。",
-      "challenge": "保持速度差不變而將質量流率加倍，預測動量項如何改變；指出若出口壓力不等於周圍壓力，原預測還缺少什麼。"
+      "level": "Middle School",
+      "objective": "Can understand the proportional relationship between momentum flow rate and jet reaction force, and substitute values into a simplified formula to calculate weight balance.",
+      "prerequisites": "Understands the basic units of mass, velocity, force, and acceleration, and can perform proportional reasoning and unit conversions.",
+      "lesson": "The product of mass flow rate and the change in exhaust velocity gives simplified momentum thrust; if the outlet pressure differs from ambient pressure, there is also a pressure-thrust term. When vertical thrust equals weight, the vertical acceleration in this particle model is zero; greater or smaller thrust results in upward or downward acceleration, respectively.",
+      "activity": "Using the custom example for Formula 1, label how kg·s⁻¹ and m·s⁻¹ multiply to give N, then use Formula 3 to calculate the acceleration for two assumed mass and thrust combinations.",
+      "challenge": "Keep the velocity difference constant and double the mass flow rate; predict how the momentum term changes. Identify what is missing from the original prediction if the outlet pressure is not equal to the ambient pressure."
     },
     {
-      "level": "高中",
-      "objective": "能整理渦輪與壓縮段的功率平衡代數式，並用表格或圖表解讀假設條件下的趨勢。",
-      "prerequisites": "具備代數移項、一次函數圖表、功率與熱量的基本概念。",
-      "lesson": "公式二將渦輪氣體的焓降功率，經機械效率折算後，分配給壓縮段與機械損失。定比熱近似下，焓變可用 cₚΔT 表示，但溫升不等於推力；出口噴流推力仍由動量變化與壓力項決定。",
-      "activity": "用公式二的自訂數值建立計算表，逐列改變機械損失並繪出可用壓縮功率與壓縮空氣溫升的關係圖。",
-      "challenge": "在保持其餘條件不變時，說明傳動效率下降為何會減少壓縮段可用功率，並列出定比熱及穩態假設可能造成的偏差。"
+      "level": "High School",
+      "objective": "Can rearrange the algebraic expression for the turbine–compressor power balance and use a table or graph to interpret trends under assumed conditions.",
+      "prerequisites": "Has a basic understanding of algebraic rearrangement, linear-function graphs, power, and heat.",
+      "lesson": "Formula 2 allocates the turbine gas enthalpy-drop power to the compressor and mechanical losses after accounting for mechanical efficiency. Under the constant-specific-heat approximation, enthalpy change can be expressed as cₚΔT, but temperature rise is not the same as thrust; exhaust-jet thrust is still determined by momentum change and the pressure term.",
+      "activity": "Use the custom values in Formula 2 to create a calculation table, vary mechanical losses row by row, and plot the relationship between available compressor power and compressed-air temperature rise.",
+      "challenge": "With all other conditions held constant, explain why a decrease in transmission efficiency reduces the power available to the compressor, and list possible sources of error from the constant-specific-heat and steady-state assumptions."
     },
     {
-      "level": "大學",
-      "objective": "能以向量動量及控制體積能量平衡描述核心流道、噴流方向和單軸渦輪—壓縮段耦合。",
-      "prerequisites": "具備牛頓力學、向量分解、熱力學第一定律及微積分入門。",
-      "lesson": "噴流推力式是控制體動量方程在穩態軸向的一種簡化；雙側導管的合力應將各出口動量向量相加。渦輪與壓縮段透過共軸功率耦合，能量分析需區分焓變、軸功、損失及流速能量。",
-      "activity": "畫出含入口、渦輪後出口及左右導管出口的控制體圖，列出質量與軸向動量通量，並比較忽略與保留出口壓力項的結果。",
-      "challenge": "說明當出口流場不均勻或流量隨時間改變時，截面平均穩態式需加入哪些通量或儲存項。"
+      "level": "University",
+      "objective": "Can describe the core flow path, jet direction, and single-shaft turbine–compressor coupling using vector momentum and control-volume energy balances.",
+      "prerequisites": "Has introductory knowledge of Newtonian mechanics, vector decomposition, the first law of thermodynamics, and calculus.",
+      "lesson": "The jet thrust equation is a simplified form of the control-volume momentum equation for steady axial flow; the resultant force from the two side ducts should be found by adding the momentum vectors at each outlet. The turbine and compressor are coupled through shaft power on a common shaft; energy analysis must distinguish enthalpy change, shaft work, losses, and flow kinetic energy.",
+      "activity": "Draw a control-volume diagram with the inlet, outlet downstream of the turbine, and left and right duct outlets; list the mass and axial momentum fluxes, and compare the results with and without the outlet pressure term.",
+      "challenge": "Explain which flux or accumulation terms must be added to the cross-sectional-average steady-state equation when the outlet flow is nonuniform or the flow rate varies with time."
     },
     {
-      "level": "研究所",
-      "objective": "能建立低階燃氣渦輪—噴流耦合模型，進行無因次尺度比較、數值敏感度分析與參數可辨識性檢查。",
-      "prerequisites": "具備可壓縮流、熱力學、數值計算與基本實驗資料分析能力。",
-      "lesson": "可用無因次動量係數、壓力比及溫度比整理不同尺度的簡化模型，但需清楚標示模型邊界與氣體性質近似。數值求解時應檢查質量、能量與軸功守恆，並以敏感度分析區分量測誤差與模型結構誤差。",
-      "activity": "以無因次入口速度為基準，將公式一正規化，並對質量流率、出口速度與壓力差做局部敏感度分析；以合成教學資料測試反算參數是否唯一。",
-      "challenge": "提出一個可以用安全、非燃燒的桌上流動實驗檢驗動量模型的方案，說明如何校正力感測器及評估邊界效應。"
+      "level": "Graduate School",
+      "objective": "Can build a low-order coupled gas-turbine–jet model and perform nondimensional scaling comparisons, numerical sensitivity analysis, and parameter identifiability checks.",
+      "prerequisites": "Has skills in compressible flow, thermodynamics, numerical computation, and basic experimental data analysis.",
+      "lesson": "Nondimensional momentum coefficients, pressure ratios, and temperature ratios can be used to organize simplified models at different scales, but the model boundaries and gas-property approximations must be clearly stated. Numerical solutions should be checked for conservation of mass, energy, and shaft power, and sensitivity analysis should be used to distinguish measurement error from model-structure error.",
+      "activity": "Normalize Formula 1 using the inlet velocity as the reference for nondimensionalization, and perform local sensitivity analysis with respect to mass flow rate, outlet velocity, and pressure difference; use synthetic educational data to test whether the parameters can be uniquely recovered.",
+      "challenge": "Propose a safe, non-combustion desktop flow experiment to test a momentum model, explaining how to calibrate the force sensor and assess boundary effects."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證的背負式燃氣渦輪概念模型研究問題，將流道、轉子、結構載荷與感測不確定度納入可追溯分析。",
-      "prerequisites": "具備進階流體與熱力學、實驗設計、系統辨識及不確定度傳播知識；研究方向可依專長調整。",
-      "lesson": "研究可比較平均值模型與非定常多物理模型，檢驗雙側導管偏流如何改變推力向量及背架載荷，而不假設所有概念機配置相同。應透過可重現的非燃燒流動台架、獨立量測與守恆殘差驗證模型，並報告校正、重複性及不確定度。可能的延伸方向包括感測器融合、流場—結構耦合或低階模型的可辨識性，並非唯一研究路徑。",
-      "activity": "設計一份研究計畫草案，明確列出假說、控制體邊界、感測量、校正程序、模型比較指標及不確定度傳播方法。",
-      "challenge": "提出一項可被反證的研究問題，說明何種實驗結果會否定所選模型，並討論非定常流動、熱物性變化或感測器偏差如何影響結論。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate a research question for a testable conceptual model of a backpack gas turbine, incorporating the flow path, rotor, structural loads, and sensor uncertainty into a traceable analysis.",
+      "prerequisites": "Knowledge of advanced fluid mechanics and thermodynamics, experimental design, system identification, and uncertainty propagation; the research direction can be tailored to the area of expertise.",
+      "lesson": "Research could compare mean-value models with unsteady multiphysics models to test how flow maldistribution in paired ducts changes the thrust vector and backpack-frame loads, without assuming that all concept-machine configurations are identical. Models should be validated using a reproducible, non-combustion flow rig, independent measurements, and conservation residuals, with calibration, repeatability, and uncertainty reported. Possible extensions include sensor fusion, flow–structure coupling, or the identifiability of reduced-order models; these are not the only possible research paths.",
+      "activity": "Draft a research proposal that clearly specifies the hypothesis, control-volume boundaries, measured quantities, calibration procedure, model-comparison metrics, and uncertainty-propagation method.",
+      "challenge": "Propose a falsifiable research question, explain what experimental results would invalidate the chosen model, and discuss how unsteady flow, changes in thermophysical properties, or sensor bias could affect the conclusions."
     }
   ]
 }

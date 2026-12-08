@@ -1,15 +1,15 @@
 {
   "id": "5-2",
   "chapter": 5,
-  "chapterTitle": "交通機械",
-  "name": "空中纜車",
-  "detail": "以一段往返式空中纜車索道展示承載與牽引如何分工：兩座支柱托住高架纜索，車廂透過吊臂與夾具連接牽引索，站端驅動輪帶動閉合牽引索，使車廂沿路線移動。模型省略乘客與站房細節，將索道核心機件分層呈現。",
-  "modelFamily": "往返式架空索道／纜索運輸系統",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Transportation Machinery",
+  "name": "Aerial Cable Car",
+  "detail": "This reciprocating aerial cableway illustrates how support and traction are divided: two towers support the elevated cables, while the cabin is connected to the haul rope by a hanger and grip. A drive wheel at the terminal moves the closed-loop haul rope, causing the cabin to travel along the route. The model omits passenger and terminal-building details and presents the cableway’s core components in layers.",
+  "modelFamily": "Reciprocating Aerial Cableway / Cable Transport System",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "tower_A",
-      "label": "前方支柱",
+      "label": "Front Tower",
       "geometry": "box",
       "position": [
         -1.8,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#6B7280",
-      "function": "以高架支承結構托住承載索與牽引索的路線；它固定不動，不提供牽引力。"
+      "function": "Supports the route of the elevated carrying and haul ropes; it remains stationary and does not provide traction."
     },
     {
       "id": "tower_B",
-      "label": "後方支柱",
+      "label": "Rear Tower",
       "geometry": "box",
       "position": [
         1.8,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#6B7280",
-      "function": "與前方支柱共同支承跨距中的索道，示意車廂行經支柱間的高架路段。"
+      "function": "Together with the front tower, supports the cableway span, illustrating the elevated section that the cabin travels along between the towers."
     },
     {
       "id": "haul_rope",
-      "label": "閉合牽引索",
+      "label": "Closed-Loop Haul Rope",
       "geometry": "belt",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#D97706",
-      "function": "形成往返運行的閉合索環，由驅動輪帶動；經夾具把沿線牽引力傳給車廂。"
+      "function": "Forms a closed loop for reciprocating operation and is driven by the drive wheel; grips transfer traction force along the route to the cabin."
     },
     {
       "id": "support_rope",
-      "label": "承載索",
+      "label": "Carrying Rope",
       "geometry": "rod",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0.35
       ],
       "color": "#94A3B8",
-      "function": "作為固定的高架承載路徑，由支柱支承；車廂的滾輪組沿其行走，並非驅動索。"
+      "function": "Provides a fixed, elevated support path supported by the towers; the cabin’s roller assembly travels along it. It is not a drive rope."
     },
     {
       "id": "drive_wheel",
-      "label": "站端驅動輪",
+      "label": "Terminal Drive Wheel",
       "geometry": "disc",
       "position": [
         -2.35,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#2563EB",
-      "function": "與牽引索接觸並以摩擦牽引帶動索環循環；它是牽引力進入索道的輪件。"
+      "function": "Contacts the haul rope and uses friction to drive the loop; it is the wheel through which traction force enters the cableway."
     },
     {
       "id": "motor",
-      "label": "電動機",
+      "label": "Electric Motor",
       "geometry": "cylinder",
       "position": [
         -2.55,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#16A34A",
-      "function": "將電能轉為旋轉機械能，經軸系驅動站端驅動輪；模型以相鄰輪件表示傳動關係。"
+      "function": "Converts electrical energy into rotational mechanical energy and drives the terminal drive wheel through the shaft system; adjacent wheels in the model illustrate the power-transmission connection."
     },
     {
       "id": "cabin",
-      "label": "載客車廂",
+      "label": "Passenger Cabin",
       "geometry": "box",
       "position": [
         0.2,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#DC2626",
-      "function": "承載乘客並沿架空索道往返；運行方向跟隨牽引索移動，經吊掛件懸於索上。"
+      "function": "Carries passengers back and forth along the aerial cableway; its direction of travel follows the moving haul rope, and it is suspended from the rope by a hanger assembly."
     },
     {
       "id": "grip_hanger",
-      "label": "索夾與吊掛組",
+      "label": "Grip and Hanger Assembly",
       "geometry": "rod",
       "position": [
         0.2,
@@ -181,27 +181,27 @@
         0.65
       ],
       "color": "#7C3AED",
-      "function": "上端索夾把車廂連到運行中的牽引索，下方吊掛臂承接車廂重量；牽引索提供水平牽引，承載索承受主要垂直載荷。"
+      "function": "The grip at the top connects the cabin to the moving haul rope, while the hanger arm below carries the cabin’s weight. The haul rope provides horizontal traction, and the carrying rope bears the main vertical load."
     }
   ],
   "energyPath": [
-    "外部電能供給電動機。",
-    "電動機輸出旋轉機械能，傳至站端驅動輪。",
-    "驅動輪以摩擦帶動閉合牽引索循環，牽引索張力沿索路傳遞。",
-    "索夾將牽引力傳至吊掛組與車廂，使車廂沿線移動；車廂重量則經吊掛與承載索傳到支柱。"
+    "External electrical power supplies the motor.",
+    "The motor outputs rotational mechanical energy, which is transmitted to the terminal drive wheel.",
+    "The drive wheel uses friction to circulate the closed-loop haul rope, and tension is transmitted along the rope route.",
+    "The grip transfers traction force to the hanger assembly and cabin, moving the cabin along the route. The cabin’s weight is transmitted through the hanger and carrying rope to the towers."
   ],
-  "principle": "空中纜車以兩種索承擔不同任務：承載索提供車廂滾輪行走的高架支承路徑，牽引索則由站端電動機與驅動輪帶動循環，並透過索夾牽引車廂。支柱支承索路而不主動拉動車廂。車廂的垂直重量經吊掛組、承載索與支柱傳至地面；水平運動則由牽引索張力造成。這是往返式索道的教學示意，並非特定現場設備的尺寸或完整工程配置。",
+  "principle": "An aerial cable car uses two ropes for different purposes: the carrying rope provides an elevated support path for the cabin’s rollers, while the haul rope is circulated by the terminal motor and drive wheel and pulls the cabin through the grip. The towers support the rope route but do not actively pull the cabin. The cabin’s vertical weight is transmitted to the ground through the hanger assembly, carrying rope, and towers; horizontal motion is produced by tension in the haul rope. This is a teaching illustration of a reciprocating cableway, not the dimensions or complete engineering configuration of a specific installation.",
   "animationStages": [
     {
-      "title": "電動機啟動",
-      "explanation": "電能使電動機軸開始旋轉；支柱與承載索仍固定，尚未把車廂直接推動。",
+      "title": "Motor Starts",
+      "explanation": "Electrical energy causes the motor shaft to begin rotating; the towers and carrying rope remain stationary and do not directly push the cabin.",
       "activeParts": [
         "motor"
       ]
     },
     {
-      "title": "驅動輪帶動牽引索",
-      "explanation": "電動機的旋轉傳至驅動輪，輪面摩擦使閉合牽引索開始循環運行。",
+      "title": "Drive Wheel Moves the Haul Rope",
+      "explanation": "The motor’s rotation is transmitted to the drive wheel, whose surface friction starts the closed-loop haul rope circulating.",
       "activeParts": [
         "motor",
         "drive_wheel",
@@ -209,8 +209,8 @@
       ]
     },
     {
-      "title": "索夾傳遞牽引力",
-      "explanation": "固定在牽引索上的索夾與吊掛組帶動車廂沿承載索方向前進；承載索和支柱提供支承而不隨車廂運動。",
+      "title": "Grip Transmits Traction Force",
+      "explanation": "The grip fixed to the haul rope and the hanger assembly move the cabin along the carrying rope. The carrying rope and towers provide support and do not move with the cabin.",
       "activeParts": [
         "haul_rope",
         "grip_hanger",
@@ -218,8 +218,8 @@
       ]
     },
     {
-      "title": "索道持續往返運行",
-      "explanation": "牽引索持續循環，車廂由索夾牽引沿架空路線運行；載荷經吊掛組、承載索及支柱傳遞，完整形成牽引與承載的分工循環。",
+      "title": "Cableway Continues Reciprocating Operation",
+      "explanation": "The haul rope continues circulating, pulling the cabin along the elevated route through the grip. The load is transmitted through the hanger assembly, carrying rope, and towers, completing the cycle that illustrates the division between traction and support.",
       "activeParts": [
         "haul_rope",
         "grip_hanger",
@@ -287,160 +287,160 @@
     "grip_hanger"
   ],
   "learningObjectives": [
-    "辨認承載索與牽引索的不同功能，說明哪一者支承車廂、哪一者帶動車廂。",
-    "沿能量與牽引力傳遞順序，解釋電動機、驅動輪、牽引索、索夾及車廂之間的因果關係。",
-    "描述車廂重量如何經吊掛組、承載索與支柱傳至地面，並區分承載路徑與牽引路徑。"
+    "Identify the different functions of the carrying rope and haul rope, and explain which one supports the cabin and which one moves it.",
+    "Explain the causal relationships among the motor, drive wheel, haul rope, grip, and cabin in the sequence of energy and traction-force transmission.",
+    "Describe how the cabin’s weight is transmitted to the ground through the hanger assembly, carrying rope, and towers, and distinguish the support path from the traction path."
   ],
-  "studyQuestion": "若電動機與驅動輪停止轉動但承載索仍由支柱支承，車廂為何不再被主動牽引？請指出牽引力中斷的零件位置，並說明車廂重量仍由哪些零件承受。",
-  "caveat": "本模型是用於教學的概念工程模型，呈現往返式架空索道的基本承載與牽引原理，不代表特定實際纜車型號或已存在設備的完整配置。實際系統可能採用不同索道型式、支承與驅動配置、安全制動及控制設備；此示意不應作為工程設計或安全操作依據。",
+  "studyQuestion": "If the motor and drive wheel stop rotating while the carrying rope remains supported by the towers, why is the cabin no longer actively pulled? Identify where the traction force is interrupted, and explain which components continue to support the cabin’s weight.",
+  "caveat": "This model is a conceptual engineering model for teaching, illustrating the basic support and traction principles of a reciprocating aerial cableway. It does not represent a specific real cable-car model or the complete configuration of an existing installation. Actual systems may use different cableway types, support and drive arrangements, safety brakes, and control equipment. This illustration should not be used as the basis for engineering design or safe operation.",
   "mathCourse": {
     "id": "5-2",
-    "title": "空中纜車",
+    "title": "Aerial Cableway",
     "equations": [
       {
-        "name": "車廂沿斜坡方向的重力分量",
+        "name": "Component of gravity along the slope of the cabin",
         "equation": "F∥ = m g sinθ",
         "variables": [
           {
             "symbol": "F∥",
-            "meaning": "沿索道斜坡方向的重力分量",
+            "meaning": "Component of gravity along the ropeway slope",
             "unit": "N"
           },
           {
             "symbol": "m",
-            "meaning": "車廂及所載物的總質量（教學假設）",
+            "meaning": "Total mass of the cabin and its load (teaching assumption)",
             "unit": "kg"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Gravitational acceleration",
             "unit": "m/s²"
           },
           {
             "symbol": "θ",
-            "meaning": "索道相對水平面的傾角",
+            "meaning": "Inclination of the ropeway relative to the horizontal",
             "unit": "rad"
           }
         ],
-        "assumptions": "將車廂視為質點、索道局部視為直線且傾角固定，忽略風阻、滾動阻力及加減速效應；若路線彎曲、索道角度變化或需計入摩擦與動態載荷，須改用逐段受力模型。此分量說明沿線重力需求，不等於系統全部牽引力。",
+        "assumptions": "Treat the cabin as a point mass and the local ropeway segment as a straight line with a fixed inclination. Ignore air resistance, rolling resistance, and acceleration/deceleration effects. If the route is curved, the ropeway angle varies, or friction and dynamic loads must be included, use a segment-by-segment force model instead. This component describes the gravitational demand along the route; it is not equal to the system’s total traction force.",
         "workedExample": {
-          "question": "一個教學假設的車廂與載荷總質量為 120 kg，行經傾角 10° 的直線索段。取 g = 9.81 m/s²，求沿坡方向的重力分量。",
+          "question": "In a teaching example, the total mass of a cabin and its load is assumed to be 120 kg, and it travels along a straight ropeway segment inclined at 10°. Take g = 9.81 m/s². Find the component of gravity along the slope.",
           "steps": [
-            "代入關係式：F∥ = m g sinθ = (120 kg)(9.81 m/s²)sin(10°)。",
-            "sin(10°) ≈ 0.17365，因此 F∥ ≈ 1177.2 N × 0.17365 = 204.4 N。"
+            "Substitute into the relation: F∥ = m g sinθ = (120 kg)(9.81 m/s²)sin(10°).",
+            "sin(10°) ≈ 0.17365, so F∥ ≈ 1177.2 N × 0.17365 = 204.4 N."
           ],
-          "answer": "沿坡方向的重力分量約為 204 N；這是自訂教學數值，不代表任何特定纜車的性能。"
+          "answer": "The component of gravity along the slope is approximately 204 N. This is an illustrative teaching value and does not represent the performance of any specific cable car."
         }
       },
       {
-        "name": "驅動輪無滑動時的索速關係",
+        "name": "Rope speed relation for a drive wheel without slip",
         "equation": "v = Rω",
         "variables": [
           {
             "symbol": "v",
-            "meaning": "牽引索的線速度",
+            "meaning": "Linear speed of the haul rope",
             "unit": "m/s"
           },
           {
             "symbol": "R",
-            "meaning": "驅動輪有效接觸半徑",
+            "meaning": "Effective contact radius of the drive wheel",
             "unit": "m"
           },
           {
             "symbol": "ω",
-            "meaning": "驅動輪角速度",
+            "meaning": "Angular velocity of the drive wheel",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "假設牽引索與驅動輪接觸處無相對滑動，且 R 為有效半徑；若接觸打滑、索伸長、輪徑隨纏繞改變或運動有顯著彈性振動，線速度不再由此簡單等式精確決定。此式描述驅動輪與牽引索的運動學耦合，承載索本身不因此運動。",
+        "assumptions": "Assume there is no relative slip where the haul rope contacts the drive wheel, and that R is the effective radius. If the contact slips, the rope stretches, the wheel diameter changes as the rope winds, or the motion involves significant elastic vibration, the linear speed is no longer determined exactly by this simple equation. This equation describes the kinematic coupling between the drive wheel and the haul rope; the track rope itself does not move as a result.",
         "workedExample": {
-          "question": "某教學例中驅動輪的有效半徑為 0.24 m，角速度為 2.5 rad/s，假設接觸無滑動，求牽引索速度。",
+          "question": "In a teaching example, a drive wheel has an effective radius of 0.24 m and an angular velocity of 2.5 rad/s. Assuming no slip at the contact, find the haul-rope speed.",
           "steps": [
-            "使用 v = Rω，代入 v = (0.24 m)(2.5 rad/s)。",
-            "計算得 v = 0.60 m/s；rad 為無因次角度單位，量綱為 m/s。"
+            "Use v = Rω and substitute v = (0.24 m)(2.5 rad/s).",
+            "The result is v = 0.60 m/s; rad is a dimensionless angular unit, so the dimensions are m/s."
           ],
-          "answer": "牽引索速度為 0.60 m/s；數值只屬自訂示例。"
+          "answer": "The haul-rope speed is 0.60 m/s; this value is for an illustrative example only."
         }
       },
       {
-        "name": "牽引力的平移機械功率",
+        "name": "Translational mechanical power of the traction force",
         "equation": "P = Fv",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "牽引力傳遞的機械功率",
+            "meaning": "Mechanical power transmitted by the traction force",
             "unit": "W"
           },
           {
             "symbol": "F",
-            "meaning": "沿運動方向的牽引力",
+            "meaning": "Traction force along the direction of motion",
             "unit": "N"
           },
           {
             "symbol": "v",
-            "meaning": "牽引力作用點的線速度",
+            "meaning": "Linear velocity at the point where the traction force acts",
             "unit": "m/s"
           }
         ],
-        "assumptions": "假設力與速度同向，且所求為該牽引力對車廂或索的瞬時平移功率；若方向不同，應用 P = F·v 的向量內積；若要求電動機輸入電功率，還須納入驅動輪、傳動與電動機效率及其他損失。此式不預測設備額定能力。",
+        "assumptions": "Assume the force and velocity are in the same direction, and that the quantity sought is the instantaneous translational power of this traction force on the cabin or rope. If their directions differ, use the vector dot product P = F·v. To find the motor’s electrical input power, also account for the efficiencies of the drive wheel, transmission, and motor, as well as other losses. This equation does not predict equipment-rated capacity.",
         "workedExample": {
-          "question": "教學示例中索夾傳給車廂的沿線牽引力為 180 N，車廂速度為 0.60 m/s 且同向，求牽引力的平移機械功率。",
+          "question": "In a teaching example, the along-route traction force transmitted from the rope grip to the cabin is 180 N, and the cabin travels at 0.60 m/s in the same direction. Find the translational mechanical power of the traction force.",
           "steps": [
-            "同向時使用 P = Fv，代入 P = (180 N)(0.60 m/s)。",
-            "計算得 P = 108 N·m/s，且 1 N·m/s = 1 W。"
+            "For the same direction, use P = Fv and substitute P = (180 N)(0.60 m/s).",
+            "The result is P = 108 N·m/s, and 1 N·m/s = 1 W."
           ],
-          "answer": "牽引力傳遞的平移機械功率為 108 W；這是自訂教學例，不是實機參數。"
+          "answer": "The translational mechanical power transmitted by the traction force is 108 W. This is an illustrative teaching example, not a real-machine parameter."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能透過觀察辨認支柱、承載索、牽引索、驅動輪、吊掛組與車廂，說明承載索托住車廂而牽引索拉動車廂。",
-        "prerequisites": "能分辨固定不動與正在移動的物件，並理解物件有重量。",
-        "lesson": "觀察支柱固定支撐索路，車廂由吊掛組懸在承載索上。追蹤電動機、驅動輪、牽引索、索夾到車廂的運動順序，並指出車廂重量經承載索和支柱傳向地面。",
-        "activity": "用不同顏色的線分別代表固定承載索和移動牽引索，讓紙製車廂沿線移動，再畫箭頭標出重量支承路徑與牽引路徑。",
-        "challenge": "假設電動機停止而支柱和承載索仍在原位，指出哪一段不再主動移動，並解釋車廂重量仍由哪些部件支承。"
+        "level": "Elementary School",
+        "objective": "Can identify the towers, track rope, haul rope, drive wheel, suspension assembly, and cabin through observation, and explain that the track rope supports the cabin while the haul rope pulls it.",
+        "prerequisites": "Can distinguish stationary objects from moving objects and understand that objects have weight.",
+        "lesson": "Observe how the towers provide fixed support for the rope route and how the cabin hangs from the track rope via the suspension assembly. Trace the sequence of motion from the motor to the drive wheel, haul rope, rope grip, and cabin, and identify how the cabin’s weight is transferred through the track rope and towers to the ground.",
+        "activity": "Use lines of different colors to represent the stationary track rope and the moving haul rope. Move a paper cabin along the lines, then draw arrows to show the weight-support path and the traction path.",
+        "challenge": "Assume the motor stops while the towers and track rope remain in place. Identify which part no longer moves actively and explain which components continue to support the cabin’s weight."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與代入理解驅動輪轉速如何關聯牽引索速度，並初步描述坡度、重量與牽引需求的關係。",
-        "prerequisites": "具備長度、時間、質量、速度與力的基本概念，能代入簡單算式。",
-        "lesson": "在不打滑的理想模型中，牽引索速度 v = Rω；固定輪半徑時角速度加倍，索速也加倍。斜坡上的重力沿線分量為 F∥ = mg sinθ，坡度增加時此分量通常增大；這只是重力需求，不包含摩擦等其他阻力。",
-        "activity": "使用自訂的輪半徑與角速度表格計算索速，並另用不同坡角計算同一假設質量的 F∥，將輸入值與輸出值整理成比例表。",
-        "challenge": "比較兩個自訂情境：一個增加輪半徑但維持角速度，另一個增加坡角但維持質量；說明哪個改變索速、哪個改變沿坡重力分量，以及兩者是否代表同一種作用。"
+        "level": "Middle School",
+        "objective": "Can use ratios and substitution to understand how drive-wheel speed relates to haul-rope speed, and can describe at an introductory level the relationship between slope, weight, and traction demand.",
+        "prerequisites": "Understands the basic concepts of length, time, mass, speed, and force, and can substitute values into simple equations.",
+        "lesson": "In an ideal model with no slip, the haul-rope speed is v = Rω. For a fixed wheel radius, doubling the angular velocity also doubles the rope speed. The component of gravity along a slope is F∥ = mg sinθ; this component generally increases as the slope gets steeper. This represents only the gravitational demand and does not include other resistances such as friction.",
+        "activity": "Use a table of assumed wheel radii and angular velocities to calculate rope speed, and separately calculate F∥ for different slope angles with the same assumed mass. Organize the input and output values in ratio tables.",
+        "challenge": "Compare two illustrative scenarios: one increases the wheel radius while keeping angular velocity constant, and the other increases the slope angle while keeping mass constant. Explain which change affects rope speed, which affects the component of gravity along the slope, and whether the two represent the same kind of effect."
       },
       {
-        "level": "高中",
-        "objective": "能以代數、三角函數、單位分析及圖表連結重力分量、驅動輪運動學和牽引功率。",
-        "prerequisites": "熟悉代數式、正弦函數、速度與角速度，並能使用 SI 單位。",
-        "lesson": "把車廂視為質點並分解重力，可得到沿斜坡的 F∥ = mg sinθ。若輪索接觸無滑動，v = Rω；沿線牽引力與速度同向時，平移機械功率為 P = Fv。實際索道的張力還可能受加速度、摩擦、風與路線變化影響，因此不可把這三式誤當完整設備規格。",
-        "activity": "選用明確標示為假設的質量、坡角、有效半徑與角速度，逐步計算三個公式的結果，並繪製 F∥ 對 θ 的曲線以及 v 對 ω 的直線圖。",
-        "challenge": "提出如何由沿線力平衡估算恆速運行所需的牽引力，列出至少兩項被簡化模型忽略的因素，並說明其可能使功率需求偏高或偏低。"
+        "level": "High School",
+        "objective": "Can connect gravitational components, drive-wheel kinematics, and traction power using algebra, trigonometric functions, unit analysis, and graphs.",
+        "prerequisites": "Is familiar with algebraic expressions, the sine function, speed, and angular velocity, and can use SI units.",
+        "lesson": "Treating the cabin as a point mass and resolving gravity gives F∥ = mg sinθ along the slope. If there is no slip at the wheel-rope contact, v = Rω. When the traction force and velocity are in the same direction, the translational mechanical power is P = Fv. Actual rope tension may also be affected by acceleration, friction, wind, and changes in the route, so these three equations must not be mistaken for complete equipment specifications.",
+        "activity": "Choose values for mass, slope angle, effective radius, and angular velocity that are explicitly labeled as assumptions. Calculate the results from the three equations step by step, then plot F∥ against θ and v against ω.",
+        "challenge": "Explain how to estimate the traction force required for constant-speed operation from the along-route force balance. List at least two factors omitted by the simplified model and explain how each could make the power demand higher or lower."
       },
       {
-        "level": "大學",
-        "objective": "能以自由體圖、向量、微積分與工程能量觀點建立車廂及驅動端的簡化模型，辨認模型邊界。",
-        "prerequisites": "具備牛頓運動定律、向量分解、微積分、剛體轉動與功率的基礎。",
-        "lesson": "沿局部切線方向建立車廂動力方程，將重力切向分量、索夾牽引力、阻力與慣性項分開；曲線路線應使用位置相關的切向與法向座標。驅動輪在無滑動近似下滿足 v = Rω，軸端旋轉功率 τω 與索端平移功率 Fv 可在理想無損傳動中相互對照。承載索張力和支柱反力屬承載路徑，需另畫自由體圖，不可與牽引路徑混為一談。",
-        "activity": "為一段自訂直線坡段建立車廂自由體圖和沿線運動方程，將恆速及加速兩種假設分別代入，並以功率平衡圖呈現電動機至車廂的能量傳遞與可能損失位置。",
-        "challenge": "說明接觸滑動、索的彈性或支柱跨距變化如何破壞理想的 v = Rω 或質點受力假設，並提出一個需要加入的新狀態量或邊界條件。"
+        "level": "University",
+        "objective": "Can build simplified models of the cabin and drive end using free-body diagrams, vectors, calculus, and engineering energy concepts, and identify the model boundaries.",
+        "prerequisites": "Has a foundation in Newton’s laws of motion, vector resolution, calculus, rigid-body rotation, and power.",
+        "lesson": "Formulate the cabin’s equation of motion along the local tangent, separating the tangential component of gravity, rope-grip traction force, resistance, and inertia terms. For a curved route, use position-dependent tangential and normal coordinates. Under the no-slip approximation, the drive wheel satisfies v = Rω. In an ideal lossless transmission, the rotational power at the shaft, τω, can be compared with the translational power at the rope, Fv. Track-rope tension and tower reactions belong to the load-support path and require a separate free-body diagram; do not conflate them with the traction path.",
+        "activity": "For an illustrative straight slope segment, draw a free-body diagram of the cabin and formulate its along-route equation of motion. Apply the assumptions of constant speed and acceleration separately, and use a power-flow diagram to show energy transfer from the motor to the cabin and the possible locations of losses.",
+        "challenge": "Explain how contact slip, rope elasticity, or changes in tower span can invalidate the ideal v = Rω relation or the point-mass force assumptions, and propose a new state variable or boundary condition that should be added."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法與系統辨識研究索道耦合運動，並將承載與牽引子系統分層建模。",
-        "prerequisites": "具備工程力學、常微分方程、數值計算與實驗資料處理經驗。",
-        "lesson": "可將車廂縱向動力學、驅動輪轉動慣量及索的有限剛度組成耦合模型，將坡度與阻力作為位置相關輸入。以特徵時間和長度尺度形成無因次參數，評估慣性、重力與阻力的相對重要性；無因次化結果仍須對應清楚的物理假設。數值求解時檢查能量平衡、網格或時間步長收斂，並避免從概念模型推斷未提供的實機參數。",
-        "activity": "以合成且標明為假設的索速與角速度資料，辨識有效半徑或等效滑移比例；比較理想運動學與含滑移模型的殘差，並畫出模型預測與資料的對照圖。",
-        "challenge": "設計一個可區分驅動接觸滑移與速度感測偏差的辨識方案，列出可觀測量、待估參數、可識別性限制與至少一種數值驗證方法。"
+        "level": "Graduate School",
+        "objective": "Can study coupled ropeway motion using dimensional analysis, numerical methods, and system identification, and model the load-support and traction subsystems hierarchically.",
+        "prerequisites": "Has experience in engineering mechanics, ordinary differential equations, numerical computation, and experimental data processing.",
+        "lesson": "The coupled model can combine the cabin’s longitudinal dynamics, the drive wheel’s rotational inertia, and the rope’s finite stiffness, with slope and resistance as position-dependent inputs. Use characteristic time and length scales to form dimensionless parameters and assess the relative importance of inertia, gravity, and resistance; the dimensionless results must still correspond to clearly stated physical assumptions. In numerical solutions, check energy balance and convergence with respect to mesh or time-step size, and avoid inferring real-machine parameters that were not provided from a conceptual model.",
+        "activity": "Use synthetic data for rope speed and angular velocity, clearly labeled as assumed, to identify the effective radius or equivalent slip ratio. Compare the residuals of the ideal kinematic model with those of a model that includes slip, and plot model predictions against the data.",
+        "challenge": "Design an identification scheme that can distinguish drive-contact slip from speed-sensor bias. List the observable quantities, parameters to be estimated, identifiability limitations, and at least one method of numerical validation."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證且有不確定度界定的索道研究問題，審視模型假設並探索多種研究延伸方向。",
-        "prerequisites": "具備索道或機械系統建模、實驗設計、統計估計及研究倫理與安全觀念。",
-        "lesson": "研究可從承載索—支柱柔性耦合、牽引索張力波動、驅動輪接觸滑移或車廂風致響應等方向延伸，不必採取唯一研究路徑。將公式中的理想條件明確轉成可檢驗假說，使用量測與高保真模型比較，報告感測器校正、參數區間、模型偏差及不確定度傳播。研究結論應限於資料與驗證範圍，概念示意不構成工程安全或操作依據。",
-        "activity": "擬定一份非載客、低風險的實驗或模擬研究計畫，說明研究問題、觀測量、校正程序、基準模型、誤差來源、重複性檢查與不確定度報告方式。",
-        "challenge": "選擇一個研究延伸方向，提出可否證的假說及替代解釋，規劃能分辨兩者的實驗或數值驗證，並說明結果如何修正模型而非只調整參數迎合資料。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate verifiable ropeway research questions with quantified uncertainty, critically examine model assumptions, and explore multiple directions for further research.",
+        "prerequisites": "Demonstrate an understanding of cableway or mechanical-system modeling, experimental design, statistical estimation, and research ethics and safety.",
+        "lesson": "Research can be extended in directions such as flexible coupling between the carrying cable and support towers, fluctuations in haul-rope tension, contact slip at the drive wheel, or wind-induced cabin response; there is no need to follow a single research path. Explicitly translate the ideal conditions in the equations into testable hypotheses, compare measurements with high-fidelity models, and report sensor calibration, parameter ranges, model bias, and uncertainty propagation. Conclusions should be limited to the scope of the data and validation; conceptual illustrations do not constitute a basis for engineering safety or operations.",
+        "activity": "Develop a low-risk experimental or simulation research plan that does not involve passengers. Describe the research question, observables, calibration procedure, baseline model, sources of error, repeatability checks, and method for reporting uncertainty.",
+        "challenge": "Choose one research extension direction, propose a falsifiable hypothesis and an alternative explanation, plan an experiment or numerical validation that can distinguish between them, and explain how the results would lead to model revision rather than merely adjusting parameters to fit the data."
       }
     ]
   }

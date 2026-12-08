@@ -1,15 +1,15 @@
 {
   "id": "4-4",
   "chapter": 4,
-  "chapterTitle": "休閒機械",
-  "name": "健身器材",
-  "detail": "以常見的摩擦式飛輪健身車為教學對象，採側視拆解構圖。模型突出曲柄踏板、傳動鏈、飛輪、煞車墊及調阻旋鈕之間的作用關係；車架與座墊提供情境和支承，不呈現品牌、儀表或非必要外殼。飛輪位於曲柄前上方，鏈條連接曲柄軸與飛輪軸傳動端；煞車墊靠近飛輪輪緣，煞車臂將旋鈕的軸向調整傳至墊片，使其接觸或加壓輪緣。",
-  "modelFamily": "室內單車｜人力鏈傳動、飛輪慣性與可調式摩擦制動",
-  "designStatus": "機械原理模型",
+  "chapterTitle": "Recreational Machinery",
+  "name": "Fitness Equipment",
+  "detail": "Using a common friction-braked flywheel exercise bike as the teaching example, show an exploded side view. The model highlights the relationships among the crank pedals, drive chain, flywheel, brake pad, and resistance-adjustment knob. The frame and seat provide context and support, without showing a brand, display, or unnecessary covers. The flywheel is above and forward of the crank. The chain connects the crankshaft sprocket to the drive sprocket on the flywheel shaft. The brake pad is near the flywheel rim, and the brake arm transfers the knob’s axial adjustment to the pad so that it contacts or presses against the rim.",
+  "modelFamily": "Indoor Cycling Bike | Human-Powered Chain Drive, Flywheel Inertia, and Adjustable Friction Braking",
+  "designStatus": "Mechanical Principles Model",
   "parts": [
     {
       "id": "frame",
-      "label": "承載車架",
+      "label": "Supporting Frame",
       "geometry": "panel",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#34495E",
-      "function": "支承曲柄軸、飛輪、座墊及煞車組件；以簡化的側視板狀輪廓呈現健身車主體，不作為傳動零件。"
+      "function": "Supports the crankshaft, flywheel, seat, and brake assembly. Show the main body of the exercise bike as a simplified, plate-like side profile; it is not a drive component."
     },
     {
       "id": "seat",
-      "label": "座墊",
+      "label": "Seat",
       "geometry": "capsule",
       "position": [
         -1.45,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#20252B",
-      "function": "提供使用者坐姿支承；固定於車架上方，與阻力傳遞路徑無直接作用。"
+      "function": "Supports the user in a seated position. It is mounted above the frame and does not directly act on the resistance-transmission path."
     },
     {
       "id": "crank_pedals",
-      "label": "曲柄與踏板",
+      "label": "Crank and Pedals",
       "geometry": "rod",
       "position": [
         -0.65,
@@ -71,11 +71,11 @@
         0.7
       ],
       "color": "#E67E22",
-      "function": "使用者踩踏使曲柄繞曲柄軸旋轉，將腿部輸入的力矩送至鏈輪；兩端踏板以簡化端部表示。"
+      "function": "The user’s pedaling rotates the crank about the crankshaft, transmitting leg-generated torque to the sprocket. Represent the pedals at both ends with simplified end shapes."
     },
     {
       "id": "drive_chain",
-      "label": "傳動鏈",
+      "label": "Drive Chain",
       "geometry": "belt",
       "position": [
         0.02,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#C6CDD2",
-      "function": "環繞曲柄端與飛輪傳動端的鏈輪路徑，以閉合帶狀幾何簡化顯示；傳遞轉動而非直接產生阻力。"
+      "function": "Show the sprocket path around the crank end and flywheel drive end as a simplified closed-loop band geometry. It transmits rotation; it does not directly generate resistance."
     },
     {
       "id": "flywheel",
-      "label": "慣性飛輪",
+      "label": "Flywheel",
       "geometry": "disc",
       "position": [
         0.82,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#5DADE2",
-      "function": "受鏈條帶動而旋轉，藉質量與轉動慣量平滑踏踩速度；其輪緣是煞車墊施加摩擦力、形成阻力的接觸面。"
+      "function": "Driven by the chain, it rotates and smooths pedaling speed through its mass and moment of inertia. Its rim is the contact surface against which the brake pad applies friction to create resistance."
     },
     {
       "id": "brake_arm",
-      "label": "煞車臂",
+      "label": "Brake Arm",
       "geometry": "rod",
       "position": [
         0.72,
@@ -137,11 +137,11 @@
         0.65
       ],
       "color": "#AF7AC5",
-      "function": "由調阻螺桿端支承並導引煞車墊朝飛輪輪緣移動；將旋鈕調整轉化為墊片法向壓力。"
+      "function": "Supported at the resistance-adjustment screw end, it guides the brake pad toward the flywheel rim. It converts knob adjustment into normal pressure from the pad."
     },
     {
       "id": "friction_pad",
-      "label": "摩擦煞車墊",
+      "label": "Friction Brake Pad",
       "geometry": "box",
       "position": [
         0.82,
@@ -159,11 +159,11 @@
         0.75
       ],
       "color": "#C0392B",
-      "function": "在煞車臂作用下壓向飛輪外緣；接觸時以摩擦力矩抵抗飛輪轉動，接觸壓力越大，通常所需踩踏力矩越大。"
+      "function": "Pressed against the flywheel’s outer rim by the brake arm. When in contact, it resists flywheel rotation with a friction torque. Greater contact pressure generally requires greater pedaling torque."
     },
     {
       "id": "resistance_knob",
-      "label": "阻力調整旋鈕與螺桿",
+      "label": "Resistance-Adjustment Knob and Screw",
       "geometry": "cylinder",
       "position": [
         0.1,
@@ -181,27 +181,27 @@
         0.7
       ],
       "color": "#F4D03F",
-      "function": "手動旋轉旋鈕使螺桿軸向進退，改變煞車臂位置及煞車墊對飛輪的壓緊程度；不是電動控制器。"
+      "function": "Manually turning the knob moves the screw axially, changing the brake-arm position and how firmly the brake pad presses against the flywheel. It is not an electrically powered controller."
     }
   ],
   "energyPath": [
-    "使用者腿部肌肉輸出踩踏力與曲柄力矩。",
-    "曲柄軸轉動帶動鏈輪，傳動鏈將旋轉傳至飛輪軸。",
-    "飛輪獲得轉動動能並以轉動慣量平滑踏踩；煞車墊接觸輪緣時產生反向摩擦力矩。",
-    "旋鈕的手動轉動經螺桿與煞車臂改變煞車墊壓力，從而調整阻力；摩擦機械能主要轉為熱。"
+    "The user’s leg muscles provide the pedaling force and crank torque.",
+    "The rotating crankshaft drives the sprocket, and the drive chain transmits rotation to the flywheel shaft.",
+    "The flywheel gains rotational kinetic energy and smooths pedaling through its moment of inertia. When the brake pad contacts the rim, it produces an opposing friction torque.",
+    "Manual rotation of the knob changes brake-pad pressure through the screw and brake arm, thereby adjusting resistance. Friction converts mechanical energy mainly into heat."
   ],
-  "principle": "此健身車的阻力不是由飛輪自行產生，而是使用者踩踏所輸入的力矩，經曲柄與鏈條傳至飛輪後，受到煞車墊與飛輪輪緣間的摩擦力矩反抗。手動旋轉阻力旋鈕，螺桿推進或退回並帶動煞車臂，改變墊片接觸及法向壓力；一般而言壓力增加會提高摩擦阻力，使用者便需施加較大踩踏力矩以維持轉速。摩擦耗散的機械能轉為熱。解除接觸時仍有飛輪軸承與傳動損耗，但不應把它們誤認為主要可調阻力來源。",
+  "principle": "The resistance of this exercise bike is not generated by the flywheel itself. Rather, torque input by the user through pedaling is transmitted via the crank and chain to the flywheel, where it is opposed by the friction torque between the brake pad and the flywheel rim. Manually turning the resistance knob advances or retracts the screw and moves the brake arm, changing pad contact and normal pressure. In general, greater pressure increases frictional resistance, so the user must apply greater pedaling torque to maintain speed. Mechanical energy dissipated by friction is converted into heat. When the pad is not in contact, losses from the flywheel bearings and drivetrain still occur, but they should not be mistaken for the main adjustable source of resistance.",
   "animationStages": [
     {
-      "title": "踩踏輸入力矩",
-      "explanation": "踏板與曲柄開始旋轉，代表使用者將肌肉輸出轉成曲柄軸的機械轉動；調阻旋鈕此時保持固定。",
+      "title": "Pedaling Torque Input",
+      "explanation": "The pedals and crank begin to rotate, representing the user converting muscle output into mechanical rotation of the crankshaft. The resistance-adjustment knob remains fixed at this point.",
       "activeParts": [
         "crank_pedals"
       ]
     },
     {
-      "title": "鏈條傳動至飛輪",
-      "explanation": "曲柄軸帶動鏈條循環，鏈條牽引飛輪傳動端，使飛輪沿同一傳動方向加速旋轉；不可讓鏈條與飛輪方向關係矛盾。",
+      "title": "Chain Drive to the Flywheel",
+      "explanation": "The crankshaft drives the chain around its loop, and the chain pulls the flywheel drive sprocket, accelerating the flywheel in the same drive direction. The relationship between chain and flywheel directions must not be shown inconsistently.",
       "activeParts": [
         "crank_pedals",
         "drive_chain",
@@ -209,8 +209,8 @@
       ]
     },
     {
-      "title": "調整接觸壓力並形成阻力",
-      "explanation": "使用者轉動旋鈕，螺桿推動煞車臂，使煞車墊朝飛輪輪緣移動並接觸；接觸後摩擦力矩與飛輪旋轉相反，踏踩負荷增加。",
+      "title": "Adjust Contact Pressure to Create Resistance",
+      "explanation": "The user turns the knob, and the screw pushes the brake arm, moving the brake pad toward the flywheel rim until it makes contact. Once in contact, the friction torque opposes flywheel rotation and increases the pedaling load.",
       "activeParts": [
         "resistance_knob",
         "brake_arm",
@@ -219,8 +219,8 @@
       ]
     },
     {
-      "title": "持續踩踏與摩擦耗散",
-      "explanation": "使用者持續輸入力矩以克服煞車摩擦，飛輪在驅動與反向阻力的共同作用下轉動；摩擦將部分機械能轉為熱，鬆退旋鈕則降低壓力與阻力。",
+      "title": "Continuous Pedaling and Frictional Dissipation",
+      "explanation": "The user continues to apply torque to overcome brake friction, and the flywheel rotates under the combined action of the drive and opposing resistance. Friction converts some mechanical energy into heat. Loosening the knob reduces pressure and resistance.",
       "activeParts": [
         "crank_pedals",
         "drive_chain",
@@ -298,185 +298,185 @@
     "resistance_knob"
   ],
   "learningObjectives": [
-    "指出人力輸入如何由踏板、曲柄及鏈條傳到飛輪，並區分傳動零件與阻力零件。",
-    "說明飛輪慣性如何平滑轉動，以及煞車墊接觸輪緣時如何產生反向摩擦力矩。",
-    "解釋旋鈕、螺桿與煞車臂如何改變墊片壓力，並預測壓力增加對踩踏負荷的影響。"
+    "Show how human input travels from the pedals through the crank and chain to the flywheel, distinguishing drive components from resistance components.",
+    "Explain how flywheel inertia smooths rotation and how contact between the brake pad and rim produces an opposing friction torque.",
+    "Explain how the knob, screw, and brake arm change pad pressure, and predict how increased pressure affects the pedaling load."
   ],
-  "studyQuestion": "若保持踏踩速度大致不變而旋緊阻力旋鈕，從旋鈕到飛輪的力與運動因果鏈依序為何？煞車墊接觸後，為什麼使用者必須施加較大的踩踏力矩？",
-  "caveat": "本規格描述的是常見摩擦式飛輪健身車的機械原理示意，不對應特定品牌或型號；各產品的煞車墊形狀、安裝位置與調整機構可能不同。幾何比例與零件外形為教學簡化，傳動鏈以帶狀幾何代替真實鏈節，並非裝配或製造尺寸。",
+  "studyQuestion": "If pedaling speed is kept approximately constant while the resistance knob is tightened, what is the sequence of force-and-motion causality from the knob to the flywheel? After the brake pad makes contact, why must the user apply greater pedaling torque?",
+  "caveat": "This specification describes the mechanical principles of a common friction-braked flywheel exercise bike; it does not correspond to a specific brand or model. Brake-pad shape, mounting position, and adjustment mechanism may vary among products. Geometric proportions and component shapes are simplified for teaching. The drive chain is represented by band geometry in place of real chain links and is not an assembly or manufacturing dimension.",
   "mathCourse": {
     "id": "4-4",
-    "title": "健身器材：摩擦式飛輪健身車",
+    "title": "Fitness Equipment: Friction-Braked Flywheel Exercise Bike",
     "equations": [
       {
-        "name": "曲柄力矩與鏈傳動轉矩比",
-        "equation": "τ_c = F_t r_c；τ_f ≈ η τ_c (R_f / R_c)",
+        "name": "Crank Torque and Chain-Drive Torque Ratio",
+        "equation": "τ_c = F_t r_c;τ_f ≈ η τ_c (R_f / R_c)",
         "variables": [
           {
             "symbol": "τ_c",
-            "meaning": "曲柄軸輸入力矩",
+            "meaning": "Input Torque at the Crankshaft",
             "unit": "N·m"
           },
           {
             "symbol": "F_t",
-            "meaning": "踏板力在曲柄切向的分量",
+            "meaning": "Tangential Component of the Pedal Force",
             "unit": "N"
           },
           {
             "symbol": "r_c",
-            "meaning": "曲柄有效半徑",
+            "meaning": "Effective Crank Radius",
             "unit": "m"
           },
           {
             "symbol": "τ_f",
-            "meaning": "鏈條傳至飛輪軸的驅動力矩",
+            "meaning": "Driving Torque Transmitted by the Chain to the Flywheel Shaft",
             "unit": "N·m"
           },
           {
             "symbol": "R_f / R_c",
-            "meaning": "飛輪傳動端與曲柄鏈輪的節圓半徑比",
-            "unit": "無因次"
+            "meaning": "Pitch-Radius Ratio of the Flywheel Drive and Crank Sprockets",
+            "unit": "dimensionless"
           }
         ],
-        "assumptions": "曲柄力矩僅取踏板力的切向分量；鏈條繃緊、無跳齒且鏈輪節圓半徑固定時，理想轉矩比由半徑比決定。η為整體傳動效率的簡化表示，實際效率受鏈條摩擦、對中與軸承損耗影響；鏈條鬆弛或打滑時此近似失效。",
+        "assumptions": "Crank torque uses only the tangential component of the pedal force. When the chain is taut, does not skip, and the sprocket pitch radii are fixed, the ideal torque ratio is determined by the radius ratio. η is a simplified representation of overall transmission efficiency; actual efficiency is affected by chain friction, alignment, and bearing losses. This approximation is invalid if the chain is slack or slipping.",
         "workedExample": {
-          "question": "某教學模型中，切向踏板力為 40 N、曲柄有效半徑 0.17 m，曲柄鏈輪與飛輪傳動端節圓半徑分別為 0.060 m、0.030 m，假設傳動效率 η=0.90。求曲柄輸入力矩與飛輪驅動力矩。",
+          "question": "In a teaching model, the tangential pedal force is 40 N, the effective crank radius is 0.17 m, and the pitch radii of the crank sprocket and flywheel drive are 0.060 m and 0.030 m, respectively. Assume a transmission efficiency of η=0.90. Find the crank input torque and flywheel driving torque.",
           "steps": [
-            "曲柄力矩 τ_c = F_t r_c = 40 N × 0.17 m = 6.8 N·m。",
-            "半徑比 R_f/R_c = 0.030/0.060 = 0.50，因此 τ_f ≈ 0.90 × 6.8 N·m × 0.50 = 3.06 N·m。"
+            "Crank torque τ_c = F_t r_c = 40 N × 0.17 m = 6.8 N·m.",
+            "The radius ratio R_f/R_c = 0.030/0.060 = 0.50, so τ_f ≈ 0.90 × 6.8 N·m × 0.50 = 3.06 N·m."
           ],
-          "answer": "曲柄輸入力矩為 6.8 N·m；估算的飛輪驅動力矩為 3.06 N·m。這是自訂教學數值，不代表特定實機性能。"
+          "answer": "The crank input torque is 6.8 N·m; the estimated flywheel driving torque is 3.06 N·m. These are custom teaching values and do not represent the performance of any specific real-world equipment."
         }
       },
       {
-        "name": "飛輪轉動動力學與角動能",
-        "equation": "τ_net = I α；E_rot = ½ I ω²",
+        "name": "Flywheel Rotational Dynamics and Rotational Kinetic Energy",
+        "equation": "τ_net = I α;E_rot = ½ I ω²",
         "variables": [
           {
             "symbol": "τ_net",
-            "meaning": "飛輪所受合力矩",
+            "meaning": "Net Torque on the Flywheel",
             "unit": "N·m"
           },
           {
             "symbol": "I",
-            "meaning": "飛輪對旋轉軸的轉動慣量",
+            "meaning": "Moment of Inertia of the Flywheel About Its Axis of Rotation",
             "unit": "kg·m²"
           },
           {
             "symbol": "α",
-            "meaning": "飛輪角加速度",
+            "meaning": "Flywheel Angular Acceleration",
             "unit": "rad/s²"
           },
           {
             "symbol": "ω",
-            "meaning": "飛輪角速度",
+            "meaning": "Flywheel Angular Velocity",
             "unit": "rad/s"
           },
           {
             "symbol": "E_rot",
-            "meaning": "飛輪轉動動能",
+            "meaning": "Rotational Kinetic Energy of the Flywheel",
             "unit": "J"
           }
         ],
-        "assumptions": "以固定旋轉軸、剛體飛輪及其軸向轉動慣量描述；合力矩為驅動力矩扣除煞車摩擦與其他損耗力矩。若飛輪有顯著變形、軸系振動或轉動慣量隨時間改變，需採更完整模型；角動能式不表示飛輪自行產生阻力。",
+        "assumptions": "This model assumes a fixed axis of rotation, a rigid flywheel, and its moment of inertia about that axis. Net torque is the driving torque minus braking friction and other loss torques. If the flywheel undergoes significant deformation, the shaft system vibrates, or the moment of inertia changes over time, a more complete model is needed. The rotational kinetic energy equation does not mean that the flywheel generates resistance on its own.",
         "workedExample": {
-          "question": "自訂教學飛輪的轉動慣量為 0.24 kg·m²，某瞬間角速度為 10 rad/s。若該瞬間合力矩為 1.2 N·m，求角加速度與轉動動能。",
+          "question": "A custom teaching flywheel has a moment of inertia of 0.24 kg·m² and an angular velocity of 10 rad/s at a particular instant. If the net torque at that instant is 1.2 N·m, find the angular acceleration and rotational kinetic energy.",
           "steps": [
-            "由 τ_net=Iα 得 α=1.2 N·m ÷ 0.24 kg·m² = 5 rad/s²。",
-            "E_rot=½Iω²=0.5×0.24 kg·m²×(10 rad/s)²=12 J。"
+            "From τ_net=Iα, α=1.2 N·m ÷ 0.24 kg·m² = 5 rad/s².",
+            "E_rot=½Iω²=0.5×0.24 kg·m²×(10 rad/s)²=12 J."
           ],
-          "answer": "角加速度為 5 rad/s²，轉動動能為 12 J。數值僅供教學計算，不對應任何特定健身車。"
+          "answer": "The angular acceleration is 5 rad/s², and the rotational kinetic energy is 12 J. These values are for instructional calculations only and do not correspond to any specific exercise bike."
         }
       },
       {
-        "name": "煞車墊摩擦力矩與耗散功率",
-        "equation": "τ_b ≈ μ N r_b；P_diss = τ_b ω",
+        "name": "Brake-Pad Friction Torque and Dissipated Power",
+        "equation": "τ_b ≈ μ N r_b;P_diss = τ_b ω",
         "variables": [
           {
             "symbol": "τ_b",
-            "meaning": "煞車墊施於飛輪的摩擦阻力矩大小",
+            "meaning": "Magnitude of the Frictional Resistance Torque Applied by the Brake Pad to the Flywheel",
             "unit": "N·m"
           },
           {
             "symbol": "μ",
-            "meaning": "接觸面的有效摩擦係數",
-            "unit": "無因次"
+            "meaning": "Effective Coefficient of Friction at the Contact Surface",
+            "unit": "dimensionless"
           },
           {
             "symbol": "N",
-            "meaning": "煞車墊作用於輪緣的法向力",
+            "meaning": "Normal Force Applied by the Brake Pad to the Flywheel Rim",
             "unit": "N"
           },
           {
             "symbol": "r_b",
-            "meaning": "接觸摩擦力作用線至飛輪軸的有效力臂",
+            "meaning": "Effective Lever Arm from the Line of Action of the Contact Friction Force to the Flywheel Axis",
             "unit": "m"
           },
           {
             "symbol": "P_diss",
-            "meaning": "摩擦耗散的機械功率",
+            "meaning": "Mechanical Power Dissipated by Friction",
             "unit": "W"
           }
         ],
-        "assumptions": "採用乾摩擦、近似庫侖摩擦及有效半徑集中的模型；旋轉穩定且接觸狀態可用代表性 μ 描述時，摩擦力矩大小可估為 μNr_b，方向始終反抗相對轉動。實際摩擦係數會隨材料、溫度、磨耗、表面與速度變化；接觸不均或黏滑時此模型僅為近似。P_diss 是轉為熱等形式的機械功率，不是設備額定功率。",
+        "assumptions": "This model assumes dry friction, approximate Coulomb friction, and a lumped effective radius. When rotation is steady and the contact condition can be described by a representative μ, the magnitude of the friction torque can be estimated as μNr_b; its direction always opposes relative rotation. The actual coefficient of friction varies with material, temperature, wear, surface condition, and speed. This model is only an approximation when contact is uneven or stick-slip occurs. P_diss is mechanical power converted to heat and other forms; it is not the equipment's rated power.",
         "workedExample": {
-          "question": "自訂模型中，煞車墊法向力為 18 N，有效摩擦係數為 0.32，作用半徑為 0.21 m，飛輪角速度為 8 rad/s。估算摩擦力矩大小與耗散功率。",
+          "question": "In a custom model, the brake-pad normal force is 18 N, the effective coefficient of friction is 0.32, the radius of application is 0.21 m, and the flywheel angular velocity is 8 rad/s. Estimate the magnitude of the friction torque and the dissipated power.",
           "steps": [
-            "τ_b≈μNr_b=0.32×18 N×0.21 m=1.2096 N·m。",
-            "P_diss=τ_bω=1.2096 N·m×8 rad/s=9.6768 W。"
+            "τ_b≈μNr_b=0.32×18 N×0.21 m=1.2096 N·m.",
+            "P_diss=τ_bω=1.2096 N·m×8 rad/s=9.6768 W."
           ],
-          "answer": "估算摩擦力矩約為 1.21 N·m，耗散功率約為 9.68 W；這些自訂數值不代表真實設備性能。"
+          "answer": "The estimated friction torque is about 1.21 N·m, and the dissipated power is about 9.68 W. These custom values do not represent the performance of real equipment."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依可見零件說出踩踏、鏈條帶動飛輪、煞車墊接觸後阻礙轉動的先後關係。",
-        "prerequisites": "能觀察物件運動並辨認推、拉與接觸。",
-        "lesson": "觀察曲柄與飛輪如何轉動，指出傳動鏈負責傳遞轉動。飛輪較重時較不容易立刻改變轉速，而煞車墊碰到輪緣會讓轉動變慢。旋鈕經螺桿與煞車臂改變墊片壓緊程度。",
-        "activity": "用紙盤代表飛輪，以手指輕觸盤緣模擬煞車墊，記錄未接觸與接觸時轉動的差異，並畫出零件因果箭頭。",
-        "challenge": "說明座墊、車架、鏈條和煞車墊中，哪些直接傳動、哪些直接產生可調阻力，並用觀察證據支持判斷。"
+        "level": "Elementary School",
+        "objective": "Can describe the sequence of pedaling, the chain driving the flywheel, and the brake pad contacting the flywheel and impeding its rotation, based on visible components.",
+        "prerequisites": "Can observe the motion of objects and identify pushing, pulling, and contact.",
+        "lesson": "Observe how the crank and flywheel rotate, and identify the drivetrain chain as the component that transmits rotation. A heavier flywheel is less likely to change speed immediately, while contact between the brake pad and rim slows the rotation. The knob changes how tightly the pad is pressed through a screw and brake arm.",
+        "activity": "Use a paper plate to represent the flywheel and lightly touch its rim with a finger to simulate the brake pad. Record the difference in rotation before and during contact, and draw causal arrows between the components.",
+        "challenge": "Explain which of the saddle, frame, chain, and brake pad directly transmit motion and which directly produce adjustable resistance, and support the judgment with observational evidence."
       },
       {
-        "level": "國中",
-        "objective": "能以比例和代入計算曲柄力矩、飛輪角動能及簡化摩擦力矩，並解釋旋鈕調阻的方向性。",
-        "prerequisites": "理解力、力臂、速度及比例，能使用 SI 單位代入公式。",
-        "lesson": "力矩等於切向力乘有效半徑，鏈輪節圓半徑比會改變傳到飛輪的轉矩。飛輪的轉動動能隨轉動慣量及角速度平方增加，因此慣性會平滑轉速變化。煞車墊法向力增加通常提高摩擦力矩，但摩擦係數並非所有狀態都固定。",
-        "activity": "使用題中三式自行設定一組簡單數值，逐項標示 N·m、kg·m²、rad/s 等單位，再用表格比較法向力加倍時模型預測的力矩變化。",
-        "challenge": "在飛輪角速度固定的假設下，若旋鈕調整使法向力增加 25%，依簡化模型說明摩擦力矩與耗散功率如何改變，並指出現實中可能偏離的原因。"
+        "level": "Middle School",
+        "objective": "Can use ratios and substitution to calculate crank torque, flywheel rotational kinetic energy, and simplified friction torque, and explain the direction in which the knob adjusts resistance.",
+        "prerequisites": "Understands force, lever arm, speed, and ratios, and can substitute values into formulas using SI units.",
+        "lesson": "Torque equals tangential force multiplied by the effective radius, and the sprocket pitch-radius ratio changes the torque transmitted to the flywheel. A flywheel's rotational kinetic energy increases with its moment of inertia and the square of its angular velocity, so its inertia smooths changes in speed. Increasing the brake-pad normal force usually increases friction torque, but the coefficient of friction is not constant in all conditions.",
+        "activity": "Choose a simple set of values using the three equations in the problem, label each quantity with units such as N·m, kg·m², and rad/s, then use a table to compare the model-predicted change in torque when the normal force is doubled.",
+        "challenge": "Assuming the flywheel's angular velocity is fixed, explain how friction torque and dissipated power change if adjusting the knob increases the normal force by 25%, according to the simplified model. Also identify reasons why real-world behavior may differ."
       },
       {
-        "level": "高中",
-        "objective": "能以代數整理力矩與能量關係，繪製變數圖表，並用合力矩解釋飛輪加速、減速或近似等速。",
-        "prerequisites": "具備代數、比例、基本三角函數與圖表判讀能力，理解角速度及角加速度。",
-        "lesson": "用 τ_net=Iα 表示鏈傳動驅動力矩與煞車阻力矩的競合，等速時合力矩近似為零。用 E_rot=½Iω²可比較相同飛輪在不同角速度的能量，並辨認平方關係。以 τ_b≈μNr_b 與 P_diss=τ_bω連結調阻、輪緣接觸和能量轉熱。",
-        "activity": "建立 N、τ_b、ω 三者的試算表，固定其餘變數分別繪製 τ_b 對 N、P_diss 對 ω 的圖，並標註模型假設。",
-        "challenge": "若踩踏輸入力矩不變而煞車力矩逐步增大，定性繪出角速度隨時間的可能趨勢，說明何時模型預測開始減速以及未納入的損耗。"
+        "level": "High School",
+        "objective": "Can rearrange torque and energy relationships algebraically, plot variables, and use net torque to explain whether the flywheel accelerates, decelerates, or rotates at an approximately constant speed.",
+        "prerequisites": "Has a foundation in algebra, ratios, basic trigonometry, and graph interpretation, and understands angular velocity and angular acceleration.",
+        "lesson": "Use τ_net=Iα to represent the competition between the chain-drive torque and braking resistance torque; at constant speed, net torque is approximately zero. Use E_rot=½Iω² to compare the energy of the same flywheel at different angular velocities and identify the square relationship. Connect resistance adjustment, rim contact, and conversion of energy to heat using τ_b≈μNr_b and P_diss=τ_bω.",
+        "activity": "Create a spreadsheet for N, τ_b, and ω. Holding the other variables fixed, plot τ_b against N and P_diss against ω, and annotate the model assumptions.",
+        "challenge": "If the pedaling input torque remains constant while the braking torque gradually increases, sketch a qualitative possible trend of angular velocity over time. Explain when the model predicts that deceleration begins and identify losses that are not included."
       },
       {
-        "level": "大學",
-        "objective": "能以向量方向、微積分與功率平衡建立曲柄—鏈條—飛輪—摩擦墊的簡化工程模型。",
-        "prerequisites": "修習微積分與普通物理，理解角運動、功率、轉動慣量及基本工程單位。",
-        "lesson": "將曲柄切向力矩視為軸向向量，並透過鏈輪半徑比與效率近似映射至飛輪。由 I(dω/dt)=τ_drive−τ_b−τ_loss 建立轉速動態，並以功率等於力矩乘角速度檢查能量收支。摩擦耗散可積分為熱源，但若要預測溫升，還需熱容量與散熱邊界條件。",
-        "activity": "用數值積分在簡化模型中比較兩種煞車法向力下的 ω(t)，明示自訂參數、初始條件、時間步長及摩擦係數固定假設。",
-        "challenge": "推導穩態角速度條件及摩擦耗散能量的時間積分式，討論鏈傳動效率與軸承損耗如何改變由踏板輸入到輪緣熱耗散的功率平衡。"
+        "level": "University",
+        "objective": "Can build a simplified engineering model of the crank–chain–flywheel–friction pad system using vector directions, calculus, and power balance.",
+        "prerequisites": "Has studied calculus and introductory physics, and understands angular motion, power, moment of inertia, and basic engineering units.",
+        "lesson": "Treat the crank's tangential force torque as an axial vector and map it to the flywheel using the sprocket radius ratio and an efficiency approximation. Establish rotational speed dynamics with I(dω/dt)=τ_drive−τ_b−τ_loss, and check the energy balance using power equal to torque multiplied by angular velocity. Frictional dissipation can be integrated as a heat source, but predicting temperature rise also requires heat capacity and heat-transfer boundary conditions.",
+        "activity": "Use numerical integration in the simplified model to compare ω(t) under two brake normal forces, explicitly stating the custom parameters, initial conditions, time step, and assumption of a constant coefficient of friction.",
+        "challenge": "Derive the steady-state angular velocity condition and the time-integral expression for frictional energy dissipation. Discuss how chain-drive efficiency and bearing losses change the power balance from pedal input to heat dissipation at the rim."
       },
       {
-        "level": "研究所",
-        "objective": "能透過無因次分析、數值方法與系統辨識，評估摩擦式健身車模型的適用範圍與參數可識別性。",
-        "prerequisites": "具備工程動力學、數值計算及實驗資料分析基礎。",
-        "lesson": "可將轉動方程無因次化，以轉矩比、無因次時間及等效慣量比較不同尺度的教學模型。以數值積分檢查時間步長、摩擦模型與飽和條件對預測的敏感性。由輸入踏踩轉矩與量測角速度估計等效慣量及阻力矩，但須辨認效率、摩擦係數與未知損耗之間的參數混淆。",
-        "activity": "對合成的角速度時間序列進行參數擬合，分別比較常數摩擦力矩與 μN r_b 模型，報告殘差、參數相關性及測量雜訊影響。",
-        "challenge": "設計可分離飛輪慣量與煞車阻力的量測序列，提出無因次尺度或敏感度指標，說明哪些參數不能僅靠單一穩態轉速資料辨識。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to evaluate the applicability of a friction-braked exercise bike model and the identifiability of its parameters.",
+        "prerequisites": "Has a foundation in engineering dynamics, numerical computation, and experimental data analysis.",
+        "lesson": "The rotational equation can be nondimensionalized to compare teaching models of different scales using torque ratios, dimensionless time, and equivalent inertia. Use numerical integration to check the sensitivity of predictions to time step, friction model, and saturation conditions. Estimate equivalent inertia and resistance torque from input pedaling torque and measured angular velocity, while identifying parameter confounding among efficiency, coefficient of friction, and unknown losses.",
+        "activity": "Fit parameters to a synthetic angular-velocity time series, compare a constant friction torque model with a μN r_b model, and report residuals, parameter correlations, and the effects of measurement noise.",
+        "challenge": "Design a measurement sequence that separates flywheel inertia from braking resistance. Propose a dimensionless scale or sensitivity metric, and explain which parameters cannot be identified using data from a single steady-state speed alone."
       },
       {
-        "level": "博士",
-        "objective": "能提出健身車摩擦傳動系統的可驗證研究問題，規劃實驗、模型比較與不確定度分析，並選擇適合的延伸方向。",
-        "prerequisites": "具備轉子動力學、摩擦學、實驗設計與統計推論經驗，能審慎界定模型假設。",
-        "lesson": "研究可探討接觸溫度、墊片磨耗或動態法向力如何使有效摩擦係數偏離常數近似，並比較不同狀態模型。實驗應同步量測角速度、輸入力矩、法向力及溫度，校正感測器並傳播量測不確定度至估計的力矩與功率。研究結果須以重複試驗、殘差診斷及獨立驗證資料檢驗，不能將示例參數當成實機規格。",
-        "activity": "撰寫一頁研究方案，明確提出假說、感測配置、取樣與校正方法、辨識流程、誤差預算及模型失效判準，再以小型安全台架資料作預先分析。",
-        "challenge": "比較接觸摩擦的溫度依賴模型與簡化庫侖模型，設計能區分兩者的實驗並量化不確定度；亦可延伸研究磨耗、熱傳或使用者輸入變異，研究路徑並無唯一規定。"
+        "level": "Doctoral Level",
+        "objective": "Formulate testable research questions about the friction-drive system of an exercise bike, plan experiments, model comparisons, and uncertainty analysis, and select an appropriate direction for further study.",
+        "prerequisites": "Have experience in rotor dynamics, tribology, experimental design, and statistical inference, and be able to define model assumptions carefully.",
+        "lesson": "The study may examine how contact temperature, pad wear, or dynamic normal force causes the effective coefficient of friction to deviate from a constant approximation, and compare different state models. The experiment should simultaneously measure angular velocity, input torque, normal force, and temperature; calibrate the sensors; and propagate measurement uncertainty to the estimated torque and power. The results must be assessed using repeated trials, residual diagnostics, and independent validation data. Example parameters must not be treated as specifications for actual equipment.",
+        "activity": "Write a one-page research proposal that clearly states the hypothesis, sensor configuration, sampling and calibration methods, identification procedure, error budget, and criteria for model failure, then conduct a preliminary analysis using data from a small, safe test rig.",
+        "challenge": "Compare a temperature-dependent model of contact friction with a simplified Coulomb model, design an experiment that can distinguish between them, and quantify uncertainty. Alternatively, the study may be extended to investigate wear, heat transfer, or variation in user input; there is no single prescribed research path."
       }
     ]
   }

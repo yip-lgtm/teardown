@@ -1,15 +1,15 @@
 {
   "id": "5-13",
   "chapter": 5,
-  "chapterTitle": "交通機械",
-  "name": "超音波測距與定位",
-  "detail": "交通載具前端的三感測器超音波定位教學模型。以非共線配置的三個超音波換能器對前方目標發射短脈衝並接收回波，控制器由往返時間求各感測器至目標的距離，再以多個距離約束估算目標在載具前方區域的位置。可視化只表示功能關係與訊號流程，不代表特定車款的實際配置。",
-  "modelFamily": "交通載具超音波感測與回波定位系統",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Transportation Machinery",
+  "name": "Ultrasonic ranging and positioning",
+  "detail": "A three-sensor ultrasonic localization teaching model for the front end of a transportation vehicle. Three non-collinearly arranged ultrasonic transducers transmit short pulses toward a target ahead and receive the echoes. The controller calculates the distance from each sensor to the target from the round-trip time, then estimates the target’s position in the area ahead of the vehicle using multiple distance constraints. The visualization shows only functional relationships and signal flow; it does not represent the actual configuration of any specific vehicle model.",
+  "modelFamily": "Vehicle Ultrasonic Sensing and Echo-Based Localization System",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "mount-frame",
-      "label": "載具前端安裝框架",
+      "label": "Vehicle Front Mounting Frame",
       "geometry": "panel",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#465568",
-      "function": "代表固定於交通載具前端的支架，將三個感測器保持在已知且彼此分離的位置，提供定位所需的幾何基準。"
+      "function": "Represents a bracket fixed to the front of a transportation vehicle. It holds the three sensors at known, separated positions, providing the geometric reference needed for localization."
     },
     {
       "id": "sensor-left",
-      "label": "左側超音波換能器",
+      "label": "Left Ultrasonic Transducer",
       "geometry": "cylinder",
       "position": [
         -1.05,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#20A4B8",
-      "function": "將控制器的電激勵轉成朝載具前方傳播的超音波短脈衝，並在發射後接收目標反射回來的聲波。"
+      "function": "Converts the controller’s electrical excitation into a short ultrasonic pulse that propagates forward from the vehicle, then receives sound waves reflected back from the target after transmission."
     },
     {
       "id": "sensor-center",
-      "label": "中央超音波換能器",
+      "label": "Center Ultrasonic Transducer",
       "geometry": "cylinder",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#25B7A5",
-      "function": "提供中央位置的獨立發射與回波時間資料；與左右感測器的距離差共同幫助控制器估算目標方位。"
+      "function": "Provides independent transmission and echo-timing data from the center position. Together with the distance differences from the left and right sensors, this helps the controller estimate the target’s direction."
     },
     {
       "id": "sensor-right",
-      "label": "右側超音波換能器",
+      "label": "Right Ultrasonic Transducer",
       "geometry": "cylinder",
       "position": [
         1.05,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#4169E1",
-      "function": "量測右側聲程的往返時間，和另外兩個感測器形成非共線距離約束，供前方區域的平面定位使用。"
+      "function": "Measures the round-trip time along the sound path on the right. Together with the other two sensors, it forms non-collinear distance constraints for planar localization in the area ahead."
     },
     {
       "id": "controller",
-      "label": "脈衝與計時控制器",
+      "label": "Pulse and Timing Controller",
       "geometry": "box",
       "position": [
         0,
@@ -115,11 +115,11 @@
         0.15
       ],
       "color": "#E0A43B",
-      "function": "依序觸發換能器、記錄發射至回波抵達的時間差，按聲速與往返路徑換算距離，並整合多個距離估算目標位置。"
+      "function": "Triggers the transducers in sequence, records the time from transmission to echo arrival, converts this to distance using the speed of sound and the round-trip path, and combines multiple distances to estimate the target’s position."
     },
     {
       "id": "power-unit",
-      "label": "低壓電源模組",
+      "label": "Low-Voltage Power Module",
       "geometry": "box",
       "position": [
         -0.8,
@@ -137,11 +137,11 @@
         -0.25
       ],
       "color": "#D95D39",
-      "function": "供應控制器與感測器所需的電能；它提供電力，不直接產生超音波或判定目標位置。"
+      "function": "Supplies electrical power to the controller and sensors; it provides power but does not directly generate ultrasound or determine the target’s position."
     },
     {
       "id": "target",
-      "label": "前方反射目標",
+      "label": "Reflective Target Ahead",
       "geometry": "box",
       "position": [
         0.55,
@@ -159,11 +159,11 @@
         -0.65
       ],
       "color": "#D9578B",
-      "function": "代表前方障礙物或可反射聲波的物體；其表面反射部分入射超音波，使感測器收到回波。"
+      "function": "Represents an obstacle or other sound-reflecting object ahead. Its surface reflects part of the incident ultrasound, allowing the sensors to receive the echo."
     },
     {
       "id": "display",
-      "label": "距離與方位指示器",
+      "label": "Distance and Direction Indicator",
       "geometry": "panel",
       "position": [
         0.95,
@@ -181,22 +181,22 @@
         0.2
       ],
       "color": "#79C267",
-      "function": "以簡化畫面呈現控制器估算的前方目標距離及左右方位；顯示結果來自回波時間和感測器相對位置。"
+      "function": "Uses a simplified display to show the controller’s estimates of the distance to and left-right direction of the target ahead. The displayed results are derived from echo timing and the sensors’ relative positions."
     }
   ],
   "energyPath": [
-    "低壓電源模組提供電能給脈衝與計時控制器及超音波換能器。",
-    "控制器送出電激勵，換能器將電能轉為向前傳播的超音波脈衝。",
-    "聲波遇到前方目標後部分反射，回波沿聲學路徑返回相應換能器。",
-    "換能器將回波轉為電訊號，控制器量得發射至接收的往返時間差。",
-    "控制器以距離約等於聲速乘往返時間再除以二，取得各感測器至目標的距離估值。",
-    "控制器整合非共線感測器的位置與多個距離估值，推定前方目標位置並送至指示器。"
+    "The low-voltage power module supplies electrical power to the pulse and timing controller and the ultrasonic transducers.",
+    "The controller sends electrical excitation, and the transducers convert the electrical energy into ultrasonic pulses that propagate forward.",
+    "When the sound waves encounter the target ahead, some are reflected; the echoes return along the acoustic paths to the corresponding transducers.",
+    "The transducers convert the echoes into electrical signals, and the controller measures the round-trip time from transmission to reception.",
+    "The controller estimates the distance from each sensor to the target using distance ≈ speed of sound × round-trip time ÷ 2.",
+    "The controller combines the positions of the non-collinear sensors with multiple estimated distances to determine the position of the target ahead, then sends it to the indicator."
   ],
-  "principle": "超音波測距利用聲波往返傳播時間：若聲速為 c、脈衝發射至回波接收的時間差為 Δt，則感測器到反射面沿聲程的距離約為 d = cΔt/2，除以二是因為時間包含去程與回程。要進一步定位，須知道各換能器相對載具的安裝位置，並將各距離估值視為以感測器為圓心的距離約束；多個非共線約束的交會可估算前方平面位置。實際結果會受聲速隨溫度變化、目標表面反射方向、雜訊、遮蔽與回波判定影響；示意模型不表示可在所有環境中精確定位。",
+  "principle": "Ultrasonic ranging uses the round-trip propagation time of sound: if the speed of sound is c and the time from pulse transmission to echo reception is Δt, then the distance d along the sound path from the sensor to the reflecting surface is approximately d = cΔt/2. Division by two is necessary because the time includes both the outbound and return paths. To determine position, the transducers’ mounting positions relative to the vehicle must also be known, and each estimated distance is treated as a distance constraint centered on its sensor. The intersection of multiple non-collinear constraints can be used to estimate a position in the plane ahead. Actual results are affected by changes in the speed of sound with temperature, the direction of reflection from the target surface, noise, occlusion, and echo detection. The illustrative model does not imply accurate localization in all environments.",
   "animationStages": [
     {
-      "title": "供電與觸發",
-      "explanation": "電源模組供電後，控制器選擇換能器並發出短暫電激勵；換能器振動產生超音波脈衝。",
+      "title": "Power and Triggering",
+      "explanation": "Once the power module supplies power, the controller selects a transducer and sends a brief electrical excitation; the transducer vibrates to generate an ultrasonic pulse.",
       "activeParts": [
         "power-unit",
         "controller",
@@ -206,8 +206,8 @@
       ]
     },
     {
-      "title": "聲脈衝傳向目標",
-      "explanation": "超音波由感測器朝載具前方傳播，抵達目標表面；在此期間控制器開始或持續計時。",
+      "title": "Sound Pulse Travels Toward the Target",
+      "explanation": "Ultrasound propagates from the sensor toward the front of the vehicle and reaches the target surface. During this time, the controller starts or continues timing.",
       "activeParts": [
         "sensor-left",
         "sensor-center",
@@ -217,8 +217,8 @@
       ]
     },
     {
-      "title": "反射回波與時間量測",
-      "explanation": "目標將部分聲波反射回感測器。各換能器偵測回波並轉成電訊號，控制器分別記錄往返時間；不是目標主動發射訊號。",
+      "title": "Reflected Echo and Time Measurement",
+      "explanation": "The target reflects some of the sound waves back toward the sensors. Each transducer detects the echo and converts it into an electrical signal, and the controller records the round-trip time for each one; the target does not actively transmit a signal.",
       "activeParts": [
         "target",
         "sensor-left",
@@ -228,8 +228,8 @@
       ]
     },
     {
-      "title": "距離融合與位置顯示",
-      "explanation": "控制器以各往返時間換算距離，結合三個感測器的已知相對位置估算前方目標位置，最後更新距離與方位指示。",
+      "title": "Distance Fusion and Position Display",
+      "explanation": "The controller converts each round-trip time to a distance, combines these distances with the known relative positions of the three sensors to estimate the target’s position ahead, and then updates the distance and direction indicator.",
       "activeParts": [
         "mount-frame",
         "sensor-left",
@@ -308,155 +308,155 @@
     "display"
   ],
   "learningObjectives": [
-    "說明超音波換能器如何將電激勵轉成聲脈衝，並將反射回波轉成電訊號。",
-    "運用 d = cΔt/2 解釋往返時間與感測器至目標距離的關係。",
-    "說明多個非共線感測器的已知位置與距離估值如何共同提供目標方位及位置資訊。"
+    "Explain how ultrasonic transducers convert electrical excitation into sound pulses and reflected echoes into electrical signals.",
+    "Use d = cΔt/2 to explain the relationship between round-trip time and the distance from the sensor to the target.",
+    "Explain how the known positions and estimated distances of multiple non-collinear sensors together provide information about the target’s direction and position."
   ],
-  "studyQuestion": "若三個感測器都能收到同一目標的回波，控制器為何不能只把往返時間當成目標位置？請說明如何先換算距離，再利用感測器彼此分離的安裝位置推定方位，並指出一項可能造成定位誤差的因素。",
-  "caveat": "本模型是用於教學的概念工程模型，將常見超音波測距原理延伸為三個非共線感測器的平面定位示意；它不是特定車廠或車款的實物拆解，也不宣稱代表已存在的特定產品配置。聲速、感測器配置、訊號處理及定位精度皆依實際系統而異。",
+  "studyQuestion": "If all three sensors can receive echoes from the same target, why can’t the controller use the round-trip times alone as the target’s position? Explain how it first converts the times to distances, then uses the separated mounting positions of the sensors to estimate the direction, and identify one factor that could cause localization error.",
+  "caveat": "This model is a conceptual engineering model for teaching. It extends the common principle of ultrasonic ranging to illustrate planar localization using three non-collinear sensors. It is not a physical teardown of any particular manufacturer’s vehicle or vehicle model, nor does it claim to represent the configuration of any existing product. The speed of sound, sensor arrangement, signal processing, and localization accuracy vary between actual systems.",
   "mathCourse": {
     "id": "5-13",
-    "title": "超音波測距與定位",
+    "title": "Ultrasonic Ranging and Localization",
     "equations": [
       {
-        "name": "超音波回波往返時間測距",
+        "name": "Ultrasonic Ranging by Echo Round-Trip Time",
         "equation": "d = cΔt / 2",
         "variables": [
           {
             "symbol": "d",
-            "meaning": "感測器到反射目標沿聲程的距離",
+            "meaning": "Distance along the sound path from the sensor to the reflecting target",
             "unit": "m"
           },
           {
             "symbol": "c",
-            "meaning": "傳播介質中的聲速",
+            "meaning": "Speed of sound in the propagation medium",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "Δt",
-            "meaning": "從發射脈衝到接收回波的往返時間",
+            "meaning": "Round-trip time from transmitting the pulse to receiving the echo",
             "unit": "s"
           }
         ],
-        "assumptions": "假設聲波去回程沿近似相同路徑傳播、測量期間聲速近似固定，且回波時間戳對應同一反射目標；聲速梯度、目標斜面造成的偏折、多重回波、遮蔽或錯誤回波判定會使估距失準。",
+        "assumptions": "Assume that the sound wave travels along approximately the same path outbound and on its return, that the speed of sound remains approximately constant during the measurement, and that the echo timestamp corresponds to the same reflecting target. Sound-speed gradients, deflection caused by a sloped target surface, multiple echoes, occlusion, or incorrect echo identification can lead to inaccurate range estimates.",
         "workedExample": {
-          "question": "教學情境中，假設聲速 c = 340 m·s⁻¹，控制器量得往返時間 Δt = 0.012 s，估算感測器至目標的距離。",
+          "question": "In a teaching scenario, assume a speed of sound c = 340 m·s⁻¹ and a controller-measured round-trip time Δt = 0.012 s. Estimate the distance from the sensor to the target.",
           "steps": [
-            "代入往返測距式：d = (340 m·s⁻¹ × 0.012 s) / 2。",
-            "先算聲波往返路程為 4.08 m，再除以 2 得單程距離。"
+            "Substitute into the round-trip ranging equation: d = (340 m·s⁻¹ × 0.012 s) / 2.",
+            "First calculate the sound wave’s round-trip path length as 4.08 m, then divide by 2 to obtain the one-way distance."
           ],
-          "answer": "d = 2.04 m。此數值是自訂教學例，不代表任何實際車款性能。"
+          "answer": "d = 2.04 m. This is a custom teaching example and does not represent the performance of any actual vehicle model."
         }
       },
       {
-        "name": "三感測器平面距離約束（多邊定位）",
-        "equation": "rᵢ² = (x − xᵢ)² + (y − yᵢ)²，i ∈ {1,2,3}",
+        "name": "Planar Distance Constraints from Three Sensors (Multilateration)",
+        "equation": "rᵢ² = (x − xᵢ)² + (y − yᵢ)², i ∈ {1,2,3}",
         "variables": [
           {
             "symbol": "rᵢ",
-            "meaning": "第 i 個換能器至目標的距離估值",
+            "meaning": "Estimated distance from the i-th transducer to the target",
             "unit": "m"
           },
           {
             "symbol": "xᵢ",
-            "meaning": "第 i 個換能器在平面座標中的 x 座標",
+            "meaning": "x-coordinate of the i-th transducer in the planar coordinate system",
             "unit": "m"
           },
           {
             "symbol": "yᵢ",
-            "meaning": "第 i 個換能器在平面座標中的 y 座標",
+            "meaning": "y-coordinate of the i-th transducer in the planar coordinate system",
             "unit": "m"
           },
           {
             "symbol": "x, y",
-            "meaning": "目標在同一平面座標系中的位置座標",
+            "meaning": "Target position coordinates in the same planar coordinate system",
             "unit": "m"
           }
         ],
-        "assumptions": "假設三個感測器位置已知、距離量測皆指向同一目標，且其平面配置非共線以提供可辨識的幾何約束。真實量測有雜訊時，三個圓可能不相交於同一點，需以最小平方等方法求近似位置；近共線配置、錯誤匹配或目標不在建模平面時會使位置估計不穩或偏差。",
+        "assumptions": "Assume that the positions of the three sensors are known, all distance measurements refer to the same target, and their planar arrangement is non-collinear so it provides identifiable geometric constraints. With noise in real measurements, the three circles may not intersect at a single point, so an approximate position must be found using a method such as least squares. A nearly collinear arrangement, mismatched measurements, or a target outside the modeled plane can make the position estimate unstable or biased.",
         "workedExample": {
-          "question": "一組自訂平面教學座標中，感測器位於 (0,0) m、(2,0) m、(0,2) m，量得目標距離依序為 √2 m、√2 m、√2 m。求符合三個距離約束的前方平面位置。",
+          "question": "In a custom planar teaching example, the sensors are at (0,0) m, (2,0) m, and (0,2) m, and the measured target distances are √2 m, √2 m, and √2 m, respectively. Find the target position in the forward half-plane that satisfies all three distance constraints.",
           "steps": [
-            "第一個約束給 x² + y² = 2；第二個給 (x − 2)² + y² = 2。兩式相減得 x = 1。",
-            "將 x = 1 代回第一式得 1 + y² = 2，因此 y = ±1；第三個約束 x² + (y − 2)² = 2 選出 y = 1。"
+            "The first constraint gives x² + y² = 2; the second gives (x − 2)² + y² = 2. Subtracting the equations gives x = 1.",
+            "Substitute x = 1 into the first equation to obtain 1 + y² = 2, so y = ±1. The third constraint, x² + (y − 2)² = 2, selects y = 1."
           ],
-          "answer": "目標位置為 (x,y) = (1,1) m；這是理想無雜訊的自訂幾何例，不是特定設備配置。"
+          "answer": "The target position is (x,y) = (1,1) m. This is an ideal, noise-free, custom geometry example, not a specific equipment configuration."
         }
       },
       {
-        "name": "空氣中聲速的溫度近似",
+        "name": "Temperature Approximation for the Speed of Sound in Air",
         "equation": "c ≈ 331.3 + 0.606T",
         "variables": [
           {
             "symbol": "c",
-            "meaning": "空氣中的聲速近似值",
+            "meaning": "Approximate speed of sound in air",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "T",
-            "meaning": "空氣溫度（攝氏）",
+            "meaning": "Air temperature (°C)",
             "unit": "°C"
           }
         ],
-        "assumptions": "此為乾燥空氣、常見近地面溫度範圍的線性教學近似，不能視為所有濕度、氣壓、成分或溫度下的精確狀態方程；溫度不均勻時應考慮聲路上的有效聲速，而非只代入單點溫度。",
+        "assumptions": "This is a linear teaching approximation for dry air over a common near-surface temperature range. It should not be treated as an exact equation of state for all humidity levels, pressures, compositions, or temperatures. When temperature is non-uniform, use the effective speed of sound along the sound path rather than substituting the temperature at a single point.",
         "workedExample": {
-          "question": "在自訂教學情境中，空氣溫度 T = 20 °C，使用線性近似估算聲速，並據此計算往返時間 Δt = 0.010 s 的單程距離。",
+          "question": "In a custom teaching scenario, the air temperature is T = 20 °C. Use the linear approximation to estimate the speed of sound, then calculate the one-way distance for a round-trip time Δt = 0.010 s.",
           "steps": [
-            "估算聲速：c ≈ 331.3 + 0.606 × 20 = 343.42 m·s⁻¹。",
-            "將聲速代入 d = cΔt/2：d ≈ 343.42 × 0.010 / 2 = 1.7171 m。"
+            "Estimate the speed of sound: c ≈ 331.3 + 0.606 × 20 = 343.42 m·s⁻¹.",
+            "Substitute the speed of sound into d = cΔt/2: d ≈ 343.42 × 0.010 / 2 = 1.7171 m."
           ],
-          "answer": "聲速約為 343.42 m·s⁻¹，距離約為 1.72 m（四捨五入至 0.01 m）；僅為教學估算。"
+          "answer": "The speed of sound is approximately 343.42 m·s⁻¹, and the distance is approximately 1.72 m (rounded to 0.01 m); this is only a teaching estimate."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出低壓電源供電、控制器計時、換能器發聲與收回波、前方目標反射，以及指示器顯示的基本關係。",
-        "prerequisites": "具備前後、遠近、快慢等日常觀察概念，並能讀取秒與公尺的簡單標示。",
-        "lesson": "觀察控制器觸發換能器後，短聲脈衝朝前方傳播並由目標反射回來。回波走了去程和回程，所以計時涵蓋兩段路，而不是只有感測器到目標的一段。三個分開安裝的感測器各自提供距離線索，指示器再呈現估計結果。",
-        "activity": "用手電筒光路或球碰牆的示意活動，畫出發射、反射、返回三個箭頭，並用積木標出左、中、右感測器的位置。",
-        "challenge": "若回波往返共花較久時間，在其他條件相同時，目標通常較近還是較遠？說出你從聲波路徑得到的理由。"
+        "level": "Elementary School",
+        "objective": "Can identify the basic relationships among the low-voltage power supply, controller timing, the transducer emitting sound and receiving echoes, reflection from a target ahead, and display of the result by an indicator.",
+        "prerequisites": "Has everyday concepts of front and back, near and far, and fast and slow, and can read simple labels in seconds and meters.",
+        "lesson": "Observe the controller triggering the transducer, after which a short sound pulse travels forward and reflects off a target. The echo travels outbound and back, so the timing covers two path segments, not just the segment from the sensor to the target. Each of three separately mounted sensors provides a distance cue, and the indicator then displays the estimated result.",
+        "activity": "Use a flashlight beam or a ball bouncing off a wall to illustrate the path. Draw three arrows for transmission, reflection, and return, and use blocks to mark the positions of the left, center, and right sensors.",
+        "challenge": "If the echo takes longer to travel out and back, is the target usually nearer or farther away, all else being equal? Explain your reasoning based on the sound-wave path."
       },
       {
-        "level": "國中",
-        "objective": "能用 d = cΔt/2 代入聲速與時間求距離，並以比例關係解釋時間加倍時距離如何變化。",
-        "prerequisites": "理解速度、時間、距離的關係，能進行小數乘除並換算秒與公尺。",
-        "lesson": "若聲速近似不變，單程距離與往返時間成正比，公式 d = cΔt/2 中的除以二用來移除回程路徑。可先將每個感測器的時間換成距離，再把距離視為以感測器位置為圓心的圓半徑。",
-        "activity": "以 c = 340 m·s⁻¹ 計算幾組自訂往返時間的距離，將三個感測器畫在座標紙上並繪製相應距離圓。",
-        "challenge": "若未除以二而直接用 cΔt 當成目標距離，答案會有何系統性偏差？請以一組自訂時間數值驗算。"
+        "level": "Middle School",
+        "objective": "Can substitute speed of sound and time into d = cΔt/2 to calculate distance, and explain how distance changes when time doubles using proportional reasoning.",
+        "prerequisites": "Understands the relationship among speed, time, and distance; can multiply and divide decimals and convert between seconds and meters.",
+        "lesson": "If the speed of sound is approximately constant, the one-way distance is proportional to the round-trip time. In the formula d = cΔt/2, dividing by two removes the return-path segment. First convert each sensor’s time into a distance, then treat each distance as the radius of a circle centered at that sensor’s position.",
+        "activity": "Use c = 340 m·s⁻¹ to calculate distances for several custom round-trip times. Plot the three sensors on coordinate paper and draw the corresponding distance circles.",
+        "challenge": "If you omit division by two and use cΔt directly as the target distance, what systematic error will result? Verify your answer using a custom time value."
       },
       {
-        "level": "高中",
-        "objective": "能建立平面三邊定位方程，透過代數消去與座標圖解說明三個距離如何約束目標方位。",
-        "prerequisites": "熟悉直角座標、畢氏定理、平方展開與聯立方程式，並能判讀距離—時間圖。",
-        "lesson": "將感測器座標記為 (xᵢ,yᵢ)，目標座標記為 (x,y)，每筆量測滿足 rᵢ² = (x−xᵢ)²+(y−yᵢ)²。兩個圓通常給出交點候選，第三個非共線距離約束可協助選出位置；實際量測有誤差時，各圓未必恰好交於同一點。",
-        "activity": "使用自訂感測器座標與目標點生成三個距離，手算兩式相減消去平方項，再以座標圖檢查第三個距離是否相符。",
-        "challenge": "在圖上將三個感測器改成近似同一直線，討論目標位置的哪一類變化較難區分，並用交圓幾何說明。"
+        "level": "High School",
+        "objective": "Can formulate planar trilateration equations and use algebraic elimination and coordinate diagrams to explain how three distances constrain the target’s location.",
+        "prerequisites": "Is familiar with Cartesian coordinates, the Pythagorean theorem, expanding squares, and systems of equations, and can interpret distance–time graphs.",
+        "lesson": "Let the coordinates of a sensor be (xᵢ,yᵢ) and the target coordinates be (x,y). Each measurement satisfies rᵢ² = (x−xᵢ)²+(y−yᵢ)². Two circles usually give candidate intersection points, while a third non-collinear distance constraint can help select the position. With real measurement errors, the circles may not intersect at exactly the same point.",
+        "activity": "Use custom sensor coordinates and a target point to generate three distances. Manually subtract two equations to eliminate the squared terms, then use a coordinate diagram to check whether the third distance is consistent.",
+        "challenge": "Move the three sensors on the diagram so they are approximately collinear. Discuss which kinds of changes in target position are harder to distinguish, and explain why using the geometry of intersecting circles."
       },
       {
-        "level": "大學",
-        "objective": "能以向量形式建構多感測器定位模型，並用微分或雅可比矩陣分析量測誤差對位置估計的影響。",
-        "prerequisites": "具備向量、座標幾何、微積分入門與線性代數基礎，並理解感測器量測含有雜訊。",
-        "lesson": "對第 i 個感測器，預測距離可寫成 ρᵢ(p)=‖p−sᵢ‖，其中 p 是目標位置、sᵢ 是已知感測器位置；觀測距離則由回波時間換算而來。以殘差 rᵢ−ρᵢ(p) 建立最小平方目標函數，並利用雅可比矩陣評估不同幾何配置下的位置敏感度。聲速誤差會同時影響距離尺度，應與回波計時誤差分開辨識。",
-        "activity": "用試算表或短程式建立三個非共線感測器的距離殘差，對目標座標作小幅掃描並繪製殘差等高線。",
-        "challenge": "推導距離對目標座標的偏導數，指出當目標接近感測器或幾何配置退化時，線性化近似可能如何影響估計。"
+        "level": "University",
+        "objective": "Can formulate a multi-sensor localization model in vector form and use differentiation or a Jacobian matrix to analyze how measurement errors affect the position estimate.",
+        "prerequisites": "Has a foundation in vectors, coordinate geometry, introductory calculus, and linear algebra, and understands that sensor measurements contain noise.",
+        "lesson": "For the i-th sensor, the predicted distance can be written as ρᵢ(p)=‖p−sᵢ‖, where p is the target position and sᵢ is the known sensor position; the observed distance is converted from the echo time. Construct a least-squares objective using the residual rᵢ−ρᵢ(p), and use the Jacobian matrix to evaluate position sensitivity under different geometric configurations. Speed-of-sound error affects the distance scale as a whole and should be distinguished from echo-timing error.",
+        "activity": "Use a spreadsheet or short program to calculate distance residuals for three non-collinear sensors. Vary the target coordinates over a small range and plot residual contours.",
+        "challenge": "Derive the partial derivatives of distance with respect to the target coordinates. Explain how linearization may affect the estimate when the target is close to a sensor or the geometry is degenerate."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次尺度分析、數值估計與系統辨識方法處理溫度變化、計時雜訊與多路回波對定位的共同影響。",
-        "prerequisites": "具備數值最佳化、機率統計、聲學基礎與測量不確定度傳播概念。",
-        "lesson": "可將距離尺度除以感測器基線、時間尺度除以基線聲程時間，形成有助於比較幾何與量測品質的無因次問題。以含量測共變異的加權最小平方估計位置，並透過雅可比矩陣或蒙地卡羅模擬傳播回波時間與聲速的不確定度。系統辨識可用來檢查固定延遲、聲速偏差與目標回波選擇錯誤是否能由觀測資料區分。",
-        "activity": "生成自訂的三感測器合成資料，逐步加入時間雜訊與聲速偏差，比較未加權與加權估計的偏差、方差及殘差。",
-        "challenge": "設計一個診斷實驗以區分計時固定偏移和聲速比例偏差，並說明需要哪些參考距離或溫度觀測。"
+        "level": "Graduate School",
+        "objective": "Can use dimensionless scaling, numerical estimation, and system-identification methods to address the combined effects of temperature variation, timing noise, and multiple echo paths on localization.",
+        "prerequisites": "Has a foundation in numerical optimization, probability and statistics, acoustics, and measurement uncertainty propagation.",
+        "lesson": "Distance can be scaled by the sensor baseline and time by the baseline sound-travel time to form a dimensionless problem that helps compare geometry and measurement quality. Estimate position using weighted least squares that accounts for measurement covariance, and propagate uncertainty in echo time and speed of sound using a Jacobian matrix or Monte Carlo simulation. System identification can be used to examine whether fixed delays, speed-of-sound bias, and incorrect target-echo selection can be distinguished from the observed data.",
+        "activity": "Generate custom synthetic data for three sensors, progressively add timing noise and speed-of-sound bias, and compare the bias, variance, and residuals of unweighted and weighted estimates.",
+        "challenge": "Design a diagnostic experiment to distinguish a fixed timing offset from a speed-of-sound scale bias, and explain which reference distances or temperature measurements are needed."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的超音波定位研究問題，設計受控實驗驗證模型，並完整報告不確定度、適用邊界與替代解釋。",
-        "prerequisites": "具備聲學量測、估計理論、實驗設計及研究倫理與可重現性所需的基礎。",
-        "lesson": "研究可探討非理想反射面、遮蔽與環境聲速場如何改變三換能器定位的可觀測性，而不預設單一最佳架構。以獨立位置基準、重複量測與盲化資料分析檢驗預先定義的誤差指標，並將校正參數的不確定度納入報告。也可比較幾何配置、回波判定模型或貝葉斯估計等延伸方向，明確區分模型假設與實驗發現。",
-        "activity": "提出一份小型研究計畫：固定目標材質或將其作為控制變因，記錄溫度、回波時間與已知位置，預先規劃校正、重複次數、誤差分析及資料公開格式。",
-        "challenge": "提出一個關於多路回波或溫度梯度的可反駁假說，說明所需的對照組、主要不確定度來源、統計判準，以及何種結果會否定你的模型。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions on ultrasonic localization, design controlled experiments to validate models, and report uncertainty, applicability limits, and alternative explanations comprehensively.",
+        "prerequisites": "Has a foundation in acoustic measurement, estimation theory, experimental design, and the principles of research ethics and reproducibility.",
+        "lesson": "Research could investigate how non-ideal reflective surfaces, occlusion, and environmental sound-speed fields affect the observability of three-transducer localization, without presuming a single best configuration. Use an independent position reference, repeated measurements, and blinded data analysis to test predefined error metrics, and include uncertainty in calibration parameters in the report. Further directions could also compare geometric configurations, echo-classification models, or Bayesian estimation, clearly distinguishing model assumptions from experimental findings.",
+        "activity": "Propose a small-scale research plan: hold the target material constant or treat it as a controlled variable, record temperature, echo time, and known position, and plan in advance the calibration, number of repetitions, error analysis, and data-publication format.",
+        "challenge": "Propose a falsifiable hypothesis about multiple echo paths or temperature gradients. Describe the required control groups, the main sources of uncertainty, the statistical criteria, and what results would disprove your model."
       }
     ]
   }

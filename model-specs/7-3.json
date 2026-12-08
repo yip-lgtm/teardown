@@ -1,15 +1,15 @@
 {
   "id": "7-3",
   "chapter": 7,
-  "chapterTitle": "個人機械",
-  "name": "個人熱氣球",
-  "detail": "以小型載人熱氣球的概念工程模型呈現浮力來源及操控流程。剖析熱氣球包絡、頂部放氣口、下口裙邊、燃燒器、燃料瓶、燃料管、吊籃與承載吊索，讓學習者沿著燃料到火焰、火焰到熱空氣、熱空氣到浮力的因果鏈觀察。",
-  "modelFamily": "載人熱氣球／熱氣浮力概念工程模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Personal machines",
+  "name": "Personal hot-air balloon",
+  "detail": "Present the source of buoyancy and control sequence using a conceptual engineering model of a small crewed hot-air balloon. Examine the balloon envelope, top vent, lower opening skirt, burner, fuel cylinder, fuel line, basket, and load-bearing suspension cables, allowing learners to follow the causal chain from fuel to flame, flame to hot air, and hot air to buoyancy.",
+  "modelFamily": "Crewed Hot-Air Balloon / Thermal Buoyancy Conceptual Engineering Model",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "envelope",
-      "label": "球囊包絡",
+      "label": "Balloon Envelope",
       "geometry": "sphere",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#E85D4A",
-      "function": "大型耐熱包絡封存被加熱的空氣；在外界空氣較冷、密度較大時，包絡內較熱且較低密度的空氣形成淨浮力。此處以簡化球形代表常見熱氣球包絡外形。"
+      "function": "The large, heat-resistant envelope contains the heated air. When the outside air is cooler and denser, the warmer, less dense air inside the envelope produces net buoyancy. A simplified spherical shape is used here to represent the common form of a hot-air balloon envelope."
     },
     {
       "id": "crown_vent",
-      "label": "頂部放氣口",
+      "label": "Top Vent",
       "geometry": "panel",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#F5C451",
-      "function": "位於包絡頂端的可控放氣口；操作時讓部分熱空氣逸出，使包絡內平均溫度與浮力下降，協助受控下降。它不是產生升力的部件。"
+      "function": "A controllable vent at the top of the envelope. When operated, it lets some hot air escape, lowering the envelope’s average internal temperature and buoyancy to help control descent. It is not a lift-generating component."
     },
     {
       "id": "skirt",
-      "label": "包絡下口裙邊",
+      "label": "Envelope Lower Opening Skirt",
       "geometry": "torus",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#D9A441",
-      "function": "包絡下方的開口邊緣與耐熱裙邊，讓燃燒器火焰及熱氣進入包絡，並隔開熱源與包絡布料；下口保持開放以供加熱及空氣交換。"
+      "function": "The open lower edge and heat-resistant skirt of the envelope allow the burner flame and hot gases to enter while separating the heat source from the envelope fabric. The lower opening remains open to allow heating and air exchange."
     },
     {
       "id": "burner",
-      "label": "燃燒器",
+      "label": "Burner",
       "geometry": "cylinder",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#4A5568",
-      "function": "燃燒燃料管送來的可燃氣體，產生朝上的火焰與熱氣流，將包絡內空氣加熱；燃燒器本身不直接提供機械推力。"
+      "function": "The burner combusts the flammable gas supplied through the fuel line, producing an upward flame and hot-gas flow that heats the air inside the envelope. The burner itself does not directly provide mechanical thrust."
     },
     {
       "id": "fuel_tank",
-      "label": "燃料瓶",
+      "label": "Fuel Cylinder",
       "geometry": "cylinder",
       "position": [
         0.42,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#3B82A0",
-      "function": "盛裝燃燒器所需燃料的概念性燃料容器；燃料經調節後送往燃燒器。此模型不指定燃料種類、壓力或實際容量。"
+      "function": "A conceptual fuel container holding fuel for the burner; the fuel is regulated before being sent to the burner. This model does not specify the fuel type, pressure, or actual capacity."
     },
     {
       "id": "fuel_line",
-      "label": "燃料管",
+      "label": "Fuel Line",
       "geometry": "pipe",
       "position": [
         0.28,
@@ -137,11 +137,11 @@
         0.3
       ],
       "color": "#D6D9DE",
-      "function": "連接燃料瓶與燃燒器，輸送燃料；管路方向表達物料流由燃料瓶流向燃燒器，並非熱氣回流通道。"
+      "function": "Connects the fuel cylinder to the burner and carries fuel. The direction of the line indicates material flow from the fuel cylinder to the burner; it is not a return path for hot gas."
     },
     {
       "id": "basket",
-      "label": "載人吊籃",
+      "label": "Crew Basket",
       "geometry": "hull",
       "position": [
         0,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#A66B3F",
-      "function": "承載乘員及設備，並將載荷經吊索傳至包絡。吊籃位於熱氣球下方，使整體質量與浮力共同決定升降；此處為簡化示意外形。"
+      "function": "Carries occupants and equipment and transfers their load to the envelope through the suspension cables. The basket is below the balloon, so the total mass and buoyancy together determine ascent and descent. The shape shown here is simplified."
     },
     {
       "id": "suspension_lines",
-      "label": "承載吊索",
+      "label": "Load-Bearing Suspension Cables",
       "geometry": "rod",
       "position": [
         0,
@@ -181,21 +181,21 @@
         0
       ],
       "color": "#5B6470",
-      "function": "以數條簡化為一組的承載索，連接包絡下部與吊籃，傳遞吊籃、乘員及設備的重量；不負責加熱或產生浮力。"
+      "function": "Several load-bearing cables, simplified as a group, connect the lower part of the envelope to the basket and transfer the weight of the basket, occupants, and equipment. They do not provide heating or generate buoyancy."
     }
   ],
   "energyPath": [
-    "燃料瓶中的化學能經燃料管輸送至燃燒器。",
-    "燃燒器燃燒燃料，將化學能轉為火焰與熱能；熱氣流由包絡下口進入球囊。",
-    "球囊內空氣受熱膨脹、密度降低；外界較冷且較密的空氣對包絡產生向上的浮力。",
-    "當總浮力大於整體重量時熱氣球上升；燃燒補熱可維持或增加浮力。",
-    "頂部放氣口開啟會排出熱空氣、降低包絡內平均溫度與浮力；浮力小於重量時熱氣球下降。"
+    "Chemical energy in the fuel cylinder is conveyed to the burner through the fuel line.",
+    "The burner combusts the fuel, converting chemical energy into flame and heat; the hot-gas flow enters the envelope through its lower opening.",
+    "The air inside the envelope heats up, expands, and becomes less dense; the cooler, denser outside air exerts upward buoyancy on the envelope.",
+    "The hot-air balloon rises when total buoyancy exceeds its total weight; continued heating by the burner can maintain or increase buoyancy.",
+    "Opening the top vent releases hot air, lowering the envelope’s average internal temperature and buoyancy. The balloon descends when buoyancy is less than its weight."
   ],
-  "principle": "熱氣球依阿基米德原理獲得浮力：包絡排開的外界空氣重量提供向上浮力。燃燒器加熱包絡內空氣，使其密度低於周圍較冷空氣；當排開外界空氣的重量大於包絡、吊籃、燃料、設備及乘員的總重量時，合力向上而上升。燃燒器補熱可維持內外密度差；頂部放氣口排出熱空氣會使浮力減小。熱氣球主要藉改變內部空氣溫度和浮力升降，不是靠螺旋槳水平推進。",
+  "principle": "A hot-air balloon gains buoyancy according to Archimedes’ principle: the weight of the outside air displaced by the envelope provides the upward buoyant force. The burner heats the air inside the envelope, making it less dense than the cooler surrounding air. When the weight of the displaced outside air exceeds the combined weight of the envelope, basket, fuel, equipment, and occupants, the net force is upward and the balloon rises. The burner can maintain the density difference by adding heat; releasing hot air through the top vent reduces buoyancy. A hot-air balloon mainly rises and descends by changing the temperature of the air inside and its buoyancy; it does not move horizontally by means of a propeller.",
   "animationStages": [
     {
-      "title": "供燃與點火",
-      "explanation": "燃料由燃料瓶沿燃料管送至燃燒器，燃燒器點燃燃料並形成向上的火焰；火焰尚未立即令整個載具升空。",
+      "title": "Fuel Supply and Ignition",
+      "explanation": "Fuel travels from the fuel cylinder through the fuel line to the burner. The burner ignites the fuel, producing an upward flame; the flame does not immediately lift the entire vehicle into the air.",
       "activeParts": [
         "fuel_tank",
         "fuel_line",
@@ -203,8 +203,8 @@
       ]
     },
     {
-      "title": "加熱包絡內空氣",
-      "explanation": "熱氣流由下口裙邊進入球囊，使包絡內空氣逐漸升溫、膨脹且密度降低；頂部放氣口此時維持關閉以保留熱空氣。",
+      "title": "Heating the Air Inside the Envelope",
+      "explanation": "Hot-gas flow enters the envelope through the lower opening skirt, gradually raising the temperature of the air inside the envelope, causing it to expand and become less dense. The top vent remains closed at this point to retain the hot air.",
       "activeParts": [
         "burner",
         "skirt",
@@ -213,8 +213,8 @@
       ]
     },
     {
-      "title": "浮力超過重量而上升",
-      "explanation": "隨內外空氣密度差建立，向上浮力增大；當浮力超過整體重量，包絡經吊索帶起吊籃，載具上升。",
+      "title": "Rises When Buoyancy Exceeds Weight",
+      "explanation": "As a density difference develops between the inside and outside air, upward buoyancy increases. When buoyancy exceeds the total weight, the envelope lifts the basket via the suspension cables, and the vehicle rises.",
       "activeParts": [
         "envelope",
         "suspension_lines",
@@ -222,8 +222,8 @@
       ]
     },
     {
-      "title": "放熱調節並下降",
-      "explanation": "若開啟頂部放氣口，較熱空氣逸出，包絡內平均溫度與浮力下降；當浮力低於整體重量，熱氣球受重力作用下降，燃燒器可按需要再次補熱。",
+      "title": "Release Heat to Control Descent",
+      "explanation": "If the top vent is opened, hotter air escapes, reducing the envelope’s average internal temperature and buoyancy. When buoyancy falls below the total weight, gravity causes the hot-air balloon to descend; the burner can add heat again as needed.",
       "activeParts": [
         "crown_vent",
         "envelope",
@@ -289,185 +289,185 @@
     "suspension_lines"
   ],
   "learningObjectives": [
-    "指出熱氣球包絡、燃燒器、燃料瓶、燃料管、吊籃與吊索的不同功能，並說明彼此連接關係。",
-    "沿燃料化學能到熱能、空氣密度降低、浮力增加的因果鏈，解釋熱氣球為何能上升。",
-    "比較燃燒器補熱與頂部放氣口排熱對浮力的影響，預測載具何時上升或下降。"
+    "Identify the distinct functions of the hot-air balloon envelope, burner, fuel cylinder, fuel line, basket, and suspension cables, and explain how they are connected.",
+    "Explain why a hot-air balloon can rise by following the causal chain from the chemical energy of the fuel to heat, reduced air density, and increased buoyancy.",
+    "Compare how adding heat with the burner and releasing heat through the top vent affect buoyancy, and predict when the vehicle will rise or descend."
   ],
-  "studyQuestion": "若吊籃及乘員總重量不變，燃燒器持續加熱包絡內空氣時，內外空氣密度差、淨浮力和運動方向會如何變化？若改為開啟頂部放氣口，因果鏈又會如何改變？",
-  "caveat": "本題按要求採用「概念工程模型」：個人載人熱氣球的具體設計、比例與部件配置是教學示意，並非宣稱存在某一可供載人的特定實物型號。幾何體及動作為簡化呈現，沒有包含實際燃燒器防護、材料、操縱程序或航空安全細節；不可據此製作或操作載人飛行器。",
+  "studyQuestion": "If the total weight of the basket and occupants remains unchanged while the burner continuously heats the air inside the envelope, how will the density difference between the inside and outside air, the net buoyancy, and the direction of motion change? How will the causal chain change if the top vent is opened instead?",
+  "caveat": "As requested, this question uses a “conceptual engineering model”: the specific design, proportions, and component arrangement of the personal crewed hot-air balloon are instructional illustrations and do not claim to represent a particular existing model suitable for carrying people. The geometry and actions are simplified and do not include actual burner protection, materials, operating procedures, or aviation safety details. Do not use this model to build or operate a crewed aircraft.",
   "mathCourse": {
     "id": "7-3",
-    "title": "個人熱氣球",
+    "title": "Personal Hot-Air Balloon",
     "equations": [
       {
-        "name": "定壓理想氣體密度關係",
+        "name": "Constant-Pressure Ideal-Gas Density Relation",
         "equation": "ρ = pM / (RT)",
         "variables": [
           {
             "symbol": "ρ",
-            "meaning": "包絡內空氣密度",
+            "meaning": "Air density inside the envelope",
             "unit": "kg/m³"
           },
           {
             "symbol": "p",
-            "meaning": "包絡內空氣的絕對壓力",
+            "meaning": "Absolute pressure of the air inside the envelope",
             "unit": "Pa"
           },
           {
             "symbol": "M",
-            "meaning": "空氣的平均莫耳質量",
+            "meaning": "Mean molar mass of air",
             "unit": "kg/mol"
           },
           {
             "symbol": "R",
-            "meaning": "通用氣體常數",
+            "meaning": "Universal gas constant",
             "unit": "J/(mol·K)"
           },
           {
             "symbol": "T",
-            "meaning": "包絡內空氣的絕對溫度",
+            "meaning": "Absolute temperature of the air inside the envelope",
             "unit": "K"
           }
         ],
-        "assumptions": "將空氣視為理想氣體，且包絡內外壓力近似相同；溫度須用絕對溫標。高溫、成分顯著改變或壓力差不可忽略時，簡化關係可能不適用。",
+        "assumptions": "Treat air as an ideal gas and assume the pressure inside the envelope is approximately equal to the pressure outside; temperature must be expressed on an absolute scale. This simplified relation may not apply at high temperatures, when the composition changes significantly, or when the pressure difference cannot be neglected.",
         "workedExample": {
-          "question": "概念計算中，取 p = 100000 Pa、M = 0.029 kg/mol、R = 8.314 J/(mol·K)，包絡內空氣 T = 330 K，估算密度。",
+          "question": "For a conceptual calculation, take p = 100000 Pa, M = 0.029 kg/mol, R = 8.314 J/(mol·K), and the envelope air temperature T = 330 K. Estimate the density.",
           "steps": [
-            "代入定壓理想氣體關係：ρ = pM/(RT)。",
-            "計算 ρ = (100000 × 0.029)/(8.314 × 330) = 2900/2743.62 ≈ 1.057 kg/m³。"
+            "Substitute into the constant-pressure ideal-gas relation: ρ = pM/(RT).",
+            "Calculate ρ = (100000 × 0.029)/(8.314 × 330) = 2900/2743.62 ≈ 1.057 kg/m³."
           ],
-          "answer": "估算包絡內空氣密度約為 1.06 kg/m³；這是自訂教學數值，不代表特定設備性能。"
+          "answer": "The estimated air density inside the envelope is about 1.06 kg/m³; this is an instructional value chosen for illustration and does not represent the performance of any specific equipment."
         }
       },
       {
-        "name": "熱氣球垂直合力（阿基米德浮力與重量）",
+        "name": "Net vertical force on a hot-air balloon (Archimedean buoyancy and weight)",
         "equation": "F_net = (ρ_out − ρ_in)Vg − m_load g",
         "variables": [
           {
             "symbol": "F_net",
-            "meaning": "熱氣球整體垂直合力，向上為正",
+            "meaning": "Net vertical force on the entire hot-air balloon, with upward positive",
             "unit": "N"
           },
           {
             "symbol": "ρ_out",
-            "meaning": "球囊外周圍空氣密度",
+            "meaning": "Density of the ambient air surrounding the balloon",
             "unit": "kg/m³"
           },
           {
             "symbol": "ρ_in",
-            "meaning": "球囊內熱空氣密度",
+            "meaning": "Density of the hot air inside the balloon",
             "unit": "kg/m³"
           },
           {
             "symbol": "V",
-            "meaning": "包絡排開外界空氣的體積",
+            "meaning": "Volume of ambient air displaced by the envelope",
             "unit": "m³"
           },
           {
             "symbol": "m_load",
-            "meaning": "包絡、吊籃、燃料、設備及乘員等非球囊內空氣的總質量",
+            "meaning": "Total mass of all components other than the air inside the envelope, including the envelope, basket, fuel, equipment, and occupants",
             "unit": "kg"
           }
         ],
-        "assumptions": "採用靜止周遭空氣與均勻球囊內外密度的近似，並把包絡等非內部空氣的重量合併為 m_load；g 為重力加速度，單位 m/s²。F_net 正負只判斷瞬時垂直加速度方向，不代表穩定爬升速度；風、垂直密度分層與流動效應未納入。",
+        "assumptions": "Assume still ambient air and uniform air density inside and outside the balloon, and combine the weights of the envelope and other components into m_load; g is the acceleration due to gravity, in m/s². The sign of F_net indicates only the direction of instantaneous vertical acceleration; it does not represent a steady ascent rate. Wind, vertical density stratification, and flow effects are not included.",
         "workedExample": {
-          "question": "以教學用自訂數值 ρ_out = 1.20 kg/m³、ρ_in = 1.00 kg/m³、V = 10.0 m³、m_load = 1.50 kg、g = 9.81 m/s²，求垂直合力及方向。",
+          "question": "Using instructional values chosen for illustration, ρ_out = 1.20 kg/m³, ρ_in = 1.00 kg/m³, V = 10.0 m³, m_load = 1.50 kg, and g = 9.81 m/s², find the net vertical force and its direction.",
           "steps": [
-            "先算內外空氣的浮力差項：(1.20 − 1.00) × 10.0 × 9.81 = 19.62 N。",
-            "非內部空氣重量為 1.50 × 9.81 = 14.715 N，因此 F_net = 19.62 − 14.715 = 4.905 N。"
+            "First calculate the buoyancy difference term for the inside and outside air: (1.20 − 1.00) × 10.0 × 9.81 = 19.62 N.",
+            "The weight of everything other than the internal air is 1.50 × 9.81 = 14.715 N; therefore, F_net = 19.62 − 14.715 = 4.905 N."
           ],
-          "answer": "垂直合力約為 4.91 N 向上，表示此簡化模型預測初始加速度向上；數值不代表真實載人熱氣球。"
+          "answer": "The net vertical force is about 4.91 N upward, indicating that this simplified model predicts an initial upward acceleration; the value does not represent a real passenger-carrying hot-air balloon."
         }
       },
       {
-        "name": "包絡內空氣的集總熱能平衡",
+        "name": "Lumped thermal energy balance for the air inside the envelope",
         "equation": "m_air c_p (dT_in/dt) = Q̇_burner − Q̇_loss − Q̇_vent",
         "variables": [
           {
             "symbol": "m_air",
-            "meaning": "包絡內空氣質量",
+            "meaning": "Mass of air inside the envelope",
             "unit": "kg"
           },
           {
             "symbol": "c_p",
-            "meaning": "定壓比熱容",
+            "meaning": "Specific heat capacity at constant pressure",
             "unit": "J/(kg·K)"
           },
           {
             "symbol": "T_in",
-            "meaning": "包絡內空氣平均溫度",
+            "meaning": "Mean temperature of the air inside the envelope",
             "unit": "K"
           },
           {
             "symbol": "Q̇_burner",
-            "meaning": "燃燒器傳給包絡內空氣的熱功率",
+            "meaning": "Rate of heat transfer from the burner to the air inside the envelope",
             "unit": "W"
           },
           {
             "symbol": "Q̇_loss",
-            "meaning": "向包絡材料及周遭散失的熱功率",
+            "meaning": "Rate of heat loss to the envelope material and surroundings",
             "unit": "W"
           }
         ],
-        "assumptions": "把包絡內空氣視為溫度均勻的集總系統，將能量儲存近似為 m_air c_p dT_in/dt；Q̇_vent 表示放氣或換氣造成的等效焓流失率，單位 W。忽略燃燒器與流場的空間溫差、空氣質量變化對儲能項的細節及包絡自身熱容量；快速放氣、強烈分層或流動劇烈時須改用開放系統模型。",
+        "assumptions": "Treat the air inside the envelope as a lumped system with uniform temperature, and approximate energy storage as m_air c_p dT_in/dt; Q̇_vent represents the equivalent enthalpy loss rate due to venting or air exchange, in W. Ignore spatial temperature differences in the burner and flow field, details of the effect of changing air mass on the energy-storage term, and the heat capacity of the envelope itself. For rapid venting, strong stratification, or vigorous flow, use an open-system model instead.",
         "workedExample": {
-          "question": "一個純教學的短時間近似中，取 m_air = 2.0 kg、c_p = 1000 J/(kg·K)，燃燒器傳熱功率為 500 W，散熱與放氣的等效功率合計為 100 W；求 10 s 後平均溫升。",
+          "question": "For a purely instructional short-time approximation, take m_air = 2.0 kg, c_p = 1000 J/(kg·K), a burner heat-transfer rate of 500 W, and a combined equivalent heat-loss and venting rate of 100 W. Find the mean temperature increase after 10 s.",
           "steps": [
-            "淨加熱功率為 500 − 100 = 400 W，因此 10 s 的淨輸入能量為 400 × 10 = 4000 J。",
-            "由 ΔT = E/(m_air c_p)，得 ΔT = 4000/(2.0 × 1000) = 2.0 K。"
+            "The net heating rate is 500 − 100 = 400 W, so the net energy input over 10 s is 400 × 10 = 4000 J.",
+            "From ΔT = E/(m_air c_p), we get ΔT = 4000/(2.0 × 1000) = 2.0 K."
           ],
-          "answer": "此集總近似下，10 s 平均溫度增加 2.0 K；這些自訂數值只用於說明熱量收支，不代表特定設備。"
+          "answer": "Under this lumped approximation, the mean temperature increases by 2.0 K in 10 s; these values are chosen for illustration of the heat balance only and do not represent specific equipment."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出球囊包絡、燃燒器、燃料瓶、燃料管、下口裙邊、頂部放氣口、吊籃與吊索，並用觀察描述熱空氣較輕時氣球較容易上升。",
-        "prerequisites": "能辨認上、下方向，並知道火焰會把附近空氣加熱。",
-        "lesson": "燃料瓶經燃料管把燃料送到燃燒器，火焰的熱氣由包絡下口進入球囊。球囊內空氣變熱後密度降低，外界空氣向上的浮力若足以支撐整體重量，吊索便帶著吊籃上升。頂部放氣口讓熱空氣逸出，會削弱這種支撐；燃燒器提供熱，不是像螺旋槳那樣推著氣球前進。",
-        "activity": "以零件示意圖沿燃料瓶、燃料管、燃燒器、球囊及吊籃逐一指出能量與承載路徑，再用冷暖空氣示意圖比較內外空氣。",
-        "challenge": "若頂部放氣口打開，請依序說出熱空氣、浮力與吊籃運動可能如何改變，並說明吊索的工作。"
+        "level": "Elementary School",
+        "objective": "Can identify the envelope, burner, fuel cylinder, fuel line, lower opening skirt, top vent, basket, and suspension lines, and describe from observations that the balloon is more likely to rise when the hot air is lighter.",
+        "prerequisites": "Can identify up and down, and knows that a flame heats the air nearby.",
+        "lesson": "The fuel cylinder supplies fuel to the burner through the fuel line, and hot gases from the flame enter the balloon through the lower opening of the envelope. As the air inside the balloon heats up, its density decreases. If the upward buoyancy from the surrounding air is sufficient to support the total weight, the suspension lines lift the basket. The top vent allows hot air to escape, weakening this support. The burner supplies heat; it does not propel the balloon forward like a propeller.",
+        "activity": "Using a component diagram, trace the energy and load paths in sequence through the fuel cylinder, fuel line, burner, balloon, and basket, then compare the air inside and outside using a hot-and-cold-air diagram.",
+        "challenge": "If the top vent is opened, describe in sequence how the hot air, buoyancy, and basket motion might change, and explain the function of the suspension lines."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與簡單代入說明升溫降低空氣密度，並判斷浮力與總重量大小關係對升降方向的影響。",
-        "prerequisites": "能使用比例、乘法與除法，並理解質量、重量及體積是不同物理量。",
-        "lesson": "在壓力近似不變時，理想氣體密度關係 ρ = pM/(RT) 表示溫度升高會使密度下降。阿基米德浮力取決於排開外界空氣的重量；扣除內部熱空氣與包絡、吊籃等載荷的重量後，淨合力向上或向下決定初始垂直加速度方向。頂部放氣口造成熱空氣及能量流失，燃燒器補熱則可能維持較低的內部密度。",
-        "activity": "使用自訂的內外空氣密度、球囊體積與載荷質量，分別代入密度式及垂直合力式，製作溫度與密度、密度差與淨力的簡單表格。",
-        "challenge": "固定球囊體積與載荷，將內外密度差減半，定性預測浮力差項如何改變，並判斷原本向上的淨力是否仍必然向上。"
+        "level": "Middle School",
+        "objective": "Can use proportional reasoning and simple substitution to explain that warming lowers air density, and determine how the relative magnitudes of buoyancy and total weight affect the direction of vertical motion.",
+        "prerequisites": "Can use ratios, multiplication, and division, and understands that mass, weight, and volume are different physical quantities.",
+        "lesson": "When pressure is approximately constant, the ideal-gas density relation ρ = pM/(RT) indicates that density decreases as temperature increases. Archimedean buoyancy depends on the weight of the ambient air displaced. After subtracting the weights of the internal hot air and the envelope, basket, and other payload, the direction of the net force—upward or downward—determines the direction of the initial vertical acceleration. The top vent causes hot air and energy to escape, while heat supplied by the burner may maintain a lower internal density.",
+        "activity": "Use chosen values for the inside and outside air densities, balloon volume, and payload mass. Substitute them into the density and vertical-force equations, and create simple tables showing temperature versus density and density difference versus net force.",
+        "challenge": "Keeping balloon volume and payload fixed, halve the density difference between the inside and outside air. Qualitatively predict how the buoyancy difference term changes, and determine whether a net force that was initially upward must still be upward."
       },
       {
-        "level": "高中",
-        "objective": "能代數整理密度、浮力與熱能收支方程，繪製變數關係圖，並辨認平衡、上升與下降所需的力學條件。",
-        "prerequisites": "具備代數移項、函數圖表、牛頓第二定律、溫標換算及基本能量概念。",
-        "lesson": "定壓理想氣體模型給出內部密度對絕對溫度的反比關係，而熱氣球垂直合力可寫為 F_net = (ρ_out − ρ_in)Vg − m_load g。若將整體視為質量 m_total 的物體，牛頓第二定律給出 a_y = F_net/m_total，故合力正負描述加速度而非保證持續速度。集總熱能平衡則說明燃燒器輸入、散熱及放氣換氣如何共同改變內部溫度。",
-        "activity": "以自訂參數逐點計算不同內部溫度下的理想氣體密度與淨合力，繪製 F_net 對 T_in 圖，標出合力為零的近似平衡溫度。",
-        "challenge": "在明列假設下，代數求出使 F_net = 0 的臨界內部密度，再以密度式轉成臨界溫度；說明體積或載荷變動如何改變答案。"
+        "level": "High School",
+        "objective": "Can rearrange density, buoyancy, and thermal energy balance equations algebraically, plot relationships between variables, and identify the mechanical conditions for equilibrium, ascent, and descent.",
+        "prerequisites": "Prerequisites: algebraic rearrangement, function graphs, Newton’s second law, temperature-scale conversion, and basic energy concepts.",
+        "lesson": "The constant-pressure ideal-gas model gives an inverse relationship between internal density and absolute temperature, while the net vertical force on a hot-air balloon can be written as F_net = (ρ_out − ρ_in)Vg − m_load g. If the entire system is treated as an object of mass m_total, Newton’s second law gives a_y = F_net/m_total; thus, the sign of the net force describes acceleration and does not guarantee sustained velocity. The lumped thermal energy balance shows how burner input, heat loss, and venting or air exchange together change the internal temperature.",
+        "activity": "Using chosen parameters, calculate the ideal-gas density and net force at several internal temperatures, plot F_net against T_in, and mark the approximate equilibrium temperature at which the net force is zero.",
+        "challenge": "Under explicitly stated assumptions, algebraically find the critical internal density for which F_net = 0, then use the density relation to convert it to a critical temperature. Explain how changes in volume or payload affect the result."
       },
       {
-        "level": "大學",
-        "objective": "能以微分方程及向量受力圖建構熱氣球垂直運動與集總熱響應模型，並檢查模型的適用尺度與邊界條件。",
-        "prerequisites": "具備微積分、向量力學、理想氣體、熱力學第一定律與常微分方程基礎。",
-        "lesson": "以垂直軸向上為正，對球囊、內部空氣、吊索、吊籃及載荷作適當系統邊界，將浮力和總重量寫入向量動量平衡。熱狀態可先用 m_air c_p dT_in/dt = Q̇_burner − Q̇_loss − Q̇_vent 表示，再透過狀態方程更新內部密度與浮力。放氣是開放系統質量與焓流，若流量不可忽略，須把質量變化及排出氣體動量納入，而非把集總近似當成普遍定律。",
-        "activity": "建立溫度、內部空氣質量與垂直速度的簡化耦合模型，以自訂初始值數值積分，並比較忽略或加入等效散熱項時的溫度及淨力曲線。",
-        "challenge": "提出一個無因次熱時間尺度與垂直運動時間尺度的比值，說明其大小如何影響準靜態近似是否合理，並列出需量測的狀態量。"
+        "level": "University",
+        "objective": "Can develop models of hot-air balloon vertical motion and lumped thermal response using differential equations and vector force diagrams, and assess the models’ applicable scales and boundary conditions.",
+        "prerequisites": "Prerequisites: calculus, vector mechanics, ideal gases, the first law of thermodynamics, and basic ordinary differential equations.",
+        "lesson": "Taking the vertical axis as positive upward, define an appropriate system boundary for the envelope, internal air, suspension lines, basket, and payload, and include buoyancy and total weight in the vector momentum balance. The thermal state can initially be represented as m_air c_p dT_in/dt = Q̇_burner − Q̇_loss − Q̇_vent, then the equation of state can be used to update the internal density and buoyancy. Venting is an open-system mass and enthalpy flow; if the flow rate cannot be neglected, include mass changes and the momentum of the discharged gas rather than treating the lumped approximation as a universal law.",
+        "activity": "Build a simplified coupled model of temperature, internal air mass, and vertical velocity. Numerically integrate it using chosen initial values, and compare the temperature and net-force curves with and without an equivalent heat-loss term.",
+        "challenge": "Propose a ratio of a dimensionless thermal time scale to a vertical-motion time scale, explain how its magnitude affects the validity of the quasi-static approximation, and list the state variables that need to be measured."
       },
       {
-        "level": "研究所",
-        "objective": "能運用無因次分析、數值方法及系統辨識，評估熱氣球熱—浮力—運動模型的參數敏感度與可辨識性。",
-        "prerequisites": "具備熱流體力學、數值常微分方程、誤差傳播及基本參數估計知識。",
-        "lesson": "可將內外溫差相對於環境溫度、熱響應時間與運動時間之比，以及熱輸入與散熱之比，作為比較模型行為的無因次尺度。數值模型應檢查時間步長、質量守恆、能量收支及合力符號，並以敏感度分析辨認體積、有效熱功率或散熱係數對預測的影響。系統辨識須考慮溫度、環境狀態與高度的量測噪聲，避免把相互補償的參數錯認為唯一值。",
-        "activity": "對自訂模擬資料加入明確設定的測量誤差，使用數值積分與最小平方估計集總散熱參數，並以殘差圖、參數區間及能量平衡檢查模型。",
-        "challenge": "設計一個不涉及實際載人操作的辨識方案，說明如何區分燃燒器等效熱輸入與包絡散熱的影響，以及資料不足時哪些參數不可可靠識別。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to assess parameter sensitivity and identifiability in a thermal–buoyancy–motion model of a hot-air balloon.",
+        "prerequisites": "Knowledge of thermofluid mechanics, numerical ordinary differential equations, error propagation, and basic parameter estimation.",
+        "lesson": "Use the temperature difference between the interior and exterior relative to ambient temperature, the ratio of thermal response time to motion time, and the ratio of heat input to heat loss as dimensionless scales for comparing model behavior. Numerical models should check the time step, mass conservation, energy balance, and the sign of the net force, and use sensitivity analysis to identify the effects of volume, effective thermal power, or heat-loss coefficient on predictions. System identification must account for measurement noise in temperature, ambient conditions, and altitude, and avoid mistaking mutually compensating parameters for uniquely determined values.",
+        "activity": "Add explicitly specified measurement errors to custom simulation data, use numerical integration and least-squares estimation to estimate lumped heat-loss parameters, and check the model using residual plots, parameter intervals, and energy balance.",
+        "challenge": "Design an identification plan that does not involve actual crewed operation. Explain how to distinguish the effects of equivalent burner heat input and envelope heat loss, and which parameters cannot be identified reliably when data are insufficient."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的熱氣球耦合物理研究問題，規劃獨立實驗驗證與不確定度分析，並探索不止一條可行研究路徑。",
-        "prerequisites": "具備進階熱流體、模型驗證、實驗設計與統計不確定度分析能力，並能界定概念模型和實際飛行器之差異。",
-        "lesson": "研究可延伸到包絡內溫度分層如何改變有效密度、下口熱羽流與放氣換氣如何影響集總熱平衡，或吊籃擺動與外界擾動如何耦合垂直運動。可將理想氣體、阿基米德浮力及能量平衡作為基線模型，再以分佈參數計算流場或多狀態模型檢驗其偏差。研究假說應能由獨立量測否證，並分開報告感測器校正、環境變化、參數估計與結構模型造成的不確定度。",
-        "activity": "撰寫一頁研究計畫，選擇一個可控且非載人、非操作性實驗平台，預先定義溫度與力或運動的量測量、校正流程、重複次數、誤差傳播方法及基線模型比較準則。",
-        "challenge": "提出兩個互補而非唯一的延伸方向，例如內部熱分層建模與等效散熱參數的可辨識性；各自寫出可反駁的假說、驗證資料需求及不確定度主導項，並說明概念工程模型不能直接外推為載人設備性能。"
+        "level": "Doctoral Level",
+        "objective": "Develop testable research questions about coupled physical processes in hot-air balloons, plan independent experimental validation and uncertainty analysis, and explore more than one viable research path.",
+        "prerequisites": "Advanced capabilities in thermofluids, model validation, experimental design, and statistical uncertainty analysis, with the ability to define the differences between a conceptual model and an actual aircraft.",
+        "lesson": "Research could be extended to how temperature stratification inside the envelope changes effective density; how the lower opening's thermal plume and venting affect the lumped heat balance; or how basket sway and external disturbances couple with vertical motion. Ideal-gas relations, Archimedean buoyancy, and energy balance can serve as a baseline model, with distributed-parameter flow calculations or a multi-state model used to test its deviations. Research hypotheses should be falsifiable through independent measurements, and uncertainties arising from sensor calibration, environmental variation, parameter estimation, and structural modeling should be reported separately.",
+        "activity": "Write a one-page research plan that selects a controlled, uncrewed, non-operational experimental platform and defines in advance the temperature and force or motion measurements, calibration procedure, number of repetitions, error-propagation method, and criteria for comparison with the baseline model.",
+        "challenge": "Propose two complementary, rather than exclusive, directions for further work, such as modeling internal thermal stratification and studying the identifiability of equivalent heat-loss parameters. For each, state a falsifiable hypothesis, the data needed for validation, and the dominant sources of uncertainty, and explain why a conceptual engineering model cannot be directly extrapolated to the performance of crewed equipment."
       }
     ]
   }

@@ -1,110 +1,146 @@
 {
   "id": "8-12",
-  "title": "放置立點",
+  "title": "Marking Point",
   "equations": [
     {
-      "name": "絲桿旋轉—滑靴位移關係",
+      "name": "Screw Rotation–Slider Displacement Relationship",
       "equation": "x = pθ / (2π)",
       "variables": [
-        { "symbol": "x", "meaning": "滑靴沿導軌的理想直線位移", "unit": "m" },
-        { "symbol": "p", "meaning": "絲桿每轉一圈的導程", "unit": "m·rev⁻¹" },
-        { "symbol": "θ", "meaning": "絲桿轉角（以弧度表示）", "unit": "rad" }
+        {
+          "symbol": "x",
+          "meaning": "Ideal Linear Displacement of the Slider Along the Guide Rail",
+          "unit": "m"
+        },
+        {
+          "symbol": "p",
+          "meaning": "Lead of the Screw per Revolution",
+          "unit": "m·rev⁻¹"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Screw Rotation Angle (in Radians)",
+          "unit": "rad"
+        }
       ],
-      "assumptions": "假設絲桿每轉導程固定、螺母不打滑且滑靴受直線導軌約束；忽略回程間隙、彈性變形、摩擦造成的定位偏差及刻度校準誤差。若實際轉角來自設定盤，還須知道齒輪傳動比才能換算為絲桿轉角。",
+      "assumptions": "Assume the screw lead is constant per revolution, the nut does not slip, and the slider is constrained by a linear guide rail. Ignore backlash, elastic deformation, positioning errors caused by friction, and scale calibration errors. If the actual angle comes from a setting dial, the gear ratio must also be known to convert it to the screw rotation angle.",
       "workedExample": {
-        "question": "假設一個教學用絲桿的導程為 0.004 m·rev⁻¹，轉動 3π rad，理想滑靴位移是多少？",
+        "question": "Suppose a teaching screw has a lead of 0.004 m·rev⁻¹ and is rotated through 3π rad. What is the ideal slider displacement?",
         "steps": [
-          "代入關係式：x = 0.004 × 3π / (2π) m。",
-          "約去 π 並計算：x = 0.004 × 1.5 m = 0.006 m。"
+          "Substitute into the relationship: x = 0.004 × 3π / (2π) m.",
+          "Cancel π and calculate: x = 0.004 × 1.5 m = 0.006 m."
         ],
-        "answer": "理想位移為 0.006 m（6 mm）；這是自訂示例，不代表任何實機規格。"
+        "answer": "The ideal displacement is 0.006 m (6 mm); this is a made-up example and does not represent any actual machine specification."
       }
     },
     {
-      "name": "理想絲桿軸向力—輸入轉矩關係",
+      "name": "Ideal Relationship Between Screw Axial Force and Input Torque",
       "equation": "F = 2πτ / p",
       "variables": [
-        { "symbol": "F", "meaning": "絲桿提供的理想軸向力", "unit": "N" },
-        { "symbol": "τ", "meaning": "施加於絲桿的輸入轉矩", "unit": "N·m" },
-        { "symbol": "p", "meaning": "絲桿每轉一圈的導程", "unit": "m·rev⁻¹" }
+        {
+          "symbol": "F",
+          "meaning": "Ideal axial force provided by the screw",
+          "unit": "N"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "Input torque applied to the screw",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "p",
+          "meaning": "Lead of the screw per revolution",
+          "unit": "m·rev⁻¹"
+        }
       ],
-      "assumptions": "由理想功守恆 τΔθ = FΔx 與 Δx = pΔθ/(2π) 得出；忽略螺紋摩擦、齒輪損失、慣性、間隙及結構變形。實際所需轉矩通常較大，且若轉矩施於設定盤而非絲桿，必須計入齒輪傳動比與效率。",
+      "assumptions": "Derived from conservation of ideal work, τΔθ = FΔx, and Δx = pΔθ/(2π). Ignore thread friction, gear losses, inertia, backlash, and structural deformation. The actual required torque is usually greater, and if torque is applied to the setting dial rather than the screw, the gear ratio and efficiency must be taken into account.",
       "workedExample": {
-        "question": "假設輸入絲桿的轉矩為 0.012 N·m，導程為 0.006 m·rev⁻¹，理想軸向力為多少？",
+        "question": "Suppose the input torque to the screw is 0.012 N·m and its lead is 0.006 m·rev⁻¹. What is the ideal axial force?",
         "steps": [
-          "代入 F = 2πτ/p：F = 2π × 0.012 N·m / 0.006 m。",
-          "計算 0.012/0.006 = 2，故 F = 4π N ≈ 12.57 N。"
+          "Substitute into F = 2πτ/p: F = 2π × 0.012 N·m / 0.006 m.",
+          "Calculate 0.012/0.006 = 2, so F = 4π N ≈ 12.57 N."
         ],
-        "answer": "理想軸向力約為 12.6 N；未計入摩擦等損失，亦非任何實機的性能宣稱。"
+        "answer": "The ideal axial force is approximately 12.6 N; losses such as friction are not included, and this is not a performance claim for any actual machine."
       }
     },
     {
-      "name": "落點筆回復彈簧的儲能模型",
+      "name": "Energy Storage Model for the Marking Pen Return Spring",
       "equation": "E = ½kδ²",
       "variables": [
-        { "symbol": "E", "meaning": "彈簧相對自然長度所儲存的彈性位能", "unit": "J" },
-        { "symbol": "k", "meaning": "線性彈簧剛度", "unit": "N·m⁻¹" },
-        { "symbol": "δ", "meaning": "彈簧相對自然長度的壓縮量", "unit": "m" }
+        {
+          "symbol": "E",
+          "meaning": "Elastic potential energy stored in the spring relative to its natural length",
+          "unit": "J"
+        },
+        {
+          "symbol": "k",
+          "meaning": "Linear spring stiffness",
+          "unit": "N·m⁻¹"
+        },
+        {
+          "symbol": "δ",
+          "meaning": "Spring compression relative to its natural length",
+          "unit": "m"
+        }
       ],
-      "assumptions": "適用於小變形範圍內近似線性的彈簧，且以自然長度為位能零點；不包含觸發桿、筆尖與摩擦的耗散，也不等於全部能量都傳至工作面。大變形、彈簧非線性或回升機構碰撞時須採更完整模型。",
+      "assumptions": "Applies to springs that are approximately linear within a small-deformation range, with the natural length taken as the zero of potential energy. Does not include dissipation from the trigger rod, pen tip, or friction, and does not mean that all the energy is transferred to the work surface. A more complete model is needed for large deformations, nonlinear springs, or impacts in the return mechanism.",
       "workedExample": {
-        "question": "假設概念落點筆的彈簧剛度為 80 N·m⁻¹，壓縮量為 0.010 m，儲存多少彈性位能？",
+        "question": "Suppose the spring stiffness of a conceptual marking pen is 80 N·m⁻¹ and its compression is 0.010 m. How much elastic potential energy is stored?",
         "steps": [
-          "代入 E = ½kδ²：E = 0.5 × 80 × (0.010)² J。",
-          "平方得 0.0001 m²，再計算 E = 40 × 0.0001 J = 0.004 J。"
+          "Substitute into E = ½kδ²: E = 0.5 × 80 × (0.010)² J.",
+          "Squaring gives 0.0001 m², then E = 40 × 0.0001 J = 0.004 J."
         ],
-        "answer": "彈簧儲存的彈性位能為 0.004 J；此自訂例子不代表實際落筆能量或標記能力。"
+        "answer": "The elastic potential energy stored in the spring is 0.004 J; this made-up example does not represent the actual energy or marking capability of a marking pen."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能用觀察說明距離設定盤轉動後，絲桿帶動滑靴沿直線導軌前進，滑靴碰到觸發桿後落點筆才會落下。",
-      "prerequisites": "能辨認直線、轉動、前後方向，並知道基準邊是量距離的起點。",
-      "lesson": "先沿基準底座前緣指出起點，再觀察設定盤轉動如何經齒輪帶動絲桿。追蹤滑靴沿導軌移動，並區分滑靴到位、觸發桿擺動與彈簧筆落下這三個先後事件。以橡皮擦作為安全標記面，討論若滑靴沒有碰到觸發桿，筆是否會自行落下。",
-      "activity": "用紙條畫出基準線和目標點，手動推動模型滑靴並記錄從起點到觸發位置的距離，再依序口述機構動作。",
-      "challenge": "指出導軌若容許滑靴左右晃動，為什麼即使前後距離相同，標記仍可能偏離預期位置。"
+      "level": "Elementary School",
+      "objective": "Can explain through observation that after the distance-setting dial is turned, the screw drives the slider forward along the linear guide rail, and the marking pen drops only after the slider contacts the trigger rod.",
+      "prerequisites": "Can identify linear motion, rotation, and forward and backward directions, and understand that the datum edge is the starting point for measuring distance.",
+      "lesson": "First point out the starting point along the front edge of the datum base, then observe how turning the setting dial drives the screw through the gears. Track the slider as it moves along the guide rail, and distinguish the three successive events: the slider reaching its position, the trigger rod pivoting, and the spring-loaded pen dropping. Use an eraser as a safe marking surface and discuss whether the pen would drop on its own if the slider did not contact the trigger rod.",
+      "activity": "Draw a datum line and target point on a strip of paper, manually push the model slider, and record the distance from the starting point to the trigger position. Then describe the mechanism's operation in sequence.",
+      "challenge": "Explain why, if the guide rail allows the slider to wobble from side to side, the mark may still deviate from the expected position even when the forward-backward distance is the same."
     },
     {
-      "level": "國中",
-      "objective": "能依絲桿導程與轉數比例計算理想滑靴位移，並以力與能量的直觀概念描述傳動及彈簧筆。",
-      "prerequisites": "具備長度單位換算、比例、圓周轉數與基本力和能量概念。",
-      "lesson": "把轉角換成轉數 n = θ/(2π)，再用 x = pn 理解每轉固定導程時位移與轉數成正比。用自訂導程和轉角代入絲桿位移公式，檢查答案是否具有長度單位。再比較轉動設定、滑靴平移與彈簧儲能，理解觸發桿只傳遞接觸動作而非距離感測或能量來源。",
-      "activity": "以兩個自訂導程值製作轉數—位移表，繪出簡單圖表，並標出基準位置與觸發位置。",
-      "challenge": "若轉角加倍而導程不變，預測位移如何改變；再說明間隙為何會使實際位移偏離理想比例。"
+      "level": "Middle School",
+      "objective": "Can calculate ideal slider displacement from the screw lead and number of revolutions, and use intuitive concepts of force and energy to describe the drive and spring-loaded pen.",
+      "prerequisites": "Knowledge of length-unit conversion, ratios, revolutions, and basic concepts of force and energy.",
+      "lesson": "Convert the rotation angle to revolutions using n = θ/(2π), then use x = pn to understand that when the lead per revolution is constant, displacement is proportional to the number of revolutions. Substitute a made-up lead and rotation angle into the screw displacement formula, and check that the answer has units of length. Then compare the dial rotation, slider translation, and spring energy storage to understand that the trigger rod transmits a contact action only; it is not a distance sensor or an energy source.",
+      "activity": "Create a revolutions–displacement table using two made-up lead values, draw a simple graph, and mark the datum and trigger positions.",
+      "challenge": "Predict how the displacement changes if the rotation angle doubles while the lead remains unchanged; then explain why backlash can cause the actual displacement to deviate from the ideal proportional relationship."
     },
     {
-      "level": "高中",
-      "objective": "能以代數推導絲桿位移式與理想軸向力式，並利用圖表解釋導程、轉矩及彈簧壓縮量的影響。",
-      "prerequisites": "熟悉弧度、角位移、功與功率的基本定義、平方關係及代數換算。",
-      "lesson": "由一圈轉動對應一個導程推導 x = pθ/(2π)，並用不同 p 或 θ 作圖比較位移斜率。再由理想功守恆 τΔθ = FΔx 推得 F = 2πτ/p，說明相同轉矩下較小導程對應較大的理想軸向力。對彈簧筆使用 E = ½kδ²，透過表格或曲線觀察壓縮量加倍時能量變為四倍。",
-      "activity": "建立一組自訂 p、θ、τ、k、δ 數據，逐項計算位移、理想軸向力與彈簧位能，並在圖上標示變數與單位。",
-      "challenge": "比較兩種導程的位移及理想力倍率，並指出為何不能只憑理想公式斷言實機準確度或落筆效果。"
+      "level": "High School",
+      "objective": "Can algebraically derive the screw displacement and ideal axial force equations, and use graphs to explain the effects of lead, torque, and spring compression.",
+      "prerequisites": "Familiarity with the basic definitions of radians, angular displacement, work, and power, as well as squared relationships and algebraic conversions.",
+      "lesson": "Derive x = pθ/(2π) from the fact that one revolution corresponds to one lead, and plot different values of p or θ to compare displacement slopes. Then derive F = 2πτ/p from conservation of ideal work, τΔθ = FΔx, and explain that for the same torque, a smaller lead corresponds to a greater ideal axial force. For the spring-loaded pen, use E = ½kδ² and observe in a table or graph that doubling the compression quadruples the energy.",
+      "activity": "Create a set of made-up values for p, θ, τ, k, and δ; calculate the displacement, ideal axial force, and spring potential energy for each, and label the variables and units on a graph.",
+      "challenge": "Compare the displacement and ideal force ratios for two leads, and explain why the ideal equations alone cannot establish the accuracy or marking performance of an actual machine."
     },
     {
-      "level": "大學",
-      "objective": "能以向量約束與微積分描述定位器的運動轉換，建立含摩擦、齒輪比及觸發事件的初階工程模型。",
-      "prerequisites": "具備微積分、向量運動學、靜力學、功與能量，以及常微分方程入門知識。",
-      "lesson": "將滑靴位移視為沿導軌方向的向量 x⃗ = x e⃗，並由絲桿轉角 θ(t) 得到速度 v = pω/(2π)，其中 ω = dθ/dt。對設定盤與絲桿之間加入齒輪比，明確區分盤角、絲桿角與滑靴位移。以含效率 η 的功率平衡近似實際力傳遞，並把觸發條件寫成滑靴位置到達門檻後才釋放筆；彈簧能量模型則需另計摩擦與碰撞耗散。",
-      "activity": "繪製從設定盤輸入到筆尖接觸的自由體圖及訊號／能量流程圖，並以數值積分模擬指定角速度下滑靴位置隨時間的變化。",
-      "challenge": "提出可辨識齒輪比、有效導程與摩擦損失的量測設計，並說明哪些參數可由位移—轉角資料估計。"
+      "level": "University",
+      "objective": "Can describe a positioner's motion conversion using vector constraints and calculus, and build an introductory engineering model that includes friction, gear ratio, and triggering events.",
+      "prerequisites": "Knowledge of calculus, vector kinematics, statics, work and energy, and introductory ordinary differential equations.",
+      "lesson": "Represent the slider displacement as a vector along the guide rail, x⃗ = x e⃗, and derive its velocity from the screw angle θ(t) as v = pω/(2π), where ω = dθ/dt. Include a gear ratio between the setting dial and screw, clearly distinguishing the dial angle, screw angle, and slider displacement. Approximate actual force transmission using a power balance that includes efficiency η, and express the trigger condition so that the pen is released only after the slider reaches a position threshold. The spring energy model must separately account for friction and impact dissipation.",
+      "activity": "Draw a free-body diagram and a signal/energy flow diagram from the setting dial input to pen-tip contact, and use numerical integration to simulate the slider position over time at a specified angular velocity.",
+      "challenge": "Propose a measurement design to identify the gear ratio, effective lead, and friction losses, and explain which parameters can be estimated from displacement–angle data."
     },
     {
-      "level": "研究所",
-      "objective": "能建構含間隙、摩擦及量測雜訊的定位器模型，以無因次參數與數值方法分析定位誤差和觸發可靠性。",
-      "prerequisites": "具備機械系統建模、數值分析、實驗設計、誤差傳播與基本控制或系統辨識知識。",
-      "lesson": "將位移以導程尺度 x/p、角度以 θ/(2π) 無因次化，並用齒隙與導程的比例刻畫回程間隙相對影響。建立含庫侖摩擦、彈性順從及觸發門檻的分段模型，分別處理滑動、接觸與筆尖回升階段。以數值積分或蒙地卡羅抽樣評估設定誤差、間隙和導軌側向偏差對落點散布的貢獻，避免把理想運動學等同實測精度。",
-      "activity": "對自訂的參數範圍執行敏感度掃描，繪製轉角—滑靴位移曲線及觸發位置殘差分布，並比較有無間隙補償的模型假設。",
-      "challenge": "設計一套由轉角、滑靴位置及觸發時刻觀測值辨識有效導程與死區的程序，並說明模型何時會因接觸遲滯而失效。"
+      "level": "Graduate School",
+      "objective": "Can construct a positioner model that includes backlash, friction, and measurement noise, and use dimensionless parameters and numerical methods to analyze positioning error and triggering reliability.",
+      "prerequisites": "Knowledge of mechanical system modeling, numerical analysis, experimental design, error propagation, and introductory control or system identification.",
+      "lesson": "Nondimensionalize displacement as x/p and angle as θ/(2π), and characterize the relative effect of backlash using the ratio of backlash to lead. Build a piecewise model that includes Coulomb friction, elastic compliance, and a trigger threshold, treating sliding, contact, and pen-tip retraction as separate stages. Use numerical integration or Monte Carlo sampling to assess the contributions of setting error, backlash, and lateral guide-rail deviation to marking-position scatter, avoiding the assumption that ideal kinematics equate to measured accuracy.",
+      "activity": "Run a sensitivity sweep over a made-up parameter range, plot the rotation angle–slider displacement curve and the distribution of trigger-position residuals, and compare model assumptions with and without backlash compensation.",
+      "challenge": "Design a procedure to identify the effective lead and dead zone from observed rotation angles, slider positions, and trigger times, and explain when the model may fail due to contact hysteresis."
     },
     {
-      "level": "博士",
-      "objective": "能界定可檢驗的研究問題，設計驗證機械設定—定位—觸發鏈的方法，並量化模型及量測的不確定度。",
-      "prerequisites": "具備機械量測、參數估計、不確定度分析與研究方法訓練；研究方向可依專長選擇精密機構、材料接觸或計量學。",
-      "lesson": "從可檢驗假說出發，例如齒隙、導軌側向間隙或觸發桿接觸遲滯是否主導落點偏差，而不預設單一主因。提出分層模型，將絲桿運動學、傳動損失、觸發事件與彈簧落筆分開驗證，並以校準後的位移與觸發時序資料估計參數。報告重複性、偏差、量測不確定度及模型殘差，交代自訂概念模型與任何實際裝置之間的界限。",
-      "activity": "設計具有重複試次與控制變因的驗證實驗，提出參考量測、資料擬合及不確定度預算，並用殘差檢查線性導程模型是否足以描述觀測結果。",
-      "challenge": "延伸研究可比較不同觸發接觸幾何、導軌約束或非線性彈簧模型對落點散布的影響，並提出可被反證的預測與後續實驗；此為多種可能方向之一，而非唯一學習或研究路徑。"
+      "level": "Doctoral Level",
+      "objective": "Can define a testable research question, design a method to validate the mechanical setting–positioning–triggering chain, and quantify model and measurement uncertainty.",
+      "prerequisites": "Training in mechanical metrology, parameter estimation, uncertainty analysis, and research methods; research areas can be selected according to specialization, such as precision mechanisms, material contact, or metrology.",
+      "lesson": "Start with testable hypotheses—for example, whether backlash, lateral guide clearance, or trigger-rod contact hysteresis dominates the landing-position error—rather than presuming a single primary cause. Propose a layered model that separately validates screw kinematics, transmission losses, trigger events, and spring-driven pen contact, and estimates parameters from calibrated displacement and trigger-timing data. Report repeatability, bias, measurement uncertainty, and model residuals, and clarify the limits of the custom conceptual model and its relationship to any real device.",
+      "activity": "Design a validation experiment with repeated trials and controlled variables. Propose reference measurements, data fitting, and an uncertainty budget, and use residual checks to determine whether the linear lead model adequately describes the observed results.",
+      "challenge": "Further research could compare how different trigger-contact geometries, guide constraints, or nonlinear spring models affect landing-position scatter, and propose falsifiable predictions and follow-up experiments. This is one of several possible directions, not the only path for learning or research."
     }
   ]
 }

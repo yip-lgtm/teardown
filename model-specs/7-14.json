@@ -1,15 +1,15 @@
 {
   "id": "7-14",
   "chapter": 7,
-  "chapterTitle": "個人機械",
-  "name": "人力飛船",
-  "detail": "以人力操作的氣囊式飛行器概念為主題，展示乘員踩踏機構如何驅動風箱壓縮、將空氣送入可撓式氣囊，再由導流口噴出形成反作用推力。模型聚焦於氣囊充放氣、傳動鏈及穩定承載關係，並非蒸汽機車或一般飛機的套版。",
-  "modelFamily": "人力氣囊飛行器概念工程模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Personal machines",
+  "name": "Human-Powered Airship",
+  "detail": "Focused on the concept of a human-operated, air-bag-type flying craft, this model shows how the occupant’s pedaling mechanism drives a bellows to compress air and deliver it into a flexible airbag, from which it is expelled through a directional outlet to produce reaction thrust. The model focuses on airbag inflation and deflation, the drive train, and stable load-bearing relationships; it is not a template based on a steam locomotive or a conventional airplane.",
+  "modelFamily": "Concept Engineering Model of a Human-Powered Airbag Flying Craft",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "frame",
-      "label": "承載骨架",
+      "label": "Load-Bearing Frame",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#8B7355",
-      "function": "縱向骨架承托乘員座、踩踏傳動機構與氣囊固定點，將操作時的載荷傳至整體結構。"
+      "function": "The longitudinal frame supports the occupant seat, pedaling drive mechanism, and airbag attachment points, transmitting operating loads to the overall structure."
     },
     {
       "id": "balloon",
-      "label": "主升力氣囊",
+      "label": "Main Lift Airbag",
       "geometry": "sphere",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#D9B7E8",
-      "function": "以可撓氣囊表示充氣容積；若充入低於周遭空氣密度的氣體，可提供浮力，但本概念未指定氣體來源或實際升空能力。"
+      "function": "A flexible airbag represents an inflated volume. If filled with a gas less dense than the surrounding air, it can provide buoyancy, but this concept does not specify the gas source or actual ability to become airborne."
     },
     {
       "id": "seat",
-      "label": "乘員座與踏位",
+      "label": "Occupant Seat and Footrests",
       "geometry": "panel",
       "position": [
         -0.45,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#C98245",
-      "function": "提供乘員坐姿支撐及腳部操作位置，使人體腿部輸出可施加至踩踏曲柄。"
+      "function": "Provides seated support and a position for operating the mechanism with the feet, allowing the occupant’s leg output to be applied to the pedaling crank."
     },
     {
       "id": "crank",
-      "label": "踩踏曲柄",
+      "label": "Pedaling Crank",
       "geometry": "rod",
       "position": [
         -0.25,
@@ -93,11 +93,11 @@
         0.7
       ],
       "color": "#B8C1C8",
-      "function": "將乘員往復踩踏轉為繞軸旋轉，並向傳動皮帶輸入機械功。"
+      "function": "Converts the occupant’s reciprocating pedaling motion into rotation about an axis and inputs mechanical work to the drive belt."
     },
     {
       "id": "belt",
-      "label": "傳動皮帶",
+      "label": "Drive Belt",
       "geometry": "belt",
       "position": [
         0.35,
@@ -115,11 +115,11 @@
         0.65
       ],
       "color": "#444B52",
-      "function": "連接踩踏曲柄與風箱驅動軸，傳遞旋轉動力；示意皮帶路徑而非特定傳動比。"
+      "function": "Connects the pedaling crank to the bellows drive shaft, transmitting rotational power; it illustrates the belt path rather than a specific transmission ratio."
     },
     {
       "id": "bellows",
-      "label": "往復風箱",
+      "label": "Reciprocating Bellows",
       "geometry": "box",
       "position": [
         0.88,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#D58B45",
-      "function": "由傳動軸帶動作往復容積變化，吸入並壓送空氣，提供氣囊充放氣的主動氣流。"
+      "function": "Driven by the drive shaft to produce a reciprocating change in volume, the bellows draws in and compresses air, providing the active airflow for inflating and deflating the airbag."
     },
     {
       "id": "duct",
-      "label": "氣囊連接導管",
+      "label": "Airbag Connection Duct",
       "geometry": "pipe",
       "position": [
         0.55,
@@ -159,11 +159,11 @@
         0.5
       ],
       "color": "#6CA6B8",
-      "function": "將風箱出口與氣囊底部連通，建立具有明確方向的加壓空氣通路。"
+      "function": "Connects the bellows outlet to the bottom of the airbag, establishing a pressurized airflow path with a defined direction."
     },
     {
       "id": "nozzle",
-      "label": "可控排氣噴口",
+      "label": "Controllable Exhaust Nozzle",
       "geometry": "cone",
       "position": [
         1.72,
@@ -181,29 +181,29 @@
         0
       ],
       "color": "#E56D4A",
-      "function": "作為氣囊排氣端的方向性出口；排出的氣流沿噴口方向形成反作用力，示意可能的水平推進，不代表已驗證的飛行性能。"
+      "function": "A directional outlet at the airbag exhaust. The discharged airflow produces a reaction force along the nozzle direction, illustrating possible horizontal propulsion; it does not represent verified flight performance."
     }
   ],
   "energyPath": [
-    "乘員腿部化學能經踩踏輸入曲柄，轉為旋轉機械能。",
-    "曲柄帶動傳動皮帶，將機械能傳至風箱驅動機構。",
-    "風箱往復改變內部容積，吸入環境空氣並在壓送行程提高其壓力。",
-    "加壓空氣沿連接導管進入主氣囊，使囊體膨脹；升力取決於囊內氣體密度及整機重量，不能由外形單獨保證。",
-    "開啟排氣噴口時，氣體向後排出，動量變化對飛船產生向前反作用力；若風箱直接供氣，推力將受人力功率與氣流量限制。"
+    "Chemical energy from the occupant’s leg muscles is input to the crank through pedaling and converted into rotational mechanical energy.",
+    "The crank drives the belt, transmitting mechanical energy to the bellows drive mechanism.",
+    "The bellows reciprocates to change its internal volume, drawing in ambient air and raising its pressure during the compression stroke.",
+    "Pressurized air flows through the connecting duct into the main airbag, causing it to expand; lift depends on the density of the gas inside the airbag and the total weight of the craft, and cannot be guaranteed by its shape alone.",
+    "When the exhaust nozzle is opened, gas is discharged rearward, and the change in momentum produces a forward reaction force on the airship. If the bellows supplies the air directly, thrust is limited by human power and airflow rate."
   ],
-  "principle": "這是人力驅動氣囊飛船的概念工程示意：乘員踩踏曲柄，皮帶傳動使風箱往復吸氣、壓氣；空氣經導管進入氣囊，增加囊體容積。只有當囊內氣體平均密度低於周遭空氣且浮力足以抵銷整機重量時，氣囊才可能提供淨升力。排氣時，噴口導引氣流向後，依動量守恆產生向前反作用力，但人力可提供的功率有限，且以普通空氣充囊並不會自動產生浮力。因此本模型說明的是可理解的能量與流體因果鏈，不宣稱此配置可實際載人飛行。",
+  "principle": "This is a conceptual engineering illustration of a human-powered airbag airship: the occupant pedals the crank, and the belt drive makes the bellows reciprocate to draw in and compress air; air enters the airbag through a duct, increasing its volume. The airbag can provide net lift only if the average density of the gas inside it is lower than that of the surrounding air and the buoyant force is sufficient to counteract the total weight of the craft. When the air is exhausted, the nozzle directs the airflow rearward, producing a forward reaction force according to conservation of momentum. However, the power a person can provide is limited, and filling the airbag with ordinary air does not automatically produce buoyancy. Therefore, this model illustrates an understandable chain of energy and fluid-flow cause and effect; it does not claim that this configuration can actually carry people in flight.",
   "animationStages": [
     {
-      "title": "踩踏輸入",
-      "explanation": "乘員對踏位施力，曲柄開始旋轉；此時機械能由人體輸入，傳動皮帶尚未完成整個送氣循環。",
+      "title": "Pedaling Input",
+      "explanation": "The occupant applies force to the footrests, and the crank begins to rotate. At this point, mechanical energy is being input by the person, and the drive belt has not yet completed a full air-delivery cycle.",
       "activeParts": [
         "seat",
         "crank"
       ]
     },
     {
-      "title": "傳動與風箱吸氣",
-      "explanation": "曲柄經皮帶帶動風箱機構，風箱容積擴大並從進氣側吸入環境空氣；示意氣流準備進入壓送行程。",
+      "title": "Drive Transmission and Bellows Intake",
+      "explanation": "The crank drives the bellows mechanism through the belt. The bellows expands and draws in ambient air through the intake side, illustrating airflow about to enter the compression stroke.",
       "activeParts": [
         "crank",
         "belt",
@@ -211,8 +211,8 @@
       ]
     },
     {
-      "title": "壓送與氣囊充氣",
-      "explanation": "風箱容積縮小，空氣沿導管流向主氣囊，氣囊局部膨脹；充入普通空氣本身不保證產生淨升力。",
+      "title": "Compression and Airbag Inflation",
+      "explanation": "The bellows volume decreases, and air flows through the duct toward the main airbag, causing part of the airbag to expand; filling it with ordinary air does not in itself guarantee net lift.",
       "activeParts": [
         "belt",
         "bellows",
@@ -221,8 +221,8 @@
       ]
     },
     {
-      "title": "定向排氣與反作用",
-      "explanation": "噴口打開，氣囊中的空氣向後排出，囊體回縮；噴流動量變化使整體得到向前反作用力，隨後回到踩踏循環。",
+      "title": "Directional Exhaust and Reaction",
+      "explanation": "The nozzle opens, and air in the airbag is discharged rearward as the airbag contracts. The change in jet momentum gives the craft an overall forward reaction force, after which the cycle returns to pedaling.",
       "activeParts": [
         "balloon",
         "nozzle",
@@ -309,170 +309,170 @@
     "nozzle"
   ],
   "learningObjectives": [
-    "說明人體踩踏如何經曲柄與皮帶把機械能傳至風箱。",
-    "依序指出風箱、導管、氣囊及噴口在吸氣、充氣與排氣階段的功能。",
-    "區分氣囊可能提供的浮力與定向排氣可能產生的反作用推力，並指出兩者各自成立的條件與限制。"
+    "Explain how the occupant’s pedaling transmits mechanical energy to the bellows through the crank and belt.",
+    "Identify in sequence the functions of the bellows, duct, airbag, and nozzle during the intake, inflation, and exhaust stages.",
+    "Distinguish between the possible buoyancy provided by the airbag and the possible reaction thrust produced by directional exhaust, and identify the conditions and limitations for each."
   ],
-  "studyQuestion": "若風箱只把周遭普通空氣送入氣囊，氣囊膨脹是否必然使飛船上升？若噴口改為朝前排氣，反作用推進方向又會如何改變？請分別用浮力條件與動量守恆說明。",
-  "caveat": "「人力飛船」在此依題目焦點以人力風箱、氣囊與排氣推進構成概念工程模型；並非對某一已證實可載人飛行的實物復原。氣囊氣體種類、壓力控制、閥件、結構強度、穩定控制與實際推力均未指定。普通空氣充入氣囊不會自然帶來淨升力，能否升空須由浮力、總重量及安全性計算驗證；模型動畫僅示意原理，不代表可行性能。",
+  "studyQuestion": "If the bellows only pumps ordinary surrounding air into the airbag, will inflating the airbag necessarily make the airship rise? If the nozzle is turned to exhaust forward instead, how will the direction of reaction propulsion change? Explain each using the conditions for buoyancy and conservation of momentum, respectively.",
+  "caveat": "Here, “Human-Powered Airship” refers, in accordance with the topic’s focus, to a conceptual engineering model consisting of a human-powered bellows, an airbag, and exhaust propulsion; it is not a reconstruction of a specific object proven capable of carrying people in flight. The type of gas in the airbag, pressure control, valves, structural strength, stability control, and actual thrust are not specified. Filling the airbag with ordinary air does not naturally produce net lift. Whether it can become airborne must be verified by calculations of buoyancy, total weight, and safety. The model animation illustrates the principle only and does not represent viable performance.",
   "mathCourse": {
     "id": "7-14",
-    "title": "人力飛船",
+    "title": "Human-Powered Airship",
     "equations": [
       {
-        "name": "氣囊的淨浮力（阿基米德原理）",
+        "name": "Net buoyant force on the gas envelope (Archimedes’ principle)",
         "equation": "F_net = (ρ_air − ρ_gas) V g − m_frame g",
         "variables": [
           {
             "symbol": "F_net",
-            "meaning": "浮力扣除骨架等未計入氣體的重量後的垂直合力；正值表示有向上合力",
+            "meaning": "The vertical resultant after subtracting the weight of the frame and other components not included in the gas mass from the buoyant force; a positive value indicates a net upward force.",
             "unit": "N"
           },
           {
             "symbol": "ρ_air",
-            "meaning": "周遭空氣密度",
+            "meaning": "Density of the surrounding air",
             "unit": "kg/m³"
           },
           {
             "symbol": "ρ_gas",
-            "meaning": "氣囊內氣體平均密度",
+            "meaning": "Average density of the gas inside the envelope",
             "unit": "kg/m³"
           },
           {
             "symbol": "V",
-            "meaning": "氣囊排開周遭空氣的體積",
+            "meaning": "Volume of surrounding air displaced by the envelope",
             "unit": "m³"
           },
           {
             "symbol": "m_frame",
-            "meaning": "此簡化式中另行計入的整機其餘部分質量（不含囊內氣體）",
+            "meaning": "Mass of the remaining parts of the complete vehicle included separately in this simplified expression (excluding the gas inside the envelope)",
             "unit": "kg"
           }
         ],
-        "assumptions": "假設氣囊外部空氣密度均勻、氣囊內氣體可用單一平均密度表示，且忽略繩索、乘員、囊皮等未列質量時，式中 m_frame 必須包含它們；若密度分層、氣囊變形顯著或存在垂直加速度，須改用積分浮力與完整質量／運動模型。普通空氣充囊時兩種氣體密度近似相同，不能僅由體積變大推論可升空。",
+        "assumptions": "Assuming the air density outside the envelope is uniform, the gas inside can be represented by a single average density, and unlisted masses such as ropes, occupants, and envelope material are ignored, m_frame in the expression must include them. If the density is stratified, the envelope deforms significantly, or there is vertical acceleration, use an integrated buoyancy calculation and a complete mass/motion model. When the envelope is filled with ordinary air, the densities of the two gases are approximately equal; a larger volume alone does not imply that it can rise.",
         "workedExample": {
-          "question": "僅作自訂教學算例：假設氣囊體積 V = 2.0 m³、周遭空氣密度 ρ_air = 1.20 kg/m³、囊內氣體密度 ρ_gas = 0.90 kg/m³、其餘總質量 m_frame = 0.40 kg，取 g = 9.8 m/s²，求簡化淨垂直力。",
+          "question": "A custom teaching example only: assume an envelope volume V = 2.0 m³, surrounding air density ρ_air = 1.20 kg/m³, gas density inside the envelope ρ_gas = 0.90 kg/m³, and a total mass of m_frame = 0.40 kg for the remaining components. Take g = 9.8 m/s² and find the simplified net vertical force.",
           "steps": [
-            "密度差為 1.20 − 0.90 = 0.30 kg/m³；排開空氣與囊內氣體的質量差為 0.30 × 2.0 = 0.60 kg。",
-            "代入 F_net = (0.60 − 0.40) × 9.8 = 1.96 N。"
+            "The density difference is 1.20 − 0.90 = 0.30 kg/m³; the difference between the mass of displaced air and the gas inside the envelope is 0.30 × 2.0 = 0.60 kg.",
+            "Substitute into F_net = (0.60 − 0.40) × 9.8 = 1.96 N."
           ],
-          "answer": "簡化模型的淨垂直力為 1.96 N 向上；此自訂數值不代表任何實機性能，且若未計入其他載荷則不能作升空結論。"
+          "answer": "The simplified model gives a net vertical force of 1.96 N upward. These custom values do not represent the performance of any actual vehicle, and they cannot establish that it can rise if other loads have not been included."
         }
       },
       {
-        "name": "噴流動量造成的反作用推力",
+        "name": "Reaction thrust due to jet momentum",
         "equation": "F_thrust ≈ ṁ (v_out − v_in)",
         "variables": [
           {
             "symbol": "F_thrust",
-            "meaning": "沿噴流軸線的反作用推力大小（方向與噴流動量增加方向相反）",
+            "meaning": "Magnitude of the reaction thrust along the jet axis (opposite the direction of the increase in jet momentum)",
             "unit": "N"
           },
           {
             "symbol": "ṁ",
-            "meaning": "排出氣體的質量流率",
+            "meaning": "Mass flow rate of the discharged gas",
             "unit": "kg/s"
           },
           {
             "symbol": "v_out",
-            "meaning": "氣體離開噴口時沿噴流軸線的速度",
+            "meaning": "Velocity of the gas along the jet axis as it exits the nozzle",
             "unit": "m/s"
           },
           {
             "symbol": "v_in",
-            "meaning": "進入控制體時氣體沿同一軸線的速度",
+            "meaning": "Velocity of the gas along the same axis as it enters the control volume",
             "unit": "m/s"
           }
         ],
-        "assumptions": "這是穩態、單一方向的一維動量流率近似，假設進出口壓力推力項可忽略（例如出口近似環境壓力）、流率近似固定且其他方向動量可忽略；瞬態放氣、顯著壓差、洩漏或非均勻速度剖面須加入控制體動量方程及壓力項。它只描述推力原理，不表示概念模型具備足夠推力或飛行能力。",
+        "assumptions": "This is a steady, one-dimensional approximation of momentum flow in a single direction. It assumes that inlet and outlet pressure-thrust terms can be neglected (for example, when the outlet pressure is approximately ambient pressure), the flow rate is approximately constant, and momentum in other directions is negligible. Transient discharge, significant pressure differences, leakage, or a nonuniform velocity profile require the control-volume momentum equation and pressure terms. This describes the principle of thrust only; it does not imply that the conceptual model has sufficient thrust or flight capability.",
         "workedExample": {
-          "question": "自訂算例中，空氣由朝後噴口排出，ṁ = 0.015 kg/s，沿噴流方向的入口速度 v_in = 0 m/s、出口速度 v_out = 8.0 m/s。求一維近似推力大小及方向。",
+          "question": "In a custom example, air is discharged through a rear-facing nozzle, with ṁ = 0.015 kg/s, inlet velocity along the jet direction v_in = 0 m/s, and outlet velocity v_out = 8.0 m/s. Find the approximate one-dimensional thrust magnitude and direction.",
           "steps": [
-            "速度改變為 8.0 − 0 = 8.0 m/s。",
-            "動量流率大小為 0.015 × 8.0 = 0.12 kg·m/s² = 0.12 N；反作用方向與噴流相反。"
+            "The velocity change is 8.0 − 0 = 8.0 m/s.",
+            "The magnitude of the momentum flow rate is 0.015 × 8.0 = 0.12 kg·m/s² = 0.12 N; the reaction is in the opposite direction to the jet."
           ],
-          "answer": "近似推力為 0.12 N，方向朝前（與朝後噴流相反）；數值僅為自訂算例。"
+          "answer": "The approximate thrust is 0.12 N, directed forward (opposite the rearward jet); this value is from a custom example only."
         }
       },
       {
-        "name": "踩踏曲柄的旋轉機械功率",
+        "name": "Rotational mechanical power from pedaling the crank",
         "equation": "P_mech = τ ω",
         "variables": [
           {
             "symbol": "P_mech",
-            "meaning": "曲柄軸輸入的瞬時機械功率",
+            "meaning": "Instantaneous mechanical power input at the crankshaft",
             "unit": "W"
           },
           {
             "symbol": "τ",
-            "meaning": "曲柄軸所受扭矩",
+            "meaning": "Torque on the crankshaft",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "曲柄角速度",
+            "meaning": "Crank angular velocity",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "假設扭矩與角速度取同一時刻、同一旋轉軸，且扭矩方向與角速度方向一致；若扭矩隨曲柄角度週期變化，須對 P( t ) = τ( t )ω( t ) 取時間平均，並考慮皮帶滑動、軸承損失與風箱壓縮損失後，輸送至風箱的功率會低於曲柄輸入功率。此式不指定實際傳動比或人力輸出。",
+        "assumptions": "Assume that torque and angular velocity are taken at the same instant and about the same axis of rotation, and that their directions are aligned. If torque varies periodically with crank angle, take the time average of P( t ) = τ( t )ω( t ). After accounting for belt slip, bearing losses, and bellows compression losses, the power delivered to the bellows will be lower than the crank input power. This expression does not specify an actual transmission ratio or human power output.",
         "workedExample": {
-          "question": "自訂教學算例：曲柄軸扭矩 τ = 2.4 N·m，角速度 ω = 3.0 rad/s，求該瞬間曲柄輸入功率。",
+          "question": "Custom teaching example: crankshaft torque τ = 2.4 N·m and angular velocity ω = 3.0 rad/s. Find the crank input power at that instant.",
           "steps": [
-            "使用 P_mech = τω，將同軸扭矩與角速度相乘。",
-            "P_mech = 2.4 × 3.0 = 7.2 N·m·rad/s；弧度為無因次，因此單位為 W。"
+            "Use P_mech = τω, multiplying the torque and angular velocity about the same axis.",
+            "P_mech = 2.4 × 3.0 = 7.2 N·m·rad/s; radians are dimensionless, so the unit is W."
           ],
-          "answer": "瞬時曲柄輸入功率為 7.2 W；這是自訂示例，不是特定乘員或設備的性能資料。"
+          "answer": "The instantaneous crank input power is 7.2 W; this is a custom example, not performance data for a specific occupant or device."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能沿著乘員座、踩踏曲柄、傳動皮帶、往復風箱、導管、主升力氣囊與排氣噴口指出能量和空氣移動的順序。",
-        "prerequisites": "知道踩踏會讓曲柄轉動，也能觀察氣球充氣或放氣時形狀改變。",
-        "lesson": "先觀察曲柄轉動如何帶動皮帶，再看風箱吸氣和壓送空氣。導管把空氣送往氣囊，噴口則讓空氣朝某方向排出。氣囊變大不一定會上升，因為還要比較氣體和周遭空氣的密度及整體重量。",
-        "activity": "用紙卡標出模型各零件，依序演示踩踏、風箱壓縮、氣囊充氣與噴口排氣，並用箭頭畫出空氣方向和反作用方向。",
-        "challenge": "如果噴口朝另一側排氣，請用箭頭表示噴流方向與飛船受到的反作用方向，並說明兩者相反。"
+        "level": "Elementary School",
+        "objective": "Can identify the sequence of energy transfer and air movement through the occupant’s seat, crank, drive belt, reciprocating bellows, duct, main lift envelope, and exhaust nozzle.",
+        "prerequisites": "Knows that pedaling turns the crank and can observe how a balloon changes shape as it is inflated or deflated.",
+        "lesson": "First observe how the rotating crank drives the belt, then watch the bellows draw in and push out air. The duct carries air to the envelope, while the nozzle directs air out in a particular direction. An expanding envelope does not necessarily rise, because the density of the gas must be compared with that of the surrounding air, as well as the total weight.",
+        "activity": "Label each part of the model with paper cards, demonstrate pedaling, bellows compression, envelope inflation, and nozzle exhaust in sequence, and draw arrows showing the directions of air flow and reaction.",
+        "challenge": "If the nozzle exhausts in the opposite direction, use arrows to show the jet direction and the direction of the reaction force on the airship, and explain that they are opposite."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與數值代入解釋簡化淨浮力、噴流推力和曲柄功率如何分別受密度差、質量流率與扭矩影響。",
-        "prerequisites": "能換算常見 SI 單位，理解力、質量、速度和功率的基本意義，並能進行比例計算。",
-        "lesson": "使用 F_net = (ρ_air − ρ_gas)Vg − m_frame g 估算簡化浮力餘量，理解密度差為零時氣囊本身沒有淨浮力。使用 F_thrust ≈ ṁ(v_out − v_in) 比較排氣速度或流率改變造成的推力差異。曲柄功率 P_mech = τω 將踩踏轉矩與轉速連起來，但傳動損失會使風箱可用功率下降。",
-        "activity": "對三組自訂密度、體積、流率或曲柄扭矩資料逐項代入公式，記錄計算結果、單位，並比較哪些改變使結果增大或減小。",
-        "challenge": "試算普通空氣進入氣囊且內外密度相同的理想情況，判斷即使氣囊膨脹，浮力項是否足以抵銷其他質量。"
+        "level": "Middle School",
+        "objective": "Can explain using ratios and numerical substitution how simplified net buoyancy, jet thrust, and crank power are affected by density difference, mass flow rate, and torque, respectively.",
+        "prerequisites": "Can convert common SI units, understand the basic meanings of force, mass, velocity, and power, and perform ratio calculations.",
+        "lesson": "Use F_net = (ρ_air − ρ_gas)Vg − m_frame g to estimate the simplified buoyancy margin, and understand that when the density difference is zero, the envelope itself has no net buoyancy. Use F_thrust ≈ ṁ(v_out − v_in) to compare the change in thrust caused by changes in exhaust velocity or flow rate. Crank power P_mech = τω relates pedaling torque to rotational speed, but transmission losses reduce the power available to the bellows.",
+        "activity": "Substitute three sets of custom density, volume, flow-rate, or crank-torque data into the formulas, record the results and units, and compare which changes increase or decrease the results.",
+        "challenge": "Calculate the ideal case in which ordinary air enters the envelope and the inside and outside densities are equal. Determine whether the buoyancy term can offset the other masses even when the envelope expands."
       },
       {
-        "level": "高中",
-        "objective": "能以代數整理三個模型、繪製變數關係圖，並辨別淨浮力、排氣反作用與傳動功率所描述的不同物理量。",
-        "prerequisites": "熟悉一次函數圖表、代數移項、向量方向、牛頓定律及質量流率的基本概念。",
-        "lesson": "將淨浮力式整理成達到靜態平衡所需的密度差條件，並繪出 F_net 隨 V 或 ρ_gas 改變的直線圖。把噴流推力視為動量每秒改變，利用符號方向判斷噴口轉向時反作用方向如何變化。以 P = τω 比較不同轉速與扭矩組合，並指出相同功率不代表風箱流量或噴口推力必然相同。",
-        "activity": "建立一張參數表，以電子試算表畫出淨力對氣囊體積、推力對質量流率、曲柄功率對角速度的關係圖，標示每張圖的固定條件。",
-        "challenge": "在保持曲柄功率固定的理想比較中，推論提高角速度對扭矩的要求如何變化，並說明為何不能只憑此推論整機推進能力。"
+        "level": "High School",
+        "objective": "Can rearrange the three models algebraically, plot relationships between variables, and distinguish the different physical quantities described by net buoyancy, exhaust reaction, and transmission power.",
+        "prerequisites": "Familiar with linear-function graphs, algebraic rearrangement, vector direction, Newton’s laws, and the basic concept of mass flow rate.",
+        "lesson": "Rearrange the net buoyancy equation to find the density-difference condition required for static equilibrium, and plot F_net as a straight-line graph against V or ρ_gas. Treat jet thrust as the rate of change of momentum per second, and use sign conventions to determine how the reaction direction changes when the nozzle is turned. Use P = τω to compare different combinations of rotational speed and torque, and note that equal power does not necessarily mean equal bellows flow rate or nozzle thrust.",
+        "activity": "Create a parameter table and use a spreadsheet to plot net force against envelope volume, thrust against mass flow rate, and crank power against angular velocity. Label the fixed conditions for each plot.",
+        "challenge": "For an ideal comparison at constant crank power, infer how the torque requirement changes as angular velocity increases, and explain why this alone cannot be used to infer the propulsion capability of the complete vehicle."
       },
       {
-        "level": "大學",
-        "objective": "能以向量動量平衡、旋轉功率關係與浮力積分建立人力踩踏至氣囊及噴流的工程模型，並說明能量與動量帳目。",
-        "prerequisites": "具備微積分、向量力學、控制體質量守恆與基礎流體力學知識。",
-        "lesson": "由曲柄角速度與扭矩的內積推廣瞬時功率，再沿皮帶和風箱加入效率與週期性負載。對噴口建立控制體動量方程，說明一維定常近似何時可化為質量流率乘速度差，何時必須加入壓力項。對氣囊以浮力積分與完整載荷平衡描述升力餘量，且不把充入普通空氣等同於產生淨升力。",
-        "activity": "繪製曲柄—皮帶—風箱—導管—氣囊—噴口的能量流圖，選用明確標記為教學假設的效率和流量資料，計算各段功率並標出主要損失。",
-        "challenge": "構造包含週期性風箱流量和噴口壓差的控制體模型，指出哪些量需量測才能判斷簡化推力式的適用程度。"
+        "level": "University",
+        "objective": "Can build an engineering model linking human pedaling to the envelope and jet using vector momentum balance, rotational power relations, and integrated buoyancy, and explain the energy and momentum accounting.",
+        "prerequisites": "Knowledge of calculus, vector mechanics, control-volume mass conservation, and basic fluid mechanics.",
+        "lesson": "Generalize instantaneous power from the dot product of crank angular velocity and torque, then account for efficiency and periodic loading along the belt and bellows. Formulate a control-volume momentum equation for the nozzle, explain when the one-dimensional steady approximation reduces to mass flow rate multiplied by velocity difference, and when pressure terms must be included. Describe the lift margin of the envelope using an integrated buoyancy calculation and a complete load balance, and do not equate filling it with ordinary air to producing net lift.",
+        "activity": "Draw an energy-flow diagram for the crank–belt–bellows–duct–envelope–nozzle system. Use efficiency and flow-rate data clearly labeled as teaching assumptions, calculate the power at each stage, and identify the main losses.",
+        "challenge": "Construct a control-volume model that includes periodic bellows flow and nozzle pressure differences, and identify which quantities must be measured to determine the applicability of the simplified thrust equation."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法與系統辨識檢視風箱脈動、可撓氣囊和噴流相互耦合時簡化模型的適用範圍。",
-        "prerequisites": "具備流體力學、量綱分析、常微分方程、數值計算與實驗資料處理基礎。",
-        "lesson": "選定特徵長度、速度、密度及週期尺度，評估雷諾數、史特勞哈數等無因次量，以判斷黏性與非定常效應是否可忽略。以集中參數或流固耦合數值模型描述風箱容積變化、導管壓降和氣囊柔順性，並檢查質量、動量與能量守恆。透過輸入曲柄扭矩、輸出流量及壓力的同步資料辨識效率與等效參數，同時報告模型誤差。",
-        "activity": "設計一組低風險桌上型風箱測試的模擬資料流程，對曲柄角度、壓力與體積流率進行相位同步、參數擬合及殘差分析。",
-        "challenge": "比較定常噴流近似與含週期項的控制體模型，提出可觀測的判別量，並分析參數相關性是否使系統無法唯一辨識。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to examine the applicability of simplified models when bellows pulsation, a flexible envelope, and a jet interact.",
+        "prerequisites": "Background in fluid mechanics, dimensional analysis, ordinary differential equations, numerical computation, and experimental data processing.",
+        "lesson": "Select characteristic length, velocity, density, and time-period scales, and evaluate dimensionless quantities such as the Reynolds and Strouhal numbers to determine whether viscous and unsteady effects can be neglected. Use a lumped-parameter or fluid–structure interaction numerical model to describe changes in bellows volume, duct pressure drop, and envelope compliance, and check conservation of mass, momentum, and energy. Identify efficiencies and equivalent parameters from synchronized data for crank input torque, output flow rate, and pressure, while also reporting model error.",
+        "activity": "Design a simulated data workflow for a low-risk benchtop bellows test, synchronizing crank angle, pressure, and volumetric flow rate by phase, then fitting parameters and analyzing residuals.",
+        "challenge": "Compare the steady jet approximation with a control-volume model that includes periodic terms. Propose observable quantities for distinguishing between them, and analyze whether parameter correlations prevent unique identification of the system."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證的研究問題，建立適配研究範圍的多物理模型與實驗設計，並量化不確定度及模型外推限制。",
-        "prerequisites": "具備進階流固耦合或機械系統建模經驗，能規劃量測、辨識參數並評估不確定度；可依研究興趣選擇專門方向。",
-        "lesson": "研究可撓氣囊幾何、風箱週期流與噴口動量交換之間的耦合如何改變瞬時和週期平均推力，或探討傳動負載如何回饋至曲柄運動。模型可採高保真數值模擬、降階模型或資料驅動辨識，應透過獨立資料或尺度分析驗證，避免將概念模型誤述為可載人飛行裝置。研究結論須呈現感測器校正、重複性、參數不確定度、結構安全限制及可推廣範圍。",
-        "activity": "撰寫一頁研究計畫，列出可檢驗假說、控制變因、非臨床且非載人之安全測試配置、所需感測器、驗證資料及不確定度傳播方法。",
-        "challenge": "比較兩種互補研究方向，例如氣囊形變造成的非定常浮力估計與脈動噴流推力辨識，提出可區分模型預測的實驗觀測量，並說明結果如何修正模型而非宣稱單一最佳設計。"
+        "level": "Doctoral Level",
+        "objective": "Formulate verifiable research questions, develop multiphysics models and experimental designs suited to the scope of the research, and quantify uncertainty and limitations on model extrapolation.",
+        "prerequisites": "Have experience in advanced fluid–structure interaction or mechanical systems modeling, and be able to plan measurements, identify parameters, and assess uncertainty; select a specialized area based on research interests.",
+        "lesson": "Investigate how the coupling among flexible airbag geometry, periodic bellows flow, and nozzle momentum exchange changes instantaneous and cycle-averaged thrust, or explore how transmission loads feed back into crank motion. Models may use high-fidelity numerical simulation, reduced-order models, or data-driven identification, and should be validated using independent data or scaling analysis. Avoid misrepresenting a conceptual model as a human-carrying flight device. Research conclusions must report sensor calibration, repeatability, parameter uncertainty, structural safety limits, and the scope of generalizability.",
+        "activity": "Write a one-page research plan listing testable hypotheses, controlled variables, a safe non-clinical and uncrewed test setup, required sensors, validation data, and a method for propagating uncertainty.",
+        "challenge": "Compare two complementary research directions, such as estimating unsteady buoyancy caused by airbag deformation and identifying pulsed-jet thrust. Propose experimental observables that distinguish between model predictions, and explain how the results would refine the model rather than claim a single optimal design."
       }
     ]
   }

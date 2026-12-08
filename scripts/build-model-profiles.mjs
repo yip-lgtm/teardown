@@ -7,7 +7,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const specDir = resolve(root, 'model-specs');
 const publicDir = resolve(root, 'public/model-specs');
 const courseDir = resolve(root, 'math-courses');
-const courseLevels = ['小學', '國中', '高中', '大學', '研究所', '博士'];
+const courseLevels = ['Elementary School', 'Middle School', 'High School', 'University', 'Graduate School', 'Doctoral Level'];
 const expected = chapters.flatMap(chapter => chapter.items.map(([name], index) => ({
   id: `${chapter.id}-${index + 1}`,
   chapter: chapter.id,
@@ -47,8 +47,8 @@ for (const topic of expected) {
   if (!Array.isArray(profile.learningObjectives) || profile.learningObjectives.length !== 3 || profile.learningObjectives.some(goal => !goal?.trim())) errors.push(`${topic.id}: expected 3 non-empty learning objectives`);
   if (profile.profilePath && profile.profilePath !== path) errors.push(`${topic.id}: profilePath does not match its source file`);
   const requiresSafetySchematic = topic.chapter === 6 || topic.id === '8-6';
-  if (requiresSafetySchematic && profile.designStatus !== '安全示意模型') errors.push(`${topic.id}: sensitive topics require the safety schematic status`);
-  if (!requiresSafetySchematic && !['機械原理模型', '概念工程模型'].includes(profile.designStatus)) errors.push(`${topic.id}: unexpected design status`);
+  if (requiresSafetySchematic && profile.designStatus !== 'Safety Schematic Model') errors.push(`${topic.id}: sensitive topics require the safety schematic status`);
+  if (!requiresSafetySchematic && !['Mechanical Principles Model', 'Conceptual Engineering Model'].includes(profile.designStatus)) errors.push(`${topic.id}: unexpected design status`);
   let course;
   try {
     course = JSON.parse(readFileSync(resolve(courseDir, `${topic.id}.json`), 'utf8'));

@@ -1,116 +1,176 @@
 {
   "id": "1-11",
-  "title": "自動化連線加工機",
+  "title": "Automated Transfer Machining Machine",
   "equations": [
     {
-      "name": "單工位循環時間與理想產出率",
-      "equation": "T_c = t_f + t_p + t_m + t_r；Q = 1 / T_c",
+      "name": "Single-Station Cycle Time and Ideal Output Rate",
+      "equation": "T_c = t_f + t_p + t_m + t_r;Q = 1 / T_c",
       "variables": [
-        { "symbol": "T_c", "meaning": "單件在此工位完成一次循環的時間", "unit": "s" },
-        { "symbol": "t_f", "meaning": "輸送工件至工位並停止的時間", "unit": "s" },
-        { "symbol": "t_p", "meaning": "到位確認及夾具夾緊所需時間", "unit": "s" },
-        { "symbol": "t_m", "meaning": "主軸切削加工時間", "unit": "s" },
-        { "symbol": "t_r", "meaning": "退刀、鬆夾及準備再輸送的時間", "unit": "s" },
-        { "symbol": "Q", "meaning": "此工位理想平均產出率", "unit": "s⁻¹" }
+        {
+          "symbol": "T_c",
+          "meaning": "Time for one part to complete one cycle at this station",
+          "unit": "s"
+        },
+        {
+          "symbol": "t_f",
+          "meaning": "Time to convey a workpiece to the station and stop it",
+          "unit": "s"
+        },
+        {
+          "symbol": "t_p",
+          "meaning": "Time required to confirm positioning and clamp the fixture",
+          "unit": "s"
+        },
+        {
+          "symbol": "t_m",
+          "meaning": "Spindle cutting time",
+          "unit": "s"
+        },
+        {
+          "symbol": "t_r",
+          "meaning": "Time for tool retraction, unclamping, and preparation for the next transfer",
+          "unit": "s"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "Ideal average output rate of this station",
+          "unit": "s⁻¹"
+        }
       ],
-      "assumptions": "假設四段時間依序發生且每循環只處理一件，忽略故障、等待、廢品及工序間緩衝；若動作重疊、上游缺料或下游阻塞，實際產出率不等於此理想值。",
+      "assumptions": "Assume the four time intervals occur sequentially and only one part is processed per cycle. Ignore breakdowns, waiting, rejects, and buffers between operations. If actions overlap, the upstream station runs out of parts, or the downstream station is blocked, the actual output rate will not equal this ideal value.",
       "workedExample": {
-        "question": "教學假設某工位輸送停止前耗時 3.0 s，確認與夾緊 1.5 s，切削 8.0 s，退刀鬆夾 2.5 s。求循環時間與理想產出率。",
+        "question": "For this instructional example, assume a station takes 3.0 s to stop the transfer, 1.5 s to confirm positioning and clamp, 8.0 s to cut, and 2.5 s to retract the tool and unclamp. Find the cycle time and ideal output rate.",
         "steps": [
-          "依序相加：T_c = 3.0 + 1.5 + 8.0 + 2.5 = 15.0 s。",
-          "計算產出率：Q = 1 / 15.0 s = 0.0667 s⁻¹；換算為每分鐘 0.0667 × 60 = 4.00 件/min。"
+          "Add the times in sequence: T_c = 3.0 + 1.5 + 8.0 + 2.5 = 15.0 s.",
+          "Calculate the output rate: Q = 1 / 15.0 s = 0.0667 s⁻¹; converted to a per-minute rate, 0.0667 × 60 = 4.00 parts/min."
         ],
-        "answer": "理想循環時間為 15.0 s，理想產出率約為 0.0667 件/s，即 4.00 件/min。"
+        "answer": "The ideal cycle time is 15.0 s, and the ideal output rate is approximately 0.0667 parts/s, or 4.00 parts/min."
       }
     },
     {
-      "name": "主軸旋轉機械功率",
-      "equation": "P_rot = τω；ω = 2πn / 60",
+      "name": "Rotational Mechanical Power of the Spindle",
+      "equation": "P_rot = τω;ω = 2πn / 60",
       "variables": [
-        { "symbol": "P_rot", "meaning": "主軸傳遞的旋轉機械功率", "unit": "W" },
-        { "symbol": "τ", "meaning": "主軸扭矩", "unit": "N·m" },
-        { "symbol": "ω", "meaning": "主軸角速度", "unit": "rad/s" },
-        { "symbol": "n", "meaning": "主軸轉速", "unit": "r/min" }
+        {
+          "symbol": "P_rot",
+          "meaning": "Rotational mechanical power transmitted by the spindle",
+          "unit": "W"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "Spindle torque",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Spindle angular velocity",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "n",
+          "meaning": "Spindle rotational speed",
+          "unit": "r/min"
+        }
       ],
-      "assumptions": "假設轉速與扭矩在所考察時間內近似穩定，功率指軸端機械功率；不等同電動機輸入電功率，若存在加速、傳動損失或扭矩脈動，需另行納入。",
+      "assumptions": "Assume that rotational speed and torque are approximately constant during the period considered. Power refers to mechanical power at the shaft; it is not the same as the electric input power to the motor. Acceleration, transmission losses, or torque pulsations must be accounted for separately if present.",
       "workedExample": {
-        "question": "以教學假設的主軸扭矩 0.40 N·m、轉速 900 r/min，估算軸端旋轉功率。",
+        "question": "Using the assumed spindle torque of 0.40 N·m and rotational speed of 900 r/min, estimate the rotational power at the shaft.",
         "steps": [
-          "換算角速度：ω = 2π × 900 / 60 = 30π ≈ 94.25 rad/s。",
-          "代入功率式：P_rot = 0.40 × 94.25 ≈ 37.7 W。"
+          "Convert to angular velocity: ω = 2π × 900 / 60 = 30π ≈ 94.25 rad/s.",
+          "Substitute into the power equation: P_rot = 0.40 × 94.25 ≈ 37.7 W."
         ],
-        "answer": "估算的軸端旋轉機械功率約為 37.7 W；此為假設數值的計算示例，不代表特定設備性能。"
+        "answer": "The estimated rotational mechanical power at the shaft is approximately 37.7 W. This is a calculation example using assumed values and does not represent the performance of any specific equipment."
       }
     },
     {
-      "name": "切削接觸的機械功率",
-      "equation": "P_cut = F_t v_c；v_c = ωr",
+      "name": "Mechanical Power at the Cutting Contact",
+      "equation": "P_cut = F_t v_c;v_c = ωr",
       "variables": [
-        { "symbol": "P_cut", "meaning": "切削方向上傳遞至加工接觸的機械功率", "unit": "W" },
-        { "symbol": "F_t", "meaning": "切削力在刀具切向速度方向的分量", "unit": "N" },
-        { "symbol": "v_c", "meaning": "刀具接觸處的切向速度", "unit": "m/s" },
-        { "symbol": "ω", "meaning": "刀具角速度", "unit": "rad/s" },
-        { "symbol": "r", "meaning": "所取接觸位置至旋轉軸的半徑", "unit": "m" }
+        {
+          "symbol": "P_cut",
+          "meaning": "Mechanical power transmitted in the cutting direction to the machining contact",
+          "unit": "W"
+        },
+        {
+          "symbol": "F_t",
+          "meaning": "Component of the cutting force in the direction of the tool's tangential velocity",
+          "unit": "N"
+        },
+        {
+          "symbol": "v_c",
+          "meaning": "Tangential velocity at the tool contact point",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Tool angular velocity",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Radius from the selected contact point to the axis of rotation",
+          "unit": "m"
+        }
       ],
-      "assumptions": "假設考察瞬間的切向力與速度可定義，且刀具作剛體旋轉；式子僅估算切向機械功率，不含其他力方向、摩擦發熱、切屑變形及傳動損失。概念模型未提供實際刀具、材料或加工條件，不能據此推定真機切削參數。",
+      "assumptions": "Assume the tangential force and velocity at the instant considered can be defined and that the tool rotates as a rigid body. The equation estimates tangential mechanical power only; it excludes other force directions, frictional heating, chip deformation, and transmission losses. The conceptual model does not specify an actual tool, material, or machining conditions, so actual machine cutting parameters cannot be inferred from it.",
       "workedExample": {
-        "question": "以教學假設的接觸半徑 0.020 m、角速度 100 rad/s，以及切向切削力 12 N，估算接觸功率。",
+        "question": "Using the assumed contact radius of 0.020 m, angular velocity of 100 rad/s, and tangential cutting force of 12 N, estimate the contact power.",
         "steps": [
-          "求切向速度：v_c = ωr = 100 × 0.020 = 2.0 m/s。",
-          "求切削功率：P_cut = F_t v_c = 12 × 2.0 = 24 W。"
+          "Find the tangential velocity: v_c = ωr = 100 × 0.020 = 2.0 m/s.",
+          "Find the cutting power: P_cut = F_t v_c = 12 × 2.0 = 24 W."
         ],
-        "answer": "此假設下切削接觸的切向機械功率為 24 W；該數字只用於示範模型計算。"
+        "answer": "Under these assumptions, the tangential mechanical power at the cutting contact is 24 W; this value is only for demonstrating the model calculation."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出入口供料滑道、輸送帶、工件、感測器、定位夾具、主軸與刀具各自做什麼，並用先後順序描述工件如何通過工位。",
-      "prerequisites": "能觀察物件移動與停止，並理解機器由不同零件合作完成工作。",
-      "lesson": "工件先由入口滑道進入輸送帶，感測器發現它到位後，輸送帶暫停。夾具固定工件，主軸帶動刀具旋轉加工；加工結束、刀具退開且夾具鬆開後，輸送才繼續。",
-      "activity": "以紙片代表工件、桌面代表輸送帶，輪流扮演感測器、夾具和刀具，依正確順序完成一次停、夾、加工、鬆、送的角色演示。",
-      "challenge": "若工件已到位但沒有感測訊號，說明為什麼不能直接開始加工，並指出流程中應先保持停止或等待的環節。"
+      "level": "Elementary School",
+      "objective": "Can identify the function of the infeed chute, conveyor, workpiece, sensor, locating fixture, spindle, and tool, and describe in sequence how a workpiece moves through the station.",
+      "prerequisites": "Can observe objects moving and stopping, and understand that a machine works through the cooperation of different parts.",
+      "lesson": "The workpiece first enters the conveyor from the infeed chute. When the sensor detects that it is in position, the conveyor stops. The fixture secures the workpiece, and the spindle drives the tool to rotate and machine it. Only after machining is complete, the tool has retracted, and the fixture has released the workpiece does conveying resume.",
+      "activity": "Use a piece of paper to represent the workpiece and a tabletop to represent the conveyor. Take turns playing the sensor, fixture, and tool, and act out one complete cycle in the correct order: stop, clamp, machine, release, and convey.",
+      "challenge": "If the workpiece is in position but there is no sensor signal, explain why machining cannot start immediately and identify the step in the process where the system should remain stopped or wait."
     },
     {
-      "level": "國中",
-      "objective": "能以時間加總求單工位循環時間，並用倒數求理想產出率，理解各段時間增加會使每秒產出件數下降。",
-      "prerequisites": "能讀取秒與分鐘，進行小數加法、除法及單位換算。",
-      "lesson": "把輸送、夾緊、切削、退刀鬆夾視為依序發生的階段，循環時間是各階段時間的總和。每件所需時間愈長，理想產出率 Q = 1/T_c 愈小；這不包含故障或缺料造成的停頓。",
-      "activity": "用秒表記錄模擬生產線各階段時間，計算總循環時間與每分鐘理想產出，並比較縮短某一階段前後的結果。",
-      "challenge": "若切削時間由 8 s 增至 10 s、其他時間不變，重新計算理想循環時間與每分鐘產出，解釋變化方向。"
+      "level": "Middle School",
+      "objective": "Can find the single-station cycle time by adding the times and the ideal output rate by taking the reciprocal, and understand that increasing the duration of any stage decreases the number of parts produced per second.",
+      "prerequisites": "Can read seconds and minutes and perform decimal addition, division, and unit conversions.",
+      "lesson": "Treat conveying, clamping, cutting, tool retraction, and unclamping as sequential stages. The cycle time is the sum of the times for all stages. The longer the time required per part, the lower the ideal output rate Q = 1/T_c. This does not include stoppages caused by breakdowns or a lack of parts.",
+      "activity": "Use a stopwatch to record the times for each stage of a simulated production line, calculate the total cycle time and ideal output per minute, and compare the results before and after shortening one stage.",
+      "challenge": "If cutting time increases from 8 s to 10 s while all other times remain unchanged, recalculate the ideal cycle time and output per minute, and explain the direction of the change."
     },
     {
-      "level": "高中",
-      "objective": "能使用角速度、扭矩與功率關係計算主軸功率，並以表格或圖表分析循環時間與理想產出率的關係。",
-      "prerequisites": "能處理比例、倒數、圓周率及 SI 單位，並認識速度、力與功率的基本意義。",
-      "lesson": "主軸轉速可換算為角速度 ω = 2πn/60，軸端旋轉功率由扭矩與角速度相乘得到。循環時間模型則給出產出率對總時間的反比關係；把不同階段時間繪成堆疊圖，可看出哪個階段佔用最多時間。",
-      "activity": "自行設定一組明確標示為假設的階段時間及主軸轉速、扭矩，計算理想產出率與主軸機械功率，再以圖表呈現各階段占比。",
-      "challenge": "保持其他條件不變，分析主軸轉速加倍時理想旋轉功率模型的預測，並說明為什麼這不代表實際切削產出也必然加倍。"
+      "level": "High School",
+      "objective": "Can use the relationship between angular velocity, torque, and power to calculate spindle power, and analyze the relationship between cycle time and ideal output rate using a table or graph.",
+      "prerequisites": "Can work with ratios, reciprocals, pi, and SI units, and understand the basic meanings of velocity, force, and power.",
+      "lesson": "Spindle rotational speed can be converted to angular velocity using ω = 2πn/60. Rotational power at the shaft is the product of torque and angular velocity. The cycle-time model gives an inverse relationship between output rate and total time. Plotting the durations of different stages in a stacked chart shows which stage takes the most time.",
+      "activity": "Choose a set of stage times and spindle speed and torque, clearly labeling them as assumptions. Calculate the ideal output rate and spindle mechanical power, then use a chart to show the proportion of time spent in each stage.",
+      "challenge": "With all other conditions unchanged, analyze the prediction of the ideal rotational power model when spindle speed is doubled, and explain why this does not mean that actual cutting output must also double."
     },
     {
-      "level": "大學",
-      "objective": "能以能量轉換、向量分量與瞬時功率建立主軸至刀具接觸的簡化工程模型，並辨識串列工序的時間限制。",
-      "prerequisites": "具備高中力學、角速度、功率與函數圖表知識，並能處理向量投影及單位一致性。",
-      "lesson": "電動機把電能轉為旋轉機械能，扭矩沿主軸傳遞；接觸處的切向速度可由 v_c = ωr 求得，切向功率為 F_t v_c。循環時間是分段時序模型，若工序有重疊，單純相加必須改以事件圖或關鍵路徑描述。",
-      "activity": "畫出工件到位、輸送停止、夾緊、切削、退刀、鬆夾與再輸送的時序圖，對假設的力、半徑及角速度計算切向功率，並檢查單位與能量路徑。",
-      "challenge": "建立包含主軸加速階段的分段模型，說明穩態功率式在加速期間的不足，並指出還需要哪些可量測的量才能估算瞬態功率。"
+      "level": "University",
+      "objective": "Can use energy conversion, vector components, and instantaneous power to build a simplified engineering model from the spindle to the tool contact, and identify time constraints in a series of operations.",
+      "prerequisites": "Has knowledge of high-school mechanics, angular velocity, power, and function graphs, and can work with vector projections and unit consistency.",
+      "lesson": "The motor converts electrical energy into rotational mechanical energy, and torque is transmitted along the spindle. Tangential velocity at the contact point is given by v_c = ωr, and tangential power is F_t v_c. Cycle time is a staged timing model; if operations overlap, simple addition must be replaced by an event diagram or critical-path description.",
+      "activity": "Draw a timing diagram showing workpiece positioning, conveyor stopping, clamping, cutting, tool retraction, unclamping, and resumed conveying. Calculate tangential power for assumed force, radius, and angular velocity values, and check the units and energy pathway.",
+      "challenge": "Build a staged model that includes a spindle acceleration phase. Explain the limitations of the steady-state power equation during acceleration and identify what additional measurable quantities are needed to estimate transient power."
     },
     {
-      "level": "研究所",
-      "objective": "能使用無因次量、數值方法及系統辨識思路，分析節拍、感測延遲與加工功率模型的敏感度及適用邊界。",
-      "prerequisites": "具備工程力學、微積分、基本控制與數值計算能力，並能區分模型輸入、狀態與觀測值。",
-      "lesson": "以各階段時間除以總循環時間可形成無因次時間占比，用於比較不同假設流程的瓶頸結構，但不能取代實測資料。可將感測到位訊號、輸送狀態與夾具狀態建成離散事件系統，並以量測循環時間辨識延遲或變異。數值模型中的切削功率可由角速度、半徑與切向力估算，參數不確定時應報告敏感度而非單一確定值。",
-      "activity": "用試算表或程式建立離散事件模擬，對假設的階段時間加入小幅隨機變異，估計循環時間分布，並比較感測延遲變化對產出率的影響。",
-      "challenge": "提出可從模擬或實驗資料辨識瓶頸的指標，說明感測器漏訊或延遲如何影響事件順序與模型有效性，並設計可重現的參數敏感度分析。"
+      "level": "Graduate School",
+      "objective": "Can use dimensionless quantities, numerical methods, and system-identification approaches to analyze the sensitivity and applicability limits of cycle time, sensor delay, and machining power models.",
+      "prerequisites": "Has knowledge of engineering mechanics, calculus, basic control, and numerical computation, and can distinguish model inputs, states, and observations.",
+      "lesson": "Dividing each stage duration by the total cycle time gives a dimensionless time fraction that can be used to compare bottleneck structures in different hypothetical processes, but it cannot replace measured data. Sensor arrival signals, conveyor states, and fixture states can be modeled as a discrete-event system, and measured cycle times can be used to identify delays or variability. Cutting power in a numerical model can be estimated from angular velocity, radius, and tangential force. When parameters are uncertain, report sensitivity rather than a single definitive value.",
+      "activity": "Use a spreadsheet or program to build a discrete-event simulation. Add small random variations to the assumed stage times, estimate the cycle-time distribution, and compare the effect of changes in sensor delay on the output rate.",
+      "challenge": "Propose indicators that can identify bottlenecks from simulation or experimental data, explain how missing or delayed sensor signals affect event ordering and model validity, and design a reproducible parameter sensitivity analysis."
     },
     {
-      "level": "博士",
-      "objective": "能提出自動化連線加工的可檢驗研究問題，設計實驗或資料分析來驗證模型，並量化量測與模型的不確定度。",
-      "prerequisites": "具備自動化系統、工程建模、統計推論及實驗設計的基礎；研究方向可依個人興趣另行選擇。",
-      "lesson": "可將此概念機台視為物料流、機電轉換與離散控制耦合的研究系統，研究問題可聚焦節拍估計、感測延遲、停機傳播或功率模型驗證。實驗需明確界定事件時間戳、扭矩與轉速量測方式，並以校正、重複試驗及誤差傳播評估結果。博士研究可延伸至模型更新、狀態估測或多工序排程，但應由研究問題與可取得證據決定，不存在唯一必經路徑。",
-      "activity": "設計一份非特定實機的研究方案：列出可檢驗假設、操作變因、觀測量、重複次數規劃、感測器校正方法及不確定度呈現方式，並預先說明可能的模型失效原因。",
-      "challenge": "提出一個可由實驗反駁的研究問題，規劃如何比較理想循環時間預測與實測節拍，量化差異的不確定度，並說明結果如何支持、修正或限制模型；亦可選擇感測控制或能量路徑作為替代研究方向。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate testable research questions about automated connected machining, design experiments or data analyses to validate models, and quantify measurement and model uncertainty.",
+      "prerequisites": "Has a foundation in automation systems, engineering modeling, statistical inference, and experimental design; the research direction may be selected separately according to individual interests.",
+      "lesson": "This conceptual machine can be treated as a research system coupling material flow, electromechanical conversion, and discrete control. Research questions may focus on cycle-time estimation, sensor delays, downtime propagation, or power-model validation. Experiments should clearly define event timestamps and methods for measuring torque and rotational speed, and assess results through calibration, repeated trials, and error propagation. PhD research may extend to model updating, state estimation, or multi-process scheduling, but should be guided by the research question and available evidence; there is no single required path.",
+      "activity": "Design a research plan for a non-specific real-world machine: list testable hypotheses, control variables, observations, plans for the number of replicates, sensor calibration methods, and ways to present uncertainty, and explain in advance possible reasons for model failure.",
+      "challenge": "Propose a research question that can be disproved by experiment, plan how to compare the predicted ideal cycle time with the measured cycle time, quantify the uncertainty in the difference, and explain how the results would support, revise, or limit the model. Alternatively, sensor control or energy pathways may be selected as the research direction."
     }
   ]
 }

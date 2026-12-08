@@ -1,117 +1,173 @@
 {
   "id": "1-14",
-  "title": "阿波羅號太空船",
+  "title": "Apollo spacecraft",
   "equations": [
     {
-      "name": "推進噴流推力（簡化火箭推力式）",
+      "name": "Propulsive jet thrust (simplified rocket thrust equation)",
       "equation": "F = ṁvₑ + (pₑ − pₐ)Aₑ",
       "variables": [
-        { "symbol": "F", "meaning": "沿噴嘴軸向的推力", "unit": "N" },
-        { "symbol": "ṁ", "meaning": "推進劑質量流率", "unit": "kg·s⁻¹" },
-        { "symbol": "vₑ", "meaning": "噴流相對太空船的出口速度", "unit": "m·s⁻¹" },
-        { "symbol": "pₑ、pₐ", "meaning": "噴嘴出口壓力與外界壓力", "unit": "Pa" },
-        { "symbol": "Aₑ", "meaning": "噴嘴出口截面積", "unit": "m²" }
+        {
+          "symbol": "F",
+          "meaning": "Thrust along the nozzle axis",
+          "unit": "N"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Propellant mass flow rate",
+          "unit": "kg·s⁻¹"
+        },
+        {
+          "symbol": "vₑ",
+          "meaning": "Jet exit velocity relative to the spacecraft",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "pₑ, pₐ",
+          "meaning": "Nozzle exit pressure and ambient pressure",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "Aₑ",
+          "meaning": "Nozzle exit area",
+          "unit": "m²"
+        }
       ],
-      "assumptions": "視為穩態、一維噴流，ṁ與出口狀態在計算期間近似固定，忽略噴流非均勻與其他方向力；真實發動機的瞬態燃燒、流場及環境變化會使此簡式不足。太空真空中 pₐ 可近似為零，但此例明確另給壓力差，不代表任何實機數據。",
+      "assumptions": "Assume a steady, one-dimensional jet, with ṁ and the exit conditions approximately constant during the calculation; neglect jet nonuniformity and forces in other directions. Transient combustion, flow-field variations, and changing environmental conditions in a real engine can make this simplified equation inadequate. In the vacuum of space, pₐ may be approximated as zero, but this example explicitly specifies a separate pressure difference and does not represent data for any actual vehicle.",
       "workedExample": {
-        "question": "假設一個教學用噴流模型的質量流率為 0.80 kg·s⁻¹、出口速度為 1200 m·s⁻¹，出口與外界壓差為 5000 Pa，出口面積為 0.010 m²，求軸向推力。",
+        "question": "Suppose a teaching jet model has a mass flow rate of 0.80 kg·s⁻¹, an exit velocity of 1200 m·s⁻¹, an exit-to-ambient pressure difference of 5000 Pa, and an exit area of 0.010 m². Find the axial thrust.",
         "steps": [
-          "動量通量項為 ṁvₑ = 0.80 × 1200 = 960 N。",
-          "壓力項為 (pₑ − pₐ)Aₑ = 5000 × 0.010 = 50 N。",
-          "相加得 F = 960 + 50 = 1010 N。"
+          "The momentum-flux term is ṁvₑ = 0.80 × 1200 = 960 N.",
+          "The pressure term is (pₑ − pₐ)Aₑ = 5000 × 0.010 = 50 N.",
+          "Adding the terms gives F = 960 + 50 = 1010 N."
         ],
-        "answer": "推力為 1010 N（約 1.01 × 10³ N）；此為自訂教學數值，非特定太空船性能。"
+        "answer": "The thrust is 1010 N (approximately 1.01 × 10³ N); these are custom teaching values and do not represent the performance of a specific spacecraft."
       }
     },
     {
-      "name": "理想火箭方程（主推進機動速度增量）",
+      "name": "Ideal rocket equation (velocity increment for a main-propulsion maneuver)",
       "equation": "Δv = vₑ ln(m₀/m_f)",
       "variables": [
-        { "symbol": "Δv", "meaning": "理想速度增量", "unit": "m·s⁻¹" },
-        { "symbol": "vₑ", "meaning": "有效噴氣速度", "unit": "m·s⁻¹" },
-        { "symbol": "m₀", "meaning": "點火前太空船總質量", "unit": "kg" },
-        { "symbol": "m_f", "meaning": "燃燒後太空船總質量", "unit": "kg" }
+        {
+          "symbol": "Δv",
+          "meaning": "Ideal velocity increment",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "vₑ",
+          "meaning": "Effective exhaust velocity",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "m₀",
+          "meaning": "Total spacecraft mass before ignition",
+          "unit": "kg"
+        },
+        {
+          "symbol": "m_f",
+          "meaning": "Total spacecraft mass after the burn",
+          "unit": "kg"
+        }
       ],
-      "assumptions": "假設沿同一直線排氣、有效噴氣速度固定，且忽略重力、氣動阻力與外力造成的速度改變；實際軌道機動的方向、有限燃燒時間、重力場及推進性能變化都會令實際速度向量改變，不能只用此式完整描述。",
+      "assumptions": "Assume exhaust is expelled along a single straight line and the effective exhaust velocity is constant; neglect changes in velocity caused by gravity, aerodynamic drag, and external forces. In an actual orbital maneuver, the direction, finite burn duration, gravitational field, and variations in propulsion performance all change the actual velocity vector, so this equation alone cannot fully describe the maneuver.",
       "workedExample": {
-        "question": "自訂教學模型的有效噴氣速度為 3000 m·s⁻¹，點火前質量為 12 000 kg，燃燒後質量為 10 000 kg，求理想速度增量。",
+        "question": "In a custom teaching model, the effective exhaust velocity is 3000 m·s⁻¹, the pre-ignition mass is 12 000 kg, and the post-burn mass is 10 000 kg. Find the ideal velocity increment.",
         "steps": [
-          "質量比 m₀/m_f = 12 000/10 000 = 1.2。",
-          "代入得 Δv = 3000 ln(1.2)；ln(1.2) ≈ 0.18232。",
-          "因此 Δv ≈ 3000 × 0.18232 = 546.96 m·s⁻¹。"
+          "The mass ratio is m₀/m_f = 12 000/10 000 = 1.2.",
+          "Substitution gives Δv = 3000 ln(1.2); ln(1.2) ≈ 0.18232.",
+          "Therefore, Δv ≈ 3000 × 0.18232 = 546.96 m·s⁻¹."
         ],
-        "answer": "理想速度增量約為 547 m·s⁻¹；此例為自訂數值，未代表阿波羅主發動機數據。"
+        "answer": "The ideal velocity increment is approximately 547 m·s⁻¹; the values in this example are custom and do not represent data for the Apollo main engine."
       }
     },
     {
-      "name": "姿態控制噴嘴的力矩與角加速度",
-      "equation": "τ = r × F，且 α = τ/I",
+      "name": "Torque and angular acceleration of attitude-control thrusters",
+      "equation": "τ = r × F, and α = τ/I",
       "variables": [
-        { "symbol": "τ", "meaning": "相對質心的力矩大小", "unit": "N·m" },
-        { "symbol": "r", "meaning": "質心至噴嘴推力作用線的垂直力臂", "unit": "m" },
-        { "symbol": "F", "meaning": "姿態控制噴嘴推力", "unit": "N" },
-        { "symbol": "α", "meaning": "繞指定軸的角加速度", "unit": "rad·s⁻²" },
-        { "symbol": "I", "meaning": "太空船繞該軸的轉動慣量", "unit": "kg·m²" }
+        {
+          "symbol": "τ",
+          "meaning": "Magnitude of the torque about the center of mass",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Perpendicular moment arm from the center of mass to the thruster's line of action",
+          "unit": "m"
+        },
+        {
+          "symbol": "F",
+          "meaning": "Attitude-control thruster force",
+          "unit": "N"
+        },
+        {
+          "symbol": "α",
+          "meaning": "Angular acceleration about the specified axis",
+          "unit": "rad·s⁻²"
+        },
+        {
+          "symbol": "I",
+          "meaning": "Moment of inertia of the spacecraft about that axis",
+          "unit": "kg·m²"
+        }
       ],
-      "assumptions": "使用剛體模型，且單一指定軸上的轉動慣量近似固定；力臂 r 取到推力作用線的垂直距離，力與力臂方向垂直時 τ=rF。複雜噴嘴成對脈衝、質量分布改變、三維耦合轉動或外力矩顯著時，需使用向量轉動方程而非此單軸簡化。",
+      "assumptions": "Use a rigid-body model and assume the moment of inertia about a single specified axis is approximately constant. The moment arm r is the perpendicular distance to the thrust line of action; when the force is perpendicular to the moment arm, τ=rF. For complex paired thruster pulses, changing mass distribution, three-dimensional coupled rotation, or significant external torques, use the vector rotational equations rather than this single-axis simplification.",
       "workedExample": {
-        "question": "一個自訂剛體模型的姿態噴嘴以 4.0 N 推力作用，垂直力臂為 1.5 m，該軸轉動慣量為 30 kg·m²，求力矩及角加速度。",
+        "question": "In a custom rigid-body model, an attitude-control thruster applies a force of 4.0 N with a perpendicular moment arm of 1.5 m. The moment of inertia about that axis is 30 kg·m². Find the torque and angular acceleration.",
         "steps": [
-          "推力垂直力臂，故 τ = rF = 1.5 × 4.0 = 6.0 N·m。",
-          "由 α = τ/I，得 α = 6.0/30 = 0.20 rad·s⁻²。"
+          "The thrust is perpendicular to the moment arm, so τ = rF = 1.5 × 4.0 = 6.0 N·m.",
+          "From α = τ/I, we get α = 6.0/30 = 0.20 rad·s⁻²."
         ],
-        "answer": "力矩為 6.0 N·m，角加速度為 0.20 rad·s⁻²；數值為教學假設，並非真實姿態噴嘴規格。"
+        "answer": "The torque is 6.0 N·m, and the angular acceleration is 0.20 rad·s⁻²; these are teaching assumptions, not actual attitude-control thruster specifications."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出指令艙、服務艙、登月艙上升段與下降段，並用噴流方向說明太空船為何會受到反方向推動。",
-      "prerequisites": "能觀察物體運動方向，並理解推、拉會改變物體的運動。",
-      "lesson": "把太空船看成由不同工作艙段組成的任務隊伍：指令艙負責乘員返回，服務艙支援推進，登月艙分成下降與上升工作段。噴嘴向一側排出物質時，太空船獲得反方向推力。逃逸塔只在發射初期緊急情況發揮逃離作用，不是整趟任務的主推進器。",
-      "activity": "用紙片或積木排出堆疊艙段，分別用箭頭標出主發動機噴流、太空船推進方向及姿態噴嘴造成轉動的方向。",
-      "challenge": "畫出從月面下降、上升段離開下降段、與環月指令服務艙會合，再由指令艙返回地球的流程，並說明每個艙段是否會回到地球。"
+      "level": "Elementary School",
+      "objective": "Can identify the command module, service module, and lunar module ascent and descent stages, and use the direction of the jet to explain why the spacecraft is pushed in the opposite direction.",
+      "prerequisites": "Can observe the direction an object moves and understand that pushing and pulling can change its motion.",
+      "lesson": "Think of the spacecraft as a mission team made up of different working sections: the command module returns the crew, the service module supports propulsion, and the lunar module is divided into descent and ascent stages. When a nozzle expels material to one side, the spacecraft receives thrust in the opposite direction. The launch escape tower is used to escape in an emergency during the early launch phase; it is not the main propulsion system for the entire mission.",
+      "activity": "Arrange pieces of paper or building blocks to represent stacked spacecraft sections. Use arrows to mark the main-engine jet, the spacecraft's direction of motion, and the direction of rotation caused by attitude-control thrusters.",
+      "challenge": "Draw the sequence from descent to the lunar surface, the ascent stage separating from the descent stage, rendezvous with the command and service modules in lunar orbit, and the command module returning to Earth. Explain which sections return to Earth."
     },
     {
-      "level": "國中",
-      "objective": "能以比例和單位代入推力式，區分噴流動量項與出口壓力項，並解釋主推進與姿態控制的尺度差異。",
-      "prerequisites": "具備速度、質量、力、比例運算與基本單位換算能力，並理解作用力與反作用力。",
-      "lesson": "主發動機推力可由每秒排出多少質量及噴流速度的乘積估算，並可加上噴嘴出口壓力造成的推力。當其他條件相同，質量流率或噴流速度增加，動量推力項便按比例增加。姿態控制噴嘴通常以短促、定向的作用改變朝向；不能把它與主發動機執行主要軌道變速的任務混為一談。",
-      "activity": "使用一組自訂的 ṁ、vₑ、壓力差及出口面積，逐項計算推力並標明 N、kg·s⁻¹、m·s⁻¹ 與 Pa·m² 的單位相容性。",
-      "challenge": "保持出口壓力項不變，將質量流率加倍，再將出口速度減半，計算新推力並比較動量項的變化。"
+      "level": "Middle School",
+      "objective": "Can substitute values and units into the thrust equation, distinguish the jet momentum term from the exit-pressure term, and explain the difference in scale between main propulsion and attitude control.",
+      "prerequisites": "Can work with velocity, mass, force, proportional calculations, and basic unit conversions, and understands action and reaction.",
+      "lesson": "Main-engine thrust can be estimated from the product of the mass expelled per second and the jet velocity, with the thrust due to nozzle exit pressure added as well. With other conditions held constant, increasing the mass flow rate or jet velocity increases the momentum-thrust term proportionally. Attitude-control thrusters typically change orientation through brief, directed firings; their role should not be confused with that of the main engine, which performs major orbital velocity changes.",
+      "activity": "Use a custom set of values for ṁ, vₑ, pressure difference, and exit area. Calculate each contribution to thrust and identify the unit compatibility of N, kg·s⁻¹, m·s⁻¹, and Pa·m².",
+      "challenge": "Keep the exit-pressure term constant, double the mass flow rate, and then halve the exit velocity. Calculate the new thrust and compare the change in the momentum term."
     },
     {
-      "level": "高中",
-      "objective": "能整理並代數運用理想火箭方程，繪製質量比與速度增量的關係，並分析其對登月艙分段任務的意義。",
-      "prerequisites": "能操作對數函數、代數式與函數圖表，了解動量守恆的基本概念。",
-      "lesson": "火箭方程顯示速度增量取決於有效噴氣速度及燃燒前後質量比，而不是只看推進劑總量。對數函數使質量比增加時速度增量增加，但不是簡單線性增加。阿波羅任務把登月與返回工作分配給下降段、上升段及指令服務艙，可避免把每個任務階段都交給同一個整體構型；理想方程本身不會替代完整軌道計算。",
-      "activity": "選取幾組自訂 m₀/m_f 比值，在固定假設噴氣速度下計算 Δv 並作圖，註記對數曲線及模型忽略的重力與方向效應。",
-      "challenge": "比較兩個具有相同有效噴氣速度但質量比不同的教學模型，說明為何較大的速度增量不等於已證明能完成特定登月軌道。"
+      "level": "High School",
+      "objective": "Can organize and apply the ideal rocket equation algebraically, plot the relationship between mass ratio and velocity increment, and analyze its implications for a staged lunar-module mission.",
+      "prerequisites": "Can work with logarithmic functions, algebraic expressions, and function graphs, and understands the basic concept of conservation of momentum.",
+      "lesson": "The rocket equation shows that velocity increment depends on the effective exhaust velocity and the mass ratio before and after the burn, not just on the total amount of propellant. The logarithmic function means that velocity increment increases as the mass ratio increases, but not linearly. The Apollo mission assigned lunar landing and return tasks to the descent stage, ascent stage, and command and service modules, rather than assigning every mission phase to the same overall configuration. The ideal equation itself does not replace a complete orbital calculation.",
+      "activity": "Choose several custom m₀/m_f ratios, calculate Δv using a fixed assumed exhaust velocity, and plot the results. Note the logarithmic curve and the gravitational and directional effects omitted by the model.",
+      "challenge": "Compare two teaching models with the same effective exhaust velocity but different mass ratios. Explain why a greater velocity increment does not prove that a specific lunar trajectory can be completed."
     },
     {
-      "level": "大學",
-      "objective": "能以向量力矩與剛體轉動模型分析姿態噴嘴，並辨別推力、角加速度、推進造成的質量變化及軌道速度增量之間的模型邊界。",
-      "prerequisites": "具備微積分、向量、牛頓力學、剛體轉動及常微分方程基礎。",
-      "lesson": "姿態噴嘴的力矩由位置向量與推力向量的叉積給出，角加速度則由轉動方程與轉動慣量決定。多組噴嘴依方向施力可改變角動量，也可能引起微小平移；實際控制需將質心、噴嘴幾何與各軸慣量納入。主發動機的有限時間燃燒會造成質量與推力變化，因此將火箭方程套用到實際軌道時還要處理方向、重力及燃燒時序。",
-      "activity": "建立簡化單軸模型，對不同力臂與慣量計算角加速度，並以數值積分比較定值推力脈衝與短促噴射的角速度變化。",
-      "challenge": "替教學用太空船建立平移—轉動耦合自由體圖，說明一個偏離質心的噴射如何同時造成淨力與力矩，並列出使模型失效的條件。"
+      "level": "University",
+      "objective": "Can analyze attitude-control thrusters using vector torque and rigid-body rotation models, and distinguish the model boundaries between thrust, angular acceleration, propellant-induced mass change, and orbital velocity increment.",
+      "prerequisites": "Has a foundation in calculus, vectors, Newtonian mechanics, rigid-body rotation, and ordinary differential equations.",
+      "lesson": "The torque from an attitude-control thruster is given by the cross product of the position vector and the thrust vector, while angular acceleration is determined by the rotational equation of motion and the moment of inertia. Multiple thrusters applying forces in different directions can change angular momentum and may also cause small translational motion; practical control must account for the center of mass, thruster geometry, and moments of inertia about each axis. A main engine's finite-duration burn causes mass and thrust to vary, so applying the rocket equation to an actual trajectory also requires accounting for direction, gravity, and burn timing.",
+      "activity": "Build a simplified single-axis model, calculate angular acceleration for different moment arms and moments of inertia, and use numerical integration to compare changes in angular velocity for a constant-force pulse and a brief thruster firing.",
+      "challenge": "Create a translational–rotational coupled free-body diagram for a teaching spacecraft. Explain how an off-center jet can produce both a net force and a torque, and list the conditions under which the model fails."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次量、數值方法與系統辨識觀點，評估簡化噴流、火箭方程及姿態控制模型的適用域與參數可辨識性。",
-      "prerequisites": "具備航太推進或軌道力學、數值分析、狀態空間模型及實驗資料處理基礎。",
-      "lesson": "可用質量比 m₀/m_f、壓力比及適當的特徵速度等無因次量整理推力與燃燒模型，避免將特定設備數字誤當普遍規律。對有限燃燒，可建立含質量消耗與外力項的狀態方程，採用步進積分並檢查步長及守恆量。姿態噴嘴的脈衝命令、量測延遲與慣量不確定性會影響系統辨識；觀測資料未必能分別辨認所有參數。",
-      "activity": "用合成量測資料辨識單軸姿態模型中的等效力矩或轉動慣量，並以殘差、參數相關性和不同初始猜值評估模型穩健度。",
-      "challenge": "比較理想火箭方程與含重力、有限燃燒時間的數值模型，提出公平的誤差指標，並指出哪些量測能改善參數可辨識性。"
+      "level": "Graduate School",
+      "objective": "Can use nondimensional quantities, numerical methods, and system-identification approaches to evaluate the domains of applicability and parameter identifiability of simplified jet, rocket-equation, and attitude-control models.",
+      "prerequisites": "Has a foundation in aerospace propulsion or orbital mechanics, numerical analysis, state-space models, and experimental data processing.",
+      "lesson": "Organize thrust and combustion models using dimensionless quantities such as the mass ratio m₀/m_f, pressure ratios, and appropriate characteristic velocities, to avoid mistaking values from specific hardware for universal rules. For finite-duration combustion, formulate state equations that include mass consumption and external-force terms, then use stepwise integration and check the step size and conserved quantities. Pulse commands to attitude-control thrusters, measurement delays, and inertia uncertainties affect system identification; the observations may not make all parameters individually identifiable.",
+      "activity": "Use synthetic measurement data to identify the equivalent torque or moment of inertia in a single-axis attitude model, and assess model robustness using residuals, parameter correlations, and different initial guesses.",
+      "challenge": "Compare the ideal rocket equation with a numerical model that includes gravity and finite burn time, propose fair error metrics, and identify which measurements could improve parameter identifiability."
     },
     {
-      "level": "博士",
-      "objective": "能提出可檢驗的阿波羅式分艙推進或姿態控制研究問題，設計實驗或模擬驗證，並量化結論的不確定度與外推限制。",
-      "prerequisites": "具備獨立進行航太系統建模、實驗設計、統計推論及不確定度傳播的能力；研究路徑可依專長選擇。",
-      "lesson": "研究可聚焦於噴流推力係數的模型偏差、姿態噴嘴脈衝下的耦合動態，或分艙機動中質量與控制策略的交互影響。研究者須明確界定量測量、邊界條件、噪聲模型與可重現的數值設定，再用獨立資料或不同方法驗證預測。應透過誤差傳播或統計推論報告參數與預測的不確定度，並說明概念模型不能直接代表歷史飛行器的實測性能。",
-      "activity": "自行擬定一個可否證的研究假設，設計含校正、重複量測與對照條件的低風險桌上型或純數值研究方案，並預先指定不確定度分析方法。",
-      "challenge": "提出一個可延伸的研究方向，例如分艙架構對任務模型敏感度的影響；說明可能的替代解釋、驗證資料需求、主要不確定度來源，以及結果可外推與不可外推的範圍。"
+      "level": "Doctoral Level",
+      "objective": "Formulate testable research questions about Apollo-style compartmentalized propulsion or attitude control, design experiments or simulations to validate them, and quantify the uncertainty in the conclusions and the limits of extrapolation.",
+      "prerequisites": "Demonstrate the ability to independently conduct aerospace systems modeling, experimental design, statistical inference, and uncertainty propagation; the research path may be selected according to one’s area of expertise.",
+      "lesson": "Research could focus on model bias in jet thrust coefficients, coupled dynamics under attitude-thruster pulses, or the interaction between mass and control strategies during compartmented maneuvers. Researchers must clearly define the measured quantities, boundary conditions, noise model, and reproducible numerical settings, then validate predictions using independent data or a different method. Uncertainty in parameters and predictions should be reported through error propagation or statistical inference, and it should be explained that a conceptual model cannot directly represent the measured performance of historical spacecraft.",
+      "activity": "Formulate a falsifiable research hypothesis, design a low-risk benchtop or purely numerical study plan that includes calibration, repeated measurements, and control conditions, and specify the uncertainty-analysis method in advance.",
+      "challenge": "Propose a research direction that can be extended, such as the effect of compartmentalized architectures on the sensitivity of mission models; explain possible alternative interpretations, the validation data required, the main sources of uncertainty, and the scope within which the results can and cannot be extrapolated."
     }
   ]
 }

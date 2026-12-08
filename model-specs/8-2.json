@@ -1,15 +1,15 @@
 {
   "id": "8-2",
   "chapter": 8,
-  "chapterTitle": "奇想機械",
-  "name": "空中運輸裝置",
-  "detail": "一具以輕於空氣氣囊提供升力、以可轉向螺旋槳提供水平推力的概念空中運輸艇。模型以八個可辨識零件呈現浮力、承載、操縱及推進之間的關係；示意圖不代表某款真實量產飛行器。",
-  "modelFamily": "浮力升空、螺旋槳推進的概念飛行器",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Whimsical Machines",
+  "name": "Aerial Transport Device",
+  "detail": "A conceptual airship that uses a lighter-than-air gas envelope for lift and steerable propellers for horizontal thrust. The model depicts the relationships among buoyancy, load support, control, and propulsion using eight identifiable parts; the illustration does not represent any specific mass-produced aircraft.",
+  "modelFamily": "A conceptual aircraft lifted by buoyancy and propelled by propellers",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "gas_envelope",
-      "label": "升力氣囊",
+      "label": "Lifting gas envelope",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#D8E8F2",
-      "function": "封存低密度升力氣體；氣囊平均密度低於周圍空氣時，所排開空氣的重量形成向上的浮力。"
+      "function": "Contains a low-density lifting gas; when the envelope’s average density is lower than that of the surrounding air, the weight of the displaced air produces upward buoyancy."
     },
     {
       "id": "keel_frame",
-      "label": "吊掛龍骨",
+      "label": "Suspension keel",
       "geometry": "rod",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#66584A",
-      "function": "沿艇身下方承接吊艙與動力單元，並將載荷分散至吊掛點；它不是產生升力的部件。"
+      "function": "Supports the gondola and power unit beneath the airship and distributes their loads to the suspension points; it is not a lift-producing component."
     },
     {
       "id": "cabin",
-      "label": "載人吊艙",
+      "label": "Gondola",
       "geometry": "hull",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#C8874A",
-      "function": "承載乘員或貨物，透過吊掛連接龍骨；其重量會抵銷部分浮力，決定裝置能否上升。"
+      "function": "Carries passengers or cargo and connects to the keel by suspension; its weight offsets some of the buoyancy and determines whether the device can rise."
     },
     {
       "id": "propeller",
-      "label": "尾部螺旋槳",
+      "label": "Tail propeller",
       "geometry": "propeller",
       "position": [
         -2.45,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#C94D3D",
-      "function": "由動力軸帶動旋轉，向後加速空氣並獲得向前反作用推力；此推力推進艇身，不直接提供主要升力。"
+      "function": "Driven by a power shaft, it rotates to accelerate air backward and generate forward reaction thrust; this thrust propels the airship and does not directly provide its primary lift."
     },
     {
       "id": "drive_motor",
-      "label": "推進馬達",
+      "label": "Propulsion motor",
       "geometry": "cylinder",
       "position": [
         -1.95,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#596A78",
-      "function": "將能源轉成旋轉輸出，經短軸傳至螺旋槳；示意模型未限定電動或其他能源版本。"
+      "function": "Converts energy into rotational output, which is transmitted to the propeller through a short shaft; the conceptual model does not specify an electric or other energy source."
     },
     {
       "id": "tail_fin",
-      "label": "尾部方向舵面",
+      "label": "Tail rudder surface",
       "geometry": "panel",
       "position": [
         -1.85,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#4D8792",
-      "function": "在氣流中偏轉時改變尾部側向氣動力，協助調整航向；本件只作概念舵面，未呈現完整操縱連桿。"
+      "function": "When deflected in the airflow, it changes the lateral aerodynamic force at the tail and helps adjust heading; this part is a conceptual control surface only and does not show a complete control linkage."
     },
     {
       "id": "suspension_cables",
-      "label": "吊掛索組",
+      "label": "Suspension cable assembly",
       "geometry": "rod",
       "position": [
         0,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#A99C84",
-      "function": "以多條索件示意氣囊／龍骨至吊艙的懸掛路徑，傳遞吊艙載荷並維持上下結構間距。"
+      "function": "Multiple cables illustrate the suspension path from the envelope/keel to the gondola, transmitting the gondola load and maintaining the spacing between the upper and lower structures."
     },
     {
       "id": "control_fin",
-      "label": "可偏轉操縱舵片",
+      "label": "Deflectable control surface",
       "geometry": "panel",
       "position": [
         -1.65,
@@ -181,21 +181,21 @@
         0.35
       ],
       "color": "#E0B84D",
-      "function": "作為可動操縱面示意，偏轉後改變局部氣流與艇身姿態／航向；它不替代浮力，也不會單獨推動飛行器前進。"
+      "function": "Illustrates a movable control surface. When deflected, it changes the local airflow and the airship’s attitude/heading; it does not replace buoyancy or propel the aircraft forward on its own."
     }
   ],
   "energyPath": [
-    "環境空氣被氣囊排開；氣囊內低密度氣體使排開空氣的重量大於氣囊內氣體重量，淨浮力向上。",
-    "浮力經氣囊結構與吊掛索組傳至龍骨，龍骨再承接吊艙重量；當淨浮力大於總重量時裝置上升，平衡時可維持高度。",
-    "外部能源供給推進馬達，馬達輸出旋轉扭矩至尾部螺旋槳。",
-    "螺旋槳向後推送空氣，空氣對槳及艇身產生向前反作用力；推力克服阻力後形成前進。",
-    "操縱舵片或尾部舵面偏轉，改變氣流作用及側向力矩，從而調整航向；操縱面須有相對氣流才能有效工作。"
+    "The envelope displaces ambient air. The low-density gas inside the envelope makes the weight of the displaced air greater than the weight of the gas inside it, resulting in net upward buoyancy.",
+    "Buoyancy is transmitted through the envelope structure and suspension cable assembly to the keel, which in turn supports the gondola’s weight. The device rises when net buoyancy exceeds its total weight and can maintain altitude when the forces are balanced.",
+    "An external energy source powers the propulsion motor, which delivers rotational torque to the tail propeller.",
+    "The propeller pushes air backward, and the air exerts a forward reaction force on the propeller and airship; once this thrust overcomes drag, the airship moves forward.",
+    "Deflecting the control surface or tail rudder changes the airflow forces and lateral moment, thereby adjusting the heading; control surfaces require relative airflow to work effectively."
   ],
-  "principle": "本概念裝置以阿基米德浮力作為主要升力來源：浮力等於所排開空氣的重量，扣除裝置總重量後的淨力決定上升、平衡或下降。升力氣囊負責排開空氣，吊掛索組與龍骨把承載吊艙的重量傳遞至氣囊。水平運動則由馬達帶動螺旋槳，螺旋槳向後加速空氣，依動量守恆及作用與反作用產生向前推力。舵面藉氣流產生力與力矩以改變航向；因此浮力、推進與轉向是不同功能，不能互相混稱。",
+  "principle": "This conceptual device uses Archimedean buoyancy as its primary source of lift: buoyancy equals the weight of the displaced air, and the net force after subtracting the device’s total weight determines whether it rises, remains in equilibrium, or descends. The lifting envelope displaces air, while the suspension cable assembly and keel transmit the weight of the supported gondola to the envelope. Horizontal motion is produced by a motor-driven propeller, which accelerates air backward and generates forward thrust according to conservation of momentum and action and reaction. Control surfaces use airflow to generate forces and moments that change heading. Thus, buoyancy, propulsion, and steering are distinct functions and should not be conflated.",
   "animationStages": [
     {
-      "title": "浮力建立與離地",
-      "explanation": "以向上位移示意氣囊內低密度氣體所形成的淨浮力；只有淨浮力大於吊艙、龍骨及其他部件總重量時才上升。",
+      "title": "Buoyancy buildup and lift-off",
+      "explanation": "The upward displacement illustrates the net buoyancy produced by the low-density gas inside the envelope; the device rises only when net buoyancy exceeds the combined weight of the gondola, keel, and other components.",
       "activeParts": [
         "gas_envelope",
         "suspension_cables",
@@ -204,16 +204,16 @@
       ]
     },
     {
-      "title": "馬達輸出與螺旋槳加速空氣",
-      "explanation": "馬達先輸出轉矩，尾部螺旋槳隨後旋轉並將空氣向後加速；推力方向與空氣動量改變方向相反。",
+      "title": "Motor output and propeller acceleration of air",
+      "explanation": "The motor first produces torque, after which the tail propeller rotates and accelerates air backward; the thrust direction is opposite to the direction of the change in the air’s momentum.",
       "activeParts": [
         "drive_motor",
         "propeller"
       ]
     },
     {
-      "title": "推力帶動前進",
-      "explanation": "當螺旋槳向前推力大於空氣阻力時，艇身沿前進方向移動；氣囊維持浮力，並非由螺旋槳托起整艇。",
+      "title": "Thrust drives forward motion",
+      "explanation": "When the propeller’s forward thrust exceeds air resistance, the airship moves forward; the envelope maintains buoyancy, and the propeller does not lift the entire airship.",
       "activeParts": [
         "propeller",
         "drive_motor",
@@ -223,8 +223,8 @@
       ]
     },
     {
-      "title": "偏舵改向與穩定航行",
-      "explanation": "操縱舵片及尾部方向舵面偏轉，在相對氣流中形成側向力／力矩，使航向逐漸改變；回正後減少轉向作用。",
+      "title": "Turning with deflected controls and maintaining stable flight",
+      "explanation": "Deflecting the control surface and tail rudder in relative airflow produces lateral force/moment, gradually changing the heading; returning them to neutral reduces the turning effect.",
       "activeParts": [
         "control_fin",
         "tail_fin",
@@ -301,185 +301,185 @@
     "control_fin"
   ],
   "learningObjectives": [
-    "說明氣囊排開空氣所形成的浮力，並判斷浮力與總重量的大小關係如何決定上升、懸浮或下降。",
-    "辨識浮力承載路徑（氣囊—吊掛索組—龍骨—吊艙）及推進路徑（能源—馬達—螺旋槳—空氣），說明兩者功能不同。",
-    "解釋螺旋槳向後加速空氣如何產生向前推力，以及舵面必須藉氣流產生力矩才能改變航向。"
+    "Explain the buoyancy produced when the envelope displaces air, and determine how the relationship between buoyancy and total weight governs ascent, hovering, or descent.",
+    "Identify the buoyancy load path (envelope—suspension cable assembly—keel—gondola) and the propulsion path (energy source—motor—propeller—air), and explain how their functions differ.",
+    "Explain how a propeller accelerating air backward produces forward thrust, and why a control surface must generate a moment through airflow to change heading."
   ],
-  "studyQuestion": "若吊艙增加貨物而氣囊狀態與螺旋槳推力不變，裝置的垂直運動會如何改變？請指出浮力與總重量的因果關係；再說明螺旋槳向後加速空氣為何能使艇身前進，以及偏轉舵面如何改變航向。",
-  "caveat": "這是為教學而設計的概念工程模型，將浮力氣囊、吊掛載荷、螺旋槳推進與舵面操縱組合成示意系統；不宣稱對應已存在的特定實物、歷史機型或可直接飛行的工程設計。外形比例、舵面配置及動畫幅度均為視覺化示意，未提供性能、材料或製造參數。",
+  "studyQuestion": "If cargo is added to the gondola while the envelope’s state and propeller thrust remain unchanged, how will the device’s vertical motion change? Identify the causal relationship between buoyancy and total weight. Then explain why the propeller’s backward acceleration of air moves the airship forward, and how deflecting a control surface changes its heading.",
+  "caveat": "This conceptual engineering model is designed for teaching and combines a buoyant envelope, suspended load, propeller propulsion, and control surfaces into an illustrative system. It does not claim to correspond to any existing specific object, historical aircraft, or flight-ready engineering design. The proportions, control-surface arrangement, and animation range are for visualization only; no performance, material, or manufacturing parameters are provided.",
   "mathCourse": {
     "id": "8-2",
-    "title": "空中運輸裝置",
+    "title": "Aerial Transport Vehicle",
     "equations": [
       {
-        "name": "阿基米德浮力與垂直合力",
+        "name": "Archimedean Buoyancy and Net Vertical Force",
         "equation": "F_net,y = ρ_air V_disp g − m_total g = (ρ_air V_disp − m_total)g",
         "variables": [
           {
             "symbol": "F_net,y",
-            "meaning": "垂直方向合力（向上為正）",
+            "meaning": "Net force in the vertical direction (upward positive)",
             "unit": "N"
           },
           {
             "symbol": "ρ_air",
-            "meaning": "周圍空氣密度",
+            "meaning": "Surrounding air density",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "V_disp",
-            "meaning": "氣囊排開空氣的體積",
+            "meaning": "Volume of air displaced by the envelope",
             "unit": "m³"
           },
           {
             "symbol": "m_total",
-            "meaning": "整個裝置及載荷的總質量",
+            "meaning": "Total mass of the entire vehicle and payload",
             "unit": "kg"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Gravitational acceleration",
             "unit": "m·s⁻²"
           }
         ],
-        "assumptions": "以靜止或低速周圍空氣估算浮力，氣囊外形所排體積可視為已知，總重量集中計入 m_total，忽略垂直氣動力與吊掛結構變形。若空氣密度隨高度顯著變化、艇體垂直加速造成額外流場效應或氣囊形變改變排氣體積，須重新建模；浮力不等於淨浮力。",
+        "assumptions": "Estimate buoyancy using still or low-speed surrounding air, treating the volume displaced by the envelope’s outer shape as known and including the total weight in m_total; ignore vertical aerodynamic forces and deformation of the suspension structure. If air density varies significantly with altitude, vertical acceleration of the vehicle causes additional flow effects, or envelope deformation changes the displaced volume, the model must be revised; buoyancy is not the same as net buoyancy.",
         "workedExample": {
-          "question": "假設一個概念氣囊排開 2.40 m³ 空氣，空氣密度取 1.20 kg·m⁻³，裝置及載荷總質量為 2.70 kg，g 取 9.81 m·s⁻²。求估算的垂直合力及初始運動趨勢。",
+          "question": "Assume a conceptual envelope displaces 2.40 m³ of air, with air density set to 1.20 kg·m⁻³, a total vehicle and payload mass of 2.70 kg, and g set to 9.81 m·s⁻². Find the estimated net vertical force and the initial tendency of motion.",
           "steps": [
-            "浮力為 ρ_air V_disp g = 1.20 × 2.40 × 9.81 = 28.2528 N；重量為 m_total g = 2.70 × 9.81 = 26.487 N。",
-            "垂直合力 F_net,y = 28.2528 − 26.487 = 1.7658 N，方向向上。"
+            "Buoyancy is ρ_air V_disp g = 1.20 × 2.40 × 9.81 = 28.2528 N; weight is m_total g = 2.70 × 9.81 = 26.487 N.",
+            "The net vertical force is F_net,y = 28.2528 − 26.487 = 1.7658 N, directed upward."
           ],
-          "answer": "估算垂直合力約為 1.77 N 向上，因此在上述簡化條件下有上升趨勢；這是自訂教學數值，不代表特定實機性能。"
+          "answer": "The estimated net vertical force is approximately 1.77 N upward, so the vehicle tends to rise under the simplified conditions above; these are custom instructional values and do not represent the performance of a specific real vehicle."
         }
       },
       {
-        "name": "控制體動量守恆的螺旋槳推力近似",
+        "name": "Propeller Thrust Approximation Using Control-Volume Momentum Conservation",
         "equation": "T ≈ ṁ (v_out − v_in) = ρ_air A v̄ (v_out − v_in)",
         "variables": [
           {
             "symbol": "T",
-            "meaning": "空氣流向改變所對應的軸向推力近似值",
+            "meaning": "Approximate axial thrust corresponding to a change in airflow direction",
             "unit": "N"
           },
           {
             "symbol": "ṁ",
-            "meaning": "通過推進控制面的空氣質量流率",
+            "meaning": "Air mass flow rate through the propulsion control surface",
             "unit": "kg·s⁻¹"
           },
           {
             "symbol": "ρ_air",
-            "meaning": "空氣密度",
+            "meaning": "Air density",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "A",
-            "meaning": "理想化推進氣流的有效截面積",
+            "meaning": "Effective cross-sectional area of the idealized propulsion airflow",
             "unit": "m²"
           },
           {
             "symbol": "v_out − v_in",
-            "meaning": "空氣出口與入口軸向速度差",
+            "meaning": "Difference between the axial outlet and inlet air velocities",
             "unit": "m·s⁻¹"
           }
         ],
-        "assumptions": "視為穩態、軸向的一維控制體，ṁ = ρ_air A v̄，其中 v̄ 是控制面的代表平均流速；忽略側向流、旋流、槳葉細節及壓力推力差，且以艇體參考系描述空氣動量增加。實際螺旋槳尾流速度分布不均、非穩態或近地／近物干擾時，此式只是動量尺度估算，不是精確性能模型。",
+        "assumptions": "Treat the flow as steady, axial, and one-dimensional, with ṁ = ρ_air A v̄, where v̄ is the representative mean flow speed at the control surface; ignore lateral flow, swirl, blade details, and pressure-thrust differences, and describe the increase in air momentum in the vehicle reference frame. When the actual propeller wake has a nonuniform velocity distribution, is unsteady, or is affected by nearby ground or objects, this equation is only a momentum-scale estimate, not an accurate performance model.",
         "workedExample": {
-          "question": "一組假想推進流的有效面積為 0.30 m²，空氣密度為 1.20 kg·m⁻³，代表平均速度 v̄ 為 4.0 m·s⁻¹，空氣軸向速度增加量 v_out − v_in 為 3.0 m·s⁻¹。依一維模型估算推力。",
+          "question": "A hypothetical propulsion flow has an effective area of 0.30 m², an air density of 1.20 kg·m⁻³, a representative mean speed v̄ of 4.0 m·s⁻¹, and an increase in axial air velocity v_out − v_in of 3.0 m·s⁻¹. Estimate the thrust using the one-dimensional model.",
           "steps": [
-            "質量流率 ṁ = ρ_air A v̄ = 1.20 × 0.30 × 4.0 = 1.44 kg·s⁻¹。",
-            "推力近似 T = ṁ (v_out − v_in) = 1.44 × 3.0 = 4.32 N。"
+            "Mass flow rate ṁ = ρ_air A v̄ = 1.20 × 0.30 × 4.0 = 1.44 kg·s⁻¹.",
+            "Approximate thrust T = ṁ (v_out − v_in) = 1.44 × 3.0 = 4.32 N."
           ],
-          "answer": "軸向推力近似為 4.32 N，方向與空氣動量增加方向相反；數值僅供自訂教學計算，不代表特定螺旋槳。"
+          "answer": "The approximate axial thrust is 4.32 N, directed opposite to the increase in air momentum; this value is for a custom instructional calculation only and does not represent a specific propeller."
         }
       },
       {
-        "name": "舵面氣動力與力矩的準定常近似",
-        "equation": "F_fin ≈ ½ ρ_air v_rel² S C_F；τ ≈ ℓ F_fin",
+        "name": "Quasi-Steady Approximation of Control-Surface Aerodynamic Force and Moment",
+        "equation": "F_fin ≈ ½ ρ_air v_rel² S C_F;τ ≈ ℓ F_fin",
         "variables": [
           {
             "symbol": "F_fin",
-            "meaning": "舵面所受氣動力的量值近似",
+            "meaning": "Approximate magnitude of the aerodynamic force on the control surface",
             "unit": "N"
           },
           {
             "symbol": "ρ_air",
-            "meaning": "空氣密度",
+            "meaning": "Air density",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "v_rel",
-            "meaning": "舵面相對氣流速度",
+            "meaning": "Relative airflow speed at the control surface",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "S",
-            "meaning": "舵面參考面積",
+            "meaning": "Control-surface reference area",
             "unit": "m²"
           },
           {
             "symbol": "C_F",
-            "meaning": "由舵面形狀、偏角與流況決定的無因次力係數",
+            "meaning": "Dimensionless force coefficient determined by control-surface shape, deflection angle, and flow conditions",
             "unit": "1"
           }
         ],
-        "assumptions": "這是低階準定常氣動模型，假設舵面附近相對流速可代表整個參考面，且係數 C_F 在所考察的小範圍內可視為常數；力矩臂 ℓ 是舵面氣動力作用線至所選參考軸的垂直距離，τ 單位為 N·m。當無相對氣流、偏角過大導致分離、流場非定常或艇身遮蔽氣流時，係數與力方向均可能改變，不能用此式精確預測航向。",
+        "assumptions": "This is a low-order quasi-steady aerodynamic model. It assumes that the relative flow speed near the control surface represents the entire reference area and that the coefficient C_F can be treated as constant over the small range considered; the moment arm ℓ is the perpendicular distance from the line of action of the aerodynamic force on the control surface to the selected reference axis, and τ has units of N·m. When there is no relative airflow, the deflection angle is large enough to cause flow separation, the flow is unsteady, or the vehicle body shields the airflow, the coefficient and force direction may both change, so this equation cannot accurately predict heading.",
         "workedExample": {
-          "question": "一片假想舵面在相對氣流速度 5.0 m·s⁻¹、空氣密度 1.20 kg·m⁻³ 時，參考面積為 0.080 m²，教學用力係數取 0.50，作用臂為 0.40 m。估算氣動力及對參考軸的力矩。",
+          "question": "A hypothetical control surface has a reference area of 0.080 m², a teaching force coefficient of 0.50, and a moment arm of 0.40 m in relative airflow at 5.0 m·s⁻¹ and air density 1.20 kg·m⁻³. Estimate the aerodynamic force and the moment about the reference axis.",
           "steps": [
-            "動壓 q = ½ρ_air v_rel² = 0.5 × 1.20 × (5.0)² = 15 N·m⁻²。",
-            "F_fin ≈ q S C_F = 15 × 0.080 × 0.50 = 0.60 N；τ ≈ ℓF_fin = 0.40 × 0.60 = 0.24 N·m。"
+            "Dynamic pressure q = ½ρ_air v_rel² = 0.5 × 1.20 × (5.0)² = 15 N·m⁻².",
+            "F_fin ≈ q S C_F = 15 × 0.080 × 0.50 = 0.60 N;τ ≈ ℓF_fin = 0.40 × 0.60 = 0.24 N·m."
           ],
-          "answer": "氣動力量值約 0.60 N，參考軸力矩量值約 0.24 N·m；正負方向須依舵面偏轉與作用臂方向判定。係數與數值為自訂教學假設。"
+          "answer": "The aerodynamic force magnitude is approximately 0.60 N, and the moment magnitude about the reference axis is approximately 0.24 N·m; the positive or negative direction must be determined from the control-surface deflection and moment-arm direction. The coefficient and values are custom instructional assumptions."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能觀察並說明升力氣囊排開空氣、吊艙受重力向下，以及螺旋槳和舵面分別負責前進與改向。",
-        "prerequisites": "能辨認上、下、前、後方向，並理解物體有重量、空氣會佔據空間。",
-        "lesson": "用水中物體上浮的直覺類比氣囊排開空氣後受到向上浮力，但指出空氣浮力通常不易直接看見。氣囊—吊掛索組—龍骨—吊艙形成承載路徑，吊艙增加貨物會增加向下重量。馬達轉動螺旋槳使空氣向後，艇身因而向前；舵面要有氣流才較能改變方向。",
-        "activity": "以紙模型標出氣囊、吊索、龍骨、吊艙、馬達、螺旋槳及舵面，並用箭頭畫出浮力、重量、空氣向後流與艇身前進方向。",
-        "challenge": "若只增加吊艙貨物而不改變氣囊，請用箭頭圖比較原先與增加貨物後的垂直合力方向，並說明為何螺旋槳推力不能直接取代浮力。"
+        "level": "Elementary School",
+        "objective": "Can observe and explain that the lifting envelope displaces air, the gondola is pulled downward by gravity, and the propeller and control surfaces are responsible for forward motion and changing direction, respectively.",
+        "prerequisites": "Can identify up, down, forward, and backward directions, and understand that objects have weight and air occupies space.",
+        "lesson": "Use the intuition of an object floating upward in water as an analogy for the upward buoyant force on an envelope that displaces air, while noting that air buoyancy is usually difficult to observe directly. The envelope–suspension cables–keel–gondola form a load-bearing path, and adding cargo to the gondola increases the downward weight. The motor turns the propeller, pushing air backward and thereby moving the vehicle forward; a control surface is more effective at changing direction when there is airflow over it.",
+        "activity": "Label the envelope, suspension cables, keel, gondola, motor, propeller, and control surfaces on a paper model, and use arrows to show buoyancy, weight, airflow backward, and the vehicle’s forward direction.",
+        "challenge": "If cargo is added to the gondola without changing the envelope, use an arrow diagram to compare the direction of the net vertical force before and after adding cargo, and explain why propeller thrust cannot directly replace buoyancy."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與代入理解浮力、重量和推進氣流動量改變，並辨別上升、平衡與下降的條件。",
-        "prerequisites": "具備質量、重力、體積、密度概念，能進行含單位的四則運算。",
-        "lesson": "浮力可用排開空氣的重量估算，重量則等於總質量乘以重力加速度，兩者相減得到垂直合力。排開體積或空氣密度增加會提高浮力，吊艙載荷增加則提高總重量。螺旋槳推力可用每秒空氣質量乘以軸向速度改變量作一維近似，方向與空氣動量增加相反。",
-        "activity": "使用自訂的空氣密度、排開體積與總質量數據代入浮力式，計算合力並判斷方向；再以箭頭呈現螺旋槳前後氣流速度差。",
-        "challenge": "保持氣體與空氣條件不變，推算總質量增加 10% 對垂直合力的改變量，並說明何種結果會使原本上升的狀態轉為平衡或下降。"
+        "level": "Middle School",
+        "objective": "Can use proportions and substitution to understand buoyancy, weight, and changes in propulsion-airflow momentum, and distinguish the conditions for rising, equilibrium, and descending.",
+        "prerequisites": "Understands mass, gravity, volume, and density, and can perform arithmetic calculations with units.",
+        "lesson": "Buoyancy can be estimated as the weight of the displaced air, while weight equals total mass multiplied by gravitational acceleration; subtracting the two gives the net vertical force. Increasing the displaced volume or air density increases buoyancy, while increasing the gondola payload increases total weight. Propeller thrust can be approximated in one dimension as the air mass per second multiplied by the change in axial velocity, with thrust directed opposite to the increase in air momentum.",
+        "activity": "Substitute custom values for air density, displaced volume, and total mass into the buoyancy equation, calculate the net force, and determine its direction; then use arrows to show the airflow velocity difference before and after the propeller.",
+        "challenge": "Keeping the gas and air conditions unchanged, calculate the change in net vertical force when total mass increases by 10%, and explain what result would cause an initially rising vehicle to become balanced or descend."
       },
       {
-        "level": "高中",
-        "objective": "能整理三個模型的代數關係、單位與圖表，並運用資料區分浮力承載、螺旋槳推進和舵面轉向。",
-        "prerequisites": "能使用密度與牛頓第二定律，理解質量流率、速度差、平方比例及直角力臂。",
-        "lesson": "由 F_net,y = (ρ_air V_disp − m_total)g，可畫出合力對總質量的直線，斜率為 −g。動量模型顯示，在代表質量流率不變的簡化比較中，推力隨出口與入口速度差成正比。舵面力近似與相對速度平方成正比，所以速度變化對操縱效果的影響並非線性；力臂再把氣動力轉成轉向力矩。",
-        "activity": "以試算表掃描自訂的 V_disp、m_total、v_rel 和速度差，繪製垂直合力—總質量及舵面力—相對速度圖，並檢查 N、kg·m·s⁻² 等單位是否一致。",
-        "challenge": "給定一個假想裝置的空氣密度與排開體積，求垂直平衡所允許的總質量，再解釋推進推力或舵面力為何不應加進阿基米德浮力項。"
+        "level": "High School",
+        "objective": "Can organize the algebraic relationships, units, and graphs for the three models, and use data to distinguish buoyant lift, propeller propulsion, and control-surface steering.",
+        "prerequisites": "Can use density and Newton’s second law, and understand mass flow rate, velocity difference, square-law relationships, and perpendicular moment arms.",
+        "lesson": "From F_net,y = (ρ_air V_disp − m_total)g, the net force can be plotted against total mass as a straight line with slope −g. The momentum model shows that, in a simplified comparison where the representative mass flow rate is constant, thrust is proportional to the difference between outlet and inlet velocities. The approximate control-surface force is proportional to the square of relative speed, so the effect of speed changes on control effectiveness is nonlinear; the moment arm then converts aerodynamic force into a steering moment.",
+        "activity": "Use a spreadsheet to sweep custom values of V_disp, m_total, v_rel, and velocity difference; plot net vertical force versus total mass and control-surface force versus relative speed, and check that units such as N and kg·m·s⁻² are consistent.",
+        "challenge": "Given the air density and displaced volume of a hypothetical vehicle, find the total mass that allows vertical equilibrium, then explain why propulsive thrust or control-surface force should not be added to the Archimedean buoyancy term."
       },
       {
-        "level": "大學",
-        "objective": "能以向量、控制體動量守恆及力矩平衡建立耦合但功能分離的空中運輸艇低階工程模型。",
-        "prerequisites": "具備微積分、向量力學、常微分方程、流體力學基本概念與量綱分析能力。",
-        "lesson": "將浮力與重力列入垂直方向牛頓方程，並把推力、阻力列入水平平動方程，避免把水平推進誤當成主要升力。對螺旋槳選取包住尾流的控制體，從線動量通量推得推力近似，並明確標示均勻流與穩態假設。舵面力依相對風向投影至艇體座標，再以力臂叉積求力矩，描述偏航角速度的來源。",
-        "activity": "撰寫一個二維點質量模型，分別更新垂直速度、水平速度及偏航角速度；比較含／不含舵面力的軌跡，並以自由體圖核對力的方向。",
-        "challenge": "提出一組可重現的簡化建模假設，推導浮力、推力及舵面力各自進入狀態方程的位置，並指出哪些項目需要實驗或更高階流體模型才能決定。"
+        "level": "University",
+        "objective": "Can use vectors, control-volume momentum conservation, and moment equilibrium to build a low-order engineering model of an aerial transport vehicle with coupled but functionally distinct components.",
+        "prerequisites": "Has a foundation in calculus, vector mechanics, ordinary differential equations, basic fluid mechanics, and dimensional analysis.",
+        "lesson": "Include buoyancy and weight in the vertical Newton’s equation, and include thrust and drag in the horizontal translation equation, avoiding the mistake of treating horizontal propulsion as the primary source of lift. Select a control volume around the propeller wake and derive the thrust approximation from linear momentum flux, explicitly stating the uniform-flow and steady-flow assumptions. Resolve the control-surface force into vehicle coordinates according to the relative wind direction, then use the cross product of the force and moment arm to obtain the moment and describe the origin of yaw angular velocity.",
+        "activity": "Write a two-dimensional point-mass model that separately updates vertical velocity, horizontal velocity, and yaw angular velocity; compare trajectories with and without control-surface force, and use a free-body diagram to verify force directions.",
+        "challenge": "Propose a reproducible set of simplified modeling assumptions, derive where buoyancy, thrust, and control-surface force each enter the state equations, and identify which quantities require experiments or higher-order fluid models to determine."
       },
       {
-        "level": "研究所",
-        "objective": "能運用無因次分析、數值方法與系統辨識檢查低階公式適用範圍，並量化參數與模型不確定度。",
-        "prerequisites": "具備流體力學、數值分析、實驗設計、線性系統或參數估測的基礎。",
-        "lesson": "以動壓 ½ρv²、特徵長度及黏滯性建立雷諾數等無因次尺度，辨認舵面係數不能脫離流況套用。將垂直受力與推進控制體模型離散化時，檢查時間步長、質量守恆及數值穩定性。可透過小尺度、非載人安全試驗的速度與力資料，估測有效推力或舵面係數，並以殘差與參數信賴區間評估模型可信度。",
-        "activity": "建立含參數不確定度的模擬，對空氣密度、排開體積、質量流率及舵面係數作敏感度分析，並用合成或教學量測資料辨識模型參數。",
-        "challenge": "比較穩態一維推進模型與具有非均勻尾流的替代模型，提出能區分兩者的量測量、辨識流程和不確定度傳播方法。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to check the applicability range of low-order equations and quantify parameter and model uncertainty.",
+        "prerequisites": "Has a foundation in fluid mechanics, numerical analysis, experimental design, linear systems, or parameter estimation.",
+        "lesson": "Use dimensionless scales such as the Reynolds number, based on dynamic pressure ½ρv², characteristic length, and viscosity, to recognize that control-surface coefficients cannot be applied independently of the flow conditions. When discretizing models of vertical forces and propulsion control volumes, check the time step, mass conservation, and numerical stability. Small-scale, uncrewed safety tests can provide velocity and force data to estimate effective thrust or control-surface coefficients; assess model credibility using residuals and parameter confidence intervals.",
+        "activity": "Build simulations that include parameter uncertainty, perform sensitivity analyses for air density, displaced volume, mass flow rate, and control-surface coefficients, and identify model parameters using synthetic or instructional measurement data.",
+        "challenge": "Compare a steady one-dimensional propulsion model with an alternative model that includes a nonuniform wake, and propose measurable quantities, an identification procedure, and an uncertainty-propagation method that can distinguish between them."
       },
       {
-        "level": "博士",
-        "objective": "能形成可驗證且具明確邊界的研究問題，設計實驗或高保真模型檢驗浮力—推進—操縱耦合機制，並報告不確定度。",
-        "prerequisites": "具備進階流體力學與飛行力學、實驗量測或計算流體力學，以及研究倫理和統計推論能力。",
-        "lesson": "研究問題可聚焦在非均勻螺旋槳尾流如何改變舵面的有效動壓，或氣囊—吊掛結構柔性如何影響浮力與姿態的瞬態耦合。需界定尺度、邊界條件與可觀測量，並以量綱相似性判斷模型試驗能否代表目標流況。透過校正、重複試驗、數值網格或模型階層比較及不確定度預算，檢查結論是否被資料支持；不同研究方向可並行，並無唯一學習或研究路徑。",
-        "activity": "擬定一份非載人、低能量教學研究計畫，交代假說、感測器校正、控制變因、重複次數、參數辨識、模型驗證與不確定度分析。",
-        "challenge": "提出一個可延伸的研究方向，例如尾流—舵面交互作用或柔性吊掛載荷下的垂直動態，說明可否證假說、最小可行實驗、替代解釋及結果適用界限。"
+        "level": "Doctoral Level",
+        "objective": "Formulate a verifiable research question with clearly defined boundaries, design an experiment or high-fidelity model to test buoyancy–propulsion–maneuvering coupling mechanisms, and report uncertainty.",
+        "prerequisites": "Have expertise in advanced fluid mechanics and flight mechanics, experimental measurement or computational fluid dynamics, research ethics, and statistical inference.",
+        "lesson": "A research question could focus on how a nonuniform propeller wake changes the effective dynamic pressure at a control surface, or how the flexibility of a gasbag–suspension structure affects the transient coupling between buoyancy and attitude. Define the scale, boundary conditions, and observable quantities, and use dimensional similarity to assess whether model tests can represent the target flow conditions. Use calibration, repeated trials, comparisons across numerical grids or model hierarchies, and an uncertainty budget to check whether the conclusions are supported by the data. Different research directions can be pursued in parallel; there is no single learning or research path.",
+        "activity": "Draft a non-crewed, low-energy teaching and research plan that describes the hypothesis, sensor calibration, controlled variables, number of repetitions, parameter identification, model validation, and uncertainty analysis.",
+        "challenge": "Propose an extendable research direction, such as wake–control-surface interaction or vertical dynamics under flexible suspended loads, and explain the falsifiable hypothesis, minimum viable experiment, alternative explanations, and limits of applicability of the results."
       }
     ]
   }

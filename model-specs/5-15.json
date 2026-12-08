@@ -1,15 +1,15 @@
 {
   "id": "5-15",
   "chapter": 5,
-  "chapterTitle": "交通機械",
-  "name": "輔助動力裝置（APU）",
-  "detail": "以固定翼民航機常見的燃氣渦輪式輔助動力裝置為教學對象，採可拆解剖視配置呈現進氣、壓縮、燃燒、渦輪取功、排氣及附件傳動的功能關係。以顏色區分空氣、燃氣與輸出端；外殼局部剖開，確保內部轉子、燃燒室及傳動件可見。模型不代表特定機型或可直接運轉的工程設計。",
-  "modelFamily": "航空器燃氣渦輪式輔助動力裝置（剖視教學模型）",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Transportation Machinery",
+  "name": "Auxiliary power unit (APU)",
+  "detail": "This teaching model focuses on the gas-turbine auxiliary power unit commonly found in fixed-wing commercial aircraft. A sectional, disassemblable configuration illustrates the functional relationships among air intake, compression, combustion, turbine power extraction, exhaust, and accessory drive. Colors distinguish air, combustion gas, and output. Parts of the casing are cut away to reveal the internal rotor, combustion chamber, and drive components. The model does not represent a specific aircraft type or an engineering design that can be operated directly.",
+  "modelFamily": "Aircraft Gas-Turbine Auxiliary Power Unit (Sectional Teaching Model)",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "inlet",
-      "label": "進氣道",
+      "label": "Air Intake Duct",
       "geometry": "pipe",
       "position": [
         -2.25,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#79C9E8",
-      "function": "將外界空氣導入壓縮段；箭頭式流動動畫由左向右，表示空氣入口而非燃油管路。"
+      "function": "Directs outside air into the compression section. The arrow animation shows flow from left to right, indicating the air inlet, not a fuel line."
     },
     {
       "id": "compressor",
-      "label": "壓縮機轉子",
+      "label": "Compressor Rotor",
       "geometry": "propeller",
       "position": [
         -1.25,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#A7B7C8",
-      "function": "由渦輪透過共軸轉軸帶動旋轉，提高進氣壓力並將空氣送往燃燒室；葉片朝向須符合由進氣端向燃燒端輸送的流向。"
+      "function": "Driven by the turbine through a coaxial shaft, it rotates to increase the intake-air pressure and deliver air to the combustion chamber. The blades must be oriented to convey air from the intake toward the combustor."
     },
     {
       "id": "combustor",
-      "label": "燃燒室",
+      "label": "Combustion Chamber",
       "geometry": "cylinder",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#E88946",
-      "function": "接收壓縮空氣與計量燃油，在穩定火焰中燃燒，將化學能轉為高溫高壓燃氣能；此處呈環狀燃燒區的簡化剖視。"
+      "function": "Receives compressed air and metered fuel, which burn in a stable flame to convert chemical energy into high-temperature, high-pressure gas energy. The model shows a simplified sectional view of an annular combustion zone."
     },
     {
       "id": "fuelnozzle",
-      "label": "燃油噴嘴",
+      "label": "Fuel Nozzle",
       "geometry": "cone",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#E4C54C",
-      "function": "將燃油霧化並噴入燃燒室；噴射方向朝燃燒區，燃油由外部供油端進入，不能與壓縮空氣入口混為一談。"
+      "function": "Atomizes fuel and injects it into the combustion chamber. The injection direction is toward the combustion zone; fuel enters from an external fuel supply and must not be confused with the compressed-air inlet."
     },
     {
       "id": "turbine",
-      "label": "動力渦輪轉子",
+      "label": "Power Turbine Rotor",
       "geometry": "propeller",
       "position": [
         1.05,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#D87455",
-      "function": "由燃燒後的高溫燃氣驅動，取出部分能量並經共軸轉軸帶動壓縮機；其後燃氣仍向排氣端流動。"
+      "function": "Driven by the hot gas produced by combustion, it extracts part of the gas energy and drives the compressor through the coaxial shaft. The gas continues flowing toward the exhaust afterward."
     },
     {
       "id": "shaft",
-      "label": "共軸傳動軸",
+      "label": "Coaxial Drive Shaft",
       "geometry": "rod",
       "position": [
         -0.05,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#D3D9E0",
-      "function": "機械連接壓縮機與動力渦輪，傳遞渦輪取出的軸功，使壓縮機持續工作；軸線與兩轉子中心同軸。"
+      "function": "Mechanically connects the compressor and power turbine, transmitting the shaft power extracted by the turbine to keep the compressor operating. Its axis is aligned with the centers of both rotors."
     },
     {
       "id": "exhaust",
-      "label": "排氣導管",
+      "label": "Exhaust Duct",
       "geometry": "pipe",
       "position": [
         2.05,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#E87D55",
-      "function": "將通過動力渦輪、已部分膨脹做功的燃氣排出機外；流向由渦輪向右，不是提供推力的主噴射發動機噴管。"
+      "function": "Carries gas that has passed through the power turbine and partially expanded to produce work out of the aircraft. The flow is from the turbine toward the right; this is not the nozzle of a main propulsion engine that produces thrust."
     },
     {
       "id": "generator",
-      "label": "附件發電機",
+      "label": "Accessory Generator",
       "geometry": "cylinder",
       "position": [
         0.25,
@@ -181,21 +181,21 @@
         0
       ],
       "color": "#70A98A",
-      "function": "以簡化附件傳動連接示意，將 APU 可用的機械功轉為電力，供地面或飛機系統使用；並非燃燒氣流路徑中的零件。"
+      "function": "A simplified accessory-drive connection shows how the APU's available mechanical power is converted into electricity for ground or aircraft systems. It is not a component in the combustion-gas flow path."
     }
   ],
   "energyPath": [
-    "外界空氣經進氣道進入，進氣流向由左至右。",
-    "渦輪透過共軸傳動軸先行帶動壓縮機；壓縮機提高空氣壓力後將其送入燃燒室。",
-    "燃油由燃油噴嘴霧化進入燃燒室，與壓縮空氣混合燃燒，化學能轉成高溫高壓燃氣能。",
-    "燃氣膨脹流經動力渦輪，帶動渦輪取功；其中一部分軸功經共軸軸系維持壓縮機運轉。",
-    "附件傳動可帶動發電機輸出電力；燃氣則繼續經排氣導管排出。"
+    "Outside air enters through the air intake duct, flowing from left to right.",
+    "The turbine first drives the compressor through the coaxial drive shaft. The compressor raises the air pressure and delivers it to the combustion chamber.",
+    "Fuel is atomized by the fuel nozzle and injected into the combustion chamber, where it mixes and burns with compressed air, converting chemical energy into high-temperature, high-pressure gas energy.",
+    "The expanding gas flows through the power turbine and drives it to extract work. Some of the shaft power is transmitted through the coaxial shaft system to keep the compressor operating.",
+    "The accessory drive can operate the generator to produce electricity; the gas continues out through the exhaust duct."
   ],
-  "principle": "APU 是裝在航空器上的獨立小型動力裝置，常見形式為燃氣渦輪。啟動時由起動系統帶動轉子，使壓縮機吸入並壓縮空氣；供油及點火後，燃燒產生的高溫燃氣流過渦輪。渦輪經共軸傳動提供壓縮機所需功，剩餘可用功可經附件傳動驅動發電機等負載。燃氣做功後排出。其用途是提供電力及部分機型所需的壓縮空氣等輔助服務，並非主推進引擎；圖中未表示起動機、點火器、控制器及負載供氣管路，以維持八件拆解教學的清晰度。",
+  "principle": "An APU is an independent, small power unit installed on an aircraft, commonly in the form of a gas turbine. During startup, the starter system turns the rotor, causing the compressor to draw in and compress air. After fuel is supplied and ignition occurs, the hot gas produced by combustion flows through the turbine. The turbine transmits the power required by the compressor through the coaxial drive shaft; any remaining available power can drive loads such as a generator through the accessory drive. The gas is exhausted after producing work. The APU provides auxiliary services, such as electrical power and, on some aircraft types, compressed air; it is not the main propulsion engine. The starter, igniter, controller, and load-supply air ducting are not shown in the diagram, to keep the eight-part disassembly teaching model clear.",
   "animationStages": [
     {
-      "title": "起動與建立氣流",
-      "explanation": "起動系統（未建模）帶動共軸轉子，壓縮機開始旋轉並經進氣道吸入空氣；此階段建立供燃燒所需的空氣流，尚未呈現穩定輸出。",
+      "title": "Startup and Establishing Airflow",
+      "explanation": "The starter system (not modeled) turns the coaxial rotor. The compressor begins rotating and draws in air through the intake duct. This stage establishes the airflow needed for combustion; stable output has not yet been reached.",
       "activeParts": [
         "inlet",
         "compressor",
@@ -203,8 +203,8 @@
       ]
     },
     {
-      "title": "供油燃燒與升溫",
-      "explanation": "空氣經壓縮後進入燃燒室，燃油噴嘴霧化供油；點火（未建模）使混合氣燃燒，形成向渦輪流動的高溫燃氣。",
+      "title": "Fuel Supply, Combustion, and Heating",
+      "explanation": "After being compressed, the air enters the combustion chamber, where the fuel nozzle atomizes and supplies fuel. Ignition (not modeled) causes the mixture to burn, producing hot gas that flows toward the turbine.",
       "activeParts": [
         "compressor",
         "combustor",
@@ -212,8 +212,8 @@
       ]
     },
     {
-      "title": "渦輪取功並維持壓縮",
-      "explanation": "高溫燃氣膨脹驅動動力渦輪，渦輪經共軸軸將功率回傳至壓縮機；達到自持運轉後，起動系統可退出。",
+      "title": "Turbine Power Extraction and Sustaining Compression",
+      "explanation": "The expanding hot gas drives the power turbine, which transmits power back to the compressor through the coaxial shaft. Once self-sustaining operation is reached, the starter system can disengage.",
       "activeParts": [
         "combustor",
         "turbine",
@@ -222,8 +222,8 @@
       ]
     },
     {
-      "title": "供應輔助功並排氣",
-      "explanation": "穩定運轉時，附件傳動驅動發電機供電；做功後的燃氣由排氣導管排出，空氣、燃油與燃氣的流向及能量轉換彼此區分。",
+      "title": "Supplying Auxiliary Power and Exhausting Gas",
+      "explanation": "During stable operation, the accessory drive operates the generator to supply electricity. The gas, having produced work, exits through the exhaust duct. The flow paths of air, fuel, and combustion gas, and the conversion of energy, are distinguished from one another.",
       "activeParts": [
         "turbine",
         "shaft",
@@ -311,165 +311,165 @@
     "generator"
   ],
   "learningObjectives": [
-    "辨認進氣道、壓縮機、燃燒室、燃油噴嘴、動力渦輪、共軸傳動軸、排氣導管與附件發電機各自的功能。",
-    "依正確因果順序說明空氣壓縮、燃油燃燒、渦輪取功、軸功回傳及燃氣排出的循環。",
-    "區分 APU 的輔助供電用途與主引擎推進功能，並解釋渦輪如何同時維持壓縮機運轉及供應附件功。"
+    "Identify the functions of the air intake duct, compressor, combustion chamber, fuel nozzle, power turbine, coaxial drive shaft, exhaust duct, and accessory generator.",
+    "Explain the cycle in the correct causal sequence: air compression, fuel combustion, turbine power extraction, transmission of shaft power back to the compressor, and gas exhaust.",
+    "Distinguish the APU's auxiliary power-supply function from the main engine's propulsion function, and explain how the turbine both keeps the compressor operating and supplies power to accessories."
   ],
-  "studyQuestion": "若燃燒室停止供油燃燒，壓縮機、動力渦輪、共軸傳動軸與發電機的能量來源及運轉狀態會如何改變？請依能量流向說明，並指出為何 APU 不能因此視為主推進引擎。",
-  "caveat": "本件為概念工程模型，以典型燃氣渦輪式 APU 的共通工作原理製作教學剖視；並非特定廠牌、機型或真實裝置的精確複製品。幾何比例、附件發電機位置及簡化零件關係為視覺化示意，未呈現起動機、控制器、點火器、軸承、冷卻潤滑系統或完整供氣管路，不可作為製造、維修或操作依據。",
+  "studyQuestion": "If fuel supply and combustion in the combustion chamber stop, how would the energy sources and operating states of the compressor, power turbine, coaxial drive shaft, and generator change? Explain in terms of energy flow, and indicate why this does not make the APU a main propulsion engine.",
+  "caveat": "This is a conceptual engineering model showing a sectional teaching view based on the common operating principles of a typical gas-turbine APU. It is not an exact reproduction of any specific brand, aircraft type, or real device. The geometric proportions, accessory generator location, and simplified component relationships are for visualization. The model does not show the starter, controller, igniter, bearings, cooling and lubrication systems, or complete air-supply ducting, and must not be used as a basis for manufacturing, maintenance, or operation.",
   "mathCourse": {
     "id": "5-15",
-    "title": "輔助動力裝置（APU）",
+    "title": "Auxiliary power unit (APU)",
     "equations": [
       {
-        "name": "渦輪取功與軸系功率平衡（穩態簡化模型）",
-        "equation": "Pₜ ≈ ṁ cₚ (T₃ − T₄)，且 Pₜ = P꜀ + Pₐ + Pₗ",
+        "name": "Turbine power extraction and shaft power balance (steady-state simplified model)",
+        "equation": "Pₜ ≈ ṁ cₚ (T₃ − T₄), and Pₜ = P꜀ + Pₐ + Pₗ",
         "variables": [
           {
             "symbol": "Pₜ",
-            "meaning": "動力渦輪傳至共軸軸系的功率",
+            "meaning": "Power transmitted by the power turbine to the coaxial shaft system",
             "unit": "W"
           },
           {
             "symbol": "ṁ",
-            "meaning": "流經渦輪的燃氣質量流率",
+            "meaning": "Mass flow rate of gas through the turbine",
             "unit": "kg·s⁻¹"
           },
           {
             "symbol": "cₚ",
-            "meaning": "燃氣定壓比熱的近似值",
+            "meaning": "Approximate value of the gas specific heat at constant pressure",
             "unit": "J·kg⁻¹·K⁻¹"
           },
           {
-            "symbol": "T₃、T₄",
-            "meaning": "渦輪入口、出口的燃氣絕對溫度",
+            "symbol": "T₃, T₄",
+            "meaning": "Absolute gas temperatures at the turbine inlet and outlet",
             "unit": "K"
           },
           {
-            "symbol": "P꜀、Pₐ、Pₗ",
-            "meaning": "壓縮機所需軸功率、附件負載功率、軸系損失功率",
+            "symbol": "P꜀, Pₐ, Pₗ",
+            "meaning": "Shaft power required by the compressor, accessory load power, and shaft-system loss power",
             "unit": "W"
           }
         ],
-        "assumptions": "以穩態、單一流道控制體估算渦輪焓降功率，假設 cₚ 可視為常數且忽略動能、位能變化；軸系平衡忽略儲能變化。實際燃氣比熱會隨溫度改變，且熱損、附件負載與非穩態啟動均可能使此近似失效。",
+        "assumptions": "Estimate turbine enthalpy-drop power using a steady-state, single-flow-path control volume. Assume cₚ can be treated as constant and neglect changes in kinetic and potential energy; neglect changes in stored energy in the shaft-system balance. The actual gas specific heat varies with temperature, and heat losses, accessory loads, and transient startup may all cause this approximation to fail.",
         "workedExample": {
-          "question": "假設教學用燃氣流率為 0.20 kg·s⁻¹，cₚ = 1100 J·kg⁻¹·K⁻¹，渦輪入口與出口溫度分別為 900 K 與 700 K；壓縮機需 30 kW、軸系損失為 2 kW。依簡化模型，附件最多可取得多少軸功率？",
+          "question": "Assume a gas flow rate of 0.20 kg·s⁻¹ for a teaching example, cₚ = 1100 J·kg⁻¹·K⁻¹, and turbine inlet and outlet temperatures of 900 K and 700 K, respectively; the compressor requires 30 kW and shaft-system losses are 2 kW. According to the simplified model, what is the maximum shaft power available to the accessories?",
           "steps": [
-            "計算渦輪功率：Pₜ ≈ 0.20 kg·s⁻¹ × 1100 J·kg⁻¹·K⁻¹ × (900−700) K = 44,000 W = 44 kW。",
-            "用軸系平衡扣除壓縮機及損失：Pₐ = 44 kW − 30 kW − 2 kW = 12 kW。"
+            "Calculate turbine power: Pₜ ≈ 0.20 kg·s⁻¹ × 1100 J·kg⁻¹·K⁻¹ × (900−700) K = 44,000 W = 44 kW.",
+            "Subtract the compressor power and losses using the shaft-system balance: Pₐ = 44 kW − 30 kW − 2 kW = 12 kW."
           ],
-          "answer": "簡化模型下可供附件的軸功率為 12 kW；這是自訂示例，不代表任何實機性能。"
+          "answer": "The simplified model gives 12 kW of shaft power available to the accessories; this is a made-up example and does not represent the performance of any actual machine."
         }
       },
       {
-        "name": "共軸轉軸的轉矩—角速度功率關係",
+        "name": "Torque–angular velocity power relationship for a coaxial rotating shaft",
         "equation": "Pₛ = τ ω",
         "variables": [
           {
             "symbol": "Pₛ",
-            "meaning": "轉軸傳遞的機械功率",
+            "meaning": "Mechanical power transmitted by a rotating shaft",
             "unit": "W"
           },
           {
             "symbol": "τ",
-            "meaning": "轉軸傳遞的轉矩",
+            "meaning": "Torque transmitted by a rotating shaft",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "轉軸角速度",
+            "meaning": "Angular velocity of the rotating shaft",
             "unit": "rad·s⁻¹"
           }
         ],
-        "assumptions": "適用於旋轉軸在所考察瞬間或穩定狀態下的機械功率計算，採一致的轉矩與角速度方向符號；忽略軸的扭轉振動及彈性儲能。若轉速或轉矩快速變動，這仍是瞬時功率關係，但不能單獨描述完整暫態與軸系損耗。",
+        "assumptions": "Applies to calculating the mechanical power of a rotating shaft at the instant under consideration or in a steady state, using consistent sign conventions for torque and angular velocity directions; neglects shaft torsional vibration and elastic energy storage. If speed or torque changes rapidly, this is still an instantaneous power relationship, but it cannot by itself describe the complete transient behavior or shaft-system losses.",
         "workedExample": {
-          "question": "某教學示例的共軸傳動段承受 40 N·m 轉矩，角速度為 150 rad·s⁻¹；該段傳遞多少機械功率？",
+          "question": "In a teaching example, a coaxial drive section is subjected to a torque of 40 N·m and has an angular velocity of 150 rad·s⁻¹. How much mechanical power does this section transmit?",
           "steps": [
-            "代入 Pₛ = τω：Pₛ = 40 N·m × 150 rad·s⁻¹。",
-            "計算得 Pₛ = 6000 N·m·s⁻¹ = 6000 W，因 rad 為無因次量，單位為瓦特。"
+            "Substitute into Pₛ = τω: Pₛ = 40 N·m × 150 rad·s⁻¹.",
+            "The result is Pₛ = 6000 N·m·s⁻¹ = 6000 W; since rad is dimensionless, the unit is watts."
           ],
-          "answer": "轉軸傳遞功率為 6.0 kW；數值僅為自訂教學例題。"
+          "answer": "The shaft transmits 6.0 kW of power; this value is from a made-up teaching example only."
         }
       },
       {
-        "name": "附件發電機的軸功—電功轉換",
+        "name": "Shaft-power-to-electrical-power conversion in an accessory generator",
         "equation": "Pₑ = ηg Pₛ,₉",
         "variables": [
           {
             "symbol": "Pₑ",
-            "meaning": "發電機輸出的電功率",
+            "meaning": "Electrical power output of the generator",
             "unit": "W"
           },
           {
             "symbol": "ηg",
-            "meaning": "發電機將軸功轉成電功的效率，介於 0 與 1",
+            "meaning": "Efficiency with which the generator converts shaft power into electrical power, between 0 and 1",
             "unit": "1"
           },
           {
             "symbol": "Pₛ,₉",
-            "meaning": "傳入附件發電機的軸功率",
+            "meaning": "Shaft power supplied to the accessory generator",
             "unit": "W"
           }
         ],
-        "assumptions": "將發電機與附件傳動視為一個等效轉換器，並假設所用效率在該工作點可視為常數；未分別計入電力電子、配線或其他附件損失。效率會隨轉速、負載與溫度改變，因此此式不能當作固定實機性能值。",
+        "assumptions": "Treat the generator and accessory drive as a single equivalent converter, and assume the efficiency used can be treated as constant at the operating point; losses in power electronics, wiring, or other accessories are not accounted for separately. Efficiency varies with speed, load, and temperature, so this equation should not be treated as a fixed performance value for an actual machine.",
         "workedExample": {
-          "question": "假設一個教學示例中有 8.0 kW 軸功輸入發電機，該工作點的等效效率取 0.85，電輸出功率為何？",
+          "question": "Suppose a teaching example has 8.0 kW of shaft power input to a generator, with an equivalent efficiency of 0.85 at the operating point. What is the electrical output power?",
           "steps": [
-            "將效率寫成無因次數值：ηg = 0.85，並代入 Pₑ = ηg Pₛ,₉。",
-            "計算 Pₑ = 0.85 × 8.0 kW = 6.8 kW；其餘 1.2 kW 在此簡化模型中視為轉換損失。"
+            "Express the efficiency as a dimensionless value: ηg = 0.85, and substitute into Pₑ = ηg Pₛ,₉.",
+            "Calculate Pₑ = 0.85 × 8.0 kW = 6.8 kW; in this simplified model, the remaining 1.2 kW is treated as conversion loss."
           ],
-          "answer": "發電機電功率輸出為 6.8 kW；這是自訂數值的教學計算，並非特定設備規格。"
+          "answer": "The generator's electrical power output is 6.8 kW; this is a teaching calculation using made-up values, not a specification for any particular equipment."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依剖視模型指出進氣道、壓縮機、燃燒室、動力渦輪、共軸軸、排氣導管與附件發電機，並用箭頭描述空氣由左向右的路徑。",
-        "prerequisites": "具備觀察圖形、辨認零件及比較快慢或多少的日常經驗即可。",
-        "lesson": "空氣先由進氣道進入，再由壓縮機送往燃燒室；燃油噴嘴供應的燃油在燃燒室與壓縮空氣混合燃燒。熱燃氣推動動力渦輪，渦輪透過共軸軸帶動壓縮機，部分剩餘功可供發電機使用，燃氣則由排氣導管排出。APU 是輔助供電等用途的裝置，不是飛機主推進引擎。",
-        "activity": "使用不同顏色的紙箭頭標出空氣、燃油、燃氣及軸功路徑，並將八個模型零件卡片放到正確位置。",
-        "challenge": "若燃燒停止，指出哪一段仍可能因轉子慣性短暫轉動，以及為何發電機不能長時間維持輸出。"
+        "level": "Elementary School",
+        "objective": "Using a cutaway model, identify the inlet duct, compressor, combustion chamber, power turbine, coaxial shaft, exhaust duct, and accessory generator, and use arrows to describe the path of air from left to right.",
+        "prerequisites": "Everyday experience observing pictures, identifying parts, and comparing what is faster or slower, or more or less, is sufficient.",
+        "lesson": "Air first enters through the inlet duct, then the compressor sends it to the combustion chamber; fuel supplied by the fuel nozzle mixes with the compressed air and burns in the combustion chamber. The hot gas drives the power turbine, which drives the compressor through the coaxial shaft. Some of the remaining power can be used by the generator, while the gas exits through the exhaust duct. An APU is a device for auxiliary power supply and other purposes; it is not the aircraft's main propulsion engine.",
+        "activity": "Use paper arrows of different colors to mark the paths of air, fuel, gas, and shaft power, and place the eight model-part cards in the correct positions.",
+        "challenge": "If combustion stops, identify which part may continue rotating briefly due to rotor inertia, and explain why the generator cannot maintain output for a long time."
       },
       {
-        "level": "國中",
-        "objective": "能以比例及單位代入渦輪焓降功率估算，並說明渦輪功率須先支應壓縮機與軸系損失。",
-        "prerequisites": "理解質量流率、溫度差、乘法比例及 kW 與 W 的換算。",
-        "lesson": "穩態簡化模型以 Pₜ ≈ ṁcₚ(T₃−T₄) 表示燃氣流經渦輪釋出的功率估值。當其他量固定，質量流率或溫度降幅增加，估計取功率會按比例增加。軸系功率平衡再將渦輪功率分配給壓縮機、附件與損失，不能把渦輪的全部功率都當作發電機輸出。",
-        "activity": "以公式中的自訂小數數值完成兩組單位換算，並以表格比較溫度降幅加倍時估計渦輪功率的變化。",
-        "challenge": "若渦輪供出的功率低於壓縮機需求與損失之和，判斷附件可用功率的符號所代表的物理意義，並以能量流向解釋。"
+        "level": "Middle School",
+        "objective": "Substitute values and units proportionally to estimate turbine enthalpy-drop power, and explain that turbine power must first supply the compressor and shaft-system losses.",
+        "prerequisites": "Understand mass flow rate, temperature difference, proportional multiplication, and conversion between kW and W.",
+        "lesson": "The steady-state simplified model represents the estimated power released by the gas as it passes through the turbine as Pₜ ≈ ṁcₚ(T₃−T₄). With other quantities fixed, increasing the mass flow rate or temperature drop increases the estimated extracted power in proportion. The shaft power balance then allocates turbine power to the compressor, accessories, and losses; the turbine's entire power must not be treated as generator output.",
+        "activity": "Use made-up decimal values in the formula to complete two unit conversions, and compare in a table how the estimated turbine power changes when the temperature drop doubles.",
+        "challenge": "If the power supplied by the turbine is less than the sum of the compressor demand and losses, interpret the physical meaning of the sign of the power available to the accessories, and explain it in terms of energy flow."
       },
       {
-        "level": "高中",
-        "objective": "能代數重排三個模型，繪製簡化功率分配圖，並區分軸功、轉矩與角速度及電功率與軸功率。",
-        "prerequisites": "具備代數移項、科學記號、單位分析及讀取簡單座標圖的能力。",
-        "lesson": "共軸軸系的瞬時機械功率由 Pₛ=τω 給出，因此相同功率可由不同的轉矩與角速度組合傳遞。發電機輸出則以 Pₑ=ηgPₛ,₉ 表示，效率小於一時電功率低於輸入軸功率。可把渦輪取功、壓縮機需求、附件負載及損失畫成有向功率流圖，檢查每一節點的能量收支。",
-        "activity": "建立一張以角速度為橫軸、轉矩為縱軸的等功率曲線圖，並在旁以功率流圖標示渦輪、壓縮機與發電機的功率方向。",
-        "challenge": "使用自訂的 ηg 與軸功輸入計算電輸出，並指出若效率被誤當成 100%，功率流圖中會出現何種能量收支錯誤。"
+        "level": "High School",
+        "objective": "Rearrange three models algebraically, draw a simplified power-distribution diagram, and distinguish shaft power, torque, and angular velocity, as well as electrical power and shaft power.",
+        "prerequisites": "Ability to rearrange algebraic equations, use scientific notation, perform dimensional analysis, and read simple coordinate plots.",
+        "lesson": "The instantaneous mechanical power of a coaxial shaft system is given by Pₛ=τω; therefore, the same power can be transmitted by different combinations of torque and angular velocity. Generator output is represented by Pₑ=ηgPₛ,₉; when efficiency is less than one, electrical power is lower than the input shaft power. The power extracted by the turbine, compressor demand, accessory load, and losses can be drawn as a directed power-flow diagram to check the energy balance at each node.",
+        "activity": "Create a constant-power curve plot with angular velocity on the horizontal axis and torque on the vertical axis, and show the directions of power flow for the turbine, compressor, and generator in a power-flow diagram alongside it.",
+        "challenge": "Calculate electrical output using a made-up ηg and shaft power input, and explain what energy-balance error would appear in the power-flow diagram if efficiency were incorrectly treated as 100%."
       },
       {
-        "level": "大學",
-        "objective": "能以控制體能量方程與旋轉機械功率關係建立 APU 的簡化工程模型，並辨識模型邊界與近似誤差來源。",
-        "prerequisites": "具備熱力學第一定律、定壓比熱、穩態質量流率、功率及基本微積分概念。",
-        "lesson": "將燃氣通過渦輪視為穩態控制體，在忽略動能與位能變化時，可用焓降近似渦輪輸出功率；若比熱顯著隨溫度變化，應改用焓函數差而非固定 cₚ。以軸功平衡連接動力渦輪、壓縮機及附件負載，並以 P=τω 描述旋轉傳遞。發電機效率將機械輸入映射為電輸出，但實際效率與工作點相關。",
-        "activity": "撰寫可重複計算的試算表或短程式，輸入自訂的流率、溫度、壓縮機需求及效率，輸出渦輪、附件軸功與電功率，並作量綱檢查。",
-        "challenge": "提出一個把燃氣比熱視為常數可能造成偏差的工況，說明需要哪些額外熱物性或量測資料才能改善估計。"
+        "level": "University",
+        "objective": "Develop a simplified engineering model of an APU using the control-volume energy equation and rotating-machinery power relationship, and identify the model boundaries and sources of approximation error.",
+        "prerequisites": "Knowledge of the first law of thermodynamics, specific heat at constant pressure, steady-state mass flow rate, power, and basic calculus concepts.",
+        "lesson": "Treating the gas flow through the turbine as a steady-state control volume, the enthalpy drop can be used to approximate turbine output power when changes in kinetic and potential energy are neglected. If specific heat varies significantly with temperature, use the difference in enthalpy functions rather than a constant cₚ. Connect the power turbine, compressor, and accessory loads using the shaft power balance, and describe rotational transmission using P=τω. Generator efficiency maps mechanical input to electrical output, but actual efficiency depends on the operating point.",
+        "activity": "Write a spreadsheet or short program that can be run repeatedly. Input made-up values for flow rate, temperature, compressor demand, and efficiency, then output turbine power, accessory shaft power, and electrical power, and perform a dimensional check.",
+        "challenge": "Propose an operating condition in which treating the gas specific heat as constant could cause bias, and explain what additional thermophysical-property or measurement data would be needed to improve the estimate."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次量與數值方法比較不同尺度的簡化 APU 功率轉換情境，並設計可辨識模型參數的量測方案。",
-        "prerequisites": "具備熱力學、流體力學、數值計算、誤差傳播及基本系統辨識知識。",
-        "lesson": "可用無因次化的功率係數、溫度比及效率，將質量流率—溫度降模型與轉軸功率模型置於一致的尺度分析架構。數值模型可加入溫度相依比熱、非零熱損與轉速依賴效率，但應明確區分可量測量與待估參數。辨識時需檢查輸入激勵是否足以區分壓縮機需求、軸系損失及發電效率的影響。",
-        "activity": "以一組自行生成且標註為合成資料的流率、溫度、轉速及電功率觀測值，進行參數敏感度或最小平方法估計，並以殘差圖檢查模型偏差。",
-        "challenge": "設計一個不涉及實機操作的合成研究案例，說明如何透過多個負載點區分固定軸損與隨轉速變化的損失，並指出參數相關性可能造成的不可辨識性。"
+        "level": "Graduate School",
+        "objective": "Compare simplified APU power-conversion scenarios at different scales using dimensionless quantities and numerical methods, and design a measurement plan to identify model parameters.",
+        "prerequisites": "Knowledge of thermodynamics, fluid mechanics, numerical computation, error propagation, and basic system identification.",
+        "lesson": "Dimensionless power coefficients, temperature ratios, and efficiencies can be used to place the mass-flow-rate–temperature-drop model and the rotating-shaft power model within a consistent scaling-analysis framework. A numerical model can include temperature-dependent specific heat, nonzero heat losses, and speed-dependent efficiency, but should clearly distinguish measurable quantities from parameters to be estimated. During identification, check that the input excitation is sufficient to distinguish the effects of compressor demand, shaft-system losses, and generator efficiency.",
+        "activity": "Use a self-generated set of flow-rate, temperature, speed, and electrical-power observations, clearly labeled as synthetic data, to perform parameter sensitivity analysis or least-squares estimation, and use residual plots to check for model bias.",
+        "challenge": "Design a synthetic research case that does not involve operating actual equipment. Explain how multiple load points could be used to distinguish fixed shaft losses from losses that vary with speed, and identify how parameter correlation could cause a lack of identifiability."
       },
       {
-        "level": "博士",
-        "objective": "能形成可驗證且邊界清楚的 APU 能量轉換研究問題，使用多物理模型、實驗設計及不確定度分析評估結論的可信範圍。",
-        "prerequisites": "具備進階燃氣渦輪熱力學、旋轉機械、實驗方法、統計推論及研究倫理訓練；可依研究方向選擇相關專長。",
-        "lesson": "研究可從固定比熱的控制體估算出發，延伸至溫度相依物性、部件耦合及負載變動下的非穩態能量收支。應以獨立量測量驗證預測，報告感測器校正、取樣條件與不確定度如何傳播至渦輪功率及電輸出。不同研究路徑可探討熱力學模型、量測可辨識性或部件效率變異，並不必遵循唯一的延伸方向。",
-        "activity": "擬定一份研究計畫，列出可在安全教學環境取得的合成或非運轉量測資料、控制體邊界、基準模型、驗證指標及不確定度傳播方法。",
-        "challenge": "提出一個可延伸的研究問題，例如比較不同物性模型對功率平衡殘差的影響；設計能反駁假說的驗證程序，並討論模型結構誤差、量測偏差與參數不確定度如何限制結論。"
+        "level": "Doctoral Level",
+        "objective": "Formulate a verifiable, clearly bounded research question on APU energy conversion, and use multiphysics models, experimental design, and uncertainty analysis to assess the range of confidence in the findings.",
+        "prerequisites": "Receive advanced training in gas-turbine thermodynamics, rotating machinery, experimental methods, statistical inference, and research ethics; relevant areas of specialization may be selected based on the research direction.",
+        "lesson": "Research can begin with control-volume estimates assuming constant specific heats, then extend to temperature-dependent properties, component coupling, and unsteady energy balances under varying loads. Predictions should be validated using independent measurements, with reports describing how sensor calibration, sampling conditions, and uncertainty propagate to turbine power and electrical output. Different research paths may investigate thermodynamic models, measurement identifiability, or variations in component efficiency; there is no need to follow a single prescribed direction of extension.",
+        "activity": "Draft a research plan specifying synthetic or non-operational measurement data that can be obtained in a safe teaching environment, control-volume boundaries, a baseline model, validation metrics, and an uncertainty propagation method.",
+        "challenge": "Propose an extensible research question, such as comparing how different property models affect power-balance residuals; design a validation procedure that could disprove the hypothesis, and discuss how model-form error, measurement bias, and parameter uncertainty limit the conclusions."
       }
     ]
   }

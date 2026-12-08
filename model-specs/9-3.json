@@ -1,15 +1,15 @@
 {
   "id": "9-3",
   "chapter": 9,
-  "chapterTitle": "變形機械",
-  "name": "全翼式飛機",
-  "detail": "以飛翼氣動布局為核心的概念工程教學模型。機身與機翼融合成連續承載翼體，剖析內部推進、操縱與起落支承；用四階段說明發動機推力、氣流及操縱面的因果關係。此模型不表示任何特定量產機型。",
-  "modelFamily": "飛翼式航空器／氣動布局與推進系統",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Transforming Machine",
+  "name": "Flying-Wing Aircraft",
+  "detail": "A conceptual engineering teaching model centered on a flying-wing aerodynamic configuration. The fuselage and wings merge into a continuous load-bearing wing body. The model examines the internal propulsion, controls, and landing supports, and uses four stages to explain the causal relationships among engine thrust, airflow, and control surfaces. This model does not represent any specific production aircraft.",
+  "modelFamily": "Flying-Wing Aircraft / Aerodynamic Configuration and Propulsion System",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "centerbody",
-      "label": "中央翼身承載體",
+      "label": "Central Wing-Body Load-Bearing Structure",
       "geometry": "wing",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#A8B7C7",
-      "function": "融合機身與機翼的主要承載體，容納乘員艙與主要系統，並以翼面產生升力；沒有傳統細長機身與獨立尾翼。"
+      "function": "The main load-bearing structure, integrating the fuselage and wings, housing the crew compartment and primary systems, and generating lift through its wing surfaces. It has no conventional slender fuselage or separate tail."
     },
     {
       "id": "leftpanel",
-      "label": "左側外翼",
+      "label": "Left Outer Wing",
       "geometry": "wing",
       "position": [
         -1.75,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#7898B5",
-      "function": "延伸中央翼身左側，提供升力與橫向穩定；外翼操縱面可改變局部升力以協助滾轉。"
+      "function": "Extends from the left side of the central wing-body, providing lift and lateral stability. The outer-wing control surfaces can alter local lift to assist with roll."
     },
     {
       "id": "rightpanel",
-      "label": "右側外翼",
+      "label": "Right Outer Wing",
       "geometry": "wing",
       "position": [
         1.75,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#7898B5",
-      "function": "延伸中央翼身右側，與左側共同形成無尾飛翼布局；左右升力差可產生滾轉力矩。"
+      "function": "Extends from the right side of the central wing-body and, together with the left side, forms a tailless flying-wing configuration. A difference in lift between the left and right sides can generate a rolling moment."
     },
     {
       "id": "propulsion",
-      "label": "內埋推進單元",
+      "label": "Embedded Propulsion Unit",
       "geometry": "cylinder",
       "position": [
         0,
@@ -93,11 +93,11 @@
         -0.2
       ],
       "color": "#D47A37",
-      "function": "以概念化內埋動力單元代表發動機；將燃料化學能轉成軸功／噴流動能，向後加速空氣並產生向前推力。不是特定發動機型式。"
+      "function": "Represents an engine using a conceptual embedded power unit. It converts the chemical energy of fuel into shaft work and/or jet kinetic energy, accelerates air rearward, and generates forward thrust. It is not a specific engine type."
     },
     {
       "id": "inlet",
-      "label": "上背式進氣道",
+      "label": "Upper-Surface Inlet",
       "geometry": "pipe",
       "position": [
         0,
@@ -115,11 +115,11 @@
         -0.7
       ],
       "color": "#49A6A2",
-      "function": "將飛行中的空氣導入內埋推進單元；入口位於翼身上表面後段的示意位置，實際進氣道形狀須依具體設計驗證。"
+      "function": "Channels the air encountered in flight into the embedded propulsion unit. The inlet is shown schematically on the aft portion of the upper wing-body surface; the actual inlet shape must be validated for the specific design."
     },
     {
       "id": "elevonL",
-      "label": "左側升降副翼",
+      "label": "Left Elevon",
       "geometry": "panel",
       "position": [
         -1.23,
@@ -137,11 +137,11 @@
         -0.24
       ],
       "color": "#E5B84B",
-      "function": "左側後緣可偏轉操縱面，兼具升降舵與副翼功能；左右同向偏轉改變俯仰力矩，差動偏轉改變滾轉力矩。"
+      "function": "A deflectable control surface on the left trailing edge that functions as both an elevator and an aileron. Deflecting both sides in the same direction changes pitch moment, while differential deflection changes roll moment."
     },
     {
       "id": "elevonR",
-      "label": "右側升降副翼",
+      "label": "Right Elevon",
       "geometry": "panel",
       "position": [
         1.23,
@@ -159,11 +159,11 @@
         -0.24
       ],
       "color": "#E5B84B",
-      "function": "右側後緣可偏轉操縱面，與左側配合控制俯仰及滾轉；其偏轉改變局部氣流與升力，而非直接提供推力。"
+      "function": "A deflectable control surface on the right trailing edge that works with the left side to control pitch and roll. Its deflection changes local airflow and lift, rather than directly providing thrust."
     },
     {
       "id": "landinggear",
-      "label": "主起落架支柱與輪組",
+      "label": "Main Landing Gear Strut and Wheel Assembly",
       "geometry": "cylinder",
       "position": [
         0.7,
@@ -181,21 +181,21 @@
         0.45
       ],
       "color": "#59636F",
-      "function": "代表主起落架的支柱與輪組，在地面承受重量並於滑跑時提供滾動支承；示意為伸出狀態，不呈現收放機構細節。"
+      "function": "Represents the strut and wheel assembly of the main landing gear, which supports the aircraft's weight on the ground and provides rolling support during taxi. It is shown extended; details of the retraction mechanism are not depicted."
     }
   ],
   "energyPath": [
-    "燃料化學能供給內埋推進單元，轉換為軸功及／或排氣流動能。",
-    "上背式進氣道將環境空氣導入推進單元；推進單元使氣體向後加速，反作用形成向前推力。",
-    "向前推力使飛翼加速，翼身相對空氣前進；翼面周圍流場建立壓力分布並產生升力。",
-    "飛行員操縱指令傳至左右升降副翼，舵面偏轉改變局部氣流與升力分布，形成俯仰或滾轉力矩。",
-    "主起落架在地面階段承受機體重量；離地後其支承不再是升力或推進的來源。"
+    "The chemical energy of the fuel supplies the embedded propulsion unit and is converted into shaft work and/or the kinetic energy of the exhaust flow.",
+    "The upper-surface inlet channels ambient air into the propulsion unit. The unit accelerates the gas rearward, and the reaction produces forward thrust.",
+    "Forward thrust accelerates the flying wing, moving the wing-body forward relative to the air. The flow around the wing surfaces establishes a pressure distribution and generates lift.",
+    "The pilot's control inputs are transmitted to the left and right elevons. Their deflection changes local airflow and lift distribution, creating pitch or roll moments.",
+    "The main landing gear supports the aircraft's weight while on the ground. After takeoff, it is no longer a source of lift or propulsion."
   ],
-  "principle": "全翼式飛機將機翼與機身整合為主要承載翼體，省去傳統獨立尾翼。推進單元向後加速空氣，依動量守恆產生向前推力；前進氣流經翼面形成壓力差而產生升力。由於沒有傳統水平尾翼，後緣升降副翼透過左右同向或差動偏轉改變俯仰、滾轉力矩，操縱效能與穩定性取決於整體氣動設計及控制系統。本概念模型僅示意基本布局與因果，不代表已驗證的穩定性、性能或可飛設計。",
+  "principle": "A flying-wing aircraft integrates the wings and fuselage into a primary load-bearing wing body, eliminating a conventional separate tail. The propulsion unit accelerates air rearward, producing forward thrust in accordance with conservation of momentum. The oncoming airflow creates a pressure difference over the wing surfaces and generates lift. Because there is no conventional horizontal tail, the trailing-edge elevons change pitch and roll moments through same-direction or differential deflection. Control effectiveness and stability depend on the overall aerodynamic design and control system. This conceptual model illustrates only the basic configuration and causal relationships; it does not represent validated stability, performance, or a flyable design.",
   "animationStages": [
     {
-      "title": "地面待飛：支承與進氣",
-      "explanation": "主起落架支承翼身重量；環境空氣位於上背式進氣道入口前方。推進單元尚未建立顯著推力，不能把起落架或操縱面視為推進來源。",
+      "title": "On the Ground: Support and Inlet",
+      "explanation": "The main landing gear supports the weight of the wing-body, and ambient air is ahead of the upper-surface inlet. The propulsion unit has not yet developed significant thrust; neither the landing gear nor the control surfaces should be treated as a source of propulsion.",
       "activeParts": [
         "landinggear",
         "inlet",
@@ -203,8 +203,8 @@
       ]
     },
     {
-      "title": "推進建立：空氣向後加速",
-      "explanation": "空氣經進氣道進入內埋推進單元，燃料能量在該單元轉成氣流動能；氣體向後排出，反作用推力使飛翼向前加速。",
+      "title": "Propulsion Established: Air Accelerated Rearward",
+      "explanation": "Air passes through the inlet into the embedded propulsion unit, where fuel energy is converted into the kinetic energy of the airflow. The gas is discharged rearward, and the reaction thrust accelerates the flying wing forward.",
       "activeParts": [
         "inlet",
         "propulsion",
@@ -212,8 +212,8 @@
       ]
     },
     {
-      "title": "前進升力：翼面承載",
-      "explanation": "飛翼在前進氣流中形成翼面壓力分布，左右外翼與中央翼身共同產生升力；當升力足以支承重量時，飛機離地，起落架不再承載。",
+      "title": "Forward Flight and Lift: The Wing Surfaces Carry the Load",
+      "explanation": "The flying wing develops a pressure distribution over its surfaces in the oncoming airflow. The left and right outer wings and the central wing-body generate lift together. When the lift is sufficient to support the aircraft's weight, the aircraft leaves the ground and the landing gear no longer carries the load.",
       "activeParts": [
         "centerbody",
         "leftpanel",
@@ -223,8 +223,8 @@
       ]
     },
     {
-      "title": "飛行操縱：升降副翼調整力矩",
-      "explanation": "左右升降副翼依操縱指令偏轉；同向偏轉主要調整俯仰力矩，差動偏轉主要調整滾轉力矩。其效果由氣流造成的升力分布改變而來，推進單元持續提供克服阻力的推力。",
+      "title": "Flight Control: Elevons Adjust Moments",
+      "explanation": "The left and right elevons deflect in response to control inputs. Deflecting them in the same direction primarily adjusts pitch moment, while differential deflection primarily adjusts roll moment. These effects result from airflow-induced changes in lift distribution; the propulsion unit continues to provide thrust to overcome drag.",
       "activeParts": [
         "elevonL",
         "elevonR",
@@ -291,180 +291,180 @@
     "landinggear"
   ],
   "learningObjectives": [
-    "辨識全翼布局以承載翼身融合、沒有傳統獨立機身尾翼的結構特徵。",
-    "說明推進單元向後加速氣體如何產生向前推力，以及前進氣流如何使翼面產生升力。",
-    "比較左右升降副翼同向與差動偏轉對俯仰、滾轉力矩的作用，並指出起落架只在地面提供支承。"
+    "Identify the structural features of a flying-wing configuration: an integrated load-bearing wing-body with no conventional separate fuselage and tail.",
+    "Explain how the propulsion unit produces forward thrust by accelerating gas rearward, and how the oncoming airflow generates lift on the wing surfaces.",
+    "Compare how same-direction and differential deflection of the left and right elevons affect pitch and roll moments, and point out that the landing gear provides support only on the ground."
   ],
-  "studyQuestion": "若飛行中左右升降副翼由同向偏轉改為差動偏轉，主要控制力矩如何改變？請沿著操縱面偏轉、局部氣流／升力分布改變到機體轉動的因果鏈解釋；並指出推進單元與起落架各自是否直接造成這種轉動。",
-  "caveat": "本題以概念工程模型呈現全翼式飛機的基本布局與工作原理，不指稱任何特定實機，也不是可飛行設計。進氣道、推進單元、穩定性與操縱效能均為教學示意，實際配置及控制律需由具體航空器設計與驗證決定；模型尺寸僅供視覺拆解，非裝配尺寸或製造參數。",
+  "studyQuestion": "If the left and right elevons change from same-direction deflection to differential deflection during flight, how does the primary control moment change? Explain the causal chain from control-surface deflection, through changes in local airflow and lift distribution, to aircraft rotation. Also indicate whether the propulsion unit and landing gear each directly cause this rotation.",
+  "caveat": "This conceptual engineering model illustrates the basic configuration and operating principles of a flying-wing aircraft. It does not refer to any specific real aircraft and is not a flyable design. The inlet, propulsion unit, stability, and control effectiveness are shown for teaching purposes; actual configurations and control laws must be determined and validated through the design of a specific aircraft. Model dimensions are for visual disassembly only, not assembly dimensions or manufacturing parameters.",
   "mathCourse": {
     "id": "9-3",
-    "title": "全翼式飛機",
+    "title": "Blended-wing-body aircraft",
     "equations": [
       {
-        "name": "翼面升力的準定常模型",
+        "name": "Quasi-steady model of wing-surface lift",
         "equation": "L = ½ρv²SC_L",
         "variables": [
           {
             "symbol": "L",
-            "meaning": "翼面合升力",
+            "meaning": "Total lift on the wing surface",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "空氣密度",
+            "meaning": "Air density",
             "unit": "kg/m³"
           },
           {
             "symbol": "v",
-            "meaning": "相對來流速度",
+            "meaning": "Relative airflow velocity",
             "unit": "m/s"
           },
           {
             "symbol": "S",
-            "meaning": "參考翼面積",
+            "meaning": "Reference wing area",
             "unit": "m²"
           },
           {
             "symbol": "C_L",
-            "meaning": "升力係數，受翼型、迎角及流況影響",
-            "unit": "無因次"
+            "meaning": "Lift coefficient, influenced by airfoil shape, angle of attack, and flow conditions",
+            "unit": "dimensionless"
           }
         ],
-        "assumptions": "用於估算穩定、低速且可近似不可壓縮的來流下之總升力，並假設升力係數在考察範圍內已知且近似固定。失速、強烈非定常流、顯著可壓縮效應或複雜翼身干擾時，不能只靠此式預測；全翼式飛機的實際係數須由適當分析或試驗取得。",
+        "assumptions": "Used to estimate total lift under steady, low-speed inflow that can be approximated as incompressible, assuming the lift coefficient is known and approximately constant over the range considered. This equation alone cannot predict lift during stall, strongly unsteady flow, significant compressibility effects, or complex wing-body interference. The actual coefficients for a blended-wing-body aircraft must be obtained through appropriate analysis or testing.",
         "workedExample": {
-          "question": "某教學用假想翼體取 ρ=1.20 kg/m³、v=20 m/s、S=0.80 m²、C_L=0.50，依準定常模型估算升力。",
+          "question": "For a hypothetical teaching example of a wing-body, take ρ=1.20 kg/m³, v=20 m/s, S=0.80 m², and C_L=0.50, and estimate the lift using the quasi-steady model.",
           "steps": [
-            "代入 L=½ρv²SC_L：L=½×1.20×(20)²×0.80×0.50。",
-            "先算動壓 ½ρv²=0.5×1.20×400=240 N/m²，再乘面積與係數：240×0.80×0.50=96 N。"
+            "Substitute into L=½ρv²SC_L: L=½×1.20×(20)²×0.80×0.50.",
+            "First calculate the dynamic pressure: ½ρv²=0.5×1.20×400=240 N/m². Then multiply by the area and coefficient: 240×0.80×0.50=96 N."
           ],
-          "answer": "估算升力為 96 N；這是自訂教學數值，不代表任何實機性能。"
+          "answer": "The estimated lift is 96 N. These are illustrative values chosen for teaching and do not represent the performance of any actual aircraft."
         }
       },
       {
-        "name": "推進氣流的軸向動量平衡",
+        "name": "Axial momentum balance of the propulsive flow",
         "equation": "T = ṁ(vₑ − v₀) + (pₑ − p₀)Aₑ",
         "variables": [
           {
             "symbol": "T",
-            "meaning": "沿推進軸方向的推力",
+            "meaning": "Thrust along the propulsion axis",
             "unit": "N"
           },
           {
             "symbol": "ṁ",
-            "meaning": "穿越控制體的質量流率",
+            "meaning": "Mass flow rate through the control volume",
             "unit": "kg/s"
           },
           {
             "symbol": "vₑ",
-            "meaning": "排氣截面軸向速度",
+            "meaning": "Axial velocity at the exhaust cross-section",
             "unit": "m/s"
           },
           {
             "symbol": "v₀",
-            "meaning": "入口遠場軸向速度",
+            "meaning": "Far-field axial inlet velocity",
             "unit": "m/s"
           },
           {
             "symbol": "(pₑ−p₀)Aₑ",
-            "meaning": "出口與環境壓力不平衡所對應的推力項；Aₑ為出口面積",
+            "meaning": "Thrust term corresponding to the pressure imbalance between the outlet and the ambient; Aₑ is the outlet area",
             "unit": "N"
           }
         ],
-        "assumptions": "此為沿推進軸的一維、穩態控制體動量式，忽略外壁軸向壓力合力及其他流向；若出口壓力與環境壓力相等，壓力項為零。真實內埋推進單元的流場、質量流率與壓力分布須依具體構型求解，本例不代表特定發動機型式或性能。",
+        "assumptions": "This is a one-dimensional, steady control-volume momentum equation along the propulsion axis. It neglects the net axial pressure force on the outer wall and other flow directions. If the outlet pressure equals the ambient pressure, the pressure term is zero. The flow field, mass flow rate, and pressure distribution of a real embedded propulsion unit must be determined for its specific configuration; this example does not represent any particular engine type or performance.",
         "workedExample": {
-          "question": "假設一個理想化推進控制體的 ṁ=0.40 kg/s、v₀=10 m/s、vₑ=70 m/s，且出口與環境壓力相等，求軸向推力。",
+          "question": "Assume an idealized propulsion control volume has ṁ=0.40 kg/s, v₀=10 m/s, and vₑ=70 m/s, with outlet pressure equal to ambient pressure. Find the axial thrust.",
           "steps": [
-            "因 pₑ=p₀，壓力推力項為零，故 T=ṁ(vₑ−v₀)。",
-            "T=0.40 kg/s×(70−10) m/s=24 kg·m/s²=24 N。"
+            "Because pₑ=p₀, the pressure-thrust term is zero, so T=ṁ(vₑ−v₀).",
+            "T=0.40 kg/s×(70−10) m/s=24 kg·m/s²=24 N."
           ],
-          "answer": "理想化軸向推力為 24 N，方向與排氣動量增加方向相反；數值僅為自訂教學例。"
+          "answer": "The idealized axial thrust is 24 N, in the direction opposite to the increase in exhaust momentum. This value is for an illustrative teaching example only."
         }
       },
       {
-        "name": "左右外翼升力差所致滾轉力矩",
+        "name": "Rolling moment caused by the difference in lift between the left and right outer wings",
         "equation": "Mₓ = bₑ(Lᵣ − Lₗ)/2",
         "variables": [
           {
             "symbol": "Mₓ",
-            "meaning": "繞機體縱軸的滾轉力矩",
+            "meaning": "Rolling moment about the aircraft's longitudinal axis",
             "unit": "N·m"
           },
           {
             "symbol": "bₑ",
-            "meaning": "左右升力合力作用線間的有效橫向距離",
+            "meaning": "Effective lateral distance between the lines of action of the left and right resultant lifts",
             "unit": "m"
           },
           {
             "symbol": "Lᵣ",
-            "meaning": "右側翼面升力",
+            "meaning": "Lift on the right wing surface",
             "unit": "N"
           },
           {
             "symbol": "Lₗ",
-            "meaning": "左側翼面升力",
+            "meaning": "Lift on the left wing surface",
             "unit": "N"
           }
         ],
-        "assumptions": "把左右升力分別集中於對稱位置 ±bₑ/2，且只計這兩個垂直力對縱軸的力矩；符號依右側升力較大為正的約定。實際升降副翼會改變分布升力，還可能伴隨其他氣動力矩與耦合，故此式只說明差動升力的基本因果，不可當作飛行器操縱效能或控制律模型。",
+        "assumptions": "Treat the left and right lifts as concentrated at symmetric positions ±bₑ/2, and include only the moments about the longitudinal axis produced by these two vertical forces. The sign convention is positive when the right-side lift is greater. Actual elevons change the distributed lift and may also produce other aerodynamic moments and coupling effects. Thus, this equation illustrates only the basic cause-and-effect relationship of differential lift and must not be treated as a model of aircraft control effectiveness or a control law.",
         "workedExample": {
-          "question": "假設左右升力作用線間有效距離 bₑ=4.0 m，差動升降副翼使 Lᵣ=130 N、Lₗ=110 N，求此簡化模型的滾轉力矩。",
+          "question": "Assume the effective distance between the lines of action of the left and right lifts is bₑ=4.0 m. Differential elevon deflection produces Lᵣ=130 N and Lₗ=110 N. Find the rolling moment in this simplified model.",
           "steps": [
-            "先求升力差：Lᵣ−Lₗ=130−110=20 N。",
-            "代入 Mₓ=(4.0 m/2)×20 N=40 N·m。"
+            "First find the lift difference: Lᵣ−Lₗ=130−110=20 N.",
+            "Substitute to obtain Mₓ=(4.0 m/2)×20 N=40 N·m."
           ],
-          "answer": "滾轉力矩為 +40 N·m（依右側升力較大為正的約定）；數值為自訂教學示例。"
+          "answer": "The rolling moment is +40 N·m (using the convention that positive means greater lift on the right); the value is an illustrative teaching example."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出全翼式飛機的中央翼身承載體、左右外翼、進氣道、推進單元、升降副翼與起落架，並說明起落架在地面支承、翼面在空中產生升力。",
-        "prerequisites": "具備推、拉、上、下、快、慢等日常方向與運動概念。",
-        "lesson": "觀察翼身連成一體、沒有傳統細長機身與獨立尾翼的概念模型。用紙片或手掌感受迎風時氣流作用，理解翼面受氣流作用可向上承載。再以左右手代表升降副翼：兩側同向改變偏轉會影響俯仰，左右不一樣則造成左右升力不平衡並傾向滾轉。",
-        "activity": "用紙製平面輪廓標出左右外翼、上背式進氣道與起落架，再以箭頭貼紙畫出空氣向後流、推力向前、升力向上及地面支承方向。",
-        "challenge": "用自己的話依序說明推進單元、前進氣流、翼面升力與起落架各在何時發揮作用，並指出起落架不是飛行中的升力來源。"
+        "level": "Elementary School",
+        "objective": "Can identify the central load-bearing wing-body, left and right outer wings, air inlets, propulsion units, elevons, and landing gear of a blended-wing-body aircraft, and explain that the landing gear supports the aircraft on the ground while the wing surfaces generate lift in the air.",
+        "prerequisites": "Has everyday concepts of directions and motion, such as push, pull, up, down, fast, and slow.",
+        "lesson": "Observe a conceptual model with the wing and body integrated, without a conventional long, narrow fuselage or separate tail. Use a piece of paper or the palm of the hand to feel how airflow acts when facing the wind, and understand that airflow acting on a wing surface can support it upward. Then use the left and right hands to represent the elevons: changing both sides' deflection in the same direction affects pitch, while unequal deflection on the two sides creates an imbalance in left-right lift and tends to cause roll.",
+        "activity": "Use a flat paper outline to mark the left and right outer wings, dorsal air inlets, and landing gear. Then use arrow stickers to show air flowing backward, thrust acting forward, lift acting upward, and ground support.",
+        "challenge": "In their own words, explain in sequence when the propulsion units, forward airflow, wing-surface lift, and landing gear each play a role, and point out that the landing gear is not a source of lift during flight."
       },
       {
-        "level": "國中",
-        "objective": "能用比例關係估算準定常升力，並以左右升力差解釋升降副翼差動偏轉造成滾轉力矩的方向。",
-        "prerequisites": "理解質量、速度、面積、力與力臂，能進行平方及帶單位的乘除運算。",
-        "lesson": "以 L=½ρv²SC_L 認識升力與空氣密度、翼面積及升力係數成正比，與速度平方成正比，因此在係數不變的模型內速度加倍會使升力成為四倍。接著將左右翼的合升力想像成相距 bₑ 的兩個力，使用 Mₓ=bₑ(Lᵣ−Lₗ)/2 計算差動力矩。推進氣流的動量變化則說明空氣向後加速與飛機向前受力的關係。",
-        "activity": "以本題公式各自設計一組小數值，計算速度變化前後升力及左右升力差的力矩，並在圖上標出每個量的單位與正方向。",
-        "challenge": "若左右升力相等，計算簡化模型的滾轉力矩並解釋結果；再說明為何不能只憑這個等式推斷真實全翼式飛機的穩定性。"
+        "level": "Middle School",
+        "objective": "Can estimate quasi-steady lift using proportional relationships and use the difference between left and right lift to explain the direction of the rolling moment caused by differential elevon deflection.",
+        "prerequisites": "Understands mass, velocity, area, force, and moment arm, and can perform squaring and multiplication and division with units.",
+        "lesson": "Use L=½ρv²SC_L to understand that lift is proportional to air density, wing area, and lift coefficient, and proportional to the square of velocity. Therefore, in a model with a constant coefficient, doubling the velocity makes lift four times as large. Next, represent the resultant lifts on the left and right wings as two forces separated by bₑ, and use Mₓ=bₑ(Lᵣ−Lₗ)/2 to calculate the moment due to differential lift. The change in momentum of the propulsive flow explains the relationship between accelerating air backward and the force on the aircraft forward.",
+        "activity": "Choose a set of small values for each equation in this exercise, calculate lift before and after a change in velocity and the moment due to left-right lift difference, and label every quantity's units and positive direction on a diagram.",
+        "challenge": "If the left and right lifts are equal, calculate the rolling moment in the simplified model and explain the result. Then explain why the stability of a real blended-wing-body aircraft cannot be inferred from this equation alone."
       },
       {
-        "level": "高中",
-        "objective": "能代數重排三個模型、繪製升力對速度平方或滾轉力矩對升力差的圖，並分析假設改變時結論何時失效。",
-        "prerequisites": "熟悉代數移項、比例圖、向量方向、牛頓第二定律與 SI 單位換算。",
-        "lesson": "將升力式改寫為 L 對 v² 的線性關係，斜率為 ½ρSC_L，並用圖表區分資料趨勢與模型假設。由一維控制體動量平衡推得推力的動量項及壓力項，檢查 kg/s 乘 m/s 得 N。再以力臂向量與左右垂直力的叉積理解滾轉力矩的正負，辨別同向偏轉與差動偏轉所造成的主要控制效果。",
-        "activity": "製作一組明確標為假想的 v、L 數據表，固定 ρ、S、C_L 後繪製 L 對 v² 圖；另以固定 bₑ 繪製 Mₓ 對 Lᵣ−Lₗ 的直線並標示斜率。",
-        "challenge": "比較出口壓力平衡與不平衡兩種假設下推力式的差異，並列出低速不可壓縮、穩態及升力係數近似固定等條件各自可能被何種流況破壞。"
+        "level": "High School",
+        "objective": "Can rearrange the three models algebraically, plot lift against velocity squared or rolling moment against lift difference, and analyze when conclusions cease to hold as assumptions change.",
+        "prerequisites": "Is familiar with algebraic rearrangement, proportional graphs, vector directions, Newton's second law, and SI unit conversions.",
+        "lesson": "Rewrite the lift equation as a linear relationship between L and v², with slope ½ρSC_L, and use graphs to distinguish data trends from model assumptions. Derive the momentum and pressure terms in the thrust equation from a one-dimensional control-volume momentum balance, and check that kg/s multiplied by m/s gives N. Then use the cross product of the moment-arm vector and the left and right vertical forces to understand the sign of the rolling moment, distinguishing the primary control effects of same-direction and differential deflection.",
+        "activity": "Create a table of v and L data explicitly labeled as hypothetical. Hold ρ, S, and C_L constant and plot L against v². Separately, with bₑ held constant, plot Mₓ against Lᵣ−Lₗ as a straight line and indicate its slope.",
+        "challenge": "Compare the thrust equation under the assumptions of balanced and unbalanced outlet pressure, and list the flow conditions that could invalidate each assumption: low-speed incompressible flow, steady flow, and an approximately constant lift coefficient."
       },
       {
-        "level": "大學",
-        "objective": "能從控制體線動量方程與力矩向量式建立簡化模型，並用微積分描述翼面載荷分布對總升力及力矩的貢獻。",
-        "prerequisites": "具備微積分、向量、基礎流體力學、牛頓力學與量綱分析知識。",
-        "lesson": "從定常控制體的動量通量與壓力作用導出軸向推力式，清楚界定入口、出口與忽略的壁面力。把集中力矩式推廣為沿翼展對載荷積分，例如以 Mₓ=∫y dL 表示垂直升力對縱軸的力矩，並說明集中左右合力是其簡化。將升力模型視為準定常閉合關係，討論 C_L 隨迎角變化及失速附近線性近似不成立的限制。",
-        "activity": "建立一個左右翼分段載荷的教學表格，對各段的升力增量與橫向位置求和近似積分，並比較分段數增加時估算力矩的變化。",
-        "challenge": "提出一個包含升力、推力、阻力與重力的簡化飛行力平衡，指出何者可用本題方程描述、何者仍需另建模型，避免把概念布局誤當已驗證飛機。"
+        "level": "University",
+        "objective": "Can build simplified models from the control-volume linear momentum equation and the moment-vector equation, and use calculus to describe how wing-surface load distributions contribute to total lift and moment.",
+        "prerequisites": "Has knowledge of calculus, vectors, introductory fluid mechanics, Newtonian mechanics, and dimensional analysis.",
+        "lesson": "Derive the axial thrust equation from momentum flux and pressure forces in a steady control volume, clearly defining the inlet, outlet, and neglected wall forces. Extend the concentrated-force moment equation to an integral of the spanwise load, for example, using Mₓ=∫y dL to express the moment about the longitudinal axis due to vertical lift, and explain that concentrating the left and right resultant forces is a simplification. Treat the lift model as a quasi-steady closure relation, and discuss how C_L varies with angle of attack and why the linear approximation fails near stall.",
+        "activity": "Create a teaching table with segmented loads on the left and right wings. Sum the lift increments and lateral positions of each segment to approximate the integral, and compare how the estimated moment changes as the number of segments increases.",
+        "challenge": "Propose a simplified flight force balance that includes lift, thrust, drag, and gravity. Identify which terms can be described by the equations in this exercise and which require additional models, avoiding the mistake of treating a conceptual configuration as a validated aircraft."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次參數檢查準定常升力近似，規劃數值求解或參數辨識流程，並量化模型對幾何、流況及測量誤差的敏感度。",
-        "prerequisites": "具備流體力學、氣動力學、數值分析、實驗設計與誤差傳播基礎。",
-        "lesson": "使用雷諾數與馬赫數等無因次量判斷黏性與可壓縮效應是否可能使簡化升力關係失準，並將翼身融合與上背式進氣道的干擾列為需驗證項目。對升力載荷或推進流場可規劃離散化數值模型，進行網格或時間步長收斂檢查，而非把係數當成普遍常數。利用量測的速度、升力與流率資料辨識等效 C_L 或推力模型參數，並以敏感度與不確定度範圍呈現結果。",
-        "activity": "設計非操作性的桌面分析方案：指定無因次參數掃描範圍、觀測量、校正方式與重複次數，並以假想資料比較解析估算與數值／辨識結果。",
-        "challenge": "建立一份模型驗證計畫，說明如何區分模型形式誤差、感測器不確定度及幾何不確定度，並列出在何種誤差或流況下應放棄準定常單一升力係數模型。"
+        "level": "Graduate School",
+        "objective": "Can use dimensionless parameters to assess the quasi-steady lift approximation, plan numerical solution or parameter-identification workflows, and quantify model sensitivity to geometry, flow conditions, and measurement error.",
+        "prerequisites": "Has a foundation in fluid mechanics, aerodynamics, numerical analysis, experimental design, and error propagation.",
+        "lesson": "Use dimensionless quantities such as Reynolds and Mach numbers to judge whether viscous and compressibility effects could make the simplified lift relationship inaccurate, and identify interference from the blended wing-body and dorsal air inlets as items requiring validation. Plan discretized numerical models for lift loads or the propulsion flow, and perform grid or time-step convergence checks rather than treating coefficients as universal constants. Use measured velocity, lift, and flow-rate data to identify an effective C_L or thrust-model parameters, and present results with sensitivity and uncertainty ranges.",
+        "activity": "Design a non-operational desktop analysis plan: specify ranges for dimensionless parameter sweeps, measured quantities, calibration methods, and number of repetitions, then use hypothetical data to compare analytical estimates with numerical or parameter-identification results.",
+        "challenge": "Develop a model validation plan explaining how to distinguish model-form error, sensor uncertainty, and geometric uncertainty, and specify the error levels or flow conditions under which the quasi-steady, single-lift-coefficient model should be abandoned."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的全翼式飛機耦合氣動與控制研究問題，設計實驗或高保真分析以驗證模型，並明確報告不確定度及外推界限。",
-        "prerequisites": "具備進階氣動力學、系統辨識或控制、研究方法及統計不確定度分析能力；可依研究方向補足相關專長。",
-        "lesson": "由全翼布局的翼身融合、內埋推進與升降副翼耦合提出研究假設，例如推進流場改變翼面載荷後，差動操縱的力矩斜率是否隨工況改變。可結合可控風洞量測、計算流體力學與系統辨識，比較動量推力、升力係數模型及分布載荷模型在不同尺度與非定常條件下的預測能力。研究設計須報告量測校正、重複性、參數相關性、可信區間與外推限制；方向可延伸至流場—操縱耦合、模型降階或驗證方法，並非唯一學習路徑。",
-        "activity": "撰寫一頁研究提案，定義問題、假設、可觀測量、實驗或數值驗證流程、基準模型、不確定度傳播方法及可能的反證條件。",
-        "challenge": "提出一個能區分「操縱面造成的局部升力改變」與「推進流場造成的載荷改變」的驗證設計，說明識別性限制、必要對照組及結果不能支持的結論。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions on coupled aerodynamics and control for flying-wing aircraft, design experiments or high-fidelity analyses to validate models, and clearly report uncertainty and limits on extrapolation.",
+        "prerequisites": "Has expertise in advanced aerodynamics, system identification or control, research methods, and statistical uncertainty analysis; can develop additional relevant expertise according to the research direction.",
+        "lesson": "Develop research hypotheses based on the flying wing’s blended wing-body configuration, embedded propulsion, and coupling with elevons. For example, after the propulsion flow changes the wing-surface loads, does the moment slope due to differential control vary with operating conditions? Controlled wind-tunnel measurements can be combined with computational fluid dynamics and system identification to compare the predictive capabilities of momentum-thrust, lift-coefficient, and distributed-load models under different scaling and unsteady conditions. The research design must report measurement calibration, repeatability, parameter correlations, confidence intervals, and limits on extrapolation. Research may extend to flow-field–control coupling, model reduction, or validation methods; this is not the only learning path.",
+        "activity": "Write a one-page research proposal defining the problem, hypothesis, observables, experimental or numerical validation procedure, baseline model, uncertainty-propagation method, and possible falsification conditions.",
+        "challenge": "Propose a validation design that can distinguish between “local lift changes caused by a control surface” and “load changes caused by the propulsion flow field.” Explain identifiability limitations, necessary control groups, and conclusions that the results cannot support."
       }
     ]
   }

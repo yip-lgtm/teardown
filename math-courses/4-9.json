@@ -1,110 +1,146 @@
 {
   "id": "4-9",
-  "title": "樂器自動演奏機",
+  "title": "Automatic Musical Instrument",
   "equations": [
     {
-      "name": "凸輪鼓等角速度下的觸發時序",
+      "name": "Trigger Timing of a Cam Drum at Constant Angular Velocity",
       "equation": "Δt = Δθ / ω",
       "variables": [
-        { "symbol": "Δt", "meaning": "凸輪由一個觸發角位置轉至另一位置所需時間", "unit": "s" },
-        { "symbol": "Δθ", "meaning": "兩觸發位置間的凸輪鼓角位移", "unit": "rad" },
-        { "symbol": "ω", "meaning": "凸輪鼓角速度", "unit": "rad·s⁻¹" }
+        {
+          "symbol": "Δt",
+          "meaning": "Time Required for the Cam to Rotate from One Trigger Angle to Another",
+          "unit": "s"
+        },
+        {
+          "symbol": "Δθ",
+          "meaning": "Cam Drum Angular Displacement Between Two Trigger Positions",
+          "unit": "rad"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Cam Drum Angular Velocity",
+          "unit": "rad·s⁻¹"
+        }
       ],
-      "assumptions": "假設兩位置間凸輪鼓以近似固定角速度轉動，且觸發角可視為清楚的幾何位置；若發條輸出速度明顯隨時間變化、凸點接觸區有寬度或從動桿彈跳，實際敲擊間隔不再由此式精確描述。",
+      "assumptions": "Assume the cam drum rotates at approximately constant angular velocity between the two positions, and that the trigger angles can be treated as well-defined geometric positions. If the spring-driven output speed varies significantly over time, the bump contact region has a finite width, or the follower bounces, the actual strike intervals are no longer described exactly by this equation.",
       "workedExample": {
-        "question": "概念示例中，凸輪鼓以 0.40 rad·s⁻¹ 轉動，兩個凸點觸發位置相差 1.20 rad，估算其間隔時間。",
+        "question": "In a conceptual example, a cam drum rotates at 0.40 rad·s⁻¹, and two bump trigger positions are separated by 1.20 rad. Estimate the time interval between them.",
         "steps": [
-          "採用等角速度模型，代入 Δt = Δθ / ω = 1.20 rad / 0.40 rad·s⁻¹。",
-          "計算得 Δt = 3.0 s；rad 在角位移與角速度的比值中相消。"
+          "Using the constant-angular-velocity model, substitute Δt = Δθ / ω = 1.20 rad / 0.40 rad·s⁻¹.",
+          "The calculation gives Δt = 3.0 s; rad cancels in the ratio of angular displacement to angular velocity."
         ],
-        "answer": "估算間隔為 3.0 s。這是自訂教學數值，不代表特定實機的演奏速度。"
+        "answer": "The estimated interval is 3.0 s. This is an illustrative teaching value and does not represent the playing speed of any specific real instrument."
       }
     },
     {
-      "name": "從動件復位簧的彈性位能",
+      "name": "Elastic Potential Energy of the Follower Return Spring",
       "equation": "U = ½ k x²",
       "variables": [
-        { "symbol": "U", "meaning": "相對於未變形狀態儲存的彈性位能", "unit": "J" },
-        { "symbol": "k", "meaning": "以線性彈簧近似的等效剛度", "unit": "N·m⁻¹" },
-        { "symbol": "x", "meaning": "彈簧相對自然長度的伸長或壓縮量", "unit": "m" }
+        {
+          "symbol": "U",
+          "meaning": "Elastic potential energy stored relative to the undeformed state",
+          "unit": "J"
+        },
+        {
+          "symbol": "k",
+          "meaning": "Equivalent stiffness modeled as a linear spring",
+          "unit": "N·m⁻¹"
+        },
+        {
+          "symbol": "x",
+          "meaning": "Spring extension or compression relative to its natural length",
+          "unit": "m"
+        }
       ],
-      "assumptions": "適用於小變形範圍內近似遵守虎克定律、剛度可視為常數且忽略內耗的復位簧模型；實際機構若彈簧幾何非線性、存在預載、摩擦或顯著耗散，需另行納入。式子描述儲能，不單獨決定槌件回位時間或敲擊力。",
+      "assumptions": "This model applies to a return spring that approximately obeys Hooke’s law within the small-deformation range, has constant stiffness, and has negligible internal damping. For an actual mechanism, spring geometric nonlinearity, preload, friction, or significant dissipation must be considered separately. The equation describes stored energy; by itself, it does not determine the hammer’s return time or impact force.",
       "workedExample": {
-        "question": "假設教學模型中的等效復位簧剛度為 18 N·m⁻¹，從動桿運動使彈簧伸長 0.030 m，求該伸長量對應的彈性位能。",
+        "question": "Assume the equivalent return-spring stiffness in the teaching model is 18 N·m⁻¹, and the follower motion extends the spring by 0.030 m. Find the elastic potential energy corresponding to this extension.",
         "steps": [
-          "代入 U = ½ k x² = 0.5 × 18 N·m⁻¹ × (0.030 m)²。",
-          "先算平方長度 0.0009 m²，再得 U = 0.0081 N·m = 0.0081 J。"
+          "Substitute U = ½ k x² = 0.5 × 18 N·m⁻¹ × (0.030 m)².",
+          "First, square the length to obtain 0.0009 m², then calculate U = 0.0081 N·m = 0.0081 J."
         ],
-        "answer": "彈性位能為 0.0081 J；此示例數值僅供計算練習，並非指定實機參數。"
+        "answer": "The elastic potential energy is 0.0081 J. This example value is for calculation practice only and is not a specified parameter of an actual instrument."
       }
     },
     {
-      "name": "音條單一振動模態的等效簡諧振動頻率",
+      "name": "Equivalent Simple Harmonic Vibration Frequency of a Single Vibration Mode of a Sound Bar",
       "equation": "fₙ = (1 / 2π) √(kₑff / mₑff)",
       "variables": [
-        { "symbol": "fₙ", "meaning": "單一等效振動模態的固有頻率", "unit": "Hz" },
-        { "symbol": "kₑff", "meaning": "該模態的等效剛度", "unit": "N·m⁻¹" },
-        { "symbol": "mₑff", "meaning": "該模態的等效質量", "unit": "kg" }
+        {
+          "symbol": "fₙ",
+          "meaning": "Natural frequency of a single equivalent vibration mode",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "kₑff",
+          "meaning": "Equivalent stiffness of the mode",
+          "unit": "N·m⁻¹"
+        },
+        {
+          "symbol": "mₑff",
+          "meaning": "Equivalent mass of the mode",
+          "unit": "kg"
+        }
       ],
-      "assumptions": "將受槌擊音條在小振幅、線性彈性範圍內簡化為單自由度、無阻尼質量—彈簧系統時，可用此式估算固有頻率。真實音條是分布參數構件，頻率取決於形狀、材料、支承與模態；共鳴箱可影響聲音輻射，不能僅憑此式推得其音量或實際音高。",
+      "assumptions": "When a struck sound bar is simplified as a single-degree-of-freedom, undamped mass–spring system within the small-amplitude, linear-elastic range, this equation can be used to estimate its natural frequency. A real sound bar is a distributed-parameter component, and its frequencies depend on its shape, material, supports, and modes. The resonator can affect sound radiation; its loudness or actual pitch cannot be inferred from this equation alone.",
       "workedExample": {
-        "question": "某自訂等效音條模態的 kₑff = 160 N·m⁻¹、mₑff = 0.010 kg，估算其固有頻率。",
+        "question": "For a custom equivalent sound-bar mode, kₑff = 160 N·m⁻¹ and mₑff = 0.010 kg. Estimate its natural frequency.",
         "steps": [
-          "代入 fₙ = (1 / 2π)√(160 N·m⁻¹ / 0.010 kg) = (1 / 2π)√(16000 s⁻²)。",
-          "√16000 ≈ 126.5 s⁻¹，因此 fₙ ≈ 126.5 / 6.283 s⁻¹ ≈ 20.1 Hz。"
+          "Substitute fₙ = (1 / 2π)√(160 N·m⁻¹ / 0.010 kg) = (1 / 2π)√(16000 s⁻²).",
+          "√16000 ≈ 126.5 s⁻¹, so fₙ ≈ 126.5 / 6.283 s⁻¹ ≈ 20.1 Hz."
         ],
-        "answer": "單自由度近似的固有頻率約為 20.1 Hz。數值為自訂示例，不代表實際音條的調律或音域。"
+        "answer": "The natural frequency in the single-degree-of-freedom approximation is about 20.1 Hz. This is a custom example value and does not represent the tuning or range of an actual sound bar."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能觀察指出發條驅動凸輪鼓轉動、凸點推起從動桿、槌頭敲擊音條，以及復位簧協助機構回位的先後關係。",
-      "prerequisites": "能辨認轉動、推拉、碰撞與聲音等日常現象，並能依事件先後排列圖片或實物觀察紀錄。",
-      "lesson": "觀察凸輪鼓連續轉動時，凸點會依序碰到從動桿，讓槌件短暫動作而敲擊音條。凸點離開後，復位簧把從動桿拉回，讓下一個凸點到來前機構重新準備。敲擊使音條振動，共鳴箱則協助聲音傳出；底座負責固定零件而不參與演奏運動。",
-      "activity": "用紙筒畫出凸點位置，手動轉動並以紙條代表從動桿，記錄推起、敲擊與回位各發生在哪一刻。",
-      "challenge": "如果拿掉復位簧，請根據觀察預測從動桿能否每次都回到相同待擊位置，並說明下一次敲擊可能如何改變。"
+      "level": "Elementary School",
+      "objective": "Can observe and identify the sequence in which the spring drives the cam drum to rotate, a bump pushes up the follower, the hammer strikes the sound bar, and the return spring helps the mechanism return.",
+      "prerequisites": "Can recognize everyday phenomena such as rotation, pushing and pulling, collision, and sound, and can arrange pictures or records of observations of objects in event order.",
+      "lesson": "Observe the cam drum rotating continuously. Its bumps contact the follower in sequence, briefly moving the hammer to strike the sound bar. After a bump moves away, the return spring pulls the follower back, preparing the mechanism for the next bump. The strike makes the sound bar vibrate, while the resonator helps project the sound. The base secures the parts and does not take part in the playing motion.",
+      "activity": "Mark the bump positions on a paper cylinder, turn it by hand, and use a strip of paper to represent the follower. Record when the lift, strike, and return each occur.",
+      "challenge": "If the return spring were removed, use your observations to predict whether the follower could return to the same ready-to-strike position every time, and explain how the next strike might change."
     },
     {
-      "level": "國中",
-      "objective": "能以角位移與角速度的比例關係估算凸點觸發時間間隔，並用彈簧伸長與彈性位能的平方關係比較回位儲能。",
-      "prerequisites": "理解時間、長度、角度和速度的基本單位，能進行比例計算與平方運算，並能辨認能量以焦耳表示。",
-      "lesson": "若凸輪鼓近似等角速度轉動，相隔較大的觸發角位移會帶來較長時間間隔，Δt = Δθ / ω 可用於估算。對近似線性的復位簧，伸長量加倍時彈性位能增加為四倍，因為 U = ½kx²。兩個模型分別描述觸發時序與彈簧儲能，不能直接據此宣稱真實演奏音量或精度。",
-      "activity": "使用自訂角位移與角速度數據計算兩個凸點的觸發間隔，再用自訂剛度和伸長量算位能並比較伸長量加倍的結果。",
-      "challenge": "比較凸輪鼓轉速加倍時觸發間隔的變化，並指出哪些現實因素會使計算值與實際槌擊間隔不同。"
+      "level": "Middle School",
+      "objective": "Can use the proportional relationship between angular displacement and angular velocity to estimate the time between bump triggers, and compare return-spring stored energy using the square relationship between spring extension and elastic potential energy.",
+      "prerequisites": "Understands the basic units of time, length, angle, and speed; can perform proportional calculations and squaring; and can identify that energy is expressed in joules.",
+      "lesson": "If the cam drum rotates at approximately constant angular velocity, a greater angular displacement between trigger positions results in a longer time interval, which can be estimated using Δt = Δθ / ω. For an approximately linear return spring, doubling the extension increases the elastic potential energy fourfold because U = ½kx². The two models describe trigger timing and spring energy storage, respectively; they cannot be used directly to claim anything about the loudness or precision of actual playing.",
+      "activity": "Use custom angular displacement and angular velocity data to calculate the trigger interval between two bumps, then use custom stiffness and extension values to calculate potential energy and compare the result when the extension is doubled.",
+      "challenge": "Compare how the trigger interval changes when the cam drum speed is doubled, and identify real-world factors that could make the calculated value differ from the actual hammer-strike interval."
     },
     {
-      "level": "高中",
-      "objective": "能代數操作凸輪觸發時序與復位簧位能式，檢查量綱，並以圖表呈現凸點角位置、觸發時間和彈簧變形的關係。",
-      "prerequisites": "具備代數式變形、函數圖表、角速度與能量概念，能使用 SI 單位進行量綱檢查。",
-      "lesson": "把凸輪鼓角位置視為時間函數時，等角速度下 θ(t) = θ₀ + ωt，凸點指定角位置便對應特定觸發時刻。復位簧的位能—伸長圖在理想線性模型中呈二次曲線，其斜率隨伸長增加。音條單一模態模型 fₙ = (1 / 2π)√(kₑff / mₑff) 顯示等效剛度增加會提高頻率、等效質量增加會降低頻率，但真實音條需考慮支承與振型。",
-      "activity": "以試算表建立一組自訂凸點角位置，按等角速度換算觸發時刻並繪製時序圖；另繪製復位簧位能對伸長量的曲線。",
-      "challenge": "若音條的等效質量保持不變而等效剛度變為原來四倍，從頻率式推導固有頻率的比例變化，並說明此結果的模型限制。"
+      "level": "High School",
+      "objective": "Can manipulate the cam trigger-timing and return-spring potential-energy equations algebraically, check dimensions, and use graphs to show the relationships among bump angular positions, trigger times, and spring deformation.",
+      "prerequisites": "Has a foundation in algebraic manipulation, function graphs, angular velocity, and energy, and can perform dimensional checks using SI units.",
+      "lesson": "When cam drum angular position is treated as a function of time, at constant angular velocity θ(t) = θ₀ + ωt, so each specified bump angle corresponds to a specific trigger time. In the ideal linear model, the return-spring potential-energy-versus-extension graph is a quadratic curve, with a slope that increases as extension increases. The single-mode sound-bar model fₙ = (1 / 2π)√(kₑff / mₑff) shows that increasing equivalent stiffness raises the frequency, while increasing equivalent mass lowers it; real sound bars require consideration of their supports and mode shapes.",
+      "activity": "Use a spreadsheet to create a set of custom bump angular positions, convert them to trigger times assuming constant angular velocity, and plot a timing diagram. Also plot the return-spring potential energy against extension.",
+      "challenge": "If the sound bar’s equivalent mass remains unchanged while its equivalent stiffness becomes four times its original value, derive the proportional change in natural frequency from the frequency equation and explain the model’s limitations."
     },
     {
-      "level": "大學",
-      "objective": "能以角運動、槓桿運動與振動方程建立凸輪鼓—從動桿—槌件—音條的簡化工程模型，並辨識能量傳遞與損失。",
-      "prerequisites": "具備微積分、向量與基本剛體力學，理解彈簧力、轉動運動、簡諧振動及微分方程的初步概念。",
-      "lesson": "可將凸輪角位置寫成 θ(t)，並以凸輪輪廓的升程函數 h(θ) 描述從動端位移；鏈鎖律給出速度 h′(θ)ω，揭示凸點輪廓如何影響從動件運動。凸輪接觸、槓桿支點和槌件可用力矩平衡或運動方程近似，復位簧提供回程力矩，接觸與摩擦則造成非保守能量損失。音條可先以模態等效的 mₑff、kₑff 建立振子，再以阻尼項描述撞擊後振幅衰減；共鳴箱聲學耦合須另建模型。",
-      "activity": "選取明確標為教學假設的簡化升程函數，繪製位移、速度與加速度對凸輪角度的曲線，並比較加入阻尼前後音條振動的衰減。",
-      "challenge": "分析凸點輪廓在升程端點不連續時對從動件加速度與接觸的影響，提出一項改善平順性的定性方案而不宣稱為實機設計參數。"
+      "level": "University",
+      "objective": "Can use angular motion, lever motion, and vibration equations to develop a simplified engineering model of the cam drum–follower–hammer–sound bar system and identify energy transfer and losses.",
+      "prerequisites": "Has a background in calculus, vectors, and basic rigid-body mechanics, and understands the introductory concepts of spring force, rotational motion, simple harmonic vibration, and differential equations.",
+      "lesson": "Cam angular position can be written as θ(t), and the follower displacement can be described by the cam profile’s lift function h(θ). The chain rule gives the velocity h′(θ)ω, revealing how the bump profile affects follower motion. The cam contact, lever pivot, and hammer can be approximated using torque balance or equations of motion. The return spring provides the return torque, while contact and friction cause non-conservative energy losses. The sound bar can initially be modeled as an oscillator with modal equivalents mₑff and kₑff, with a damping term used to describe the decay in vibration amplitude after impact; acoustic coupling to the resonator requires a separate model.",
+      "activity": "Choose a simplified lift function explicitly labeled as a teaching assumption, plot displacement, velocity, and acceleration against cam angle, and compare sound-bar vibration decay with and without damping.",
+      "challenge": "Analyze the effect of a discontinuity in the bump profile at the end of the lift on follower acceleration and contact. Propose one qualitative way to improve smoothness without claiming that it is a real-machine design parameter."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次參數、數值方法和系統辨識分析凸輪觸發、復位動態與音條振動之間的耦合，並說明模型可辨識性。",
-      "prerequisites": "具備常微分方程、振動與數值計算基礎，能理解無因次化、參數估計、取樣與測量誤差。",
-      "lesson": "可將凸輪週期、從動件固有時間尺度與音條衰減時間尺度無因次化，檢視觸發頻率相對於機械回位速度是否造成事件重疊。透過數值積分處理非線性彈簧、間歇接觸與阻尼，需檢查時間步長、事件定位及能量誤差。系統辨識可由角位置、槌件位移與音條振動量測估計有效參數，但若輸入訊號不足或參數彼此高度相關，可能無法唯一辨識。",
-      "activity": "以模擬生成自訂的凸輪角度與音條振動資料，加入已知程度的雜訊後估計等效固有頻率與衰減率，並比較估值和設定值。",
-      "challenge": "設計一項可區分「復位簧剛度改變」與「接觸摩擦增加」影響的量測方案，說明所需感測訊號及主要不確定度來源。"
+      "level": "Graduate School",
+      "objective": "Can use dimensionless parameters, numerical methods, and system identification to analyze the coupling among cam triggering, return dynamics, and sound-bar vibration, and explain model identifiability.",
+      "prerequisites": "Has a foundation in ordinary differential equations, vibration, and numerical computation, and understands nondimensionalization, parameter estimation, sampling, and measurement error.",
+      "lesson": "The cam cycle, follower natural time scale, and sound-bar decay time scale can be nondimensionalized to examine whether the trigger frequency relative to the mechanism’s return speed causes events to overlap. Numerical integration of nonlinear springs, intermittent contact, and damping requires checks of the time step, event localization, and energy error. System identification can estimate effective parameters from measurements of angular position, hammer displacement, and sound-bar vibration; however, if the input signal is insufficient or parameters are highly correlated, they may not be uniquely identifiable.",
+      "activity": "Use a simulation to generate custom cam-angle and sound-bar vibration data, add a known level of noise, estimate the equivalent natural frequency and decay rate, and compare the estimates with the set values.",
+      "challenge": "Design a measurement plan that can distinguish the effects of a change in return-spring stiffness from those of increased contact friction. Describe the required sensor signals and the main sources of uncertainty."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證且範圍清楚的研究問題，建構凸輪觸發機構與音條—共鳴箱耦合的多尺度模型，並量化結論的不確定度。",
-      "prerequisites": "具備機械振動、非線性動力學或聲學其中一項研究基礎，並能規劃量測、參數估計及不確定度分析；其他專長可透過跨領域合作補足。",
-      "lesson": "可研究凸輪凸點幾何與接觸非線性如何影響敲擊時序變異，或探討音條模態與共鳴箱聲學阻抗的耦合，而不預設唯一研究路徑。研究模型可由分布參數梁模態、間歇接觸及聲學輻射組成，並以尺度分析判斷哪些效應能合理簡化。實驗驗證需同步量測凸輪角度、槌件運動與聲振響應，報告校正、重複性、參數相關性及預測區間，避免把示意模型外推成特定樂器的性能主張。",
-      "activity": "提出一份小型研究計畫，明確列出可檢驗假說、控制變因、感測方法、模型比較基準、重複試驗安排與不確定度傳播方式。",
-      "challenge": "延伸研究可比較不同凸點配置下的觸發穩健性，或量化共鳴箱耦合對模態衰減的影響；請選擇一題並提出可反駁假說及能否識別關鍵參數的驗證策略。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate verifiable, clearly scoped research questions; build a multiscale model of the cam-trigger mechanism and the coupling between the tone bar and resonator; and quantify the uncertainty in the conclusions.",
+      "prerequisites": "Has a research background in at least one of mechanical vibrations, nonlinear dynamics, or acoustics, and can plan measurements, parameter estimation, and uncertainty analysis. Other areas of expertise can be supplemented through interdisciplinary collaboration.",
+      "lesson": "Research may examine how cam-lobe geometry and contact nonlinearity affect variation in striking timing, or investigate coupling between tone-bar modes and the acoustic impedance of the resonator, without assuming a single prescribed research path. The model may combine distributed-parameter beam modes, intermittent contact, and acoustic radiation, using scaling analysis to determine which effects can reasonably be simplified. Experimental validation should synchronously measure cam angle, striker motion, and vibroacoustic response, and report calibration, repeatability, parameter correlations, and prediction intervals. Avoid extrapolating an illustrative model into performance claims about a specific instrument.",
+      "activity": "Propose a small-scale research plan that clearly specifies testable hypotheses, controlled variables, sensing methods, model-comparison criteria, provisions for repeated trials, and the method for propagating uncertainty.",
+      "challenge": "Further research could compare trigger robustness across different lobe configurations or quantify the effect of resonator coupling on modal decay. Choose one question and propose a falsifiable hypothesis and a validation strategy that can determine whether the key parameters are identifiable."
     }
   ]
 }

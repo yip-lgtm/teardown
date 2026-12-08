@@ -1,115 +1,167 @@
 {
   "id": "3-2",
-  "title": "自動化倉庫",
+  "title": "Automated Warehouse",
   "equations": [
     {
-      "name": "驅動輪無滑動行走定位",
+      "name": "Positioning by No-Slip Travel of the Drive Wheel",
       "equation": "x = rθ",
       "variables": [
-        { "symbol": "x", "meaning": "堆垛機沿巷道導軌的水平位移", "unit": "m" },
-        { "symbol": "r", "meaning": "驅動輪有效滾動半徑", "unit": "m" },
-        { "symbol": "θ", "meaning": "驅動輪轉角", "unit": "rad" }
+        {
+          "symbol": "x",
+          "meaning": "Horizontal displacement of the stacker crane along the aisle rail",
+          "unit": "m"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Effective rolling radius of the drive wheel",
+          "unit": "m"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Drive wheel rotation angle",
+          "unit": "rad"
+        }
       ],
-      "assumptions": "假設輪子在平直導軌上純滾動、有效半徑固定且輪軸與底座連結無相對滑移；輪軌打滑、輪徑變化、間隙或導軌不平會使輪角推算的位移與實際位置不同，不能單靠此式保證定位精度。",
+      "assumptions": "Assume the wheel rolls without slipping on a straight rail, its effective radius remains constant, and there is no relative slip between the wheel axle and its mounting base. Wheel–rail slip, changes in wheel diameter, clearance, or an uneven rail will cause the displacement inferred from wheel rotation to differ from the actual position; this equation alone cannot guarantee positioning accuracy.",
       "workedExample": {
-        "question": "教學計算假設驅動輪有效半徑為 0.080 m，轉動 12.5 rad 且無滑動，堆垛機水平前進多少？",
+        "question": "For a teaching calculation, assume the drive wheel has an effective radius of 0.080 m and rotates through 12.5 rad without slipping. How far does the stacker crane travel horizontally?",
         "steps": [
-          "依純滾動模型使用 x = rθ，代入 r = 0.080 m、θ = 12.5 rad。",
-          "計算 x = 0.080 × 12.5 = 1.00 m；弧度為無因次角度量，結果單位為 m。"
+          "Use x = rθ for the pure-rolling model, substituting r = 0.080 m and θ = 12.5 rad.",
+          "Calculate x = 0.080 × 12.5 = 1.00 m; radians are a dimensionless measure of angle, so the result has units of m."
         ],
-        "answer": "模型估計水平位移為 1.00 m；數值僅為自訂教學例，不代表特定設備規格。"
+        "answer": "The model estimates a horizontal displacement of 1.00 m; this value is from a custom teaching example and does not represent the specifications of any particular equipment."
       }
     },
     {
-      "name": "載貨台升降的牛頓第二定律",
+      "name": "Newton’s Second Law for Lift-Table Motion",
       "equation": "Fₗ − mg − Fᵣ = ma",
       "variables": [
-        { "symbol": "Fₗ", "meaning": "升降傳動施於載貨台及負載合成質量的向上力", "unit": "N" },
-        { "symbol": "m", "meaning": "載貨台與料箱的合成質量", "unit": "kg" },
-        { "symbol": "g", "meaning": "重力加速度；教學例取 9.81", "unit": "m/s²" },
-        { "symbol": "Fᵣ", "meaning": "向下的等效阻力，例如導向摩擦的簡化合力", "unit": "N" },
-        { "symbol": "a", "meaning": "載貨台向上的加速度", "unit": "m/s²" }
+        {
+          "symbol": "Fₗ",
+          "meaning": "Upward force applied by the lifting drive to the combined mass of the load platform and load",
+          "unit": "N"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Combined mass of the load platform and tote",
+          "unit": "kg"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Gravitational acceleration; use 9.81 for the teaching example",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "Fᵣ",
+          "meaning": "Equivalent downward resistance, such as a simplified resultant force representing guide friction",
+          "unit": "N"
+        },
+        {
+          "symbol": "a",
+          "meaning": "Upward acceleration of the load platform",
+          "unit": "m/s²"
+        }
       ],
-      "assumptions": "取垂直向上為正，將載貨台與料箱視為合成質點，並把導向摩擦等效為向下阻力；忽略繩索或鏈條彈性、傳動慣量、配重、阻力隨速度變化及振動。若實際升降傳動含配重、複合滑輪或顯著彈性，須另列各部件受力及傳動關係，不能把 Fₗ 視為已知實機參數。",
+      "assumptions": "Take vertically upward as positive, treat the load platform and tote as a single combined mass, and model guide friction as an equivalent downward resistance. Ignore rope or chain elasticity, drive-train inertia, counterweights, velocity-dependent resistance, and vibration. If the actual lifting drive includes counterweights, compound pulleys, or significant elasticity, the forces on each component and the drive relationships must be modeled separately; Fₗ must not be treated as a known parameter for real equipment.",
       "workedExample": {
-        "question": "一個自訂教學模型中，合成質量 m = 18 kg，升降力 Fₗ = 220 N，向下等效阻力 Fᵣ = 15 N。取 g = 9.81 m/s²，求載貨台向上加速度。",
+        "question": "In a custom teaching model, the combined mass is m = 18 kg, the lifting force is Fₗ = 220 N, and the equivalent downward resistance is Fᵣ = 15 N. Using g = 9.81 m/s², find the upward acceleration of the load platform.",
         "steps": [
-          "由 Fₗ − mg − Fᵣ = ma，整理得 a = (Fₗ − mg − Fᵣ) / m。",
-          "重力為 mg = 18 × 9.81 = 176.58 N，因此 a = (220 − 176.58 − 15) / 18 = 28.42 / 18 ≈ 1.58 m/s²。"
+          "From Fₗ − mg − Fᵣ = ma, rearrange to obtain a = (Fₗ − mg − Fᵣ) / m.",
+          "The gravitational force is mg = 18 × 9.81 = 176.58 N. Therefore, a = (220 − 176.58 − 15) / 18 = 28.42 / 18 ≈ 1.58 m/s²."
         ],
-        "answer": "載貨台向上加速度約為 1.58 m/s²；此為自訂教學數值，非設備性能資料。"
+        "answer": "The upward acceleration of the load platform is approximately 1.58 m/s²; this is a custom teaching value, not equipment performance data."
       }
     },
     {
-      "name": "伸縮貨叉懸臂梁端部撓度模型",
+      "name": "Cantilever-Beam Model for Telescopic Fork Deflection",
       "equation": "δ = FL³ / (3EI)",
       "variables": [
-        { "symbol": "δ", "meaning": "伸縮貨叉等效懸臂端部撓度", "unit": "m" },
-        { "symbol": "F", "meaning": "料箱對貨叉的等效垂直端部載荷", "unit": "N" },
-        { "symbol": "L", "meaning": "貨叉伸出部分的等效懸臂長度", "unit": "m" },
-        { "symbol": "E", "meaning": "貨叉材料的彈性模數", "unit": "Pa" },
-        { "symbol": "I", "meaning": "貨叉截面對彎曲軸的截面二次矩", "unit": "m⁴" }
+        {
+          "symbol": "δ",
+          "meaning": "Tip deflection of an equivalent cantilever representing the telescopic fork",
+          "unit": "m"
+        },
+        {
+          "symbol": "F",
+          "meaning": "Equivalent vertical tip load exerted on the fork by the tote",
+          "unit": "N"
+        },
+        {
+          "symbol": "L",
+          "meaning": "Equivalent cantilever length of the extended portion of the fork",
+          "unit": "m"
+        },
+        {
+          "symbol": "E",
+          "meaning": "Elastic modulus of the fork material",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "I",
+          "meaning": "Second moment of area of the fork cross-section about the bending axis",
+          "unit": "m⁴"
+        }
       ],
-      "assumptions": "將伸出部分理想化為等截面、線彈性、小變形的 Euler–Bernoulli 懸臂梁，假設根部固定且集中載荷作用於端點；實際伸縮滑台的多段支承、接觸、剪切變形、偏心載荷或大變形會改變撓度，不能據此推定實機容許負載或安全性。",
+      "assumptions": "Idealize the extended portion as a uniform, linearly elastic, small-deflection Euler–Bernoulli cantilever beam, with a fixed root and a point load applied at the tip. Multiple supports in an actual telescopic slide, contact, shear deformation, eccentric loading, or large deflection will change the deflection; this model cannot be used to infer the allowable load or safety of real equipment.",
       "workedExample": {
-        "question": "自訂教學梁模型取端部載荷 F = 40 N、伸出長度 L = 0.30 m、彈性模數 E = 2.0 × 10¹¹ Pa、截面二次矩 I = 2.0 × 10⁻⁸ m⁴，估算端部撓度。",
+        "question": "For a custom teaching beam model, use a tip load F = 40 N, extension length L = 0.30 m, elastic modulus E = 2.0 × 10¹¹ Pa, and second moment of area I = 2.0 × 10⁻⁸ m⁴ to estimate the tip deflection.",
         "steps": [
-          "套用 δ = FL³/(3EI)，先算 L³ = (0.30 m)³ = 0.027 m³。",
-          "分子 FL³ = 40 × 0.027 = 1.08 N·m³；分母 3EI = 3 × 2.0 × 10¹¹ × 2.0 × 10⁻⁸ = 1.20 × 10⁴ N·m²。",
-          "δ = 1.08/(1.20 × 10⁴) m = 9.0 × 10⁻⁵ m = 0.090 mm。"
+          "Apply δ = FL³/(3EI). First calculate L³ = (0.30 m)³ = 0.027 m³.",
+          "The numerator is FL³ = 40 × 0.027 = 1.08 N·m³; the denominator is 3EI = 3 × 2.0 × 10¹¹ × 2.0 × 10⁻⁸ = 1.20 × 10⁴ N·m².",
+          "δ = 1.08/(1.20 × 10⁴) m = 9.0 × 10⁻⁵ m = 0.090 mm."
         ],
-        "answer": "理想懸臂模型的端部撓度約為 9.0 × 10⁻⁵ m（0.090 mm）；參數全為自訂教學假設，不是特定貨叉資料。"
+        "answer": "The ideal cantilever model gives a tip deflection of approximately 9.0 × 10⁻⁵ m (0.090 mm); all parameters are custom teaching assumptions, not data for a specific fork."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能觀察貨架、地面導軌、立柱、載貨台、伸縮貨叉、料箱與交接輸送線，說出堆垛機如何先移到位置、再升降並取放料箱。",
-      "prerequisites": "具備前後、上下、長短等方向與位置的日常觀察經驗即可。",
-      "lesson": "把導軌想成堆垛機行走的路，立柱像載貨台上下移動的軌道。貨叉伸出時托住料箱，縮回後才能帶料箱移動。觀察三種動作各自改變的位置：巷道方向、高度與貨架深度。",
-      "activity": "用紙盒代表料箱、長條紙代表貨叉，依序模擬輸送線交接、沿地面路徑移動、升到目標層、伸叉取箱及縮回。",
-      "challenge": "指出若載貨台尚未對準貨架高度就伸叉，可能會在哪些地方碰撞，並說明先定位再伸叉的理由。"
+      "level": "Elementary School",
+      "objective": "Can observe the racks, floor rails, uprights, load platform, telescopic forks, totes, and transfer conveyor, and describe how the stacker crane first moves into position, then raises or lowers and picks up or places a tote.",
+      "prerequisites": "Everyday experience observing directions and positions such as forward/backward, up/down, and near/far is sufficient.",
+      "lesson": "Think of the rail as the path along which the stacker crane travels, and the upright as the track along which the load platform moves up and down. When extended, the fork supports the tote; it must retract before the tote can be moved. Observe the positions changed by each of the three motions: along the aisle, in height, and into the depth of the rack.",
+      "activity": "Use a paper box to represent a tote and a long strip of paper to represent a fork. Act out, in sequence, the transfer from the conveyor, travel along a floor path, raising to the target level, extending the fork to pick up the tote, and retracting the fork.",
+      "challenge": "Identify where a collision might occur if the load platform extends the fork before aligning with the rack height, and explain why positioning must come before fork extension."
     },
     {
-      "level": "國中",
-      "objective": "能以簡單比例與代入計算輪子轉動造成的水平位移，並辨認升降與伸叉是不同方向的運動。",
-      "prerequisites": "理解距離、半徑、角度、比例與基本乘除，並能閱讀簡單表格。",
-      "lesson": "在輪子純滾動的理想情況下，行走距離由有效半徑與轉角相乘得到，即 x = rθ。相同轉角下，半徑變大會讓估計位移按比例增加。實際輪軌打滑或位置偏差時，轉角推算不一定等於真實位置，因此流程還需位置確認。",
-      "activity": "以自訂半徑 0.06 m 和 0.10 m，分別代入相同轉角 8 rad 計算位移，整理成表並比較比例。",
-      "challenge": "若堆垛機須水平前進 1.2 m，輪子有效半徑為 0.08 m，在無滑動模型中求所需轉角，並列出此估算可能失準的一項原因。"
+      "level": "Middle School",
+      "objective": "Can use simple proportions and substitution to calculate the horizontal displacement caused by wheel rotation, and distinguish lifting from fork extension as motions in different directions.",
+      "prerequisites": "Understand distance, radius, angle, proportion, and basic multiplication and division, and be able to read simple tables.",
+      "lesson": "Under ideal pure-rolling conditions, the travel distance is the product of the effective radius and rotation angle, or x = rθ. For the same rotation angle, a larger radius increases the estimated displacement proportionally. In practice, if the wheel slips on the rail or the position deviates, the displacement inferred from rotation may not equal the actual position, so the process also requires position verification.",
+      "activity": "Use custom radii of 0.06 m and 0.10 m, respectively, and calculate the displacement for the same rotation angle of 8 rad. Organize the results in a table and compare the proportions.",
+      "challenge": "If a stacker crane must travel horizontally 1.2 m and the wheel has an effective radius of 0.08 m, find the required rotation angle using the no-slip model, and give one reason this estimate might be inaccurate."
     },
     {
-      "level": "高中",
-      "objective": "能整理載貨台垂直方向的受力方程，代入數值求加速度，並以表格或圖表描述位置、速度與時間的關係。",
-      "prerequisites": "理解牛頓第二定律、重力、力的方向、加速度與一次函數圖表。",
-      "lesson": "把載貨台與料箱視為合成質點，取向上為正，可用 Fₗ − mg − Fᵣ = ma 描述簡化升降。先計算重力，再由合力除以質量求加速度，並檢查結果正負及單位。若忽略阻力或傳動細節，結果只是模型估計，不能直接當作升降機構的實際控制數值。",
-      "activity": "使用兩組自訂質量與升降力，計算加速度並畫出理想等加速度下的速度—時間圖，標註何時需要減速定位。",
-      "challenge": "同一向上升降力下增加料箱質量，推導加速度如何改變；另說明為何抵達目標層時仍需控制減速與位置確認。"
+      "level": "High School",
+      "objective": "Can formulate the force equation for the load platform’s vertical direction, substitute values to find its acceleration, and use a table or graph to describe the relationship between position, velocity, and time.",
+      "prerequisites": "Understand Newton’s second law, gravity, force direction, acceleration, and graphs of linear functions.",
+      "lesson": "Treat the load platform and tote as a combined mass and take upward as positive. The simplified lifting motion can be described by Fₗ − mg − Fᵣ = ma. First calculate the gravitational force, then divide the net force by the mass to find the acceleration, and check the sign and units of the result. If resistance or drive-train details are ignored, the result is only a model estimate and cannot be used directly as an actual control value for the lifting mechanism.",
+      "activity": "Use two sets of custom mass and lifting-force values to calculate acceleration and plot the velocity–time graph for ideal constant acceleration, marking when deceleration is needed for positioning.",
+      "challenge": "For the same upward lifting force, derive how the acceleration changes when the tote mass increases. Also explain why deceleration control and position verification are still needed when the target level is reached."
     },
     {
-      "level": "大學",
-      "objective": "能以向量受力與微積分運動學連結行走、升降、伸叉三個自由度，並用懸臂梁模型分析伸叉撓度對伸出長度的敏感性。",
-      "prerequisites": "具備微積分、向量力學、材料力學及基本工程單位分析能力。",
-      "lesson": "將堆垛機位置表示為三個座標：巷道位移、載貨台高度與貨叉伸出量，各軸可分別建模，再依互鎖次序協調。升降軸用合力等於質量乘加速度，伸縮叉可先用端部載荷懸臂梁式 δ = FL³/(3EI) 估計小變形。由立方項可知，在其他量固定時，增加伸出長度會大幅增加撓度；真實多段滑台的邊界條件可能不符理想梁假設。",
-      "activity": "建立三軸位置—時間草圖，為每段標示行走、升降、伸叉或靜止；再以自訂梁參數計算兩個伸出長度的撓度並繪製 δ 對 L 曲線。",
-      "challenge": "從懸臂梁式推導伸出長度加倍時撓度的比例變化，並列出將理想梁模型移植到多段伸縮貨叉時必須重新量測或建模的條件。"
+      "level": "University",
+      "objective": "Can connect the three degrees of freedom—travel, lifting, and fork extension—using vector forces and calculus-based kinematics, and use a cantilever-beam model to analyze how fork deflection depends on extension length.",
+      "prerequisites": "Background in calculus, vector mechanics, strength of materials, and basic engineering unit analysis.",
+      "lesson": "Represent the stacker crane’s position using three coordinates: aisle displacement, load-platform height, and fork extension. Model each axis separately, then coordinate them according to the interlock sequence. Use net force equal to mass times acceleration for the lift axis; for the telescopic fork, first estimate small deflections using the tip-loaded cantilever formula δ = FL³/(3EI). The cubic term shows that, with other quantities held constant, increasing the extension length greatly increases deflection; the boundary conditions of a real multistage slide may not satisfy the ideal-beam assumptions.",
+      "activity": "Create a three-axis position–time sketch, labeling each segment as travel, lifting, fork extension, or stationary. Then use custom beam parameters to calculate the deflection at two extension lengths and plot δ against L.",
+      "challenge": "Use the cantilever-beam equation to derive how deflection changes proportionally when the extension length is doubled, and list the conditions that must be remeasured or modeled when applying the ideal beam model to a multistage telescopic fork."
     },
     {
-      "level": "研究所",
-      "objective": "能把三自由度存取循環建立成含阻力、定位誤差與結構柔度的工程模型，使用無因次量、數值方法及系統辨識檢驗模型適用範圍。",
-      "prerequisites": "具備動力學、控制或機電系統、數值計算與實驗資料分析基礎。",
-      "lesson": "可將水平、垂直與伸叉軸描述為耦合的狀態模型，加入加速度限制、定位殘差及料箱對貨叉的載荷作用。以撓度除以特徵長度形成相對變形，或以質量、長度和加速度構造無因次參數，判斷不同尺度案例的相似性。數值積分與參數辨識可用來比較理想方程與量測軌跡，但辨識結果受感測器解析度、摩擦變動與模型結構影響。",
-      "activity": "用模擬資料或安全的低負載教學台資料，辨識等效阻力或有效輪半徑，並比較模型預測與觀測位置的殘差及無因次撓度。",
-      "challenge": "提出一套可區分輪軌滑移、定位感測偏差與升降阻力變化的實驗設計，說明所需觀測量、參數可識別性及可能的混淆因素。"
+      "level": "Graduate School",
+      "objective": "Can develop an engineering model of a three-degree-of-freedom access cycle that includes resistance, positioning error, and structural flexibility, and use dimensionless quantities, numerical methods, and system identification to evaluate the model’s range of applicability.",
+      "prerequisites": "Background in dynamics, control or mechatronic systems, numerical computation, and experimental data analysis.",
+      "lesson": "The horizontal, vertical, and fork-extension axes can be described as a coupled state-space model that includes acceleration limits, positioning residuals, and the load exerted by the tote on the fork. Form relative deformation by dividing deflection by a characteristic length, or construct dimensionless parameters from mass, length, and acceleration to assess similarity across cases at different scales. Numerical integration and parameter identification can be used to compare ideal equations with measured trajectories, but identification results are affected by sensor resolution, friction variation, and model structure.",
+      "activity": "Using simulated data or data from a safe, low-load teaching rig, identify the equivalent resistance or effective wheel radius, and compare model predictions with observed positions using residuals and dimensionless deflection.",
+      "challenge": "Propose an experimental design that can distinguish wheel–rail slip, positioning-sensor bias, and changes in hoisting resistance. Explain the required observables, parameter identifiability, and possible confounding factors."
     },
     {
-      "level": "博士",
-      "objective": "能界定巷道式堆垛機的一項可檢驗研究問題，建立可反駁的多物理模型，並以實驗驗證與不確定度分析支持或修正結論。",
-      "prerequisites": "具備進階工程建模、實驗設計、統計推論與研究倫理能力；可依研究方向補足機器人、結構或物流系統專長。",
-      "lesson": "研究可探討行走—升降協調對定位誤差傳遞的影響、伸縮貨叉柔性造成的負載振動，或感測資訊如何改變存取循環的可觀測性。應明確區分模型假設與可視零件：提升傳動、感測器及控制器在此教學模型中僅作原理說明，並非已拆解的實機規格。透過重複量測、參數不確定度傳播與替代模型比較，報告結論的適用範圍，而非宣稱單一模型涵蓋所有倉庫設備。",
-      "activity": "選定一項研究問題，制定包含安全限載、位置與振動量測、校正程序及不確定度預算的驗證計畫，並以基準模型和至少一個擴充模型作比較。",
-      "challenge": "提出一個可延伸的論文級研究方向，說明可檢驗假說、必要資料、模型辨識策略、驗證指標與主要不確定度來源，並指出何種結果會促使你否定原假說。"
+      "level": "Doctoral Level",
+      "objective": "Define a testable research question for a rail-guided stacker crane, develop a falsifiable multiphysics model, and use experimental validation and uncertainty analysis to support or revise the conclusions.",
+      "prerequisites": "Demonstrate advanced capabilities in engineering modeling, experimental design, statistical inference, and research ethics; develop expertise in robotics, structures, or logistics systems as appropriate to the research direction.",
+      "lesson": "Research could examine how travel–hoisting coordination affects the propagation of positioning errors, how the flexibility of a telescopic fork causes load vibration, or how sensor information changes the observability of a retrieval cycle. Clearly distinguish model assumptions from visible components: the hoisting drive, sensors, and controller are included in this teaching model only to illustrate principles; they are not specifications of a disassembled physical machine. Use repeated measurements, propagation of parameter uncertainty, and comparisons with alternative models to report the scope of applicability of the conclusions, rather than claiming that a single model covers all warehouse equipment.",
+      "activity": "Select a research question and develop a validation plan that includes safe load limits, position and vibration measurements, calibration procedures, and an uncertainty budget. Compare a baseline model with at least one extended model.",
+      "challenge": "Propose a thesis-level research direction that can be developed further. Describe the testable hypothesis, required data, model-identification strategy, validation metrics, and main sources of uncertainty, and state what results would lead you to reject the original hypothesis."
     }
   ]
 }

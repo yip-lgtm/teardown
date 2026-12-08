@@ -1,15 +1,15 @@
 {
   "id": "7-7",
   "chapter": 7,
-  "chapterTitle": "個人機械",
-  "name": "充氣式飛機",
-  "detail": "以小型個人飛行器為假想情境的充氣結構概念工程模型。機身與機翼採分腔充氣囊體，展示充氣、保壓與承載外形；電動螺旋槳僅作為概念推進示意，並不表示充氣囊體本身會產生推力。機頭朝 -X，翼展沿 Y 軸，向上為 +Z；各零件以可分辨的色彩及爆炸位移呈現。",
-  "modelFamily": "個人飛行器／充氣承力囊體與電動螺旋槳概念",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Personal machines",
+  "name": "Inflatable aircraft",
+  "detail": "A conceptual engineering model of an inflatable structure, using a small personal aircraft as a hypothetical scenario. The fuselage and wings use separate inflatable chambers to demonstrate inflation, pressure retention, and load-bearing shape; the electric propeller is shown only as a conceptual propulsion system and does not imply that the inflatable chambers themselves generate thrust. The nose points toward -X, the wingspan lies along the Y axis, and upward is +Z; the components are shown with distinguishable colors and exploded offsets.",
+  "modelFamily": "Personal Aircraft / Inflatable Load-Bearing Chambers and Electric Propeller Concept",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "pump",
-      "label": "充氣泵",
+      "label": "Inflation Pump",
       "geometry": "cylinder",
       "position": [
         0.65,
@@ -27,11 +27,11 @@
         -0.7
       ],
       "color": "#596579",
-      "function": "地面準備階段的概念式充氣氣源，將環境空氣加壓後送入止回閥；它不是飛行中提供升力或推進力的部件。"
+      "function": "A conceptual source of compressed air for ground preparation, which pressurizes ambient air and delivers it to the check valve; it is not a component that provides lift or propulsion during flight."
     },
     {
       "id": "checkValve",
-      "label": "止回充氣閥",
+      "label": "Check Inflation Valve",
       "geometry": "cylinder",
       "position": [
         0.1,
@@ -49,11 +49,11 @@
         -0.75
       ],
       "color": "#E3A12F",
-      "function": "連接充氣泵與分配管路，允許空氣進入囊體並抑制停泵後的逆流，以維持囊體壓力。"
+      "function": "Connects the inflation pump to the distribution lines, allowing air to enter the chambers while suppressing reverse flow after the pump stops, thereby maintaining chamber pressure."
     },
     {
       "id": "manifold",
-      "label": "分配歧管與支管",
+      "label": "Distribution Manifold and Branch Lines",
       "geometry": "pipe",
       "position": [
         0.45,
@@ -71,11 +71,11 @@
         -0.95
       ],
       "color": "#49A6A0",
-      "function": "將止回閥送來的空氣分流到機身囊體與左右機翼囊體的充氣腔；此管路只輸送氣體，不傳遞推進動力。"
+      "function": "Splits the air from the check valve and routes it to the inflation chambers in the fuselage and left and right wings; this plumbing transports gas only and does not transmit propulsion power."
     },
     {
       "id": "fuselage",
-      "label": "充氣機身囊體",
+      "label": "Inflatable Fuselage Chamber",
       "geometry": "hull",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0.9
       ],
       "color": "#4B8FD8",
-      "function": "封閉加壓的主囊體，形成機身外形並提供概念性的浮力／結構支撐；它承接機翼與尾翼載荷，不等同剛性機身骨架。"
+      "function": "A sealed, pressurized main chamber that forms the fuselage shape and provides conceptual buoyancy/structural support; it carries wing and tail loads but is not equivalent to a rigid fuselage frame."
     },
     {
       "id": "inflatableWing",
-      "label": "分腔充氣機翼",
+      "label": "Multi-Chamber Inflatable Wings",
       "geometry": "wing",
       "position": [
         0.02,
@@ -115,11 +115,11 @@
         1.05
       ],
       "color": "#55B878",
-      "function": "左右對稱的充氣翼面囊體，形成翼型外形並在前進氣流中產生升力；分腔概念可降低單一局部失壓導致整翼完全塌陷的風險，但不代表已完成工程驗證。"
+      "function": "Symmetrical inflatable chambers forming the left and right wing surfaces. They create an airfoil shape and generate lift in forward airflow. The multi-chamber concept can reduce the risk that a single localized loss of pressure will cause the entire wing to collapse, but this does not mean the design has been engineering-validated."
     },
     {
       "id": "empennage",
-      "label": "充氣尾翼組",
+      "label": "Inflatable Tail Assembly",
       "geometry": "wing",
       "position": [
         1.18,
@@ -137,11 +137,11 @@
         0.75
       ],
       "color": "#B47BD1",
-      "function": "位於機身尾段的水平安定面與垂直尾面概念組件，提供俯仰及方向穩定性；模型不表示未畫出的舵面控制機構。"
+      "function": "Conceptual components comprising a horizontal stabilizer and vertical tail surface at the rear of the fuselage, providing pitch and directional stability; the model does not imply the presence of unshown control-surface mechanisms."
     },
     {
       "id": "motor",
-      "label": "電動馬達",
+      "label": "Electric Motor",
       "geometry": "cylinder",
       "position": [
         -1.28,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#D85E55",
-      "function": "將未展開建模的電源電能轉成軸的旋轉機械能，驅動機頭螺旋槳；馬達與充氣泵為不同系統。"
+      "function": "Converts electrical energy from a power source, not modeled in detail, into rotational mechanical energy at the shaft to drive the nose propeller; the motor and inflation pump are separate systems."
     },
     {
       "id": "propeller",
-      "label": "推進螺旋槳",
+      "label": "Propeller",
       "geometry": "propeller",
       "position": [
         -1.55,
@@ -181,20 +181,20 @@
         0
       ],
       "color": "#E9D45A",
-      "function": "由電動馬達帶動旋轉，向後加速空氣以產生向前推力；推力使飛機前進，機翼再由相對氣流產生升力。"
+      "function": "Driven by the electric motor, it rotates and accelerates air rearward to produce forward thrust; thrust moves the aircraft forward, and the wings then generate lift from the relative airflow."
     }
   ],
   "energyPath": [
-    "地面準備：外部電能驅動充氣泵，泵將環境空氣加壓。",
-    "物料流：加壓空氣經止回充氣閥進入分配歧管，再分流至機身與機翼囊體；囊體充盈形成承力外形，止回閥抑制回流。",
-    "飛行推進：獨立電源的電能供給電動馬達，轉成旋轉機械能並帶動螺旋槳。",
-    "螺旋槳向後推送空氣形成向前推力，前進氣流掠過機翼後產生升力；尾翼提供方向與俯仰穩定。"
+    "Ground preparation: external electrical power drives the inflation pump, which pressurizes ambient air.",
+    "Material flow: compressed air passes through the check inflation valve into the distribution manifold, then branches to the fuselage and wing chambers; the chambers inflate to form a load-bearing shape, while the check valve suppresses backflow.",
+    "Flight propulsion: electrical energy from an independent power source supplies the electric motor, which converts it into rotational mechanical energy to drive the propeller.",
+    "The propeller pushes air rearward to create forward thrust. Airflow over the wings as the aircraft moves forward generates lift; the tail provides directional and pitch stability."
   ],
-  "principle": "充氣式飛機的核心概念是以受壓囊體形成輕質、可展開的機身與翼面外形。充氣泵經止回閥與歧管將空氣送入各腔，壓力使柔性外皮張緊並維持翼型；壓力本身不直接產生飛行推力。飛行時，獨立電動馬達驅動螺旋槳向後加速空氣而產生向前推力，前進速度使機翼周圍形成氣動作用並產生升力，尾翼協助穩定姿態。失壓會削弱囊體形狀與承載能力，充氣與推進則是功能不同、因果相連但不混為一談的兩個系統。",
+  "principle": "The core concept of an inflatable aircraft is to use pressurized chambers to form lightweight, deployable fuselage and wing shapes. An inflation pump delivers air into the individual chambers through a check valve and manifold; pressure tensions the flexible skin and maintains the airfoil shape. Pressure itself does not directly generate flight thrust. During flight, an independent electric motor drives the propeller, which accelerates air rearward to produce forward thrust. Forward speed creates aerodynamic effects around the wings and generates lift, while the tail helps stabilize the aircraft's attitude. Loss of pressure weakens the chambers' shape and load-bearing capacity. Inflation and propulsion are two functionally distinct systems that are causally connected but should not be conflated.",
   "animationStages": [
     {
-      "title": "地面充氣準備",
-      "explanation": "充氣泵送出空氣，止回閥開啟，歧管將氣流導向機身及機翼囊體；囊體逐步膨起至示意工作形狀。此階段尚未由螺旋槳推進。",
+      "title": "Ground Inflation Preparation",
+      "explanation": "The inflation pump delivers air, the check valve opens, and the manifold directs the airflow to the fuselage and wing chambers; the chambers gradually inflate to their illustrative working shape. The propeller does not provide propulsion at this stage.",
       "activeParts": [
         "pump",
         "checkValve",
@@ -204,8 +204,8 @@
       ]
     },
     {
-      "title": "止回保壓與外形承載",
-      "explanation": "泵停止後，止回閥阻止氣體倒流；機身及機翼囊體保持充盈外形，尾翼保持在機身尾段。此階段呈現充氣結構的保形，不暗示結構已通過載荷測試。",
+      "title": "Check-Valve Pressure Retention and Shape Support",
+      "explanation": "After the pump stops, the check valve prevents gas from flowing back; the fuselage and wing chambers retain their inflated shape, and the tail remains at the rear of the fuselage. This stage shows the inflatable structure retaining its shape and does not imply that the structure has passed load testing.",
       "activeParts": [
         "checkValve",
         "fuselage",
@@ -214,8 +214,8 @@
       ]
     },
     {
-      "title": "馬達驅動與起始前進",
-      "explanation": "獨立電源使馬達旋轉並帶動螺旋槳；螺旋槳向後加速空氣，飛機獲得向前推力。充氣泵與充氣管路在此階段不提供推進。",
+      "title": "Motor-Driven Propulsion and Initial Forward Motion",
+      "explanation": "An independent power source turns the motor, which drives the propeller; the propeller accelerates air rearward, giving the aircraft forward thrust. The inflation pump and inflation lines do not provide propulsion at this stage.",
       "activeParts": [
         "motor",
         "propeller",
@@ -223,8 +223,8 @@
       ]
     },
     {
-      "title": "相對氣流建立升力與穩定",
-      "explanation": "前進氣流掠過維持翼型的充氣機翼並產生升力；尾翼提供姿態穩定作用，囊體繼續維持外形。此循環不表示僅靠充氣即可起飛，也未指定飛行性能。",
+      "title": "Relative Airflow Generates Lift and Stability",
+      "explanation": "Airflow over the forward-moving aircraft passes across the inflatable wings, which retain their airfoil shape, and generates lift; the tail helps stabilize the aircraft's attitude while the chambers continue to maintain their shape. This cycle does not imply that inflation alone can enable takeoff, and no flight performance is specified.",
       "activeParts": [
         "propeller",
         "inflatableWing",
@@ -290,180 +290,180 @@
     "propeller"
   ],
   "learningObjectives": [
-    "指出充氣泵、止回閥、歧管與各囊體間的氣體流向，並解釋止回閥如何協助保壓。",
-    "區分充氣囊體維持結構外形、馬達與螺旋槳產生推力、機翼在前進氣流中產生升力三者的功能。",
-    "依序說明由地面充氣、止回保壓、螺旋槳推進到機翼產生升力與尾翼穩定的因果流程。"
+    "Identify the direction of gas flow among the inflation pump, check valve, manifold, and individual chambers, and explain how the check valve helps maintain pressure.",
+    "Distinguish the functions of the inflatable chambers in maintaining structural shape, the motor and propeller in generating thrust, and the wings in generating lift in forward airflow.",
+    "Explain in sequence the causal process from ground inflation and check-valve pressure retention to propeller propulsion, wing lift, and tail stabilization."
   ],
-  "studyQuestion": "若充氣泵停止後止回閥仍能封住氣路，哪些部件會維持外形？此時飛機的向前推力由哪兩個零件形成，而機翼升力又需要什麼條件才會出現？",
-  "caveat": "本件為概念工程模型，用於教學呈現充氣承力結構及獨立電動推進的原理，不主張存在一款與此配置完全相同且已投入使用的實物。幾何、比例、分腔方式、材料、壓力、強度、控制與飛行性能均未經工程驗證；模型省略電源、管線細節、操縱面、起落架及安全系統，不能作為製造、載人或飛行設計依據。",
+  "studyQuestion": "If the check valve can still seal the air path after the inflation pump stops, which components will retain their shape? At this point, which two components generate the aircraft's forward thrust, and what condition is required for the wings to generate lift?",
+  "caveat": "This is a conceptual engineering model for teaching the principles of inflatable load-bearing structures and independent electric propulsion. It does not claim that a real aircraft with exactly this configuration exists or has entered service. The geometry, proportions, chamber arrangement, materials, pressure, strength, controls, and flight performance have not been engineering-validated. The model omits the power source, piping details, control surfaces, landing gear, and safety systems, and must not be used as a basis for manufacturing, carrying people, or flight design.",
   "mathCourse": {
     "id": "7-7",
-    "title": "充氣式飛機",
+    "title": "Inflatable Aircraft",
     "equations": [
       {
-        "name": "理想氣體狀態方程",
+        "name": "Ideal Gas Law",
         "equation": "pV = nRT",
         "variables": [
           {
             "symbol": "p",
-            "meaning": "囊體內氣體的絕對壓力",
+            "meaning": "Absolute pressure of the gas inside the envelope",
             "unit": "Pa"
           },
           {
             "symbol": "V",
-            "meaning": "封閉囊體內氣體體積",
+            "meaning": "Volume of the gas inside the sealed envelope",
             "unit": "m³"
           },
           {
             "symbol": "n",
-            "meaning": "氣體物質的量",
+            "meaning": "Amount of gas",
             "unit": "mol"
           },
           {
             "symbol": "T",
-            "meaning": "氣體絕對溫度",
+            "meaning": "Absolute temperature of the gas",
             "unit": "K"
           },
           {
             "symbol": "R",
-            "meaning": "理想氣體常數，8.314",
+            "meaning": "Ideal gas constant, 8.314",
             "unit": "J·mol⁻¹·K⁻¹"
           }
         ],
-        "assumptions": "適用於氣體可近似理想、狀態均勻且達熱平衡的估算；柔性囊體的體積會隨壓差與外皮形變而改變，漏氣、快速充氣造成的非平衡、局部壓力差及材料承載均不由此式描述。壓力須為絕對壓力。",
+        "assumptions": "Suitable for estimates when the gas can be approximated as ideal and the state is uniform and in thermal equilibrium; the volume of a flexible envelope changes with the pressure difference and deformation of its outer skin. This equation does not describe gas leakage, nonequilibrium caused by rapid inflation, local pressure differences, or the load-bearing capacity of the material. Pressure must be absolute pressure.",
         "workedExample": {
-          "question": "一個假想封閉充氣腔體含有 0.080 mol 空氣，溫度為 300 K、體積為 0.0020 m³；以理想氣體模型估算絕對壓力。",
+          "question": "A hypothetical sealed inflatable chamber contains 0.080 mol of air at a temperature of 300 K and a volume of 0.0020 m³. Estimate the absolute pressure using the ideal gas model.",
           "steps": [
-            "由 pV=nRT，整理得 p=nRT/V。",
-            "代入 p=(0.080 mol)(8.314 J·mol⁻¹·K⁻¹)(300 K)/(0.0020 m³)=99,768 Pa。"
+            "Rearranging pV=nRT gives p=nRT/V.",
+            "Substituting, p=(0.080 mol)(8.314 J·mol⁻¹·K⁻¹)(300 K)/(0.0020 m³)=99,768 Pa."
           ],
-          "answer": "估算絕對壓力為 9.98×10⁴ Pa（約 99.8 kPa）；這是自訂教學數值，不代表特定設備工作壓力。"
+          "answer": "The estimated absolute pressure is 9.98×10⁴ Pa (about 99.8 kPa); these are instructional values chosen for this example and do not represent the operating pressure of any particular equipment."
         }
       },
       {
-        "name": "準定常機翼升力模型",
+        "name": "Quasi-Steady Wing Lift Model",
         "equation": "L = ½ρv²SC_L",
         "variables": [
           {
             "symbol": "L",
-            "meaning": "機翼升力",
+            "meaning": "Wing lift",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "翼面附近空氣密度",
+            "meaning": "Air density near the wing",
             "unit": "kg·m⁻³"
           },
           {
             "symbol": "v",
-            "meaning": "機翼相對未受擾動氣流的速度",
+            "meaning": "Wing speed relative to the undisturbed airflow",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "S",
-            "meaning": "參考翼面積",
+            "meaning": "Reference wing area",
             "unit": "m²"
           },
           {
             "symbol": "C_L",
-            "meaning": "依翼型、迎角與流況而定的升力係數",
-            "unit": "無因次"
+            "meaning": "Lift coefficient, depending on the airfoil, angle of attack, and flow conditions",
+            "unit": "dimensionless"
           }
         ],
-        "assumptions": "這是低速、準定常氣動的工程模型，假設流場可用單一代表速度與密度描述，且 C_L 已由適用的測試或模型取得；失速、強烈非定常、可壓縮效應、翼面大幅變形與渦流干擾可能使估算失準。充氣壓力本身不等於升力，升力需相對氣流及翼面氣動作用。",
+        "assumptions": "This is an engineering model for low-speed, quasi-steady aerodynamics. It assumes the flow field can be described using a single representative velocity and density, and that C_L has been obtained from applicable tests or a model. Stall, strong unsteady effects, compressibility, large wing deformation, and vortex interference may make the estimate inaccurate. Inflation pressure itself is not lift; lift requires airflow relative to the wing and aerodynamic interaction with its surface.",
         "workedExample": {
-          "question": "假想翼面在 ρ=1.20 kg·m⁻³、v=12 m·s⁻¹、S=0.50 m²、C_L=0.60 的條件下，模型估算升力為多少？",
+          "question": "For a hypothetical wing with ρ=1.20 kg·m⁻³, v=12 m·s⁻¹, S=0.50 m², and C_L=0.60, what lift does the model estimate?",
           "steps": [
-            "代入 L=½ρv²SC_L。",
-            "L=0.5×1.20 kg·m⁻³×(12 m·s⁻¹)²×0.50 m²×0.60=25.92 kg·m·s⁻²。"
+            "Substitute into L=½ρv²SC_L.",
+            "L=0.5×1.20 kg·m⁻³×(12 m·s⁻¹)²×0.50 m²×0.60=25.92 kg·m·s⁻²."
           ],
-          "answer": "模型升力為 25.9 N；各參數為自訂教學假設，並非此概念模型的性能資料。"
+          "answer": "The model lift is 25.9 N; the parameters are instructional assumptions and are not performance data for this conceptual model."
         }
       },
       {
-        "name": "螺旋槳推流的動量通量模型",
+        "name": "Momentum-Flux Model of Propeller-Driven Flow",
         "equation": "T = ṁ(v₂ − v₁)",
         "variables": [
           {
             "symbol": "T",
-            "meaning": "沿推進方向的推力大小",
+            "meaning": "Magnitude of thrust along the propulsion direction",
             "unit": "N"
           },
           {
             "symbol": "ṁ",
-            "meaning": "穿過控制面的空氣質量流率",
+            "meaning": "Air mass flow rate through the control surface",
             "unit": "kg·s⁻¹"
           },
           {
             "symbol": "v₁",
-            "meaning": "進入推進器控制體的軸向平均氣流速度",
+            "meaning": "Mean axial airflow velocity entering the propulsor control volume",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "v₂",
-            "meaning": "離開推進器控制體的軸向平均氣流速度",
+            "meaning": "Mean axial airflow velocity leaving the propulsor control volume",
             "unit": "m·s⁻¹"
           }
         ],
-        "assumptions": "由穩態一維控制體的軸向動量守恆簡化而來，忽略控制面壓力推力差、旋流、非均勻速度分布及機體干擾；適合說明螺旋槳透過向後加速空氣而形成反作用推力，不足以單獨預測真實螺旋槳性能。",
+        "assumptions": "This is simplified from axial momentum conservation for a steady, one-dimensional control volume. It neglects pressure-thrust differences across the control surface, swirl, nonuniform velocity distributions, and interference from the airframe. It is suitable for explaining how a propeller produces reaction thrust by accelerating air backward, but is not sufficient on its own to predict the performance of a real propeller.",
         "workedExample": {
-          "question": "假想推進器每秒使 0.40 kg 空氣的軸向速度由 3.0 m·s⁻¹ 增至 8.0 m·s⁻¹，忽略壓力差與其他效應，估算推力大小。",
+          "question": "A hypothetical propulsor increases the axial velocity of 0.40 kg of air per second from 3.0 m·s⁻¹ to 8.0 m·s⁻¹. Neglecting pressure differences and other effects, estimate the thrust magnitude.",
           "steps": [
-            "速度增量為 v₂−v₁=8.0−3.0=5.0 m·s⁻¹。",
-            "代入 T=ṁ(v₂−v₁)=0.40 kg·s⁻¹×5.0 m·s⁻¹=2.0 kg·m·s⁻²。"
+            "The velocity increment is v₂−v₁=8.0−3.0=5.0 m·s⁻¹.",
+            "Substituting, T=ṁ(v₂−v₁)=0.40 kg·s⁻¹×5.0 m·s⁻¹=2.0 kg·m·s⁻²."
           ],
-          "answer": "簡化模型推力為 2.0 N；數值僅供教學計算，不代表實際馬達或螺旋槳性能。"
+          "answer": "The simplified model gives a thrust of 2.0 N; this value is for instructional calculations only and does not represent the performance of an actual motor or propeller."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能觀察充氣泵、止回閥、歧管與囊體的連接，並指出充氣保形和螺旋槳推進是不同功能。",
-        "prerequisites": "具備空氣會佔據空間、流體可沿管路移動及推拉物體會改變其運動的生活經驗。",
-        "lesson": "觀察泵停止後止回閥如何阻止空氣倒流，理解空氣留在機身與機翼腔內可幫助維持外形。再比較電動馬達帶動螺旋槳向後推氣與前進氣流掠過機翼的不同作用，認識充氣本身不是推力。",
-        "activity": "用紙箭頭在部件圖上標出泵至止回閥、歧管、機身與左右機翼的空氣路徑，並另用箭頭表示螺旋槳向後推氣、飛機向前的方向。",
-        "challenge": "若泵停止且止回閥封住，說明哪些部件可維持充盈外形，並指出此時向前推進仍需要哪些部件工作。"
+        "level": "Elementary School",
+        "objective": "Can observe the connections among the inflation pump, check valve, manifold, and envelope, and identify that inflation maintains shape while the propeller provides propulsion—two different functions.",
+        "prerequisites": "Everyday experience that air occupies space, fluids can move through pipes, and pushing or pulling objects changes their motion.",
+        "lesson": "Observe how the check valve prevents air from flowing backward after the pump stops, and understand that air retained in the fuselage and wing chambers helps maintain their shape. Then compare the different effects of an electric motor driving a propeller to push air backward and airflow passing over the wing as the aircraft moves forward. Recognize that inflation itself does not produce thrust.",
+        "activity": "Use paper arrows on a component diagram to mark the airflow path from the pump to the check valve, manifold, fuselage, and left and right wings. Use separate arrows to show the propeller pushing air backward and the aircraft moving forward.",
+        "challenge": "If the pump stops and the check valve seals, explain which components can maintain their inflated shape, and identify which components must still operate for forward propulsion."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與代入理解封閉氣體狀態及升力、推力對速度或流率的依賴。",
-        "prerequisites": "能使用比例、平方、基本代數式及 SI 單位，並理解質量流率是每秒通過的質量。",
-        "lesson": "在溫度與氣體量固定的理想模型下，體積縮小會使絕對壓力上升，並用 pV=nRT 代入數值。再以 L=½ρv²SC_L 比較速度加倍時模型升力的平方比例變化，並用 T=ṁ(v₂−v₁)計算氣流動量改變所對應的推力。",
-        "activity": "以一組自訂的空氣密度、速度、翼面積與升力係數製作兩列計算表，保持其他變數不變，比較兩個速度下的模型升力並附上單位。",
-        "challenge": "用推力式解釋為何只知道馬達存在仍不足以算出推力，並列出還需知道的氣流質量流率與速度變化。"
+        "level": "Middle School",
+        "objective": "Can use proportional relationships and substitution to understand the state of a sealed gas and how lift and thrust depend on velocity or flow rate.",
+        "prerequisites": "Can use proportional relationships, squares, basic algebraic expressions, and SI units, and understands that mass flow rate is the mass passing through per second.",
+        "lesson": "Under the idealized assumption of fixed temperature and amount of gas, reducing the volume increases the absolute pressure; substitute values into pV=nRT. Then use L=½ρv²SC_L to compare the squared proportional change in model lift when velocity doubles, and use T=ṁ(v₂−v₁) to calculate the thrust corresponding to a change in airflow momentum.",
+        "activity": "Create a two-row calculation table using chosen values for air density, velocity, wing area, and lift coefficient. Hold the other variables constant, compare model lift at two velocities, and include units.",
+        "challenge": "Use the thrust equation to explain why knowing only that a motor is present is not enough to calculate thrust, and list the additional information needed: airflow mass flow rate and velocity change."
       },
       {
-        "level": "高中",
-        "objective": "能整理三個方程式、檢查量綱，並用圖表呈現充氣狀態、升力和推力模型中的變數關係。",
-        "prerequisites": "熟悉代數移項、平方函數、有效數字、SI 單位換算及力的牛頓單位。",
-        "lesson": "由理想氣體式整理 p=nRT/V，辨別固定條件下壓力對溫度與體積的關係，並確認壓力採絕對壓力。將升力式畫成 L 對 v² 的圖，斜率為 ½ρSC_L；再以控制體動量觀念推導推力式，檢查 kg·m·s⁻² 與 N 相符。",
-        "activity": "使用明確標示為教學假設的參數建立試算表，分別繪製 L 對 v 與 L 對 v² 圖，並對推力例題逐步記錄質量流率及速度差。",
-        "challenge": "說明升力估算在失速或充氣翼面形狀改變時為何可能失效，並分辨模型假設失效與算術計算錯誤。"
+        "level": "High School",
+        "objective": "Can rearrange the three equations, check dimensions, and use graphs to present the relationships among variables in the inflation, lift, and thrust models.",
+        "prerequisites": "Familiar with algebraic rearrangement, quadratic functions, significant figures, SI unit conversions, and the newton as a unit of force.",
+        "lesson": "Rearrange the ideal gas equation to obtain p=nRT/V; identify how pressure depends on temperature and volume under fixed conditions, and confirm that pressure is absolute. Plot the lift equation as L versus v², with slope ½ρSC_L. Then derive the thrust equation using the control-volume momentum concept and check that kg·m·s⁻² is equivalent to N.",
+        "activity": "Build a spreadsheet using parameters clearly labeled as instructional assumptions. Plot L versus v and L versus v² separately, and record the mass flow rate and velocity difference step by step for the thrust example.",
+        "challenge": "Explain why the lift estimate may fail during stall or when the shape of the inflatable wing changes, and distinguish failure of the model assumptions from an arithmetic error."
       },
       {
-        "level": "大學",
-        "objective": "能以微積分與向量觀點解釋控制體動量、氣動升力與柔性充氣結構之間的工程耦合。",
-        "prerequisites": "具備微積分、向量、流體力學基本概念、理想氣體模型及量綱分析入門。",
-        "lesson": "從控制體線動量方程的表面通量形式，說明一維穩態近似如何化為 T=ṁ(v₂−v₁)，並討論壓力項與非均勻流場被忽略的後果。將 L=½ρv²SC_L 視為特定流況下的整體氣動模型，指出 C_L 隨迎角與翼型變化，而囊體壓差透過外皮張力與形變間接影響翼型。",
-        "activity": "建立概念性的因果方塊圖，將泵—止回閥—歧管—囊體的氣體狀態子系統，與電源—馬達—螺旋槳—前進氣流子系統分開，再以翼面形狀和速度連結至升力。",
-        "challenge": "提出一個小型參數研究，說明若囊體形狀隨內外壓差改變，如何把形狀更新納入升力模型，而不把概念估算誤稱為飛行驗證。"
+        "level": "University",
+        "objective": "Can explain the engineering coupling among control-volume momentum, aerodynamic lift, and flexible inflatable structures using calculus and vector concepts.",
+        "prerequisites": "Background in calculus, vectors, basic fluid mechanics, the ideal gas model, and introductory dimensional analysis.",
+        "lesson": "Explain how the one-dimensional steady-flow approximation reduces the surface-flux form of the control-volume linear momentum equation to T=ṁ(v₂−v₁), and discuss the consequences of neglecting pressure terms and nonuniform flow fields. Treat L=½ρv²SC_L as an overall aerodynamic model for specific flow conditions; note that C_L varies with angle of attack and airfoil, while pressure differences in the envelope affect the airfoil indirectly through skin tension and deformation.",
+        "activity": "Create a conceptual causal block diagram separating the gas-state subsystem—pump, check valve, manifold, and envelope—from the power source–motor–propeller–forward airflow subsystem, then connect these to lift through wing shape and velocity.",
+        "challenge": "Propose a small parameter study explaining how to incorporate shape updates into the lift model if the envelope shape changes with the internal-to-external pressure difference, without misrepresenting a conceptual estimate as flight validation."
       },
       {
-        "level": "研究所",
-        "objective": "能運用無因次分析、數值方法與系統辨識規劃充氣翼面和推進氣流的概念研究。",
-        "prerequisites": "具備連續介質力學、流體與結構耦合概念、數值計算及實驗資料處理能力。",
-        "lesson": "以雷諾數等無因次量討論模型尺度、流速與黏性效應相似性，並提醒僅匹配一個無因次量不保證整體相似。將理想氣體狀態和準定常升力式作為低階模型，再以參數化數值模型描述壓差引起的翼面變形及其對 C_L 的影響。可透過輸入流速、量測力與幾何狀態的資料辨識模型參數，但需區分可觀測參數與混淆效應。",
-        "activity": "設計非載人、非飛行的教學測試方案，記錄模型翼面幾何、氣流速度與力感測器讀值，預先說明校正、取樣、重複次數及安全的低壓測試邊界。",
-        "challenge": "比較低階解析模型與數值模型的預測差異，提出網格或時間步收斂檢查、參數敏感度分析及辨識資料集的留出驗證方法。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to plan conceptual studies of inflatable wings and propulsive airflow.",
+        "prerequisites": "Background in continuum mechanics, fluid–structure interaction concepts, numerical computation, and experimental data processing.",
+        "lesson": "Use dimensionless quantities such as the Reynolds number to discuss similarity in model scale, flow velocity, and viscous effects, and note that matching only one dimensionless quantity does not guarantee overall similarity. Use the ideal gas state equation and quasi-steady lift equation as low-order models, then use a parameterized numerical model to describe pressure-difference-induced wing deformation and its effect on C_L. Model parameters can be identified using data on input flow velocity, measured force, and geometry, but identifiable parameters must be distinguished from confounding effects.",
+        "activity": "Design a non-manned, non-flight instructional test plan that records model wing geometry, airflow velocity, and force-sensor readings, and specifies in advance the calibration, sampling, number of repetitions, and safe low-pressure testing limits.",
+        "challenge": "Compare predictions from a low-order analytical model and a numerical model. Propose grid or time-step convergence checks, parameter sensitivity analysis, and a holdout validation method for the identification dataset."
       },
       {
-        "level": "博士",
-        "objective": "能界定充氣承力翼面與獨立電動推進耦合研究中的可檢驗問題，並設計具不確定度評估的驗證路徑。",
-        "prerequisites": "具備流固耦合、非線性材料或柔性結構、實驗設計、統計推論及研究倫理與安全規劃經驗。",
-        "lesson": "可延伸探討壓力分腔、柔性外皮本構與局部失壓如何共同改變翼型、升力係數及尾翼穩定性，研究問題不必限於單一路徑。另一方向是建立包含推進器尾流、非均勻入流與形變回饋的多尺度模型，檢視簡化動量通量與升力模型的適用邊界。研究結論應以預先定義的可觀測量、校準流程、重複實驗及不確定度傳播支撐，且概念模型不能替代載人飛行認證。",
-        "activity": "撰寫一頁研究計畫，提出可反駁的假說、控制變因、感測器校準與誤差預算，安排模型預測和非載人實驗的交叉驗證，並註明停止條件與失效安全措施。",
-        "challenge": "提出一項可延伸的博士研究方向，例如分腔失效韌性或推進尾流—柔性翼面耦合；說明其原創性、主要不確定度來源、可辨識性限制及能否由實驗資料否證，避免宣稱尚未驗證的飛行性能。"
+        "level": "Doctoral Level",
+        "objective": "Can define testable questions in research on the coupling between inflatable load-bearing wing surfaces and independent electric propulsion, and design a validation pathway that includes uncertainty assessment.",
+        "prerequisites": "Experience in fluid–structure interaction, nonlinear materials or flexible structures, experimental design, statistical inference, and research ethics and safety planning.",
+        "lesson": "Further investigation could examine how pressure compartmentalization, flexible-skin constitutive behavior, and local pressure loss jointly alter airfoil shape, lift coefficient, and tail stability; the research question need not be limited to a single approach. Another direction is to develop a multiscale model that incorporates propeller wakes, nonuniform inflow, and deformation feedback, and assess the applicability limits of simplified momentum-flux and lift models. Research conclusions should be supported by predefined observables, calibration procedures, repeat experiments, and uncertainty propagation; a conceptual model cannot substitute for certification of crewed flight.",
+        "activity": "Write a one-page research plan proposing a falsifiable hypothesis, control variables, sensor calibration, and an error budget; arrange cross-validation between model predictions and uncrewed experiments; and specify stopping criteria and fail-safe measures.",
+        "challenge": "Propose an extensible doctoral research direction, such as compartment-failure resilience or propulsion-wake–flexible-wing-surface coupling. Explain its originality, main sources of uncertainty, identifiability limits, and whether it can be falsified using experimental data; avoid claiming flight performance that has not yet been validated."
       }
     ]
   }

@@ -1,15 +1,15 @@
 {
   "id": "5-10",
   "chapter": 5,
-  "chapterTitle": "交通機械",
-  "name": "高速艦艇",
-  "detail": "以一艘單體滑行式高速動力船為教學對象，剖析船體、駕駛台、推進與操舵的相互關係。以船尾水噴射推進的概念工程配置表現動力傳遞與轉向：船底進水口吸入水，泵輪加速水流，噴嘴向後排水產生推力；可偏轉噴嘴改變水流方向以協助操舵。這是解說原理用的示意模型，不代表特定量產船型。",
-  "modelFamily": "單體滑行式高速動力船（船尾水噴射推進概念配置）",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Transportation Machinery",
+  "name": "High-speed vessel",
+  "detail": "Using a monohull planing high-speed powerboat as the subject of instruction, this model examines the relationships among the hull, helm, propulsion, and steering. A conceptual engineering layout of a stern waterjet propulsion system illustrates power transmission and steering: an intake on the bottom of the hull draws in water, an impeller accelerates the flow, and a nozzle discharges water aft to produce thrust; a deflectable nozzle changes the flow direction to assist steering. This is a schematic model for explaining principles and does not represent a specific production vessel.",
+  "modelFamily": "Monohull Planing High-Speed Powerboat (Conceptual Stern Waterjet Propulsion Layout)",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "hull",
-      "label": "滑行船體",
+      "label": "Planing Hull",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#245B78",
-      "function": "承載船上設備與乘員；船底在足夠速度下產生動態升力，使船體部分抬離水面，減少浸水阻力。船艏朝模型座標 -X，船尾朝 +X。"
+      "function": "Supports onboard equipment and passengers; at sufficient speed, the bottom of the hull generates dynamic lift, raising part of the hull clear of the water and reducing wetted resistance. The bow faces -X in the model coordinates, and the stern faces +X."
     },
     {
       "id": "deck",
-      "label": "甲板與上層結構",
+      "label": "Deck and Superstructure",
       "geometry": "panel",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#D8E1E5",
-      "function": "覆蓋船體上方並提供乘員活動面；與船體共同形成封閉、可浮的船身外殼。"
+      "function": "Covers the top of the hull and provides a space for passengers; together with the hull, it forms an enclosed, buoyant outer shell."
     },
     {
       "id": "cabin",
-      "label": "駕駛台與風擋",
+      "label": "Helm and Windshield",
       "geometry": "panel",
       "position": [
         -0.48,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#69AFC3",
-      "function": "容納操作者並提供前方視野；駕駛台中的控制輸入以訊號連接動力控制與船尾操舵噴嘴。"
+      "function": "Accommodates the operator and provides a forward view; control inputs at the helm are connected by signals to the power controls and stern steering nozzle."
     },
     {
       "id": "engine",
-      "label": "主動力機",
+      "label": "Prime Mover",
       "geometry": "box",
       "position": [
         0.5,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#C65E32",
-      "function": "將燃料化學能轉換為旋轉機械功，驅動泵輪；此處以抽象機體表示，不指定燃料或特定引擎型式。"
+      "function": "Converts the chemical energy of fuel into rotational mechanical work to drive the impeller; represented here by an abstract body, with no specific fuel or engine type specified."
     },
     {
       "id": "intake",
-      "label": "船底進水道",
+      "label": "Bottom Intake Duct",
       "geometry": "pipe",
       "position": [
         1.28,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#4C9BA8",
-      "function": "在船底開口收集周圍水體，將水導入泵體；進水道本身不產生推力，流量由泵輪建立。"
+      "function": "Collects surrounding water through an opening in the hull bottom and directs it into the pump housing; the intake duct itself does not generate thrust—the flow is established by the impeller."
     },
     {
       "id": "impeller",
-      "label": "泵輪",
+      "label": "Impeller",
       "geometry": "propeller",
       "position": [
         1.58,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#D59B38",
-      "function": "由主動力機帶動旋轉，對進入的水做功並提高其速度與壓力；此泵輪位於封閉水道內，不是直接暴露在船外的螺旋槳。"
+      "function": "Driven by the prime mover, it rotates, doing work on the incoming water and increasing its speed and pressure; this impeller is located inside an enclosed water duct and is not a propeller directly exposed outside the vessel."
     },
     {
       "id": "nozzle",
-      "label": "可偏轉噴嘴",
+      "label": "Deflectable Nozzle",
       "geometry": "pipe",
       "position": [
         2.12,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#E47B3E",
-      "function": "將泵加速的水流向船尾排出形成反作用推力；噴嘴可左右偏轉，使噴流方向改變並產生操舵力。"
+      "function": "Discharges the water accelerated by the pump aft to produce reaction thrust; the nozzle can deflect left or right, changing the jet direction and generating steering force."
     },
     {
       "id": "rudder",
-      "label": "操舵連桿與方向控制器",
+      "label": "Steering Linkage and Direction Control",
       "geometry": "rod",
       "position": [
         1.8,
@@ -181,29 +181,29 @@
         0.6
       ],
       "color": "#A74B57",
-      "function": "代表駕駛操舵輸入至噴嘴偏轉機構的連接件；不是額外舵葉。水噴射船低速時舵效取決於噴流，故連桿以噴嘴轉向作為操舵輸出。"
+      "function": "Represents the connections that transmit the operator's steering input to the nozzle-deflection mechanism; it is not an additional rudder blade. At low speeds, a waterjet vessel's steering effectiveness depends on the jet, so the linkage uses nozzle deflection as the steering output."
     }
   ],
   "energyPath": [
-    "燃料化學能（能源來源未特定）→ 主動力機輸出的旋轉機械功。",
-    "主動力機 → 傳動軸（以機內連接示意）→ 泵輪旋轉，將機械功傳給水流。",
-    "周圍水體 → 船底進水道 → 泵輪加速水流 → 可偏轉噴嘴向船尾排水。",
-    "向後噴出的水流動量增加 → 水對船產生向前反作用推力；船體滑行升力增加、浸水阻力相對降低。",
-    "操作者轉動方向控制器 → 操舵連桿偏轉噴嘴 → 噴流方向改變 → 船尾側向反力造成偏航轉向。"
+    "Fuel chemical energy (energy source unspecified) → rotational mechanical work output by the prime mover.",
+    "Prime mover → drive shaft (shown as an internal connection) → impeller rotation, transferring mechanical work to the water flow.",
+    "Surrounding water → bottom intake duct → impeller accelerates the flow → deflectable nozzle discharges water aft.",
+    "The momentum of the water discharged aft increases → the water produces a forward reaction thrust on the vessel; planing lift increases and wetted resistance decreases relatively.",
+    "Operator turns the direction control → steering linkage deflects the nozzle → jet direction changes → lateral reaction force at the stern causes yaw and turns the vessel."
   ],
-  "principle": "高速船的推進不是靠船體「切開水」就自行加速，而是由動力機帶動泵輪，將水從船底進水道吸入並向後加速排出。依動量守恆，水獲得向後動量時，船獲得向前反作用力。當速度增加，滑行船底的動態壓力提供升力，使船體抬高、濕表面與阻力減少；這會影響加速與穩態航行，但不會消除阻力。轉向時操作者使噴嘴偏轉，噴流改向所造成的反力使船改變航向。四階段動畫依序顯示動力建立、吸水與加速、噴流推進滑行、偏轉噴嘴操舵；各階段的水流與船體反應均有因果關係。",
+  "principle": "A high-speed vessel is not propelled simply by the hull “cutting through the water” and accelerating on its own. Instead, the prime mover drives an impeller, which draws water in through the bottom intake duct and accelerates it aft. By conservation of momentum, when the water gains aftward momentum, the vessel receives a forward reaction force. As speed increases, dynamic pressure beneath the planing hull provides lift, raising the hull and reducing wetted area and resistance; this affects acceleration and steady-state navigation, but does not eliminate resistance. To turn, the operator deflects the nozzle, and the reaction force caused by the redirected jet changes the vessel's heading. The four animation stages show, in sequence, power buildup, water intake and acceleration, jet propulsion and planing, and steering by nozzle deflection; the flow of water and the vessel's response at each stage are causally related.",
   "animationStages": [
     {
-      "title": "動力建立",
-      "explanation": "主動力機啟動並輸出旋轉機械功，帶動泵輪；水尚未充分加速時，船的前進推力仍有限。",
+      "title": "Power Buildup",
+      "explanation": "The prime mover starts and outputs rotational mechanical work, driving the impeller; while the water has not yet been accelerated sufficiently, the vessel's forward thrust remains limited.",
       "activeParts": [
         "engine",
         "impeller"
       ]
     },
     {
-      "title": "吸水與加速水流",
-      "explanation": "泵輪在進水道供水下旋轉，將周圍水體經船底進水口導入泵道並加速，水流朝船尾噴嘴前進。",
+      "title": "Water Intake and Flow Acceleration",
+      "explanation": "With water supplied through the intake duct, the impeller rotates, drawing surrounding water through the bottom intake into the pump duct and accelerating it; the flow moves toward the stern nozzle.",
       "activeParts": [
         "intake",
         "impeller",
@@ -211,8 +211,8 @@
       ]
     },
     {
-      "title": "噴流推進與船體滑行",
-      "explanation": "水流由朝後的噴嘴高速排出，反作用力推船向前；船速增加後，船底動態升力使船體抬升並進入滑行狀態。",
+      "title": "Jet Propulsion and Hull Planing",
+      "explanation": "Water is discharged at high speed through the aft-facing nozzle, and the reaction force pushes the vessel forward; as vessel speed increases, dynamic lift beneath the hull raises it and it enters the planing state.",
       "activeParts": [
         "hull",
         "intake",
@@ -221,8 +221,8 @@
       ]
     },
     {
-      "title": "偏轉噴嘴操舵",
-      "explanation": "操作者輸入轉向，連桿使噴嘴偏轉；噴流偏離船體縱向後產生側向反力，令船身偏航轉向，泵輪仍持續供應噴流。",
+      "title": "Steering by Nozzle Deflection",
+      "explanation": "The operator inputs a turn, and the linkage deflects the nozzle; when the jet is directed away from the vessel's longitudinal axis, it generates a lateral reaction force that yaws and turns the vessel, while the impeller continues supplying the jet.",
       "activeParts": [
         "cabin",
         "rudder",
@@ -288,180 +288,180 @@
     "rudder"
   ],
   "learningObjectives": [
-    "能依流向指出船底進水道、泵輪與噴嘴的順序，並說明泵輪如何把機械功傳給水流。",
-    "能用動量守恆解釋向後噴水為何造成船向前推進，並描述滑行升力如何改變船體浸水狀態。",
-    "能區分泵輪推進與噴嘴操舵的功能，說明噴嘴偏轉如何透過噴流反力使船轉向。"
+    "Can identify the bottom intake duct, impeller, and nozzle in the order of flow, and explain how the impeller transfers mechanical work to the water.",
+    "Can use conservation of momentum to explain why discharging water aft propels the vessel forward, and describe how planing lift changes the hull's immersion.",
+    "Can distinguish the functions of the impeller in propulsion and the nozzle in steering, and explain how nozzle deflection turns the vessel through the reaction force of the jet."
   ],
-  "studyQuestion": "若泵輪仍正常旋轉但噴嘴保持正後方，船為何能前進卻不能因此直接轉向？請沿水流路徑說明；再指出偏轉噴嘴後哪一個反作用力分量改變了船的運動。",
-  "caveat": "本件為概念工程模型，呈現單體滑行式高速船搭配水噴射推進的教學原理，不是某艘已確認存在的特定艦艇，也不主張所有高速船均採此配置。比例、內部構造與零件外形為視覺化簡化；未提供裝配尺寸或製造參數。",
+  "studyQuestion": "If the impeller is still rotating normally but the nozzle remains pointed directly aft, why can the vessel move forward but not turn directly as a result? Explain along the water-flow path; then identify which component of the reaction force changes the vessel's motion when the nozzle is deflected.",
+  "caveat": "This is a conceptual engineering model illustrating the instructional principles of a monohull planing high-speed vessel with waterjet propulsion. It is not a specific vessel confirmed to exist, nor does it claim that all high-speed vessels use this configuration. The proportions, internal structure, and component shapes are visual simplifications; no assembly dimensions or manufacturing parameters are provided.",
   "mathCourse": {
     "id": "5-10",
-    "title": "高速艦艇",
+    "title": "High-speed vessels",
     "equations": [
       {
-        "name": "水噴射推進的動量推力近似",
+        "name": "Momentum-thrust approximation for waterjet propulsion",
         "equation": "T ≈ ṁ (Vₑ − Vᵢ)",
         "variables": [
           {
             "symbol": "T",
-            "meaning": "噴流動量改變所對應的軸向推力近似值",
+            "meaning": "Approximate axial thrust corresponding to the change in jet momentum",
             "unit": "N"
           },
           {
             "symbol": "ṁ",
-            "meaning": "通過泵道的水質量流率",
+            "meaning": "Water mass flow rate through the pump duct",
             "unit": "kg/s"
           },
           {
             "symbol": "Vₑ",
-            "meaning": "噴嘴出口水流相對船體的軸向速度",
+            "meaning": "Axial velocity of the water at the nozzle exit relative to the hull",
             "unit": "m/s"
           },
           {
             "symbol": "Vᵢ",
-            "meaning": "進水水流相對船體的軸向速度",
+            "meaning": "Axial velocity of the incoming water relative to the hull",
             "unit": "m/s"
           }
         ],
-        "assumptions": "以穩態控制體的軸向線動量通量估算推力，將進出口壓力推力項、非均勻流場及損失忽略或視為次要；若出口與進口壓力不同、流況高度非定常或須計入方向分量，需使用完整控制體動量方程。",
+        "assumptions": "Estimate thrust from the axial linear-momentum flux of a steady control volume, neglecting or treating as secondary the inlet and outlet pressure-thrust terms, nonuniform flow, and losses. If the outlet and inlet pressures differ, the flow is highly unsteady, or directional components must be included, use the full control-volume momentum equation.",
         "workedExample": {
-          "question": "某概念示例的水質量流率為 12 kg/s，水相對船體的軸向速度由進水處 1.5 m/s 增至噴嘴出口 9.0 m/s。依動量推力近似，推力是多少？",
+          "question": "In a conceptual example, the water mass flow rate is 12 kg/s, and the axial velocity of the water relative to the hull increases from 1.5 m/s at the inlet to 9.0 m/s at the nozzle exit. What is the thrust according to the momentum-thrust approximation?",
           "steps": [
-            "先求軸向速度改變：ΔV = Vₑ − Vᵢ = 9.0 − 1.5 = 7.5 m/s。",
-            "代入 T ≈ ṁΔV：T ≈ 12 kg/s × 7.5 m/s = 90 kg·m/s²。"
+            "First find the change in axial velocity: ΔV = Vₑ − Vᵢ = 9.0 − 1.5 = 7.5 m/s.",
+            "Substitute into T ≈ ṁΔV: T ≈ 12 kg/s × 7.5 m/s = 90 kg·m/s²."
           ],
-          "answer": "推力近似為 90 N，方向與水流獲得的向後動量相反；此為自訂教學數值，不代表特定船艇性能。"
+          "answer": "The approximate thrust is 90 N, in the direction opposite to the backward momentum imparted to the water. These are illustrative values created for teaching and do not represent the performance of any specific vessel."
         }
       },
       {
-        "name": "滑行船底的動態升力近似",
+        "name": "Approximate dynamic lift on a planing hull",
         "equation": "L ≈ ½ ρ V² S C_L",
         "variables": [
           {
             "symbol": "L",
-            "meaning": "船底水動力升力近似值",
+            "meaning": "Approximate hydrodynamic lift on the hull bottom",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "周圍水體密度",
+            "meaning": "Density of the surrounding water",
             "unit": "kg/m³"
           },
           {
             "symbol": "V",
-            "meaning": "船體相對未受擾水體的前進速度",
+            "meaning": "Forward speed of the hull relative to undisturbed water",
             "unit": "m/s"
           },
           {
             "symbol": "S",
-            "meaning": "用於升力估算的有效濕潤參考面積",
+            "meaning": "Effective wetted reference area used for the lift estimate",
             "unit": "m²"
           },
           {
             "symbol": "C_L",
-            "meaning": "依船底幾何與流況定義的無因次升力係數",
-            "unit": "1（無因次）"
+            "meaning": "Dimensionless lift coefficient defined for the hull-bottom geometry and flow conditions",
+            "unit": "1 (dimensionless)"
           }
         ],
-        "assumptions": "視為以動壓 ½ρV² 乘有效面積與升力係數的準穩態概估，升力係數須對應指定幾何、浸深及流態；高速自由液面、噴濺、縱搖、通氣或濕潤面快速變化時，單一固定 C_L 模型可能失效，且此式不表示阻力消失。",
+        "assumptions": "Treat this as a quasi-steady, order-of-magnitude estimate using dynamic pressure ½ρV² multiplied by the effective area and lift coefficient. The lift coefficient must correspond to the specified geometry, immersion depth, and flow regime. At high speed, free-surface effects, spray, pitch, ventilation, or rapid changes in wetted area may invalidate a single fixed C_L model; this equation also does not imply that drag disappears.",
         "workedExample": {
-          "question": "一個非特定船底教學算例取水密度 1000 kg/m³、速度 5.0 m/s、有效參考面積 0.40 m²、升力係數 0.30，估算升力。",
+          "question": "For an illustrative example involving a nonspecific hull bottom, use a water density of 1000 kg/m³, a speed of 5.0 m/s, an effective reference area of 0.40 m², and a lift coefficient of 0.30 to estimate the lift.",
           "steps": [
-            "計算動壓：½ρV² = 0.5 × 1000 kg/m³ × (5.0 m/s)² = 12,500 Pa。",
-            "代入面積與係數：L ≈ 12,500 Pa × 0.40 m² × 0.30 = 1,500 N。"
+            "Calculate the dynamic pressure: ½ρV² = 0.5 × 1000 kg/m³ × (5.0 m/s)² = 12,500 Pa.",
+            "Substitute the area and coefficient: L ≈ 12,500 Pa × 0.40 m² × 0.30 = 1,500 N."
           ],
-          "answer": "此簡化模型給出的升力為約 1.5 × 10³ N；所選數值僅供教學演算，不是實機參數。"
+          "answer": "This simplified model gives a lift of approximately 1.5 × 10³ N; the selected values are for instructional calculations only and are not parameters for a real vessel."
         }
       },
       {
-        "name": "偏轉噴流造成的偏航力矩",
+        "name": "Yaw moment caused by a deflected jet",
         "equation": "M_z ≈ ℓ ṁ Vₑ sin θ",
         "variables": [
           {
             "symbol": "M_z",
-            "meaning": "噴流側向反力對船體參考點的偏航力矩",
+            "meaning": "Yaw moment about a hull reference point due to the jet’s lateral reaction force",
             "unit": "N·m"
           },
           {
             "symbol": "ℓ",
-            "meaning": "參考點至噴嘴作用位置的縱向力臂",
+            "meaning": "Longitudinal moment arm from the reference point to the nozzle’s point of action",
             "unit": "m"
           },
           {
             "symbol": "ṁ",
-            "meaning": "噴流質量流率",
+            "meaning": "Jet mass flow rate",
             "unit": "kg/s"
           },
           {
             "symbol": "Vₑ",
-            "meaning": "噴嘴出口水流速度大小",
+            "meaning": "Magnitude of the water velocity at the nozzle exit",
             "unit": "m/s"
           },
           {
             "symbol": "θ",
-            "meaning": "噴嘴相對船體縱向的偏轉角",
-            "unit": "rad（代入 sin 時為弧度）"
+            "meaning": "Deflection angle of the nozzle relative to the hull’s longitudinal axis",
+            "unit": "rad (angles are in radians when evaluating sin)"
           }
         ],
-        "assumptions": "假設噴流出口速度主要沿噴嘴方向、進水側的側向動量可忽略，並以噴嘴到參考點的縱向力臂估算力矩；忽略壓力推力、船體水動力與瞬態耦合。實際力矩還取決於流場、船體運動和作用點，且符號須依座標及偏轉方向判定。",
+        "assumptions": "Assume the jet exit velocity is primarily aligned with the nozzle, the lateral momentum at the inlet is negligible, and the moment is estimated using the longitudinal moment arm from the nozzle to the reference point. Neglect pressure thrust, hull hydrodynamic forces, and transient coupling. The actual moment also depends on the flow field, hull motion, and point of action; its sign must be determined from the coordinate system and deflection direction.",
         "workedExample": {
-          "question": "概念算例中噴流質量流率為 8.0 kg/s、出口速度為 7.0 m/s、噴嘴縱向力臂為 2.0 m，偏轉角為 0.10 rad。估算偏航力矩大小。",
+          "question": "In a conceptual example, the jet mass flow rate is 8.0 kg/s, the exit velocity is 7.0 m/s, the nozzle’s longitudinal moment arm is 2.0 m, and the deflection angle is 0.10 rad. Estimate the magnitude of the yaw moment.",
           "steps": [
-            "先估算噴流側向動量流率：ṁVₑ sinθ = 8.0 × 7.0 × sin(0.10) ≈ 5.59 N。",
-            "乘以力臂：|M_z| ≈ 2.0 m × 5.59 N ≈ 11.2 N·m。"
+            "First estimate the lateral momentum flow rate of the jet: ṁVₑ sinθ = 8.0 × 7.0 × sin(0.10) ≈ 5.59 N.",
+            "Multiply by the moment arm: |M_z| ≈ 2.0 m × 5.59 N ≈ 11.2 N·m."
           ],
-          "answer": "偏航力矩大小約為 11.2 N·m；方向由噴嘴偏轉側及座標慣例決定，此為自訂教學算例。"
+          "answer": "The yaw moment magnitude is approximately 11.2 N·m; its direction depends on the nozzle deflection side and the coordinate convention. This is an illustrative example created for teaching."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能按水流方向指出船底進水道、泵輪與船尾噴嘴，並用推水向後、船受反作用向前的直覺解釋推進。",
-        "prerequisites": "能辨認前後方向，並觀察物體推動水時水與物體會向相反方向運動。",
-        "lesson": "主動力機帶動封閉水道中的泵輪，泵輪讓水加速後由船尾噴出。水向後流，船便受到向前的反作用；船底在速度提高時也會受到水的向上作用力。",
-        "activity": "用箭頭卡片排列進水道、泵輪、噴嘴與水流方向，再用裝水的安全小容器演示向後排水時容器的反向移動。",
-        "challenge": "若噴嘴向後直噴，圖上哪個方向的水流改變最大？若噴嘴偏向一側，船可能受到哪個方向的側向作用？"
+        "level": "Elementary School",
+        "objective": "Can identify the hull-bottom inlet, pump impeller, and stern nozzle in the direction of water flow, and explain propulsion intuitively as water being pushed backward while the vessel experiences a forward reaction.",
+        "prerequisites": "Can identify forward and backward directions and observe that when an object pushes water, the water and the object move in opposite directions.",
+        "lesson": "The prime mover drives an impeller in a closed water duct. The impeller accelerates the water, which is then expelled from the stern. The water flows backward, so the vessel experiences a forward reaction; as speed increases, the hull bottom also experiences an upward force from the water.",
+        "activity": "Arrange arrow cards to show the inlet duct, impeller, nozzle, and water-flow direction. Then use a small, safe container of water to demonstrate the container moving in the opposite direction when water is discharged backward.",
+        "challenge": "If the nozzle points straight backward, in which direction does the water flow change the most in the diagram? If the nozzle is angled to one side, in which direction might the vessel experience a lateral force?"
       },
       {
-        "level": "國中",
-        "objective": "能以質量流率和速度改變的乘積估算軸向推力，並說明速度提高會使動態升力近似依平方增加。",
-        "prerequisites": "理解質量、速度、力及比例關係，能代入含單位的數值並完成乘法。",
-        "lesson": "在忽略壓力差等項的近似下，噴流推力可由 ṁ(Vₑ−Vᵢ) 估算，單位檢查可確認 kg/s 乘 m/s 等於 N。滑行升力模型含 V²，因此其他條件不變時速度加倍，模型升力約變為四倍。",
-        "activity": "用自訂的兩組流率與進出口速度計算推力，並將兩個速度情境代入升力式，以表格比較速度與估算升力。",
-        "challenge": "若推力估算值不變但速度差增加，流率應如何改變？列出一個可能令簡單比例估算失準的實際流況。"
+        "level": "Middle School",
+        "objective": "Can estimate axial thrust from the product of mass flow rate and velocity change, and explain that the dynamic-lift estimate increases approximately with the square of speed.",
+        "prerequisites": "Understands mass, velocity, force, and proportional relationships, and can substitute values with units and complete multiplication.",
+        "lesson": "With terms such as pressure differences neglected, jet thrust can be estimated using ṁ(Vₑ−Vᵢ). A unit check confirms that kg/s multiplied by m/s equals N. The planing-lift model contains V², so with all other conditions unchanged, doubling the speed makes the model’s lift approximately four times greater.",
+        "activity": "Use two sets of illustrative flow rates and inlet and outlet velocities to calculate thrust. Substitute two speed scenarios into the lift equation and compare speed and estimated lift in a table.",
+        "challenge": "If the estimated thrust stays the same but the velocity difference increases, how should the flow rate change? Describe one real flow condition that could make a simple proportional estimate inaccurate."
       },
       {
-        "level": "高中",
-        "objective": "能整理三個模型的代數關係、作圖辨認平方與角度依賴，並區分推進力、滑行升力和偏航力矩。",
-        "prerequisites": "具備代數變數操作、函數圖形、三角函數及 SI 單位換算能力。",
-        "lesson": "將推力式改寫可看出在速度差固定時，推力與質量流率成正比；升力式對速度呈平方依賴。噴嘴側向動量近似與 sinθ 有關，小角度時 sinθ≈θ（θ 用弧度），而力臂把側向力轉成偏航力矩。",
-        "activity": "以試算表繪製升力對速度的曲線，以及偏航力矩對小角度的曲線，逐一標註哪些變數固定、哪些來自模型假設。",
-        "challenge": "比較噴嘴角度由 0.05 rad 增至 0.10 rad 時，使用正弦函數的力矩比值與小角近似比值，並解釋差異來源。"
+        "level": "High School",
+        "objective": "Can organize the algebraic relationships of the three models, use plots to identify square-law and angular dependence, and distinguish propulsion force, planing lift, and yaw moment.",
+        "prerequisites": "Can manipulate algebraic variables, interpret function graphs, use trigonometric functions, and convert SI units.",
+        "lesson": "Rearranging the thrust equation shows that, for a fixed velocity difference, thrust is proportional to mass flow rate; the lift equation has a square-law dependence on speed. The nozzle’s lateral momentum approximation depends on sinθ. For small angles, sinθ≈θ (with θ in radians), and the moment arm converts lateral force into yaw moment.",
+        "activity": "Use a spreadsheet to plot lift against speed and yaw moment against small angle, labeling which variables are held constant and which come from model assumptions.",
+        "challenge": "Compare the moment ratios calculated using the sine function and the small-angle approximation when the nozzle angle increases from 0.05 rad to 0.10 rad, and explain the source of the difference."
       },
       {
-        "level": "大學",
-        "objective": "能以控制體動量守恆、向量分解及力矩定義連結泵輪水流、偏轉噴流與船體運動，並辨識模型邊界。",
-        "prerequisites": "熟悉微積分、向量、牛頓定律、流體密度及控制體的基本概念。",
-        "lesson": "水噴射推進可由控制體的線動量通量推導，完整形式還可能包含進出口壓力力與方向向量。偏轉噴嘴使出口動量有側向分量，作用位置相對船體參考點的力臂形成偏航力矩。滑行升力式是工程近似，升力係數會受幾何、浸水狀態與自由液面影響。",
-        "activity": "建立船體座標系，將出口速度分解為縱向與側向分量，再用向量叉積計算力矩方向；用單位分析檢查每個式子。",
-        "challenge": "指出在進水速度不為零、出口壓力不等於環境壓力時，推力控制體方程需補入哪些項，並討論其可能改變估算的方式。"
+        "level": "University",
+        "objective": "Can connect pump-driven water flow, a deflected jet, and hull motion using control-volume momentum conservation, vector decomposition, and the definition of moment, and identify model limitations.",
+        "prerequisites": "Familiar with calculus, vectors, Newton’s laws, fluid density, and basic control-volume concepts.",
+        "lesson": "Waterjet propulsion can be derived from the linear-momentum flux of a control volume; the full form may also include inlet and outlet pressure forces and direction vectors. A deflected nozzle gives the exit momentum a lateral component, and the moment arm from its point of action to a hull reference point produces a yaw moment. The planing-lift equation is an engineering approximation; the lift coefficient is affected by geometry, immersion, and the free surface.",
+        "activity": "Establish a hull coordinate system, decompose the exit velocity into longitudinal and lateral components, and use the vector cross product to calculate the moment direction. Check each equation using dimensional analysis.",
+        "challenge": "Identify which terms must be added to the thrust control-volume equation when the inlet velocity is nonzero and the outlet pressure differs from ambient pressure, and discuss how they could change the estimate."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次參數與數值方法檢視尺度效應及耦合流況，並規劃由觀測資料估算升力係數或推進模型參數。",
-        "prerequisites": "具備流體力學、數值計算、量測不確定度及基本實驗設計知識。",
-        "lesson": "可用弗勞德數等無因次量討論自由液面與重力效應，並注意小尺度模型不一定能同時匹配所有相似條件。數值控制體或自由液面模擬可比較壓力、速度場與簡化動量模型，但網格、邊界條件和湍流近似都會影響結果。以量測推回 C_L 或噴流流率時，應將感測器校正和模型誤差一併納入。",
-        "activity": "設計一個非特定尺度的資料分析流程，對速度、流率及受力量測做誤差傳播，並以無因次圖比較不同試驗條件。",
-        "challenge": "提出一種能區分升力係數變化與有效濕潤面積變化的量測策略，並說明至少兩個主要不確定度來源。"
+        "level": "Graduate School",
+        "objective": "Can use dimensionless parameters and numerical methods to examine scale effects and coupled flow conditions, and plan to estimate lift coefficients or propulsion-model parameters from observational data.",
+        "prerequisites": "Knowledge of fluid mechanics, numerical computation, measurement uncertainty, and basic experimental design.",
+        "lesson": "Dimensionless quantities such as the Froude number can be used to discuss free-surface and gravity effects; note that a small-scale model may not be able to match all similarity conditions simultaneously. Numerical control-volume or free-surface simulations can compare pressure and velocity fields with simplified momentum models, but the mesh, boundary conditions, and turbulence approximations all affect the results. When inferring C_L or jet flow rate from measurements, include sensor calibration and model error.",
+        "activity": "Design a data-analysis workflow for a nonspecific scale that propagates errors in speed, flow-rate, and force measurements, and compares different test conditions using dimensionless plots.",
+        "challenge": "Propose a measurement strategy that distinguishes changes in lift coefficient from changes in effective wetted area, and describe at least two major sources of uncertainty."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的水噴射推進或滑行流體力學研究問題，設計驗證策略並以不確定度量化結論適用範圍。",
-        "prerequisites": "具備進階流體力學、實驗或計算研究方法，以及統計推論與誤差分析能力；研究方向可依專長調整。",
-        "lesson": "研究可探討噴流偏轉、自由液面、船體縱搖與推力瞬態間的耦合，並評估準穩態動量模型何時足以預測。可將高保真數值結果與獨立水槽量測比較，檢查守恆、網格收斂及參數可辨識性。研究方向不必限於單一模型，也可聚焦尺度律、操舵動態或感測方法。",
-        "activity": "撰寫一份可重現的研究方案，明列假設、控制變因、校正程序、資料排除準則、模型比較方法及不確定度區間。",
-        "challenge": "提出一個能否證簡化偏航力矩模型的研究假說，說明需要哪些同步量測、如何隔離船體水動力干擾，以及結果如何支持或修正模型。"
+        "level": "Doctoral Level",
+        "objective": "Formulate a testable research question in waterjet propulsion or planing hydrodynamics, design a validation strategy, and use uncertainty quantification to define the range over which the conclusions apply.",
+        "prerequisites": "Demonstrate advanced knowledge of fluid mechanics, experimental or computational research methods, and statistical inference and error analysis; the research direction may be tailored to the area of expertise.",
+        "lesson": "Research may examine the coupling among jet deflection, the free surface, hull pitch, and transient thrust, and assess when a quasi-steady momentum model is adequate for prediction. High-fidelity numerical results can be compared with independent towing-tank measurements to check conservation, grid convergence, and parameter identifiability. The research need not be limited to a single model; it may also focus on scaling laws, steering dynamics, or sensing methods.",
+        "activity": "Write a reproducible research plan that clearly specifies assumptions, control variables, calibration procedures, data exclusion criteria, model comparison methods, and uncertainty intervals.",
+        "challenge": "Propose a research hypothesis that could falsify a simplified yaw-moment model, explain which synchronized measurements are needed and how to isolate hull hydrodynamic interference, and describe how the results would support or revise the model."
       }
     ]
   }

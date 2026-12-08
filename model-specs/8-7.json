@@ -1,15 +1,15 @@
 {
   "id": "8-7",
   "chapter": 8,
-  "chapterTitle": "奇想機械",
-  "name": "軍事太空船",
-  "detail": "一艘以遠距巡航、感測、姿態控制與防護為題材的虛構軍事太空船概念工程模型。船體採前端感測艙、中段乘員與任務艙、後段推進艙的軸向布局；兩側配置可轉向的姿態推進器，外側防護板遮蔽任務艙，頂部感測天線接收導航與目標資訊。此模型用來拆解太空船各系統如何協作，不代表真實服役裝備。",
-  "modelFamily": "軸向船體、化學推進概念與分散式姿態控制的軍事太空船",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Whimsical Machines",
+  "name": "Military Spacecraft",
+  "detail": "A fictional military spacecraft concept engineering model themed around long-range cruising, sensing, attitude control, and protection. The hull has an axial layout with a forward sensor bay, a central crew and mission compartment, and an aft propulsion compartment; steerable attitude thrusters are positioned on both sides, protective panels cover the mission compartment from the outside, and a sensor antenna on top receives navigation and target information. This model is intended to illustrate how the spacecraft’s systems work together and does not represent actual operational equipment.",
+  "modelFamily": "Military spacecraft with an axial hull, chemical propulsion concept, and distributed attitude control",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "central-hull",
-      "label": "主承力船體",
+      "label": "Primary Load-Bearing Hull",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#526579",
-      "function": "沿船體長軸連結各艙段並提供主要結構支撐；前端朝向航行方向，後端連接主推進器。"
+      "function": "Connects the compartments along the hull’s longitudinal axis and provides the main structural support; the forward end faces the direction of travel, and the aft end connects to the main thruster."
     },
     {
       "id": "sensor-nose",
-      "label": "前向感測與導航艙",
+      "label": "Forward Sensing and Navigation Bay",
       "geometry": "sphere",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0.25
       ],
       "color": "#54B7C8",
-      "function": "面向船首收集光學與導航感測資訊，將姿態及航向資料傳至任務艙；外形為圓滑感測罩而非武器。"
+      "function": "Faces the bow to collect optical and navigation sensor information and sends attitude and heading data to the mission compartment; its streamlined shape is a sensor fairing, not a weapon."
     },
     {
       "id": "mission-module",
-      "label": "乘員與任務艙",
+      "label": "Crew and Mission Compartment",
       "geometry": "capsule",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#D1D9E0",
-      "function": "容納乘員生命維持與任務控制設備；接收前向感測資料並向姿態控制及推進系統下達操作訊號。"
+      "function": "Houses crew life-support and mission-control equipment; receives forward sensor data and sends operating signals to the attitude-control and propulsion systems."
     },
     {
       "id": "armor-panels",
-      "label": "任務艙防護板",
+      "label": "Mission Compartment Protective Panel",
       "geometry": "panel",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0.2
       ],
       "color": "#A76E43",
-      "function": "覆於任務艙上方的概念性防護層，用於示意遮蔽微小碎片與熱負荷；不是可確認的特定裝甲技術。"
+      "function": "A conceptual protective layer covering the mission compartment from above, shown to illustrate shielding from small debris and thermal loads; it is not an identifiable, specific armor technology."
     },
     {
       "id": "main-engine",
-      "label": "主推進噴管",
+      "label": "Main Propulsion Nozzle",
       "geometry": "cone",
       "position": [
         0,
@@ -115,11 +115,11 @@
         -1.15
       ],
       "color": "#E67E45",
-      "function": "位於船尾，將推進劑燃燒產生的高溫氣體朝後方排出，提供沿船體長軸向前的推力。"
+      "function": "Located at the stern, it expels the hot gas produced by burning propellant rearward, providing thrust forward along the hull’s longitudinal axis."
     },
     {
       "id": "propellant-tank",
-      "label": "推進劑儲箱",
+      "label": "Propellant Tank",
       "geometry": "cylinder",
       "position": [
         0,
@@ -137,11 +137,11 @@
         -0.2
       ],
       "color": "#4D9B78",
-      "function": "在主推進艙前方儲存概念性液態推進劑，經供應管路送往主推進器；模型不指定燃料種類或實際供應硬體。"
+      "function": "Stores conceptual liquid propellant ahead of the main propulsion compartment and supplies it to the main thruster through feed lines; the model does not specify a fuel type or actual supply hardware."
     },
     {
       "id": "attitude-thrusters",
-      "label": "側向姿態推進器組",
+      "label": "Lateral Attitude Thruster Assembly",
       "geometry": "pipe",
       "position": [
         0.86,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#E6B84C",
-      "function": "船體側面的成對小推力噴口示意；受控短促噴氣產生力矩，用以修正轉向與穩定姿態，不負責主航行加速。"
+      "function": "A depiction of paired small-thrust nozzles on the sides of the hull; controlled, short bursts of gas produce torque to adjust heading and stabilize attitude, but do not provide the main acceleration for travel."
     },
     {
       "id": "nav-antenna",
-      "label": "導航通訊天線",
+      "label": "Navigation and Communications Antenna",
       "geometry": "rod",
       "position": [
         0,
@@ -181,20 +181,20 @@
         0
       ],
       "color": "#B7C5D5",
-      "function": "由任務艙上方伸出，接收地面或友艦的導航通訊並回傳狀態；與前端感測器分工，屬訊號鏈路而非推力來源。"
+      "function": "Extends from above the mission compartment to receive navigation communications from the ground or friendly spacecraft and transmit status in return; it serves a different role from the forward sensors and is part of the signal link, not a source of thrust."
     }
   ],
   "energyPath": [
-    "推進劑儲箱中的推進劑作為化學推進的物料來源，送往船尾主推進器。",
-    "主推進器以概念性的燃燒反應將推進劑化學能轉為高溫、高速排氣的動能；排氣朝船尾噴出，依動量守恆使船體向前加速。",
-    "前向感測與導航艙及導航通訊天線取得環境和航行訊號，傳至乘員與任務艙判讀。",
-    "任務艙依航向與姿態需求發出控制訊號，命令側向姿態推進器短促噴氣，產生力矩以校正船體方向；這條控制鏈不取代主推進器的前進推力。"
+    "The propellant in the propellant tank supplies the material for chemical propulsion and is sent to the main thruster at the stern.",
+    "The main thruster uses a conceptual combustion reaction to convert the propellant’s chemical energy into the kinetic energy of hot, high-speed exhaust; the exhaust is expelled from the stern, accelerating the hull forward in accordance with conservation of momentum.",
+    "The forward sensing and navigation bay and the navigation and communications antenna obtain environmental and navigation signals and transmit them to the crew and mission compartment for interpretation.",
+    "Based on heading and attitude requirements, the mission compartment issues control signals commanding the lateral attitude thrusters to fire briefly, producing torque to correct the spacecraft’s orientation; this control chain does not replace the forward thrust from the main thruster."
   ],
-  "principle": "本概念模型以兩種不同的控制目的說明太空船運作：主推進器將推進劑的化學能轉為向後排出的氣體動量，依作用與反作用使船體向前；姿態推進器則在船體側面以成對、方向適當的短脈衝產生力矩，改變或穩定姿態。感測器和天線提供資訊，任務艙據此作出控制決策，形成「感測／通訊—判讀—控制—噴氣—姿態改變—再感測」的閉環。這是教學用的推進與控制概念，不宣稱特定軍用太空船已實際存在。",
+  "principle": "This conceptual model explains spacecraft operation in terms of two different control purposes: the main thruster converts the propellant’s chemical energy into the momentum of gas expelled rearward, moving the hull forward through action and reaction; the attitude thrusters use appropriately directed, paired short pulses on the sides of the hull to generate torque and change or stabilize attitude. Sensors and the antenna provide information, and the mission compartment makes control decisions based on it, forming the closed loop “sensing/communications—interpretation—control—gas expulsion—attitude change—resensing.” This is an educational concept for propulsion and control and does not claim that a specific military spacecraft actually exists.",
   "animationStages": [
     {
-      "title": "感測與接收航行資訊",
-      "explanation": "前向感測艙觀測航向環境，導航通訊天線接收外部導航訊號；兩者把不同來源的資訊送往任務艙，船體此時不因感測而自行加速。",
+      "title": "Sense and Receive Navigation Information",
+      "explanation": "The forward sensing bay observes the environment in the direction of travel, while the navigation and communications antenna receives external navigation signals; they send information from different sources to the mission compartment. The hull does not accelerate by sensing alone.",
       "activeParts": [
         "sensor-nose",
         "nav-antenna",
@@ -202,8 +202,8 @@
       ]
     },
     {
-      "title": "判讀並形成控制指令",
-      "explanation": "任務艙依感測與導航資料判斷航向或姿態偏差，輸出控制訊號；若需改變姿態，選擇對應方向的側向噴口，而非把訊號當作推進能量。",
+      "title": "Interpret and Generate Control Commands",
+      "explanation": "The mission compartment uses sensor and navigation data to determine heading or attitude deviation and outputs control signals; if an attitude change is needed, it selects the corresponding lateral nozzle rather than treating the signals as propulsion energy.",
       "activeParts": [
         "mission-module",
         "sensor-nose",
@@ -212,8 +212,8 @@
       ]
     },
     {
-      "title": "噴氣產生推力或校正力矩",
-      "explanation": "航行加速時，儲箱供應推進劑至主推進器，排氣朝船尾噴出並推船向前；姿態修正時，側向姿態推進器短促噴氣，形成力矩。兩種作用分開呈現，避免把側推噴口誤作主引擎。",
+      "title": "Generate Thrust or Corrective Torque by Expelling Gas",
+      "explanation": "During travel acceleration, the tank supplies propellant to the main thruster, which expels exhaust toward the stern and pushes the spacecraft forward; during attitude correction, the lateral attitude thrusters expel gas briefly to generate torque. The two functions are shown separately to avoid mistaking the lateral thruster nozzles for the main engine.",
       "activeParts": [
         "propellant-tank",
         "main-engine",
@@ -222,8 +222,8 @@
       ]
     },
     {
-      "title": "姿態或航速改變後再回饋",
-      "explanation": "船體因主引擎排氣而改變航速，或因側推脈衝而改變姿態；感測艙重新量測狀態並回傳任務艙，據此結束本輪修正或開始下一輪控制。防護板在此循環中維持遮蔽，不作為活動機構。",
+      "title": "Provide Feedback After Attitude or Speed Changes",
+      "explanation": "The hull’s speed changes due to exhaust from the main engine, or its attitude changes due to lateral-thruster pulses; the sensing bay measures the new state and reports it to the mission compartment, which uses the data to end the current correction or begin the next control cycle. The protective panel remains in place throughout this cycle and is not a moving mechanism.",
       "activeParts": [
         "central-hull",
         "sensor-nose",
@@ -278,155 +278,155 @@
     "nav-antenna"
   ],
   "learningObjectives": [
-    "指出主承力船體、任務艙、感測器、天線、防護板、推進劑儲箱、主推進器與姿態推進器的功能差異。",
-    "依正確因果順序說明推進劑化學能如何經排氣動量轉成船體前進推力，並區別姿態控制力矩。",
-    "解釋感測與通訊訊號如何經任務艙判讀後成為控制指令，形成可重複的回饋循環。"
+    "Identify the different functions of the primary load-bearing hull, mission compartment, sensors, antenna, protective panels, propellant tank, main thruster, and attitude thrusters.",
+    "Explain the correct causal sequence by which the propellant’s chemical energy is converted into forward thrust on the hull through exhaust momentum, and distinguish this from the torque used for attitude control.",
+    "Explain how sensing and communications signals are interpreted by the mission compartment and then become control commands, forming a repeatable feedback loop."
   ],
-  "studyQuestion": "若太空船的前向感測器發現船頭偏離目標方向，請依序說明訊號如何到達任務艙、哪一組零件應產生姿態修正，以及為何不應只靠主推進器或感測器本身完成轉向；再說明修正後如何確認結果。",
-  "caveat": "軍事太空船在此為想像題材，整體標示為「概念工程模型」。零件配置、推進與感測控制流程是供教學理解的概念化示意，不代表已存在的實物、特定國家或軍種裝備，也不提供可據以製造或操作的尺寸與參數。",
+  "studyQuestion": "If the spacecraft’s forward sensor detects that the bow is off target, explain in sequence how the signal reaches the mission compartment, which set of components should make the attitude correction, and why the main thruster alone or the sensor itself should not be relied on to turn the spacecraft. Then explain how the result is verified after the correction.",
+  "caveat": "The military spacecraft is an imagined subject and is labeled throughout as a “concept engineering model.” The component layout and propulsion and sensing-control processes are conceptual illustrations for educational purposes; they do not represent an existing physical object or equipment belonging to any specific country or military branch, and they do not provide dimensions or parameters that could be used for construction or operation.",
   "mathCourse": {
     "id": "8-7",
-    "title": "軍事太空船",
+    "title": "Military spacecraft",
     "equations": [
       {
-        "name": "排氣動量流率與主推進推力（簡化模型）",
+        "name": "Exhaust momentum flow rate and main propulsion thrust (simplified model)",
         "equation": "F ≈ ṁ vₑ",
         "variables": [
           {
             "symbol": "F",
-            "meaning": "排氣動量流率對船體產生的推力大小（忽略出口壓力差項）",
+            "meaning": "Magnitude of the thrust exerted on the spacecraft by exhaust momentum flow (neglecting the exit-pressure difference term)",
             "unit": "N"
           },
           {
             "symbol": "ṁ",
-            "meaning": "排出氣體的質量流率",
+            "meaning": "Mass flow rate of the exhaust gas",
             "unit": "kg·s⁻¹"
           },
           {
             "symbol": "vₑ",
-            "meaning": "相對於推進器的排氣速度大小",
+            "meaning": "Magnitude of the exhaust velocity relative to the thruster",
             "unit": "m·s⁻¹"
           }
         ],
-        "assumptions": "此式把排氣視為穩定、單向且均勻的質量流，並假設出口壓力修正可忽略，故可用於說明排氣動量與主引擎推力的關係；流率快速變化、噴流方向不均或出口壓力與外界壓力差不可忽略時，須使用更完整的控制體動量方程。此處不代表任何實際飛行器參數。",
+        "assumptions": "This equation treats the exhaust as a steady, unidirectional, and uniform mass flow, and assumes the exit-pressure correction is negligible. It can therefore be used to explain the relationship between exhaust momentum and main-engine thrust. If the flow rate changes rapidly, the jet direction is nonuniform, or the pressure difference between the exit and the surroundings cannot be ignored, a more complete control-volume momentum equation is required. The values here do not represent parameters of any actual spacecraft.",
         "workedExample": {
-          "question": "某概念模型的簡化示例中，排氣質量流率為 0.12 kg·s⁻¹、相對排氣速度為 150 m·s⁻¹；忽略出口壓力差，推力約為多少？",
+          "question": "In a simplified example using a conceptual model, the exhaust mass flow rate is 0.12 kg·s⁻¹ and the relative exhaust velocity is 150 m·s⁻¹. Neglecting the exit-pressure difference, what is the approximate thrust?",
           "steps": [
-            "使用簡化式 F ≈ ṁvₑ，檢查單位：(kg·s⁻¹)(m·s⁻¹) = kg·m·s⁻² = N。",
-            "代入示例數值：F ≈ 0.12 × 150 = 18 kg·m·s⁻²。"
+            "Using the simplified equation F ≈ ṁvₑ, check the units: (kg·s⁻¹)(m·s⁻¹) = kg·m·s⁻² = N.",
+            "Substitute the example values: F ≈ 0.12 × 150 = 18 kg·m·s⁻²."
           ],
-          "answer": "簡化估算推力約為 18 N；這是自訂教學數值，不是特定設備性能。"
+          "answer": "The simplified thrust estimate is approximately 18 N. These are invented instructional values, not the performance of any specific equipment."
         }
       },
       {
-        "name": "剛體姿態角加速度與力矩",
+        "name": "Rigid-body attitude angular acceleration and torque",
         "equation": "τ = Iα",
         "variables": [
           {
             "symbol": "τ",
-            "meaning": "繞指定轉軸的合力矩分量",
+            "meaning": "Net torque component about the specified axis",
             "unit": "N·m"
           },
           {
             "symbol": "I",
-            "meaning": "船體相對該軸的轉動慣量",
+            "meaning": "Moment of inertia of the spacecraft about that axis",
             "unit": "kg·m²"
           },
           {
             "symbol": "α",
-            "meaning": "繞指定轉軸的角加速度",
+            "meaning": "Angular acceleration about the specified axis",
             "unit": "rad·s⁻²"
           }
         ],
-        "assumptions": "適用於固定轉軸、轉動慣量近似不變且可將船體視為剛體的單軸近似；若質量分布改變、存在顯著耦合轉動、外部力矩不可忽略或需描述三維快速旋轉，應改用完整角動量向量方程。姿態推進器力矩方向由力臂與推力方向共同決定，本式不指定實際噴口配置。",
+        "assumptions": "This is a single-axis approximation that applies to a fixed axis when the moment of inertia is approximately constant and the spacecraft can be treated as a rigid body. If the mass distribution changes, rotational coupling is significant, external torques cannot be ignored, or rapid three-dimensional rotation must be described, use the full angular-momentum vector equation instead. The direction of the torque produced by attitude-control thrusters depends on both the lever arm and the thrust direction; this equation does not specify an actual nozzle configuration.",
         "workedExample": {
-          "question": "一個自訂教學模型對某軸的轉動慣量為 4.0 kg·m²，側向推進器組形成該軸合力矩 0.60 N·m；角加速度為多少？",
+          "question": "In an invented instructional model, the moment of inertia about an axis is 4.0 kg·m², and a set of lateral thrusters produces a net torque of 0.60 N·m about that axis. What is the angular acceleration?",
           "steps": [
-            "由 τ = Iα 整理得 α = τ/I。",
-            "代入 α = 0.60 N·m ÷ 4.0 kg·m² = 0.15 s⁻²；以角度單位表示為 0.15 rad·s⁻²。"
+            "Rearranging τ = Iα gives α = τ/I.",
+            "Substitute: α = 0.60 N·m ÷ 4.0 kg·m² = 0.15 s⁻²; expressed in angular units, this is 0.15 rad·s⁻²."
           ],
-          "answer": "角加速度為 0.15 rad·s⁻²。"
+          "answer": "The angular acceleration is 0.15 rad·s⁻²."
         }
       },
       {
-        "name": "角衝量與角動量變化",
+        "name": "Angular impulse and change in angular momentum",
         "equation": "ΔL = τΔt",
         "variables": [
           {
             "symbol": "ΔL",
-            "meaning": "指定轉軸方向的角動量變化量",
+            "meaning": "Change in angular momentum along the specified axis",
             "unit": "kg·m²·s⁻¹"
           },
           {
             "symbol": "τ",
-            "meaning": "該段時間內近似固定的合力矩分量",
+            "meaning": "Net torque component, approximately constant over the time interval",
             "unit": "N·m"
           },
           {
             "symbol": "Δt",
-            "meaning": "力矩作用的時間間隔",
+            "meaning": "Time interval during which the torque acts",
             "unit": "s"
           }
         ],
-        "assumptions": "此式適用於所選轉軸上的合力矩在時間間隔內近似定值；若力矩隨時間改變，須以角衝量積分 ΔL = ∫τ(t)dt，若外界力矩亦顯著則應納入合力矩。它可說明短促姿態脈衝如何改變角動量，不用來推定真實飛行器的操控能力。",
+        "assumptions": "This equation applies when the net torque about the selected axis is approximately constant over the time interval. If the torque varies with time, use the angular impulse integral ΔL = ∫τ(t)dt; if external torques are also significant, include them in the net torque. The equation can explain how a brief attitude-control pulse changes angular momentum, but it should not be used to infer the maneuvering capability of a real spacecraft.",
         "workedExample": {
-          "question": "一個自訂示例中，側向姿態推進器產生 0.25 N·m 的近似定值合力矩，作用 0.40 s；該軸角動量改變多少？",
+          "question": "In an invented example, lateral attitude-control thrusters produce an approximately constant net torque of 0.25 N·m for 0.40 s. What is the change in angular momentum about that axis?",
           "steps": [
-            "使用定力矩近似 ΔL = τΔt，並注意 N·m·s 等於 kg·m²·s⁻¹。",
-            "代入 ΔL = 0.25 × 0.40 = 0.10 N·m·s。"
+            "Use the constant-torque approximation ΔL = τΔt, noting that N·m·s is equivalent to kg·m²·s⁻¹.",
+            "Substitute: ΔL = 0.25 × 0.40 = 0.10 N·m·s."
           ],
-          "answer": "角動量改變量為 0.10 kg·m²·s⁻¹，方向與合力矩方向一致。"
+          "answer": "The change in angular momentum is 0.10 kg·m²·s⁻¹, in the same direction as the net torque."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能用可觀察的推與轉說明主推進噴管讓船體前進、側向姿態推進器讓船體改變方向，並辨認感測艙與天線只提供資訊。",
-        "prerequisites": "具備推、拉、快慢與方向等日常觀察經驗即可。",
-        "lesson": "觀察氣球放氣時氣體向後、氣球向前的現象，將它連到主引擎排氣和船體反向受推。用手指輕推玩具物體的側面，觀察它轉動，理解側向小推力可改變姿態。感測艙與天線像眼睛和耳朵，提供資訊但不會自行推動船體。",
-        "activity": "用氣球或桌面示範觀察排氣方向與物體運動方向，再以橡皮擦受側向輕推觀察平移與轉動的差異，畫出船體、主引擎、姿態噴口和感測器的功能圖。",
-        "challenge": "依序說明感測器發現船頭偏向後，任務艙如何取得訊息、姿態噴口如何使船轉回，以及為何感測器本身不會造成轉向。"
+        "level": "Elementary School",
+        "objective": "Use observable pushing and turning to explain that the main propulsion nozzle moves the spacecraft forward, while lateral attitude-control thrusters change its orientation; identify the sensor module and antenna as components that provide information only.",
+        "prerequisites": "Everyday experience observing pushing, pulling, speed, and direction is sufficient.",
+        "lesson": "Observe a balloon moving forward as air escapes backward, and connect this to the main engine exhaust and the spacecraft being pushed in the opposite direction. Gently push the side of a toy object with a finger and observe it rotate to understand how a small lateral thrust can change attitude. The sensor module and antenna are like eyes and ears: they provide information but do not propel the spacecraft on their own.",
+        "activity": "Use a balloon or a tabletop demonstration to observe the relationship between the exhaust direction and the object's direction of motion. Then gently push an eraser from the side to observe the difference between translation and rotation, and draw a functional diagram showing the spacecraft, main engine, attitude-control nozzles, and sensors.",
+        "challenge": "Explain in sequence how, after a sensor detects that the spacecraft is off course, the mission module receives the information, the attitude-control nozzles turn the spacecraft back, and the sensor itself does not cause the turn."
       },
       {
-        "level": "國中",
-        "objective": "能以推力近似式與力矩概念解釋質量流率、排氣速度、力臂和姿態改變的關係，並辨別推進與資訊鏈路。",
-        "prerequisites": "理解力、質量、速度、比例關係及基本單位換算。",
-        "lesson": "排氣每秒帶走的質量越多，或排氣速度越大，簡化模型所估的主推力越大，這對應 F ≈ ṁvₑ。側向推力若離船體轉軸較遠，通常能形成較大的轉動效果；姿態改變不能與沿船軸加速混為一談。用箭頭圖將感測／通訊、任務艙判讀、噴氣修正和再感測串成閉環。",
-        "activity": "使用自訂的質量流率與排氣速度數字代入 F ≈ ṁvₑ，逐項檢查單位；再用簡單槓桿示意比較相同推力在不同力臂位置的轉動效果。",
-        "challenge": "設計一張因果圖，分別標示主引擎推力和姿態推進器力矩，並指出感測資料在哪一步轉成控制指令。"
+        "level": "Middle School",
+        "objective": "Use an approximate thrust equation and the concept of torque to explain the relationships between mass flow rate, exhaust velocity, lever arm, and attitude change, and distinguish propulsion from information links.",
+        "prerequisites": "Understand force, mass, velocity, proportional relationships, and basic unit conversions.",
+        "lesson": "The greater the mass carried away by the exhaust each second, or the greater the exhaust velocity, the greater the main thrust estimated by the simplified model; this corresponds to F ≈ ṁvₑ. A lateral thrust applied farther from the spacecraft's rotation axis can generally produce a greater rotational effect; attitude change should not be confused with acceleration along the spacecraft's axis. Use an arrow diagram to connect sensing/communications, interpretation by the mission module, thruster correction, and renewed sensing into a feedback loop.",
+        "activity": "Substitute invented values for mass flow rate and exhaust velocity into F ≈ ṁvₑ, checking the units at each step. Then use a simple lever diagram to compare the rotational effects of the same thrust applied at different lever-arm distances.",
+        "challenge": "Design a causal diagram that separately labels main-engine thrust and attitude-control torque, and indicate where sensor data are converted into control commands."
       },
       {
-        "level": "高中",
-        "objective": "能代數操作推力、轉動慣量與角加速度關係，繪製變數關係圖，並用簡單數據解釋短脈衝的姿態效果。",
-        "prerequisites": "具備代數移項、科學記號、向量方向的初步認識與 SI 單位分析能力。",
-        "lesson": "以 F ≈ ṁvₑ 分析在其他條件固定時推力隨流率或排氣速度的線性變化，並辨認壓力修正被忽略的限制。以 τ = Iα 解釋同一力矩作用於不同轉動慣量時角加速度不同。以 ΔL = τΔt 計算近似定值力矩脈衝造成的角動量變化，將計算結果連回任務艙的閉環校正。",
-        "activity": "建立一組自訂教學數據表，計算多組推力及角加速度，繪製 F 對 ṁ 或 α 對 τ 的圖，並在圖說中列出固定條件與近似假設。",
-        "challenge": "若感測器回報姿態誤差仍存在，根據模型指出增加力矩或延長脈衝可能如何改變角動量，並說明為何單靠這些簡化式不能決定實際控制指令。"
+        "level": "High School",
+        "objective": "Perform algebraic operations on the relationships between thrust, moment of inertia, and angular acceleration; plot relationships between variables; and use simple data to explain the attitude effect of a short pulse.",
+        "prerequisites": "Be able to rearrange algebraic equations, use scientific notation, have an introductory understanding of vector directions, and analyze SI units.",
+        "lesson": "Use F ≈ ṁvₑ to analyze the linear variation of thrust with flow rate or exhaust velocity when other conditions are held constant, and identify the limitation of neglecting the pressure correction. Use τ = Iα to explain why the same torque produces different angular accelerations for different moments of inertia. Use ΔL = τΔt to calculate the change in angular momentum caused by an approximately constant torque pulse, and connect the calculation to closed-loop correction by the mission module.",
+        "activity": "Create a table of invented instructional data, calculate several thrust and angular-acceleration values, and plot F versus ṁ or α versus τ. List the fixed conditions and simplifying assumptions in the figure caption.",
+        "challenge": "If the sensor reports that an attitude error remains, use the model to indicate how increasing the torque or extending the pulse might change angular momentum, and explain why these simplified equations alone cannot determine actual control commands."
       },
       {
-        "level": "大學",
-        "objective": "能以向量力矩、剛體轉動方程及控制體動量觀點建立船體推進與姿態的工程模型，並分析閉環控制的訊號與物理作用分工。",
-        "prerequisites": "具備微積分、向量力學、牛頓定律、基本微分方程及工程量綱分析。",
-        "lesson": "將推進器排氣視為控制體的動量通量，理解 F ≈ ṁvₑ 是忽略出口壓力差等項後的近似，而非所有噴流狀況的完整方程。姿態控制以 τ = r × F 表示力臂與推力方向，再以剛體角動量變化連結角加速度。把感測器、任務艙、致動器和船體狀態串成回饋系統，區分量測、控制訊號與實際推力。",
-        "activity": "以任意且明確標為教學假設的質量、幾何與推力資料建立單軸轉動模型，利用數值積分比較不同力矩輸入下角速度與角度的時間曲線，並檢查能量及單位一致性。",
-        "challenge": "提出一個能分辨感測延遲與致動器力矩不足的模型測試，說明應觀察的輸入、輸出和理想化模型可能失效之處。"
+        "level": "University",
+        "objective": "Build an engineering model of spacecraft propulsion and attitude using vector torque, rigid-body rotational equations, and the control-volume momentum viewpoint, and analyze the division of roles between signals and physical actions in closed-loop control.",
+        "prerequisites": "Have a background in calculus, vector mechanics, Newton's laws, basic differential equations, and engineering dimensional analysis.",
+        "lesson": "Treat thruster exhaust as momentum flux through a control volume, and understand that F ≈ ṁvₑ is an approximation obtained by neglecting terms such as the exit-pressure difference, not a complete equation for all jet conditions. Represent attitude-control torque as τ = r × F, relating the lever arm to the thrust direction, and then connect angular acceleration to changes in rigid-body angular momentum. Link the sensors, mission module, actuators, and spacecraft state into a feedback system, distinguishing measurements, control signals, and actual thrust.",
+        "activity": "Build a single-axis rotational model using mass, geometry, and thrust data that are arbitrary and explicitly identified as instructional assumptions. Use numerical integration to compare angular velocity and angle versus time for different torque inputs, and check consistency of energy and units.",
+        "challenge": "Propose a model test that can distinguish sensor delay from insufficient actuator torque, and explain which inputs and outputs should be observed and where the idealized model might fail."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次量、數值方法與系統辨識評估概念推進及姿態控制模型的有效範圍，並量化模型與量測的不確定度。",
-        "prerequisites": "具備剛體動力學、控制系統、數值積分、統計估計與誤差傳播基礎。",
-        "lesson": "選擇特徵時間與特徵角速度，建立適合的無因次轉動方程，檢視控制脈衝時間相對於系統響應時間的尺度。以數值方法處理時變力矩、感測延遲及有限取樣，並用模型殘差判斷簡化單軸模型是否足夠。透過系統辨識估計等效轉動慣量或控制增益時，須報告參數相關性與信賴範圍。",
-        "activity": "對自訂模擬資料施加小幅姿態輸入，加入已知量級的量測雜訊和延遲，使用至少兩種估計方法辨識參數，並用殘差圖與敏感度分析比較結果。",
-        "challenge": "建立一套不依賴真實軍用性能數據的驗證方案，判定何時需要從定值力矩近似改用時變力矩積分或三維耦合剛體模型。"
+        "level": "Graduate School",
+        "objective": "Evaluate the range of validity of conceptual propulsion and attitude-control models using dimensionless quantities, numerical methods, and system identification, and quantify uncertainty in the models and measurements.",
+        "prerequisites": "Have a background in rigid-body dynamics, control systems, numerical integration, statistical estimation, and error propagation.",
+        "lesson": "Choose characteristic time and angular-velocity scales to develop an appropriate dimensionless rotational equation, and examine the pulse duration relative to the system response time. Use numerical methods to handle time-varying torque, sensor delay, and finite sampling, and use model residuals to assess whether a simplified single-axis model is sufficient. When using system identification to estimate equivalent moment of inertia or control gain, report parameter correlations and confidence intervals.",
+        "activity": "Apply a small attitude input to invented simulation data, add measurement noise and delay of known magnitude, use at least two estimation methods to identify parameters, and compare the results using residual plots and sensitivity analysis.",
+        "challenge": "Develop a validation plan that does not rely on real military performance data, to determine when a constant-torque approximation should be replaced by time-varying torque integration or a three-dimensional coupled rigid-body model."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的研究問題，設計適當實驗或模擬驗證推進—姿態—感測回饋模型，並嚴謹表達不確定度與研究限制。",
-        "prerequisites": "具備研究級的動力學、控制、實驗設計、資料分析與學術論證能力，並能明確界定研究倫理與安全範圍。",
-        "lesson": "可研究感測延遲、推力脈動、柔性結構或推進劑質量變化如何破壞簡化剛體閉環模型，但應先提出可否證的假設。以維度分析選擇相似準則，並設計獨立量測與重複試驗，避免以單一模型輸出自我驗證。透過不確定度傳播、殘差診斷及替代模型比較，界定結論可推廣的範圍；可能方向並非唯一學習或研究路徑。",
-        "activity": "提出一項安全的桌面級轉動平台實驗或純數值基準測試，預先列明控制變因、感測校正、資料分析方法、重複次數規劃及不確定度來源，並比較 τ = Iα 與較完整模型的預測。",
-        "challenge": "撰寫一個研究提案摘要，明確提出關於回饋延遲或模型失配的研究問題、可重現的驗證方法、預期可否證結果及研究限制，並說明該結果如何改善一般航太控制知識而不延伸至武器設計或操作。"
+        "level": "Doctoral Level",
+        "objective": "Formulate a testable research question, design an appropriate experiment or simulation to validate a propulsion–attitude–sensing feedback model, and rigorously report uncertainty and research limitations.",
+        "prerequisites": "Demonstrate research-level capabilities in dynamics, control, experimental design, data analysis, and academic argumentation, and clearly define the scope of research ethics and safety.",
+        "lesson": "You may investigate how sensor delays, thrust oscillations, flexible structures, or propellant mass variation can invalidate simplified rigid-body closed-loop models, but first propose falsifiable hypotheses. Use dimensional analysis to select similarity criteria, and design independent measurements and repeated trials to avoid self-validation based on a single model output. Use uncertainty propagation, residual diagnostics, and comparisons with alternative models to define the range over which conclusions can be generalized; these possible directions are not the only learning or research paths.",
+        "activity": "Propose a safe, desktop-scale rotating-platform experiment or a purely numerical benchmark test. Specify in advance the controlled variables, sensor calibration, data-analysis methods, planned number of repetitions, and sources of uncertainty, and compare the predictions of τ = Iα with those of a more complete model.",
+        "challenge": "Write a research proposal abstract that clearly states a research question about feedback delay or model mismatch, a reproducible validation method, expected falsifiable results, and research limitations. Explain how the results could improve general knowledge of aerospace control without extending to weapon design or operation."
       }
     ]
   }

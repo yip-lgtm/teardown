@@ -1,15 +1,15 @@
 {
   "id": "3-4",
   "chapter": 3,
-  "chapterTitle": "工廠生產機械",
-  "name": "零件供給機",
-  "detail": "以料斗、振動送料槽、定向導軌及光電感測器組成的概念工程模型，展示散裝小零件如何被逐步分離、校正朝向並定量送往下游工位。採用具有不對稱定位槽的示意零件，使定向原理在視覺上可辨；此模型不代表特定廠牌或已驗證的實際機型。",
-  "modelFamily": "振動式定向送料與單列供料概念工程模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Factory Production Machinery",
+  "name": "Parts Feeder",
+  "detail": "A conceptual engineering model comprising a hopper, vibratory feeder track, orientation guide, and photoelectric sensor. It shows how small bulk parts can be progressively separated, oriented, and metered to a downstream station. An illustrative part with an asymmetric locating notch makes the orientation principle visually clear; this model does not represent a specific brand or a validated production machine.",
+  "modelFamily": "Conceptual Engineering Model of Vibratory Orientation Feeding and Singulation",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "hopper",
-      "label": "散件料斗",
+      "label": "Bulk Parts Hopper",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#64748B",
-      "function": "承接一批尚未定向的示意零件，底部開口與送料槽入口相接，提供重力補料而非直接完成定向。"
+      "function": "Holds a batch of unoriented illustrative parts. Its bottom opening connects to the feeder track inlet, allowing parts to replenish the track by gravity rather than orienting them directly."
     },
     {
       "id": "bowl",
-      "label": "振動送料盤",
+      "label": "Vibratory Feeder Bowl",
       "geometry": "cylinder",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#2563EB",
-      "function": "承載料斗落下的散件；受振動驅動後使零件沿盤面移動並進入外緣送料路徑。"
+      "function": "Receives bulk parts discharged from the hopper. When driven by vibration, it moves the parts across its surface and into the peripheral feeding path."
     },
     {
       "id": "vibratory_drive",
-      "label": "振動驅動器",
+      "label": "Vibratory Drive",
       "geometry": "cylinder",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#F59E0B",
-      "function": "將電能轉為週期性激振，耦合至送料盤；其振動使零件逐步前進，並非以旋轉葉片推送。"
+      "function": "Converts electrical energy into periodic excitation coupled to the feeder bowl. The vibration advances the parts incrementally; rotating blades do not push them."
     },
     {
       "id": "track",
-      "label": "單列螺旋送料軌",
+      "label": "Single-File Spiral Feeder Track",
       "geometry": "pipe",
       "position": [
         0.95,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#14B8A6",
-      "function": "接收送料盤外緣的零件，將其排列成單列並引導至定向關卡；示意為盤外連續上升的送料通道。"
+      "function": "Receives parts from the periphery of the feeder bowl, arranges them in a single file, and guides them to the orientation checkpoint. It is illustrated as a continuous ascending feed channel around the outside of the bowl."
     },
     {
       "id": "orientation_rail",
-      "label": "不對稱定向導軌",
+      "label": "Asymmetric Orientation Guide",
       "geometry": "panel",
       "position": [
         1.65,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#8B5CF6",
-      "function": "以高低不對稱的導引邊與缺口檢驗零件姿態；正確朝向者繼續前行，錯向者在此被擋回盤內重新循環。"
+      "function": "Uses guide edges of unequal height and a notch to check the orientation of each part. Correctly oriented parts continue forward, while misoriented parts are blocked and returned to the bowl to recirculate."
     },
     {
       "id": "sensor",
-      "label": "出口光電感測器",
+      "label": "Outlet Photoelectric Sensor",
       "geometry": "box",
       "position": [
         2.25,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#EF4444",
-      "function": "在出口檢測單列零件是否到位，將檢測訊號送至控制器，以協調停料或允許下游取料。"
+      "function": "Detects whether a single-file part is in position at the outlet and sends a detection signal to the controller to coordinate stopping the feed or permitting downstream pickup."
     },
     {
       "id": "controller",
-      "label": "送料控制器",
+      "label": "Feeder Controller",
       "geometry": "box",
       "position": [
         -1.55,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#22C55E",
-      "function": "接收出口感測器訊號並控制振動驅動器啟停或供料節奏；控制訊號不直接改變零件朝向。"
+      "function": "Receives the outlet sensor signal and controls the vibratory drive’s start/stop operation or feed rate. The control signal does not directly change the orientation of the parts."
     },
     {
       "id": "outlet_chute",
-      "label": "定向出料滑槽",
+      "label": "Oriented-Parts Discharge Chute",
       "geometry": "box",
       "position": [
         2.45,
@@ -181,29 +181,29 @@
         0.9
       ],
       "color": "#F97316",
-      "function": "承接通過定向關卡且已單列的零件，將其以一致姿態交付至下游工位。"
+      "function": "Receives parts that have passed the orientation checkpoint in single file and delivers them to the downstream station in a consistent orientation."
     }
   ],
   "energyPath": [
-    "外部電能 → 送料控制器輸出驅動命令 → 振動驅動器產生週期性激振。",
-    "振動驅動器 → 振動送料盤；盤面微幅振動使散件沿盤緣逐步移動。",
-    "料斗中的散件 → 重力落至送料盤 → 進入單列螺旋送料軌。",
-    "送料軌 → 不對稱定向導軌；符合幾何姿態者通過，錯向者回落送料盤再循環。",
-    "正確定向零件 → 光電感測器確認出口到位 → 控制器調整供料節奏 → 出料滑槽送至下游。"
+    "External electrical power → feeder controller outputs a drive command → vibratory drive generates periodic excitation.",
+    "Vibratory drive → vibratory feeder bowl; small-amplitude vibration of the bowl surface gradually moves bulk parts along its rim.",
+    "Bulk parts in the hopper → fall by gravity onto the feeder bowl → enter the single-file spiral feeder track.",
+    "Feeder track → asymmetric orientation guide; parts with the required geometric orientation pass through, while misoriented parts fall back onto the feeder bowl and recirculate.",
+    "Correctly oriented parts → photoelectric sensor confirms their presence at the outlet → controller adjusts the feed rate → discharge chute delivers them downstream."
   ],
-  "principle": "零件供給機的關鍵不是單純輸送，而是以振動造成受控的逐步前進，再以幾何約束完成單列與姿態篩選。料斗補入的散件在振動送料盤上移動，進入送料軌後排成單列；不對稱導軌利用零件外形與重心姿態差異，使符合要求的方向通過，而不符合者受阻並回到盤內重新嘗試。出口感測器只負責檢知是否有料，控制器據此協調振動供料；感測器本身不負責定向。此處採用通用概念設計說明原理，不宣稱所有零件或實機均採相同機構。",
+  "principle": "The key function of a parts feeder is not simply to convey parts, but to use vibration to produce controlled, incremental forward movement, followed by geometric constraints to singulate and screen them by orientation. Bulk parts supplied by the hopper move across the vibratory feeder bowl and enter the feeder track, where they are arranged in a single file. The asymmetric guide uses differences in part geometry and center-of-gravity orientation to let parts in the required orientation pass, while blocking nonconforming parts and returning them to the bowl to try again. The outlet sensor only detects whether a part is present; the controller uses this signal to coordinate vibratory feeding. The sensor itself does not orient the parts. This general conceptual design illustrates the principle and does not claim that all parts or production machines use the same mechanism.",
   "animationStages": [
     {
-      "title": "散件補入與承接",
-      "explanation": "料斗內的示意零件受重力落至振動送料盤；此時尚未排成單列，姿態各異。",
+      "title": "Bulk-Part Replenishment and Reception",
+      "explanation": "Illustrative parts in the hopper fall by gravity onto the vibratory feeder bowl. At this stage, they are not yet arranged in a single file and have varied orientations.",
       "activeParts": [
         "hopper",
         "bowl"
       ]
     },
     {
-      "title": "振動推進與單列",
-      "explanation": "控制器啟動振動驅動器，送料盤週期性激振；零件沿盤面移動並逐步進入單列螺旋送料軌。",
+      "title": "Vibratory Advancement and Singulation",
+      "explanation": "The controller activates the vibratory drive, which periodically excites the feeder bowl. Parts move across the bowl surface and progressively enter the single-file spiral feeder track.",
       "activeParts": [
         "controller",
         "vibratory_drive",
@@ -212,8 +212,8 @@
       ]
     },
     {
-      "title": "幾何姿態篩選",
-      "explanation": "單列零件到達不對稱定向導軌；可配合缺口的正確姿態通過，錯向零件被擋回盤內，不會直接被送往出口。",
+      "title": "Geometric Orientation Screening",
+      "explanation": "Single-file parts reach the asymmetric orientation guide. Parts in the correct orientation, with their notches aligned with the guide, pass through. Misoriented parts are blocked and returned to the bowl rather than sent directly to the outlet.",
       "activeParts": [
         "track",
         "orientation_rail",
@@ -221,8 +221,8 @@
       ]
     },
     {
-      "title": "出口檢知與交付",
-      "explanation": "正確定向的零件通過光電感測區，感測訊號回到控制器以調節供料；零件沿出料滑槽以一致朝向交付下游。",
+      "title": "Outlet Detection and Delivery",
+      "explanation": "Correctly oriented parts pass through the photoelectric sensing zone. The sensor signal returns to the controller to regulate feeding, and the parts are delivered downstream in a consistent orientation via the discharge chute.",
       "activeParts": [
         "sensor",
         "controller",
@@ -287,165 +287,165 @@
     "outlet_chute"
   ],
   "learningObjectives": [
-    "能依物料流向辨識料斗、振動盤、單列送料軌、定向關卡與出料滑槽的分工及連接關係。",
-    "能說明振動如何促使零件前進，以及不對稱導軌如何讓正確姿態通過並使錯向零件回流。",
-    "能區分感測器的到位檢知、控制器的節奏控制與機械導軌的實際定向作用。"
+    "Identify the roles and connections of the hopper, vibratory bowl, single-file feeder track, orientation checkpoint, and discharge chute by following the material flow.",
+    "Explain how vibration advances the parts and how the asymmetric guide allows correctly oriented parts to pass while returning misoriented parts to the bowl.",
+    "Distinguish between the sensor’s part-presence detection, the controller’s feed-rate control, and the mechanical guide’s actual orientation function."
   ],
-  "studyQuestion": "若出口感測器已確認有料，但零件仍以錯誤姿態進入下游，應優先檢查哪一個機械零件的幾何約束？為何單靠感測器訊號不能完成定向？",
-  "caveat": "本規格為概念工程模型，以振動送料及幾何姿態篩選原理構造教學示意；未指定特定廠牌、實際產品或經驗證機型。送料盤、軌道與定向缺口的形狀屬示意性配置，實際設計須依零件形狀、材料與所需產能另行工程驗證。",
+  "studyQuestion": "If the outlet sensor confirms that a part is present, but the part still enters the downstream process in the wrong orientation, which mechanical component’s geometric constraints should be checked first? Why can the sensor signal alone not orient the part?",
+  "caveat": "This specification describes a conceptual engineering model that illustrates vibratory feeding and geometric orientation screening. It does not specify a particular brand, actual product, or validated machine model. The shapes of the feeder bowl, track, and orientation notch are illustrative; actual designs must be engineered and validated according to the part geometry, material, and required throughput.",
   "mathCourse": {
     "id": "3-4",
-    "title": "零件供給機",
+    "title": "Vibratory Parts Feeder",
     "equations": [
       {
-        "name": "振動盤簡諧運動的峰值加速度",
-        "equation": "x(t) = A cos(ωt + φ)，a_peak = Aω²",
+        "name": "Peak acceleration of simple harmonic motion of a vibratory bowl",
+        "equation": "x(t) = A cos(ωt + φ), a_peak = Aω²",
         "variables": [
           {
             "symbol": "x",
-            "meaning": "送料盤沿所考察方向的位移",
+            "meaning": "Displacement of the feed track along the direction under consideration",
             "unit": "m"
           },
           {
             "symbol": "A",
-            "meaning": "簡諧位移振幅",
+            "meaning": "Simple harmonic displacement amplitude",
             "unit": "m"
           },
           {
             "symbol": "ω",
-            "meaning": "角頻率，ω = 2πf",
+            "meaning": "Angular frequency, ω = 2πf",
             "unit": "rad·s⁻¹"
           },
           {
             "symbol": "a_peak",
-            "meaning": "簡諧運動的加速度峰值大小",
+            "meaning": "Peak magnitude of acceleration in simple harmonic motion",
             "unit": "m·s⁻²"
           },
           {
             "symbol": "t",
-            "meaning": "時間",
+            "meaning": "Time",
             "unit": "s"
           }
         ],
-        "assumptions": "將振動送料盤在單一方向的運動近似為振幅與頻率固定的簡諧運動；此式給出盤的運動學加速度，不包含振動器、盤體與零件間的耦合響應，也不單獨預測送料方向或實際產能。多軸、非正弦或負載改變時須使用量測或更完整的動力模型。",
+        "assumptions": "Approximate the motion of the vibratory feed bowl in a single direction as simple harmonic motion with fixed amplitude and frequency. This equation gives the bowl’s kinematic acceleration; it does not include the coupled response of the vibrator, bowl, and parts, nor does it independently predict the feed direction or actual throughput. For multi-axis motion, non-sinusoidal motion, or changing loads, use measurements or a more complete dynamic model.",
         "workedExample": {
-          "question": "某教學用概念例子的盤面沿送料方向以 A = 0.0008 m、f = 20 Hz 作簡諧振動。求角頻率與峰值加速度；這些數值僅供計算練習，不代表特定實機參數。",
+          "question": "In a conceptual teaching example, the bowl surface undergoes simple harmonic vibration along the feed direction with A = 0.0008 m and f = 20 Hz. Find the angular frequency and peak acceleration; these values are for calculation practice only and do not represent parameters of a specific machine.",
           "steps": [
-            "角頻率為 ω = 2πf = 2π × 20 s⁻¹ ≈ 125.66 rad·s⁻¹。",
-            "代入 a_peak = Aω²，得 a_peak = 0.0008 m × (125.66 rad·s⁻¹)² ≈ 12.63 m·s⁻²。"
+            "The angular frequency is ω = 2πf = 2π × 20 s⁻¹ ≈ 125.66 rad·s⁻¹.",
+            "Substituting into a_peak = Aω² gives a_peak = 0.0008 m × (125.66 rad·s⁻¹)² ≈ 12.63 m·s⁻²."
           ],
-          "answer": "ω ≈ 125.66 rad·s⁻¹，盤面加速度峰值約 12.63 m·s⁻²。"
+          "answer": "ω ≈ 125.66 rad·s⁻¹, and the peak acceleration of the bowl surface is approximately 12.63 m·s⁻²."
         }
       },
       {
-        "name": "水平振動接觸面的簡化滑移門檻",
-        "equation": "a_peak > μₛg（可能開始滑移）；a_peak ≤ μₛg（理想靜摩擦模型下不滑移）",
+        "name": "Simplified slip threshold for a horizontally vibrating contact surface",
+        "equation": "a_peak > μₛg(slip may begin);a_peak ≤ μₛg(no slip under the ideal static-friction model)",
         "variables": [
           {
             "symbol": "a_peak",
-            "meaning": "接觸面沿考察方向的峰值加速度",
+            "meaning": "Peak acceleration of the contact surface along the direction under consideration",
             "unit": "m·s⁻²"
           },
           {
             "symbol": "μₛ",
-            "meaning": "零件與盤面間的靜摩擦係數，無因次",
+            "meaning": "Coefficient of static friction between the part and the bowl surface, dimensionless",
             "unit": "1"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Gravitational acceleration",
             "unit": "m·s⁻²"
           }
         ],
-        "assumptions": "這是水平面、單軸振動、零件可視為剛體且法向力約為 mg 時的準靜態庫侖摩擦門檻，由慣性力與最大靜摩擦力比較而得；超過門檻只表示可能相對滑動，不保證有淨前進。送料盤若有垂直加速度、傾斜、碰撞、摩擦隨速度改變或零件滾動，需納入法向力與接觸動力學，不能直接套用此判準。",
+        "assumptions": "This is a quasi-static Coulomb-friction threshold for a horizontal surface undergoing single-axis vibration, with the part treated as a rigid body and the normal force approximately equal to mg. It is obtained by comparing the inertial force with the maximum static friction force. Exceeding the threshold indicates only that relative sliding may occur; it does not guarantee net forward motion. If the feed bowl has vertical acceleration, is tilted, experiences impacts, has friction that varies with speed, or the part rolls, normal forces and contact dynamics must be included; this criterion cannot be applied directly.",
         "workedExample": {
-          "question": "概念練習中，假設某示意零件與水平盤面的 μₛ = 0.30，盤面沿單軸簡諧振動且 a_peak = 2.00 m·s⁻²。取 g = 9.81 m·s⁻²，判斷是否達到簡化滑移門檻。",
+          "question": "In a conceptual exercise, assume a schematic part on a horizontal bowl surface has μₛ = 0.30 and the surface undergoes single-axis simple harmonic vibration with a_peak = 2.00 m·s⁻². Using g = 9.81 m·s⁻², determine whether the simplified slip threshold is reached.",
           "steps": [
-            "計算門檻 μₛg = 0.30 × 9.81 m·s⁻² = 2.943 m·s⁻²。",
-            "比較 2.00 m·s⁻² < 2.943 m·s⁻²，因此在這個理想模型中未達開始滑移門檻。"
+            "Calculate the threshold: μₛg = 0.30 × 9.81 m·s⁻² = 2.943 m·s⁻².",
+            "Comparing 2.00 m·s⁻² < 2.943 m·s⁻², the threshold for the onset of sliding is not reached in this idealized model."
           ],
-          "answer": "依簡化靜摩擦判準，零件不預期開始滑移；這不代表真實送料系統在其他方向或瞬態條件下必定靜止。"
+          "answer": "According to the simplified static-friction criterion, the part is not expected to begin sliding; this does not mean that a real feeding system must remain stationary under other directions of motion or transient conditions."
         }
       },
       {
-        "name": "單列送料軌的理想幾何供料率",
+        "name": "Ideal geometric throughput of a single-lane feed track",
         "equation": "Q_ideal = v / p",
         "variables": [
           {
             "symbol": "Q_ideal",
-            "meaning": "理想單列通過率",
-            "unit": "件·s⁻¹"
+            "meaning": "Ideal single-lane throughput",
+            "unit": "items·s⁻¹"
           },
           {
             "symbol": "v",
-            "meaning": "零件沿送料軌的平均前進速度",
+            "meaning": "Average forward speed of parts along the feed track",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "p",
-            "meaning": "相鄰零件中心沿軌道方向的平均節距",
-            "unit": "m·件⁻¹"
+            "meaning": "Average pitch between adjacent part centers along the track direction",
+            "unit": "m/item"
           }
         ],
-        "assumptions": "假設零件已排成單列、沿軌道穩定前進、節距與平均速度近似固定，而且定向導軌沒有阻塞或回流；這是幾何通過率而非保證產能。錯向零件被導軌擋回、出口光電感測後控制器停料、零件間距波動或軌道堆積都會使實際通過率低於此估算。",
+        "assumptions": "Assume the parts are already arranged in a single lane, move steadily along the track, and have approximately constant pitch and average speed, with no blockage or recirculation at the orienting track. This is a geometric throughput, not a guaranteed production rate. Parts in the wrong orientation being rejected by the track, a controller stopping the feed after an exit photoelectric sensor detects a part, fluctuations in part spacing, or track buildup will all make the actual throughput lower than this estimate.",
         "workedExample": {
-          "question": "某概念例子的單列零件平均速度為 0.12 m·s⁻¹，相鄰零件平均節距為 0.030 m·件⁻¹。求理想通過率；數值僅為自訂教學例子。",
+          "question": "In a conceptual example, the average speed of single-lane parts is 0.12 m·s⁻¹, and the average pitch between adjacent parts is 0.030 m·item⁻¹. Find the ideal throughput; these values are an invented teaching example only.",
           "steps": [
-            "使用 Q_ideal = v / p，代入 Q_ideal = 0.12 m·s⁻¹ ÷ 0.030 m·件⁻¹。",
-            "計算得 Q_ideal = 4.0 件·s⁻¹；若持續穩定一分鐘，對應理想值為 4.0 × 60 = 240 件·min⁻¹。"
+            "Using Q_ideal = v / p, substitute Q_ideal = 0.12 m·s⁻¹ ÷ 0.030 m·item⁻¹.",
+            "The result is Q_ideal = 4.0 items·s⁻¹; if maintained steadily for one minute, the corresponding ideal value is 4.0 × 60 = 240 items·min⁻¹."
           ],
-          "answer": "理想單列通過率為 4.0 件·s⁻¹（240 件·min⁻¹）；實際值須考慮定向回流、感測控制與阻塞。"
+          "answer": "The ideal single-lane throughput is 4.0 items·s⁻¹ (240 items·min⁻¹); the actual value must account for orientation rejections and recirculation, sensor control, and blockage."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依照散件從料斗到出料滑槽的順序，指出振動盤負責讓零件移動、導軌負責排成一列與挑選朝向、光電感測器負責確認出口有沒有零件。",
-        "prerequisites": "能觀察物體的位置與移動方向，並能用前後、快慢及相同或不同描述零件狀態。",
-        "lesson": "觀察料斗中的散件落到振動盤，再沿單列螺旋送料軌前進。用不同朝向的示意零件比較不對稱定向導軌如何讓某些姿態通過、另一些回落；感測器只回報出口到位，並不替零件轉向。",
-        "activity": "用紙板製作有一高一低邊緣的示意導軌，手動推送形狀不對稱的紙片，記錄哪些朝向能通過，並用箭頭畫出回流路徑。",
-        "challenge": "若出口感測器亮起但零件仍朝錯方向，指出應先檢查哪個機械關卡，並說明為什麼只改變感測訊號不會改變零件姿態。"
+        "level": "Elementary School",
+        "objective": "Can describe, in order, how loose parts move from the hopper to the discharge chute, identifying that the vibratory bowl moves the parts, the track arranges them in a single lane and selects their orientation, and the photoelectric sensor checks whether a part is present at the exit.",
+        "prerequisites": "Can observe an object’s position and direction of movement, and describe the state of parts using terms such as ahead/behind, faster/slower, and same/different.",
+        "lesson": "Observe loose parts falling from the hopper onto the vibratory bowl and then moving along the single-lane spiral feed track. Compare schematic parts in different orientations to see how an asymmetric orienting track lets some orientations pass while others fall back. The sensor only reports that a part has reached the exit; it does not turn the part.",
+        "activity": "Make a schematic track from cardboard with one higher and one lower edge. Push asymmetrically shaped paper pieces through by hand, record which orientations pass, and draw arrows to show the recirculation path.",
+        "challenge": "If the exit sensor lights up but the part is still facing the wrong way, identify which mechanical checkpoint should be inspected first and explain why changing only the sensor signal will not change the part’s orientation."
       },
       {
-        "level": "國中",
-        "objective": "能以振幅、頻率與摩擦的簡化比例關係解釋振動盤的運動趨勢，並用單位正確地代入單列送料率 Q_ideal = v / p。",
-        "prerequisites": "能辨認長度、時間、速度與加速度的單位，並能計算比例、平方與每秒通過量。",
-        "lesson": "以 x(t) = A cos(ωt + φ) 認識週期運動，並用 a_peak = Aω² 比較振幅或頻率改變對加速度的影響。再將接觸慣性與 μₛg 作簡化比較，說明達滑移門檻不等於必然前進；最後用 Q_ideal = v / p 估算穩定單列的理想通過率。",
-        "activity": "以自訂的振幅、頻率、摩擦係數、速度和節距資料完成表格，計算加速度峰值、簡化滑移門檻與理想通過率，並標明每一步的單位。",
-        "challenge": "保持振幅不變，將頻率加倍後計算峰值加速度變為幾倍；再說明為何不能僅憑這個結果推斷零件的實際產能也加倍。"
+        "level": "Middle School",
+        "objective": "Can explain trends in vibratory bowl motion using simplified proportional relationships involving amplitude, frequency, and friction, and correctly substitute units into the single-lane throughput equation Q_ideal = v / p.",
+        "prerequisites": "Can identify the units of length, time, speed, and acceleration, and calculate ratios, squares, and the number of parts passing per second.",
+        "lesson": "Use x(t) = A cos(ωt + φ) to study periodic motion, and use a_peak = Aω² to compare the effects of changing amplitude or frequency on acceleration. Then compare contact inertia with μₛg as a simplified analysis, explaining that reaching the slip threshold does not guarantee forward motion. Finally, use Q_ideal = v / p to estimate the ideal throughput of a steady single lane.",
+        "activity": "Complete a table using specified values for amplitude, frequency, coefficient of friction, speed, and pitch. Calculate peak acceleration, the simplified slip threshold, and ideal throughput, and show the units at each step.",
+        "challenge": "Keeping the amplitude constant, calculate by what factor the peak acceleration changes when the frequency is doubled. Then explain why this result alone cannot be used to infer that the actual production rate of parts also doubles."
       },
       {
-        "level": "高中",
-        "objective": "能由簡諧位移對時間微分推得速度與加速度，繪製相位關係圖，並辨析理想單列通過率與經定向回流後實際產率的差別。",
-        "prerequisites": "熟悉三角函數、角頻率、函數圖形、基本微分及 SI 單位換算。",
-        "lesson": "從 x(t) = A cos(ωt + φ) 推得 v(t) = −Aω sin(ωt + φ) 與 a(t) = −Aω² cos(ωt + φ)，用圖表指出加速度與位移反相且峰值為 Aω²。以 μₛg 作水平單軸接觸的滑移門檻估算，明確區分開始滑移與有方向性的淨輸送。再以零件節距與平均速度估算理想流率，討論錯向回流和出口停料如何降低實際流率。",
-        "activity": "使用試算表繪製一個週期內的位移、速度及加速度曲線，改變頻率後比較峰值；另用不同節距資料繪出 Q_ideal 對 v 的圖，檢查線性比例與單位。",
-        "challenge": "一批零件通過定向關卡時有部分被擋回；設計一個不含假定實機參數的資料表，指出要量測哪些通過次數與時間，才能將理想通過率和觀察到的合格出口率分開。"
+        "level": "High School",
+        "objective": "Can derive velocity and acceleration by differentiating simple harmonic displacement with respect to time, plot their phase relationships, and distinguish ideal single-lane throughput from the actual production rate after orientation rejections and recirculation.",
+        "prerequisites": "Familiarity with trigonometric functions, angular frequency, function graphs, basic differentiation, and SI unit conversions.",
+        "lesson": "Derive v(t) = −Aω sin(ωt + φ) and a(t) = −Aω² cos(ωt + φ) from x(t) = A cos(ωt + φ). Use a plot to show that acceleration is out of phase with displacement and has a peak value of Aω². Estimate the slip threshold for horizontal single-axis contact using μₛg, clearly distinguishing the onset of sliding from directional net transport. Then estimate the ideal flow rate from part pitch and average speed, and discuss how orientation rejections and recirculation and feed stoppage at the exit reduce the actual flow rate.",
+        "activity": "Use a spreadsheet to plot displacement, velocity, and acceleration over one cycle, and compare their peak values after changing the frequency. Also plot Q_ideal against v using different pitch values, and check the linear relationship and units.",
+        "challenge": "Some parts are rejected and sent back when passing through an orienting checkpoint. Design a data sheet without assuming parameters for a real machine; indicate which passage counts and times must be measured to distinguish ideal throughput from the observed rate of correctly oriented parts exiting."
       },
       {
-        "level": "大學",
-        "objective": "能以向量運動學和接觸力學建立振動送料盤的低階模型，並將單列流率、幾何定向與光電感測控制放入同一工程系統圖中。",
-        "prerequisites": "具備微積分、向量、牛頓運動定律、簡諧振動及基本機率或資料分析概念。",
-        "lesson": "將盤面位移寫成向量 x(t)，以二階微分取得加速度，並在簡化水平接觸假設下比較慣性需求與庫侖靜摩擦上限。指出實際振動驅動器、盤體與零件構成耦合系統，因此理想運動學輸入並非完整設備響應。以 Q_ideal = v / p 作單列軌道基準，另將定向關卡的回流以及光電感測器觸發控制器停料視為不同機制與邊界條件。",
-        "activity": "建立一個參數化的低階模型，以自訂質量、振幅、頻率及摩擦係數掃描滑移門檻，再用自訂速度和節距計算理想流率；分別標示模型假設、可觀測量與未建模因素。",
-        "challenge": "提出一個狀態圖，包含盤上散件、單列前進、定向通過、錯向回流、出口感測到位及控制器停料等狀態，並說明哪一項公式能估算運動、哪一項只提供流率上限基準。"
+        "level": "University",
+        "objective": "Can use vector kinematics and contact mechanics to build a low-order model of a vibratory feed bowl, and represent single-lane flow rate, geometric orientation, and photoelectric sensor control together in an engineering system diagram.",
+        "prerequisites": "Background in calculus, vectors, Newton’s laws of motion, simple harmonic vibration, and basic probability or data analysis.",
+        "lesson": "Represent the bowl-surface displacement as a vector x(t) and obtain acceleration by taking the second derivative. Under simplified horizontal-contact assumptions, compare the inertial force requirement with the Coulomb static-friction limit. Note that the actual vibration drive, bowl, and parts form a coupled system, so idealized kinematic input is not a complete representation of the equipment response. Use Q_ideal = v / p as a single-lane track baseline, and treat recirculation at the orienting checkpoint and controller-initiated feed stoppage triggered by the photoelectric sensor as distinct mechanisms and boundary conditions.",
+        "activity": "Build a parameterized low-order model, vary specified mass, amplitude, frequency, and coefficient of friction to examine the slip threshold, and use specified speed and pitch to calculate ideal flow rate. Separately identify the model assumptions, observable quantities, and factors not represented in the model.",
+        "challenge": "Propose a state diagram that includes loose parts on the bowl, single-lane advancement, correctly oriented passage, wrong-orientation recirculation, exit detection, and controller-initiated feed stoppage. Explain which formula estimates motion and which provides only a baseline upper bound for flow rate."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次參數、數值接觸模型及系統辨識設計方案，檢驗簡諧振動、摩擦門檻和單列流率模型在概念送料機上的有效範圍。",
-        "prerequisites": "具備振動與控制、接觸或非線性力學、數值建模，以及實驗資料處理的基礎。",
-        "lesson": "可用 Γ = a_peak / g 作無因次振動強度指標，並以 μₛ、軌道幾何和零件姿態等因素界定接觸模型的適用範圍；Γ 與 μₛ 的比較只能在相應接觸假設下解讀。建立含單邊接觸與摩擦的數值模型，或以量測的盤面運動和出口事件辨識有效參數，評估理想簡諧與穩態節距假設。將錯向回流及感測器控制器的停料事件分開記錄，避免把機械定向效果誤歸因於感測控制。",
-        "activity": "規劃一項概念模型驗證：同步量測盤面加速度、軌道上零件通過事件及出口感測狀態，使用自訂試驗條件比較簡諧預測與觀測資料，並報告模型殘差與假設。",
-        "challenge": "提出適合本系統的無因次分析或辨識策略，說明如何判斷差異來自摩擦非線性、姿態回流、軌道節距變化或控制器停料，並指出哪些參數在現有觀測下可能不可辨識。"
+        "level": "Graduate School",
+        "objective": "Can use dimensionless parameters, numerical contact models, and system identification to design a study testing the range of validity of simple harmonic vibration, friction-threshold, and single-lane flow-rate models for a conceptual parts feeder.",
+        "prerequisites": "Background in vibration and control, contact or nonlinear mechanics, numerical modeling, and experimental data processing.",
+        "lesson": "The dimensionless vibration intensity can be represented by Γ = a_peak / g, while the applicability of the contact model can be defined in terms of factors such as μₛ, track geometry, and part orientation; comparisons between Γ and μₛ can only be interpreted under the corresponding contact assumptions. Develop a numerical model incorporating unilateral contact and friction, or identify effective parameters from measured bowl motion and exit events, to assess the assumptions of ideal harmonic motion and steady pitch. Record misoriented-part recirculation separately from sensor-controller stoppage events to avoid wrongly attributing mechanical orientation effects to sensor control.",
+        "activity": "Plan a conceptual model validation study: synchronously measure bowl-surface acceleration, part-passage events on the track, and exit-sensor states; use custom test conditions to compare harmonic predictions with observed data, and report model residuals and assumptions.",
+        "challenge": "Propose a dimensionless analysis or identification strategy suited to this system. Explain how to determine whether discrepancies arise from nonlinear friction, orientation-related recirculation, changes in track pitch, or controller stoppage, and indicate which parameters may be unidentifiable from the available observations."
       },
       {
-        "level": "博士",
-        "objective": "能界定振動輸送、幾何姿態篩選及感測回授的研究問題，建立可被實驗否證的多尺度模型，並量化結論的不確定度與外推界線。",
-        "prerequisites": "具備非線性動力學、實驗設計與不確定度分析能力，並能批判性檢視模型識別性和外部效度。",
-        "lesson": "可研究振動接觸、零件形狀與定向導軌碰撞如何共同決定通過或回流，並比較接觸數值模型、統計姿態轉移模型及出口事件資料的解釋力。研究應分離振動盤運動學、幾何定向機制與光電感測控制邏輯，避免以出口有料訊號宣稱姿態已正確。以重複試驗、量測校正、敏感度分析及不確定度傳播檢查結果，並清楚限制概念模型對不同零件與軌道配置的外推。",
-        "activity": "設計可重複的驗證研究，預先定義通過、錯向回流和出口到位的操作性判準，記錄盤面運動與各事件時間戳，並以信賴區間或其他適切不確定度指標報告主要估計。",
-        "challenge": "提出一個可延伸的研究方向，例如以形狀與姿態分布建立定向通過機率模型，或辨識感測停料對供料波動的影響；列出可否證假說、所需觀測、混淆因素與驗證邊界，不預設唯一研究路徑。"
+        "level": "Doctoral Level",
+        "objective": "Can define research questions concerning vibratory conveying, geometric orientation screening, and sensor feedback; develop a multiscale model that can be experimentally falsified; and quantify the uncertainty and limits of extrapolation of its conclusions.",
+        "prerequisites": "Has expertise in nonlinear dynamics, experimental design, and uncertainty analysis, and can critically assess model identifiability and external validity.",
+        "lesson": "Research how vibratory contact, part shape, and collisions with orienting rails jointly determine passage or recirculation, and compare the explanatory power of contact-based numerical models, statistical orientation-transition models, and exit-event data. The research should separate vibratory bowl kinematics, geometric orientation mechanisms, and photoelectric sensor control logic, avoiding claims that an exit-present signal confirms correct orientation. Check results using repeated trials, measurement calibration, sensitivity analysis, and uncertainty propagation, and clearly limit the extent to which the conceptual model can be extrapolated to different parts and track configurations.",
+        "activity": "Design a reproducible validation study, define operational criteria in advance for passage, misoriented-part recirculation, and arrival at the exit, record bowl motion and timestamps for each event, and report the main estimates with confidence intervals or other appropriate uncertainty measures.",
+        "challenge": "Propose a research direction that can be extended, such as developing an orientation-passage probability model based on shape and orientation distributions, or identifying the effect of sensor-induced stoppage on feed variability. List falsifiable hypotheses, required observations, confounding factors, and validation limits without presupposing a single research path."
       }
     ]
   }

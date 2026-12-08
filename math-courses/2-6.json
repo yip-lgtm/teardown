@@ -1,113 +1,161 @@
 {
   "id": "2-6",
-  "title": "原子筆",
+  "title": "Ballpoint pen",
   "equations": [
     {
-      "name": "滾珠純滾動的線速度關係",
+      "name": "Linear velocity relationship for pure rolling of a ball",
       "equation": "v = Rω",
       "variables": [
-        {"symbol": "v", "meaning": "滾珠接觸點相對紙面的切向速度；純滾動時等於筆尖移動速度", "unit": "m·s⁻¹"},
-        {"symbol": "R", "meaning": "滾珠半徑", "unit": "m"},
-        {"symbol": "ω", "meaning": "滾珠角速度", "unit": "rad·s⁻¹"}
+        {
+          "symbol": "v",
+          "meaning": "Tangential velocity of the ball’s contact point relative to the paper; during pure rolling, it equals the pen-tip speed",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "R",
+          "meaning": "Ball radius",
+          "unit": "m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Ball angular velocity",
+          "unit": "rad·s⁻¹"
+        }
       ],
-      "assumptions": "假設滾珠與紙面接觸處無滑動，且以剛體球的有效半徑描述運動。若紙面打滑、滾珠受球座拘束而局部滑動，或球面與紙面接觸狀態改變，接觸點速度不再符合此簡化關係；此式只描述運動學，不直接預測出墨量。",
+      "assumptions": "Assume there is no slipping at the contact between the ball and the paper, and describe the motion using the effective radius of a rigid sphere. If the paper slips, the ball slips locally because it is constrained by the socket, or the contact condition between the sphere and paper changes, the contact-point velocity no longer follows this simplified relationship. This equation describes kinematics only; it does not directly predict the amount of ink transferred.",
       "workedExample": {
-        "question": "教學用假想滾珠半徑為 0.40 mm，筆尖以 0.080 m·s⁻¹ 純滾動書寫，滾珠角速度為何？",
+        "question": "For a hypothetical ball with a radius of 0.40 mm used in this teaching example, rolling purely as the pen tip moves at 0.080 m·s⁻¹, what is the ball’s angular velocity?",
         "steps": [
-          "先換算半徑：R = 0.40 mm = 0.00040 m。",
-          "由 v = Rω 得 ω = v/R = 0.080 m·s⁻¹ ÷ 0.00040 m = 200 rad·s⁻¹。"
+          "First convert the radius: R = 0.40 mm = 0.00040 m.",
+          "From v = Rω, we get ω = v/R = 0.080 m·s⁻¹ ÷ 0.00040 m = 200 rad·s⁻¹."
         ],
-        "answer": "滾珠角速度為 200 rad·s⁻¹（約 31.8 轉·s⁻¹）；這是自訂教學數值，不代表特定產品性能。"
+        "answer": "The ball’s angular velocity is 200 rad·s⁻¹ (about 31.8 revolutions·s⁻¹). This is a self-selected teaching value and does not represent the performance of any particular product."
       }
     },
     {
-      "name": "圓管毛細作用的拉普拉斯壓差",
+      "name": "Laplace pressure difference for capillary action in a circular tube",
       "equation": "ΔP_cap = 2γ cosθ / r",
       "variables": [
-        {"symbol": "ΔP_cap", "meaning": "液面兩側的毛細壓差", "unit": "Pa"},
-        {"symbol": "γ", "meaning": "油墨與氣體界面的表面張力", "unit": "N·m⁻¹"},
-        {"symbol": "θ", "meaning": "液體在通道壁上的接觸角", "unit": "rad"},
-        {"symbol": "r", "meaning": "等效圓形通道半徑", "unit": "m"}
+        {
+          "symbol": "ΔP_cap",
+          "meaning": "Capillary pressure difference across the liquid interface",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "γ",
+          "meaning": "Surface tension at the ink–gas interface",
+          "unit": "N·m⁻¹"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Contact angle of the liquid on the channel wall",
+          "unit": "rad"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Equivalent circular-channel radius",
+          "unit": "m"
+        }
       ],
-      "assumptions": "採用靜態、等溫、均勻圓管內的理想彎月面，忽略重力造成的液面高度差及動態接觸角效應；θ 以弧度表示。球座與滾珠間實際是複雜狹縫而非圓管，故此式只能作毛細趨勢的簡化估算；若表面不潤濕（cosθ≤0）、通道形狀不規則或界面受污染，須改用相應幾何與表面模型。",
+      "assumptions": "Assume a static, isothermal, uniform circular tube with an ideal meniscus, and neglect liquid-level differences caused by gravity and dynamic contact-angle effects; θ is expressed in radians. The actual gap between the socket and ball is a complex slit, not a circular tube, so this equation provides only a simplified estimate of capillary trends. If the surface is non-wetting (cosθ≤0), the channel shape is irregular, or the interface is contaminated, an appropriate geometry and surface model must be used.",
       "workedExample": {
-        "question": "假設某教學用等效圓形供墨通道半徑 r = 20 μm，表面張力 γ = 0.030 N·m⁻¹，接觸角 θ = 60°，估算毛細壓差。",
+        "question": "Assume an equivalent circular ink-feed channel for this teaching example has radius r = 20 μm, surface tension γ = 0.030 N·m⁻¹, and contact angle θ = 60°. Estimate the capillary pressure difference.",
         "steps": [
-          "換算 r = 20 μm = 2.0×10⁻⁵ m，且 cos60° = 0.5。",
-          "代入 ΔP_cap = 2γcosθ/r = 2×0.030×0.5 ÷ (2.0×10⁻⁵) Pa = 1.5×10³ Pa。"
+          "Convert r = 20 μm = 2.0×10⁻⁵ m, and note that cos60° = 0.5.",
+          "Substituting gives ΔP_cap = 2γcosθ/r = 2×0.030×0.5 ÷ (2.0×10⁻⁵) Pa = 1.5×10³ Pa."
         ],
-        "answer": "理想化毛細壓差為 1.5×10³ Pa；數值僅為自訂教學例，並非實機量測或規格。"
+        "answer": "The idealized capillary pressure difference is 1.5×10³ Pa. This value is from a self-selected teaching example, not a measurement or specification for an actual pen."
       }
     },
     {
-      "name": "等效圓管的哈根－泊肅葉流量模型",
+      "name": "Hagen–Poiseuille flow model for an equivalent circular tube",
       "equation": "Q = πr⁴ΔP / (8μL)",
       "variables": [
-        {"symbol": "Q", "meaning": "穩態體積流率", "unit": "m³·s⁻¹"},
-        {"symbol": "r", "meaning": "等效圓形通道半徑", "unit": "m"},
-        {"symbol": "ΔP", "meaning": "通道兩端壓差", "unit": "Pa"},
-        {"symbol": "μ", "meaning": "油墨動力黏度", "unit": "Pa·s"},
-        {"symbol": "L", "meaning": "等效通道長度", "unit": "m"}
+        {
+          "symbol": "Q",
+          "meaning": "Steady volumetric flow rate",
+          "unit": "m³·s⁻¹"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Equivalent circular-channel radius",
+          "unit": "m"
+        },
+        {
+          "symbol": "ΔP",
+          "meaning": "Pressure difference between the channel ends",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "μ",
+          "meaning": "Dynamic viscosity of the ink",
+          "unit": "Pa·s"
+        },
+        {
+          "symbol": "L",
+          "meaning": "Equivalent channel length",
+          "unit": "m"
+        }
       ],
-      "assumptions": "適用於不可壓縮、牛頓流體在直圓管中穩態、層流、充分發展且無滑移的流動，並假定黏度為常數。原子筆筆墨可能具非牛頓性，供墨間隙亦非圓管且可能由滾珠接觸動態調制；此式僅用等效圓管說明半徑、壓差、黏度與流量的定性／教學關係，不可由它宣稱特定原子筆實際流量。",
+      "assumptions": "This applies to steady, laminar, fully developed, no-slip flow of an incompressible Newtonian fluid in a straight circular tube, assuming constant viscosity. Ballpoint-pen ink may be non-Newtonian, and the ink-feed gap is not a circular tube and may be dynamically modulated by ball contact. This equation is used only to illustrate qualitative/teaching relationships between equivalent-tube radius, pressure difference, viscosity, and flow rate; it must not be used to claim the actual flow rate of any particular ballpoint pen.",
       "workedExample": {
-        "question": "在自訂等效模型中，令 r = 10 μm、ΔP = 120 Pa、μ = 0.50 Pa·s、L = 2.0 mm，計算理想穩態流量。",
+        "question": "For a self-selected equivalent model, let r = 10 μm, ΔP = 120 Pa, μ = 0.50 Pa·s, and L = 2.0 mm. Calculate the ideal steady flow rate.",
         "steps": [
-          "換算 r = 1.0×10⁻⁵ m，L = 2.0×10⁻³ m。",
-          "代入 Q = π(1.0×10⁻⁵ m)⁴(120 Pa) ÷ [8(0.50 Pa·s)(2.0×10⁻³ m)] = 4.71×10⁻¹⁷ m³·s⁻¹。"
+          "Convert r = 1.0×10⁻⁵ m, L = 2.0×10⁻³ m.",
+          "Substituting gives Q = π(1.0×10⁻⁵ m)⁴(120 Pa) ÷ [8(0.50 Pa·s)(2.0×10⁻³ m)] = 4.71×10⁻¹⁷ m³·s⁻¹."
         ],
-        "answer": "等效圓管模型給出 Q ≈ 4.7×10⁻¹⁷ m³·s⁻¹；此為自訂理想化算例，不是特定筆的性能預測。"
+        "answer": "The equivalent circular-tube model gives Q ≈ 4.7×10⁻¹⁷ m³·s⁻¹. This is a self-selected idealized example, not a performance prediction for any particular pen."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出儲墨管、前端供墨通道、球座和滾珠，並用觀察說明滾珠把墨從內側帶到紙面。",
-      "prerequisites": "能辨認筆尖、紙面與筆跡，並能描述物體移動或轉動。",
-      "lesson": "觀察筆尖剖面示意：儲墨管中的墨沿前端通道到球座附近，球座托住但沒有鎖死滾珠。紙面摩擦讓滾珠轉動，沾墨的一側轉到外面後接觸紙張，留下墨跡；不是滾珠像活塞般把墨推出。",
-      "activity": "用可擦除的教學圖卡標出儲墨管、供墨通道、球座與滾珠，沿著「供墨、轉動、轉印」順序放置流程卡。",
-      "challenge": "若滾珠被固定而不能轉動，預測連續筆跡會如何改變，並以油墨無法由內側持續轉到外側解釋。"
+      "level": "Elementary School",
+      "objective": "Can identify the ink reservoir, front-end ink-feed channel, socket, and ball, and use observations to explain how the ball carries ink from the inside to the paper.",
+      "prerequisites": "Can identify the pen tip, paper, and written line, and describe objects moving or rotating.",
+      "lesson": "Observe a cross-sectional illustration of the pen tip: ink in the reservoir travels through the front-end channel to the socket, which supports the ball without locking it in place. Friction from the paper turns the ball. The inked side rotates outward and contacts the paper, leaving a mark; the ball does not push ink out like a piston.",
+      "activity": "Use erasable teaching cards to label the ink reservoir, ink-feed channel, socket, and ball, then arrange process cards in the sequence “feed ink, rotate, transfer.”",
+      "challenge": "Predict how a continuous line would change if the ball were fixed and could not rotate, and explain that ink could no longer be continuously carried from the inside to the outside."
     },
     {
-      "level": "國中",
-      "objective": "能以滾動速度比例與毛細壓差的簡單代入，解釋筆尖移動、滾珠轉速及狹窄供墨間隙的關聯。",
-      "prerequisites": "具備長度單位換算、比例概念、角速度的初步認識，並理解液體可沿狹窄間隙潤濕表面。",
-      "lesson": "純滾動時 v = Rω，固定半徑下筆尖移動較快，滾珠角速度也較大；若接觸處打滑，這個比例便不再直接成立。毛細壓差 ΔP_cap = 2γcosθ/r 顯示在理想潤濕情況下，等效通道越窄，毛細作用趨勢越強，但實際筆尖還受油墨黏度與球座形狀影響。",
-      "activity": "使用自訂半徑與移動速度代入 v = Rω，並比較兩種等效通道半徑下的毛細壓差；標出哪些條件是假設而非實筆尺寸。",
-      "challenge": "若接觸角由小於 90° 改為大於 90°，cosθ 的符號如何改變？用這個結果說明潤濕性對毛細供墨方向的重要性。"
+      "level": "Middle School",
+      "objective": "Can explain the relationships between pen-tip motion, ball rotation speed, and the narrow ink-feed gap using simple substitutions for the rolling-speed relationship and capillary pressure difference.",
+      "prerequisites": "Has a grasp of length-unit conversions, proportional relationships, and the basic concept of angular velocity, and understands that liquids can wet surfaces along narrow gaps.",
+      "lesson": "During pure rolling, v = Rω. For a fixed radius, faster pen-tip motion means greater ball angular velocity; if the contact slips, this proportional relationship no longer holds directly. The capillary pressure difference ΔP_cap = 2γcosθ/r shows that, under ideal wetting conditions, a narrower equivalent channel tends to produce stronger capillary action. However, the actual pen tip is also affected by ink viscosity and socket geometry.",
+      "activity": "Substitute self-selected radius and speed values into v = Rω, and compare capillary pressure differences for two equivalent channel radii. Mark which conditions are assumptions rather than dimensions of an actual pen.",
+      "challenge": "If the contact angle changes from less than 90° to greater than 90°, how does the sign of cosθ change? Use this result to explain why wettability matters for the direction of capillary ink feed."
     },
     {
-      "level": "高中",
-      "objective": "能整理運動學、毛細壓差與黏性流量模型的變數關係，透過代數計算及圖表判讀模型預測的趨勢。",
-      "prerequisites": "熟悉代數式重排、科學記號、三角函數與 SI 單位，並理解壓力差及黏度的定性意義。",
-      "lesson": "由 Q = πr⁴ΔP/(8μL) 可知，在等效圓管假設下，流量對半徑呈四次方敏感，且與壓差成正比、與黏度及長度成反比。可把 ΔP_cap 視為一種可能的驅動壓差，再與滾珠運動 v = Rω 分開分析；供墨量和轉印到紙上的墨量並非同一件事。",
-      "activity": "以表格改變等效半徑、黏度或通道長度，每次只改一個變數，計算模型流量並繪製 Q 對 r 或 μ 的圖，檢查單位與四次方趨勢。",
-      "challenge": "若等效通道半徑減半，其他條件不變時模型預測流量變為原來幾分之一？指出為何不能據此斷定真實原子筆筆跡一定變細或變淡。"
+      "level": "High School",
+      "objective": "Can organize the variable relationships in the kinematic, capillary-pressure, and viscous-flow models, and use algebraic calculations and graph interpretation to examine model-predicted trends.",
+      "prerequisites": "Is familiar with rearranging algebraic expressions, scientific notation, trigonometric functions, and SI units, and understands the qualitative meaning of pressure difference and viscosity.",
+      "lesson": "From Q = πr⁴ΔP/(8μL), the equivalent circular-tube model shows that flow rate is highly sensitive to radius, varying with its fourth power; it is directly proportional to pressure difference and inversely proportional to viscosity and length. ΔP_cap can be treated as one possible driving pressure difference, while ball motion v = Rω is analyzed separately. The ink supplied and the ink transferred to the paper are not the same thing.",
+      "activity": "Use a table to vary equivalent radius, viscosity, or channel length, changing only one variable at a time. Calculate the model flow rate and plot Q against r or μ, checking the units and fourth-power trend.",
+      "challenge": "If the equivalent channel radius is halved while all other conditions remain unchanged, what fraction of the original flow rate does the model predict? Explain why this does not establish that the line made by a real ballpoint pen will necessarily become thinner or lighter."
     },
     {
-      "level": "大學",
-      "objective": "能以向量與微積分描述滾珠接觸運動，並建立供墨通道與球面帶墨轉印相連但不混為一談的工程模型。",
-      "prerequisites": "具備微積分、向量運動學、流體力學基礎及量綱分析能力，並理解理想純滾動與牛頓流體假設。",
-      "lesson": "以接觸點速度條件表達無滑動約束，可由筆尖速度向量與滾珠角速度向量的叉積關係建立 v = Rω 的特例。供墨端可先以毛細壓差提供壓力尺度，再用泊肅葉模型估計等效通道流阻；球面攜墨及紙面轉印則須另以接觸、潤濕與薄膜模型描述。",
-      "activity": "建立一個符號化串聯系統：將毛細壓差作為候選驅動壓差、泊肅葉式作通道流量近似，再以球面轉速與移動距離討論墨膜轉移頻率；對每個子模型列出邊界條件。",
-      "challenge": "指出串聯系統中可能造成流量或筆跡中斷的至少兩種機制，並說明純滾動、圓管層流或穩態假設各自在哪些情形下失效。"
+      "level": "University",
+      "objective": "Can describe ball-contact motion using vectors and calculus, and develop an engineering model that connects ink feeding through the channel with ink transfer by the ink-carrying ball surface without conflating the two.",
+      "prerequisites": "Has a foundation in calculus, vector kinematics, and fluid mechanics, along with dimensional-analysis skills, and understands the assumptions of ideal pure rolling and Newtonian fluids.",
+      "lesson": "Express the no-slip constraint using the contact-point velocity condition; the special case v = Rω can be derived from the cross-product relationship between the pen-tip velocity vector and the ball’s angular-velocity vector. For the ink-feed side, capillary pressure can first provide a pressure scale, and the Poiseuille model can estimate the flow resistance of an equivalent channel. Ink transport on the ball surface and transfer to the paper must be described separately using contact, wetting, and thin-film models.",
+      "activity": "Build a symbolic model of the components in series: treat capillary pressure difference as a candidate driving pressure difference, use the Poiseuille equation as an approximation for channel flow rate, and then discuss ink-film transfer frequency in relation to ball rotation speed and travel distance. List the boundary conditions for each submodel.",
+      "challenge": "Identify at least two mechanisms in the series system that could cause flow or writing to stop, and explain the circumstances in which the pure-rolling, circular-tube laminar-flow, or steady-state assumptions fail."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法與系統辨識規劃對簡化原子筆供墨—滾動—轉印模型的檢驗。",
-      "prerequisites": "具備流體力學、接觸力學、數值計算與實驗設計基礎，能區分模型參數、觀測量及不確定度來源。",
-      "lesson": "可將幾何尺度比、毛細壓力與黏性壓降之比，以及接觸時間尺度與供墨時間尺度之比組成無因次參數，判斷何時毛細驅動或黏性限制較重要。由於球座間隙形狀與油墨流變可能偏離圓管牛頓流假設，數值模型可採實際化截面或非牛頓本構，再以可觀測的滾珠角速度、供墨質量變化或筆跡線密度進行系統辨識。",
-      "activity": "提出一個非臨床、非產品性能宣稱的桌上教學量測方案，列出可控變因、影像追蹤或質量量測方法、重複次數及參數估計步驟，並比較等效圓管模型與較細緻模型的殘差。",
-      "challenge": "設計一項敏感度分析，評估半徑量測誤差如何透過四次方關係影響流量估計；再說明如何把幾何誤差、黏度變化與測量雜訊納入不確定度傳播。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to plan tests of a simplified ballpoint-pen ink-feed–rolling–transfer model.",
+      "prerequisites": "Has a foundation in fluid mechanics, contact mechanics, numerical computation, and experimental design, and can distinguish model parameters, observations, and sources of uncertainty.",
+      "lesson": "Combine dimensionless parameters such as geometric scale ratios, the ratio of capillary pressure to viscous pressure drop, and the ratio of contact timescale to ink-feed timescale to determine when capillary driving or viscous limitation is more important. Since the geometry of the socket gap and the rheology of the ink may depart from the circular-tube Newtonian-flow assumptions, a numerical model can use the actual cross-section or a non-Newtonian constitutive model, followed by system identification using observable quantities such as ball angular velocity, changes in ink-feed mass, or line density.",
+      "activity": "Propose a non-clinical, non-product-performance-claim desktop teaching measurement plan. List the controllable variables, image-tracking or mass-measurement methods, number of repeats, and parameter-estimation steps, and compare the residuals of the equivalent circular-tube model with those of a more detailed model.",
+      "challenge": "Design a sensitivity analysis to evaluate how radius measurement error affects flow-rate estimates through the fourth-power relationship. Then explain how to incorporate geometric errors, viscosity variations, and measurement noise into uncertainty propagation."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證且具多種延伸路徑的研究問題，連結滾珠接觸、複雜流變、微尺度潤濕與紙面轉印，並界定證據與不確定度。",
-      "prerequisites": "具備流體力學、接觸與界面現象、計算建模及統計推論的研究能力，並能批判評估模型適用範圍。",
-      "lesson": "研究可探討球座非軸對稱間隙、動態接觸角、剪切依賴黏度與滾珠微滑如何共同決定供墨和轉印，但不必沿單一路徑建模。可採自由界面計算、流固接觸耦合、薄膜轉印模型或資料驅動辨識等互補方法，並以純滾動、靜態毛細與等效圓管模型作基準。結論應區分可直接觀測量與反推參數，並報告模型結構及量測不確定度。",
-      "activity": "撰寫一頁研究提案，選擇一項具體假說（例如間隙幾何或油墨流變對連續轉印的影響），規劃可重複的非臨床實驗、對照條件、影像或流量觀測、數值模型及不確定度分析。",
-      "challenge": "提出至少兩種可互相競爭的機制解釋同一筆跡中斷現象，設計能區分它們的實驗觀測，並說明資料不足時如何限制因果主張與公開模型的適用範圍。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate verifiable research questions with multiple avenues for further investigation, linking ball contact, complex rheology, microscale wetting, and transfer to paper, while defining the evidence and uncertainty.",
+      "prerequisites": "Has research expertise in fluid mechanics, contact and interfacial phenomena, computational modeling, and statistical inference, and can critically assess the scope and limitations of models.",
+      "lesson": "Research could investigate how a non-axisymmetric ball–seat gap, dynamic contact angles, shear-dependent viscosity, and ball microslip jointly determine ink supply and transfer, without requiring the modeling to follow a single path. Complementary approaches could include free-surface computations, coupled fluid–structure contact, thin-film transfer models, or data-driven identification, using pure rolling, static capillarity, and equivalent circular-tube models as benchmarks. Conclusions should distinguish directly observable quantities from inferred parameters and report model-structure and measurement uncertainties.",
+      "activity": "Write a one-page research proposal selecting a specific hypothesis (for example, the effect of gap geometry or ink rheology on continuous transfer) and outlining a reproducible, nonclinical experiment, control conditions, image or flow-rate observations, a numerical model, and an uncertainty analysis.",
+      "challenge": "Propose at least two competing mechanisms that could explain the same handwriting interruption, design experimental observations that could distinguish between them, and explain how to limit causal claims and define the scope of publicly released models when data are insufficient."
     }
   ]
 }

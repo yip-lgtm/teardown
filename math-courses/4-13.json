@@ -1,113 +1,161 @@
 {
   "id": "4-13",
-  "title": "掌太空影像重組",
+  "title": "Reconstructing Space Imagery",
   "equations": [
     {
-      "name": "薄透鏡成像公式",
+      "name": "Thin-Lens Imaging Equation",
       "equation": "1/f = 1/u + 1/v",
       "variables": [
-        {"symbol": "f", "meaning": "集光鏡組等效焦距", "unit": "m"},
-        {"symbol": "u", "meaning": "物距（物體至等效主平面的距離）", "unit": "m"},
-        {"symbol": "v", "meaning": "像距（感測器至等效主平面的距離）", "unit": "m"}
+        {
+          "symbol": "f",
+          "meaning": "Effective Focal Length of the Light-Collecting Lens Assembly",
+          "unit": "m"
+        },
+        {
+          "symbol": "u",
+          "meaning": "Object distance (distance from the object to the effective principal plane)",
+          "unit": "m"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Image distance (distance from the sensor to the effective principal plane)",
+          "unit": "m"
+        }
       ],
-      "assumptions": "以近軸光線及薄透鏡等效模型描述理想成像，距離依實物像的標準符號慣例取正；多片集光鏡組可在一階近似下以等效焦距表示。大視場、厚透鏡、像差、非平面感測器或不符合近軸條件時需使用更完整光學模型；此概念裝置未指定實際焦距或尺寸。",
+      "assumptions": "Describe ideal imaging using paraxial rays and an equivalent thin-lens model, taking distances as positive according to the standard real-object/real-image sign convention; a multi-element light-collecting lens assembly can be represented by an effective focal length in a first-order approximation. More complete optical models are required for a wide field of view, thick lenses, aberrations, a nonplanar sensor, or conditions that do not satisfy the paraxial assumption. This conceptual device does not specify actual focal lengths or dimensions.",
       "workedExample": {
-        "question": "假設一個教學用等效集光鏡的焦距為 0.040 m，遠方景物可視為物距 2.0 m，求理想像距。",
+        "question": "Suppose an equivalent light-collecting lens for a teaching example has a focal length of 0.040 m, and a distant scene can be treated as having an object distance of 2.0 m. Find the ideal image distance.",
         "steps": [
-          "由 1/v = 1/f − 1/u，代入 1/v = 1/0.040 m − 1/2.0 m = 25.0 m⁻¹ − 0.50 m⁻¹ = 24.5 m⁻¹。",
-          "取倒數得 v = 1/24.5 m⁻¹ = 0.0408 m（約 4.08 cm）。"
+          "From 1/v = 1/f − 1/u, substitute to obtain 1/v = 1/0.040 m − 1/2.0 m = 25.0 m⁻¹ − 0.50 m⁻¹ = 24.5 m⁻¹.",
+          "Taking the reciprocal gives v = 1/24.5 m⁻¹ = 0.0408 m (about 4.08 cm)."
         ],
-        "answer": "理想像距約為 0.0408 m；這是自訂示例，不代表題目所述概念裝置的實機參數。"
+        "answer": "The ideal image distance is about 0.0408 m. This is a custom example and does not represent the actual parameters of the conceptual device described."
       }
     },
     {
-      "name": "空間取樣的奈奎斯特條件",
-      "equation": "fₛ ≥ 2 fₘₐₓ；Δx = 1/fₛ",
+      "name": "The Nyquist Condition for Spatial Sampling",
+      "equation": "fₛ ≥ 2 fₘₐₓ;Δx = 1/fₛ",
       "variables": [
-        {"symbol": "fₛ", "meaning": "像素取樣頻率（每公尺取樣數）", "unit": "m⁻¹"},
-        {"symbol": "fₘₐₓ", "meaning": "影像中欲無混疊表示的最高空間頻率", "unit": "m⁻¹"},
-        {"symbol": "Δx", "meaning": "相鄰取樣點間距", "unit": "m"}
+        {
+          "symbol": "fₛ",
+          "meaning": "Pixel sampling frequency (number of samples per meter)",
+          "unit": "m⁻¹"
+        },
+        {
+          "symbol": "fₘₐₓ",
+          "meaning": "Highest spatial frequency to be represented without aliasing in the image",
+          "unit": "m⁻¹"
+        },
+        {
+          "symbol": "Δx",
+          "meaning": "Spacing between adjacent sample points",
+          "unit": "m"
+        }
       ],
-      "assumptions": "假設影像在感測平面上帶限、取樣間距規則且取樣位置已知；奈奎斯特下限只避免理想取樣造成的混疊，不保證鏡頭解析力、對焦、感測器填充率或訊噪比足夠。實際影像重組前可能需光學低通或數位抗混疊處理。",
+      "assumptions": "Assume the image is band-limited on the sensor plane, the sampling interval is uniform, and the sampling locations are known. The Nyquist minimum only prevents aliasing caused by ideal sampling; it does not guarantee sufficient lens resolution, focus, sensor fill factor, or signal-to-noise ratio. Optical low-pass filtering or digital anti-aliasing may be needed before actual image reconstruction.",
       "workedExample": {
-        "question": "某自訂教學影像需表示最高空間頻率 20 m⁻¹，若感測器取樣頻率設為 50 m⁻¹，求像素間距並判斷是否達到奈奎斯特條件。",
+        "question": "A custom instructional image needs to represent a highest spatial frequency of 20 m⁻¹. If the sensor sampling frequency is set to 50 m⁻¹, find the pixel spacing and determine whether the Nyquist condition is met.",
         "steps": [
-          "最低取樣頻率為 2 fₘₐₓ = 2 × 20 m⁻¹ = 40 m⁻¹；實際設定 50 m⁻¹ 大於 40 m⁻¹。",
-          "像素間距 Δx = 1/fₛ = 1/(50 m⁻¹) = 0.020 m。"
+          "The minimum sampling frequency is 2 fₘₐₓ = 2 × 20 m⁻¹ = 40 m⁻¹; the actual setting of 50 m⁻¹ is greater than 40 m⁻¹.",
+          "Pixel spacing Δx = 1/fₛ = 1/(50 m⁻¹) = 0.020 m."
         ],
-        "answer": "像素間距為 0.020 m，且此理想帶限模型下取樣率符合奈奎斯特下限；數值僅為自訂例題。"
+        "answer": "The pixel spacing is 0.020 m, and the sampling rate meets the Nyquist minimum under this ideal band-limited model. The values are for a custom example only."
       }
     },
     {
-      "name": "光子能量與感測光子率",
-      "equation": "Eγ = hc/λ；Ṅ = Pλ/(hc)",
+      "name": "Photon Energy and Sensor Photon Rate",
+      "equation": "Eγ = hc/λ;Ṅ = Pλ/(hc)",
       "variables": [
-        {"symbol": "Eγ", "meaning": "單一光子的能量", "unit": "J"},
-        {"symbol": "h", "meaning": "普朗克常數", "unit": "J·s"},
-        {"symbol": "c", "meaning": "真空光速", "unit": "m·s⁻¹"},
-        {"symbol": "λ", "meaning": "入射光波長", "unit": "m"},
-        {"symbol": "P", "meaning": "抵達感測器的單色光功率", "unit": "W"},
-        {"symbol": "Ṅ", "meaning": "每秒抵達感測器的光子數", "unit": "s⁻¹"}
+        {
+          "symbol": "Eγ",
+          "meaning": "Energy of a single photon",
+          "unit": "J"
+        },
+        {
+          "symbol": "h",
+          "meaning": "Planck's constant",
+          "unit": "J·s"
+        },
+        {
+          "symbol": "c",
+          "meaning": "Speed of light in vacuum",
+          "unit": "m·s⁻¹"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "Wavelength of the incident light",
+          "unit": "m"
+        },
+        {
+          "symbol": "P",
+          "meaning": "Power of the monochromatic light reaching the sensor",
+          "unit": "W"
+        },
+        {
+          "symbol": "Ṅ",
+          "meaning": "Number of photons reaching the sensor per second",
+          "unit": "s⁻¹"
+        }
       ],
-      "assumptions": "光子能量採真空波長的關係；光子率式假設單色光、功率穩定且 P 全部抵達感測面，未計鏡片透過率、感測器量子效率、像素分配、暗電流及光子統計波動。寬頻光需對光譜積分；本式只估算光子供給，不等同感測器輸出的電訊號或影像品質。",
+      "assumptions": "The photon-energy relation uses the vacuum wavelength. The photon-rate equation assumes monochromatic light, constant power, and that all of P reaches the sensing surface; it does not account for lens transmittance, sensor quantum efficiency, pixel allocation, dark current, or photon statistical fluctuations. Broadband light requires integration over the spectrum. This equation estimates only the photon supply; it is not equivalent to the sensor's electrical output or image quality.",
       "workedExample": {
-        "question": "假設教學用單色入射光波長 λ = 6.0×10⁻⁷ m，抵達感測器的光功率 P = 2.0×10⁻⁹ W。使用 h = 6.63×10⁻³⁴ J·s、c = 3.00×10⁸ m·s⁻¹，求光子能量與光子率。",
+        "question": "Suppose the wavelength of monochromatic incident light in a teaching example is λ = 6.0×10⁻⁷ m, and the light power reaching the sensor is P = 2.0×10⁻⁹ W. Using h = 6.63×10⁻³⁴ J·s and c = 3.00×10⁸ m·s⁻¹, find the photon energy and photon rate.",
         "steps": [
-          "Eγ = hc/λ = (6.63×10⁻³⁴ J·s)(3.00×10⁸ m·s⁻¹)/(6.0×10⁻⁷ m) = 3.315×10⁻¹⁹ J。",
-          "Ṅ = P/Eγ = (2.0×10⁻⁹ J·s⁻¹)/(3.315×10⁻¹⁹ J) = 6.03×10⁹ s⁻¹（約三位有效數字）。"
+          "Eγ = hc/λ = (6.63×10⁻³⁴ J·s)(3.00×10⁸ m·s⁻¹)/(6.0×10⁻⁷ m) = 3.315×10⁻¹⁹ J.",
+          "Ṅ = P/Eγ = (2.0×10⁻⁹ J·s⁻¹)/(3.315×10⁻¹⁹ J) = 6.03×10⁹ s⁻¹ (about three significant figures)."
         ],
-        "answer": "單一光子能量約 3.32×10⁻¹⁹ J，理想抵達光子率約 6.03×10⁹ s⁻¹；皆為自訂示例，不代表特定裝置效能。"
+        "answer": "The energy of a single photon is about 3.32×10⁻¹⁹ J, and the ideal photon rate reaching the sensor is about 6.03×10⁹ s⁻¹. Both are custom examples and do not represent the performance of any specific device."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能依序指出前端集光鏡組、星像感測器、影像暫存模組、處理核心、微型顯示光源、導光通道與出光面的工作，並區分光和資料。",
-      "prerequisites": "能觀察光照物體後進入眼睛，並能按先後順序描述日常事件。",
-      "lesson": "把裝置想成先用鏡組收集場景光，再由感測器把光變成像素資料。資料可暫存在記憶模組，交給處理核心整理後，再控制光源把影像送往出光面。外殼支撐零件，但不負責重組影像；顯示光也不能替代前端擷取。",
-      "activity": "用手電筒照向一張圖卡，讓學生以箭頭卡片排出「圖卡反射光—集光鏡組—感測器—暫存—處理—光源—導光—出光面」的流程，並將光路卡與資料流程卡分色。",
-      "challenge": "拿走暫存模組卡後，指出哪兩個環節之間失去明確暫存，並說明為什麼顯示光源不能自己知道原場景長什麼樣。"
+      "level": "Elementary School",
+      "objective": "Can identify in sequence the functions of the front-end light-collecting lens assembly, star-image sensor, image buffer module, processing core, miniature display light source, light guide channel, and output surface, and distinguish light from data.",
+      "prerequisites": "Can observe that light enters the eye after illuminating an object, and describe everyday events in chronological order.",
+      "lesson": "Think of the device as first using a lens assembly to collect light from a scene, then using a sensor to convert the light into pixel data. The data can be temporarily stored in a memory module and passed to a processing core for organization. The core then controls a light source to send the image to the output surface. The housing supports the components but does not reconstruct the image; display light cannot replace front-end capture.",
+      "activity": "Shine a flashlight at a picture card. Have students arrange arrow cards to show the sequence “light reflected from the picture card—light-collecting lens assembly—sensor—buffering—processing—light source—light guiding—output surface,” using different colors for light-path cards and data-flow cards.",
+      "challenge": "Remove the buffer-module card. Identify which two stages no longer have explicit temporary storage between them, and explain why the display light source cannot know what the original scene looked like on its own."
     },
     {
-      "level": "國中",
-      "objective": "能以比例與單位解讀理想薄透鏡成像和取樣間距，並說明感測資料品質如何影響後續重組。",
-      "prerequisites": "具備長度、倒數、比例、基本光路和以表格記錄觀察值的能力。",
-      "lesson": "以 1/f = 1/u + 1/v 探討物距、焦距與像距如何互相限制，代入距離時先統一使用公尺。再以 Δx = 1/fₛ 認識取樣越密，感測平面上相鄰像素越近。這些是理想模型，處理核心只能整理已擷取的資料，不能補回完全未記錄的場景資訊。",
-      "activity": "使用自訂焦距與物距計算像距，另以不同取樣間距掃描條紋圖卡，將細條紋是否混疊的觀察記入表格。",
-      "challenge": "若空間取樣率為 30 m⁻¹，計算像素間距，並判斷能否依奈奎斯特下限表示最高空間頻率 18 m⁻¹；用一句話指出模型未涵蓋的鏡頭因素。"
+      "level": "Middle School",
+      "objective": "Can interpret ideal thin-lens imaging and sampling intervals using ratios and units, and explain how sensor data quality affects subsequent reconstruction.",
+      "prerequisites": "Can work with lengths, reciprocals, ratios, basic ray paths, and recording observations in tables.",
+      "lesson": "Use 1/f = 1/u + 1/v to explore how object distance, focal length, and image distance constrain one another, first expressing all distances in meters. Then use Δx = 1/fₛ to understand that denser sampling means smaller spacing between adjacent pixels on the sensor plane. These are ideal models: the processing core can only organize captured data and cannot restore scene information that was never recorded.",
+      "activity": "Calculate image distance using custom focal-length and object-distance values. Also scan a striped picture card at different sampling intervals and record in a table whether the fine stripes appear aliased.",
+      "challenge": "If the spatial sampling rate is 30 m⁻¹, calculate the pixel spacing and determine whether the Nyquist minimum allows a highest spatial frequency of 18 m⁻¹ to be represented. In one sentence, identify a lens factor not covered by the model."
     },
     {
-      "level": "高中",
-      "objective": "能代數操作薄透鏡與奈奎斯特關係，繪製變數圖表，並由入射功率與波長估算理想光子率。",
-      "prerequisites": "熟悉代數移項、科學記號、倒數函數、基本波長概念與 SI 單位換算。",
-      "lesson": "將薄透鏡公式整理成 v = fu/(u−f)，並以圖表檢視物距改變時像距的非線性變化。空間取樣要比較 fₛ 與 2fₘₐₓ，而光子能量 Eγ = hc/λ 說明波長不同時每個光子的能量不同。由 Ṅ = P/Eγ 可估算理想入射光子數率，但這不等於感測器轉換出的電子數。",
-      "activity": "以試算表繪出自訂物距範圍的像距曲線，並用兩組波長與功率代入光子率式，檢查量綱及有效數字。",
-      "challenge": "設計一個自訂的最高空間頻率和取樣率例子，畫出可能混疊的示意圖；再列出量子效率或雜訊等至少一項為何會使理想光子率不足以預測影像品質。"
+      "level": "High School",
+      "objective": "Can perform algebraic operations with thin-lens and Nyquist relations, plot variable relationships, and estimate the ideal photon rate from incident power and wavelength.",
+      "prerequisites": "Familiarity with rearranging algebraic equations, scientific notation, reciprocal functions, basic concepts of wavelength, and SI unit conversions.",
+      "lesson": "Rearrange the thin-lens equation as v = fu/(u−f), and use a graph to examine the nonlinear change in image distance as object distance varies. For spatial sampling, compare fₛ with 2fₘₐₓ; photon energy Eγ = hc/λ shows that the energy per photon varies with wavelength. The ideal incident photon rate can be estimated using Ṅ = P/Eγ, but this is not equivalent to the number of electrons converted by the sensor.",
+      "activity": "Use a spreadsheet to plot the image-distance curve over a custom range of object distances. Substitute two sets of wavelength and power values into the photon-rate equation, and check the units and significant figures.",
+      "challenge": "Create a custom example with a highest spatial frequency and sampling rate, and draw a diagram illustrating possible aliasing. Then list at least one reason, such as quantum efficiency or noise, why the ideal photon rate alone is insufficient to predict image quality."
     },
     {
-      "level": "大學",
-      "objective": "能以向量光線及成像平面描述擷取光路，並建立涵蓋感測取樣、暫存、處理及顯示的工程模型。",
-      "prerequisites": "具備微積分、向量、幾何光學、訊號取樣及程式化資料分析基礎。",
-      "lesson": "以近軸光線矩陣或等效薄透鏡模型分析集光鏡組到感測器的成像，並明確標示物距、像距與座標方向。把感測器輸出視為離散訊號，利用取樣條件及必要的抗混疊處理連結到校正、拼接與立體資訊重組。再將資料流與光路分開建模：處理核心傳送控制資料，光源發出的顯示光才沿導光通道到達出光面。",
-      "activity": "用自訂參數撰寫小型程式，生成連續影像、取樣成像並比較混疊；另繪製資料流程圖及光線示意圖，標出每一段的輸入、輸出與假設。",
-      "challenge": "對一個合成影像資料集比較不同取樣頻率下的重建誤差，並說明幾何光學模型、離散取樣模型與實際光電轉換模型各自忽略了什麼。"
+      "level": "University",
+      "objective": "Can describe the light-capture path using vector rays and an imaging plane, and develop an engineering model covering sensor sampling, buffering, processing, and display.",
+      "prerequisites": "Background in calculus, vectors, geometric optics, signal sampling, and computational data analysis.",
+      "lesson": "Analyze imaging from the light-collecting lens assembly to the sensor using a paraxial ray matrix or equivalent thin-lens model, clearly indicating object distance, image distance, and coordinate directions. Treat the sensor output as a discrete signal, and connect sampling conditions and any necessary anti-aliasing processing to calibration, stitching, and reconstruction of stereoscopic information. Model the data flow separately from the light path: the processing core transmits control data, while display light emitted by the light source travels through the light guide channel to the output surface.",
+      "activity": "Write a small program using custom parameters to generate a continuous image, sample it, and compare aliasing. Also draw a data-flow diagram and a ray-path diagram, indicating the input, output, and assumptions for each stage.",
+      "challenge": "Compare reconstruction errors at different sampling frequencies for a synthetic image dataset, and explain what is omitted by each of the geometric-optics model, discrete-sampling model, and actual optoelectronic conversion model."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次量、數值方法與系統辨識分析影像擷取—重組—呈像鏈的誤差傳遞和可觀測性。",
-      "prerequisites": "具備傅立葉分析、線性系統、數值計算、機率統計及實驗資料處理經驗。",
-      "lesson": "以 u/f、v/f 等無因次比值比較成像幾何，並用空間頻率相對於取樣奈奎斯特頻率的位置描述混疊風險。把感測、暫存、校正與顯示表示為串接的離散系統，使用數值實驗追蹤模糊、量化和延遲如何傳遞至最終影像。系統辨識須區分可由輸入輸出資料估計的參數與無法由此概念模型確認的實機規格。",
-      "activity": "建立可重現的合成光學—取樣—重組流程，使用掃描頻率或校正圖樣估計系統響應，並對不同雜訊與參數擾動進行敏感度分析。",
-      "challenge": "提出能區分鏡頭模糊與數位混疊的辨識實驗，說明控制變因、估計量、數值方法的收斂檢查，以及參數不可辨識時應如何限定結論。"
+      "level": "Graduate School",
+      "objective": "Can use dimensionless quantities, numerical methods, and system identification to analyze error propagation and observability in the image capture–reconstruction–presentation chain.",
+      "prerequisites": "Experience with Fourier analysis, linear systems, numerical computation, probability and statistics, and experimental data processing.",
+      "lesson": "Use dimensionless ratios such as u/f and v/f to compare imaging geometry, and describe aliasing risk by locating spatial frequencies relative to the sampling Nyquist frequency. Represent sensing, buffering, calibration, and display as a cascade of discrete systems, and use numerical experiments to track how blur, quantization, and delay propagate to the final image. System identification must distinguish parameters estimable from input-output data from actual device specifications that cannot be confirmed by this conceptual model.",
+      "activity": "Build a reproducible synthetic optics–sampling–reconstruction pipeline, estimate system response using frequency sweeps or calibration patterns, and perform sensitivity analysis under different noise levels and parameter perturbations.",
+      "challenge": "Propose an identification experiment that distinguishes lens blur from digital aliasing. Explain the controlled variables, estimators, convergence checks for the numerical method, and how conclusions should be qualified when parameters are unidentifiable."
     },
     {
-      "level": "博士",
-      "objective": "能形成具可檢驗性的影像鏈研究問題，透過實驗驗證與不確定度分析評估模型，而不把概念裝置敘述誤當成實機事實。",
-      "prerequisites": "具備光學成像、計算影像、實驗設計與不確定度傳播的進階知識，並能批判評讀模型假設。",
-      "lesson": "從集光鏡組、感測器、暫存與處理核心到顯示光路，選定可量測的子系統並明訂模型邊界；例如檢驗取樣條件是否足以預測某一重建誤差指標。以校準資料和獨立驗證資料比較解析模型與數值模型，並量化波長、光功率、焦距、對準及感測噪聲等不確定度對結論的影響。可延伸的研究方向包括抗混疊重建、光學與數位校正協同設計、低光子數影像處理或立體資訊可信度；這些是開放方向，不是唯一研究路徑，也不構成題名裝置已存在的證據。",
-      "activity": "設計一份小型研究計畫，明確寫出假說、參照標準、重複量測、誤差預算、模型比較及可否證條件；以模擬資料先做敏感度和不確定度傳播，再提出可行的實驗驗證方案。",
-      "challenge": "選擇一個可延伸方向，提出足以推翻初始假說的觀察結果，說明如何處理系統偏差、隨機不確定度及模型失配，並在結論中區分概念性示範與可驗證的實驗發現。"
+      "level": "Doctoral Level",
+      "objective": "Develop testable research questions about imaging systems, evaluate models through experimental validation and uncertainty analysis, and avoid mistaking descriptions of conceptual devices for facts about actual hardware.",
+      "prerequisites": "Advanced knowledge of optical imaging, computational imaging, experimental design, and uncertainty propagation, with the ability to critically assess model assumptions.",
+      "lesson": "Select a measurable subsystem—from the lens assembly, sensor, buffering and processing core to the display optics—and clearly define the model boundaries; for example, test whether the sampling conditions are sufficient to predict a particular reconstruction-error metric. Compare analytical and numerical models using calibration data and independent validation data, and quantify how uncertainties in wavelength, optical power, focal length, alignment, and sensor noise affect the conclusions. Potential research directions include anti-aliasing reconstruction, co-design of optical and digital correction, low-photon-count image processing, and the reliability of stereoscopic information. These are open-ended directions, not the only research paths, and do not constitute evidence that the device named in the title exists.",
+      "activity": "Design a small-scale research plan that explicitly states the hypothesis, reference standard, repeated measurements, error budget, model comparison, and falsifiable criteria. Use simulated data to first conduct sensitivity analysis and uncertainty propagation, then propose a feasible experimental validation plan.",
+      "challenge": "Choose one potential research direction and propose an observation that would be sufficient to overturn the initial hypothesis. Explain how to address systematic bias, random uncertainty, and model mismatch, and distinguish conceptual demonstrations from experimentally verifiable findings in the conclusion."
     }
   ]
 }

@@ -1,112 +1,156 @@
 {
   "id": "6-1",
-  "title": "坦克車",
+  "title": "Tank",
   "equations": [
     {
-      "name": "平均接地壓力模型",
+      "name": "Average Ground Pressure Model",
       "equation": "p = N / A",
       "variables": [
-        { "symbol": "p", "meaning": "接觸面上的平均壓力", "unit": "Pa" },
-        { "symbol": "N", "meaning": "地面對載具的總法向支持力；靜止水平地面近似等於重量", "unit": "N" },
-        { "symbol": "A", "meaning": "左右履帶與地面有效接觸面積總和", "unit": "m²" }
+        {
+          "symbol": "p",
+          "meaning": "Average pressure over the contact area",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "N",
+          "meaning": "Total normal support force exerted by the ground on the vehicle; on level ground at rest, it is approximately equal to the vehicle's weight",
+          "unit": "N"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Total effective contact area of the left and right tracks with the ground",
+          "unit": "m²"
+        }
       ],
-      "assumptions": "假設水平地面、載具近似靜止、兩側接地負載可用平均值代表，且以名義接觸面積均勻分攤支持力。遇到地面不平、履帶接地不完整、加速造成載重轉移或土壤下陷時，局部壓力不均，不能把此平均值當作局部壓力或通行能力指標。",
+      "assumptions": "Assume level ground, a nearly stationary vehicle, that the ground load on each side can be represented by an average, and that the support force is distributed uniformly over the nominal contact area. On uneven ground, when track contact is incomplete, during load transfer caused by acceleration, or when the soil settles, local pressure is uneven. This average value must not be treated as a measure of local pressure or mobility.",
       "workedExample": {
-        "question": "某抽象載具模型的總法向支持力為 12,000 N，兩側履帶接觸面積合計為 3.0 m²，求平均接地壓力。",
+        "question": "An abstract vehicle model has a total normal support force of 12,000 N and a combined contact area of 3.0 m² for its two tracks. Find the average ground pressure.",
         "steps": [
-          "套用 p = N / A，代入 p = 12,000 N / 3.0 m²。",
-          "計算 12,000 ÷ 3.0 = 4,000，單位 N/m² 等於 Pa。"
+          "Apply p = N / A, substituting p = 12,000 N / 3.0 m².",
+          "Calculate 12,000 ÷ 3.0 = 4,000; the unit N/m² is equivalent to Pa."
         ],
-        "answer": "平均接地壓力為 4,000 Pa（4.0 kPa）。這組數值只供練習，不代表任何實車。"
+        "answer": "The average ground pressure is 4,000 Pa (4.0 kPa). These values are for practice only and do not represent any actual vehicle."
       }
     },
     {
-      "name": "差速履帶平面運動學",
-      "equation": "v = (v_R + v_L) / 2；ω = (v_R − v_L) / b",
+      "name": "Planar Kinematics of Differential Tracks",
+      "equation": "v = (v_R + v_L) / 2;ω = (v_R − v_L) / b",
       "variables": [
-        { "symbol": "v", "meaning": "載具中心沿前進方向的速度", "unit": "m/s" },
-        { "symbol": "v_R", "meaning": "右側履帶的等效縱向速度", "unit": "m/s" },
-        { "symbol": "v_L", "meaning": "左側履帶的等效縱向速度", "unit": "m/s" },
-        { "symbol": "ω", "meaning": "載具中心的平面偏航角速度；正負號依座標約定", "unit": "rad/s" },
-        { "symbol": "b", "meaning": "左右履帶接地中心線間距", "unit": "m" }
+        {
+          "symbol": "v",
+          "meaning": "Velocity of the vehicle center in the forward direction",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v_R",
+          "meaning": "Equivalent longitudinal velocity of the right track",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v_L",
+          "meaning": "Equivalent longitudinal velocity of the left track",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Planar yaw angular velocity of the vehicle center; the sign depends on the coordinate convention",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "b",
+          "meaning": "Distance between the centerlines of the left and right tracks",
+          "unit": "m"
+        }
       ],
-      "assumptions": "這是剛體平面差速模型：假設左右履帶速度可視為接地縱向速度、兩側間距固定，且履帶與地面沒有側向滑動；將履帶接觸簡化為兩條等效運動線。鬆軟或滑動地面、轉向時履帶側滑、地形起伏及有限履帶接觸區都會使實際運動偏離模型。",
+      "assumptions": "This is a rigid-body planar differential-drive model. It assumes that the track velocities can be treated as longitudinal ground-contact velocities, the spacing between the tracks is fixed, and there is no lateral slipping between the tracks and the ground. Track contact is simplified as two equivalent lines of motion. Actual motion may deviate from the model on soft or slippery ground, when the tracks skid sideways during turning, over uneven terrain, and because the tracks have a finite contact area.",
       "workedExample": {
-        "question": "抽象模型的左右履帶等效速度分別為 v_R = 1.2 m/s、v_L = 0.8 m/s，履帶中心線間距 b = 2.0 m，求中心前進速度與偏航角速度。",
+        "question": "In an abstract model, the equivalent velocities of the left and right tracks are v_R = 1.2 m/s and v_L = 0.8 m/s, respectively, and the track centerline spacing is b = 2.0 m. Find the center's forward velocity and yaw angular velocity.",
         "steps": [
-          "中心速度 v = (1.2 + 0.8) / 2 = 1.0 m/s。",
-          "偏航角速度 ω = (1.2 − 0.8) / 2.0 = 0.20 rad/s；此處右側較快，轉向方向依採用的座標正方向判定。"
+          "Center velocity v = (1.2 + 0.8) / 2 = 1.0 m/s.",
+          "Yaw angular velocity ω = (1.2 − 0.8) / 2.0 = 0.20 rad/s; the right side is faster here, and the turning direction depends on the chosen positive coordinate direction."
         ],
-        "answer": "中心前進速度為 1.0 m/s，偏航角速度大小為 0.20 rad/s。數值為自訂教學例，不代表實車性能。"
+        "answer": "The center's forward velocity is 1.0 m/s, and the magnitude of the yaw angular velocity is 0.20 rad/s. These are invented teaching-example values and do not represent actual vehicle performance."
       }
     },
     {
-      "name": "履帶—地面切向作用的功率關係",
+      "name": "Power Relationship for Tangential Track–Ground Interaction",
       "equation": "P = F_t v",
       "variables": [
-        { "symbol": "P", "meaning": "接地切向作用所對應的瞬時機械功率", "unit": "W" },
-        { "symbol": "F_t", "meaning": "沿行進方向的合切向力", "unit": "N" },
-        { "symbol": "v", "meaning": "作用點沿力方向的平移速度；簡化時取載具中心速度", "unit": "m/s" }
+        {
+          "symbol": "P",
+          "meaning": "Instantaneous mechanical power associated with tangential ground contact",
+          "unit": "W"
+        },
+        {
+          "symbol": "F_t",
+          "meaning": "Net tangential force along the direction of travel",
+          "unit": "N"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Translational velocity of the point of application in the direction of the force; for a simplified model, use the vehicle center's velocity",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "假設力與速度方向一致，且以單一合力及代表性平移速度描述平移功率；若方向不同，應使用向量內積 P = F⃗·v⃗。此式只描述力學功率傳遞，不等同動力艙輸入功率；傳動損失、轉動部件、履帶變形、滑移與地面耗散需另行建模。",
+      "assumptions": "Assume that the force and velocity point in the same direction, and describe translational power using a single resultant force and a representative translational velocity. If their directions differ, use the vector dot product P = F⃗·v⃗. This equation describes the transfer of mechanical power; it is not the same as input power to the powertrain. Transmission losses, rotating components, track deformation, slip, and ground dissipation must be modeled separately.",
       "workedExample": {
-        "question": "教學假例中，地面對履帶的合切向力為 600 N，載具沿同方向以 0.50 m/s 移動，求此平移作用對應的功率。",
+        "question": "In a hypothetical teaching example, the net tangential force exerted by the ground on the tracks is 600 N, and the vehicle moves in the same direction at 0.50 m/s. Find the power associated with this translational interaction.",
         "steps": [
-          "依 P = F_t v 代入 P = 600 N × 0.50 m/s。",
-          "相乘得 300 N·m/s，而 1 N·m/s = 1 W。"
+          "Substitute into P = F_t v: P = 600 N × 0.50 m/s.",
+          "Multiplication gives 300 N·m/s, and 1 N·m/s = 1 W."
         ],
-        "answer": "平移作用對應的機械功率為 300 W；此為自訂練習數值，不是特定設備規格。"
+        "answer": "The mechanical power associated with the translational interaction is 300 W. This is an invented practice value, not a specification for any particular equipment."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能指出車體主艙、左右履帶、動力與傳動艙示意、支承懸吊、乘員艙、感測罩及操控介面，並用生活化語言說明各自的概念功能。",
-      "prerequisites": "具備觀察物件外形、比較大小與辨認前後左右的能力即可。",
-      "lesson": "把履帶想成兩條較寬的連續接地帶，觀察它們如何支撐車體並與地面接觸。動力與傳動艙在模型中只表示作用傳遞的區域，履帶和地面互相作用才使載具移動。感測罩代表取得環境資訊，操控介面代表輸入一般移動意圖；車體與乘員艙則呈現承載及隔離概念。",
-      "activity": "用紙片或積木模型標出車體、兩側履帶和感測罩，再用箭頭依序畫出「作用傳遞—履帶接地—地面反力—車體移動」的概念路徑。",
-      "challenge": "說明如果履帶沒有和地面形成足夠接觸，為什麼即使模型中仍畫有動力艙，車體也不一定能有效前進。"
+      "level": "Elementary School",
+      "objective": "Can identify the main hull, left and right tracks, the power and transmission compartment in a diagram, support suspension, crew compartment, sensor cover, and control interface, and describe the conceptual function of each in everyday language.",
+      "prerequisites": "Can observe the shape of objects, compare sizes, and identify front, back, left, and right.",
+      "lesson": "Think of the tracks as two wide, continuous bands in contact with the ground, and observe how they support the hull and contact the ground. In the model, the power and transmission compartment represents the area where actions are transferred; interaction between the tracks and the ground is what moves the vehicle. The sensor cover represents gathering information about the surroundings, while the control interface represents inputting a general movement intention. The hull and crew compartment illustrate the concepts of carrying a load and providing separation.",
+      "activity": "Use paper cutouts or building blocks to mark the hull, the two tracks, and the sensor cover. Then use arrows to draw the conceptual sequence: “transfer of action—track-ground contact—ground reaction—vehicle movement.”",
+      "challenge": "Explain why the hull might not move forward effectively even if the model still shows a power compartment, when the tracks do not make sufficient contact with the ground."
     },
     {
-      "level": "國中",
-      "objective": "能用接觸面積與平均壓力的比例關係，以及左右履帶速度差，解釋接地支承與轉向的基本因果。",
-      "prerequisites": "理解力、面積、速度及簡單比例，並能辨認 N、m²、m/s 等單位。",
-      "lesson": "將總支持力平均分配到履帶接地面積，可用 p = N / A 描述平均接地壓力；在力相同時，接觸面積增大會使平均壓力降低。當左右履帶速度相同，差速模型預測直行；兩側速度不同則產生偏航角速度，差值越大時模型中的轉向角速度越大。學會代入前要先分清這些是平均或理想化模型，而非不平地面上的每一點實際狀態。",
-      "activity": "以自訂支持力和接觸面積各做兩組計算，比較壓力；再固定 b，代入兩組左右履帶速度，計算 v 與 ω 並用箭頭示意轉向。",
-      "challenge": "若左右履帶速度相等，使用公式說明 ω 為何是零；再舉出一種實際地面狀況，說明即使公式預測直行仍可能偏離。"
+      "level": "Middle School",
+      "objective": "Can use the proportional relationship between contact area and average pressure, and the speed difference between the left and right tracks, to explain the basic cause-and-effect relationships behind ground support and turning.",
+      "prerequisites": "Understands force, area, speed, and simple proportions, and can identify units such as N, m², and m/s.",
+      "lesson": "The average ground pressure can be described by p = N / A, which represents the total support force distributed over the track contact area; for a given force, increasing the contact area lowers the average pressure. When the left and right track speeds are equal, the differential-drive model predicts straight-line motion. Different speeds on the two sides produce a yaw angular velocity, and a larger speed difference gives a greater turning angular velocity in the model. Before substituting values, recognize that these are average or idealized models, not descriptions of the actual state at every point on uneven ground.",
+      "activity": "Perform two calculations using made-up values for support force and contact area, and compare the pressures. Then, with b fixed, substitute two sets of left and right track speeds, calculate v and ω, and use arrows to illustrate the turn.",
+      "challenge": "If the left and right track speeds are equal, use the formula to explain why ω is zero. Then give one example of a real ground condition that could still cause the vehicle to deviate even when the formula predicts straight-line motion."
     },
     {
-      "level": "高中",
-      "objective": "能整理三個模型的變數、單位與適用條件，並用代數、比例及圖表分析接地壓力、差速運動和切向功率。",
-      "prerequisites": "能解一元代數式、處理比值與線性關係，並熟悉牛頓、帕斯卡、瓦特及速度單位。",
-      "lesson": "平均接地壓力對支持力呈正比、對接觸面積呈反比，可用 p 對 A 或 N 的圖表檢視比例。差速運動學把左右履帶速度的平均值連到中心速度，把速度差除以間距連到偏航角速度；先約定座標正方向，才能一致解讀正負號。平移功率 P = F_t v 表示同方向力與速度的乘積，應與動力來源輸入功率區分。",
-      "activity": "製作一張變數表並用試算表繪製接地壓力對接觸面積的曲線；再改變 v_R 而固定 v_L、b，繪出 v 與 ω 的變化並檢查單位。",
-      "challenge": "給定 P 和 v，將功率式重排求 F_t，說明當速度趨近零時為何不能僅憑此模型推論可用推力無限增大。"
+      "level": "High School",
+      "objective": "Can organize the variables, units, and applicability conditions of the three models, and use algebra, proportions, and graphs to analyze ground pressure, differential-drive motion, and tangential power.",
+      "prerequisites": "Can solve single-variable algebraic equations and work with ratios and linear relationships, and is familiar with newtons, pascals, watts, and units of speed.",
+      "lesson": "Average ground pressure is directly proportional to support force and inversely proportional to contact area; graphs of p against A or N can be used to examine these relationships. Differential-drive kinematics relates the average of the left and right track speeds to the center velocity, and the speed difference divided by the track spacing to the yaw angular velocity. Define the positive coordinate direction first to interpret the signs consistently. Translational power P = F_t v is the product of force and velocity in the same direction and should be distinguished from the input power supplied by the power source.",
+      "activity": "Create a table of variables and use a spreadsheet to plot ground pressure against contact area. Then vary v_R while keeping v_L and b fixed, plot the changes in v and ω, and check the units.",
+      "challenge": "Given P and v, rearrange the power equation to solve for F_t. Explain why, as the speed approaches zero, this model alone cannot imply that the available tractive force increases without limit."
     },
     {
-      "level": "大學",
-      "objective": "能以向量、自由體圖及簡化微分方程連結履帶接地、車體平面運動與能量傳遞，並清楚區隔運動學與動力學。",
-      "prerequisites": "熟悉牛頓定律、向量分解、功率定義及微積分入門。",
-      "lesson": "以自由體圖區分法向支持力、重力與接地切向力，並指出總切向力依牛頓第二定律改變車體動量。差速公式描述幾何運動學，若要預測加速度，還須加入質量、阻力、接地力上限及傳動損失等模型。對非共線力與速度，平移功率應寫為 P = F⃗·v⃗；轉動及履帶變形的功率項則需另外考慮。",
-      "activity": "建立低速平面自由體圖，先以理想無側滑差速式算速度，再用 ΣF = ma 與 Στ = Iα 的符號式列出缺少的動力學參數，標記哪些資料未由安全示意模型提供。",
-      "challenge": "提出一個由水平硬地改為鬆軟地面時模型失效的案例，指出接觸壓力分布、滑移或地面變形中至少兩項需如何擴充或量測。"
+      "level": "University",
+      "objective": "Can connect track-ground contact, planar vehicle motion, and energy transfer using vectors, free-body diagrams, and simplified differential equations, while clearly distinguishing kinematics from dynamics.",
+      "prerequisites": "Familiar with Newton's laws, vector decomposition, the definition of power, and introductory calculus.",
+      "lesson": "Use a free-body diagram to distinguish normal support force, gravity, and tangential ground force, and note that the net tangential force changes the vehicle's momentum according to Newton's second law. The differential-drive equations describe geometric kinematics; predicting acceleration also requires models of mass, resistance, ground-contact force limits, and transmission losses. For non-collinear force and velocity, translational power should be written as P = F⃗·v⃗. Power terms for rotation and track deformation must also be considered separately.",
+      "activity": "Construct a low-speed planar free-body diagram. First use the ideal no-side-slip differential-drive equations to calculate velocity, then use the symbolic equations ΣF = ma and Στ = Iα to list the missing dynamic parameters. Mark which data are not provided by the safety-oriented illustrative model.",
+      "challenge": "Propose a case where the model fails when changing from level, hard ground to soft ground. Identify at least two of the following that would need to be expanded in the model or measured: contact pressure distribution, slip, or ground deformation."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法及系統辨識，檢驗簡化履帶載具模型對地面條件和量測誤差的敏感性。",
-      "prerequisites": "具備剛體動力學、常微分方程、基本數值計算及實驗資料處理能力。",
-      "lesson": "可選擇速度尺度、履帶間距及代表性接地力，建立無因次速度比、幾何比或功率尺度，辨認不同尺寸系統可比較的量。以含滑移修正的候選模型擬合感測器記錄的履帶速度、車體速度與偏航率，並用殘差及交叉驗證檢查是否比理想差速式更合適。數值模型須公開接觸假設、步長敏感性和參數不可辨識的限制；此研究仍是一般地面移動力學，不涉及武器功能。",
-      "activity": "使用模擬或桌上安全小車的非敏感資料，建立理想差速基線與一個含滑移係數的替代模型，改變無因次滑移量並比較速度預測誤差。",
-      "challenge": "設計一組可區分「速度感測偏差」與「履帶—地面滑移」的量測方案，指出所需同步量、參數辨識方法及避免過度擬合的驗證資料。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to assess how sensitive a simplified tracked-vehicle model is to ground conditions and measurement errors.",
+      "prerequisites": "Has a background in rigid-body dynamics, ordinary differential equations, basic numerical computation, and experimental data processing.",
+      "lesson": "Select characteristic scales for velocity, track spacing, and representative ground-contact force to establish dimensionless velocity ratios, geometric ratios, or power scales, and identify quantities that can be compared across systems of different sizes. Fit a candidate model with a slip correction to track-speed, vehicle-speed, and yaw-rate sensor records, and use residuals and cross-validation to check whether it is more suitable than the ideal differential-drive equation. The numerical model must state its contact assumptions, sensitivity to step size, and limitations due to parameter non-identifiability. This research remains within general ground-vehicle dynamics and does not involve weapon functions.",
+      "activity": "Using non-sensitive data from a simulation or a safe tabletop vehicle, build an ideal differential-drive baseline and an alternative model with a slip coefficient. Vary the dimensionless slip and compare the velocity prediction errors.",
+      "challenge": "Design a measurement scheme that can distinguish between “speed-sensor bias” and “track–ground slip.” Specify the required synchronized measurements, parameter-identification method, and validation data to prevent overfitting."
     },
     {
-      "level": "博士",
-      "objective": "能提出可檢驗的履帶—地面耦合或感知—移動系統研究問題，建立多尺度模型並以實驗、統計不確定度及可重現分析驗證結論。",
-      "prerequisites": "具備進階非線性系統、實驗設計、參數估計及研究倫理與安全實作知識；研究方向可依興趣調整。",
-      "lesson": "可延伸探討非均勻地基上的壓力場如何與沉陷、滑移共同影響中心運動，或研究感測回饋延遲如何改變一般移動控制的穩定性；這些是可選研究方向，不是唯一學習路徑。建立模型時可耦合接觸力學、剛體運動及感測噪聲，並明確列出可觀測量與不可辨識參數。驗證應以安全、非武器化平台或受控模擬進行，報告重複試驗、校正、置信區間及模型失效邊界。",
-      "activity": "撰寫一頁研究計畫，從履帶接地壓力、差速運動學或狀態回饋中選定問題，預先列出假設、控制變因、感測配置、數值求解策略與不確定度傳播方法。",
-      "challenge": "提出可否證的研究假設，設計能與至少一個競爭模型區分的實驗，並說明樣本數或重複量測如何支持不確定度估計及結果可重現性。"
+      "level": "Doctoral Level",
+      "objective": "Formulate testable research questions about track–ground coupling or perception–mobility systems, develop multiscale models, and validate conclusions through experiments, statistical uncertainty analysis, and reproducible analyses.",
+      "prerequisites": "Demonstrate advanced knowledge of nonlinear systems, experimental design, parameter estimation, and research ethics and safety practices; the research direction may be tailored to individual interests.",
+      "lesson": "Possible research directions include investigating how pressure fields on nonuniform terrain interact with sinkage and slip to affect the motion of the center of mass, or how sensor-feedback delays alter the stability of general mobility control. These are optional research directions, not the only learning path. Models may couple contact mechanics, rigid-body motion, and sensor noise, while explicitly identifying observable quantities and unidentifiable parameters. Validation should use safe, non-weaponized platforms or controlled simulations, and report repeated trials, calibration, confidence intervals, and the boundaries of model validity.",
+      "activity": "Write a one-page research proposal that selects a problem involving track-ground contact pressure, differential-drive kinematics, or state feedback, and specifies in advance the assumptions, control variables, sensor configuration, numerical solution strategy, and uncertainty-propagation method.",
+      "challenge": "Propose a falsifiable research hypothesis, design an experiment that can distinguish it from at least one competing model, and explain how the sample size or repeated measurements will support uncertainty estimation and reproducibility of the results."
     }
   ]
 }

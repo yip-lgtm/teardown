@@ -1,15 +1,15 @@
 {
   "id": "9-15",
   "chapter": 9,
-  "chapterTitle": "變形機械",
-  "name": "混合動力車",
-  "detail": "以一輛概念化前置引擎、前輪驅動的油電混合乘用車為教學剖面，車身以半透明／局部剖開方式展示八個功能模組。清楚呈現汽油引擎、發電與驅動共用的電動機、電池、功率控制器、燃油箱、前輪、制動回生路徑及車輪機械連接；不呈現未指定車款的外觀細節。零件依功能分色，拆解時沿不同方向錯開但保持原裝配相對位置可辨。此為說明能量流與協同工作的概念工程構型，不宣稱對應任何特定量產車的內部配置。",
-  "modelFamily": "前置引擎前輪驅動油電混合乘用車的能量流概念剖面",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Transforming Machine",
+  "name": "Hybrid vehicle",
+  "detail": "Using a conceptual front-engine, front-wheel-drive hybrid passenger car as a teaching cross-section, the body is shown as semi-transparent / partially cut away to reveal eight functional modules. Clearly show the gasoline engine, the electric motor shared for generation and propulsion, the battery, power controller, fuel tank, front wheels, regenerative braking path, and mechanical connection to the wheels; do not depict exterior details of an unspecified vehicle model. Color-code parts by function. When exploded, offset them in different directions while keeping their original relative assembly positions recognizable. This is a conceptual engineering configuration for explaining energy flow and coordinated operation; it does not claim to represent the internal layout of any specific production vehicle.",
+  "modelFamily": "Conceptual energy-flow cross-section of a front-engine, front-wheel-drive hybrid passenger car",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "engine",
-      "label": "汽油引擎",
+      "label": "Gasoline engine",
       "geometry": "box",
       "position": [
         -0.85,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#C9573D",
-      "function": "燃燒燃油產生旋轉機械功；在需要時經混合傳動路徑協助驅動車輪，並可帶動電動機作為發電機補充電能。"
+      "function": "Burns fuel to produce rotational mechanical power; when needed, assists in driving the wheels through the hybrid drivetrain and can drive the electric motor as a generator to supplement electrical energy."
     },
     {
       "id": "motor",
-      "label": "牽引電動機／發電機",
+      "label": "Traction motor / generator",
       "geometry": "cylinder",
       "position": [
         0.25,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#3F83A8",
-      "function": "以電能轉成旋轉扭矩協助驅動前輪；在引擎帶動或車輪回推時可作發電機，把機械能轉為電能。"
+      "function": "Converts electrical energy into rotational torque to assist in driving the front wheels; when driven by the engine or back-driven by the wheels, it can act as a generator, converting mechanical energy into electrical energy."
     },
     {
       "id": "battery",
-      "label": "高壓電池組",
+      "label": "High-voltage battery pack",
       "geometry": "box",
       "position": [
         0.3,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#4E9A68",
-      "function": "儲存並供應混合動力系統所需的高壓電能，也接收發電機與制動回生所回收的電能；不直接機械連接車輪。"
+      "function": "Stores and supplies the high-voltage electrical energy required by the hybrid system, and also receives electrical energy recovered by the generator and regenerative braking; it is not mechanically connected directly to the wheels."
     },
     {
       "id": "inverter",
-      "label": "功率控制器／逆變器",
+      "label": "Power controller / inverter",
       "geometry": "box",
       "position": [
         0.95,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#D6A83F",
-      "function": "依控制訊號調節電池與電動機之間的電能；在電池直流與電動機所需交流之間轉換，並管理回充方向。"
+      "function": "Regulates electrical energy flow between the battery and electric motor according to control signals; converts between the battery's DC and the AC required by the electric motor, and manages the direction of charging."
     },
     {
       "id": "fuel",
-      "label": "燃油箱",
+      "label": "Fuel tank",
       "geometry": "capsule",
       "position": [
         -1.1,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#8467A8",
-      "function": "儲存汽油並經燃油供給路徑送往引擎；是化學能來源，不直接為高壓電池充電。"
+      "function": "Stores gasoline and supplies it to the engine through the fuel delivery path; it is a source of chemical energy and does not directly charge the high-voltage battery."
     },
     {
       "id": "frontWheels",
-      "label": "前輪與車軸",
+      "label": "Front wheels and axle",
       "geometry": "cylinder",
       "position": [
         1.55,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#303B45",
-      "function": "作為前輪驅動車的路面接觸與牽引部件；由混合傳動系統送來的扭矩使車輪轉動，減速時也可經傳動路徑回推電動機發電。"
+      "function": "Serve as the road-contact and traction components of a front-wheel-drive vehicle; torque delivered by the hybrid drivetrain turns the wheels, which can also back-drive the electric motor to generate electricity through the drivetrain during deceleration."
     },
     {
       "id": "brakes",
-      "label": "前輪摩擦制動器",
+      "label": "Front-wheel friction brakes",
       "geometry": "disc",
       "position": [
         1.25,
@@ -159,11 +159,11 @@
         0.85
       ],
       "color": "#C47B45",
-      "function": "需要減速時以摩擦力制動車輪；與回生制動協調分擔制動需求。摩擦制動耗散的能量不會被回收為電能。"
+      "function": "Use friction to brake the wheels when deceleration is needed; coordinate with regenerative braking to share the braking demand. Energy dissipated by friction braking is not recovered as electrical energy."
     },
     {
       "id": "chassis",
-      "label": "車身底盤與混合傳動連接架構",
+      "label": "Vehicle chassis and hybrid drivetrain connection architecture",
       "geometry": "panel",
       "position": [
         0,
@@ -181,22 +181,22 @@
         0
       ],
       "color": "#8C9AA3",
-      "function": "提供各模組的車體承載與相對配置基準；示意引擎與電動機經混合傳動路徑把扭矩送往前輪，並非特定車款的精確變速機構。"
+      "function": "Provides structural support for the modules and a reference for their relative arrangement; illustrates the engine and electric motor delivering torque to the front wheels through the hybrid drivetrain, rather than depicting the exact transmission mechanism of a specific vehicle model."
     }
   ],
   "energyPath": [
-    "燃油箱中的汽油化學能 → 引擎燃燒 → 引擎曲軸輸出的機械能。",
-    "引擎機械能 → 混合傳動路徑 → 前輪與車軸 → 輪胎對路面施力，推動車輛。",
-    "高壓電池的電能 → 功率控制器／逆變器 → 電動機產生扭矩 → 混合傳動路徑與前輪，與引擎扭矩協同。",
-    "引擎帶動電動機作發電機 → 功率控制器 → 高壓電池儲能；實際是否發電及其功率由車輛控制策略決定。",
-    "車輛減速時部分車輪動能 → 傳動路徑反拖電動機作發電機 → 功率控制器 → 高壓電池；摩擦制動器則把未回收部分轉為熱。",
-    "控制訊號由車輛控制系統依駕駛需求、電池狀態與車速調節引擎、電動機及回生制動的分工；本模型將控制器呈為功能示意，不描繪特定車款控制邏輯。"
+    "Chemical energy of gasoline in the fuel tank → engine combustion → mechanical energy output by the engine crankshaft.",
+    "Engine mechanical energy → hybrid drivetrain → front wheels and axle → tires exert force on the road, propelling the vehicle.",
+    "Electrical energy from the high-voltage battery → power controller / inverter → electric motor produces torque → hybrid drivetrain and front wheels, working in coordination with engine torque.",
+    "Engine drives the electric motor as a generator → power controller → energy stored in the high-voltage battery; whether generation occurs and its power output depend on the vehicle's control strategy.",
+    "Part of the wheel kinetic energy during vehicle deceleration → drivetrain back-drives the electric motor as a generator → power controller → high-voltage battery; the friction brakes convert the unrecovered portion into heat.",
+    "The vehicle control system uses control signals to coordinate the engine, electric motor, and regenerative braking according to driving demand, battery state, and vehicle speed; this model depicts the controller function schematically and does not illustrate the control logic of a specific vehicle model."
   ],
-  "principle": "油電混合動力車同時使用燃油引擎與電動機作為牽引能量轉換裝置。起步或低速、且電池與控制條件允許時，電動機可單獨或優先提供扭矩；加速或負載較高時，引擎與電動機可共同提供牽引力；引擎亦可在適當工況帶動發電機補充電能。減速時，控制系統可令電動機轉為發電機，把部分車輪動能回送電池，剩餘制動需求由摩擦制動器承擔。電池不會憑空產生能量，能量最終來自燃油或回收的車輛動能；引擎是否啟停、兩種動力如何分配及是否回生，依混合架構、車況與控制策略而異。",
+  "principle": "Hybrid vehicles use both a fuel-burning engine and an electric motor as traction energy-conversion devices. During startup or low-speed driving, if battery and control conditions permit, the electric motor may provide torque alone or as the primary source; during acceleration or under higher loads, the engine and electric motor may provide traction together. The engine may also drive the generator under suitable operating conditions to supplement electrical energy. During deceleration, the control system may switch the electric motor to generator mode and return some of the vehicle's kinetic energy to the battery, while the friction brakes meet the remaining braking demand. The battery does not create energy from nothing; the energy ultimately comes from fuel or recovered vehicle kinetic energy. Whether the engine starts or stops, how the two power sources are apportioned, and whether regeneration occurs depend on the hybrid architecture, vehicle condition, and control strategy.",
   "animationStages": [
     {
-      "title": "起步／低速電動牽引（條件允許時）",
-      "explanation": "控制器從電池取電並調節輸出，電動機產生扭矩，經混合傳動路徑帶動前輪；此示意不代表所有混合車在所有起步情況都會關閉引擎。",
+      "title": "Electric traction at startup / low speed (when conditions permit)",
+      "explanation": "The controller draws power from the battery and regulates its output. The electric motor produces torque and drives the front wheels through the hybrid drivetrain; this illustration does not mean that the engine is off during every startup in all hybrid vehicles.",
       "activeParts": [
         "battery",
         "inverter",
@@ -206,8 +206,8 @@
       ]
     },
     {
-      "title": "加速時引擎與電動機協同",
-      "explanation": "引擎燃燒燃油輸出機械功，電池經功率控制器供電給電動機；兩者扭矩經混合傳動路徑匯合並傳至前輪，提供較大的牽引力。",
+      "title": "Engine and electric motor work together during acceleration",
+      "explanation": "The engine burns fuel to produce mechanical power, while the battery supplies power to the electric motor through the power controller; their torques combine through the hybrid drivetrain and are transmitted to the front wheels, providing greater traction.",
       "activeParts": [
         "fuel",
         "engine",
@@ -219,8 +219,8 @@
       ]
     },
     {
-      "title": "穩定行駛與按需發電",
-      "explanation": "控制系統依負載調整引擎與電動機分工；在需要補充電能的工況，引擎可帶動電動機作發電機，經功率控制器向電池充電，能量轉換伴隨損耗。",
+      "title": "Steady driving and on-demand generation",
+      "explanation": "The control system adjusts the roles of the engine and electric motor according to the load. When electrical energy needs to be replenished, the engine can drive the electric motor as a generator and charge the battery through the power controller; energy conversion involves losses.",
       "activeParts": [
         "fuel",
         "engine",
@@ -231,8 +231,8 @@
       ]
     },
     {
-      "title": "減速、回生與摩擦制動",
-      "explanation": "車輪在減速時反拖電動機作發電機，部分動能經功率控制器回充電池；需要更大或更穩定制動時，摩擦制動器同時或補充作用，將能量轉為熱。",
+      "title": "Deceleration, regeneration, and friction braking",
+      "explanation": "During deceleration, the wheels back-drive the electric motor as a generator, and some kinetic energy is returned to the battery through the power controller; when greater or more consistent braking is needed, the friction brakes act simultaneously or as a supplement, converting energy into heat.",
       "activeParts": [
         "frontWheels",
         "motor",
@@ -321,180 +321,180 @@
     "brakes"
   ],
   "learningObjectives": [
-    "指出汽油引擎、電池與電動機分別如何轉換或儲存能量，並說明電池不是能量的原始來源。",
-    "依起步、加速、行駛發電與減速回生四階段，追蹤能量方向及引擎、電動機和前輪的功能變化。",
-    "區分回生制動與摩擦制動，解釋為何只有部分減速動能能回收，以及剩餘能量如何耗散。"
+    "Identify how the gasoline engine, battery, and electric motor each convert or store energy, and explain that the battery is not the original source of energy.",
+    "Trace the direction of energy flow and changes in the roles of the engine, electric motor, and front wheels through four stages: startup, acceleration, generation while driving, and regenerative braking during deceleration.",
+    "Distinguish regenerative braking from friction braking, explain why only some of the kinetic energy during deceleration can be recovered, and describe how the remaining energy is dissipated."
   ],
-  "studyQuestion": "車輛減速時，請沿模型說明一部分前輪動能如何經電動機、功率控制器回到電池；另外一部分為何由摩擦制動器轉成熱？若電池已無法接收更多電能，回生路徑會受到什麼限制？",
-  "caveat": "本件為概念工程模型，以一般油電混合系統的能量轉換與功能關係作教學示意，不是已存在實物或特定量產車的拆解圖。混合動力可有不同架構（例如串聯、並聯或功率分流），引擎與電動機的實際連接、數量、位置、控制策略及回生能力均因車款而異；圖中單一牽引電動機／發電機、前輪驅動與模組位置是為教學而簡化，不可據此推定所有油電車配置。",
+  "studyQuestion": "When the vehicle decelerates, use the model to explain how some of the front-wheel kinetic energy passes through the electric motor and power controller back to the battery. Why is another portion converted into heat by the friction brakes? If the battery can no longer accept additional electrical energy, what limits are placed on the regenerative path?",
+  "caveat": "This is a conceptual engineering model that illustrates the energy conversions and functional relationships of a typical hybrid system for teaching purposes; it is not a depiction of an existing physical object or a teardown of a specific production vehicle. Hybrid vehicles can use different architectures (for example, series, parallel, or power-split). The actual connections, number, and locations of the engine and electric motors, as well as the control strategy and regenerative braking capability, vary by vehicle model. The single traction motor / generator, front-wheel drive, and module locations shown here are simplified for teaching and should not be taken to imply that all hybrid vehicles have this configuration.",
   "mathCourse": {
     "id": "9-15",
-    "title": "混合動力車",
+    "title": "Hybrid Vehicle",
     "equations": [
       {
-        "name": "旋轉傳動的功率與輪端牽引力",
-        "equation": "P = τω；F = τ_w / r_w",
+        "name": "Power in Rotational Drivetrains and Tractive Force at the Wheels",
+        "equation": "P = τω;F = τ_w / r_w",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "傳至所考察旋轉軸的機械功率",
+            "meaning": "Mechanical power delivered to the rotational shaft under consideration",
             "unit": "W"
           },
           {
             "symbol": "τ",
-            "meaning": "該軸上的扭矩",
+            "meaning": "Torque on that shaft",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "該軸角速度",
+            "meaning": "Angular velocity of that shaft",
             "unit": "rad/s"
           },
           {
             "symbol": "F",
-            "meaning": "輪胎接觸路面時的理想縱向牽引力",
+            "meaning": "Ideal longitudinal tractive force at the tire–road contact",
             "unit": "N"
           },
           {
             "symbol": "r_w",
-            "meaning": "車輪有效滾動半徑",
+            "meaning": "Effective rolling radius of the wheel",
             "unit": "m"
           }
         ],
-        "assumptions": "第一式描述同一旋轉軸上扭矩與角速度的瞬時機械功率；第二式假設車輪無滑動、有效半徑固定，且忽略輪胎變形、傳動損失及其他輪上負載。實車傳動比會使引擎或電動機軸扭矩不同於車輪扭矩，且輪胎抓地力會限制實際牽引力。",
+        "assumptions": "The first equation describes the instantaneous mechanical power from torque and angular velocity on the same rotating shaft. The second equation assumes that the wheel does not slip and has a fixed effective radius, and neglects tire deformation, drivetrain losses, and other loads at the wheel. In an actual vehicle, the gear ratio means that the torque on the engine or electric motor shaft differs from the torque at the wheels, and tire grip limits the actual tractive force.",
         "workedExample": {
-          "question": "某概念計算中，送到前輪的總輪端扭矩為 240 N·m，車輪角速度為 12 rad/s，有效半徑為 0.30 m。求輪端機械功率及理想牽引力。",
+          "question": "In a conceptual calculation, the total torque delivered to the front wheels is 240 N·m, the wheel angular velocity is 12 rad/s, and the effective radius is 0.30 m. Find the mechanical power at the wheels and the ideal tractive force.",
           "steps": [
-            "以 P = τω 計算：P = 240 N·m × 12 rad/s = 2,880 W。",
-            "以 F = τ_w / r_w 計算：F = 240 N·m / 0.30 m = 800 N。"
+            "Calculate using P = τω: P = 240 N·m × 12 rad/s = 2,880 W.",
+            "Calculate using F = τ_w / r_w: F = 240 N·m / 0.30 m = 800 N."
           ],
-          "answer": "理想輪端機械功率為 2.88 kW，牽引力為 800 N；此數值僅為自訂教學例題，不代表特定車輛性能。"
+          "answer": "The ideal mechanical power at the wheels is 2.88 kW, and the tractive force is 800 N; these values are from a custom instructional example and do not represent the performance of any specific vehicle."
         }
       },
       {
-        "name": "減速時可回收的動能估算",
-        "equation": "E_k = ½mv²；E_batt = η_reg ΔE_k = η_reg · ½m(v_i² − v_f²)",
+        "name": "Estimating Kinetic Energy Recoverable During Deceleration",
+        "equation": "E_k = ½mv²;E_batt = η_reg ΔE_k = η_reg · ½m(v_i² − v_f²)",
         "variables": [
           {
             "symbol": "E_k",
-            "meaning": "車輛平移動能",
+            "meaning": "Translational kinetic energy of the vehicle",
             "unit": "J"
           },
           {
             "symbol": "E_batt",
-            "meaning": "此段減速實際送入電池的電能",
+            "meaning": "Electrical energy actually delivered to the battery during this deceleration interval",
             "unit": "J"
           },
           {
             "symbol": "m",
-            "meaning": "車輛總質量",
+            "meaning": "Total mass of the vehicle",
             "unit": "kg"
           },
           {
-            "symbol": "v_i、v_f",
-            "meaning": "減速前、後車速",
+            "symbol": "v_i, v_f",
+            "meaning": "Vehicle speeds before and after deceleration",
             "unit": "m/s"
           },
           {
             "symbol": "η_reg",
-            "meaning": "此段回生能量轉換與接收的合成比例，介於 0 與 1",
-            "unit": "無因次"
+            "meaning": "Combined fraction of regenerative energy converted and accepted during this interval, between 0 and 1",
+            "unit": "dimensionless"
           }
         ],
-        "assumptions": "將車輛視為質點，只計平移動能，並以一個合成比例近似車輪、傳動路徑、電動機、功率控制器與電池的損耗及接收限制。忽略旋轉部件動能、坡度、空氣阻力等項；電池接近滿電、低溫或功率受限、輪胎抓地受限，以及摩擦制動分擔時，實際回收量可能更低。模型不把全部減速動能視為可回收。",
+        "assumptions": "Treat the vehicle as a point mass and account only for translational kinetic energy, using a single combined fraction to approximate losses and acceptance limits in the wheels, drivetrain, electric motor, power controller, and battery. Neglect the kinetic energy of rotating components, road grade, air resistance, and other factors. Actual recovery may be lower when the battery is nearly fully charged, cold, or power-limited; when tire grip is limited; or when friction brakes contribute. The model does not treat all deceleration kinetic energy as recoverable.",
         "workedExample": {
-          "question": "一個自訂教學情境的車輛質量為 1,200 kg，由 10 m/s 減至 4 m/s；假設本次回生合成比例為 0.35。估算送入電池的能量。",
+          "question": "In a custom instructional scenario, a vehicle with a mass of 1,200 kg slows from 10 m/s to 4 m/s; assume a combined regenerative fraction of 0.35 for this event. Estimate the energy delivered to the battery.",
           "steps": [
-            "先算平移動能差：ΔE_k = ½ × 1,200 kg × (10² − 4²) m²/s² = 600 × 84 J = 50,400 J。",
-            "乘上回生比例：E_batt = 0.35 × 50,400 J = 17,640 J。"
+            "First calculate the change in translational kinetic energy: ΔE_k = ½ × 1,200 kg × (10² − 4²) m²/s² = 600 × 84 J = 50,400 J.",
+            "Multiply by the regenerative fraction: E_batt = 0.35 × 50,400 J = 17,640 J."
           ],
-          "answer": "依此簡化假設，送入電池的能量約為 17.6 kJ；其餘能量由轉換損失、摩擦制動及未納入模型的效應分擔。例題比例為自訂值，非實機參數。"
+          "answer": "Under these simplifying assumptions, the energy delivered to the battery is approximately 17.6 kJ; the remaining energy is accounted for by conversion losses, friction braking, and effects not included in the model. The fraction in this example is a custom value, not a real-vehicle parameter."
         }
       },
       {
-        "name": "混合動力能量路徑的效率與能量守恆",
-        "equation": "η = E_out / E_in；E_out = ηE_in；E_loss = E_in − E_out",
+        "name": "Efficiency and Energy Conservation in Hybrid Power-Flow Paths",
+        "equation": "η = E_out / E_in;E_out = ηE_in;E_loss = E_in − E_out",
         "variables": [
           {
             "symbol": "η",
-            "meaning": "所選能量轉換路徑的效率",
-            "unit": "無因次"
+            "meaning": "Efficiency of the selected energy-conversion path",
+            "unit": "dimensionless"
           },
           {
             "symbol": "E_in",
-            "meaning": "進入所考察路徑的能量",
+            "meaning": "Energy entering the path under consideration",
             "unit": "J"
           },
           {
             "symbol": "E_out",
-            "meaning": "離開路徑並成為有用輸出的能量",
+            "meaning": "Energy leaving the path as useful output",
             "unit": "J"
           },
           {
             "symbol": "E_loss",
-            "meaning": "以熱、聲音或其他非有用形式離開所考察路徑的能量",
+            "meaning": "Energy leaving the path under consideration as heat, sound, or another non-useful form",
             "unit": "J"
           }
         ],
-        "assumptions": "以單一能量轉換路徑及指定時間區間作整體帳目，假設輸入能量可分為有用輸出與損失；效率須以同一系統邊界和一致能量單位計算。油箱燃油化學能、引擎軸功、電池電能及輪端功不可不加區分地直接比較；不同轉換階段的效率不能任意合併，電池儲能變化也須另列。",
+        "assumptions": "Use a single energy-conversion path and a specified time interval for the overall accounting, assuming that input energy can be divided into useful output and losses; calculate efficiency using the same system boundary and consistent energy units. The chemical energy in the fuel tank, engine shaft work, electrical energy in the battery, and power at the wheels cannot be compared directly without distinction. Efficiencies at different conversion stages cannot be combined arbitrarily, and changes in stored battery energy must also be accounted for separately.",
         "workedExample": {
-          "question": "一個自訂教學的電池至電動機供能路徑，在某段時間輸入 5.0 kJ 電能；假設整段轉換效率為 0.80。求有用機械輸出能量及損失能量。",
+          "question": "For a custom instructional example, a battery-to-electric-motor power path receives 5.0 kJ of electrical energy over a certain time interval; assume an overall conversion efficiency of 0.80. Find the useful mechanical output energy and the energy loss.",
           "steps": [
-            "先統一能量單位：E_in = 5.0 kJ = 5,000 J。",
-            "計算輸出：E_out = 0.80 × 5,000 J = 4,000 J；再算損失：E_loss = 5,000 − 4,000 = 1,000 J。"
+            "First use consistent energy units: E_in = 5.0 kJ = 5,000 J.",
+            "Calculate the output: E_out = 0.80 × 5,000 J = 4,000 J; then calculate the loss: E_loss = 5,000 − 4,000 = 1,000 J."
           ],
-          "answer": "有用機械輸出為 4.0 kJ，路徑損失為 1.0 kJ，且 4.0 kJ + 1.0 kJ = 5.0 kJ。效率是本例的自訂假設，不代表特定車輛或零件。"
+          "answer": "The useful mechanical output is 4.0 kJ, and the path losses are 1.0 kJ; 4.0 kJ + 1.0 kJ = 5.0 kJ. The efficiency is a custom assumption for this example and does not represent any specific vehicle or component."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出燃油箱、引擎、電池、電動機、前輪與摩擦制動器，並用箭頭描述能量在起步和減速時的大致方向。",
-        "prerequisites": "具備能量會改變形式、物體會運動及摩擦會使物體減速的日常觀察經驗。",
-        "lesson": "把燃油箱想成儲存燃料的地方，引擎把燃料的化學能轉成旋轉；電池儲存電能，經功率控制器供電給電動機。電動機可協助轉動前輪，車輛減速時則可能有部分車輪動能經電動機回到電池。摩擦制動器會把一部分運動能量轉成熱，所以電池不會收回全部能量。",
-        "activity": "用不同顏色的箭頭卡排出「燃油箱→引擎→傳動→前輪」及「電池→控制器→電動機→前輪」兩條路徑，再用回收箭頭表示減速時可能的回生方向。",
-        "challenge": "如果電池不能再接收電能，請在能量路徑圖上指出哪些箭頭需要改變，並說明摩擦制動器仍可如何協助減速。"
+        "level": "Elementary School",
+        "objective": "Can identify the fuel tank, engine, battery, electric motor, front wheels, and friction brakes, and use arrows to describe the general direction of energy flow during starting and deceleration.",
+        "prerequisites": "Everyday experience observing that energy can change form, objects move, and friction slows objects down.",
+        "lesson": "Think of the fuel tank as a place where fuel is stored. The engine converts the fuel’s chemical energy into rotation; the battery stores electrical energy and supplies it to the electric motor through a power controller. The electric motor can help turn the front wheels. When the vehicle slows down, some of the wheels’ kinetic energy may pass through the electric motor back to the battery. Friction brakes convert some of the vehicle’s motion energy into heat, so the battery does not recover all of it.",
+        "activity": "Use arrow cards in different colors to lay out the paths “fuel tank→engine→drivetrain→front wheels” and “battery→controller→electric motor→front wheels,” then use a recovery arrow to show the possible direction of regenerative energy during deceleration.",
+        "challenge": "If the battery can no longer accept electrical energy, point out which arrows in the energy-flow diagram need to change, and explain how the friction brakes can still help slow the vehicle."
       },
       {
-        "level": "國中",
-        "objective": "能以比例與單位代入輪端扭矩關係及簡化動能回收式，並解釋回生比例小於一的物理原因。",
-        "prerequisites": "理解速度、質量、力、功率與能量的基本概念，能處理平方、比例及單位換算。",
-        "lesson": "車輪扭矩愈大，在半徑固定的理想模型中牽引力愈大，關係為 F = τ_w / r_w；旋轉功率則為 P = τω。車輛平移動能為 ½mv²，所以速度變化對動能差有平方影響。把回生比例乘上減速動能差可作初步估算，但電動機、控制器、電池損耗及摩擦制動會使回收能量減少。",
-        "activity": "使用自訂的車速、質量、輪端扭矩與車輪半徑，逐項代入本題公式，記錄數值並檢查結果單位是否為焦耳、瓦特或牛頓。",
-        "challenge": "在車輛質量相同時，將起始速度加倍、終速維持不變，依動能公式比較可供減速的平移動能差如何改變，並指出回收量仍受哪些條件限制。"
+        "level": "Middle School",
+        "objective": "Can substitute values with units into the wheel-torque relationship and the simplified kinetic-energy recovery equation, and explain the physical reasons why the regenerative fraction is less than one.",
+        "prerequisites": "Understand the basic concepts of speed, mass, force, power, and energy, and can work with squares, proportions, and unit conversions.",
+        "lesson": "In the ideal model, greater wheel torque produces greater tractive force for a fixed radius, according to F = τ_w / r_w; rotational power is P = τω. The vehicle’s translational kinetic energy is ½mv², so a change in speed affects the change in kinetic energy through the square of speed. Multiplying the change in deceleration kinetic energy by the regenerative fraction provides a preliminary estimate, but electric motor, controller, and battery losses, as well as friction braking, reduce the energy recovered.",
+        "activity": "Use custom values for vehicle speed, mass, wheel torque, and wheel radius. Substitute them into each equation in this lesson, record the values, and check that the resulting units are joules, watts, or newtons.",
+        "challenge": "For the same vehicle mass, double the initial speed while keeping the final speed unchanged. Use the kinetic-energy equation to compare how the available change in translational kinetic energy for deceleration changes, and identify the conditions that still limit energy recovery."
       },
       {
-        "level": "高中",
-        "objective": "能整理油電混合車的能量流，利用能量守恆與效率模型計算輸入、輸出及損失，並以表格或圖表比較不同假設。",
-        "prerequisites": "熟悉代數移項、二次函數、功與功率、能量守恆，以及基本 SI 單位。",
-        "lesson": "將汽油化學能到輪端機械能或電池電能的路徑分段，對每一段分別定義系統邊界與效率。效率 η = E_out/E_in，故輸入能量可分為有用輸出與損失；不可將電池回充誤當作無能量來源。車輪制動造成的動能變化可用質點模型估計，再以回生比例表示轉換與電池接收限制。",
-        "activity": "以自訂數據建立一張能量帳目表，分列電池輸入、電動機機械輸出、減速動能差、回生入電池與摩擦耗散，並用長條圖比較不同效率假設。",
-        "challenge": "比較兩種自訂回生效率下的電池回充能量，說明哪些輸入條件必須相同，才能公平判斷效率變化造成的差異。"
+        "level": "High School",
+        "objective": "Can map the energy flows in a hybrid vehicle, use energy conservation and efficiency models to calculate input, output, and losses, and compare different assumptions using tables or charts.",
+        "prerequisites": "Familiar with algebraic rearrangement, quadratic functions, work and power, energy conservation, and basic SI units.",
+        "lesson": "Divide the energy path from gasoline’s chemical energy to mechanical energy at the wheels or electrical energy in the battery into stages, defining a system boundary and efficiency for each stage. Efficiency η = E_out/E_in, so input energy can be divided into useful output and losses; battery recharging must not be treated as if it has no energy source. The change in kinetic energy caused by wheel braking can be estimated using a point-mass model, with a regenerative fraction representing conversion and battery acceptance limits.",
+        "activity": "Use custom data to create an energy-accounting table listing battery input, electric-motor mechanical output, change in deceleration kinetic energy, energy recovered into the battery, and frictional dissipation. Use a bar chart to compare different efficiency assumptions.",
+        "challenge": "Compare the energy recharged into the battery under two custom regenerative-efficiency assumptions. Explain which input conditions must be the same to fairly judge the differences caused by changing efficiency."
       },
       {
-        "level": "大學",
-        "objective": "能以向量力學、微積分及工程能量平衡建立簡化車輛縱向模型，並描述引擎、電動機與制動器的協同限制。",
-        "prerequisites": "具備微積分、牛頓力學、旋轉運動、電路功率及工程單位系統的基礎。",
-        "lesson": "沿車輛前進方向建立力平衡，可把輪端牽引力、阻力與質量加速度連結，並用輪端扭矩和有效半徑近似牽引力。對時間積分功率可得到能量，對減速則須同時追蹤車輛平移動能、旋轉部件及回生功率限制。功率控制器調節直流電池與電動機所需交流之間的能量流，模型可用路徑效率和可接收功率上限表達，但不得把概念傳動架構當作特定車款配置。",
-        "activity": "建立一個簡化縱向模擬：指定質量、速度時序、輪端扭矩上限及回生效率假設，數值積分動能變化與電池能量變化，並將摩擦制動列為剩餘需求。",
-        "challenge": "分析在相同減速度要求下，電池可接收功率上限如何改變回生與摩擦制動的分擔，並列出為使結論有效而需補充的車輛與控制狀態資料。"
+        "level": "University",
+        "objective": "Can use vector mechanics, calculus, and engineering energy balances to build a simplified vehicle longitudinal model, and describe the coordination constraints among the engine, electric motor, and brakes.",
+        "prerequisites": "Background in calculus, Newtonian mechanics, rotational motion, electrical power, and engineering unit systems.",
+        "lesson": "Set up a force balance along the direction of vehicle travel to relate wheel tractive force, resistance, and mass acceleration, and use wheel torque and effective radius to approximate tractive force. Integrating power over time gives energy. For deceleration, track the vehicle’s translational kinetic energy, rotating components, and regenerative-power limits together. The power controller regulates energy flow between the DC battery and the AC power required by the electric motor. The model can represent this using path efficiency and a maximum acceptable power, but a conceptual drivetrain architecture must not be treated as the configuration of a specific vehicle model.",
+        "activity": "Build a simplified longitudinal simulation: specify the mass, speed profile, wheel-torque limit, and regenerative-efficiency assumptions; numerically integrate changes in kinetic energy and battery energy; and treat friction braking as the remaining demand.",
+        "challenge": "Analyze how the battery’s maximum acceptable power changes the allocation between regenerative and friction braking for the same deceleration requirement, and list the additional vehicle and control-state data needed to make the conclusions valid."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法與系統辨識評估簡化油電能量流模型，並辨別參數不確定性與模型結構誤差。",
-        "prerequisites": "具備工程動力學、數值計算、基本統計估計及能量轉換系統分析能力。",
-        "lesson": "可用無因次速度比、效率及回生能量占動能變化的比例，將不同尺度的教學情境放在一致架構比較。數值模型須處理輪胎滑移、轉動慣量、阻力、電機及逆變器效率圖與電池可接收功率等因素，且清楚界定哪些資料未提供。透過速度、輪端扭矩與電池功率的同步量測，可辨識路徑效率或制動分配的有效參數；辨識結果依賴激勵條件與量測品質，不能直接外推至未測車型。",
-        "activity": "使用一組明確標示為合成資料的速度與電池功率紀錄，以數值積分估算回收能量，對效率參數作敏感度分析，並比較簡化模型與含功率上限模型的殘差。",
-        "challenge": "設計一個系統辨識方案，說明如何區分效率變化與電池功率限制造成的回收差異，並以無因次指標提出跨情境比較方法。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to evaluate simplified hybrid-vehicle energy-flow models and distinguish parameter uncertainty from model-structure error.",
+        "prerequisites": "Background in engineering dynamics, numerical computation, basic statistical estimation, and energy-conversion system analysis.",
+        "lesson": "Dimensionless speed ratios, efficiency, and the proportion of kinetic-energy change recovered as energy provide a consistent framework for comparing instructional scenarios at different scales. Numerical models must account for factors such as tire slip, rotational inertia, resistance, motor and inverter efficiency maps, and the battery’s power acceptance limit, while clearly stating which data have not been provided. Synchronized measurements of speed, wheel torque, and battery power can identify effective parameters for drivetrain efficiency or braking allocation. The results depend on the excitation conditions and measurement quality and cannot be directly extrapolated to untested vehicle models.",
+        "activity": "Use a set of speed and battery-power records explicitly labeled as synthetic data to estimate recovered energy by numerical integration, perform a sensitivity analysis of the efficiency parameters, and compare the residuals of a simplified model with those of a model that includes a power limit.",
+        "challenge": "Design a system-identification plan that explains how to distinguish recovery differences caused by changes in efficiency from those caused by battery power limits, and propose a cross-scenario comparison method using dimensionless metrics."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證的油電混合動力研究問題，設計兼顧安全、可重複性與能量帳目的實驗，並量化不確定度及模型適用範圍。",
-        "prerequisites": "具備混合動力系統建模、實驗設計、資料分析及不確定度傳播的進階能力；研究方向可依專長調整。",
-        "lesson": "研究可探討不同電池狀態與功率限制如何改變回生能量分配，或比較簡化效率模型與電機、逆變器及電池的動態模型。應將燃油化學能、引擎軸功、電池能量、輪端功與制動熱置於明確的控制體積及時間邊界內，並建立可閉合的能量帳目。實驗或模擬需報告感測器校正、取樣、同步、參數辨識與不確定度傳播，指出模型外推的限制。可延伸至能量管理控制、退化影響或不同混合架構比較，並非唯一研究路徑。",
-        "activity": "撰寫一份研究方案，選定一項關於回生限制或能量管理的可檢驗假設，列出安全的測試平台、量測量、控制條件、重複次數設計與不確定度分析計畫。",
-        "challenge": "提出一個能區分「電池接收功率限制」與「傳動路徑轉換損失」的研究問題，預先說明反證條件、能量守恆檢核方式及結果不確定度的報告格式。"
+        "level": "Doctoral Level",
+        "objective": "Able to formulate verifiable research questions on hybrid electric vehicles, design experiments that balance safety, repeatability, and energy accounting, and quantify uncertainty and the scope of model applicability.",
+        "prerequisites": "Advanced capabilities in hybrid-system modeling, experimental design, data analysis, and uncertainty propagation; research directions may be tailored to areas of expertise.",
+        "lesson": "Research could investigate how different battery states and power limits change the allocation of recovered energy, or compare simplified efficiency models with dynamic models of the motor, inverter, and battery. Fuel chemical energy, engine shaft work, battery energy, wheel work, and braking heat should be defined within explicit control volumes and time boundaries, and a closed energy balance should be established. Experiments or simulations should report sensor calibration, sampling, synchronization, parameter identification, and uncertainty propagation, and identify the limits of model extrapolation. Further directions could include energy-management control, the effects of degradation, or comparisons among different hybrid architectures; these are not the only possible research paths.",
+        "activity": "Write a research proposal that selects a testable hypothesis concerning regenerative-braking limits or energy management, and specifies a safe test platform, measured quantities, control conditions, repeat-trial design, and uncertainty-analysis plan.",
+        "challenge": "Propose a research question that distinguishes between “battery power acceptance limits” and “conversion losses in the drivetrain,” and specify in advance the conditions that would disprove the hypothesis, the energy-conservation checks, and the reporting format for result uncertainty."
       }
     ]
   }

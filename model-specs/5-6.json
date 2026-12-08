@@ -1,15 +1,15 @@
 {
   "id": "5-6",
   "chapter": 5,
-  "chapterTitle": "交通機械",
-  "name": "電子控制燃料供給裝置",
-  "detail": "以汽油引擎多點燃油噴射為例，拆解電子控制燃油供給系統中油箱、電動泵、濾清器、油軌、噴油器、節氣門體、電子控制單元與感測器的功能關係。模型強調燃油從低壓儲存、加壓與過濾、分配至噴油器，再依感測訊號計量噴入進氣道的流程；不表現未指定車型的細部管路與回油架構。以示意的剖面外觀及分離排列，呈現訊號與燃料流彼此不同而在噴油器處協同的因果關係。",
-  "modelFamily": "汽油引擎電子控制多點燃油噴射系統（教學示意）",
-  "designStatus": "機械原理模型",
+  "chapterTitle": "Transportation Machinery",
+  "name": "Electronic fuel supply control device",
+  "detail": "Using gasoline-engine multipoint fuel injection as an example, this model breaks down the functional relationships among the fuel tank, electric pump, filter, fuel rail, injectors, throttle body, electronic control unit, and sensors in an electronically controlled fuel supply system. It emphasizes the process in which fuel is stored at low pressure, pressurized and filtered, distributed to the injectors, and then metered into the intake ports according to sensor signals. It does not depict detailed fuel-line routing or return architecture for an unspecified vehicle model. A schematic cutaway appearance and separated arrangement illustrate how the signal and fuel flows are distinct but work together at the injectors.",
+  "modelFamily": "Gasoline Engine Electronic-Control Multipoint Fuel Injection System (Teaching Schematic)",
+  "designStatus": "Mechanical Principles Model",
   "parts": [
     {
       "id": "tank",
-      "label": "燃油箱",
+      "label": "Fuel Tank",
       "geometry": "hull",
       "position": [
         -2.15,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#526A7A",
-      "function": "儲存燃油並供給泵入口；本模型以簡化箱體表示，不描述特定車款的內部隔板或油位機構。"
+      "function": "Stores fuel and supplies it to the pump inlet; this model uses a simplified tank body and does not depict internal baffles or a fuel-level mechanism for any specific vehicle."
     },
     {
       "id": "pump",
-      "label": "電動燃油泵",
+      "label": "Electric Fuel Pump",
       "geometry": "cylinder",
       "position": [
         -0.85,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#D28B32",
-      "function": "由車載電力驅動，將燃油從油箱抽出並建立供油壓力；不代表泵內部葉輪或特定泵型。"
+      "function": "Powered by the vehicle’s electrical system, it draws fuel from the tank and establishes fuel-supply pressure; it does not represent the pump’s internal impeller or any specific pump type."
     },
     {
       "id": "filter",
-      "label": "燃油濾清器",
+      "label": "Fuel Filter",
       "geometry": "cylinder",
       "position": [
         0.15,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#A7B7C4",
-      "function": "截留燃油中的顆粒，降低噴油器受污染或堵塞的風險；位於泵後供油路徑上作原理示意。"
+      "function": "Traps particles in the fuel, reducing the risk of injector contamination or blockage; shown schematically in the fuel supply path downstream of the pump."
     },
     {
       "id": "rail",
-      "label": "燃油分配油軌",
+      "label": "Fuel Distribution Rail",
       "geometry": "pipe",
       "position": [
         1.1,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#647C8C",
-      "function": "接收濾清後的加壓燃油，沿引擎各缸方向分配並供應噴油器；不暗示特定油壓調節或回油設計。"
+      "function": "Receives filtered, pressurized fuel and distributes it toward each engine cylinder to supply the injectors; it does not imply any particular fuel-pressure regulation or return-flow design."
     },
     {
       "id": "injector",
-      "label": "電磁式噴油器",
+      "label": "Solenoid Fuel Injector",
       "geometry": "cylinder",
       "position": [
         1.08,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#C65343",
-      "function": "受控制單元的電氣脈衝驅動，開啟閥針並將定量燃油霧化噴入進氣道；關閉時停止噴油。"
+      "function": "Driven by electrical pulses from the control unit, it opens the valve needle and atomizes a metered quantity of fuel into the intake port; it stops injecting when closed."
     },
     {
       "id": "throttle",
-      "label": "節氣門體與節流閥片",
+      "label": "Throttle Body and Throttle Plate",
       "geometry": "cylinder",
       "position": [
         -0.1,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#4B8791",
-      "function": "節流閥片改變進入引擎的空氣量；其開度及相關訊號是負荷判斷的一項依據，並非直接泵送燃油。"
+      "function": "The throttle plate changes the amount of air entering the engine; its opening and related signals are one basis for determining load, and it does not directly pump fuel."
     },
     {
       "id": "ecu",
-      "label": "引擎電子控制單元（ECU）",
+      "label": "Engine Electronic Control Unit (ECU)",
       "geometry": "box",
       "position": [
         -2.05,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#5361A0",
-      "function": "接收引擎與空氣狀態的感測資訊，依控制策略計算噴油時機與脈衝長度，並輸出噴油器驅動訊號。"
+      "function": "Receives sensor information about engine and air conditions, calculates injection timing and pulse width according to the control strategy, and outputs injector drive signals."
     },
     {
       "id": "sensor",
-      "label": "進氣狀態感測器",
+      "label": "Intake Condition Sensor",
       "geometry": "panel",
       "position": [
         -0.05,
@@ -181,21 +181,21 @@
         0
       ],
       "color": "#69A86F",
-      "function": "以概括的進氣狀態感測元件表示供 ECU 使用的空氣量或負荷相關資訊；不指定單一感測器種類或車型配置。"
+      "function": "A generalized intake-condition sensing element representing air-quantity- or load-related information provided to the ECU; no single sensor type or vehicle configuration is specified."
     }
   ],
   "energyPath": [
-    "車載電力供應電動燃油泵，使泵將燃油由燃油箱送入供油路。",
-    "燃油依序通過濾清器並進入油軌；油軌將加壓燃油分配至各噴油器入口。",
-    "進氣狀態感測器將空氣／負荷相關狀態轉成電訊號送至 ECU，節氣門開度改變進氣量並影響負荷。",
-    "ECU 根據輸入訊號與控制策略形成噴油驅動脈衝，傳至電磁式噴油器。",
-    "噴油器按脈衝開啟，將油軌燃油霧化噴入進氣道；燃油與進氣混合後進入汽缸參與燃燒。"
+    "The vehicle’s electrical system powers the electric fuel pump, which sends fuel from the tank into the fuel supply line.",
+    "Fuel passes through the filter and then enters the fuel rail; the rail distributes pressurized fuel to the inlets of the injectors.",
+    "The intake condition sensor converts air- or load-related conditions into electrical signals and sends them to the ECU. Changes in throttle opening alter intake airflow and affect engine load.",
+    "Based on the input signals and control strategy, the ECU generates injector drive pulses and sends them to the solenoid injectors.",
+    "The injectors open in response to the pulses and atomize fuel from the rail into the intake ports; the fuel mixes with the intake air and enters the cylinders for combustion."
   ],
-  "principle": "此系統將燃料輸送與電子計量分成兩條相互配合的因果鏈：電動泵建立供油，濾清器保護下游元件，油軌分配燃油；另一方面，感測器提供空氣或負荷狀態，ECU 依控制策略計算噴油器的驅動脈衝。脈衝使噴油器電磁閥短暫開啟，油軌中的加壓燃油遂經噴孔霧化進入進氣道。節氣門改變空氣流量並影響控制需求，但不是燃油泵或噴油計量元件。實際噴油量還受噴油器特性、燃油壓力及控制校正影響，本原理模型不指定數值。",
+  "principle": "This system separates fuel delivery and electronic metering into two coordinated causal chains: the electric pump establishes fuel supply, the filter protects downstream components, and the fuel rail distributes fuel; meanwhile, sensors provide information about air or load conditions, and the ECU calculates injector drive pulses according to its control strategy. The pulses briefly open the injector solenoid valve, allowing pressurized fuel in the rail to atomize through the nozzle into the intake port. The throttle changes airflow and affects control requirements, but it is neither a fuel pump nor a fuel-metering component. The actual amount of injected fuel is also affected by injector characteristics, fuel pressure, and control calibration; this principle model does not specify values.",
   "animationStages": [
     {
-      "title": "感測進氣狀態與駕駛需求",
-      "explanation": "節氣門開度改變進氣量；進氣狀態感測器把相關狀態轉為電訊號送往 ECU。此階段是資訊輸入，不代表燃油已由感測器推送。",
+      "title": "Sense Intake Conditions and Driver Demand",
+      "explanation": "Throttle opening changes intake airflow; the intake condition sensor converts related conditions into electrical signals and sends them to the ECU. This stage is an information input and does not mean that fuel is being pushed by the sensor.",
       "activeParts": [
         "throttle",
         "sensor",
@@ -203,8 +203,8 @@
       ]
     },
     {
-      "title": "泵送並過濾燃油",
-      "explanation": "電動燃油泵在車載電力驅動下從油箱抽取燃油，將其推送經濾清器，形成通往油軌的供油。",
+      "title": "Pump and Filter the Fuel",
+      "explanation": "Powered by the vehicle’s electrical system, the electric fuel pump draws fuel from the tank and pushes it through the filter, supplying fuel to the rail.",
       "activeParts": [
         "tank",
         "pump",
@@ -212,8 +212,8 @@
       ]
     },
     {
-      "title": "油軌分配，ECU 計算噴油命令",
-      "explanation": "加壓燃油到達油軌並等待分配；ECU 結合感測器輸入與控制策略，輸出適當時機及脈衝長度的噴油器驅動訊號。",
+      "title": "Fuel Rail Distribution and ECU Injection-Command Calculation",
+      "explanation": "Pressurized fuel reaches the rail and awaits distribution. The ECU combines sensor inputs with its control strategy and outputs injector drive signals with appropriate timing and pulse width.",
       "activeParts": [
         "rail",
         "ecu",
@@ -221,8 +221,8 @@
       ]
     },
     {
-      "title": "噴油器開啟並計量霧化燃油",
-      "explanation": "電氣脈衝使噴油器閥針短暫開啟，油軌燃油被計量並霧化噴入進氣道；脈衝結束後閥門關閉，供油準備下一次控制循環。",
+      "title": "Injectors Open and Meter Atomized Fuel",
+      "explanation": "An electrical pulse briefly opens the injector valve needle, metering and atomizing fuel from the rail into the intake port. When the pulse ends, the valve closes and the fuel supply is ready for the next control cycle.",
       "activeParts": [
         "rail",
         "injector",
@@ -310,165 +310,165 @@
     "sensor"
   ],
   "learningObjectives": [
-    "依燃油流向說明燃油箱、電動泵、濾清器、油軌與噴油器的串接關係及各自功能。",
-    "區分燃油物料流與感測／控制電訊號流，說明 ECU 如何依輸入驅動噴油器計量燃油。",
-    "依序解釋空氣需求改變、感測與控制、噴油器開啟、燃油霧化及控制循環重複的因果關係。"
+    "Explain the connections and functions of the fuel tank, electric pump, filter, fuel rail, and injectors in order of fuel flow.",
+    "Distinguish the fuel-material flow from the sensor/control electrical-signal flow, and explain how the ECU uses inputs to drive the injectors and meter fuel.",
+    "Explain in sequence the causal relationship between a change in air demand, sensing and control, injector opening, fuel atomization, and repetition of the control cycle."
   ],
-  "studyQuestion": "若節氣門開度增加而引擎轉速與其他條件仍由控制系統判斷，空氣需求訊號如何影響 ECU 的噴油命令？請按感測器、ECU、噴油器與油軌燃油的因果順序說明，並指出為何節氣門本身不會直接計量燃油。",
-  "caveat": "本模型是以汽油引擎多點噴射為例的機械原理教學示意，不對應特定廠牌、車型、年份或完整電路／管路圖。感測器以進氣狀態元件概括表示；實車可能採不同感測器組合、泵與濾清器位置、油壓調節方式、回油或無回油架構及噴射配置。動畫只示意流向、訊號與開閉動作，並非實測時序或尺寸比例。",
+  "studyQuestion": "If throttle opening increases while engine speed and other conditions are still being assessed by the control system, how does the air-demand signal affect the ECU’s injection command? Explain the causal sequence involving the sensor, ECU, injectors, and fuel in the rail, and state why the throttle itself does not directly meter fuel.",
+  "caveat": "This model is a mechanical-principle teaching schematic based on gasoline-engine multipoint fuel injection. It does not correspond to any specific make, model, year, or complete electrical or fuel-line diagram. The sensor is represented in general terms as an intake-condition element; actual vehicles may use different sensor combinations, pump and filter locations, fuel-pressure regulation methods, return or returnless architectures, and injection configurations. The animation only illustrates flow direction, signals, and opening and closing actions; it does not show measured timing or dimensional scale.",
   "mathCourse": {
     "id": "5-6",
-    "title": "電子控制燃料供給裝置",
+    "title": "Electronic Fuel Supply System",
     "equations": [
       {
-        "name": "燃油體積流率",
+        "name": "Fuel volumetric flow rate",
         "equation": "Q = ΔV / Δt",
         "variables": [
           {
             "symbol": "Q",
-            "meaning": "通過供油路截面的體積流率",
+            "meaning": "Volumetric flow rate through a fuel-line cross-section",
             "unit": "m³/s"
           },
           {
             "symbol": "ΔV",
-            "meaning": "在時間間隔內通過的燃油體積",
+            "meaning": "Volume of fuel passing through during a time interval",
             "unit": "m³"
           },
           {
             "symbol": "Δt",
-            "meaning": "觀察的時間間隔",
+            "meaning": "Observation time interval",
             "unit": "s"
           }
         ],
-        "assumptions": "適用於指定時間區間的平均流率描述；若流量隨時間明顯脈動，須縮短時間區間或改用瞬時流率，且此式不描述泵的壓力能力或濾清器壓降。",
+        "assumptions": "Applicable as a description of the average flow rate over a specified time interval. If the flow rate pulsates significantly over time, shorten the interval or use the instantaneous flow rate instead. This equation does not describe the pump’s pressure capability or the pressure drop across the filter.",
         "workedExample": {
-          "question": "教學示例中，某供油路在 2.0 s 內輸送 0.00012 m³ 燃油，平均體積流率是多少？",
+          "question": "In a teaching example, a fuel line delivers 0.00012 m³ of fuel in 2.0 s. What is the average volumetric flow rate?",
           "steps": [
-            "使用 Q = ΔV / Δt，代入 ΔV = 0.00012 m³、Δt = 2.0 s。",
-            "計算 Q = 0.00012 / 2.0 = 0.000060 m³/s。"
+            "Use Q = ΔV / Δt, substituting ΔV = 0.00012 m³ and Δt = 2.0 s.",
+            "Calculate Q = 0.00012 / 2.0 = 0.000060 m³/s."
           ],
-          "answer": "平均體積流率為 6.0 × 10⁻⁵ m³/s；此為自訂教學數值，不代表實機規格。"
+          "answer": "The average volumetric flow rate is 6.0 × 10⁻⁵ m³/s; this is a user-defined teaching value and does not represent an actual equipment specification."
         }
       },
       {
-        "name": "理想孔口壓差流量模型",
+        "name": "Ideal Orifice Pressure-Difference Flow Model",
         "equation": "ṁ = C_d A √(2ρΔp)",
         "variables": [
           {
             "symbol": "ṁ",
-            "meaning": "通過噴孔的燃油質量流率",
+            "meaning": "Fuel mass flow rate through the injector orifice",
             "unit": "kg/s"
           },
           {
             "symbol": "C_d",
-            "meaning": "無因次流量係數，用以概括孔口收縮及損失",
+            "meaning": "Dimensionless flow coefficient, representing orifice contraction and losses",
             "unit": "1"
           },
           {
             "symbol": "A",
-            "meaning": "有效噴孔截面積",
+            "meaning": "Effective injector-orifice area",
             "unit": "m²"
           },
           {
             "symbol": "ρ",
-            "meaning": "燃油密度",
+            "meaning": "Fuel density",
             "unit": "kg/m³"
           },
           {
             "symbol": "Δp",
-            "meaning": "噴孔兩側壓力差",
+            "meaning": "Pressure difference across the injector orifice",
             "unit": "Pa"
           }
         ],
-        "assumptions": "用於不可壓縮液體、準穩態且壓差已知的簡化孔口估算，並假設 C_d 可代表主要流動損失；電磁閥開啟瞬態、燃油脈動、空化、霧化細節及實際噴油器幾何可能使模型失準，故不等同完整噴油器校正。",
+        "assumptions": "Used for a simplified orifice estimate for an incompressible liquid under quasi-steady conditions with a known pressure difference, assuming C_d represents the main flow losses. Injector solenoid opening transients, fuel pulsations, cavitation, atomization details, and actual injector geometry may make the model inaccurate; it is therefore not equivalent to complete injector calibration.",
         "workedExample": {
-          "question": "假設一個純教學用的等效噴孔有 C_d = 0.70、A = 1.0 × 10⁻⁷ m²、ρ = 740 kg/m³、Δp = 2.0 × 10⁴ Pa，估算質量流率。",
+          "question": "Assume a purely instructional equivalent injector orifice with C_d = 0.70, A = 1.0 × 10⁻⁷ m², ρ = 740 kg/m³, and Δp = 2.0 × 10⁴ Pa. Estimate the mass flow rate.",
           "steps": [
-            "代入 ṁ = C_d A √(2ρΔp)，根號內為 2 × 740 × 2.0 × 10⁴ = 2.96 × 10⁷ kg²/(m⁴·s²)。",
-            "開根號得約 5.44 × 10³ kg/(m²·s)；乘上 0.70 × 1.0 × 10⁻⁷ m²，得 ṁ ≈ 3.81 × 10⁻⁴ kg/s。"
+            "Substitute into ṁ = C_d A √(2ρΔp). The quantity inside the square root is 2 × 740 × 2.0 × 10⁴ = 2.96 × 10⁷ kg²/(m⁴·s²).",
+            "Taking the square root gives approximately 5.44 × 10³ kg/(m²·s). Multiplying by 0.70 × 1.0 × 10⁻⁷ m² gives ṁ ≈ 3.81 × 10⁻⁴ kg/s."
           ],
-          "answer": "理想化質量流率約為 3.8 × 10⁻⁴ kg/s；參數是自訂教學值，不代表任何特定設備性能。"
+          "answer": "The idealized mass flow rate is approximately 3.8 × 10⁻⁴ kg/s; the parameters are user-defined teaching values and do not represent the performance of any specific equipment."
         }
       },
       {
-        "name": "噴油器脈衝占空比",
+        "name": "Injector pulse duty cycle",
         "equation": "D = t_on / T × 100%",
         "variables": [
           {
             "symbol": "D",
-            "meaning": "一個控制週期中噴油器通電時間所占比例",
+            "meaning": "Fraction of a control cycle during which the injector is energized",
             "unit": "%"
           },
           {
             "symbol": "t_on",
-            "meaning": "噴油器驅動脈衝的通電時間",
+            "meaning": "Energized duration of the injector drive pulse",
             "unit": "s"
           },
           {
             "symbol": "T",
-            "meaning": "脈衝重複週期",
+            "meaning": "Pulse repetition period",
             "unit": "s"
           }
         ],
-        "assumptions": "適用於以矩形脈衝近似、週期性驅動的描述，並假設 0 ≤ t_on ≤ T；占空比只表示時間比例，不能單獨決定噴油質量，因為流量、壓差、閥門開啟延遲與控制策略也會影響計量。",
+        "assumptions": "Applicable to periodic drive signals approximated by rectangular pulses, assuming 0 ≤ t_on ≤ T. The duty cycle represents only a time proportion and cannot by itself determine the injected fuel mass, since flow rate, pressure difference, valve opening delay, and control strategy also affect metering.",
         "workedExample": {
-          "question": "某教學控制訊號每 0.020 s 重複一次，通電 0.0040 s，求占空比。",
+          "question": "A teaching control signal repeats every 0.020 s and is energized for 0.0040 s. Find the duty cycle.",
           "steps": [
-            "使用 D = t_on / T × 100%，代入 t_on = 0.0040 s、T = 0.020 s。",
-            "計算 0.0040 / 0.020 = 0.20，再乘 100%。"
+            "Use D = t_on / T × 100%, substituting t_on = 0.0040 s and T = 0.020 s.",
+            "Calculate 0.0040 / 0.020 = 0.20, then multiply by 100%."
           ],
-          "answer": "占空比為 20%；這僅說明訊號時間比例，不是實車噴油量或控制設定。"
+          "answer": "The duty cycle is 20%; this describes only the signal’s time proportion, not the fuel quantity injected or a control setting for a real vehicle."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能依油箱、電動泵、濾清器、油軌與噴油器的順序指出燃油移動方向，並分辨燃油路徑和 ECU 訊號路徑。",
-        "prerequisites": "具備觀察箭頭、辨認零件名稱與比較先後順序的經驗即可。",
-        "lesson": "把燃油想成沿管路前進的液體：油箱儲存，電動泵推送，濾清器攔截顆粒，油軌分配，噴油器在收到電訊號時短暫開啟。另一條路徑是感測器把進氣狀態交給 ECU，再由 ECU 發出控制脈衝；節氣門改變進氣，不是燃油泵。可用 Q = ΔV / Δt 的想法比較相同時間內通過的燃油多少。",
-        "activity": "用兩種顏色的箭頭在系統示意圖上分別標出燃油流與感測／控制訊號，並口述兩條路徑在噴油器處如何協同。",
-        "challenge": "若濾清器被移除，指出哪一段燃油路徑會少了顆粒攔截，並解釋為何感測器訊號仍不能直接推動燃油。"
+        "level": "Elementary School",
+        "objective": "Can identify the direction of fuel movement in the sequence of fuel tank, electric pump, filter, fuel rail, and injector, and distinguish the fuel path from the ECU signal path.",
+        "prerequisites": "Experience observing arrows, recognizing component names, and comparing sequence order is sufficient.",
+        "lesson": "Think of fuel as a liquid moving through pipes: the tank stores it, the electric pump pushes it, the filter traps particles, the fuel rail distributes it, and the injector opens briefly when it receives an electrical signal. A separate path carries intake-state information from sensors to the ECU, which then sends control pulses. The throttle changes the intake air; it is not the fuel pump. Use the idea Q = ΔV / Δt to compare how much fuel passes through in the same amount of time.",
+        "activity": "Use arrows in two colors on a system diagram to mark the fuel flow and the sensor/control signals separately, then describe how the two paths work together at the injector.",
+        "challenge": "If the filter is removed, identify which section of the fuel path no longer traps particles, and explain why the sensor signal still cannot directly move the fuel."
       },
       {
-        "level": "國中",
-        "objective": "能用比例計算平均燃油體積流率，並說明在其他條件相同時延長脈衝會增加噴油器通電時間。",
-        "prerequisites": "能換算常見公制單位、計算比值，並讀懂簡單流程圖。",
-        "lesson": "由 Q = ΔV / Δt 代入體積與時間，理解同一時間輸送體積增加時平均流率也增加。由 D = t_on / T × 100% 比較脈衝寬度與週期，可量化通電時間比例。占空比不等於燃油量，因為壓差及噴油器狀態也會影響流量。",
-        "activity": "以自訂的體積與時間資料計算兩段供油的平均流率，再以兩組通電時間和週期計算占空比，將結果標在表格與比例圖上。",
-        "challenge": "在週期固定時把通電時間加倍，計算占空比如何改變，並列出至少兩個仍可能使實際噴油量不按同一比例改變的因素。"
+        "level": "Middle School",
+        "objective": "Can calculate average fuel volumetric flow rate using proportions and explain that, under otherwise identical conditions, a longer pulse increases the injector’s energized duration.",
+        "prerequisites": "Can convert common metric units, calculate ratios, and read a simple flowchart.",
+        "lesson": "Substitute volume and time into Q = ΔV / Δt, and understand that the average flow rate increases when a greater volume is delivered in the same time. Compare pulse width and period using D = t_on / T × 100% to quantify the energized-time proportion. Duty cycle is not the same as fuel quantity, because pressure difference and injector condition also affect flow rate.",
+        "activity": "Use user-defined volume and time data to calculate the average flow rates for two fuel-delivery intervals, then use two sets of energized times and periods to calculate duty cycles. Show the results in a table and proportional diagram.",
+        "challenge": "Double the energized duration while keeping the period fixed, calculate how the duty cycle changes, and list at least two factors that could still prevent the actual injected fuel quantity from changing by the same proportion."
       },
       {
-        "level": "高中",
-        "objective": "能代數操作孔口壓差模型，解釋面積、燃油密度與壓差如何影響理想質量流率，並辨識模型限制。",
-        "prerequisites": "熟悉代數代入、平方根、科學記號與 Pa、m²、kg/m³ 等 SI 單位。",
-        "lesson": "理想孔口模型 ṁ = C_d A √(2ρΔp) 將噴孔面積、燃油密度與壓差連到質量流率。當其餘量固定，流率與面積成正比，與壓差平方根成正比，因此壓差增加四倍時理想流率增加兩倍。繪製 Δp 對 ṁ² 的示意圖可檢查這種關係，但實際噴油器瞬態及損失會造成偏離。",
-        "activity": "用自訂參數表逐項改變 A 或 Δp，計算理想 ṁ 並繪圖；在圖旁標出模型假設與未納入的閥門開啟瞬態。",
-        "challenge": "若壓差由 Δp 變成 2Δp，推導流率倍率並用一組自訂數值核算，同時說明為何不能由此推定特定車輛性能。"
+        "level": "High School",
+        "objective": "Can manipulate the orifice pressure-difference model algebraically, explain how area, fuel density, and pressure difference affect the ideal mass flow rate, and identify the model’s limitations.",
+        "prerequisites": "Familiarity with algebraic substitution, square roots, scientific notation, and SI units such as Pa, m², and kg/m³.",
+        "lesson": "The ideal orifice model ṁ = C_d A √(2ρΔp) relates injector-orifice area, fuel density, and pressure difference to mass flow rate. With all other quantities fixed, flow rate is proportional to area and to the square root of pressure difference; therefore, quadrupling the pressure difference doubles the ideal flow rate. A schematic plot of Δp against ṁ² can be used to check this relationship, but actual injector transients and losses cause deviations.",
+        "activity": "Use a user-defined parameter table to vary A or Δp one at a time, calculate the ideal ṁ, and plot the results. Note the model assumptions and the omitted valve-opening transient beside the graph.",
+        "challenge": "If the pressure difference changes from Δp to 2Δp, derive the flow-rate multiplier and verify it using a set of user-defined values. Also explain why this does not allow you to infer the performance of a specific vehicle."
       },
       {
-        "level": "大學",
-        "objective": "能以控制體觀念描述供油質量守恆，並將噴油器流量模型與 ECU 脈衝時序連接成簡化工程模型。",
-        "prerequisites": "具備微積分、基礎流體力學、電路訊號概念與量綱分析能力。",
-        "lesson": "將油箱後的供油路視為控制體，可由質量累積率等於流入減流出建立守恆式，並用 Q = ΔV / Δt 作為時間平均的量測估計。把孔口模型視為噴油器開啟期間的準穩態近似，若密度近似常數，可由 ṁ 與體積流率互換。進一步以脈衝函數表示閥門開閉，積分開啟期間流率可估算每次事件的燃油質量，但需承認延遲與流率瞬變。",
-        "activity": "建立一個簡化週期模型，將理想孔口流率乘上開啟時間估算單次質量，再比較固定週期下不同 t_on 的結果，並以單位檢查確認量綱。",
-        "challenge": "加入濾清器前後壓力差的符號表示，說明忽略供油路壓力損失會如何影響理想噴孔流率估計，並提出可測量的輸入量。"
+        "level": "University",
+        "objective": "Can describe fuel-supply mass conservation using a control-volume approach and connect an injector flow model with ECU pulse timing to form a simplified engineering model.",
+        "prerequisites": "Background in calculus, basic fluid mechanics, electrical signal concepts, and dimensional analysis.",
+        "lesson": "Treat the fuel-supply line downstream of the tank as a control volume. A conservation equation can be formed by setting the rate of mass accumulation equal to inflow minus outflow, with Q = ΔV / Δt used as a time-averaged measurement estimate. Treat the orifice model as a quasi-steady approximation while the injector is open. If density is approximately constant, mass flow rate and volumetric flow rate can be converted between one another. The valve opening and closing can then be represented by a pulse function, and integrating the flow rate during the open interval can estimate the fuel mass per event, while acknowledging delays and transient flow rates.",
+        "activity": "Build a simplified periodic model that estimates the mass per event by multiplying the ideal orifice flow rate by the opening duration. Compare results for different t_on values at a fixed period, and check dimensional consistency using units.",
+        "challenge": "Use symbolic notation for the pressure difference across the filter, and explain how neglecting pressure losses in the fuel supply line affects the ideal injector-orifice flow-rate estimate. Identify measurable input quantities."
       },
       {
-        "level": "研究所",
-        "objective": "能對供油與控制耦合模型進行無因次化、數值模擬與簡化系統辨識，並量化資料與假設對結果的影響。",
-        "prerequisites": "具備流體力學、數值計算、訊號處理、實驗設計與不確定度傳播基礎。",
-        "lesson": "可將脈衝週期、閥門開啟時間與流體響應時間尺度組成無因次時間比，判斷準穩態孔口假設是否合理。以離散時間模型表示 ECU 輸出脈衝、噴油器流率及油軌供油狀態，並用數值積分求每週期輸送質量。透過受控的教學台架資料辨識等效流量係數或延遲，同時傳播壓差、面積與時間量測的不確定度；不得將辨識值直接當作任一車型參數。",
-        "activity": "以合成資料建立脈衝流量模型，掃描時間步長與等效係數，檢查數值收斂，再以擾動輸入觀察輸出質量的敏感度。",
-        "challenge": "設計一項不涉及燃燒的台架驗證，列出可量測訊號、校正方式與主要誤差來源，並判斷資料是否足以區分流量係數誤差和開啟延遲。"
+        "level": "Graduate School",
+        "objective": "Can nondimensionalize and numerically simulate coupled fuel-supply and control models, perform simplified system identification, and quantify how data and assumptions affect the results.",
+        "prerequisites": "Background in fluid mechanics, numerical computation, signal processing, experimental design, and uncertainty propagation.",
+        "lesson": "Combine the pulse period, valve opening duration, and fluid response timescale into a dimensionless time ratio to assess whether the quasi-steady orifice assumption is reasonable. Represent the ECU output pulse, injector flow rate, and fuel-rail supply state in a discrete-time model, and use numerical integration to calculate the mass delivered per cycle. Use data from a controlled instructional test rig to identify an equivalent flow coefficient or delay, while propagating uncertainty in pressure difference, area, and time measurements. Do not treat identified values as parameters for any particular vehicle model.",
+        "activity": "Use synthetic data to build a pulse-flow model, sweep the time step and equivalent coefficient, check numerical convergence, and then observe the sensitivity of output mass to perturbed inputs.",
+        "challenge": "Design a non-combustion test-rig validation. List measurable signals, calibration methods, and major error sources, and determine whether the data are sufficient to distinguish flow-coefficient error from opening delay."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的燃油供給—電子計量研究問題，設計安全的實驗或模型驗證策略，並以不確定度界定結論範圍。",
-        "prerequisites": "具備進階流體與控制建模、實驗方法、統計推論及研究倫理與安全規範知識。",
-        "lesson": "研究可探討脈衝噴射在非定常壓差下偏離準穩態孔口模型的機制，或探討量測解析度如何限制等效參數可辨識性。將油軌、噴油器與 ECU 脈衝建構為多時間尺度系統，透過敏感度與可辨識性分析選擇觀測量，再以受控資料驗證模型外推範圍。研究設計須明示模型誤差、參數協方差及重複性，不把教學模型推論成未測車輛的表現。可能的延伸路徑包括瞬態流體、感測器融合、故障診斷或模型降階，並非唯一學習或研究方向。",
-        "activity": "撰寫一頁研究方案，提出一個關於壓差、脈衝與流量響應的可否證假設，設計不涉及實車性能調校的安全驗證程序，並規劃盲測或留出資料比較模型預測。",
-        "challenge": "提出一種能區分模型結構誤差與量測誤差的研究分析，說明如何用重複實驗、校正資料與信賴區間支持或推翻假設，並指出結果仍不能支持哪些未經驗證的實機主張。"
+        "level": "Doctoral Level",
+        "objective": "Formulate testable research questions about fuel supply and electronic metering, design safe experimental or model-validation strategies, and define the scope of conclusions in light of uncertainty.",
+        "prerequisites": "Demonstrate knowledge of advanced fluid and control modeling, experimental methods, statistical inference, and research ethics and safety standards.",
+        "lesson": "Research may examine the mechanisms by which pulsed injection deviates from a quasi-steady orifice model under unsteady pressure differentials, or how measurement resolution limits the identifiability of equivalent parameters. Model the fuel rail, injectors, and ECU pulses as a mult time-scale system; use sensitivity and identifiability analyses to select observables, then validate the model’s extrapolation range using controlled data. The research design must explicitly state model error, parameter covariance, and repeatability, and must not infer the performance of untested vehicles from an instructional model. Possible extensions include transient fluid dynamics, sensor fusion, fault diagnosis, or model reduction; these are not the only learning or research directions.",
+        "activity": "Write a one-page research proposal that presents a falsifiable hypothesis about pressure differential, pulses, and flow response; designs a safe validation procedure that does not involve tuning real-vehicle performance; and plans a blinded test or held-out data comparison of model predictions.",
+        "challenge": "Propose a research analysis that distinguishes model-structure error from measurement error, explain how repeated experiments, calibration data, and confidence intervals can support or refute the hypothesis, and identify which unvalidated claims about real hardware the results still cannot support."
       }
     ]
   }

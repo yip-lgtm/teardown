@@ -1,110 +1,146 @@
 {
   "id": "3-3",
-  "title": "水刀加工機",
+  "title": "Waterjet Cutting Machine",
   "equations": [
     {
-      "name": "理想噴嘴的壓力能—速度轉換（伯努力近似）",
+      "name": "Pressure-to-velocity conversion in an ideal nozzle (Bernoulli approximation)",
       "equation": "v ≈ √(2Δp/ρ)",
       "variables": [
-        { "symbol": "v", "meaning": "噴嘴出口水流速度", "unit": "m/s" },
-        { "symbol": "Δp", "meaning": "噴嘴前後的壓力差", "unit": "Pa" },
-        { "symbol": "ρ", "meaning": "水的質量密度", "unit": "kg/m³" }
+        {
+          "symbol": "v",
+          "meaning": "Water velocity at the nozzle outlet",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "Δp",
+          "meaning": "Pressure difference across the nozzle",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Mass density of water",
+          "unit": "kg/m³"
+        }
       ],
-      "assumptions": "假設水近似不可壓縮、穩態流動，入口速度可忽略，且壓力能主要轉成射流動能；實際管路、噴嘴損失、湍流、空化及磨料混合均會使出口速度偏離此理想值。此式不代表特定水刀的工作壓力或速度。",
+      "assumptions": "Assume water is approximately incompressible and the flow is steady, the inlet velocity is negligible, and pressure energy is converted primarily into jet kinetic energy. In practice, piping and nozzle losses, turbulence, cavitation, and abrasive mixing all cause the outlet velocity to deviate from this ideal value. This equation does not represent the operating pressure or velocity of any specific waterjet.",
       "workedExample": {
-        "question": "教學假設壓力差 Δp = 800 000 Pa、水密度 ρ = 1 000 kg/m³，理想出口速度約為多少？",
+        "question": "For this instructional example, assume a pressure difference Δp = 800 000 Pa and water density ρ = 1 000 kg/m³. What is the approximate ideal outlet velocity?",
         "steps": [
-          "代入 v ≈ √(2Δp/ρ) = √(2 × 800 000 Pa ÷ 1 000 kg/m³)。",
-          "根號內為 1 600 m²/s²，因此 v ≈ 40 m/s。"
+          "Substitute into v ≈ √(2Δp/ρ) = √(2 × 800 000 Pa ÷ 1 000 kg/m³).",
+          "The quantity inside the square root is 1 600 m²/s², so v ≈ 40 m/s."
         ],
-        "answer": "理想估算出口速度為 40 m/s；這是自訂教學算例，不是實機規格。"
+        "answer": "The estimated ideal outlet velocity is 40 m/s. This is a custom instructional example, not a machine specification."
       }
     },
     {
-      "name": "噴嘴體積流率與截面速度關係",
+      "name": "Relationship between nozzle volumetric flow rate and cross-sectional velocity",
       "equation": "Q = A v",
       "variables": [
-        { "symbol": "Q", "meaning": "體積流率", "unit": "m³/s" },
-        { "symbol": "A", "meaning": "噴流截面積", "unit": "m²" },
-        { "symbol": "v", "meaning": "截面平均流速", "unit": "m/s" }
+        {
+          "symbol": "Q",
+          "meaning": "Volumetric flow rate",
+          "unit": "m³/s"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Jet cross-sectional area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Mean cross-sectional velocity",
+          "unit": "m/s"
+        }
       ],
-      "assumptions": "用於近似穩態且密度變化可忽略的單一水流截面，v 是該截面的平均速度；若噴嘴流場不均、流量脈動、洩漏或存在磨料／多相流，需改用更完整的流場模型。水刀切割的實際流量不可由此教學例題推定。",
+      "assumptions": "This applies to a single water-flow cross-section under approximately steady conditions where density changes can be neglected; v is the mean velocity at that cross-section. If the nozzle flow is nonuniform, the flow rate fluctuates, there is leakage, or abrasives/multiphase flow are present, a more complete flow-field model is required. The actual flow rate of a waterjet cutting operation cannot be inferred from this instructional example.",
       "workedExample": {
-        "question": "假設一個教學用圓形等效噴流截面 A = 2.0 × 10⁻⁶ m²，平均速度 v = 40 m/s，體積流率為多少？",
+        "question": "Assume an instructional circular equivalent jet cross-sectional area A = 2.0 × 10⁻⁶ m² and mean velocity v = 40 m/s. What is the volumetric flow rate?",
         "steps": [
-          "依 Q = Av，代入 Q = (2.0 × 10⁻⁶ m²)(40 m/s)。",
-          "相乘得 Q = 8.0 × 10⁻⁵ m³/s；量綱 m²·m/s = m³/s。"
+          "Using Q = Av, substitute Q = (2.0 × 10⁻⁶ m²)(40 m/s).",
+          "Multiplying gives Q = 8.0 × 10⁻⁵ m³/s; the units are m²·m/s = m³/s."
         ],
-        "answer": "體積流率為 8.0 × 10⁻⁵ m³/s（亦即 0.080 L/s），僅為自訂算例。"
+        "answer": "The volumetric flow rate is 8.0 × 10⁻⁵ m³/s (equivalent to 0.080 L/s), for this custom example only."
       }
     },
     {
-      "name": "定位滑座的等速路徑運動",
+      "name": "Constant-speed path motion of the positioning carriage",
       "equation": "L = u t",
       "variables": [
-        { "symbol": "L", "meaning": "切割頭沿設定路徑移動的距離", "unit": "m" },
-        { "symbol": "u", "meaning": "切割頭沿路徑的平均移動速度", "unit": "m/s" },
-        { "symbol": "t", "meaning": "沿該路徑段移動所需時間", "unit": "s" }
+        {
+          "symbol": "L",
+          "meaning": "Distance traveled by the cutting head along the specified path",
+          "unit": "m"
+        },
+        {
+          "symbol": "u",
+          "meaning": "Average speed of the cutting head along the path",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Time required to travel along that path segment",
+          "unit": "s"
+        }
       ],
-      "assumptions": "此式假設路徑段上的速度固定，適合說明數值控制定位滑座與路徑時間的基本關係；實際運動會受加減速、轉角降速、軸向耦合、控制器規劃及切割製程限制，不能用等速式單獨預測加工品質或實機循環時間。",
+      "assumptions": "This equation assumes constant speed along the path segment and is suitable for explaining the basic relationship between a numerically controlled positioning carriage and path-travel time. Actual motion is affected by acceleration and deceleration, reduced speed at corners, axis coupling, controller planning, and cutting-process constraints. The constant-speed equation alone cannot predict machining quality or the actual machine cycle time.",
       "workedExample": {
-        "question": "假設切割頭以平均速度 u = 0.012 m/s 沿一段直線路徑移動 L = 0.36 m，需時多少？",
+        "question": "Assume the cutting head moves along a straight path of length L = 0.36 m at an average speed u = 0.012 m/s. How long does it take?",
         "steps": [
-          "由 L = ut 整理得 t = L/u。",
-          "代入 t = 0.36 m ÷ 0.012 m/s = 30 s。"
+          "Rearranging L = ut gives t = L/u.",
+          "Substitute t = 0.36 m ÷ 0.012 m/s = 30 s."
         ],
-        "answer": "此理想等速路徑段需 30 s；數值為自訂教學例，不表示任何實際機台的切割速度。"
+        "answer": "This ideal constant-speed path segment takes 30 s. The values are a custom instructional example and do not represent the cutting speed of any actual machine."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能用觀察描述泵組、封閉管路、切割頭噴嘴、工件與切割床的分工，並指出龍門滑座負責移動切割頭。",
-      "prerequisites": "能辨認水流、方向、快慢與直線距離等日常現象。",
-      "lesson": "把泵組想成替水加壓的來源，封閉管路則把水送到切割頭，噴嘴把水集中成細而快的射流。射流作用於工件，切流水落向承載工件的切割床；滑座移動的是切割頭，不是讓工件自行沿路徑移動。",
-      "activity": "用箭頭卡片排出「泵組→高壓管→切割頭噴嘴→工件→切割床」的能量與水流路徑，再用紙板模型指出滑座移動方向。",
-      "challenge": "若泵組運轉但噴嘴堵塞，請說明為何只移動滑座仍不能形成正常切縫。"
+      "level": "Elementary School",
+      "objective": "Can describe the roles of the pump unit, closed piping, cutting-head nozzle, workpiece, and cutting bed through observation, and identify that the gantry carriage moves the cutting head.",
+      "prerequisites": "Can recognize everyday phenomena such as water flow, direction, speed, and straight-line distance.",
+      "lesson": "Think of the pump unit as the source that pressurizes the water, while the closed piping carries the water to the cutting head, where the nozzle concentrates it into a thin, fast jet. The jet acts on the workpiece, and the spent cutting water falls onto the cutting bed that supports the workpiece. The carriage moves the cutting head; it does not make the workpiece move along the path on its own.",
+      "activity": "Arrange arrow cards to show the energy and water-flow path “pump unit → high-pressure pipe → cutting-head nozzle → workpiece → cutting bed,” then use a cardboard model to indicate the direction in which the carriage moves.",
+      "challenge": "If the pump unit is running but the nozzle is blocked, explain why moving the carriage alone cannot produce a normal cut."
     },
     {
-      "level": "國中",
-      "objective": "能說明壓力差提高時理想射流速度如何改變，並以 Q = Av 和 L = ut 進行比例比較及單位代入。",
-      "prerequisites": "理解面積、速度、時間與體積的基本概念，能進行比例和單位換算。",
-      "lesson": "以 v ≈ √(2Δp/ρ) 認識理想壓力能轉成射流動能的趨勢：在密度不變時，壓力差加倍不代表速度加倍。用 Q = Av 連結噴流截面與體積流率，再用 L = ut 估算等速移動一段路徑所需時間。",
-      "activity": "使用題內自訂數值，分別代入壓力差、流率與路徑運動公式，並檢查每一步的 SI 單位是否相符。",
-      "challenge": "固定密度與噴流截面，若理想壓力差變為原來四倍，推論速度與體積流率各變為幾倍，並指出這仍未包含哪些損失。"
+      "level": "Middle School",
+      "objective": "Can explain how ideal jet velocity changes as the pressure difference increases, and use Q = Av and L = ut for proportional comparisons and unit substitution.",
+      "prerequisites": "Understands the basic concepts of area, velocity, time, and volume, and can perform proportional reasoning and unit conversions.",
+      "lesson": "Use v ≈ √(2Δp/ρ) to understand the trend of ideal pressure energy converting into jet kinetic energy: at constant density, doubling the pressure difference does not mean the velocity doubles. Use Q = Av to relate jet cross-section to volumetric flow rate, then use L = ut to estimate the time needed to travel a path segment at constant speed.",
+      "activity": "Substitute the custom values given in the problem into the pressure-difference, flow-rate, and path-motion equations, and check that the SI units are consistent at every step.",
+      "challenge": "With density and jet cross-section fixed, if the ideal pressure difference becomes four times its original value, determine how many times greater the velocity and volumetric flow rate become, and identify which losses are still excluded."
     },
     {
-      "level": "高中",
-      "objective": "能以代數推導理想噴流速度和流率關係，繪製變數關係圖，並分辨理想模型與實際設備的差距。",
-      "prerequisites": "熟悉平方根、代數移項、函數圖形、SI 單位與基本能量概念。",
-      "lesson": "將伯努力近似整理為速度對壓力差的平方根函數，並由 Q = Av 推得固定面積下流率隨速度成正比。以圖表比較壓力差、理想出口速度及流率，說明曲線不是任意直線外推。路徑式 L = ut 描述的是定位滑座運動，不直接決定材料切除效果；噴嘴損失、材料與控制加減速都會造成偏差。",
-      "activity": "建立一組明確標示為教學假設的壓力差與截面資料表，計算 v 和 Q 後繪圖，並在圖旁列出模型未包含的管路及噴嘴損失。",
-      "challenge": "若路徑包含直角轉彎，說明為何以總長度除以單一等速值估算時間可能失準，並提出可在圖表中呈現的改進方式。"
+      "level": "High School",
+      "objective": "Can derive the ideal jet velocity and flow-rate relationships algebraically, plot relationships between variables, and distinguish an ideal model from actual equipment.",
+      "prerequisites": "Familiar with square roots, algebraic rearrangement, function graphs, SI units, and basic energy concepts.",
+      "lesson": "Rearrange the Bernoulli approximation as a square-root function of velocity versus pressure difference, and use Q = Av to derive that, at a fixed area, flow rate is proportional to velocity. Use graphs to compare pressure difference, ideal outlet velocity, and flow rate, explaining why the curve should not be extrapolated as an arbitrary straight line. The path equation L = ut describes positioning-carriage motion; it does not directly determine material removal. Nozzle losses, the material, and control-system acceleration and deceleration all cause deviations.",
+      "activity": "Create a table of pressure differences and cross-sectional data clearly labeled as instructional assumptions, calculate v and Q, and plot the results. Beside the graph, list the piping and nozzle losses omitted from the model.",
+      "challenge": "If the path includes a right-angle turn, explain why estimating time by dividing the total length by a single constant speed may be inaccurate, and suggest an improvement that could be shown in a graph."
     },
     {
-      "level": "大學",
-      "objective": "能以能量守恆、連續方程與向量路徑描述水刀的水力轉換及定位運動，並提出具有適用範圍的工程模型。",
-      "prerequisites": "具備微積分、向量、流體力學基礎與基本數值計算能力。",
-      "lesson": "從穩態機械能平衡推導理想噴嘴速度，再以連續方程 Q = Av 檢核流量與截面量綱。將滑座路徑表示為位置向量 r(t)，其速度為 dr/dt；只有路徑段速率近似固定時，才可簡化成 L = ut。進一步討論泵組、封閉高壓管路與噴嘴的能量傳遞，並將損失以待量測或待估參數表示，而非假設設備規格。",
-      "activity": "以離散路徑點建立二維位置表，計算各段長度及等速時間估計，再用能量平衡與連續方程檢查一組假設水力資料的量綱一致性。",
-      "challenge": "建立包含噴嘴損失係數與非定常滑座速度的簡化模型，指出需要哪些量測才能比較其預測與理想模型。"
+      "level": "University",
+      "objective": "Can describe waterjet hydraulic conversion and positioning motion using energy conservation, the continuity equation, and vector paths, and formulate an engineering model with a clearly stated range of applicability.",
+      "prerequisites": "Has a foundation in calculus, vectors, fluid mechanics, and basic numerical computation.",
+      "lesson": "Derive the ideal nozzle velocity from a steady mechanical energy balance, then use the continuity equation Q = Av to check the dimensional consistency of flow rate and cross-sectional quantities. Represent the carriage path as a position vector r(t), whose velocity is dr/dt; it can be simplified to L = ut only when the path-segment speed is approximately constant. Further discuss energy transfer through the pump unit, closed high-pressure piping, and nozzle, and represent losses as parameters to be measured or estimated rather than assuming equipment specifications.",
+      "activity": "Use discrete path points to create a two-dimensional position table, calculate the length and constant-speed time estimate for each segment, then use the energy balance and continuity equation to check the dimensional consistency of a set of assumed hydraulic data.",
+      "challenge": "Develop a simplified model incorporating a nozzle loss coefficient and non-steady carriage velocity, and identify the measurements needed to compare its predictions with those of the ideal model."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法與系統辨識處理水刀理想模型的偏差，並評估泵組—管路—噴嘴—運動控制的耦合。",
-      "prerequisites": "具備流體力學、數值分析、量測資料處理及控制或機電系統的基礎。",
-      "lesson": "以雷諾數等無因次量描述流態，並將實際出口速度寫成理想速度乘上待辨識的流出係數；相關係數須由適當實驗或可信設備資料取得，不能由模型外觀推定。可用數值方法分析沿管路的壓損，並用時間序列辨識泵壓變化與噴流／滑座狀態的耦合。比較模型時須交代網格或時間步長、邊界條件、量測解析度及參數可辨識性。",
-      "activity": "使用明確標註為合成教學資料的壓差、流率與路徑位置序列，擬合簡化流出係數和分段運動模型，並以殘差圖檢查偏差。",
-      "challenge": "設計一個能區分壓力波動、噴嘴流出差異與滑座速度誤差的辨識方案，說明感測量、取樣同步與模型不可辨識時的處理方式。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to address deviations from the ideal waterjet model, and evaluate coupling among the pump unit, piping, nozzle, and motion control.",
+      "prerequisites": "Has a foundation in fluid mechanics, numerical analysis, measurement-data processing, and control or mechatronic systems.",
+      "lesson": "Use dimensionless quantities such as the Reynolds number to describe the flow regime, and express the actual outlet velocity as the ideal velocity multiplied by a discharge coefficient to be identified. Relevant coefficients must be obtained from appropriate experiments or reliable equipment data; they cannot be inferred from the model’s form. Numerical methods can be used to analyze pressure losses along the piping, and time series can be used to identify coupling between changes in pump pressure and the state of the jet/carriage. When comparing models, report the mesh or time-step size, boundary conditions, measurement resolution, and parameter identifiability.",
+      "activity": "Use pressure-difference, flow-rate, and path-position sequences explicitly labeled as synthetic instructional data to fit a simplified discharge coefficient and piecewise motion model, then use residual plots to examine deviations.",
+      "challenge": "Design an identification plan that can distinguish pressure fluctuations, nozzle discharge variations, and carriage-speed errors. Specify the measured quantities, sampling synchronization, and how to handle cases where the model is not identifiable."
     },
     {
-      "level": "博士",
-      "objective": "能提出可檢驗的新研究問題，發展跨水力、材料侵蝕與定位控制的模型，並以實驗驗證及不確定度分析界定結論。",
-      "prerequisites": "具備進階流體與加工建模能力，並能設計實驗、分析不確定度及批判性解讀研究證據。",
-      "lesson": "可研究瞬態泵壓與噴流結構如何共同影響材料侵蝕，或研究滑座轉角速度規劃與切縫幾何之間的關係；這些是可延伸方向，而非唯一學習路徑。研究模型可耦合可壓縮效應、湍流、噴流破碎、材料移除與控制器動態，但應依研究問題選擇必要物理，而非無條件堆疊複雜度。以獨立實驗驗證模型，報告感測器校正、重複性、參數相關性、量測與模型不確定度，並清楚區分觀測、推論與尚待檢驗的假說。",
-      "activity": "撰寫一頁研究計畫，提出可否證假說、控制變因、非特定設備的安全量測策略、模型驗證資料及不確定度傳播方法。",
-      "challenge": "提出一項具原創性的研究方向，說明其相較於理想伯努力、連續方程與等速路徑模型新增了什麼可檢驗機制，以及哪些結果可能推翻假說。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate testable new research questions, develop models spanning hydraulics, material erosion, and positioning control, and define the scope of conclusions through experimental validation and uncertainty analysis.",
+      "prerequisites": "Has advanced capabilities in fluid and machining modeling, and can design experiments, analyze uncertainty, and critically interpret research evidence.",
+      "lesson": "You could investigate how transient pump pressure and jet structure jointly affect material erosion, or study the relationship between slide angular-velocity planning and kerf geometry. These are possible extensions, not the only learning paths. A research model could couple compressibility effects, turbulence, jet breakup, material removal, and controller dynamics, but include only the physics needed to address the research question rather than adding complexity indiscriminately. Validate the model using independent experiments, report sensor calibration, repeatability, parameter correlations, measurement and model uncertainties, and clearly distinguish observations, inferences, and hypotheses that remain to be tested.",
+      "activity": "Write a one-page research proposal that presents a falsifiable hypothesis, controlled variables, a safe measurement strategy that is not specific to any particular equipment, data for model validation, and a method for propagating uncertainty.",
+      "challenge": "Propose an original research direction. Explain what testable mechanism it adds beyond the ideal Bernoulli, continuity, and constant-speed path models, and what results could disprove the hypothesis."
     }
   ]
 }

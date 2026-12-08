@@ -1,15 +1,15 @@
 {
   "id": "3-1",
   "chapter": 3,
-  "chapterTitle": "工廠生產機械",
-  "name": "重量平衡器",
-  "detail": "以概念工程模型呈現工廠中的重量平衡與檢測工位：輸送帶將待測工件送上稱重平台，平台由彈性支承承載；位移連桿將平台微小下沉傳至指針，刻度盤供操作者判讀。檢測旗標作為超出設定範圍時的可視提示，手動復位桿使旗標回到待測狀態。各件以清楚分離的色彩與爆炸位移展示，著重平衡、載重位移、機械傳訊及檢測判讀，不描繪未經證實的特定商用機型。",
-  "modelFamily": "工廠機械式稱重與平衡檢測工位",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Factory Production Machinery",
+  "name": "Weight Balancer",
+  "detail": "A conceptual engineering model of a factory weighing and inspection station: a conveyor belt moves the workpiece to be tested onto a weighing platform supported by elastic elements. A displacement linkage transfers the platform’s slight downward movement to a pointer, which the operator reads against a dial. An inspection flag provides a visual indication when the reading exceeds the set range, and a manual reset lever returns the flag to its ready state. Components are shown with clearly differentiated colors and exploded spacing, emphasizing balance, load-induced displacement, mechanical signal transmission, and inspection interpretation. No unverified, specific commercial model is depicted.",
+  "modelFamily": "Factory Mechanical Weighing and Over-Limit Inspection Station",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "frame",
-      "label": "承載機架",
+      "label": "Load-Bearing Frame",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#475569",
-      "function": "提供整體剛性支承，固定稱重機構與檢測指示組件；輸送帶與平台的反作用力經機架傳至地面。"
+      "function": "Provides rigid support for the assembly and secures the weighing mechanism and inspection indicators. Reaction forces from the conveyor belt and platform are transmitted through the frame to the floor."
     },
     {
       "id": "infeed",
-      "label": "進料輸送帶",
+      "label": "Infeed Conveyor Belt",
       "geometry": "belt",
       "position": [
         -1.45,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#2563EB",
-      "function": "將待測工件送至稱重平台；稱重判讀時工件須停留在平台上，輸送帶不代表量測感測器。"
+      "function": "Moves the workpiece to be tested onto the weighing platform. The workpiece must remain on the platform for the weighing reading; the conveyor belt is not a measurement sensor."
     },
     {
       "id": "weighing-platform",
-      "label": "稱重平台",
+      "label": "Weighing Platform",
       "geometry": "box",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#0F766E",
-      "function": "直接承托工件並把重力載荷傳給下方彈性支承；平台微量下沉是機械式量測的輸入。"
+      "function": "Directly supports the workpiece and transfers its gravitational load to the elastic supports below. The platform’s slight downward movement is the input to the mechanical measurement."
     },
     {
       "id": "spring-support",
-      "label": "彈性支承組",
+      "label": "Elastic Support Assembly",
       "geometry": "spring",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#EAB308",
-      "function": "在平台與機架之間提供回復力；載荷增大時彈性壓縮量增加，卸載後推平台回復。"
+      "function": "Provides a restoring force between the platform and frame. As the load increases, the elastic compression increases; when the load is removed, the supports push the platform back."
     },
     {
       "id": "linkage",
-      "label": "位移傳遞連桿",
+      "label": "Displacement Transfer Linkage",
       "geometry": "rod",
       "position": [
         0.78,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#EA580C",
-      "function": "一端連接可動平台機構，將平台的微小垂直位移傳給指示機構；不自行產生量測訊號。"
+      "function": "One end connects to the movable platform mechanism and transfers the platform’s slight vertical displacement to the indicating mechanism; it does not generate a measurement signal on its own."
     },
     {
       "id": "dial",
-      "label": "刻度盤與指針",
+      "label": "Dial and Pointer",
       "geometry": "disc",
       "position": [
         1.05,
@@ -137,11 +137,11 @@
         0.3
       ],
       "color": "#F8FAFC",
-      "function": "刻度提供重量判讀基準，指針受連桿帶動而偏轉；讀值須在工件穩定且機構已校準的前提下解讀。"
+      "function": "The scale provides a reference for reading the weight, while the linkage deflects the pointer. Interpret the reading only when the workpiece is stable and the mechanism has been calibrated."
     },
     {
       "id": "limit-flag",
-      "label": "超限檢測旗標",
+      "label": "Over-Limit Inspection Flag",
       "geometry": "panel",
       "position": [
         1.05,
@@ -159,11 +159,11 @@
         0.2
       ],
       "color": "#DC2626",
-      "function": "作為超出示意允許範圍時的機械可視提示，由指示機構觸發；僅為概念性檢測旗標，不代表特定標準或實際設定值。"
+      "function": "Provides a mechanical visual indication when the reading exceeds the illustrative permitted range and is triggered by the indicating mechanism. This is a conceptual inspection flag only; it does not represent a specific standard or actual setpoint."
     },
     {
       "id": "reset-lever",
-      "label": "旗標復位桿",
+      "label": "Flag Reset Lever",
       "geometry": "rod",
       "position": [
         1.45,
@@ -181,29 +181,29 @@
         0.45
       ],
       "color": "#7C3AED",
-      "function": "操作者在檢測後手動解除並復位旗標，使檢測提示回到可進行下一件檢查的狀態；不改變彈簧的量測原理。"
+      "function": "After inspection, the operator manually releases and resets the flag, returning the inspection indicator to a state ready for the next item. This does not change the spring-based measurement principle."
     }
   ],
   "energyPath": [
-    "工件由進料輸送帶移至平台，輸送帶的運動能量只負責送料。",
-    "工件重力形成向下載荷，經稱重平台傳至彈性支承與承載機架。",
-    "載荷使彈性支承壓縮並令平台產生微小位移；彈性回復力與載荷達成平衡。",
-    "平台位移經位移傳遞連桿轉成指針偏轉，操作者依刻度讀取並判斷。",
-    "若指示越過概念性上限，機構觸發超限檢測旗標；檢查後由復位桿手動復位。"
+    "The workpiece moves from the infeed conveyor belt to the platform; the conveyor’s motion energy is used only for feeding.",
+    "The workpiece’s gravity creates a downward load, which is transmitted through the weighing platform to the elastic supports and load-bearing frame.",
+    "The load compresses the elastic supports and causes a slight displacement of the platform; the elastic restoring force balances the load.",
+    "The platform displacement is converted into pointer deflection by the displacement transfer linkage, allowing the operator to read and interpret the scale.",
+    "If the pointer passes the conceptual upper limit, the mechanism triggers the over-limit inspection flag; after inspection, the flag is manually reset using the reset lever."
   ],
-  "principle": "此模型示意機械式彈性稱重與檢測的因果關係：靜置工件的重力載荷使彈性支承產生可逆變形，平台位移經連桿傳至指針，形成可讀的機械指示。載荷越大，平衡位置的位移通常越大，但刻度與載荷的對應須由實際機構校準，不能僅由示意模型推定。當指針進入設定範圍外，超限旗標提供目視提示；卸載後彈性支承回復，旗標則可能須由操作者手動復位。輸送帶只負責移送工件，檢測發生在工件停止且讀值穩定時。本概念模型不指定荷重範圍、精度或特定商品結構。",
+  "principle": "This model illustrates the causal relationships in mechanical elastic weighing and inspection: the gravitational load of a stationary workpiece causes reversible deformation of the elastic supports, and the platform displacement is transmitted through a linkage to the pointer, producing a readable mechanical indication. A greater load generally produces a greater displacement at the equilibrium position, but the relationship between scale readings and load must be calibrated for the actual mechanism and cannot be inferred from the illustrative model alone. When the pointer enters a range outside the set limits, the over-limit flag provides a visual indication. After unloading, the elastic supports recover, while the flag may need to be reset manually by the operator. The conveyor belt only moves the workpiece; inspection takes place when the workpiece is stationary and the reading is stable. This conceptual model does not specify a load range, accuracy, or any particular commercial design.",
   "animationStages": [
     {
-      "title": "送料至平台",
-      "explanation": "進料輸送帶運轉，把待測工件送上稱重平台；此時不將輸送帶送料動作誤作重量訊號。",
+      "title": "Feed to Platform",
+      "explanation": "The infeed conveyor belt runs and moves the workpiece to be tested onto the weighing platform. The conveyor’s feeding action should not be mistaken for a weight signal.",
       "activeParts": [
         "infeed",
         "weighing-platform"
       ]
     },
     {
-      "title": "承載並達成平衡",
-      "explanation": "工件停在平台上，重力載荷使彈性支承壓縮，平台略微下移；支承回復力逐步增加，直到與載荷平衡。",
+      "title": "Support the Load and Reach Equilibrium",
+      "explanation": "The workpiece stops on the platform. Its gravitational load compresses the elastic supports and moves the platform slightly downward; the restoring force gradually increases until it balances the load.",
       "activeParts": [
         "weighing-platform",
         "spring-support",
@@ -211,8 +211,8 @@
       ]
     },
     {
-      "title": "傳遞位移並檢測",
-      "explanation": "平台位移經連桿帶動指針轉動；操作者讀取穩定刻度，若越過示意上限，超限旗標翻出提示。",
+      "title": "Transmit Displacement and Inspect",
+      "explanation": "The linkage transfers platform displacement to the pointer, causing it to rotate. The operator reads the stable scale; if the pointer passes the illustrative upper limit, the over-limit flag flips out as a warning.",
       "activeParts": [
         "linkage",
         "dial",
@@ -220,8 +220,8 @@
       ]
     },
     {
-      "title": "卸載與復位",
-      "explanation": "工件離開後載荷解除，彈性支承推平台回到初始位置，指針回落；操作者以復位桿收回超限旗標，準備下一次檢測。",
+      "title": "Unload and Reset",
+      "explanation": "Once the workpiece leaves, the load is removed. The elastic supports push the platform back to its initial position, and the pointer returns. The operator uses the reset lever to retract the over-limit flag, preparing for the next inspection.",
       "activeParts": [
         "infeed",
         "weighing-platform",
@@ -312,170 +312,170 @@
     "reset-lever"
   ],
   "learningObjectives": [
-    "能沿載荷路徑說明工件重力如何由稱重平台傳到彈性支承與機架，並指出輸送帶僅負責送料。",
-    "能解釋彈性變形、回復力與平台平衡位置如何形成重量指示，並說明連桿和指針的訊號傳遞關係。",
-    "能依正確先後描述送料、靜置量測、超限提示及卸載復位，並辨認示意模型不能用來推定實機精度或量程。"
+    "Can explain along the load path how the workpiece’s gravity is transmitted from the weighing platform to the elastic supports and frame, and identify that the conveyor belt is used only for feeding.",
+    "Can explain how elastic deformation, restoring force, and the platform’s equilibrium position produce a weight indication, and describe how the linkage and pointer transmit the signal.",
+    "Can describe, in the correct sequence, feeding, stationary measurement, over-limit indication, and unloading and resetting, and recognize that the illustrative model cannot be used to infer the accuracy or capacity range of an actual machine."
   ],
-  "studyQuestion": "若同一工件停穩後使平台下沉更多，請依序指出載荷、彈性支承、位移連桿與指針之間的因果變化；若指針超過示意上限，旗標如何提示，卸載後哪些部件回復、哪個部件可能需要手動復位？",
-  "caveat": "重量平衡器在此作為機械式稱重與超限提示的概念工程模型；這是教學用構想，並非宣稱存在某一特定實物或已驗證的商用機型。旗標觸發方式、刻度對應、彈性特性與校準方式均為示意，未提供裝配尺寸、製造參數、量程或精度，不可據此作實際稱重或安全判定。",
+  "studyQuestion": "If the same workpiece causes the platform to move farther down after it has come to a stable stop, describe in sequence the causal changes involving the load, elastic supports, displacement linkage, and pointer. If the pointer passes the illustrative upper limit, how does the flag indicate this? After unloading, which components recover, and which component may need to be reset manually?",
+  "caveat": "The Weight Balancer is used here as a conceptual engineering model of mechanical weighing and over-limit indication. This is an educational concept, not a claim that a specific physical product or verified commercial model exists. The flag’s triggering method, scale relationship, elastic properties, and calibration method are illustrative. No assembly dimensions, manufacturing parameters, capacity range, or accuracy are provided; this model must not be used for actual weighing or safety decisions.",
   "mathCourse": {
     "id": "3-1",
-    "title": "重量平衡器",
+    "title": "Weight balancer",
     "equations": [
       {
-        "name": "靜態彈簧載荷平衡（胡克定律）",
-        "equation": "mg = kx，故 x = mg / k",
+        "name": "Static spring-load balance (Hooke’s law)",
+        "equation": "mg = kx, therefore x = mg / k",
         "variables": [
           {
             "symbol": "m",
-            "meaning": "停留在平台上的工件質量",
+            "meaning": "Mass of the workpiece resting on the platform",
             "unit": "kg"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Gravitational acceleration",
             "unit": "m·s⁻²"
           },
           {
             "symbol": "k",
-            "meaning": "彈性支承的等效線性剛度",
+            "meaning": "Equivalent linear stiffness of the elastic support",
             "unit": "N·m⁻¹"
           },
           {
             "symbol": "x",
-            "meaning": "相對無載平衡位置的支承壓縮量",
+            "meaning": "Support compression relative to the unloaded equilibrium position",
             "unit": "m"
           }
         ],
-        "assumptions": "工件已停止且平台達靜態平衡，載荷由彈性支承承受；支承在所考慮範圍內近似線性、可逆，並忽略平台自重或已將其零點扣除。支承非線性、摩擦、遲滯、偏載、振動或觸底時，此簡式不再充分；模型未給定實機剛度或量程。",
+        "assumptions": "The workpiece has stopped and the platform is in static equilibrium, with the load supported by the elastic support. The support is approximately linear and reversible over the range considered, and the platform’s own weight is neglected or has been tared out. This simplified equation is no longer sufficient if the support is nonlinear, or if there is friction, hysteresis, an off-center load, vibration, or bottoming out. The model does not specify the actual machine’s stiffness or measurement range.",
         "workedExample": {
-          "question": "假設一個教學用工件質量為 1.20 kg，彈性支承等效剛度為 240 N·m⁻¹，取 g = 9.81 m·s⁻²，估算靜態壓縮量。",
+          "question": "Assume a teaching example in which a workpiece has a mass of 1.20 kg, the elastic support has an equivalent stiffness of 240 N·m⁻¹, and g = 9.81 m·s⁻². Estimate the static compression.",
           "steps": [
-            "先求重力載荷：mg = 1.20 kg × 9.81 m·s⁻² = 11.772 N。",
-            "代入 x = mg/k：x = 11.772 N ÷ 240 N·m⁻¹ = 0.04905 m。"
+            "First calculate the gravitational load: mg = 1.20 kg × 9.81 m·s⁻² = 11.772 N.",
+            "Substitute into x = mg/k: x = 11.772 N ÷ 240 N·m⁻¹ = 0.04905 m."
           ],
-          "answer": "在上述假設下，支承壓縮量約為 0.0491 m（4.91 cm）；這是自訂教學數值，不代表任何特定設備。"
+          "answer": "Under the assumptions above, the support compression is approximately 0.0491 m (4.91 cm). These are illustrative teaching values and do not represent any specific equipment."
         }
       },
       {
-        "name": "小角度連桿與指針位移傳遞",
-        "equation": "θ ≈ x / a，s ≈ Rθ = Rx / a",
+        "name": "Small-angle linkage and pointer displacement transmission",
+        "equation": "θ ≈ x / a, s ≈ Rθ = Rx / a",
         "variables": [
           {
             "symbol": "x",
-            "meaning": "平台傳至連桿輸入端的微小位移",
+            "meaning": "Small displacement transmitted from the platform to the linkage input",
             "unit": "m"
           },
           {
             "symbol": "a",
-            "meaning": "轉動支點至連桿輸入作用點的有效力臂",
+            "meaning": "Effective lever arm from the pivot to the linkage input point",
             "unit": "m"
           },
           {
             "symbol": "R",
-            "meaning": "指針轉軸至讀值端的有效半徑",
+            "meaning": "Effective radius from the pointer shaft to the reading end",
             "unit": "m"
           },
           {
             "symbol": "s",
-            "meaning": "指針端沿圓弧方向的近似位移",
+            "meaning": "Approximate displacement of the pointer tip along the arc",
             "unit": "m"
           },
           {
             "symbol": "θ",
-            "meaning": "指針或等效轉動件的小轉角",
+            "meaning": "Small angular displacement of the pointer or equivalent rotating component",
             "unit": "rad"
           }
         ],
-        "assumptions": "以剛性連桿和固定轉軸作平面小角度近似，輸入位移方向與有效力臂幾何相容；角度以弧度表示，且 x/a 遠小於 1。真實連桿幾何、間隙、摩擦、彈性變形或大轉角會改變傳動比；刻度仍須由實際機構校準，不能只憑此式推定質量讀值。",
+        "assumptions": "Use a planar small-angle approximation with a rigid linkage and fixed pivot; the input displacement direction must be geometrically compatible with the effective lever arm. The angle is in radians, and x/a is much less than 1. Actual linkage geometry, clearance, friction, elastic deformation, or large rotations will change the transmission ratio. The scale must still be calibrated using the actual mechanism; mass readings cannot be inferred from this equation alone.",
         "workedExample": {
-          "question": "假設概念連桿輸入位移 x = 0.0020 m、有效輸入力臂 a = 0.040 m、指針有效半徑 R = 0.080 m，估算指針小轉角及指針端位移。",
+          "question": "Assume a conceptual linkage input displacement x = 0.0020 m, an effective input lever arm a = 0.040 m, and an effective pointer radius R = 0.080 m. Estimate the pointer’s small angular displacement and the pointer-tip displacement.",
           "steps": [
-            "計算轉角：θ ≈ x/a = 0.0020 m ÷ 0.040 m = 0.050 rad。",
-            "計算指針端位移：s ≈ Rθ = 0.080 m × 0.050 rad = 0.0040 m。"
+            "Calculate the angular displacement: θ ≈ x/a = 0.0020 m ÷ 0.040 m = 0.050 rad.",
+            "Calculate the pointer-tip displacement: s ≈ Rθ = 0.080 m × 0.050 rad = 0.0040 m."
           ],
-          "answer": "小角度模型估得 θ ≈ 0.050 rad，指針端弧向位移 s ≈ 0.0040 m（4.0 mm）；數值僅為教學假設。"
+          "answer": "The small-angle model gives θ ≈ 0.050 rad and an arc-direction pointer-tip displacement of s ≈ 0.0040 m (4.0 mm). These values are illustrative assumptions for teaching only."
         }
       },
       {
-        "name": "載台—彈性支承的固有振動週期",
+        "name": "Natural vibration period of the platform–elastic support system",
         "equation": "Tₙ = 2π√(mₑff / k)",
         "variables": [
           {
             "symbol": "Tₙ",
-            "meaning": "線性無阻尼近似下的固有週期",
+            "meaning": "Natural period under the linear, undamped approximation",
             "unit": "s"
           },
           {
             "symbol": "mₑff",
-            "meaning": "參與垂直振動的等效質量（含適當折算的平台與載荷）",
+            "meaning": "Equivalent mass participating in vertical vibration (including appropriately reduced platform and load masses)",
             "unit": "kg"
           },
           {
             "symbol": "k",
-            "meaning": "等效線性支承剛度",
+            "meaning": "Equivalent linear support stiffness",
             "unit": "N·m⁻¹"
           }
         ],
-        "assumptions": "將平台與工件化為單一等效質量、支承化為線性彈簧，且以小振幅自由振動和忽略阻尼估算週期；此時間尺度可協助理解為何應待工件與指針穩定後再讀值。阻尼、連桿摩擦、輸送帶擾動、多自由度或非線性會改變實際響應；固有週期本身不是實機穩定時間或精度保證。",
+        "assumptions": "Model the platform and workpiece as a single equivalent mass and the support as a linear spring, and estimate the period for small-amplitude free vibration while neglecting damping. This time scale can help explain why the workpiece and pointer should be allowed to settle before taking a reading. Damping, linkage friction, conveyor disturbances, multiple degrees of freedom, or nonlinearity will change the actual response. The natural period itself is not a guarantee of the machine’s settling time or accuracy.",
         "workedExample": {
-          "question": "假設教學模型等效振動質量 mₑff = 0.50 kg、支承剛度 k = 200 N·m⁻¹，估算無阻尼固有週期。",
+          "question": "Assume an equivalent vibration mass of mₑff = 0.50 kg and a support stiffness of k = 200 N·m⁻¹ in a teaching model. Estimate the undamped natural period.",
           "steps": [
-            "先算質量與剛度比：mₑff/k = 0.50 kg ÷ 200 N·m⁻¹ = 0.0025 s²。",
-            "代入週期式：Tₙ = 2π√(0.0025 s²) = 2π × 0.050 s ≈ 0.314 s。"
+            "First calculate the mass-to-stiffness ratio: mₑff/k = 0.50 kg ÷ 200 N·m⁻¹ = 0.0025 s².",
+            "Substitute into the period equation: Tₙ = 2π√(0.0025 s²) = 2π × 0.050 s ≈ 0.314 s."
           ],
-          "answer": "無阻尼線性近似的固有週期約為 0.314 s；實際指針穩定時間須由實際阻尼與結構測試決定。"
+          "answer": "The natural period under the linear, undamped approximation is approximately 0.314 s. The actual pointer settling time must be determined through testing of the actual damping and structure."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能觀察工件停在平台後平台略下沉、指針移動，並指出輸送帶是送料而不是稱重感測器。",
-        "prerequisites": "能辨認向下的重力、彈簧受壓後回彈，以及指針和刻度的用途。",
-        "lesson": "先沿著工件、稱重平台、彈性支承、承載機架的順序追蹤重量如何傳遞。較重的載荷通常令支承壓得較多，連桿便把平台位移傳給指針；工件移開後支承會回復。旗標只作超出示意範圍的可視提示，刻度與實際重量的對應需要校準。",
-        "activity": "用安全的桌上彈簧與輕質積木作定性觀察，逐次增加積木並畫出彈簧、平台與指針方向的變化；不把積木結果當成設備規格。",
-        "challenge": "用箭頭圖畫出送料、停穩、平台下沉、指針偏轉、卸載回復的順序，並說明為何輸送帶運轉時不宜直接讀取示意重量。"
+        "level": "Elementary School",
+        "objective": "Can observe that the platform sinks slightly and the pointer moves after a workpiece stops on the platform, and identify the conveyor as a feeder rather than a weighing sensor.",
+        "prerequisites": "Can identify downward gravity, the spring’s rebound after being compressed, and the purpose of the pointer and scale.",
+        "lesson": "First trace how the weight is transmitted through the workpiece, weighing platform, elastic support, and load-bearing frame, in that order. A heavier load will usually compress the support more, and the linkage transfers the platform displacement to the pointer. When the workpiece is removed, the support returns to its original position. The flag is only a visual cue for exceeding the illustrated range; the scale must be calibrated to relate its readings to actual weight.",
+        "activity": "Use a safe tabletop spring and lightweight blocks for qualitative observation. Add blocks one at a time and draw how the spring, platform, and pointer directions change; do not treat the block results as equipment specifications.",
+        "challenge": "Draw an arrow diagram showing the sequence of feeding, settling, platform sinking, pointer deflection, and return after unloading. Explain why the illustrated weight should not be read directly while the conveyor is running."
       },
       {
-        "level": "國中",
-        "objective": "能以比例概念和代入計算說明線性支承中載荷、剛度與壓縮量的關係。",
-        "prerequisites": "具備質量、重力、力的單位概念，並能以比例式和簡單代數整理公式。",
-        "lesson": "在靜態平衡且支承近似線性的條件下，向下的重力 mg 與向上的彈簧力 kx 相等，因此 x = mg/k。相同剛度下，質量加倍會使壓縮量加倍；相同載荷下，剛度加倍則壓縮量減半。這只描述平台停穩後的簡化關係，偏載、摩擦或非線性支承可能使比例失準。",
-        "activity": "使用自訂數值表，固定 k 和 g 改變 m，逐列算出 x，再固定 m 改變 k；繪製 x 對 m 的散點圖並比較斜率。",
-        "challenge": "對一組教學假設 m = 0.80 kg、k = 160 N·m⁻¹、g = 9.81 m·s⁻² 計算壓縮量，檢查 N 與 N·m⁻¹ 相除是否得到公尺，並解釋結果不能直接當作實機讀值。"
+        "level": "Middle School",
+        "objective": "Can use proportional reasoning and substitution to explain the relationship between load, stiffness, and compression in a linear support.",
+        "prerequisites": "Understands the concepts and units of mass, gravity, and force, and can rearrange formulas using proportions and basic algebra.",
+        "lesson": "Under static equilibrium with an approximately linear support, the downward gravitational force mg equals the upward spring force kx, so x = mg/k. With the same stiffness, doubling the mass doubles the compression; with the same load, doubling the stiffness halves the compression. This describes only the simplified relationship once the platform has settled. An off-center load, friction, or a nonlinear support may cause the proportional relationship to become inaccurate.",
+        "activity": "Use a table of illustrative values: hold k and g constant while varying m, and calculate x for each row; then hold m constant while varying k. Plot x against m as a scatter plot and compare the slopes.",
+        "challenge": "Calculate the compression for a set of teaching assumptions, m = 0.80 kg, k = 160 N·m⁻¹, and g = 9.81 m·s⁻². Check that dividing N by N·m⁻¹ gives meters, and explain why the result cannot be used directly as an actual machine reading."
       },
       {
-        "level": "高中",
-        "objective": "能整理靜態平衡方程、繪製載荷—位移圖，並用小角度模型估算連桿與指針的位移放大。",
-        "prerequisites": "能操作代數式、比例圖、牛頓第二定律與 SI 單位換算，並理解弧度。",
-        "lesson": "將平台的垂直受力圖寫成 ΣFᵧ = 0，可得 mg − kx = 0，理想線性模型的載荷—位移圖斜率由剛度決定。連桿的有效力臂 a 把小平台位移近似轉為 θ ≈ x/a，指針端位移再近似為 s ≈ Rθ。可用兩圖分別表示載荷對平台位移、平台位移對指針端位移，但實際刻度與讀值仍須校準。",
-        "activity": "以自訂 m、k、a、R 數據建立試算表，畫出 x 對 mg 與 s 對 x 的圖，並比較改變 a 或 R 對斜率的影響。",
-        "challenge": "推導 s ≈ Rmg/(ak)，再檢查每個量的 SI 單位使 s 為長度；列出造成實際刻度偏離直線的兩個可能因素。"
+        "level": "High School",
+        "objective": "Can formulate static equilibrium equations, plot load–displacement graphs, and use a small-angle model to estimate displacement amplification in the linkage and pointer.",
+        "prerequisites": "Can manipulate algebraic expressions, use proportional graphs, apply Newton’s second law, convert SI units, and understand radians.",
+        "lesson": "Write the vertical force balance for the platform as ΣFᵧ = 0, giving mg − kx = 0. The stiffness determines the slope of the load–displacement graph for the ideal linear model. The linkage’s effective lever arm a approximately converts a small platform displacement to θ ≈ x/a, and the pointer-tip displacement is then approximately s ≈ Rθ. The two graphs can represent load versus platform displacement and platform displacement versus pointer-tip displacement, respectively, but the actual scale and readings still require calibration.",
+        "activity": "Use illustrative values for m, k, a, and R to build a spreadsheet. Plot x against mg and s against x, and compare how changing a or R affects the slope.",
+        "challenge": "Derive s ≈ Rmg/(ak), then check that the SI units of each quantity give s as a length. List two possible factors that could cause the actual scale to deviate from a straight line."
       },
       {
-        "level": "大學",
-        "objective": "能以自由體圖、線性化與微分方程建立重量平台的靜態及小振幅動態模型，並辨識模型適用範圍。",
-        "prerequisites": "具備微積分、向量受力分析、常微分方程入門與線性彈簧模型基礎。",
-        "lesson": "從平台與工件的等效質量建立 mₑff ẍ + c ẋ + kx = F(t)，靜態常載荷時回到 mg = kx 的平衡結果。忽略阻尼可得 Tₙ = 2π√(mₑff/k)，用以比較質量或剛度改變如何影響振動時間尺度；有阻尼時應另外分析衰減與穩定過程。把平台位移映射至指針的幾何關係可在工作點附近線性化，並將連桿間隙、支承遲滯列為非理想效應。",
-        "activity": "用數值積分模擬施加階躍載荷後的平台位移，先比較無阻尼與有阻尼曲線，再以小角度幾何將位移映射成指針角度。",
-        "challenge": "對模型逐項標示輸入、狀態與觀測量，說明輸送帶運動可能如何成為擾動，並提出只在工件停穩後讀值的物理理由。"
+        "level": "University",
+        "objective": "Can use free-body diagrams, linearization, and differential equations to develop static and small-amplitude dynamic models of a weighing platform, and identify the models’ ranges of applicability.",
+        "prerequisites": "Has a foundation in calculus, vector force analysis, introductory ordinary differential equations, and linear spring models.",
+        "lesson": "Model the platform and workpiece as an equivalent mass to obtain mₑff ẍ + c ẋ + kx = F(t). Under a constant static load, this reduces to the equilibrium result mg = kx. Neglecting damping gives Tₙ = 2π√(mₑff/k), which can be used to compare how changes in mass or stiffness affect the vibration time scale; with damping, the decay and settling process should be analyzed separately. The geometric relationship mapping platform displacement to pointer motion can be linearized near the operating point, with linkage clearance and support hysteresis identified as non-ideal effects.",
+        "activity": "Use numerical integration to simulate platform displacement after a step load is applied. First compare the undamped and damped curves, then map displacement to pointer angle using small-angle geometry.",
+        "challenge": "Label the model’s inputs, states, and measured outputs, explain how conveyor motion could act as a disturbance, and give the physical reason for taking readings only after the workpiece has settled."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次參數、數值方法與系統辨識分析平台、彈性支承、連桿和指針形成的量測鏈。",
-        "prerequisites": "具備線性系統、數值計算、實驗資料處理及基本參數估計概念。",
-        "lesson": "可用位移尺度和時間尺度無因次化運動方程，辨識阻尼比 ζ = c/(2√(mₑff k)) 等控制響應形狀的參數，並區分固有週期與實際穩定時間。以多組已知教學載荷記錄平台位移及指針位置，可用線性或非線性回歸估計局部剛度與傳動比，再檢查殘差、遲滯和重複性。數值模型須明確納入取樣、摩擦或限位等假設，不能把擬合結果外推成未驗證的實機規格。",
-        "activity": "設計一個低風險桌上模型的載荷—位移量測方案，重複加載與卸載並比較回歸斜率、殘差和遲滯環；以程式模擬不同阻尼下的讀值穩定趨勢。",
-        "challenge": "提出可辨識 k、阻尼與連桿傳動比的輸入—輸出實驗設計，說明哪些參數可能互相混淆，以及需要何種額外觀測來分離它們。"
+        "level": "Graduate School",
+        "objective": "Can analyze the measurement chain formed by the platform, elastic support, linkage, and pointer using dimensionless parameters, numerical methods, and system identification.",
+        "prerequisites": "Has a foundation in linear systems, numerical computation, experimental data processing, and basic parameter estimation.",
+        "lesson": "The equations of motion can be nondimensionalized using displacement and time scales to identify parameters that control the response shape, such as the damping ratio ζ = c/(2√(mₑff k)), and to distinguish the natural period from the actual settling time. Recording platform displacement and pointer position for multiple known teaching loads allows local stiffness and transmission ratio to be estimated using linear or nonlinear regression, followed by checks of residuals, hysteresis, and repeatability. Numerical models must state assumptions about sampling, friction, or stops explicitly; fitted results must not be extrapolated as unverified specifications for actual equipment.",
+        "activity": "Design a load–displacement measurement plan for a low-risk tabletop model. Repeat loading and unloading, then compare regression slopes, residuals, and hysteresis loops; use a program to simulate how readings stabilize under different damping conditions.",
+        "challenge": "Propose an input–output experimental design that can identify k, damping, and the linkage transmission ratio. Explain which parameters may be confounded and what additional observations would be needed to distinguish them."
       },
       {
-        "level": "博士",
-        "objective": "能將重量平衡器視為待驗證的機械量測系統，提出可檢驗的研究假說，並量化模型與讀值的不確定度。",
-        "prerequisites": "具備工程建模、實驗設計、量測不確定度、系統辨識或相關研究方法的基礎；可依研究方向選擇進階力學、計量或控制背景。",
-        "lesson": "可把研究問題界定為負載歷程、偏心載荷、支承遲滯或連桿間隙如何共同影響靜態校準與指針穩定性，並建立可否證的預測。對 mg/k 與 s ≈ Rmg/(ak) 等模型，可透過靈敏度分析、參數共變異和誤差傳播，說明剛度、幾何量、讀值解析度及重複量測如何影響推論。研究方向可延伸至非線性支承、多自由度耦合、溫度或磨耗效應，但需以明確假設、獨立驗證資料及不確定度界限支持結論，並不限定唯一研究路徑。",
-        "activity": "撰寫一頁研究方案，指定假說、操控變因、感測觀測量、重複次數的設計理由、校準流程、模型比較方法及不確定度預算；只在安全的教學模型上測試。",
-        "challenge": "提出一個可延伸的研究問題，設計能區分線性彈簧模型與含遲滯或非線性模型的實驗，並說明如何用盲化或獨立資料驗證、報告參數可信範圍及判定模型失效。"
+        "level": "Doctoral Level",
+        "objective": "Treat a weight balancer as a mechanical measurement system to be validated, formulate testable research hypotheses, and quantify uncertainty in the model and readings.",
+        "prerequisites": "A foundation in engineering modeling, experimental design, measurement uncertainty, system identification, or related research methods; advanced mechanics, metrology, or control backgrounds may be selected according to the research direction.",
+        "lesson": "Define a research question around how load history, eccentric loading, support hysteresis, or linkage clearance jointly affect static calibration and pointer stability, and formulate falsifiable predictions. For models such as mg/k and s ≈ Rmg/(ak), use sensitivity analysis, parameter covariance, and error propagation to explain how stiffness, geometry, reading resolution, and repeated measurements affect inferences. Research directions may extend to nonlinear supports, multi-degree-of-freedom coupling, or temperature and wear effects, but conclusions must be supported by explicit assumptions, independent validation data, and uncertainty bounds; no single research path is prescribed.",
+        "activity": "Write a one-page research proposal specifying the hypothesis, manipulated variables, sensor observables, rationale for the number of repetitions, calibration procedure, model-comparison method, and uncertainty budget; test only on a safe teaching model.",
+        "challenge": "Propose an extensible research question and design an experiment that distinguishes a linear spring model from models that include hysteresis or nonlinearity. Explain how to validate the results using blinding or independent data, report parameter confidence ranges, and determine when the model fails."
       }
     ]
   }

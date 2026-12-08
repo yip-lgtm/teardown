@@ -1,15 +1,15 @@
 {
   "id": "2-11",
   "chapter": 2,
-  "chapterTitle": "生活中的機械",
-  "name": "人工器官",
-  "detail": "以可拆解的概念工程模型展示一種以電力驅動、仿照心臟單向循環功能的人工心臟泵。模型突出血液入口與出口、可變容積泵室、單向閥、致動器與控制訊號之間的功能關係；不描繪特定病患植入物，也不暗示所有人工心臟都採用同一架構。",
-  "modelFamily": "仿生醫療機械—單向閥控脈動泵概念模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Machines in Everyday Life",
+  "name": "Artificial Organ",
+  "detail": "A disassemblable conceptual engineering model demonstrating an electrically powered artificial heart pump that mimics the heart’s one-way circulation function. The model highlights the functional relationships among the blood inlet and outlet, variable-volume pump chamber, check valves, actuator, and control signals; it does not depict an implant for a specific patient or imply that all artificial hearts use the same architecture.",
+  "modelFamily": "Biomedical Mechatronics—Check-Valve-Controlled Pulsatile Pump Concept Model",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "inlet",
-      "label": "回流入口管",
+      "label": "Return Inlet Tube",
       "geometry": "pipe",
       "position": [
         -1.65,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#3977B8",
-      "function": "將由身體回流的低氧血導入泵室；流向以箭頭提示，與出口管分開呈現。"
+      "function": "Directs deoxygenated blood returning from the body into the pump chamber; arrows indicate the flow direction, and the tube is shown separately from the outlet tube."
     },
     {
       "id": "pumpChamber",
-      "label": "柔性泵室",
+      "label": "Flexible Pump Chamber",
       "geometry": "capsule",
       "position": [
         -0.25,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#D95F59",
-      "function": "形成可變容積的血液腔；受壓時排出血液，回彈時擴張以吸入血液。"
+      "function": "Forms a variable-volume blood chamber; when compressed, it expels blood, and when it rebounds, it expands to draw blood in."
     },
     {
       "id": "inletValve",
-      "label": "入口單向閥",
+      "label": "Inlet Check Valve",
       "geometry": "panel",
       "position": [
         -0.9,
@@ -71,11 +71,11 @@
         0.55
       ],
       "color": "#65A9A0",
-      "function": "位於入口與泵室交界；泵室擴張時允許血液進入，泵室受壓時關閉以防倒流。"
+      "function": "Located at the junction between the inlet and pump chamber; it allows blood to enter when the chamber expands and closes during compression to prevent backflow."
     },
     {
       "id": "outletValve",
-      "label": "出口單向閥",
+      "label": "Outlet Check Valve",
       "geometry": "panel",
       "position": [
         0.45,
@@ -93,11 +93,11 @@
         0.55
       ],
       "color": "#E0A13A",
-      "function": "位於泵室與出口之間；泵室受壓時開啟排血，泵室回彈時關閉以阻止出口血液回流。"
+      "function": "Located between the pump chamber and outlet; it opens to expel blood when the chamber is compressed and closes as the chamber rebounds to prevent blood from flowing back from the outlet."
     },
     {
       "id": "outlet",
-      "label": "送血出口管",
+      "label": "Blood Delivery Outlet Tube",
       "geometry": "pipe",
       "position": [
         1.55,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#A83D42",
-      "function": "將泵室排出的血液送往循環系統；方向與回流入口相反，展示單向輸送。"
+      "function": "Carries blood expelled from the pump chamber to the circulatory system; its direction is opposite to that of the return inlet, demonstrating one-way delivery."
     },
     {
       "id": "actuator",
-      "label": "電磁致動器",
+      "label": "Electromagnetic Actuator",
       "geometry": "cylinder",
       "position": [
         -0.25,
@@ -137,11 +137,11 @@
         0.5
       ],
       "color": "#626B7A",
-      "function": "將控制器提供的電能轉換為往復推力，週期性壓縮泵室；模型以致動器表示概念驅動方式，不指定臨床裝置實際構造。"
+      "function": "Converts electrical energy supplied by the controller into reciprocating thrust to compress the pump chamber periodically; the actuator represents a conceptual drive mechanism and does not specify the actual construction of a clinical device."
     },
     {
       "id": "controller",
-      "label": "控制器與感測單元",
+      "label": "Controller and Sensor Unit",
       "geometry": "box",
       "position": [
         1.05,
@@ -159,11 +159,11 @@
         0.55
       ],
       "color": "#536B91",
-      "function": "接收概念性的充盈／壓力狀態訊號，據此調整致動器時序；提供訊號控制而非直接推動血液。"
+      "function": "Receives conceptual signals indicating filling or pressure status and uses them to adjust actuator timing; it provides signal control rather than directly driving the blood."
     },
     {
       "id": "battery",
-      "label": "電力來源",
+      "label": "Power Source",
       "geometry": "box",
       "position": [
         -1.15,
@@ -181,20 +181,20 @@
         0.55
       ],
       "color": "#70A65B",
-      "function": "提供致動器與控制器所需電能；以外置示意方塊呈現能量來源，不代表特定植入供電方案。"
+      "function": "Supplies the electrical energy required by the actuator and controller; an external schematic block represents the energy source and does not indicate a specific implanted power-supply arrangement."
     }
   ],
   "energyPath": [
-    "電力來源向控制器及致動器供電。",
-    "控制器根據泵室充盈狀態發出時序訊號；訊號觸發致動器往復動作。",
-    "致動器壓縮泵室時，入口單向閥關閉、出口單向閥開啟，血液被推向送血出口。",
-    "致動器放鬆、泵室回彈時，出口單向閥關閉、入口單向閥開啟，回流血液進入泵室。"
+    "The power source supplies electricity to the controller and actuator.",
+    "The controller issues timing signals based on the pump chamber’s filling status; the signals trigger the actuator’s reciprocating motion.",
+    "When the actuator compresses the pump chamber, the inlet check valve closes and the outlet check valve opens, pushing blood toward the blood delivery outlet.",
+    "When the actuator relaxes and the pump chamber rebounds, the outlet check valve closes and the inlet check valve opens, allowing returning blood to enter the pump chamber."
   ],
-  "principle": "模型以容積變化與單向閥構成脈動泵送：泵室擴張造成腔內壓力下降，入口閥開、出口閥閉，血液由回流入口進入；泵室受致動器壓縮後腔內壓力上升，入口閥閉、出口閥開，血液流向送血出口。閥門依兩側壓力差被動切換，控制器只負責安排致動時序與概念性狀態監測。此模型示範仿生功能原理，不等同於真實人工心臟的完整設計或臨床操作方式。",
+  "principle": "The model produces pulsatile pumping through volume changes and check valves: expansion of the pump chamber lowers the pressure inside it, opening the inlet valve and closing the outlet valve so blood enters through the return inlet; when the actuator compresses the chamber, the pressure inside it rises, closing the inlet valve and opening the outlet valve so blood flows toward the blood delivery outlet. The valves switch passively in response to the pressure difference across them, while the controller only schedules actuator timing and provides conceptual state monitoring. This model demonstrates a biomimetic functional principle; it is not a complete design of a real artificial heart or a representation of clinical operation.",
   "animationStages": [
     {
-      "title": "泵室回彈、準備充盈",
-      "explanation": "致動器解除壓縮，柔性泵室容積增加、內壓下降；出口單向閥保持關閉，避免出口血液倒流。",
+      "title": "Pump Chamber Rebounds, Preparing to Fill",
+      "explanation": "The actuator releases its compression, increasing the volume of the flexible pump chamber and lowering its internal pressure; the outlet check valve remains closed to prevent blood from flowing back from the outlet.",
       "activeParts": [
         "actuator",
         "pumpChamber",
@@ -202,8 +202,8 @@
       ]
     },
     {
-      "title": "入口閥開啟、血液流入",
-      "explanation": "回流側壓力高於泵室內壓，入口單向閥開啟，血液沿回流入口進入泵室；控制器監看充盈狀態。",
+      "title": "Inlet Valve Opens, Blood Flows In",
+      "explanation": "The pressure on the return side exceeds the pressure inside the pump chamber, opening the inlet check valve so blood flows through the return inlet into the chamber; the controller monitors the filling status.",
       "activeParts": [
         "inlet",
         "inletValve",
@@ -212,8 +212,8 @@
       ]
     },
     {
-      "title": "致動器壓縮泵室",
-      "explanation": "控制器送出驅動訊號，致動器開始壓縮；泵室內壓上升，入口單向閥關閉以防回流。",
+      "title": "Actuator Compresses the Pump Chamber",
+      "explanation": "The controller sends a drive signal, and the actuator begins to compress the chamber; the pressure inside the pump chamber rises, closing the inlet check valve to prevent backflow.",
       "activeParts": [
         "controller",
         "actuator",
@@ -222,8 +222,8 @@
       ]
     },
     {
-      "title": "出口閥開啟、血液排出",
-      "explanation": "泵室壓力高於出口側，出口單向閥開啟，血液被送往循環系統；完成排出後致動器放鬆，回到充盈階段。",
+      "title": "Outlet Valve Opens, Blood Is Expelled",
+      "explanation": "The pressure in the pump chamber exceeds that on the outlet side, opening the outlet check valve and sending blood to the circulatory system; after ejection is complete, the actuator relaxes and the filling phase begins again.",
       "activeParts": [
         "pumpChamber",
         "outletValve",
@@ -289,160 +289,160 @@
     "battery"
   ],
   "learningObjectives": [
-    "辨認泵室、兩個單向閥及進出口管在人工器官循環泵中的不同功能。",
-    "依泵室擴張與受壓，說明入口閥和出口閥如何交替開閉以維持單向流動。",
-    "區分電能、控制訊號與血液流動，並描述它們由來源到輸出的因果關係。"
+    "Identify the different functions of the pump chamber, the two check valves, and the inlet and outlet tubes in an artificial-organ circulation pump.",
+    "Explain how the inlet and outlet valves open and close alternately as the pump chamber expands and is compressed to maintain one-way flow.",
+    "Distinguish electrical energy, control signals, and blood flow, and describe their cause-and-effect relationships from source to output."
   ],
-  "studyQuestion": "泵室由受壓狀態轉為回彈充盈時，入口閥與出口閥各自應如何變化？若入口閥在壓縮排血時未關閉，血液流向會出現什麼問題？",
-  "caveat": "本模型是依脈動泵與單向閥原理設計的概念工程模型，用於教學展示人工器官的仿生功能；不是特定已上市或已植入人工心臟的實物複製品。真實人工心臟可能採用不同泵型、材料、感測、供電與控制架構，且其安全性、血液相容性和臨床使用不能由本模型推定。",
+  "studyQuestion": "As the pump chamber transitions from compression to rebound and filling, how should the inlet and outlet valves each change? If the inlet valve does not close during compression and ejection, what problem will occur with the direction of blood flow?",
+  "caveat": "This model is a conceptual engineering model based on the principles of pulsatile pumps and check valves, intended to demonstrate the biomimetic function of artificial organs for teaching. It is not a physical replica of any specific marketed or implanted artificial heart. Real artificial hearts may use different pump types, materials, sensing, power-supply, and control architectures; their safety, blood compatibility, and clinical use cannot be inferred from this model.",
   "mathCourse": {
     "id": "2-11",
-    "title": "人工器官：單向閥控脈動泵概念模型",
+    "title": "Artificial Organ: Conceptual Model of a One-Way-Valve Pulsatile Pump",
     "equations": [
       {
-        "name": "脈動泵平均體積流率",
+        "name": "Mean Volumetric Flow Rate of a Pulsatile Pump",
         "equation": "Q̄ = f · ηᵥ · ΔV",
         "variables": [
           {
             "symbol": "Q̄",
-            "meaning": "平均體積流率",
+            "meaning": "Mean volumetric flow rate",
             "unit": "m³/s"
           },
           {
             "symbol": "f",
-            "meaning": "泵送循環頻率",
+            "meaning": "Pumping cycle frequency",
             "unit": "s⁻¹"
           },
           {
             "symbol": "ηᵥ",
-            "meaning": "每循環有效排出體積占幾何容積變化的比例",
+            "meaning": "Fraction of the geometric volume change effectively discharged per cycle",
             "unit": "1"
           },
           {
             "symbol": "ΔV",
-            "meaning": "每循環泵室容積變化量",
+            "meaning": "Pump chamber volume change per cycle",
             "unit": "m³"
           }
         ],
-        "assumptions": "假設每秒循環頻率穩定、每循環容積變化相同，且有效排出比例可用單一 ηᵥ 表示；此平均模型不描述脈動波形、閥門延遲、漏流或血液非牛頓性，不能用來推定臨床輸出。",
+        "assumptions": "Assume a stable cycle frequency per second, the same volume change in every cycle, and that the effective discharge fraction can be represented by a single ηᵥ. This average model does not describe the pulsation waveform, valve delay, leakage, or the non-Newtonian behavior of blood, and cannot be used to infer clinical output.",
         "workedExample": {
-          "question": "一個教學用概念泵每秒循環 1.2 次，每循環容積變化 4.0 × 10⁻⁶ m³，有效排出比例假設為 0.80。估算平均體積流率。",
+          "question": "A conceptual teaching pump cycles 1.2 times per second, with a volume change of 4.0 × 10⁻⁶ m³ per cycle and an assumed effective discharge fraction of 0.80. Estimate the mean volumetric flow rate.",
           "steps": [
-            "代入 Q̄ = f · ηᵥ · ΔV：Q̄ = 1.2 s⁻¹ × 0.80 × 4.0 × 10⁻⁶ m³。",
-            "先算每循環有效體積 0.80 × 4.0 × 10⁻⁶ = 3.2 × 10⁻⁶ m³，再乘頻率。"
+            "Substitute into Q̄ = f · ηᵥ · ΔV: Q̄ = 1.2 s⁻¹ × 0.80 × 4.0 × 10⁻⁶ m³.",
+            "First calculate the effective volume per cycle: 0.80 × 4.0 × 10⁻⁶ = 3.2 × 10⁻⁶ m³, then multiply by the frequency."
           ],
-          "answer": "Q̄ = 3.84 × 10⁻⁶ m³/s（此為自訂教學數值的模型估算，不代表任何實機性能）。"
+          "answer": "Q̄ = 3.84 × 10⁻⁶ m³/s (this is a model estimate based on custom teaching values and does not represent the performance of any actual device)."
         }
       },
       {
-        "name": "壓差對致動面積的理想推力",
+        "name": "Ideal force from a pressure difference acting over an actuator area",
         "equation": "F = Δp · A",
         "variables": [
           {
             "symbol": "F",
-            "meaning": "作用於致動面的理想合力",
+            "meaning": "Ideal resultant force acting on the actuator",
             "unit": "N"
           },
           {
             "symbol": "Δp",
-            "meaning": "泵室兩側壓力差",
+            "meaning": "Pressure difference across the two sides of the pump chamber",
             "unit": "Pa"
           },
           {
             "symbol": "A",
-            "meaning": "承受壓差的有效面積",
+            "meaning": "Effective area exposed to the pressure difference",
             "unit": "m²"
           }
         ],
-        "assumptions": "假設壓差在面積上均勻、面積方向與合力一致，並忽略膜材張力、摩擦、慣性及結構形變；柔性泵室的實際受力通常需以幾何與材料模型補足，且此式不是醫療裝置設計或安全規格。",
+        "assumptions": "Assume the pressure difference is uniform over the area, the area’s orientation is aligned with the resultant force, and membrane tension, friction, inertia, and structural deformation are negligible. The actual forces on a flexible pump chamber generally require additional geometric and material models; this equation is not a medical-device design or safety specification.",
         "workedExample": {
-          "question": "概念模型中，某一假設致動面積為 2.5 × 10⁻⁴ m²，面兩側壓差為 1.6 × 10³ Pa。理想壓差合力為多少？",
+          "question": "In a conceptual model, an assumed actuator area is 2.5 × 10⁻⁴ m², and the pressure difference across it is 1.6 × 10³ Pa. What is the ideal resultant force due to the pressure difference?",
           "steps": [
-            "使用 F = Δp · A，單位檢查為 Pa·m² = N。",
-            "計算 F = (1.6 × 10³ Pa)(2.5 × 10⁻⁴ m²) = 4.0 × 10⁻¹ N。"
+            "Use F = Δp · A; check the units: Pa·m² = N.",
+            "Calculate F = (1.6 × 10³ Pa)(2.5 × 10⁻⁴ m²) = 4.0 × 10⁻¹ N."
           ],
-          "answer": "理想合力為 0.40 N；這是為演算自訂的簡化例題，未計入材料與機構效應。"
+          "answer": "The ideal resultant force is 0.40 N; this is a simplified example with custom values for calculation and does not account for material or mechanism effects."
         }
       },
       {
-        "name": "液壓功率與壓差流率關係",
+        "name": "Relationship between hydraulic power and pressure difference and flow rate",
         "equation": "Pₕ = Δp · Q̄",
         "variables": [
           {
             "symbol": "Pₕ",
-            "meaning": "傳給流體的理想液壓功率",
+            "meaning": "Ideal hydraulic power transferred to the fluid",
             "unit": "W"
           },
           {
             "symbol": "Δp",
-            "meaning": "流體通過泵時的壓力升高",
+            "meaning": "Pressure increase as the fluid passes through the pump",
             "unit": "Pa"
           },
           {
             "symbol": "Q̄",
-            "meaning": "平均體積流率",
+            "meaning": "Mean volumetric flow rate",
             "unit": "m³/s"
           }
         ],
-        "assumptions": "假設考察期間壓差與流率可用穩態或時間平均值代表，且流體不可壓縮；這是流體獲得的理想功率，不等於電池輸入功率，未含致動器、閥門、控制器及流動損失，快速脈動時應使用瞬時 Pₕ(t)=Δp(t)Q(t) 再取時間平均。",
+        "assumptions": "Assume that, over the period considered, the pressure difference and flow rate can be represented by steady-state or time-averaged values, and that the fluid is incompressible. This is the ideal power gained by the fluid; it is not the battery input power and does not include losses in the actuator, valves, controller, or flow. For rapid pulsations, use the instantaneous Pₕ(t)=Δp(t)Q(t) and then take its time average.",
         "workedExample": {
-          "question": "某教學模型的平均壓差假設為 900 Pa，平均體積流率為 3.0 × 10⁻⁶ m³/s。估算傳給流體的理想液壓功率。",
+          "question": "For a teaching model, assume a mean pressure difference of 900 Pa and a mean volumetric flow rate of 3.0 × 10⁻⁶ m³/s. Estimate the ideal hydraulic power transferred to the fluid.",
           "steps": [
-            "代入 Pₕ = Δp · Q̄，並確認 Pa·m³/s = J/s = W。",
-            "Pₕ = 900 Pa × 3.0 × 10⁻⁶ m³/s = 2.7 × 10⁻³ W。"
+            "Substitute into Pₕ = Δp · Q̄, and verify that Pa·m³/s = J/s = W.",
+            "Pₕ = 900 Pa × 3.0 × 10⁻⁶ m³/s = 2.7 × 10⁻³ W."
           ],
-          "answer": "理想液壓功率為 0.0027 W；此例數值僅供概念計算，不是特定設備的耗能或性能資料。"
+          "answer": "The ideal hydraulic power is 0.0027 W; the values in this example are for conceptual calculations only and are not energy-consumption or performance data for any specific device."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出回流入口、柔性泵室、入口與出口單向閥、致動器、控制器和電力來源，並用箭頭說明液體只朝出口方向移動。",
-        "prerequisites": "具備觀察物體推、拉與水流方向的日常經驗即可，不需要先學公式。",
-        "lesson": "觀察泵室回彈時入口閥打開、出口閥關閉，液體進入泵室。再觀察泵室受壓時入口閥關閉、出口閥打開，液體被推向出口。電池提供能量，控制器安排時序，真正推動泵室的是致動器。",
-        "activity": "用透明軟管、手壓球和兩個方向相反的止回閥做低壓水流示範，畫出充盈與排出兩幅箭頭圖；不使用血液或連接人體。",
-        "challenge": "如果壓縮時入口閥沒有關閉，請用箭頭畫出可能的回流路徑，並說明為何出口流量會減少。"
+        "level": "Elementary School",
+        "objective": "Can identify the return inlet, flexible pump chamber, inlet and outlet one-way valves, actuator, controller, and power source, and use arrows to show that the fluid moves only toward the outlet.",
+        "prerequisites": "Everyday experience observing objects being pushed or pulled and the direction of water flow is sufficient; no prior knowledge of formulas is required.",
+        "lesson": "Observe that when the pump chamber rebounds, the inlet valve opens and the outlet valve closes, allowing fluid to enter the chamber. Then observe that when the chamber is compressed, the inlet valve closes and the outlet valve opens, pushing fluid toward the outlet. The battery supplies energy, the controller coordinates the timing, and the actuator is what actually drives the pump chamber.",
+        "activity": "Demonstrate low-pressure water flow using a transparent tube, a hand-squeezed bulb, and two check valves facing opposite directions. Draw two arrow diagrams showing filling and discharge; do not use blood or connect anything to a person.",
+        "challenge": "If the inlet valve does not close during compression, draw a possible backflow path with arrows and explain why the outlet flow rate would decrease."
       },
       {
-        "level": "國中",
-        "objective": "能用 Q̄ = f · ηᵥ · ΔV 代入數值，解釋循環頻率、容積變化與有效排出比例如何影響平均流率。",
-        "prerequisites": "理解乘法、比例、科學記號與體積及時間單位，並認識單向閥的基本作用。",
-        "lesson": "把一次泵送看成排出一份體積，連續每秒循環 f 次便形成平均流率。有效排出比例 ηᵥ 用來概括漏流或未完全排出的效果，但只適合簡化估算。使用 SI 單位代入三個量，並檢查 m³/s 的量綱。",
-        "activity": "以自訂容積與頻率製作小表格，分別增加頻率或容積變化，計算 Q̄ 並繪製 Q̄ 對 f 的點圖；固定其他參數以辨認正比例關係。",
-        "challenge": "若有效排出比例下降但頻率不變，計算流率如何改變；再指出為何不能僅靠提高頻率便斷定真實裝置一定能補回流率。"
+        "level": "Middle School",
+        "objective": "Can substitute values into Q̄ = f · ηᵥ · ΔV and explain how cycle frequency, volume change, and effective discharge fraction affect the mean flow rate.",
+        "prerequisites": "Understand multiplication, proportions, scientific notation, and volume and time units, and recognize the basic function of a one-way valve.",
+        "lesson": "Treat one pumping cycle as discharging a volume. Repeating the cycle f times per second produces a mean flow rate. The effective discharge fraction ηᵥ summarizes the effects of leakage or incomplete discharge, but is suitable only for simplified estimates. Substitute the three quantities using SI units and check that the dimensions are m³/s.",
+        "activity": "Create a small table using custom volume and frequency values. Increase the frequency or volume change separately, calculate Q̄, and plot Q̄ against f; hold the other parameters constant to identify the direct proportionality.",
+        "challenge": "Calculate how the flow rate changes if the effective discharge fraction decreases while the frequency remains constant. Then explain why one cannot conclude that simply increasing the frequency will necessarily restore the flow rate in a real device."
       },
       {
-        "level": "高中",
-        "objective": "能以 F = Δp·A 和 Pₕ = Δp·Q̄ 分析理想致動負載及流體功率，並以量綱和圖表檢驗結果。",
-        "prerequisites": "熟悉代數移項、壓力與力的定義、功率概念、SI 單位及科學記號。",
-        "lesson": "由壓力等於單位面積受力，推得均勻壓差作用於有效面積時 F = Δp·A。壓差驅動體積流動時，壓力功率可寫成 Pₕ = Δp·Q̄。兩式都是理想化關係，不能將液壓功率直接視為電力來源的輸入功率。",
-        "activity": "使用自訂的壓差與面積計算理想推力，再用自訂流率算液壓功率；以表格及座標圖顯示固定面積時 F 對 Δp 的線性關係，並在圖旁標示假設。",
-        "challenge": "給定一組教學用壓差、面積與流率，完成兩項計算並作單位檢核；指出柔性泵室張力或閥門壓降會使簡化推論產生哪些偏差。"
+        "level": "High School",
+        "objective": "Can use F = Δp·A and Pₕ = Δp·Q̄ to analyze ideal actuator load and fluid power, and check results using dimensional analysis and graphs.",
+        "prerequisites": "Be familiar with algebraic rearrangement, the definitions of pressure and force, the concept of power, SI units, and scientific notation.",
+        "lesson": "Starting from pressure as force per unit area, derive F = Δp·A for a uniform pressure difference acting over an effective area. When a pressure difference drives volumetric flow, the pressure power can be written as Pₕ = Δp·Q̄. Both are idealized relationships; hydraulic power must not be treated directly as the input power from the electrical source.",
+        "activity": "Use custom pressure-difference and area values to calculate the ideal force, then use a custom flow rate to calculate hydraulic power. Use a table and coordinate plot to show the linear relationship between F and Δp for a fixed area, and label the assumptions beside the graph.",
+        "challenge": "Given a set of teaching values for pressure difference, area, and flow rate, complete both calculations and check the units. Identify how flexible pump chamber tension or valve pressure drop could bias the simplified conclusions."
       },
       {
-        "level": "大學",
-        "objective": "能以週期函數描述泵室容積變化，連結瞬時流率、壓差與液壓功率，並建立含單向閥邊界條件的簡化工程模型。",
-        "prerequisites": "具備微積分、常微分方程初步、向量與流體力學基本量綱概念，並理解前述三個代數模型。",
-        "lesson": "令泵室容積為 V(t)，在不可壓縮且無漏流的理想化條件下，流入或流出的瞬時體積流率由容積變化率決定，符號取決於所選流向。入口與出口的單向閥可用壓差門檻及互斥流向條件表示，並非任意切換的開關。瞬時液壓功率為 Δp(t)Q(t)，週期平均值須對完整循環積分。",
-        "activity": "用試算表或簡短程式建立平滑的週期性 V(t)，數值微分估計 Q(t)，依壓差符號套用理想止回閥條件，繪製容積、流率與閥狀態對時間圖。",
-        "challenge": "比較理想瞬時模型與以 f·ηᵥ·ΔV 得到的週期平均流率，解釋閥切換延遲、彈性順應性或漏流如何造成兩者差異。"
+        "level": "University",
+        "objective": "Can describe pump chamber volume change using a periodic function, relate instantaneous flow rate, pressure difference, and hydraulic power, and build a simplified engineering model with one-way-valve boundary conditions.",
+        "prerequisites": "Have a foundation in calculus, introductory ordinary differential equations, vectors, and basic dimensional concepts in fluid mechanics, and understand the three preceding algebraic models.",
+        "lesson": "Let the pump chamber volume be V(t). Under the idealized conditions of an incompressible fluid and no leakage, the instantaneous volumetric flow rate into or out of the chamber is determined by the rate of volume change, with the sign depending on the chosen flow direction. The inlet and outlet one-way valves can be represented by pressure-difference thresholds and mutually exclusive flow-direction conditions; they are not arbitrary on/off switches. Instantaneous hydraulic power is Δp(t)Q(t), and the cycle average must be integrated over a complete cycle.",
+        "activity": "Use a spreadsheet or short program to create a smooth periodic V(t), estimate Q(t) by numerical differentiation, apply ideal check-valve conditions based on the sign of the pressure difference, and plot volume, flow rate, and valve state over time.",
+        "challenge": "Compare the ideal instantaneous model with the cycle-averaged flow rate obtained from f·ηᵥ·ΔV. Explain how valve switching delay, elastic compliance, or leakage could cause the two to differ."
       },
       {
-        "level": "研究所",
-        "objective": "能運用無因次化、數值方法與系統辨識思路，分析泵室—閥—致動器—控制訊號耦合模型的敏感度與可辨識性。",
-        "prerequisites": "具備流體力學、數值分析、控制或動態系統基礎，並能理解守恆式與實驗資料誤差。",
-        "lesson": "可用循環時間、特徵容積與壓差建立無因次時間、流率及壓力，以辨別不同尺度模型的主導效應；選取何種特徵量須由研究問題決定。以質量守恆、泵室順應性、閥門壓降及致動器動態組成低階模型，再用時間步進求解並檢查守恆誤差。系統辨識時需設計能區分容積效率、閥阻與控制延遲的輸入與量測，避免參數互相補償。",
-        "activity": "對自建的低階模擬器進行時間步長收斂測試，改變單一無因次參數觀察平均流率與壓力波形，再以合成量測資料估計參數並檢查殘差與可辨識性。",
-        "challenge": "提出一個能區分閥門壓降與有效容積比例影響的辨識方案，說明觀測量、激勵條件、數值穩定性檢查及參數相關性風險。"
+        "level": "Graduate School",
+        "objective": "Can apply nondimensionalization, numerical methods, and system identification concepts to analyze the sensitivity and identifiability of a coupled pump chamber–valve–actuator–control signal model.",
+        "prerequisites": "Have a foundation in fluid mechanics, numerical analysis, control, or dynamic systems, and understand conservation equations and experimental data errors.",
+        "lesson": "Use the cycle time, characteristic volume, and pressure difference to define dimensionless time, flow rate, and pressure, in order to identify dominant effects across models of different scales; the choice of characteristic quantities should be determined by the research question. Build a low-order model from mass conservation, pump chamber compliance, valve pressure drop, and actuator dynamics, then solve it using time stepping and check conservation errors. For system identification, design inputs and measurements that can distinguish volumetric efficiency, valve resistance, and control delay, avoiding mutual parameter compensation.",
+        "activity": "Perform a time-step convergence test on a self-built low-order simulator, vary one dimensionless parameter at a time to observe mean flow rate and pressure waveforms, then estimate parameters from synthetic measurement data and check residuals and identifiability.",
+        "challenge": "Propose an identification scheme that distinguishes the effects of valve pressure drop from those of the effective volume fraction. Explain the measured quantities, excitation conditions, numerical stability checks, and risks of parameter correlation."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的人工器官脈動泵研究問題，設計跨模型與實驗的驗證策略，量化不確定度並界定模型外推範圍。",
-        "prerequisites": "具備泵送系統建模、實驗設計與統計推論能力，並能評估安全、倫理及模型假設的適用界線。",
-        "lesson": "研究可延伸至柔性泵室的流固耦合、閥門非理想切換、控制時序與脈動流之交互作用，並依可取得的量測選擇適當問題，而非假定只有一條研究路徑。先以守恆關係和可辨識的簡化參數形成假說，再用台架概念模型的同步壓力、流率與致動訊號資料檢驗預測。以重複試驗、校正資料、參數區間及敏感度分析傳遞量測與模型不確定度，明確聲明教學模型結果不能推論臨床安全或療效。",
-        "activity": "撰寫一頁研究計畫，提出一個可反駁的模型假說，預先指定台架測量與對照條件、資料分析方法、誤差來源及模型失配判準，並規劃獨立資料驗證。",
-        "challenge": "比較以理想單向閥集中參數模型與含柔性壁面／非理想閥的替代模型，提出何種實驗觀測能辨別二者，並說明如何報告不確定度、重現性與外推限制。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate a testable research question about an artificial-organ pulsatile pump, design a validation strategy spanning models and experiments, quantify uncertainty, and define the limits of model extrapolation.",
+        "prerequisites": "Have expertise in pumping-system modeling, experimental design, and statistical inference, and can assess safety, ethics, and the limits of applicability of model assumptions.",
+        "lesson": "Research may be extended to fluid–structure interaction in a compliant pump chamber, non-ideal valve switching, and the interactions between control timing and pulsatile flow. Select an appropriate question based on the measurements that are available rather than assuming there is only one research path. First formulate a hypothesis using conservation relationships and identifiable simplified parameters, then test its predictions against synchronized pressure, flow-rate, and actuation-signal data from a benchtop conceptual model. Use repeated trials, calibration data, parameter ranges, and sensitivity analysis to account for measurement and model uncertainty. Explicitly state that results from an instructional model cannot support conclusions about clinical safety or efficacy.",
+        "activity": "Write a one-page research proposal that presents a falsifiable model hypothesis, prespecifies benchtop measurements and control conditions, data-analysis methods, sources of error, and criteria for model mismatch, and plans for validation with independent data.",
+        "challenge": "Compare a lumped-parameter model with ideal one-way valves against alternative models that include compliant walls and/or non-ideal valves. Propose which experimental observations could distinguish between them, and explain how to report uncertainty, reproducibility, and limitations on extrapolation."
       }
     ]
   }

@@ -1,15 +1,15 @@
 {
   "id": "9-14",
   "chapter": 9,
-  "chapterTitle": "變形機械",
-  "name": "廢基燃氣球",
-  "detail": "概念工程剖解：將可腐熟有機廢棄物轉化為沼氣，經簡易淨化與輸送後供燃燒器加熱球囊內的空氣，使熱氣球獲得浮力。以可拆解的八個部件呈現廢棄物、燃氣、熱量與升力之間的因果關係；此模型不是已證實存在的歷史器具或可直接實施的飛行裝置。",
-  "modelFamily": "廢棄物轉能源・沼氣熱氣球概念工程模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Transforming Machine",
+  "name": "Waste-derived gas balloon",
+  "detail": "Conceptual Engineering Breakdown: Convert biodegradable organic waste into biogas, then, after simple purification and delivery, use it to fuel a burner that heats the air inside a balloon, giving the hot-air balloon buoyancy. The model uses eight detachable components to show the causal relationships among waste, fuel gas, heat, and lift; it is not a verified historical device or a flight apparatus that can be directly implemented.",
+  "modelFamily": "Waste-to-Energy · Biogas Hot-Air Balloon Conceptual Engineering Model",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "feed_hopper",
-      "label": "有機廢料投入口",
+      "label": "Organic Waste Inlet",
       "geometry": "box",
       "position": [
         -1.35,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#8B6848",
-      "function": "收集並導入可腐熟的食物殘渣等有機廢料；它是物料入口，不是燃料直接燃燒室。"
+      "function": "Collects and feeds in biodegradable organic waste such as food scraps; this is a material inlet, not a chamber where fuel is burned directly."
     },
     {
       "id": "digester",
-      "label": "厭氧發酵槽",
+      "label": "Anaerobic Digester",
       "geometry": "cylinder",
       "position": [
         -1.25,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#557A65",
-      "function": "封閉容器示意有機物在缺氧條件下分解並產生含甲烷沼氣；槽內發酵不等於燃燒。"
+      "function": "A sealed vessel represents organic matter decomposing under oxygen-free conditions to produce methane-containing biogas; digestion in the vessel is not combustion."
     },
     {
       "id": "gas_holder",
-      "label": "沼氣緩衝袋",
+      "label": "Biogas Buffer Bag",
       "geometry": "capsule",
       "position": [
         0.05,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#D9A441",
-      "function": "暫存發酵槽送出的沼氣並緩衝供氣波動；不是球囊的升力氣體來源。"
+      "function": "Temporarily stores biogas from the digester and buffers fluctuations in gas supply; it is not the source of the balloon's lift gas."
     },
     {
       "id": "gas_scrubber",
-      "label": "冷凝除雜筒",
+      "label": "Condensate and Impurity Removal Unit",
       "geometry": "cylinder",
       "position": [
         1.05,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#59A6A6",
-      "function": "以簡化淨化段示意去除部分水氣與雜質，降低燃燒供氣中的污染物；不代表能完全去除硫化氫或保證燃氣安全。"
+      "function": "A simplified purification stage represents the removal of some water vapor and impurities, reducing contaminants in the gas supplied for combustion; it does not represent complete hydrogen sulfide removal or guarantee fuel-gas safety."
     },
     {
       "id": "gas_line",
-      "label": "燃氣輸送管",
+      "label": "Fuel Gas Delivery Pipe",
       "geometry": "pipe",
       "position": [
         0.15,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#596A78",
-      "function": "連接緩衝袋、淨化段與燃燒器，將沼氣沿供氣路徑輸送；管路本身不產生熱或升力。"
+      "function": "Connects the buffer bag, purification stage, and burner to deliver biogas along the gas supply path; the pipe itself does not produce heat or lift."
     },
     {
       "id": "burner",
-      "label": "沼氣燃燒器",
+      "label": "Biogas Burner",
       "geometry": "disc",
       "position": [
         0,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#D65B37",
-      "function": "在球囊下方混合並燃燒受控沼氣，將熱量傳給球囊內空氣；此示意不包含點火、調壓或阻火等安全設備。"
+      "function": "Mixes and burns controlled biogas beneath the balloon, transferring heat to the air inside it; this illustration does not include safety equipment such as an ignition system, pressure regulator, or flame arrestor."
     },
     {
       "id": "envelope",
-      "label": "熱氣球囊",
+      "label": "Hot-Air Balloon Envelope",
       "geometry": "sphere",
       "position": [
         0,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#E88952",
-      "function": "包覆受熱空氣；內部空氣平均密度低於外界較冷空氣時，整體系統才可能產生向上的浮力。球囊不充填沼氣。"
+      "function": "Encloses the heated air; the overall system can produce upward buoyancy only when the average density of the air inside is lower than that of the cooler outside air. The envelope is not filled with biogas."
     },
     {
       "id": "gondola",
-      "label": "載物吊籃",
+      "label": "Payload Basket",
       "geometry": "box",
       "position": [
         0,
@@ -181,20 +181,20 @@
         0
       ],
       "color": "#9B704A",
-      "function": "示意承載乘員或儀器並位於球囊下方；本教學模型不宣稱其結構、重量或載荷足以實際飛行。"
+      "function": "Represents a basket carrying passengers or instruments beneath the envelope; this educational model does not claim that its structure, weight, or payload is sufficient for actual flight."
     }
   ],
   "energyPath": [
-    "有機廢料由投入口進入厭氧發酵槽，缺氧分解產生含甲烷沼氣（物料轉化）。",
-    "沼氣由發酵槽流向緩衝袋暫存，再通過冷凝除雜筒與燃氣輸送管送往燃燒器（燃氣流）。",
-    "燃燒器燃燒沼氣，化學能轉為熱能並加熱球囊內空氣（能量轉換）。",
-    "受熱空氣密度降低，球囊內外空氣形成密度差；在浮力大於整體重量時，球囊與吊籃系統才有上升趨勢（力學結果）。"
+    "Organic waste enters the anaerobic digester through the inlet. Decomposition in the absence of oxygen produces methane-containing biogas (material conversion).",
+    "Biogas flows from the digester to the buffer bag for temporary storage, then passes through the condensate and impurity removal unit and the fuel gas delivery pipe to the burner (gas flow).",
+    "The burner combusts biogas, converting chemical energy into thermal energy and heating the air inside the envelope (energy conversion).",
+    "The heated air becomes less dense, creating a density difference between the air inside and outside the envelope; the envelope and basket system tends to rise only when buoyancy exceeds its total weight (mechanical outcome)."
   ],
-  "principle": "本概念以廢棄物資源化串接兩種不同過程：先由厭氧微生物將有機廢料轉成沼氣，再以燃燒器把沼氣的化學能轉為熱能。熱氣球的升力不是沼氣本身提供，而是球囊內被加熱的空氣密度低於外界空氣，因而產生浮力；只有當浮力足以克服球囊、吊籃、燃料系統及載荷的總重量時，系統才可能上升。實際沼氣產量、燃燒穩定性、材料耐熱、供氣安全與飛行可行性均需工程設計與驗證，此處僅用來解釋原理。",
+  "principle": "This concept links two different processes through waste valorization: first, anaerobic microorganisms convert organic waste into biogas; then, a burner converts the chemical energy in the biogas into thermal energy. The hot-air balloon's lift is not provided by the biogas itself. Rather, buoyancy is produced because the air heated inside the envelope is less dense than the outside air. The system can rise only if buoyancy is sufficient to overcome the combined weight of the envelope, basket, fuel system, and payload. Actual biogas yield, combustion stability, heat-resistant materials, gas-supply safety, and flight feasibility all require engineering design and verification; this concept is presented only to explain the principles.",
   "animationStages": [
     {
-      "title": "投料與厭氧產氣",
-      "explanation": "有機廢料進入厭氧發酵槽；槽中缺氧分解後，沼氣沿出口形成並送往緩衝袋。此階段不應出現燃燒火焰或球囊升空。",
+      "title": "Feeding and Anaerobic Gas Production",
+      "explanation": "Organic waste enters the anaerobic digester. After decomposition in the absence of oxygen, biogas forms and flows from the outlet to the buffer bag. Combustion flames or balloon ascent should not occur during this stage.",
       "activeParts": [
         "feed_hopper",
         "digester",
@@ -202,8 +202,8 @@
       ]
     },
     {
-      "title": "暫存、淨化與供氣",
-      "explanation": "沼氣由緩衝袋經冷凝除雜筒與燃氣輸送管流向燃燒器；淨化段只示意部分除雜，並非完全提純。",
+      "title": "Temporary Storage, Purification, and Gas Supply",
+      "explanation": "Biogas flows from the buffer bag through the condensate and impurity removal unit and the fuel gas delivery pipe toward the burner; the purification stage represents only partial impurity removal, not complete purification.",
       "activeParts": [
         "gas_holder",
         "gas_scrubber",
@@ -212,16 +212,16 @@
       ]
     },
     {
-      "title": "燃燒加熱球囊空氣",
-      "explanation": "燃氣在燃燒器處燃燒，熱量向上傳入球囊內空氣；空氣受熱膨脹、密度下降。沼氣是在燃燒器消耗，不是充入球囊。",
+      "title": "Combustion Heats the Air in the Envelope",
+      "explanation": "The fuel gas burns at the burner, transferring heat upward to the air inside the envelope; the air expands as it heats and its density decreases. The biogas is consumed in the burner, not fed into the envelope.",
       "activeParts": [
         "burner",
         "envelope"
       ]
     },
     {
-      "title": "浮力形成與升降調節",
-      "explanation": "當球囊內熱空氣與外界空氣的密度差所形成的浮力大於整體重量，球囊連同吊籃呈上升趨勢；熱量散失或停止供熱後，溫差與浮力減弱，系統可能下降。",
+      "title": "Buoyancy Generation and Ascent/Descent Control",
+      "explanation": "When the buoyancy produced by the density difference between the hot air inside the envelope and the outside air exceeds the system's total weight, the envelope and basket tend to rise; after heat is lost or heat input stops, the temperature difference and buoyancy weaken, and the system may descend.",
       "activeParts": [
         "envelope",
         "burner",
@@ -286,180 +286,180 @@
     "gondola"
   ],
   "learningObjectives": [
-    "能依序說明有機廢料如何經厭氧分解成為沼氣，以及緩衝、除雜與輸送部件各自的功能。",
-    "能區分沼氣燃燒的熱源作用與球囊內熱空氣的升力作用，並指出沼氣不直接充入球囊。",
-    "能以密度差、浮力與總重量的關係解釋上升條件，並辨識此概念模型尚未驗證的工程與安全限制。"
+    "Can explain in sequence how organic waste is converted into biogas through anaerobic decomposition and describe the function of each buffer, impurity removal, and delivery component.",
+    "Can distinguish the role of biogas combustion as a heat source from the role of the hot air inside the envelope in providing lift, and state that biogas is not fed directly into the envelope.",
+    "Can explain the conditions for ascent using the relationship among density difference, buoyancy, and total weight, and identify the engineering and safety limitations of this conceptual model that have not been verified."
   ],
-  "studyQuestion": "若燃燒器把沼氣直接排入球囊而不是用來加熱球囊內空氣，這會如何改變本模型的升力原理？請指出沼氣在本設計中的正確路徑，並說明球囊上升仍須滿足的力學條件。",
-  "caveat": "「廢基燃氣球」在此依題目作為廢棄物轉燃氣的想像性教學概念處理，並非宣稱存在的歷史實物、成熟技術或可載人飛行裝置。厭氧消化產氣、簡化淨化及以沼氣加熱熱氣球空氣的整合僅供原理示意；實際安全、排放、材料、重量與飛行性能均未驗證，不能據此建造或操作。",
+  "studyQuestion": "If the burner were to release biogas directly into the envelope instead of using it to heat the air inside the envelope, how would this change the model's principle of lift? Identify the correct path of the biogas in this design, and explain the mechanical condition that must still be met for the envelope to rise.",
+  "caveat": "Here, “Waste-to-Gas Balloon” is treated, as specified in the prompt, as an imaginative educational concept for converting waste into fuel gas; it is not claimed to be an existing historical artifact, a mature technology, or a device capable of carrying people in flight. The integration of anaerobic digestion for gas production, simplified purification, and the use of biogas to heat the air in a hot-air balloon is presented only to illustrate the principles. Actual safety, emissions, materials, weight, and flight performance have not been verified; this concept should not be used as a basis for construction or operation.",
   "mathCourse": {
     "id": "9-14",
-    "title": "廢基燃氣球",
+    "title": "Waste-Derived Biogas Balloon",
     "equations": [
       {
-        "name": "定壓理想氣體密度關係",
+        "name": "Ideal-Gas Density Relation at Constant Pressure",
         "equation": "ρ = pM / (RT)",
         "variables": [
           {
             "symbol": "ρ",
-            "meaning": "球囊內空氣的質量密度",
+            "meaning": "Mass Density of Air Inside the Balloon",
             "unit": "kg/m³"
           },
           {
             "symbol": "p",
-            "meaning": "空氣絕對壓力",
+            "meaning": "Absolute Pressure of Air",
             "unit": "Pa"
           },
           {
             "symbol": "M",
-            "meaning": "空氣的平均摩爾質量",
+            "meaning": "Mean Molar Mass of Air",
             "unit": "kg/mol"
           },
           {
             "symbol": "R",
-            "meaning": "通用氣體常數",
+            "meaning": "Universal Gas Constant",
             "unit": "J/(mol·K)"
           },
           {
             "symbol": "T",
-            "meaning": "空氣絕對溫度",
+            "meaning": "Absolute Temperature of Air",
             "unit": "K"
           }
         ],
-        "assumptions": "將空氣近似為組成固定的理想氣體，使用絕對壓力與開爾文溫度；適合說明球囊內空氣受熱後，在壓力近似外界且變化不大的情況下密度下降。高壓、顯著成分變化、強烈溫度分層或非平衡流動時，此均勻狀態近似會失準；本式不是沼氣產量或燃燒安全模型。",
+        "assumptions": "Approximate air as an ideal gas with fixed composition, using absolute pressure and temperature in kelvins. This is suitable for illustrating how the density of air inside the balloon decreases as it is heated, when its pressure is approximately equal to and does not vary much from the ambient pressure. This uniform-state approximation becomes inaccurate at high pressure, with significant changes in composition, strong temperature stratification, or non-equilibrium flow. This equation is not a biogas production or combustion-safety model.",
         "workedExample": {
-          "question": "某教學假想狀態下，空氣 p = 100000 Pa、M = 0.0290 kg/mol、R = 8.314 J/(mol·K)、T = 320 K。依理想氣體近似計算密度。",
+          "question": "For a hypothetical teaching example, air has p = 100000 Pa, M = 0.0290 kg/mol, R = 8.314 J/(mol·K), and T = 320 K. Calculate the density using the ideal-gas approximation.",
           "steps": [
-            "代入 ρ = pM/(RT)，得 ρ = (100000 Pa × 0.0290 kg/mol) / (8.314 J/(mol·K) × 320 K)。",
-            "分子為 2900 Pa·kg/mol，分母為 2660.48 J/mol；利用 1 Pa = 1 J/m³，得到 ρ = 1.090 kg/m³。"
+            "Substitute into ρ = pM/(RT): ρ = (100000 Pa × 0.0290 kg/mol) / (8.314 J/(mol·K) × 320 K).",
+            "The numerator is 2900 Pa·kg/mol, and the denominator is 2660.48 J/mol. Using 1 Pa = 1 J/m³, we obtain ρ = 1.090 kg/m³."
           ],
-          "answer": "空氣密度約為 1.09 kg/m³。這是自訂的理想化教學計算值，不代表特定球囊或實機數據。"
+          "answer": "The air density is approximately 1.09 kg/m³. This is a custom, idealized teaching calculation and does not represent data for any particular balloon or actual equipment."
         }
       },
       {
-        "name": "阿基米德浮力與垂直合力模型",
+        "name": "Archimedean Buoyancy and Vertical Net-Force Model",
         "equation": "F_net = gV(ρ_out − ρ_in) − m_sys g",
         "variables": [
           {
             "symbol": "F_net",
-            "meaning": "系統所受向上為正的垂直合力",
+            "meaning": "Net vertical force on the system, positive upward",
             "unit": "N"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Acceleration due to gravity",
             "unit": "m/s²"
           },
           {
             "symbol": "V",
-            "meaning": "球囊排開外界空氣的體積",
+            "meaning": "Volume of ambient air displaced by the balloon",
             "unit": "m³"
           },
           {
             "symbol": "ρ_out",
-            "meaning": "球囊外空氣密度",
+            "meaning": "Air density outside the balloon",
             "unit": "kg/m³"
           },
           {
             "symbol": "ρ_in",
-            "meaning": "球囊內熱空氣密度",
+            "meaning": "Density of hot air inside the balloon",
             "unit": "kg/m³"
           }
         ],
-        "assumptions": "球囊內外密度分別以均勻平均值代表，且 V 為排開外界空氣的有效體積；假設空氣靜止、忽略阻力及繫留力。m_sys 是球囊、吊籃、燃料系統與載荷等不含球囊內空氣的總質量，內部空氣重量已由浮力差項抵銷。F_net 大於零只表示初始向上加速度趨勢，不等於已證明可安全飛行；漏氣、熱梯度、風、結構變形與阻力均可能使簡化模型失效。",
+        "assumptions": "Represent the inside and outside air densities by uniform average values, and let V be the effective volume of ambient air displaced. Assume still air and neglect drag and tether forces. m_sys is the total mass of the balloon, basket, fuel system, and payload, excluding the air inside the balloon; the weight of the internal air is already accounted for by the buoyancy-difference term. F_net greater than zero indicates only an initial tendency to accelerate upward; it does not prove that flight is safe. Leakage, thermal gradients, wind, structural deformation, and drag may all invalidate this simplified model.",
         "workedExample": {
-          "question": "假想教學模型取 g = 9.81 m/s²、V = 2.00 m³、ρ_out = 1.20 kg/m³、ρ_in = 1.00 kg/m³、m_sys = 0.300 kg。計算初始垂直合力。",
+          "question": "For a hypothetical teaching model, take g = 9.81 m/s², V = 2.00 m³, ρ_out = 1.20 kg/m³, ρ_in = 1.00 kg/m³, and m_sys = 0.300 kg. Calculate the initial net vertical force.",
           "steps": [
-            "密度差為 1.20 − 1.00 = 0.20 kg/m³，浮力差項為 9.81 × 2.00 × 0.20 = 3.924 N。",
-            "系統重量為 0.300 × 9.81 = 2.943 N，因此 F_net = 3.924 − 2.943 = 0.981 N。"
+            "The density difference is 1.20 − 1.00 = 0.20 kg/m³, and the buoyancy-difference term is 9.81 × 2.00 × 0.20 = 3.924 N.",
+            "The system weight is 0.300 × 9.81 = 2.943 N; therefore, F_net = 3.924 − 2.943 = 0.981 N."
           ],
-          "answer": "簡化模型的垂直合力為 0.981 N 向上，表示有初始上升趨勢；該自訂數值不證明真實裝置具備飛行能力。"
+          "answer": "The simplified model gives a net vertical force of 0.981 N upward, indicating an initial tendency to rise. These custom values do not prove that a real device is capable of flight."
         }
       },
       {
-        "name": "定壓空氣顯熱能量平衡",
+        "name": "Constant-Pressure Sensible-Heat Energy Balance for Air",
         "equation": "Q = m_air c_p ΔT",
         "variables": [
           {
             "symbol": "Q",
-            "meaning": "傳入球囊內空氣的顯熱",
+            "meaning": "Sensible heat transferred to the air inside the balloon",
             "unit": "J"
           },
           {
             "symbol": "m_air",
-            "meaning": "受熱空氣質量",
+            "meaning": "Mass of heated air",
             "unit": "kg"
           },
           {
             "symbol": "c_p",
-            "meaning": "空氣定壓比熱容",
+            "meaning": "Specific heat capacity of air at constant pressure",
             "unit": "J/(kg·K)"
           },
           {
             "symbol": "ΔT",
-            "meaning": "空氣溫度變化量",
+            "meaning": "Change in air temperature",
             "unit": "K"
           }
         ],
-        "assumptions": "將空氣視為比熱容近似固定的理想氣體，並以定壓顯熱估算平均溫升；適用於小幅、均勻升溫的能量核算。實際燃燒器輸入的化學能不會全數傳給球囊空氣，熱損失、排氣、混合與溫度不均都未包含，因此 Q 不是燃氣需求或燃燒器規格的計算式。",
+        "assumptions": "Treat air as an ideal gas with an approximately constant specific heat capacity, and use constant-pressure sensible heat to estimate the average temperature rise. This is suitable for energy accounting for small, uniform temperature increases. The chemical energy supplied to an actual burner is not transferred entirely to the air inside the balloon; heat losses, exhaust, mixing, and temperature nonuniformity are not included. Therefore, Q is not an equation for calculating biogas demand or burner specifications.",
         "workedExample": {
-          "question": "假想有 0.500 kg 空氣的平均溫度升高 20.0 K，取 c_p = 1005 J/(kg·K)，估算空氣吸收的顯熱。",
+          "question": "Suppose the average temperature of 0.500 kg of air increases by 20.0 K, and take c_p = 1005 J/(kg·K). Estimate the sensible heat absorbed by the air.",
           "steps": [
-            "使用 Q = m_air c_p ΔT，代入 Q = 0.500 kg × 1005 J/(kg·K) × 20.0 K。",
-            "計算得 Q = 10050 J；kg 與 K 約去後，單位為 J。"
+            "Using Q = m_air c_p ΔT, substitute Q = 0.500 kg × 1005 J/(kg·K) × 20.0 K.",
+            "The calculation gives Q = 10050 J; the kg and K units cancel, leaving J."
           ],
-          "answer": "空氣吸收的顯熱估算為 1.005 × 10⁴ J，即 10.05 kJ；這是自訂的理想化數值，未計燃燒與環境熱損失。"
+          "answer": "The estimated sensible heat absorbed by the air is 1.005 × 10⁴ J, or 10.05 kJ. This is a custom, idealized value and does not account for heat losses from combustion or to the surroundings."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能用自己的話描述有機廢料、沼氣、燃燒器、球囊熱空氣與浮力之間的先後關係，並指出沼氣不是裝進球囊的升力氣體。",
-        "prerequisites": "能觀察物體受熱或冷卻的變化，並能辨認上、下方向及輕重差異。",
-        "lesson": "先沿著投入口、厭氧發酵槽、緩衝袋、冷凝除雜筒、輸送管與燃燒器逐一追蹤物料和燃氣。燃燒器把熱傳給球囊內的空氣；空氣受熱後較稀疏，外界較冷空氣對球囊的向上推力可能變大。沼氣在燃燒器消耗，球囊內是受熱空氣，吊籃則承載物品。",
-        "activity": "用箭頭卡片排列八個零件的因果路徑，另以兩色紙片表示內外空氣，觀察加熱示意前後的疏密差異。",
-        "challenge": "畫出沼氣路徑與熱量路徑兩條不同箭線，並說明為什麼只看到球囊變熱仍不能確定整個系統會上升。"
+        "level": "Elementary School",
+        "objective": "Can describe in their own words the sequence connecting organic waste, biogas, the burner, hot air in the balloon, and buoyancy, and point out that biogas is not the lift gas placed inside the balloon.",
+        "prerequisites": "Can observe changes when an object is heated or cooled, and identify up and down directions and differences in weight.",
+        "lesson": "Trace the material and gas through the inlet, anaerobic digester, buffer bag, condensate and impurity removal cylinder, delivery pipe, and burner, one component at a time. The burner transfers heat to the air inside the balloon. As the air heats up, it becomes less dense, and the upward force exerted by the cooler ambient air on the balloon may increase. Biogas is consumed in the burner; the balloon contains heated air, and the basket carries the items.",
+        "activity": "Arrange arrow cards to show the causal pathway through the eight components. Use paper pieces in two colors to represent the air inside and outside, and observe the difference in density before and after the heating demonstration.",
+        "challenge": "Draw two distinct sets of arrows for the biogas pathway and the heat pathway, and explain why seeing the balloon warm up is not enough to determine whether the whole system will rise."
       },
       {
-        "level": "國中",
-        "objective": "能以比例和簡單代入說明溫度升高使定壓空氣密度下降，以及浮力差必須與系統重量比較。",
-        "prerequisites": "具備質量、體積、密度、重量與比例概念，並能使用基本單位換算。",
-        "lesson": "在壓力及空氣組成近似不變時，理想氣體密度與絕對溫度成反比，可用 ρ = pM/(RT) 比較不同溫度狀態。浮力等於排開流體的重量，內外空氣密度差可寫成浮力差；扣掉不含囊內空氣的整體重量，才得到簡化垂直合力。燃燒器供熱與浮力形成是相連但不同的環節。",
-        "activity": "使用自訂的溫度、密度、體積和質量數值代入密度及合力公式，為每個量標註 SI 單位，再判斷合力方向。",
-        "challenge": "保持壓力不變，將教學例中的絕對溫度提高，定性預測密度和浮力差如何改變，並說明若系統質量增加會造成什麼相反影響。"
+        "level": "Middle School",
+        "objective": "Can use ratios and simple substitution to explain that increasing temperature lowers air density at constant pressure, and that the buoyancy difference must be compared with the system weight.",
+        "prerequisites": "Understands mass, volume, density, weight, and ratios, and can perform basic unit conversions.",
+        "lesson": "When pressure and air composition are approximately constant, the density of an ideal gas is inversely proportional to its absolute temperature. The relation ρ = pM/(RT) can be used to compare states at different temperatures. Buoyancy equals the weight of the displaced fluid, and the difference between the inside and outside air densities can be expressed as a buoyancy difference. Subtracting the weight of the entire system excluding the air inside the balloon gives the simplified net vertical force. Heat supplied by the burner and the creation of buoyancy are connected but distinct processes.",
+        "activity": "Substitute custom values for temperature, density, volume, and mass into the density and net-force equations. Label each quantity with its SI unit, then determine the direction of the net force.",
+        "challenge": "Keeping pressure constant, increase the absolute temperature in the teaching example. Qualitatively predict how the density and buoyancy difference change, and explain the opposing effect of increasing the system mass."
       },
       {
-        "level": "高中",
-        "objective": "能代數整理理想氣體密度、浮力合力與定壓顯熱方程，並用表格或圖表檢視變數趨勢與模型邊界。",
-        "prerequisites": "能操作比例式、一次函數與基本代數，理解開爾文溫標、力的平衡及能量單位。",
-        "lesson": "以 ρ = pM/(RT) 由狀態變數推得密度隨溫度變化，使用 F_net = gV(ρ_out − ρ_in) − m_sys g 檢驗上升趨勢。以 Q = m_air c_p ΔT 估算空氣升溫所需的顯熱，但需將此熱量與實際燃燒釋熱區分。可將溫度—密度或密度差—合力製成表格與圖，並辨認均勻溫度、定壓和忽略熱損等假設。",
-        "activity": "建立一組明確標為假想的數據表，逐列計算密度及合力，繪製內部溫度對合力的圖，並檢查單位與趨勢是否一致。",
-        "challenge": "找出在模型中使合力恰為零的密度差，並討論熱損失或吊籃質量未估準時，零合力預測會如何偏移。"
+        "level": "High School",
+        "objective": "Can rearrange the ideal-gas density, net buoyancy-force, and constant-pressure sensible-heat equations algebraically, and use tables or graphs to examine variable trends and model limitations.",
+        "prerequisites": "Can work with ratios, linear functions, and basic algebra, and understands the Kelvin scale, force balance, and units of energy.",
+        "lesson": "Use ρ = pM/(RT) to derive how density varies with temperature from the state variables, and use F_net = gV(ρ_out − ρ_in) − m_sys g to assess the tendency to rise. Estimate the sensible heat required to warm the air using Q = m_air c_p ΔT, while distinguishing this heat from the actual heat released by combustion. Tables and graphs can be used to show temperature versus density or density difference versus net force, while identifying assumptions such as uniform temperature, constant pressure, and neglected heat loss.",
+        "activity": "Create a data table using values explicitly labeled as hypothetical, calculate density and net force row by row, plot internal temperature against net force, and check that the units and trends are consistent.",
+        "challenge": "Find the density difference in the model at which the net force is exactly zero, and discuss how the zero-net-force prediction would shift if heat loss or basket mass were estimated inaccurately."
       },
       {
-        "level": "大學",
-        "objective": "能以向量力平衡、熱力學能量核算及微分觀點建立集中參數模型，分析加熱如何透過密度變化影響垂直加速度。",
-        "prerequisites": "具備微積分、牛頓運動定律、理想氣體狀態方程及熱力學第一定律的基礎。",
-        "lesson": "把垂直方向取為正，將淨力模型寫成運動方程 m_total a_z = F_net，並明確區分整體慣性質量與浮力模型中的質量定義。對近似定壓、均勻的球囊空氣使用 Q = m_air c_p ΔT，亦可在動態模型中以熱容項描述溫度隨時間的變化。將密度狀態式嵌入力模型即可串接燃燒供熱、內部溫升與垂直運動，但簡化模型不含燃燒動力學或實機安全設計。",
-        "activity": "以小型試算表或程式實作集中參數模型，掃描自訂的溫度與系統質量，繪出密度、合力及初始加速度的關係並標記假設。",
-        "challenge": "提出至少兩項可能破壞集中參數近似的現象，例如球囊內溫度分層或環境風，並指出如何在方程中增添狀態或外力項。"
+        "level": "University",
+        "objective": "Can use vector force balance, thermodynamic energy accounting, and differential methods to develop a lumped-parameter model and analyze how heating affects vertical acceleration through changes in density.",
+        "prerequisites": "Has a foundation in calculus, Newton's laws of motion, the ideal-gas equation of state, and the first law of thermodynamics.",
+        "lesson": "Take the vertical direction as positive and write the net-force model as the equation of motion m_total a_z = F_net, explicitly distinguishing the total inertial mass from the mass definition used in the buoyancy model. For approximately constant-pressure, uniform air inside the balloon, use Q = m_air c_p ΔT; a dynamic model can also use a heat-capacity term to describe how temperature changes over time. Embedding the density state equation in the force model links heat supplied by combustion, internal temperature rise, and vertical motion, but the simplified model does not include combustion dynamics or real-world equipment safety design.",
+        "activity": "Implement a lumped-parameter model in a small spreadsheet or program. Sweep custom values for temperature and system mass, plot the relationships among density, net force, and initial acceleration, and annotate the assumptions.",
+        "challenge": "Identify at least two phenomena that may invalidate the lumped-parameter approximation, such as temperature stratification inside the balloon or ambient wind, and indicate how additional state variables or external-force terms could be added to the equations."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次化、數值敏感度與系統辨識思路評估簡化概念模型，區分可觀測量、參數不確定性與結構性模型誤差。",
-        "prerequisites": "具備熱流體、數值計算、誤差傳播與基本實驗設計知識，並熟悉方程建模的適用範圍。",
-        "lesson": "可將浮力相對於系統重量的比值定義為無因次浮力裕度，並以熱時間尺度和混合時間尺度的比值檢視平均溫度假設是否合理。數值掃描可傳遞外界密度、內部溫度、有效體積與總質量的不確定度，辨識哪些量主導合力預測。系統辨識須先界定安全、非臨床且非飛行的可控教學平台；沼氣品質、燃燒與供氣安全不可由這三個理想公式推定。",
-        "activity": "用明示的合成數據進行參數敏感度分析，對密度及合力輸出作區間估計，再比較均勻溫度模型與分層溫度模型的殘差。",
-        "challenge": "設計一項不涉及燃燒或載人飛行的驗證研究，說明量測器、校正方式、模型可識別參數及可能的系統偏差。"
+        "level": "Graduate School",
+        "objective": "Can use nondimensionalization, numerical sensitivity analysis, and system-identification approaches to evaluate a simplified conceptual model, distinguishing observable quantities, parameter uncertainty, and structural model error.",
+        "prerequisites": "Has knowledge of thermal-fluid sciences, numerical computation, error propagation, and basic experimental design, and understands the applicability limits of equation-based modeling.",
+        "lesson": "The ratio of buoyancy to system weight can be defined as a dimensionless buoyancy margin. The ratio of the thermal time scale to the mixing time scale can be used to assess whether the mean-temperature assumption is reasonable. Numerical sweeps can propagate uncertainties in ambient density, internal temperature, effective volume, and total mass, identifying which quantities dominate the net-force prediction. System identification requires first defining a controllable, safe, non-clinical, non-flight educational platform; biogas quality, combustion, and gas-supply safety cannot be inferred from these three idealized equations.",
+        "activity": "Use explicitly stated synthetic data for a parameter-sensitivity analysis, estimate intervals for density and net-force outputs, and then compare the residuals of the uniform-temperature model with those of the stratified-temperature model.",
+        "challenge": "Design a validation study that does not involve combustion or piloted flight, and describe the measuring instruments, calibration methods, identifiable model parameters, and potential systematic biases."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的研究問題，建立適合研究目的的多物理模型或實驗方案，並以不確定度與獨立驗證界定結論範圍。",
-        "prerequisites": "具備進階熱流體與建模能力，能規劃可重現的實驗、數值驗證及不確定度分析；研究方向可依專長另行選擇。",
-        "lesson": "可延伸探討非均勻熱羽流與球囊內分層如何修正平均密度浮力估算，或研究廢棄物轉能概念中物料轉化與後端熱系統的耦合邊界。研究者應分開處理狀態方程近似、量測不確定度與模型形式誤差，並以敏感度或貝葉斯方法報告可支持的推論。任何延伸都應將此題定位為未驗證的教學概念，不把理想模型外推成可建造、可載人或安全的飛行方案。",
-        "activity": "選擇一個可在非操作性、低風險台架或純數值環境檢驗的研究問題，預先登錄假設、主要觀測量、重複次數、校正流程與模型比較準則。",
-        "challenge": "提出兩種可行但不同的研究延伸方向，為其中一種寫出可否證假說及獨立驗證策略，並列出不確定度預算與結論不可外推的範圍。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate testable research questions, develop a multiphysics model or experimental plan suited to the research objectives, and define the scope of conclusions using uncertainty analysis and independent validation.",
+        "prerequisites": "Demonstrates advanced thermal-fluid and modeling skills, and can plan reproducible experiments, numerical validation, and uncertainty analysis; research direction may be selected according to the researcher’s expertise.",
+        "lesson": "Possible extensions include investigating how nonuniform thermal plumes and stratification inside the balloon modify mean-density buoyancy estimates, or studying the coupling boundaries between material conversion and downstream thermal systems in waste-to-energy concepts. Researchers should treat equation-of-state approximations, measurement uncertainty, and model-form error separately, and report supportable inferences using sensitivity or Bayesian methods. Any extension should frame this topic as an unvalidated educational concept, without extrapolating the idealized model into a buildable, piloted, or safe flight design.",
+        "activity": "Choose a research question that can be examined in a non-operational, low-risk bench-top setup or a purely numerical environment. Preregister the assumptions, primary observables, number of repetitions, calibration procedure, and model-comparison criteria.",
+        "challenge": "Propose two feasible but distinct directions for further research. For one of them, formulate a falsifiable hypothesis and an independent validation strategy, and list the uncertainty budget and the limits beyond which the conclusions cannot be generalized."
       }
     ]
   }

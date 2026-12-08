@@ -1,15 +1,15 @@
 {
   "id": "9-8",
   "chapter": 9,
-  "chapterTitle": "變形機械",
-  "name": "旋翼動力",
-  "detail": "以概念工程模型拆解直升機式旋翼驅動：展示動力源、傳動軸、主減速齒輪、旋翼頭、主旋翼葉片、尾傳動軸、尾旋翼與機身支承間的功能關係。模型採機身為中心、主旋翼水平置於上方、尾旋翼置於機尾側方的配置；以顏色與分件位移凸顯動力如何從機身內傳至兩組旋翼。此為教學用簡化機構，不呈現真實飛機完整控制系統或特定機型細節。",
-  "modelFamily": "直升機式主旋翼與尾旋翼傳動系統",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Transforming Machine",
+  "name": "Rotor Power",
+  "detail": "Break down helicopter-style rotor drive using a conceptual engineering model: show the functional relationships among the power source, drive shafts, main reduction gearbox, rotor hub, main rotor blades, tail drive shaft, tail rotor, and fuselage supports. The model is arranged with the fuselage at its center, the main rotor positioned horizontally above it, and the tail rotor placed to the side at the tail. Color and component displacement highlight how power is transmitted from within the fuselage to both rotor assemblies. This is a simplified mechanism for teaching; it does not depict a complete real-aircraft control system or details of a specific aircraft type.",
+  "modelFamily": "Helicopter-Style Main Rotor and Tail Rotor Drive System",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "fuselage",
-      "label": "機身與傳動支架",
+      "label": "Fuselage and Drive Supports",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#527A91",
-      "function": "承載動力源與減速機構，提供主旋翼軸及尾傳動路徑的支承；機身本身不產生旋轉動力。"
+      "function": "Supports the power source and reduction mechanism, and provides support for the main rotor shaft and tail drive path; the fuselage itself does not generate rotational power."
     },
     {
       "id": "engine",
-      "label": "動力源示意模組",
+      "label": "Power Source Schematic Module",
       "geometry": "box",
       "position": [
         -0.35,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#C96A3B",
-      "function": "代表提供旋轉機械功率的引擎輸出端；此示意不指定燃燒循環或實際引擎構造。"
+      "function": "Represents the output of an engine that supplies rotational mechanical power; this schematic does not specify a combustion cycle or actual engine construction."
     },
     {
       "id": "mainGearbox",
-      "label": "主減速齒輪箱",
+      "label": "Main Reduction Gearbox",
       "geometry": "gear",
       "position": [
         0.15,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#D7A943",
-      "function": "接收動力源輸入，透過減速與傳扭將較高轉速轉為主旋翼所需的較低轉速與較大扭矩，並分出尾傳動支路。"
+      "function": "Receives input from the power source and, through speed reduction and torque transmission, converts the higher rotational speed into the lower speed and greater torque required by the main rotor, while also branching power to the tail drive."
     },
     {
       "id": "mast",
-      "label": "主旋翼傳動軸",
+      "label": "Main Rotor Drive Shaft",
       "geometry": "cylinder",
       "position": [
         0.15,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#AEB8C2",
-      "function": "由主減速齒輪箱向上傳遞旋轉，連接旋翼頭；其軸線為垂直方向。"
+      "function": "Transmits rotation upward from the main reduction gearbox and connects to the rotor hub; its axis is vertical."
     },
     {
       "id": "rotorHead",
-      "label": "主旋翼頭與槳轂",
+      "label": "Main Rotor Head and Hub",
       "geometry": "cylinder",
       "position": [
         0.15,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#586B7A",
-      "function": "固定並帶動主旋翼葉片繞主軸旋轉；概念化表示槳轂連接，不呈現變距連桿細節。"
+      "function": "Secures and drives the main rotor blades to rotate around the main shaft; the hub connection is shown conceptually, without details of the pitch-control linkages."
     },
     {
       "id": "mainBlades",
-      "label": "主旋翼葉片",
+      "label": "Main Rotor Blades",
       "geometry": "wing",
       "position": [
         0.15,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#E7ECEF",
-      "function": "由槳轂帶動旋轉，葉片與空氣作用產生主要升力；本模型以對稱葉片作原理示意。"
+      "function": "Driven by the hub to rotate, the blades interact with the air to produce the primary lift; this model uses symmetrical blades to illustrate the principle."
     },
     {
       "id": "tailDrive",
-      "label": "尾傳動軸",
+      "label": "Tail Drive Shaft",
       "geometry": "rod",
       "position": [
         1.05,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#7F8D98",
-      "function": "從主減速齒輪箱分支將旋轉功率沿機身縱向傳至尾端，驅動尾旋翼；其方向與主旋翼軸不同。"
+      "function": "Branches from the main reduction gearbox and transmits rotational power longitudinally along the fuselage to the tail, driving the tail rotor; its orientation differs from that of the main rotor shaft."
     },
     {
       "id": "tailRotor",
-      "label": "尾旋翼",
+      "label": "Tail Rotor",
       "geometry": "propeller",
       "position": [
         2.15,
@@ -181,28 +181,28 @@
         0
       ],
       "color": "#D95D4F",
-      "function": "由尾傳動軸帶動旋轉，產生側向推力以抵消主旋翼對機身施加的反扭矩，並提供偏航控制作用的示意。"
+      "function": "Driven by the tail drive shaft, it rotates to produce lateral thrust that counteracts the torque applied to the fuselage by the main rotor, illustrating its role in yaw control."
     }
   ],
   "energyPath": [
-    "動力源輸出機械功率與旋轉扭矩。",
-    "主減速齒輪箱承接輸入，降低主旋翼轉速並提高可用扭矩。",
-    "主減速齒輪箱將扭矩沿垂直主旋翼傳動軸傳至旋翼頭，帶動主旋翼葉片旋轉並與空氣交換動量形成升力。",
-    "主減速齒輪箱同時分出旋轉功率，經尾傳動軸傳至尾旋翼。",
-    "尾旋翼產生側向推力，抵消主旋翼反作用於機身的扭矩；兩組旋翼的氣動作用共同影響飛行器姿態。"
+    "The power source outputs mechanical power and rotational torque.",
+    "The main reduction gearbox receives the input, reduces the main rotor speed, and increases the available torque.",
+    "The main reduction gearbox transmits torque along the vertical main rotor drive shaft to the rotor head, driving the main rotor blades to rotate and exchange momentum with the air to generate lift.",
+    "The main reduction gearbox also branches off rotational power and transmits it to the tail rotor through the tail drive shaft.",
+    "The tail rotor produces lateral thrust to counteract the torque that the main rotor exerts on the fuselage; the aerodynamic effects of both rotor assemblies together influence the aircraft's attitude."
   ],
-  "principle": "旋翼驅動的核心是把動力源的旋轉功率經減速齒輪傳至旋翼。主旋翼軸近似垂直，帶動葉片旋轉；葉片剖面及旋轉造成的相對氣流使空氣獲得向下動量，反作用力形成升力。主旋翼受到空氣施加的阻力矩時，機身會承受方向相反的反扭矩。尾傳動支路驅動尾旋翼產生側向推力，提供抵消反扭矩所需的偏航力矩。此簡化模型沒有表現槳距控制、穩定系統、實際齒輪組態與不同機型可能採用的其他反扭矩方案。",
+  "principle": "The core principle of rotor drive is to transmit rotational power from the power source to the rotors through reduction gearing. The nearly vertical main rotor shaft drives the blades to rotate; the blade profiles and the relative airflow produced by rotation impart downward momentum to the air, and the reaction force generates lift. When the air exerts a resisting torque on the main rotor, the fuselage experiences an equal and opposite reaction torque. The tail drive branch powers the tail rotor, which produces lateral thrust and the yawing moment needed to counteract this reaction torque. This simplified model does not show pitch control, stabilization systems, actual gear configurations, or other anti-torque solutions that may be used on different aircraft types.",
   "animationStages": [
     {
-      "title": "動力源輸出",
-      "explanation": "動力源示意模組輸出旋轉功率；此階段先標示輸入來源，並不把機身或葉片誤作動力來源。",
+      "title": "Power Source Output",
+      "explanation": "The power source schematic module outputs rotational power; this stage identifies the input source first, so the fuselage or blades are not mistakenly treated as the power source.",
       "activeParts": [
         "engine"
       ]
     },
     {
-      "title": "主減速與分流",
-      "explanation": "主減速齒輪箱接收引擎輸入，示意其減速增扭並將動力分配至主軸與尾傳動支路。",
+      "title": "Main Reduction and Power Split",
+      "explanation": "The main reduction gearbox receives engine input and illustrates how it reduces speed, increases torque, and distributes power to the main shaft and tail drive branch.",
       "activeParts": [
         "engine",
         "mainGearbox",
@@ -210,8 +210,8 @@
       ]
     },
     {
-      "title": "主旋翼建立升力",
-      "explanation": "垂直主旋翼傳動軸帶動旋翼頭與主旋翼葉片繞軸旋轉；葉片推動空氣向下，反作用氣動力形成升力。",
+      "title": "Main Rotor Generates Lift",
+      "explanation": "The vertical main rotor drive shaft drives the rotor head and main rotor blades to rotate around the shaft; the blades push air downward, and the reaction aerodynamic force generates lift.",
       "activeParts": [
         "mainGearbox",
         "mast",
@@ -220,8 +220,8 @@
       ]
     },
     {
-      "title": "尾旋翼抵消反扭矩",
-      "explanation": "尾傳動軸將分流功率送至尾旋翼，尾旋翼旋轉產生側向推力，以抵消主旋翼對機身造成的反扭矩趨勢。",
+      "title": "Tail Rotor Counteracts Reaction Torque",
+      "explanation": "The tail drive shaft delivers the branched power to the tail rotor. The rotating tail rotor produces lateral thrust to counteract the reaction torque that the main rotor tends to impose on the fuselage.",
       "activeParts": [
         "mainGearbox",
         "tailDrive",
@@ -277,175 +277,175 @@
     "tailRotor"
   ],
   "learningObjectives": [
-    "指出動力源、主減速齒輪箱、主軸、槳轂與主旋翼葉片之間的傳扭關係。",
-    "解釋旋翼葉片如何透過改變空氣動量產生升力，以及主旋翼為何會造成機身反扭矩。",
-    "說明尾傳動軸與尾旋翼如何形成側向推力，以抵消主旋翼反扭矩的趨勢。"
+    "Identify the torque-transmission relationships among the power source, main reduction gearbox, main shaft, hub, and main rotor blades.",
+    "Explain how rotor blades generate lift by changing the momentum of the air, and why the main rotor causes reaction torque on the fuselage.",
+    "Explain how the tail drive shaft and tail rotor produce lateral thrust to counteract the tendency of the main rotor's reaction torque."
   ],
-  "studyQuestion": "若主旋翼仍由動力源驅動，但尾傳動軸或尾旋翼失去作用，機身會受到什麼方向的反扭矩影響？請沿能量路徑指出失效位置，並解釋尾旋翼原本如何提供補償。",
-  "caveat": "本題以直升機式旋翼驅動作概念工程模型，並非特定已存在機型的精確拆解，也不代表所有旋翼航空器皆採用此傳動配置。引擎、齒輪箱、變距機構、控制系統及氣動效應均經教學簡化；示意零件不應視為製造尺寸或可飛行設計。",
+  "studyQuestion": "If the main rotor is still driven by the power source but the tail drive shaft or tail rotor stops functioning, in what direction will the reaction torque affect the fuselage? Trace the energy path to identify the point of failure, and explain how the tail rotor normally provides compensation.",
+  "caveat": "This question uses a helicopter-style rotor drive as a conceptual engineering model. It is not an exact teardown of a specific existing aircraft type, nor does it represent the drive configuration used by all rotorcraft. The engine, gearbox, pitch-change mechanism, control system, and aerodynamic effects are all simplified for teaching; the schematic components should not be treated as manufacturing dimensions or as a flyable design.",
   "mathCourse": {
     "id": "9-8",
-    "title": "旋翼動力",
+    "title": "Rotor Power",
     "equations": [
       {
-        "name": "旋轉機械功率與扭矩",
+        "name": "Power and Torque in Rotating Machinery",
         "equation": "P = τω",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "旋轉軸傳遞的機械功率",
+            "meaning": "Mechanical Power Transmitted by a Rotating Shaft",
             "unit": "W"
           },
           {
             "symbol": "τ",
-            "meaning": "軸上的扭矩",
+            "meaning": "Torque on the Shaft",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "角速度",
+            "meaning": "Angular Velocity",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "適用於軸上扭矩與角速度在所考察時間內可視為穩定、同軸且使用一致正方向的旋轉功率估算；rad 為無因次。齒輪損失、軸承摩擦、瞬態加速及分流損失未納入，若需估計實際輸出須另計效率與動態效應。",
+        "assumptions": "Applicable for estimating rotational power when the shaft torque and angular velocity can be considered steady over the time interval of interest, are coaxial, and use a consistent positive direction; rad is dimensionless. Gear losses, bearing friction, transient acceleration, and power-splitting losses are not included. Estimating actual output requires accounting separately for efficiency and dynamic effects.",
         "workedExample": {
-          "question": "教學假設一根軸以 τ = 12 N·m 扭轉，角速度 ω = 25 rad/s，軸傳遞功率為多少？",
+          "question": "For a teaching example, a shaft is subjected to a torque of τ = 12 N·m and has an angular velocity of ω = 25 rad/s. What power does the shaft transmit?",
           "steps": [
-            "使用 P = τω，代入 P = (12 N·m)(25 rad/s)。",
-            "計算得 P = 300 N·m/s；而 1 N·m/s = 1 W。"
+            "Use P = τω and substitute P = (12 N·m)(25 rad/s).",
+            "The calculation gives P = 300 N·m/s; and 1 N·m/s = 1 W."
           ],
-          "answer": "軸傳遞功率為 300 W。"
+          "answer": "The shaft transmits 300 W of power."
         }
       },
       {
-        "name": "理想齒輪減速比與扭矩轉換",
-        "equation": "i = ω_in / ω_out；τ_out ≈ η i τ_in",
+        "name": "Ideal Gear Reduction Ratio and Torque Conversion",
+        "equation": "i = ω_in / ω_out;τ_out ≈ η i τ_in",
         "variables": [
           {
             "symbol": "i",
-            "meaning": "減速比（輸入角速度除以輸出角速度）",
+            "meaning": "Reduction ratio (input angular velocity divided by output angular velocity)",
             "unit": "1"
           },
           {
             "symbol": "ω_in",
-            "meaning": "齒輪箱輸入角速度",
+            "meaning": "Gearbox input angular velocity",
             "unit": "rad/s"
           },
           {
             "symbol": "ω_out",
-            "meaning": "齒輪箱輸出角速度",
+            "meaning": "Gearbox output angular velocity",
             "unit": "rad/s"
           },
           {
             "symbol": "τ_in",
-            "meaning": "輸入扭矩",
+            "meaning": "Input torque",
             "unit": "N·m"
           },
           {
             "symbol": "τ_out",
-            "meaning": "輸出扭矩；η 為傳動效率",
+            "meaning": "Output torque; η is the transmission efficiency",
             "unit": "N·m"
           }
         ],
-        "assumptions": "此為固定傳動比、穩態旋轉的簡化模型；理想齒輪下功率守恆，實際扭矩以效率 0 < η ≤ 1 修正。齒隙、彈性變形、負載瞬變及多級齒輪的細節未表示；不可將概念模型當作特定機型齒輪參數。",
+        "assumptions": "This is a simplified model for a fixed gear ratio and steady rotation; power is conserved in ideal gears, while actual torque is adjusted for efficiency 0 < η ≤ 1. Backlash, elastic deformation, transient loads, and details of multistage gears are not represented; do not treat this conceptual model as the gear parameters of a specific aircraft.",
         "workedExample": {
-          "question": "假設教學用減速傳動比 i = 4.0，輸入扭矩 τ_in = 5.0 N·m，效率 η = 0.90，估算輸出扭矩與角速度比。",
+          "question": "Assume a teaching example with a reduction ratio of i = 4.0, input torque τ_in = 5.0 N·m, and efficiency η = 0.90. Estimate the output torque and angular-velocity ratio.",
           "steps": [
-            "由定義 ω_out = ω_in / i，因此輸出角速度是輸入的 1/4.0。",
-            "代入 τ_out ≈ η i τ_in = 0.90 × 4.0 × 5.0 N·m = 18 N·m。"
+            "By definition, ω_out = ω_in / i, so the output angular velocity is 1/4.0 of the input.",
+            "Substitute τ_out ≈ η i τ_in = 0.90 × 4.0 × 5.0 N·m = 18 N·m."
           ],
-          "answer": "輸出扭矩約 18 N·m，輸出角速度為輸入角速度的 0.25 倍。這是自訂教學數值，不代表任何實機規格。"
+          "answer": "The output torque is approximately 18 N·m, and the output angular velocity is 0.25 times the input angular velocity. These are custom teaching values and do not represent the specifications of any actual machine."
         }
       },
       {
-        "name": "理想旋翼盤動量理論之懸停誘導速度",
-        "equation": "T = 2ρA v_i²；v_i = √(T / (2ρA))；P_i = T v_i",
+        "name": "Hover Induced Velocity in Ideal Rotor-Disk Momentum Theory",
+        "equation": "T = 2ρA v_i²;v_i = √(T / (2ρA));P_i = T v_i",
         "variables": [
           {
             "symbol": "T",
-            "meaning": "旋翼對空氣作用的推力大小（懸停時近似等於重量）",
+            "meaning": "Magnitude of the thrust exerted by the rotor on the air (approximately equal to weight in hover)",
             "unit": "N"
           },
           {
             "symbol": "ρ",
-            "meaning": "空氣密度",
+            "meaning": "Air density",
             "unit": "kg/m³"
           },
           {
             "symbol": "A",
-            "meaning": "旋翼掃掠盤面積",
+            "meaning": "Rotor swept-disk area",
             "unit": "m²"
           },
           {
             "symbol": "v_i",
-            "meaning": "理想懸停時盤面誘導速度",
+            "meaning": "Induced velocity at the disk in ideal hover",
             "unit": "m/s"
           },
           {
             "symbol": "P_i",
-            "meaning": "理想誘導功率",
+            "meaning": "Ideal induced power",
             "unit": "W"
           }
         ],
-        "assumptions": "採不可壓縮、均勻且無黏的空氣、均勻致動盤、穩態垂直懸停與遠場尾流模型；T = 2ρAv_i² 為理想動量理論，P_i 不含葉片型阻、旋流、傳動損失及非均勻入流。前進飛行、地面效應、強烈渦流或非穩態時不能直接照搬。",
+        "assumptions": "Assumes incompressible, uniform, inviscid air; a uniform actuator disk; steady vertical hover; and a far-wake model. T = 2ρAv_i² is from ideal momentum theory. P_i excludes blade profile drag, swirl, transmission losses, and nonuniform inflow. It cannot be applied directly to forward flight, ground effect, strong vortices, or unsteady conditions.",
         "workedExample": {
-          "question": "以自訂教學數值 T = 100 N、ρ = 1.20 kg/m³、A = 2.0 m²，估算理想懸停誘導速度與理想誘導功率。",
+          "question": "Using custom teaching values T = 100 N, ρ = 1.20 kg/m³, and A = 2.0 m², estimate the ideal hover induced velocity and ideal induced power.",
           "steps": [
-            "計算 v_i = √[T/(2ρA)] = √[100 N ÷ (2 × 1.20 kg/m³ × 2.0 m²)] = √(20.83 m²/s²) ≈ 4.56 m/s。",
-            "計算 P_i = T v_i = 100 N × 4.56 m/s ≈ 456 W。"
+            "Calculate v_i = √[T/(2ρA)] = √[100 N ÷ (2 × 1.20 kg/m³ × 2.0 m²)] = √(20.83 m²/s²) ≈ 4.56 m/s.",
+            "Calculate P_i = T v_i = 100 N × 4.56 m/s ≈ 456 W."
           ],
-          "answer": "理想誘導速度約 4.56 m/s，理想誘導功率約 456 W；僅為理論教學估算，不是實機性能。"
+          "answer": "The ideal induced velocity is approximately 4.56 m/s, and the ideal induced power is approximately 456 W; this is only a theoretical teaching estimate, not actual machine performance."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能沿著動力源、主減速齒輪箱、主軸、槳轂與主旋翼說出動力傳遞順序，並指出尾旋翼用來幫助抵消機身轉動趨勢。",
-        "prerequisites": "具備推、拉、旋轉與快慢等日常觀察經驗即可。",
-        "lesson": "動力源提供旋轉，齒輪箱把旋轉送往主旋翼軸與尾傳動軸。主旋翼推動空氣向下，空氣反作用形成向上的力；尾旋翼則以側向推力幫助抵消主旋翼帶給機身的反扭矩。",
-        "activity": "用紙卡標出模型各零件，沿能量路徑以箭頭串起引擎示意模組、齒輪箱、主軸、葉片及尾傳動支路，再用手勢表示兩組旋翼的推力方向。",
-        "challenge": "遮住尾傳動軸或尾旋翼的圖示，說明動力路徑在哪裡中斷，以及機身為何仍會有反向轉動趨勢。"
+        "level": "Elementary School",
+        "objective": "State the power-transmission sequence—from the power source, main reduction gearbox, main shaft, and rotor hub to the main rotor—and identify that the tail rotor helps counteract the tendency of the fuselage to rotate.",
+        "prerequisites": "Everyday experience observing pushing, pulling, rotation, and changes in speed is sufficient.",
+        "lesson": "The power source produces rotation, and the gearbox transmits it to the main rotor shaft and tail drive shaft. The main rotor pushes air downward, and the air's reaction produces an upward force. The tail rotor uses lateral thrust to help counteract the torque that the main rotor applies to the fuselage.",
+        "activity": "Label each part of the model with paper cards, connect the engine module, gearbox, main shaft, blades, and tail drive branch with arrows along the energy path, then use gestures to show the thrust directions of the two rotor systems.",
+        "challenge": "Cover the tail drive shaft or tail rotor in the diagram. Explain where the power path is interrupted and why the fuselage still has a tendency to rotate in the opposite direction."
       },
       {
-        "level": "國中",
-        "objective": "能用旋轉功率 P = τω 與減速比描述轉速、扭矩及功率的關係，並辨認理想化假設。",
-        "prerequisites": "理解比例、乘除法、功率與力矩的基本概念，並能使用 W、N·m 與 rad/s 單位。",
-        "lesson": "旋轉軸的功率由扭矩與角速度相乘得到，扭矩增大或轉得更快都會提高功率。固定減速比會降低輸出轉速；理想齒輪使輸出扭矩相應增加，實際傳動則因損失而較小。",
-        "activity": "使用課程中的自訂數值，代入 P = τω 和 τ_out ≈ ηiτ_in，逐步計算並在表格中比較不同減速比下的轉速比例與輸出扭矩。",
-        "challenge": "若傳動比維持不變而效率由 1 降至 0.8，計算同一輸入扭矩下的輸出扭矩比例，並說明功率不可能無故增加。"
+        "level": "Middle School",
+        "objective": "Use rotational power P = τω and the reduction ratio to describe the relationships among speed, torque, and power, and identify the idealizing assumptions.",
+        "prerequisites": "Understand ratios, multiplication and division, and the basic concepts of power and torque; be able to use the units W, N·m, and rad/s.",
+        "lesson": "The power of a rotating shaft is the product of torque and angular velocity. Increasing the torque or rotating faster increases the power. A fixed reduction ratio lowers the output speed; ideal gears increase the output torque correspondingly, while actual transmission losses make it lower.",
+        "activity": "Use the custom values in the lesson, substitute them into P = τω and τ_out ≈ ηiτ_in, and calculate step by step. Compare the speed ratios and output torques for different reduction ratios in a table.",
+        "challenge": "If the gear ratio remains unchanged while efficiency falls from 1 to 0.8, calculate the output torque ratio for the same input torque and explain why power cannot increase without cause."
       },
       {
-        "level": "高中",
-        "objective": "能以代數整理旋翼盤動量模型，繪製推力、盤面積與誘導速度的關係圖，並解釋模型的適用範圍。",
-        "prerequisites": "熟悉平方根、代數式變形、函數圖表及力、功率、密度的 SI 單位。",
-        "lesson": "理想懸停模型給出 v_i = √(T/(2ρA))，因此推力增加會提高誘導速度，而盤面積增加會降低達到同一推力所需的誘導速度。由 P_i = Tv_i 可估算理想誘導功率，但它不包含葉片型阻和傳動損失。",
-        "activity": "固定自訂的空氣密度，分別改變推力或盤面積，計算誘導速度並繪製變量關係；檢查每一步的量綱是否得到 m/s。",
-        "challenge": "比較盤面積增加為原來四倍、推力與空氣密度不變時，理想誘導速度如何變化，並指出此平方根結論依賴哪些假設。"
+        "level": "High School",
+        "objective": "Rearrange the rotor-disk momentum model algebraically, plot the relationships among thrust, disk area, and induced velocity, and explain the model's range of applicability.",
+        "prerequisites": "Be familiar with square roots, algebraic rearrangement, function graphs, and SI units for force, power, and density.",
+        "lesson": "The ideal hover model gives v_i = √(T/(2ρA)); therefore, increasing thrust raises induced velocity, while increasing disk area lowers the induced velocity required to achieve the same thrust. P_i = Tv_i can be used to estimate ideal induced power, but it does not include blade profile drag or transmission losses.",
+        "activity": "Fix a custom air density, vary thrust or disk area separately, calculate the induced velocity, and plot the relationships between the variables. Check that each step has dimensions of m/s.",
+        "challenge": "Compare how the ideal induced velocity changes when disk area is increased to four times its original value while thrust and air density remain unchanged, and identify the assumptions on which this square-root result depends."
       },
       {
-        "level": "大學",
-        "objective": "能以角速度、扭矩與向量力矩建立旋翼傳動的工程模型，並以控制體動量平衡分析理想懸停推力。",
-        "prerequisites": "具備微積分、向量力學、流體控制體、旋轉運動與功率平衡的基礎。",
-        "lesson": "軸功率可由功率向量關係 P = τ⃗·ω⃗ 理解，齒輪傳動則以角速度比與能量損失連結主旋翼支路和尾旋翼支路。對懸停致動盤取控制體，套用質量與動量守恆可導出 T = 2ρAv_i² 及理想誘導功率。主旋翼氣動阻力矩施於機身的反作用，須由尾旋翼側向推力在力臂上形成相反偏航力矩來平衡；概念模型未包含完整控制系統。",
-        "activity": "建立一張含引擎輸入、主齒輪箱、主軸與尾傳動支路的功率流程圖，為各支路標記功率、扭矩和角速度，並以自由體圖表示主旋翼阻力矩及尾旋翼推力矩。",
-        "challenge": "從控制體動量變化推導懸停致動盤公式，並指出非均勻入流、葉片損失與地面效應各自會使理想估算產生何種偏差方向或不確定性。"
+        "level": "University",
+        "objective": "Build an engineering model of rotor transmission using angular velocity, torque, and vector moments, and analyze ideal hover thrust using control-volume momentum balance.",
+        "prerequisites": "Have a foundation in calculus, vector mechanics, fluid control volumes, rotational motion, and power balance.",
+        "lesson": "Shaft power can be understood through the power-vector relationship P = τ⃗·ω⃗. Gear transmission connects the main-rotor and tail-rotor branches through angular-velocity ratios and energy losses. Applying conservation of mass and momentum to a control volume around a hovering actuator disk yields T = 2ρAv_i² and ideal induced power. The reaction to the main rotor's aerodynamic drag torque acts on the fuselage and must be balanced by an opposing yaw moment generated by the tail rotor's lateral thrust acting through its moment arm; the conceptual model does not include the complete control system.",
+        "activity": "Create a power-flow diagram showing the engine input, main gearbox, main shaft, and tail drive branch. Label the power, torque, and angular velocity for each branch, and use a free-body diagram to show the main rotor drag torque and tail rotor thrust moment.",
+        "challenge": "Derive the hover actuator-disk formula from the change in momentum of a control volume, and identify the direction of the bias or the uncertainty each of the following introduces into the ideal estimate: nonuniform inflow, blade losses, and ground effect."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次化、數值敏感度分析與系統辨識方法評估簡化旋翼傳動模型，並區分可觀測量與未知參數。",
-        "prerequisites": "具備流體力學、旋轉機械、數值計算、實驗誤差傳播及基礎參數估測知識。",
-        "lesson": "可將理想盤模型無因次化，辨識密度、面積與推力如何組合決定誘導速度及功率尺度，再檢查量綱一致性。數值分析可對輸入推力、密度、面積和傳動效率進行敏感度掃描，但擬合結果只在所用模型結構與資料範圍內有效。系統辨識時須把角速度、軸扭矩或推力等量測與未直接量到的損失參數分開，避免把概念模型當成實機規格。",
-        "activity": "以明確標註為合成教學資料的數值生成一組輸入／輸出表，撰寫短程式計算理想功率並對效率或面積作敏感度分析，報告數值離散與模型假設。",
-        "challenge": "設計一個不需飛行器操作的台架量測方案，說明如何辨識傳動效率及其與扭矩感測偏差的混淆，並提出殘差檢查與不確定度傳播方式。"
+        "level": "Graduate School",
+        "objective": "Evaluate simplified rotor transmission models using nondimensionalization, numerical sensitivity analysis, and system identification, and distinguish observable quantities from unknown parameters.",
+        "prerequisites": "Have knowledge of fluid mechanics, rotating machinery, numerical computation, experimental error propagation, and basic parameter estimation.",
+        "lesson": "The ideal disk model can be nondimensionalized to identify how density, area, and thrust combine to determine the scales of induced velocity and power, followed by a dimensional-consistency check. Numerical analysis can perform sensitivity sweeps over input thrust, density, area, and transmission efficiency, but fitted results are valid only within the model structure and data range used. In system identification, measurements such as angular velocity, shaft torque, or thrust must be distinguished from loss parameters that are not measured directly, to avoid treating a conceptual model as the specifications of an actual machine.",
+        "activity": "Generate an input/output table using numerical values clearly labeled as synthetic teaching data. Write a short program to calculate ideal power and perform sensitivity analysis on efficiency or area, and report numerical discretization and model assumptions.",
+        "challenge": "Design a test-stand measurement plan that does not require operating an aircraft. Explain how to identify transmission efficiency and distinguish it from confounding torque-sensor bias, and propose residual checks and uncertainty-propagation methods."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的旋翼傳動或氣動耦合研究問題，建立含不確定度的模型比較計畫，並辨識研究成果適用邊界。",
-        "prerequisites": "熟悉旋轉機械與非定常流體建模、實驗設計、統計推論及科研倫理；研究方向可依專長另行選擇。",
-        "lesson": "可延伸探討主旋翼入流非均勻性、傳動鏈彈性扭振與尾旋翼力矩補償之間的耦合，或比較不同安全台架量測方法對模型可辨識性的影響。研究者需明確列出守恆方程、邊界條件、參數先驗範圍及量測不確定度，並用獨立資料驗證模型預測。研究議題與方法可由學生依研究興趣選擇，不必遵循單一路徑，也不將教學示意值外推成特定機型結論。",
-        "activity": "撰寫一頁研究計畫草案，提出一個可否證假說，規劃安全、非飛行的台架或數值驗證，並列出模型比較指標、重複試驗及不確定度預算。",
-        "challenge": "提出至少兩種可能造成同一功率殘差的競爭機制，設計能區分它們的量測或實驗，並說明若觀察結果不符假說，如何修正模型或收斂研究問題。"
+        "level": "Doctoral Level",
+        "objective": "Formulate testable research questions on rotor drive systems or aerodynamic coupling, develop a model-comparison plan that accounts for uncertainty, and identify the limits of applicability of the research findings.",
+        "prerequisites": "Be familiar with rotating machinery and unsteady-flow modeling, experimental design, statistical inference, and research ethics. Research topics may be selected according to the student’s expertise.",
+        "lesson": "Possible extensions include investigating the coupling between main-rotor inflow nonuniformity, elastic torsional vibration in the drivetrain, and tail-rotor torque compensation, or comparing how different safe test-rig measurement methods affect model identifiability. Researchers must clearly specify the conservation equations, boundary conditions, prior parameter ranges, and measurement uncertainties, and validate model predictions using independent data. Students may select research questions and methods based on their interests; they need not follow a single prescribed path, and illustrative teaching values must not be extrapolated into conclusions about a specific aircraft model.",
+        "activity": "Write a one-page draft research proposal that presents a falsifiable hypothesis, plans safe, non-flight test-rig or numerical validation, and lists model-comparison metrics, repeated trials, and an uncertainty budget.",
+        "challenge": "Propose at least two competing mechanisms that could produce the same power residual, design measurements or experiments to distinguish between them, and explain how you would revise the model or refine the research question if the observations do not support the hypothesis."
       }
     ]
   }

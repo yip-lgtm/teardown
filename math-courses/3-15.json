@@ -1,114 +1,166 @@
 {
   "id": "3-15",
-  "title": "自動灑水機",
+  "title": "Automatic sprinkler",
   "equations": [
     {
-      "name": "閥口／噴嘴壓差流量模型",
+      "name": "Valve-orifice/nozzle pressure-difference flow model",
       "equation": "Q = C_d A √(2 Δp / ρ)",
       "variables": [
-        {"symbol": "Q", "meaning": "通過閥口或噴嘴的體積流率", "unit": "m³/s"},
-        {"symbol": "C_d", "meaning": "流量係數，代表收縮與耗散的修正", "unit": "無因次"},
-        {"symbol": "A", "meaning": "有效流通截面積", "unit": "m²"},
-        {"symbol": "Δp", "meaning": "流道兩端的壓力差", "unit": "Pa"},
-        {"symbol": "ρ", "meaning": "水的密度", "unit": "kg/m³"}
+        {
+          "symbol": "Q",
+          "meaning": "Volumetric flow rate through a valve or nozzle",
+          "unit": "m³/s"
+        },
+        {
+          "symbol": "C_d",
+          "meaning": "Discharge coefficient, accounting for contraction and dissipation",
+          "unit": "dimensionless"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Effective flow area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "Δp",
+          "meaning": "Pressure difference across the flow passage",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Density of water",
+          "unit": "kg/m³"
+        }
       ],
-      "assumptions": "用於穩定、不可壓縮水流通過短孔口的近似估算，且 Δp 是孔口兩端有效壓差；C_d 須由合適的校正或實驗取得。長管摩擦、濾網堵塞、閥門部分開啟、流動脈動、空化或顯著上游速度影響會使此簡式失準；此處不代表特定設備參數。",
+      "assumptions": "Used for an approximate estimate of steady, incompressible water flow through a short orifice, where Δp is the effective pressure difference across the orifice; C_d must be obtained through appropriate calibration or experiment. Long-pipe friction, a clogged filter, a partially open valve, flow pulsation, cavitation, or significant upstream velocity effects can make this simplified equation inaccurate; the parameters here do not represent any specific equipment.",
       "workedExample": {
-        "question": "假設教學算例中有效孔口面積 A=2.0×10⁻⁵ m²、壓差 Δp=20 000 Pa、水密度 ρ=1000 kg/m³、流量係數 C_d=0.80，估算流率。",
+        "question": "Assume an effective orifice area A=2.0×10⁻⁵ m², pressure difference Δp=20 000 Pa, water density ρ=1000 kg/m³, and discharge coefficient C_d=0.80 for a teaching example. Estimate the flow rate.",
         "steps": [
-          "先算理想速度項：√(2Δp/ρ)=√(2×20 000/1000)=√40≈6.325 m/s。",
-          "代入孔口模型：Q=0.80×2.0×10⁻⁵ m²×6.325 m/s≈1.01×10⁻⁴ m³/s。"
+          "First calculate the ideal velocity term: √(2Δp/ρ)=√(2×20 000/1000)=√40≈6.325 m/s.",
+          "Substitute into the orifice model: Q=0.80×2.0×10⁻⁵ m²×6.325 m/s≈1.01×10⁻⁴ m³/s."
         ],
-        "answer": "估算體積流率約為 1.01×10⁻⁴ m³/s（約 0.101 L/s）；這是自訂教學算例，不是實機性能。"
+        "answer": "The estimated volumetric flow rate is about 1.01×10⁻⁴ m³/s (about 0.101 L/s); this is a hypothetical teaching example, not the performance of real equipment."
       }
     },
     {
-      "name": "隔膜的壓差推力",
+      "name": "Differential-pressure force on the diaphragm",
       "equation": "F = Δp A_d",
       "variables": [
-        {"symbol": "F", "meaning": "壓差作用於隔膜的合力大小", "unit": "N"},
-        {"symbol": "Δp", "meaning": "隔膜兩側的壓力差", "unit": "Pa"},
-        {"symbol": "A_d", "meaning": "受壓隔膜的有效面積", "unit": "m²"}
+        {
+          "symbol": "F",
+          "meaning": "Magnitude of the resultant force exerted by the pressure difference on the diaphragm",
+          "unit": "N"
+        },
+        {
+          "symbol": "Δp",
+          "meaning": "Pressure difference across the diaphragm",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "A_d",
+          "meaning": "Effective area of the pressurized diaphragm",
+          "unit": "m²"
+        }
       ],
-      "assumptions": "假設壓力在有效隔膜面積上近似均勻，並忽略隔膜彈性、預壓、摩擦、慣性及流體動壓；此式給出壓差推力，不單獨判定閥門是否會移動。若需預測開閉，還須比較彈性力、閥座接觸力、先導腔壓力及其他負載。",
+      "assumptions": "Assume the pressure is approximately uniform over the effective diaphragm area, and neglect diaphragm elasticity, preload, friction, inertia, and fluid dynamic pressure; this equation gives the differential-pressure force but does not by itself determine whether the valve will move. Predicting opening or closing also requires comparing elastic force, valve-seat contact force, pilot-chamber pressure, and other loads.",
       "workedExample": {
-        "question": "某教學算例的隔膜有效面積為 3.0×10⁻³ m²，先導泄壓後隔膜兩側壓差為 12 000 Pa，求壓差推力。",
+        "question": "In a teaching example, the diaphragm has an effective area of 3.0×10⁻³ m², and after the pilot pressure is released, the pressure difference across the diaphragm is 12 000 Pa. Find the differential-pressure force.",
         "steps": [
-          "確認單位：Pa·m²=(N/m²)·m²=N。",
-          "計算 F=ΔpA_d=12 000 Pa×3.0×10⁻³ m²=36 N。"
+          "Check the units: Pa·m²=(N/m²)·m²=N.",
+          "Calculate F=ΔpA_d=12 000 Pa×3.0×10⁻³ m²=36 N."
         ],
-        "answer": "壓差推力大小為 36 N；方向由高壓側指向低壓側。"
+        "answer": "The magnitude of the differential-pressure force is 36 N; its direction is from the high-pressure side toward the low-pressure side."
       }
     },
     {
-      "name": "偏轉噴流的角動量力矩",
+      "name": "Torque from the angular momentum of a deflected jet",
       "equation": "τ = ṁ r Δv_t = ρ Q r Δv_t",
       "variables": [
-        {"symbol": "τ", "meaning": "噴流對旋轉噴頭軸線的力矩大小", "unit": "N·m"},
-        {"symbol": "ṁ", "meaning": "噴流質量流率", "unit": "kg/s"},
-        {"symbol": "r", "meaning": "噴流作用線至旋轉軸的垂直力臂", "unit": "m"},
-        {"symbol": "Δv_t", "meaning": "噴流進出控制體的切向速度分量改變量", "unit": "m/s"},
-        {"symbol": "Q", "meaning": "噴流體積流率；ṁ=ρQ", "unit": "m³/s"}
+        {
+          "symbol": "τ",
+          "meaning": "Magnitude of the torque exerted by the jet about the rotary sprinkler axis",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "Jet mass flow rate",
+          "unit": "kg/s"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Perpendicular moment arm from the jet’s line of action to the rotation axis",
+          "unit": "m"
+        },
+        {
+          "symbol": "Δv_t",
+          "meaning": "Change in the tangential velocity component of the jet between inlet and outlet",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "Jet volumetric flow rate; ṁ=ρQ",
+          "unit": "m³/s"
+        }
       ],
-      "assumptions": "為定常噴流控制體的角動量近似，假設主要出入口的切向速度與力臂可代表噴頭受力，且 ṁ=ρQ；實際噴頭的軸承摩擦、噴流撞擊位置變化、脈動與水力損失會改變淨力矩。算得的是噴流力矩，不等同於實際穩態轉速；穩態轉速還需與阻力矩平衡。",
+      "assumptions": "This is an angular-momentum approximation for a steady jet control volume. It assumes the tangential velocity and moment arm at the main inlet and outlet represent the forces on the sprinkler head, and that ṁ=ρQ; bearing friction, changes in the jet impact location, pulsation, and hydraulic losses will affect the net torque in a real sprinkler. The result is the torque exerted by the jet, not the actual steady rotational speed; steady speed also requires balancing the resisting torque.",
       "workedExample": {
-        "question": "假設教學噴頭算例中 Q=8.0×10⁻⁵ m³/s、ρ=1000 kg/m³、力臂 r=0.040 m，噴流切向速度改變量 Δv_t=8.0 m/s，求理想噴流力矩。",
+        "question": "Assume a teaching example for a sprinkler head with Q=8.0×10⁻⁵ m³/s, ρ=1000 kg/m³, moment arm r=0.040 m, and change in jet tangential velocity Δv_t=8.0 m/s. Find the ideal jet torque.",
         "steps": [
-          "質量流率 ṁ=ρQ=1000 kg/m³×8.0×10⁻⁵ m³/s=0.080 kg/s。",
-          "力矩 τ=ṁrΔv_t=0.080 kg/s×0.040 m×8.0 m/s=0.0256 N·m。"
+          "Mass flow rate ṁ=ρQ=1000 kg/m³×8.0×10⁻⁵ m³/s=0.080 kg/s.",
+          "Torque τ=ṁrΔv_t=0.080 kg/s×0.040 m×8.0 m/s=0.0256 N·m."
         ],
-        "answer": "理想噴流力矩為 0.0256 N·m；此自訂數值未包含軸承阻力或實際噴頭幾何效應。"
+        "answer": "The ideal jet torque is 0.0256 N·m; these hypothetical values do not include bearing resistance or the effects of the actual sprinkler-head geometry."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能依序指出控制模組、電磁線圈、主閥隔膜、入口管、立管與旋轉噴頭，並用觀察描述水從入口到噴頭的路徑。",
-      "prerequisites": "能辨認水流方向，並知道電訊號與水流是不同的事物。",
-      "lesson": "觀察模型中入口、濾網、閥體、立管和噴頭的位置，沿著連續水路追蹤水的行進。控制器送出的訊號讓線圈動作，先導通道使隔膜兩側壓力改變，主閥才會放水；控制器不是水泵。噴嘴射出偏轉水流時，噴頭會受到反作用而轉動。",
-      "activity": "以箭頭卡片排出水路零件順序，再分別標出控制訊號路徑和水流路徑，口述開閥與停灌時隔膜的變化。",
-      "challenge": "若濾網被異物遮住，指出水路中哪一段可能受影響，並說明為何不能把控制器說成水壓來源。"
+      "level": "Elementary School",
+      "objective": "Can identify, in order, the control module, solenoid coil, main-valve diaphragm, inlet pipe, riser, and rotary sprinkler head, and describe the water’s path from the inlet to the sprinkler head based on observation.",
+      "prerequisites": "Can identify the direction of water flow and understand that an electrical signal and water flow are different things.",
+      "lesson": "Observe the positions of the inlet, filter, valve body, riser, and sprinkler head in the model, and trace the water’s path along the continuous flow route. The controller sends a signal that actuates the coil; the pilot passage changes the pressure on the two sides of the diaphragm, allowing the main valve to release water. The controller is not a water pump. When the nozzle ejects a deflected water stream, the sprinkler head rotates in response.",
+      "activity": "Arrange cards showing the water-path components in order, then mark the control-signal path and water-flow path separately. Verbally describe how the diaphragm changes when irrigation starts and stops.",
+      "challenge": "If debris blocks the filter, identify which section of the flow path may be affected and explain why the controller should not be described as the source of water pressure."
     },
     {
-      "level": "國中",
-      "objective": "能用比例和單位解釋壓差、隔膜面積、流量及噴流力矩如何影響灑水機的水力動作。",
-      "prerequisites": "已認識面積、體積流率、密度、壓力與力的基本概念，能進行比例代入與單位換算。",
-      "lesson": "主閥開啟時，入口壓力與隔膜上腔壓力不同，壓差乘以有效面積可估算隔膜受力。孔口模型指出在其他條件不變時，面積增加會提高流量，壓差則透過平方根影響流量。噴流的質量流率、切向速度改變與力臂共同決定理想轉動力矩。",
-      "activity": "使用本題三個公式，以小組自訂的簡單數值表計算隔膜推力、孔口流率與噴流力矩，並檢查每一步的 SI 單位。",
-      "challenge": "固定孔口面積和水密度，將壓差改為原來的四倍，預測流量倍數；再說明這個比例推論在濾網堵塞或長管摩擦明顯時為何可能不成立。"
+      "level": "Middle School",
+      "objective": "Can use proportional relationships and units to explain how pressure difference, diaphragm area, flow rate, and jet torque affect the hydraulic operation of a sprinkler.",
+      "prerequisites": "Has learned the basic concepts of area, volumetric flow rate, density, pressure, and force, and can substitute values into proportional relationships and convert units.",
+      "lesson": "When the main valve opens, the inlet pressure differs from the pressure in the upper diaphragm chamber. The pressure difference multiplied by the effective area estimates the force on the diaphragm. The orifice model shows that, all else being equal, increasing the area increases flow rate, while pressure difference affects flow through its square root. The mass flow rate, change in tangential velocity, and moment arm of the jet together determine the ideal rotational torque.",
+      "activity": "Use the three equations in this activity and a simple table of values chosen by your group to calculate diaphragm force, orifice flow rate, and jet torque. Check the SI units at every step.",
+      "challenge": "Keeping orifice area and water density fixed, increase the pressure difference to four times its original value and predict the flow-rate multiplier. Then explain why this proportional prediction may not hold when the filter is clogged or long-pipe friction is significant."
     },
     {
-      "level": "高中",
-      "objective": "能整理自動灑水機開啟與關閉的因果鏈，並以代數和圖表分析壓差模型的趨勢與限制。",
-      "prerequisites": "能操作平方根函數、比例關係與基本向量概念，並理解穩定流與控制體的入門意義。",
-      "lesson": "把控制器輸出、先導鐵芯移動、先導腔泄壓、隔膜離座、主管供水和噴頭旋轉視為有先後順序的系統事件。將 Q=C_dA√(2Δp/ρ) 取平方後，可整理成 Q² 對 Δp 的線性關係（其他量固定），但它只是孔口近似。噴頭轉矩來自噴流角動量改變，而不是控制訊號直接供給旋轉能量。",
-      "activity": "建立一組明示為教學假設的壓差資料，繪製 Q 對 √Δp 與隔膜推力對 Δp 的圖，並用圖形斜率或截距檢查模型是否符合預期。",
-      "challenge": "畫出斷電後的因果圖，標明先導通道關閉、上腔壓力恢復、隔膜回座和噴流消失的次序，並指出僅憑噴頭停轉不能證明主閥已關閉。"
+      "level": "High School",
+      "objective": "Can organize the cause-and-effect sequence for opening and closing an automatic sprinkler and use algebra and graphs to analyze trends and limitations in the pressure-difference model.",
+      "prerequisites": "Can work with square-root functions, proportional relationships, and basic vector concepts, and understands the introductory concepts of steady flow and control volumes.",
+      "lesson": "Treat the controller output, pilot-core movement, pilot-chamber pressure release, diaphragm unseating, main-pipe water supply, and sprinkler rotation as system events that occur in sequence. Squaring Q=C_dA√(2Δp/ρ) gives a linear relationship between Q² and Δp when other quantities are fixed, but this is only an orifice approximation. The sprinkler torque comes from the change in the jet’s angular momentum, not from rotational energy supplied directly by the control signal.",
+      "activity": "Create a set of pressure-difference data explicitly identified as teaching assumptions. Plot Q against √Δp and diaphragm force against Δp, then use the slope or intercept of each graph to check whether the model behaves as expected.",
+      "challenge": "Draw a cause-and-effect diagram for the power-off sequence. Mark the order in which the pilot passage closes, upper-chamber pressure recovers, the diaphragm reseats, and the jet stops. Point out that a stopped sprinkler head alone does not prove that the main valve has closed."
     },
     {
-      "level": "大學",
-      "objective": "能以微積分、向量與工程控制體建立電控隔膜閥及旋轉噴頭的簡化模型，並清楚陳述邊界條件。",
-      "prerequisites": "具備微積分、向量力學、流體力學基本概念，並能使用 SI 單位及質量守恆。",
-      "lesson": "以隔膜兩側壓力的面積分描述合力，只有在壓力近似均勻時才化為 F=ΔpA_d；更完整的開閉模型還要納入隔膜彈性、閥座接觸及先導流道動態。對短孔口採用不可壓縮穩定流近似，可得到孔口流量模型，並把濾網及管路損失視為額外壓降。對噴嘴控制體套用角動量守恆，噴流切向動量通量造成力矩，實際角速度則由力矩平衡與轉動慣量共同決定。",
-      "activity": "畫出入口、閥腔、隔膜上腔、立管和噴嘴的控制體及訊號方塊圖，逐一標示壓力、流量、力與力矩的正方向，再做量綱檢查。",
-      "challenge": "在簡化模型中加入一個等效管路壓降，分析它如何改變閥口可用壓差與噴嘴流量，並說明何時必須由孔口模型改用管網能量方程。"
+      "level": "University",
+      "objective": "Can use calculus, vectors, and engineering control volumes to develop simplified models of an electrically controlled diaphragm valve and rotary sprinkler head, and clearly state the boundary conditions.",
+      "prerequisites": "Has a foundation in calculus, vector mechanics, and fluid mechanics, and can use SI units and the principle of mass conservation.",
+      "lesson": "Describe the resultant force using an area integral of the pressure on both sides of the diaphragm; this reduces to F=ΔpA_d only when pressure is approximately uniform. A more complete opening-and-closing model must also include diaphragm elasticity, valve-seat contact, and pilot-passage dynamics. Applying a steady, incompressible-flow approximation to a short orifice gives the orifice flow model, while filter and pipe losses can be treated as additional pressure drops. Applying angular-momentum conservation to a nozzle control volume shows that the tangential momentum flux of the jet produces torque; the actual angular velocity is determined jointly by torque balance and rotational inertia.",
+      "activity": "Draw the control-volume and signal block diagrams for the inlet, valve chamber, upper diaphragm chamber, riser, and nozzle. Mark the positive directions of pressure, flow rate, force, and torque for each, then check the dimensions.",
+      "challenge": "Add an equivalent pipe pressure drop to the simplified model. Analyze how it changes the pressure difference available across the valve orifice and the nozzle flow rate, and explain when the orifice model must be replaced by a pipe-network energy equation."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法或系統辨識檢驗先導閥—隔膜—噴頭耦合模型的有效範圍。",
-      "prerequisites": "具備流體力學、控制系統、數值計算與實驗資料處理基礎，能辨別模型參數與觀測量。",
-      "lesson": "可將流量係數、壓力比、幾何比與雷諾數等無因次量組織成模型比較架構，檢查相似條件是否足以轉移觀察結果。以低階常微分方程描述先導腔壓力和隔膜位移時，須明確加入容積、流阻、彈性與阻尼假設。系統辨識可用輸入電訊號與量測壓力、流量、轉速的時間序列估計延遲和有效參數，但不能把擬合值當成未量測設備的規格。",
-      "activity": "以教學用合成資料或安全的低壓桌上模型，選擇一個壓力或流量訊號作輸入／輸出，進行參數敏感度分析及模型殘差檢查。",
-      "challenge": "提出一套能區分濾網阻塞、先導通道受限與噴嘴流阻變化的量測設計，說明可識別性、無因次相似限制與數值誤差來源。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, or system identification to test the range of validity of a coupled pilot valve–diaphragm–sprinkler head model.",
+      "prerequisites": "Has a foundation in fluid mechanics, control systems, numerical computation, and experimental data processing, and can distinguish model parameters from observed quantities.",
+      "lesson": "Dimensionless quantities such as the discharge coefficient, pressure ratio, geometric ratio, and Reynolds number can be organized into a framework for comparing models and checking whether similarity conditions are sufficient to transfer observations. When using low-order ordinary differential equations to describe pilot-chamber pressure and diaphragm displacement, explicitly state assumptions about chamber volume, flow resistance, elasticity, and damping. System identification can use time series of input electrical signals and measured pressure, flow rate, and rotational speed to estimate delays and effective parameters, but fitted values must not be treated as specifications for unmeasured equipment.",
+      "activity": "Use synthetic data for teaching or a safe, low-pressure benchtop model. Choose a pressure or flow signal as the input or output, then perform parameter sensitivity analysis and check model residuals.",
+      "challenge": "Propose a measurement design that can distinguish among filter blockage, restriction of the pilot passage, and changes in nozzle flow resistance. Explain identifiability, limits on dimensionless similarity, and sources of numerical error."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證的自動灑水機多物理耦合研究問題，設計實驗或計算方法，並量化推論的不確定度。",
-      "prerequisites": "具備流固耦合或閥控流體系統的研究能力，並能規劃量測校正、誤差傳播與模型驗證。",
-      "lesson": "研究可聚焦於先導腔瞬態壓力、隔膜非線性變形、閥口流動與噴頭角動量通量之間的耦合，建立可逐層驗證的模型，而非假設單一公式涵蓋全機制。以網格或時間步長收斂、守恆殘差和獨立實驗資料評估數值模型，並把感測器校正、重複性及參數相關性納入不確定度預算。可延伸探討不同濾網狀態、供水邊界擾動或噴流非定常性對模型可辨識度與預測區間的影響。",
-      "activity": "撰寫一頁研究方案，列出可檢驗假說、控制變因、非臨床教學用量測量、模型層級、驗證資料及不確定度傳播方法。",
-      "challenge": "提出一個可延伸的研究問題，例如瞬態先導泄壓與隔膜遲滯如何改變流量響應；說明如何以獨立實驗驗證、比較競爭模型，並報告哪些結論仍受邊界條件或量測誤差限制。"
+      "level": "Doctoral Level",
+      "objective": "Develop a testable research question on multiphysics coupling in automatic sprinklers, design experimental or computational methods, and quantify the uncertainty in the inferences.",
+      "prerequisites": "Demonstrate research capability in fluid–structure interaction or valve-controlled fluid systems, and be able to plan measurement calibration, error propagation, and model validation.",
+      "lesson": "Research may focus on the coupling among transient pressure in the pilot chamber, nonlinear diaphragm deformation, flow through the valve opening, and angular momentum flux at the sprinkler head. The goal is to build a model that can be validated layer by layer, rather than assuming a single equation captures the entire mechanism. Assess the numerical model using mesh or time-step convergence, conservation residuals, and independent experimental data, and include sensor calibration, repeatability, and parameter correlations in the uncertainty budget. Further work could explore how different filter conditions, disturbances to the water-supply boundary, or jet unsteadiness affect model identifiability and prediction intervals.",
+      "activity": "Write a one-page research proposal listing testable hypotheses, controlled variables, measurements for non-clinical instructional use, model levels, validation data, and methods for propagating uncertainty.",
+      "challenge": "Propose an extensible research question, such as how transient pilot-pressure relief and diaphragm hysteresis affect the flow response. Explain how to validate the findings using independent experiments, compare competing models, and report which conclusions remain limited by boundary conditions or measurement error."
     }
   ]
 }

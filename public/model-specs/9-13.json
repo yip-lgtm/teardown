@@ -1,15 +1,15 @@
 {
   "id": "9-13",
   "chapter": 9,
-  "chapterTitle": "變形機械",
-  "name": "太陽能溫差發電水池",
-  "detail": "以剖切式概念工程展示池水受日照加熱、冷熱水形成溫差、溫差轉為電能並輸出的因果鏈。畫面採水池、選擇性吸熱底板、冷水層、熱水層、溫差發電模組、散熱端、導線與指示燈八個可辨識部件；以分層水體和可見熱流呈現運作，不暗示特定商用實物或未經證實的效率。",
-  "modelFamily": "太陽熱能—水體溫差發電概念剖面模型",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Transforming Machine",
+  "name": "Solar pond power generation",
+  "detail": "Use a cutaway-style conceptual engineering display to show the causal chain: pool water is heated by sunlight, a temperature difference forms between hot and cold water, the temperature difference is converted into electrical energy, and that energy is output. The scene includes eight identifiable components: a pool, a selective-absorption bottom plate, a cold-water layer, a hot-water layer, a thermoelectric power-generation module, a heat sink, wires, and an indicator light. Show the operation using layered water and visible heat flow, without implying a specific commercial product or unverified efficiency.",
+  "modelFamily": "Conceptual cutaway model of solar thermal energy–water temperature-difference power generation",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "pool",
-      "label": "透明剖面水池",
+      "label": "Transparent cutaway pool",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#477C98",
-      "function": "容納分層水體並以透明剖面外殼展示池底、上層水與側壁的相對位置；外殼本身不產生能量。"
+      "function": "Holds the layered water and uses a transparent cutaway enclosure to show the relative positions of the pool bottom, upper water, and side walls; the enclosure itself does not generate energy."
     },
     {
       "id": "absorber",
-      "label": "池底太陽能吸熱板",
+      "label": "Solar-absorbing pool-bottom plate",
       "geometry": "panel",
       "position": [
         0,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#263746",
-      "function": "位於池底、面向池水吸收示意日照並將輻射能轉為熱，先加熱貼近底板的水層。"
+      "function": "Located at the bottom of the pool, it faces the water, absorbs the illustrated sunlight, and converts radiant energy into heat, first heating the water layer close to the plate."
     },
     {
       "id": "sun",
-      "label": "日照入射示意板",
+      "label": "Illustrative sunlight panel",
       "geometry": "disc",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#F6C744",
-      "function": "作為可視化的太陽輻射來源標記；其光能以模型中的入射日照表示，並非池體內的發電零件。"
+      "function": "Serves as a visual marker for the solar radiation source; its light energy is represented by the sunlight incident in the model and is not a power-generation component inside the pool."
     },
     {
       "id": "hotlayer",
-      "label": "底部暖水層",
+      "label": "Bottom warm-water layer",
       "geometry": "panel",
       "position": [
         0,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#E8753D",
-      "function": "表示吸熱板上方受熱的水體區域，與較冷上層共同提供發電模組所需的熱端與冷端溫差。"
+      "function": "Represents the water region heated above the absorber plate. Together with the cooler upper layer, it provides the hot-side and cold-side temperature difference required by the power-generation module."
     },
     {
       "id": "coldlayer",
-      "label": "上部冷水層",
+      "label": "Upper cold-water layer",
       "geometry": "panel",
       "position": [
         0,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#4CA8D8",
-      "function": "表示相對較冷的上層水體，與底部暖水形成溫差；本模型不宣稱水層必然穩定分層，實際狀態受混合與環境影響。"
+      "function": "Represents the relatively cooler upper water layer, which forms a temperature difference with the warm water at the bottom; the model does not claim that the water layers will necessarily remain stably stratified, as the actual state depends on mixing and environmental conditions."
     },
     {
       "id": "teg",
-      "label": "溫差發電模組",
+      "label": "Thermoelectric power-generation module",
       "geometry": "box",
       "position": [
         1.18,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#A85C9A",
-      "function": "以熱電模組概念表示跨接暖端與冷端的熱電轉換元件；溫差造成熱電勢，外接負載時可形成電流。"
+      "function": "Represents a thermoelectric conversion element spanning the hot and cold sides, based on the concept of a thermoelectric module; a temperature difference creates a thermoelectric voltage, and current can flow when an external load is connected."
     },
     {
       "id": "heatsink",
-      "label": "冷端散熱片",
+      "label": "Cold-side heat sink",
       "geometry": "panel",
       "position": [
         1.55,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#AAB8C2",
-      "function": "連接溫差發電模組冷端並把熱量傳向較冷水體或周圍環境，協助維持冷熱端差異；不是額外能源來源。"
+      "function": "Connects to the cold side of the thermoelectric power-generation module and transfers heat to the cooler water or surrounding environment, helping maintain the temperature difference between the hot and cold sides; it is not an additional energy source."
     },
     {
       "id": "circuit",
-      "label": "導線與負載指示燈",
+      "label": "Wires and load indicator light",
       "geometry": "pipe",
       "position": [
         1.2,
@@ -181,28 +181,28 @@
         0
       ],
       "color": "#F0D34A",
-      "function": "以連續導線造型連接發電模組與小型指示負載，顯示電能輸出路徑；指示燈亮度僅作有電輸出的示意。"
+      "function": "Uses continuous wire forms to connect the power-generation module to a small indicator load, showing the electrical energy output path; the light's brightness only indicates that electrical power is being output."
     }
   ],
   "energyPath": [
-    "太陽輻射照射池底吸熱板，輻射能轉為熱能。",
-    "吸熱板把熱傳給貼近底部的水，形成相對暖的熱端；上層水或環境散熱維持相對冷的冷端。",
-    "暖水端與冷水端的溫差跨越溫差發電模組，熱電效應產生電勢；溫差消失時輸出趨近於零。",
-    "模組輸出的電流沿導線流向負載指示燈，少部分電能以光與熱耗散。"
+    "Solar radiation strikes the pool-bottom absorber plate, where radiant energy is converted into heat.",
+    "The absorber plate transfers heat to the water near the bottom, forming a relatively warm hot side; heat dissipation to the upper water or environment maintains a relatively cool cold side.",
+    "The temperature difference between the warm-water and cold-water sides spans the thermoelectric power-generation module, and the thermoelectric effect produces a voltage; when the temperature difference disappears, the output approaches zero.",
+    "The current output by the module flows along the wires to the load indicator light; a small portion of the electrical energy is dissipated as light and heat."
   ],
-  "principle": "本模型以熱電效應作為溫差發電原理示意：太陽輻射先被池底吸熱板吸收並轉為熱，再加熱底部水體；相對冷的上層水或散熱環境提供冷端。當溫差發電模組兩側存在溫差時，熱電材料內的載流子重新分布，形成熱電勢；接上外部電路與負載後才有電流輸出。能量由太陽輻射轉成熱能，再有一部分轉成電能，其餘熱量仍散失。若池水充分混合、日照不足或冷端升溫，溫差與輸出都會降低。本設計是教學用概念工程模型，不代表已驗證的特定水池發電設備。",
+  "principle": "This model illustrates temperature-difference power generation using the thermoelectric effect: solar radiation is first absorbed by the pool-bottom absorber plate and converted into heat, which then heats the water at the bottom. The relatively cool upper water or a heat-dissipating environment provides the cold side. When a temperature difference exists across the thermoelectric power-generation module, charge carriers in the thermoelectric material redistribute, producing a thermoelectric voltage; current flows only after an external circuit and load are connected. Energy is converted from solar radiation to heat, and a portion is then converted into electrical energy, while the remaining heat is dissipated. If the pool water mixes thoroughly, sunlight is insufficient, or the cold side warms up, both the temperature difference and the output will decrease. This design is a conceptual engineering model for teaching and does not represent a specific, verified pool-based power-generation device.",
   "animationStages": [
     {
-      "title": "日照吸收",
-      "explanation": "示意日照到達池底吸熱板，輻射能被吸收並轉為熱；池水尚未顯示明顯溫差。",
+      "title": "Sunlight absorption",
+      "explanation": "Illustrates sunlight reaching the pool-bottom absorber plate, where radiant energy is absorbed and converted into heat; no significant temperature difference in the pool water is shown yet.",
       "activeParts": [
         "sun",
         "absorber"
       ]
     },
     {
-      "title": "池水建立溫差",
-      "explanation": "吸熱板向底部水層傳熱，底層變暖；上層相對較冷，形成發電模組兩側的熱端與冷端差異。",
+      "title": "Temperature difference develops in the pool water",
+      "explanation": "The absorber plate transfers heat to the bottom water layer, warming it; the upper layer remains relatively cooler, creating the hot-side and cold-side difference across the power-generation module.",
       "activeParts": [
         "absorber",
         "hotlayer",
@@ -211,8 +211,8 @@
       ]
     },
     {
-      "title": "熱電轉換",
-      "explanation": "溫差跨越熱電模組時產生熱電勢；在負載回路閉合的示意下，電流由模組沿導線流向負載。",
+      "title": "Thermoelectric conversion",
+      "explanation": "A temperature difference across the thermoelectric module produces a thermoelectric voltage; with the load circuit shown as closed, current flows from the module along the wires to the load.",
       "activeParts": [
         "hotlayer",
         "coldlayer",
@@ -221,8 +221,8 @@
       ]
     },
     {
-      "title": "輸出與熱散逸",
-      "explanation": "指示燈以脈動亮度表示電能輸出，同時冷端散熱；若冷端升溫或水體混合使溫差減小，輸出逐步減弱。",
+      "title": "Output and heat dissipation",
+      "explanation": "The indicator light uses pulsing brightness to represent electrical power output while the cold side dissipates heat; if the cold side warms up or mixing reduces the temperature difference in the water, the output gradually weakens.",
       "activeParts": [
         "teg",
         "heatsink",
@@ -288,170 +288,170 @@
     "circuit"
   ],
   "learningObjectives": [
-    "能依序說明太陽輻射如何經吸熱板成為水體熱能，再建立冷熱端溫差。",
-    "能指出溫差發電模組需有熱端、冷端與閉合負載電路，並解釋溫差減小會使輸出下降。",
-    "能區分熱量傳遞與電能輸出，理解水池和散熱片的功能並非自行創造能量。"
+    "Can explain in sequence how solar radiation is converted into thermal energy in the water via the absorber plate, and then creates a temperature difference between the hot and cold sides.",
+    "Can identify that a thermoelectric power-generation module requires a hot side, a cold side, and a closed load circuit, and explain that a smaller temperature difference reduces the output.",
+    "Can distinguish heat transfer from electrical energy output, and understand that the pool and heat sink do not create energy on their own."
   ],
-  "studyQuestion": "若日照不變但池水逐漸混合、上下層溫度差縮小，吸熱板、溫差發電模組與指示燈的狀態將如何依因果順序改變？請指出能量轉換在哪個部件發生。",
-  "caveat": "此物件是依太陽能吸熱與熱電效應組成的概念工程模型，用於教學呈現因果關係；不應視為已存在、已驗證或具特定輸出效能的商用太陽能溫差發電水池。水體分層、熱電模組配置與散熱效果均受環境及工程設計影響；動畫僅為原理示意。",
+  "studyQuestion": "If sunlight remains unchanged while the pool water gradually mixes and the temperature difference between the upper and lower layers decreases, how will the states of the absorber plate, thermoelectric power-generation module, and indicator light change in causal sequence? Identify the component where energy conversion occurs.",
+  "caveat": "This object is a conceptual engineering model combining solar energy absorption and the thermoelectric effect to demonstrate causal relationships for teaching; it should not be regarded as an existing, verified, or commercially available solar thermal-gradient power-generation pool with a specific output performance. Water stratification, thermoelectric module configuration, and heat-dissipation effectiveness all depend on environmental conditions and engineering design; the animation is illustrative only.",
   "mathCourse": {
     "id": "9-13",
-    "title": "太陽能溫差發電水池",
+    "title": "Solar Thermal-Difference Power-Generation Pond",
     "equations": [
       {
-        "name": "水體顯熱與溫差",
+        "name": "Sensible Heat and Temperature Difference in Water",
         "equation": "Q = m c ΔT",
         "variables": [
           {
             "symbol": "Q",
-            "meaning": "水體吸收或釋出的熱量",
+            "meaning": "Heat absorbed or released by the water",
             "unit": "J"
           },
           {
             "symbol": "m",
-            "meaning": "參與升溫的水質量",
+            "meaning": "Mass of water involved in the temperature increase",
             "unit": "kg"
           },
           {
             "symbol": "c",
-            "meaning": "水的比熱容",
+            "meaning": "Specific heat capacity of water",
             "unit": "J·kg⁻¹·K⁻¹"
           },
           {
             "symbol": "ΔT",
-            "meaning": "水體溫度變化量",
+            "meaning": "Change in water temperature",
             "unit": "K"
           }
         ],
-        "assumptions": "適用於水相態不變、比熱可視為常數且所計算的熱量主要用於該水體顯熱變化的估算；若吸熱板、池壁、蒸發、環境散熱或水層混合不可忽略，須另列能量項，不能把全部入射日照都當作水體吸熱。",
+        "assumptions": "This applies when the phase of the water remains unchanged, its specific heat can be treated as constant, and the calculated heat is used mainly to estimate the change in the water’s sensible heat. If heat absorption by the plate, heat transfer through the pond walls, evaporation, heat loss to the surroundings, or mixing of water layers cannot be neglected, these energy terms must be accounted for separately; not all incident sunlight can be treated as heat absorbed by the water.",
         "workedExample": {
-          "question": "教學計算中，若 0.80 kg 水吸收 6,720 J 熱量，取 c = 4,200 J·kg⁻¹·K⁻¹，水溫上升多少？",
+          "question": "In a teaching example, if 0.80 kg of water absorbs 6,720 J of heat and c = 4,200 J·kg⁻¹·K⁻¹, how much does the water temperature rise?",
           "steps": [
-            "由 Q = mcΔT，整理得 ΔT = Q ÷ (mc)。",
-            "代入 ΔT = 6,720 J ÷ (0.80 kg × 4,200 J·kg⁻¹·K⁻¹) = 2.0 K。"
+            "From Q = mcΔT, rearrange to obtain ΔT = Q ÷ (mc).",
+            "Substitute to get ΔT = 6,720 J ÷ (0.80 kg × 4,200 J·kg⁻¹·K⁻¹) = 2.0 K."
           ],
-          "answer": "水溫上升 2.0 K（數值上等於 2.0 °C 的溫差）；此為自訂教學例，不代表特定水池性能。"
+          "answer": "The water temperature rises by 2.0 K (numerically equal to a temperature difference of 2.0 °C); this is a custom teaching example and does not represent the performance of any particular pond."
         }
       },
       {
-        "name": "熱電效應的塞貝克開路電壓",
+        "name": "Seebeck open-circuit voltage from the thermoelectric effect",
         "equation": "V_oc = S ΔT",
         "variables": [
           {
             "symbol": "V_oc",
-            "meaning": "熱電模組兩端的開路電壓",
+            "meaning": "Open-circuit voltage across the thermoelectric module",
             "unit": "V"
           },
           {
             "symbol": "S",
-            "meaning": "模組等效塞貝克係數",
+            "meaning": "Effective Seebeck coefficient of the module",
             "unit": "V·K⁻¹"
           },
           {
             "symbol": "ΔT",
-            "meaning": "熱端與冷端的溫差",
+            "meaning": "Temperature difference between the hot and cold sides",
             "unit": "K"
           }
         ],
-        "assumptions": "在溫差不大、材料性質近似固定且模組以等效塞貝克係數描述時使用；這是開路近似，未描述負載電流、接觸熱阻、寄生熱漏或係數隨溫度變化，溫差消失時此模型預測電壓趨近零。",
+        "assumptions": "Use this when the temperature difference is small, material properties are approximately constant, and the module is described using an effective Seebeck coefficient. This is an open-circuit approximation; it does not account for load current, contact thermal resistance, parasitic heat leakage, or changes in the coefficient with temperature. The model predicts that the voltage approaches zero when the temperature difference disappears.",
         "workedExample": {
-          "question": "假設一個概念熱電模組的等效 S = 0.018 V·K⁻¹，熱端與冷端相差 8.0 K，估算開路電壓。",
+          "question": "Assume a conceptual thermoelectric module has an effective S = 0.018 V·K⁻¹ and a temperature difference of 8.0 K between the hot and cold sides. Estimate the open-circuit voltage.",
           "steps": [
-            "套用 V_oc = SΔT；確認 V·K⁻¹ 乘以 K 得到 V。",
-            "V_oc = 0.018 V·K⁻¹ × 8.0 K = 0.144 V。"
+            "Apply V_oc = SΔT; verify that V·K⁻¹ multiplied by K gives V.",
+            "V_oc = 0.018 V·K⁻¹ × 8.0 K = 0.144 V."
           ],
-          "answer": "估算開路電壓為 0.144 V；係數與溫差為自訂示例值，不是實機規格。"
+          "answer": "The estimated open-circuit voltage is 0.144 V; the coefficient and temperature difference are custom example values, not actual equipment specifications."
         }
       },
       {
-        "name": "塞貝克電源接電阻負載的功率",
+        "name": "Power from a Seebeck source connected to a resistive load",
         "equation": "P_L = (S ΔT)² R_L ÷ (R_i + R_L)²",
         "variables": [
           {
             "symbol": "P_L",
-            "meaning": "負載電阻消耗的電功率",
+            "meaning": "Electrical power dissipated by the load resistor",
             "unit": "W"
           },
           {
             "symbol": "S",
-            "meaning": "模組等效塞貝克係數",
+            "meaning": "Effective Seebeck coefficient of the module",
             "unit": "V·K⁻¹"
           },
           {
             "symbol": "ΔT",
-            "meaning": "模組熱端與冷端溫差",
+            "meaning": "Temperature difference between the module’s hot and cold sides",
             "unit": "K"
           },
           {
             "symbol": "R_L",
-            "meaning": "外接負載電阻",
+            "meaning": "External load resistance",
             "unit": "Ω"
           },
           {
             "symbol": "R_i",
-            "meaning": "熱電模組等效內電阻",
+            "meaning": "Equivalent internal resistance of the thermoelectric module",
             "unit": "Ω"
           }
         ],
-        "assumptions": "以戴維寧等效的理想電壓源 V_oc = SΔT 串聯固定內電阻 R_i、再接純電阻負載 R_L 推得；忽略熱電參數因負載電流與溫度改變、導線與接觸損耗及溫差被取電熱流影響等效應。公式僅說明電路模型，不含水池實際熱端維持能力或轉換效率。",
+        "assumptions": "Derived using a Thévenin equivalent: an ideal voltage source V_oc = SΔT in series with a fixed internal resistance R_i, connected to a purely resistive load R_L. This neglects effects such as changes in thermoelectric parameters due to load current and temperature, wire and contact losses, and the effect of heat flow during power extraction on the temperature difference. The formula describes only the circuit model; it does not include the pond’s actual ability to maintain the hot-side temperature or its conversion efficiency.",
         "workedExample": {
-          "question": "自訂示例取 S = 0.020 V·K⁻¹、ΔT = 5.0 K、R_i = 2.0 Ω、R_L = 2.0 Ω，求負載功率。",
+          "question": "Using custom example values S = 0.020 V·K⁻¹, ΔT = 5.0 K, R_i = 2.0 Ω, and R_L = 2.0 Ω, find the load power.",
           "steps": [
-            "先算開路電壓：SΔT = 0.020 × 5.0 = 0.100 V。",
-            "代入 P_L = (SΔT)²R_L ÷ (R_i + R_L)² = (0.100 V)² × 2.0 Ω ÷ (4.0 Ω)² = 0.00125 W。"
+            "First calculate the open-circuit voltage: SΔT = 0.020 × 5.0 = 0.100 V.",
+            "Substitute into P_L = (SΔT)²R_L ÷ (R_i + R_L)² = (0.100 V)² × 2.0 Ω ÷ (4.0 Ω)² = 0.00125 W."
           ],
-          "answer": "負載功率為 0.00125 W（1.25 mW）；這是理想等效電路的算例，不是特定設備的輸出宣稱。"
+          "answer": "The load power is 0.00125 W (1.25 mW); this is an example using an ideal equivalent circuit, not a claim about the output of any particular device."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能觀察透明剖面水池，說出日照先加熱池底吸熱板，再讓底部水變暖，而冷端與熱端不同才可能有電。",
-        "prerequisites": "能辨認太陽、熱、冷、電燈與水池等日常現象，並能依先後順序描述觀察。",
-        "lesson": "觀察日照入射示意板、池底吸熱板、底部暖水層與上部冷水層，追蹤熱從何處來、往何處去。溫差發電模組跨接兩側，導線接上指示燈；水池和散熱片負責容納或傳熱，不會自行創造能量。",
-        "activity": "用兩杯水代表暖水層與冷水層，先比較溫度，再用箭頭卡片排出「日照—吸熱板—水體溫差—模組—導線與燈」因果鏈。",
-        "challenge": "若把兩層水攪拌到一樣暖，指出哪個可觀察差異會減少，並預測指示燈示意輸出會如何變化。"
+        "level": "Elementary School",
+        "objective": "Can observe a transparent cross-section of a pond and explain that sunlight first heats the absorber plate at the bottom, which then warms the water below; electricity may be generated only when the hot and cold sides are at different temperatures.",
+        "prerequisites": "Can recognize everyday phenomena such as the sun, heat, cold, electric lights, and ponds, and describe observations in sequence.",
+        "lesson": "Observe the diagram of sunlight striking the pond, the absorber plate at the bottom, the warm bottom water layer, and the cool upper water layer. Trace where the heat comes from and where it goes. A thermoelectric module bridges the two sides, and wires connect it to an indicator light; the pond and heat sink contain or transfer heat but do not create energy on their own.",
+        "activity": "Use two cups of water to represent the warm and cool layers. Compare their temperatures, then arrange arrow cards to form the causal chain “sunlight—absorber plate—temperature difference in the water—module—wires and light.”",
+        "challenge": "If the two layers are stirred until they are equally warm, identify which observable difference will become smaller and predict how the indicator-light output will change."
       },
       {
-        "level": "國中",
-        "objective": "能用 Q = mcΔT 與 V_oc = SΔT 的比例關係，代入已給定的教學數值，解釋水體升溫和熱電開路電壓如何隨熱量及溫差改變。",
-        "prerequisites": "理解質量、溫度變化、比例、乘除運算，並能使用 J、kg、K 與 V 等單位。",
-        "lesson": "把吸熱板傳入水體的熱量視為顯熱近似，可用 Q = mcΔT 估算升溫；水層混合與環境散熱會使簡化估算偏離。熱電模組的開路電壓在等效塞貝克係數固定時與端點溫差成正比，溫差縮小便使電壓降低。",
-        "activity": "使用本題公式中的自訂示例值，分別把水體熱量加倍、再把模組溫差減半，計算新的 ΔT 或 V_oc，並將原值與新值填入比例表。",
-        "challenge": "說明為何增加吸收熱量不一定會等比例增加燈的輸出：指出散熱、上層升溫或水體混合會改變模組兩端真正的溫差。"
+        "level": "Middle School",
+        "objective": "Can use Q = mcΔT and the proportional relationship V_oc = SΔT, substituting the given teaching values to explain how water temperature rise and thermoelectric open-circuit voltage change with heat and temperature difference.",
+        "prerequisites": "Understands mass, temperature change, proportional relationships, multiplication and division, and can use units such as J, kg, K, and V.",
+        "lesson": "Treat the heat transferred from the absorber plate to the water as a sensible-heat approximation; Q = mcΔT can be used to estimate the temperature rise. Mixing between water layers and heat loss to the surroundings will cause the simplified estimate to differ from reality. With a constant effective Seebeck coefficient, the thermoelectric module’s open-circuit voltage is proportional to the temperature difference between its terminals; a smaller temperature difference therefore lowers the voltage.",
+        "activity": "Using the custom example values in the formulas for this problem, double the heat supplied to the water and then halve the module’s temperature difference. Calculate the new ΔT or V_oc, and enter the original and new values in a proportional-relationship table.",
+        "challenge": "Explain why absorbing more heat does not necessarily increase the light’s output proportionally: point out that heat loss, warming of the upper layer, or mixing in the water can change the actual temperature difference across the module."
       },
       {
-        "level": "高中",
-        "objective": "能整理熱電負載功率公式，代入 S、ΔT、R_i、R_L 求 P_L，並用表格或圖表解讀負載電阻改變的影響。",
-        "prerequisites": "能代數移項、平方運算，理解歐姆定律、電功率及串聯電阻，並能檢查量綱。",
-        "lesson": "將熱電模組近似為塞貝克電壓源與內電阻串聯，負載電壓由分壓決定，因此輸出功率不只取決於開路電壓。使用 P_L = (SΔT)²R_L ÷ (R_i + R_L)²，可比較負載與內電阻不同時的功率。模型未計入電流造成的溫差改變與熱漏，故不能直接當作水池整體發電性能。",
-        "activity": "固定自訂的 S、ΔT 與 R_i，選取數個 R_L 值計算 P_L，繪製 P_L 對 R_L 圖，再標示理想電阻模型的峰值位置。",
-        "challenge": "從功率公式代數推導固定 S、ΔT、R_i 時，純電阻負載功率在 R_L = R_i 達到最大，並說明真實熱電系統的熱耦合可能使此理想結論不完全適用。"
+        "level": "High School",
+        "objective": "Can rearrange the thermoelectric load-power formula, substitute S, ΔT, R_i, and R_L to find P_L, and use a table or graph to interpret the effect of changing load resistance.",
+        "prerequisites": "Can rearrange algebraic expressions and perform squaring operations, understands Ohm’s law, electrical power, and series resistors, and can check dimensional consistency.",
+        "lesson": "Approximate the thermoelectric module as a Seebeck voltage source in series with an internal resistance. The load voltage is determined by voltage division, so output power depends on more than the open-circuit voltage. Use P_L = (SΔT)²R_L ÷ (R_i + R_L)² to compare power for different load and internal resistances. The model does not account for changes in temperature difference caused by current or for heat leakage, so it cannot be directly treated as the overall power-generation performance of the pond.",
+        "activity": "Fix custom values of S, ΔT, and R_i, calculate P_L for several values of R_L, plot P_L against R_L, and mark the peak for the ideal resistor model.",
+        "challenge": "Use algebra to derive from the power formula that, for fixed S, ΔT, and R_i, the power delivered to a purely resistive load is maximized when R_L = R_i. Explain why thermal coupling in a real thermoelectric system may make this ideal result not entirely applicable."
       },
       {
-        "level": "大學",
-        "objective": "能建立包含吸收、蓄熱、散熱與熱電取電的控制體模型，並以微分方程和熱流方向分析暖水層與冷端的溫度演化。",
-        "prerequisites": "具備熱力學第一定律、微積分、常微分方程、基本電路分析與向量熱流概念。",
-        "lesson": "把池底暖水層與上部冷水層各自設為集總控制體，對每一層寫出蓄熱率等於淨熱流率，納入吸熱板輸入、層間混合、池壁散熱與模組熱流。傅立葉熱傳模型可用熱導係數乘以溫差估計傳熱，但須辨明熱阻網絡與有效面積。再將熱端、冷端溫度差耦合到塞貝克電壓及負載電路，檢查能量守恆而非只看電功率。",
-        "activity": "以兩個集總熱容量節點和一個熱電模組節點建立方程，對自訂初始溫度及熱導參數做時間步進，繪出兩端溫度差、開路電壓與負載功率的同步曲線。",
-        "challenge": "比較忽略水層混合與加入層間熱導兩種模型，指出何時集總假設、固定材料係數或準穩態電路假設失效。"
+        "level": "University",
+        "objective": "Can develop a control-volume model that includes absorption, heat storage, heat loss, and thermoelectric power extraction, and use differential equations and heat-flow directions to analyze the temperature evolution of the warm water layer and the cold side.",
+        "prerequisites": "Has a foundation in the first law of thermodynamics, calculus, ordinary differential equations, basic circuit analysis, and the concept of heat-flow vectors.",
+        "lesson": "Treat the warm bottom water layer and the cool upper water layer as separate lumped control volumes. For each layer, write the rate of heat storage as equal to the net rate of heat flow, accounting for input from the absorber plate, mixing between layers, heat loss through the pond walls, and heat flow through the module. A Fourier heat-transfer model can estimate heat transfer as thermal conductance multiplied by temperature difference, but the thermal-resistance network and effective area must be identified. Then couple the hot- and cold-side temperature difference to the Seebeck voltage and load circuit, and check energy conservation rather than considering only electrical power.",
+        "activity": "Set up equations using two lumped thermal-capacitance nodes and one thermoelectric-module node. Perform time stepping for custom initial temperatures and thermal-conductance parameters, and plot synchronized curves of the temperature difference between the two sides, open-circuit voltage, and load power.",
+        "challenge": "Compare models that neglect water-layer mixing with models that include interlayer thermal conductance, and identify when the lumped-capacitance assumption, fixed material coefficients, or quasi-steady-state circuit assumption fails."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法及系統辨識，判斷日照吸收、熱慣性、混合與冷端散熱如何共同控制溫差和電輸出。",
-        "prerequisites": "具備傳熱學、熱電轉換基本理論、常微分或偏微分方程、數值計算及參數估計基礎。",
-        "lesson": "以特徵時間比較熱擴散、層間混合與外界散熱，並用適當無因次群檢視集總熱容量模型是否成立。數值模型可採用能量守恆的時間積分，對日照與邊界散熱作敏感度分析，並避免把概念圖中的幾何尺寸誤作實際設計參數。系統辨識可由溫度與電壓時間序列估計等效熱導或時間常數，但須處理參數相關性與量測雜訊。",
-        "activity": "用合成的自訂溫度與電壓資料測試參數擬合流程，分別辨識熱損失與混合等效參數，並用留出時段檢查預測誤差及能量平衡。",
-        "challenge": "提出一項能區分「冷端散熱不足」與「水層混合增強」的模型辨識策略，說明所需觀測量及主要不可辨識風險。"
+        "level": "Graduate School",
+        "objective": "Can use dimensional analysis, numerical methods, and system identification to determine how sunlight absorption, thermal inertia, mixing, and heat dissipation at the cold side jointly control the temperature difference and electrical output.",
+        "prerequisites": "Has a foundation in heat transfer, basic thermoelectric-conversion theory, ordinary or partial differential equations, numerical computation, and parameter estimation.",
+        "lesson": "Compare characteristic times for thermal diffusion, interlayer mixing, and heat loss to the surroundings, and use appropriate dimensionless groups to assess whether the lumped thermal-capacitance model is valid. A numerical model can use energy-conserving time integration and sensitivity analysis for sunlight and boundary heat loss. Avoid treating dimensions in a conceptual diagram as actual design parameters. System identification can estimate effective thermal conductance or time constants from temperature and voltage time series, but parameter correlation and measurement noise must be addressed.",
+        "activity": "Use synthetic, custom temperature and voltage data to test a parameter-fitting workflow. Identify heat-loss and effective mixing parameters separately, then use a held-out time interval to check prediction error and energy balance.",
+        "challenge": "Propose a model-identification strategy that can distinguish “insufficient heat dissipation at the cold side” from “enhanced mixing between water layers.” Explain the measurements required and the main risks of non-identifiability."
       },
       {
-        "level": "博士",
-        "objective": "能提出可檢驗的研究問題，設計非臨床、可重現的熱電水體實驗或多物理模型驗證，並量化不確定度與外推限制。",
-        "prerequisites": "具備熱電與傳熱研究能力、實驗設計、量測校正、統計不確定度分析及數值模型驗證經驗。",
-        "lesson": "研究可探討分層水體穩定性、模組熱接觸、散熱片與環境邊界耦合，或熱電材料參數隨溫度變化對瞬態輸出的影響；這些是可選方向而非唯一學習路徑。建立可追溯的控制體能量平衡，對日照、溫度、電壓與電流量測進行校正，並傳播參數不確定度至功率估計。模型應以獨立條件驗證，明確報告概念尺度、邊界條件與外推限制，不以理想公式取代實測效能。",
-        "activity": "擬定一份可重現的驗證計畫，列出暖端與冷端溫度、入射熱通量及負載電參數的同步量測、對照條件、重複次數依據，以及不確定度傳播步驟。",
-        "challenge": "提出一個可被反證的研究假說，選擇能區分競爭機制的實驗或模型比較方法，並說明如何檢查能量閉合、參數可辨識性與結果對環境條件的敏感度。"
+        "level": "Doctoral Level",
+        "objective": "Formulate a testable research question, design a non-clinical, reproducible thermoelectric water-body experiment or multiphysics model validation, and quantify uncertainty and limitations on extrapolation.",
+        "prerequisites": "Demonstrate expertise in thermoelectric and heat-transfer research, experimental design, measurement calibration, statistical uncertainty analysis, and numerical model validation.",
+        "lesson": "Research may explore the stability of stratified water bodies, module thermal contacts, coupling between heat sinks and environmental boundaries, or the effects of temperature-dependent thermoelectric material parameters on transient output. These are optional directions, not the only learning paths. Establish a traceable control-volume energy balance, calibrate measurements of solar irradiance, temperature, voltage, and current, and propagate parameter uncertainties to power estimates. Validate the model under independent conditions, explicitly report the conceptual scale, boundary conditions, and limitations on extrapolation, and do not substitute idealized formulas for measured performance.",
+        "activity": "Develop a reproducible validation plan that specifies synchronized measurements of hot-side and cold-side temperatures, incident heat flux, and electrical load parameters; control conditions; the rationale for the number of replicates; and the steps for uncertainty propagation.",
+        "challenge": "Propose a falsifiable research hypothesis, select an experimental or model-comparison method capable of distinguishing competing mechanisms, and explain how to check energy closure, parameter identifiability, and the sensitivity of results to environmental conditions."
       }
     ]
   }

@@ -1,116 +1,176 @@
 {
   "id": "8-10",
-  "title": "垂直起降飛機",
+  "title": "Vertical Takeoff and Landing Aircraft",
   "equations": [
     {
-      "name": "傾轉旋翼推力向量的垂直方向運動方程",
+      "name": "Vertical Equation of Motion for Tiltrotor Thrust Vector",
       "equation": "m aᵧ = T cos θ + L − mg",
       "variables": [
-        { "symbol": "m", "meaning": "飛機質量", "unit": "kg" },
-        { "symbol": "aᵧ", "meaning": "垂直加速度，向上為正", "unit": "m/s²" },
-        { "symbol": "T", "meaning": "左右旋翼合推力大小", "unit": "N" },
-        { "symbol": "θ", "meaning": "旋翼推力相對垂直向上的傾轉角", "unit": "rad" },
-        { "symbol": "L", "meaning": "主翼氣動升力", "unit": "N" }
+        {
+          "symbol": "m",
+          "meaning": "Aircraft mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "aᵧ",
+          "meaning": "Vertical acceleration, positive upward",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "T",
+          "meaning": "Magnitude of the combined thrust of the left and right rotors",
+          "unit": "N"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "Rotor thrust tilt angle measured from the vertically upward direction",
+          "unit": "rad"
+        },
+        {
+          "symbol": "L",
+          "meaning": "Main-wing aerodynamic lift",
+          "unit": "N"
+        }
       ],
-      "assumptions": "採質點近似、地面座標垂直向上為正，忽略垂直方向阻力及姿態耦合；將左右旋翼合推力視為同一方向的向量和。旋翼軸與垂直夾角定義為 θ，因此垂直分量為 T cos θ。實際轉換時推力方向、翼升力、氣流干擾及機體轉動彼此耦合，此式不能取代飛行控制或完整六自由度模型。",
+      "assumptions": "Assume a point-mass model, with the ground-frame vertical axis positive upward, and neglect vertical drag and attitude coupling; treat the combined thrust of the left and right rotors as the vector sum in the same direction. Define θ as the angle between the rotor axis and the vertical, so the vertical component is T cos θ. During actual transition, thrust direction, wing lift, airflow interference, and airframe rotation are coupled. This equation cannot replace flight control or a complete six-degree-of-freedom model.",
       "workedExample": {
-        "question": "一架質量 12 kg 的教學假想飛行器，旋翼合推力為 150 N，推力軸與垂直夾角 30°，主翼升力為 20 N。取 g = 9.8 m/s²，求垂直加速度。",
+        "question": "A hypothetical instructional aircraft has a mass of 12 kg, combined rotor thrust of 150 N, a thrust axis at 30° to the vertical, and main-wing lift of 20 N. Take g = 9.8 m/s². Find the vertical acceleration.",
         "steps": [
-          "重量為 mg = 12 × 9.8 = 117.6 N；旋翼垂直分量為 T cos θ = 150 × cos 30° ≈ 129.9 N。",
-          "代入方程：aᵧ = (129.9 + 20 − 117.6) / 12 ≈ 2.69 m/s²。"
+          "Weight is mg = 12 × 9.8 = 117.6 N; the vertical component of rotor thrust is T cos θ = 150 × cos 30° ≈ 129.9 N.",
+          "Substitute into the equation: aᵧ = (129.9 + 20 − 117.6) / 12 ≈ 2.69 m/s²."
         ],
-        "answer": "垂直加速度約為 2.69 m/s²，方向向上。這是自訂教學數值的簡化計算，不代表任何實際機型性能。"
+        "answer": "The vertical acceleration is approximately 2.69 m/s², directed upward. This is a simplified calculation using illustrative instructional values, not a representation of the performance of any actual aircraft."
       }
     },
     {
-      "name": "主翼準定常升力方程",
+      "name": "Quasi-Steady Main-Wing Lift Equation",
       "equation": "L = ½ ρ V² S C_L",
       "variables": [
-        { "symbol": "L", "meaning": "主翼氣動升力", "unit": "N" },
-        { "symbol": "ρ", "meaning": "翼附近空氣密度", "unit": "kg/m³" },
-        { "symbol": "V", "meaning": "相對氣流速度", "unit": "m/s" },
-        { "symbol": "S", "meaning": "主翼參考面積", "unit": "m²" },
-        { "symbol": "C_L", "meaning": "無因次升力係數", "unit": "1（無因次）" }
+        {
+          "symbol": "L",
+          "meaning": "Main-wing aerodynamic lift",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Air density near the wing",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "V",
+          "meaning": "Relative airflow velocity",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "S",
+          "meaning": "Main-wing reference area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "Dimensionless lift coefficient",
+          "unit": "1 (dimensionless)"
+        }
       ],
-      "assumptions": "適用於可用單一代表速度與升力係數描述的準定常氣流，並假定參考面積與 C_L 定義一致。C_L 會隨迎角、雷諾數、馬赫數及構型而變；失速、強烈非定常流、旋翼尾流干擾或不均勻流場時，不能把 C_L 當常數，亦不能僅憑本式判定安全飛行速度。",
+      "assumptions": "Applicable to quasi-steady airflow that can be described using a single representative velocity and lift coefficient, assuming the reference area and C_L are defined consistently. C_L varies with angle of attack, Reynolds number, Mach number, and configuration. In cases of stall, strongly unsteady flow, rotor-wake interference, or a nonuniform flow field, C_L cannot be treated as a constant; this equation alone also cannot be used to determine a safe flight speed.",
       "workedExample": {
-        "question": "某概念主翼在假想均勻氣流中參考面積為 0.80 m²，ρ = 1.20 kg/m³、V = 15 m/s、C_L = 0.60，估算升力。",
+        "question": "A conceptual main wing has a reference area of 0.80 m² in hypothetical uniform airflow, with ρ = 1.20 kg/m³, V = 15 m/s, and C_L = 0.60. Estimate the lift.",
         "steps": [
-          "先求動壓：½ρV² = 0.5 × 1.20 × 15² = 135 Pa。",
-          "代入升力式：L = 135 × 0.80 × 0.60 = 64.8 N。"
+          "First, calculate the dynamic pressure: ½ρV² = 0.5 × 1.20 × 15² = 135 Pa.",
+          "Substitute into the lift equation: L = 135 × 0.80 × 0.60 = 64.8 N."
         ],
-        "answer": "估算升力為 64.8 N。所用數值為教學假設，不是特定飛機的翼面或性能資料。"
+        "answer": "The estimated lift is 64.8 N. The values used are instructional assumptions, not data for the wing or performance of a specific aircraft."
       }
     },
     {
-      "name": "理想致動盤旋翼的懸停動量關係",
-      "equation": "T = 2 ρ A vᵢ²；Pᵢ = T vᵢ",
+      "name": "Hover Momentum Relationship for an Ideal Actuator-Disk Rotor",
+      "equation": "T = 2 ρ A vᵢ²;Pᵢ = T vᵢ",
       "variables": [
-        { "symbol": "T", "meaning": "旋翼對空氣施加的理想推力", "unit": "N" },
-        { "symbol": "ρ", "meaning": "遠離旋翼處的空氣密度", "unit": "kg/m³" },
-        { "symbol": "A", "meaning": "旋翼盤面面積", "unit": "m²" },
-        { "symbol": "vᵢ", "meaning": "懸停時穿過盤面的理想誘導速度", "unit": "m/s" },
-        { "symbol": "Pᵢ", "meaning": "理想誘導功率", "unit": "W" }
+        {
+          "symbol": "T",
+          "meaning": "Ideal thrust exerted by the rotor on the air",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "Air density far from the rotor",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "A",
+          "meaning": "Rotor disk area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "vᵢ",
+          "meaning": "Ideal induced velocity through the disk in hover",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "Pᵢ",
+          "meaning": "Ideal induced power",
+          "unit": "W"
+        }
       ],
-      "assumptions": "採不可壓縮、穩態、均勻流的理想致動盤模型，假定懸停且忽略葉片剖面阻力、旋流、機身遮蔽、地面效應及旋翼間干擾；此時盤面誘導速度為遠尾流速度的一半，動量守恆給出 T = 2ρAvᵢ²，理想功率為 T vᵢ。實際旋翼所需軸功率會高於理想值，且轉換前飛或多旋翼尾流互擾時此模型精度有限。",
+      "assumptions": "Assume an ideal actuator-disk model with incompressible, steady, uniform flow, and assume hover; neglect blade profile drag, swirl, fuselage blockage, ground effect, and rotor-to-rotor interference. In this case, the induced velocity at the disk is half the far-wake velocity, and conservation of momentum gives T = 2ρAvᵢ²; ideal power is T vᵢ. The shaft power required by an actual rotor will be greater than the ideal value, and this model has limited accuracy during conversion to forward flight or when wakes from multiple rotors interact.",
       "workedExample": {
-        "question": "假想單具旋翼在理想懸停模型中產生 T = 40 N，盤面面積 A = 0.50 m²，空氣密度 ρ = 1.20 kg/m³。求誘導速度與理想誘導功率。",
+        "question": "In an ideal hover model, a hypothetical single rotor produces T = 40 N, with disk area A = 0.50 m² and air density ρ = 1.20 kg/m³. Find the induced velocity and ideal induced power.",
         "steps": [
-          "由 vᵢ = √(T/(2ρA))，得 vᵢ = √(40/(2 × 1.20 × 0.50)) = √33.33 ≈ 5.77 m/s。",
-          "理想功率 Pᵢ = T vᵢ = 40 × 5.77 ≈ 231 W。"
+          "From vᵢ = √(T/(2ρA)), we get vᵢ = √(40/(2 × 1.20 × 0.50)) = √33.33 ≈ 5.77 m/s.",
+          "Ideal power Pᵢ = T vᵢ = 40 × 5.77 ≈ 231 W."
         ],
-        "answer": "理想誘導速度約為 5.77 m/s，理想誘導功率約為 231 W。這些是模型示例值，未計實際損失，也不代表任何實機規格。"
+        "answer": "The ideal induced velocity is approximately 5.77 m/s, and the ideal induced power is approximately 231 W. These are example values from the model; they do not account for actual losses and do not represent the specifications of any real aircraft."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能觀察左、右旋翼艙由朝上轉向朝前，並指出旋翼、主翼、尾翼與起落架各自做什麼。",
-      "prerequisites": "知道物體有重量，並能辨認上、下、前、後方向。",
-      "lesson": "垂直起飛時，旋翼把空氣往下推，飛機受到向上的反作用力。旋翼艙慢慢前傾後，推力也開始朝前，讓飛機加速。速度增加時，主翼周圍氣流變強，主翼逐漸幫忙支撐飛機；起落架只在地面支撐機身。",
-      "activity": "用紙模型標出機首、左右旋翼、主翼和起落架，分別把旋翼方向畫成朝上與朝前，並用箭頭表示空氣與飛機受力方向。",
-      "challenge": "說明為什麼飛機還很慢時，不能只把旋翼完全朝前而不保留足夠的向上支撐。"
+      "level": "Elementary School",
+      "objective": "Can observe the left and right rotor nacelles tilting from upward to forward, and identify the functions of the rotors, main wing, tail, and landing gear.",
+      "prerequisites": "Knows that objects have weight and can identify the upward, downward, forward, and backward directions.",
+      "lesson": "During vertical takeoff, the rotors push air downward, and the aircraft experiences an upward reaction force. As the rotor nacelles gradually tilt forward, the thrust also begins to point forward, accelerating the aircraft. As speed increases, airflow around the main wing strengthens, and the wing gradually helps support the aircraft; the landing gear supports the airframe only on the ground.",
+      "activity": "Label the nose, left and right rotors, main wing, and landing gear on a paper model. Draw the rotors pointing upward and forward, and use arrows to show the direction of airflow and the forces on the aircraft.",
+      "challenge": "Explain why, when the aircraft is still moving very slowly, the rotors cannot be tilted fully forward without retaining enough upward support."
     },
     {
-      "level": "國中",
-      "objective": "能以力的方向分解理解傾轉角，並用比例關係說明前速增加如何提高主翼升力。",
-      "prerequisites": "理解力、重量、速度、面積與比例，能使用簡單三角函數或查表。",
-      "lesson": "垂直方向的支撐來自旋翼推力的垂直分量與主翼升力，並需與重量比較。推力軸與垂直夾角為 θ 時，垂直分量是 T cos θ；角度變大，其他條件相同時垂直分量會減少。主翼升力式顯示在升力係數不變的簡化比較中，速度加倍會使升力變為四倍。",
-      "activity": "設定幾組自訂 T、θ、L、m 數值，代入垂直運動方程比較加速度，再以表格記錄 V 與 V²，檢查翼升力的平方速度關係。",
-      "challenge": "若速度尚未建立而傾轉角增加，請用方程指出哪一項支撐會減少，以及哪一項升力尚未充分增加。"
+      "level": "Middle School",
+      "objective": "Can understand the tilt angle by resolving forces into components, and use proportional relationships to explain how increasing forward speed increases main-wing lift.",
+      "prerequisites": "Understands force, weight, speed, area, and proportional relationships, and can use basic trigonometry or reference tables.",
+      "lesson": "Vertical support comes from the vertical component of rotor thrust and main-wing lift, and must be compared with weight. When the thrust axis makes an angle θ with the vertical, its vertical component is T cos θ; all else being equal, this component decreases as the angle increases. The main-wing lift equation shows that, in a simplified comparison with a constant lift coefficient, doubling the speed makes lift four times greater.",
+      "activity": "Choose several sets of illustrative values for T, θ, L, and m, substitute them into the vertical equation of motion to compare acceleration, then record V and V² in a table to check the square-of-speed relationship for wing lift.",
+      "challenge": "If speed has not yet built up and the tilt angle increases, use the equation to identify which support term decreases and which lift term has not yet increased sufficiently."
     },
     {
-      "level": "高中",
-      "objective": "能代數操作三個模型、檢查量綱，並以圖表解釋懸停、轉換與前飛的支撐交接。",
-      "prerequisites": "熟悉牛頓第二定律、三角函數、平方比例、密度與功率單位。",
-      "lesson": "把旋翼推力分解後，可由垂直方向牛頓第二定律求加速度，也可反推維持高度所需的力平衡條件。主翼升力依動壓 ½ρV²、面積與升力係數改變，故前速是旋翼垂直支撐逐步退場的重要條件。理想致動盤模型則把旋翼推力連結到盤面面積與誘導速度，並估算理想誘導功率。",
-      "activity": "以自訂參數計算 θ 從 0 到若干角度時的垂直推力分量，並繪製翼升力對速度的曲線；標示兩者合力接近重量的示意區域。",
-      "challenge": "比較兩架同質量概念模型，推理增加翼面積或改變旋翼盤面面積，分別如何影響升力或理想懸停誘導速度，並指出不能由這些簡式推得完整性能。"
+      "level": "High School",
+      "objective": "Can manipulate the three models algebraically, check dimensions, and use graphs to explain the transfer of support during hover, transition, and forward flight.",
+      "prerequisites": "Familiar with Newton’s second law, trigonometry, square-law relationships, density, and power units.",
+      "lesson": "After resolving rotor thrust into components, vertical acceleration can be found using Newton’s second law in the vertical direction, and the force-balance condition required to maintain altitude can also be derived. Main-wing lift varies with dynamic pressure ½ρV², area, and lift coefficient, so forward speed is an important condition for gradually reducing vertical support from the rotors. The ideal actuator-disk model relates rotor thrust to disk area and induced velocity, and estimates ideal induced power.",
+      "activity": "Using illustrative parameters, calculate the vertical component of thrust as θ varies from 0 to several angles, and plot wing lift against speed; mark the illustrative region where their combined force is close to the weight.",
+      "challenge": "Compare two conceptual models with the same mass. Reason out how increasing wing area or changing rotor disk area affects lift or ideal hover induced velocity, respectively, and point out that complete performance cannot be derived from these simple equations."
     },
     {
-      "level": "大學",
-      "objective": "能以向量與微積分描述傾轉推力和翼升力的時變交接，並建立含假設的簡化工程模型。",
-      "prerequisites": "具備微積分、向量力學、流體力學基本概念，並理解升力係數與參考面積。",
-      "lesson": "將推力寫成向量後，可在機體座標與地面座標間轉換，並以 m·dv/dt = ΣF 描述垂直速度隨時間的變化。升力方程中的 V 與 C_L 可能同時變化，故轉換分析須區分速度建立、迎角改變及旋翼尾流影響。理想致動盤由控制體積的質量與動量守恆推得，可作為懸停能量需求的下界式近似，而非實際功率預測。",
-      "activity": "建立只含垂直平移的數值模型，令旋翼角度與前速按自訂時間序列變化，逐步計算推力垂直分量、翼升力和加速度，並用圖呈現各項貢獻。",
-      "challenge": "指出單一質點模型忽略的俯仰力矩、左右推力差、旋翼尾流與動態失速等效應，選一項說明如何擴充狀態變數或氣動模型。"
+      "level": "University",
+      "objective": "Can describe the time-varying transfer between tiltrotor thrust and wing lift using vectors and calculus, and build a simplified engineering model with stated assumptions.",
+      "prerequisites": "Has a basic understanding of calculus, vector mechanics, and fluid mechanics, and understands lift coefficient and reference area.",
+      "lesson": "Once thrust is expressed as a vector, it can be transformed between body and ground coordinate frames, and m·dv/dt = ΣF can describe how vertical velocity changes over time. V and C_L in the lift equation may change simultaneously, so transition analysis must distinguish between speed buildup, changes in angle of attack, and rotor-wake effects. The ideal actuator-disk model is derived from conservation of mass and momentum for a control volume; it can serve as a lower-bound approximation for hover energy requirements, not as a prediction of actual power.",
+      "activity": "Build a numerical model that includes only vertical translation. Vary rotor angle and forward speed over a user-defined time sequence, calculate the vertical component of thrust, wing lift, and acceleration at each step, and plot the contribution of each term.",
+      "challenge": "Identify effects neglected by the single-point-mass model, such as pitch moment, left-right thrust imbalance, rotor wakes, and dynamic stall. Select one effect and explain how to extend the state variables or aerodynamic model."
     },
     {
-      "level": "研究所",
-      "objective": "能用無因次分析、數值方法與系統辨識思考傾轉轉換的耦合機制，並評估簡化模型適用範圍。",
-      "prerequisites": "具備流體力學、飛行力學、數值計算及實驗資料分析基礎。",
-      "lesson": "可用雷諾數、推力係數與功率係數等無因次量，整理不同尺度或工況下的旋翼與機翼行為，但須明確定義特徵長度及參考量。數值模型可將傾轉角、前速、誘導速度與翼升力耦合，並檢查時間步長、收斂性及守恆誤差。系統辨識可由安全且受控的非飛行測試資料估計簡化模型參數，同時辨別參數相關性與模型偏差。",
-      "activity": "對一組自訂的合成推力、速度與角度資料，擬合簡化升力係數或誘導速度模型，進行殘差圖、參數敏感度與不同模型假設的比較。",
-      "challenge": "設計一個可區分準定常升力模型與含延遲效應模型的非飛行實驗，說明量測量、辨識方法及可能的可識別性限制。"
+      "level": "Graduate School",
+      "objective": "Can use dimensional analysis, numerical methods, and system identification to reason about the coupled mechanisms of tiltrotor transition and assess the applicability of simplified models.",
+      "prerequisites": "Has a foundation in fluid mechanics, flight mechanics, numerical computation, and experimental data analysis.",
+      "lesson": "Dimensionless quantities such as Reynolds number, thrust coefficient, and power coefficient can be used to organize rotor and wing behavior across different scales or operating conditions, but the characteristic length and reference quantities must be clearly defined. Numerical models can couple tilt angle, forward speed, induced velocity, and wing lift, while checking time-step sensitivity, convergence, and conservation errors. System identification can use data from safe, controlled, non-flight tests to estimate parameters for simplified models, while also identifying parameter correlations and model bias.",
+      "activity": "Fit a simplified lift-coefficient or induced-velocity model to a set of custom synthetic thrust, speed, and angle data, and compare residual plots, parameter sensitivity, and different modeling assumptions.",
+      "challenge": "Design a non-flight experiment that can distinguish between a quasi-steady lift model and a model that includes delay effects. Describe the measured quantities, identification method, and possible identifiability limitations."
     },
     {
-      "level": "博士",
-      "objective": "能提出具可檢驗假說的傾轉旋翼轉換研究問題，設計實驗或多物理模型驗證，並量化不確定度。",
-      "prerequisites": "具備進階非定常氣動、飛行動力學、實驗設計或計算流體力學知識，並能批判性檢視模型驗證證據。",
-      "lesson": "研究可聚焦旋翼尾流與主翼在轉換過程的非定常干擾，或比較不同低階模型在預測垂直支撐交接時的偏差。需區分數值驗證、模型驗證與實驗驗證，並追蹤感測器校正、邊界條件、參數估計及尺度效應的不確定度。研究方向可依設備、資料與科學問題選擇，不存在唯一必經路徑；結論應限制在實際驗證的構型與工況內。",
-      "activity": "撰寫一頁研究提案，提出可否證的假說，規劃非載人風洞或旋翼台架量測、參照模型及重複試驗，並以誤差傳播或蒙地卡羅方法報告不確定度。",
-      "challenge": "提出一項可延伸研究方向，例如轉換區域的尾流干擾、低階模型可識別性或尺度相似律；列出可能的替代解釋、驗證指標與何種結果會推翻原假說。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate a tiltrotor transition research question with a testable hypothesis, design experiments or multiphysics models for validation, and quantify uncertainty.",
+      "prerequisites": "Has advanced knowledge of unsteady aerodynamics, flight dynamics, experimental design, or computational fluid dynamics, and can critically assess evidence for model validation.",
+      "lesson": "Research may focus on unsteady interference between the rotor wake and the main wing during transition, or compare the biases of different low-order models in predicting the handoff of vertical support. Distinguish numerical verification, model validation, and experimental validation, and track uncertainty in sensor calibration, boundary conditions, parameter estimation, and scale effects. Research directions can be selected according to available equipment, data, and scientific questions; there is no single required path. Conclusions should be limited to the configurations and operating conditions actually validated.",
+      "activity": "Write a one-page research proposal with a falsifiable hypothesis. Plan measurements in an uncrewed wind tunnel or on a rotor test stand, specify a reference model and repeated trials, and report uncertainty using error propagation or Monte Carlo methods.",
+      "challenge": "Propose a potential extension of the research, such as wake interference in the transition region, low-order model identifiability, or scale-similarity laws. List possible alternative explanations, validation metrics, and results that would falsify the original hypothesis."
     }
   ]
 }

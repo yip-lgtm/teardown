@@ -1,15 +1,15 @@
 {
   "id": "1-12",
   "chapter": 1,
-  "chapterTitle": "劃時代的機械",
-  "name": "大型船",
-  "detail": "以概念工程剖解模型展示大型蒸汽船如何由鍋爐產生蒸汽、驅動往復式蒸汽機，再經曲柄與軸系帶動船尾螺旋槳；同時標示船體、隔艙與舵的承載、浮航及操向關係。採用單一船體透視剖面，艉部推進機件可辨識，動力路徑以視覺連結呈現。",
-  "modelFamily": "大型蒸汽船推進與船體結構概念工程剖解",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Revolutionary Machines",
+  "name": "Large Ship",
+  "detail": "Use a conceptual engineering cutaway model to show how a large steamship generates steam in a boiler, drives a reciprocating steam engine, and then uses a crank and shafting to turn the stern propeller. Also indicate how the hull, bulkheads, and rudder relate to load-bearing, flotation, and steering. Use a perspective cutaway of a single hull, with the stern propulsion machinery clearly identifiable and the power path shown through visual connections.",
+  "modelFamily": "Conceptual Engineering Cutaway of a Large Steamship’s Propulsion and Hull Structure",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "hull",
-      "label": "船體與龍骨",
+      "label": "Hull and Keel",
       "geometry": "hull",
       "position": [
         0,
@@ -27,11 +27,11 @@
         0
       ],
       "color": "#315A73",
-      "function": "提供排水浮力並承受船體縱向彎曲載荷；龍骨方向沿船長，艉部支承軸系。剖面應保留上方機艙可見性。"
+      "function": "Provides buoyancy through water displacement and withstands longitudinal bending loads on the hull. The keel runs along the ship’s length and supports the shafting at the stern. The cutaway should preserve visibility of the engine room above."
     },
     {
       "id": "boiler",
-      "label": "蒸汽鍋爐",
+      "label": "Steam Boiler",
       "geometry": "cylinder",
       "position": [
         -0.8,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#A85D37",
-      "function": "接受燃燒熱量並加熱給水，產生供蒸汽機使用的高壓蒸汽；本模型不呈現燃燒爐細節。鍋爐位於船體內的機艙區。"
+      "function": "Receives heat from combustion and heats feedwater to produce high-pressure steam for the steam engine. Combustion-furnace details are not shown in this model. The boiler is located in the engine-room area within the hull."
     },
     {
       "id": "steamline",
-      "label": "蒸汽管路",
+      "label": "Steam Piping",
       "geometry": "pipe",
       "position": [
         0.45,
@@ -71,11 +71,11 @@
         0
       ],
       "color": "#E6B84A",
-      "function": "將鍋爐出口蒸汽導向蒸汽機汽缸；管路只表示供汽方向，不暗示回流或特定閥件結構。"
+      "function": "Carries steam from the boiler outlet to the steam-engine cylinder. The piping indicates only the direction of steam supply; it does not imply return flow or any particular valve arrangement."
     },
     {
       "id": "engine",
-      "label": "往復式蒸汽機汽缸與活塞",
+      "label": "Reciprocating Steam-Engine Cylinder and Piston",
       "geometry": "cylinder",
       "position": [
         1,
@@ -93,11 +93,11 @@
         0
       ],
       "color": "#748B9A",
-      "function": "蒸汽交替進入汽缸兩側，推動活塞往復；活塞的直線力經連桿與曲柄轉換為旋轉力矩。汽缸軸線朝船長方向。"
+      "function": "Steam alternately enters both sides of the cylinder, driving the piston back and forth. The piston’s linear force is converted into rotational torque through the connecting rod and crank. The cylinder axis runs along the ship’s length."
     },
     {
       "id": "crank",
-      "label": "連桿與曲柄",
+      "label": "Connecting Rod and Crank",
       "geometry": "rod",
       "position": [
         1.7,
@@ -115,11 +115,11 @@
         0
       ],
       "color": "#C5C9CC",
-      "function": "連接活塞與曲柄軸，將活塞往復運動轉成曲軸連續旋轉；與軸系同軸傳遞扭矩。"
+      "function": "Connects the piston to the crankshaft and converts the piston’s reciprocating motion into continuous crankshaft rotation; torque is transmitted coaxially to the shafting."
     },
     {
       "id": "shaft",
-      "label": "螺旋槳軸",
+      "label": "Propeller Shaft",
       "geometry": "rod",
       "position": [
         2,
@@ -137,11 +137,11 @@
         0
       ],
       "color": "#D0D3D4",
-      "function": "沿船體縱向將蒸汽機輸出的旋轉扭矩傳至艉部螺旋槳；軸由船體支承，並穿出船艉。"
+      "function": "Transmits the rotational torque produced by the steam engine longitudinally through the hull to the stern propeller. The shaft is supported by the hull and exits through the stern."
     },
     {
       "id": "propeller",
-      "label": "艉部螺旋槳",
+      "label": "Stern Propeller",
       "geometry": "propeller",
       "position": [
         2.8,
@@ -159,11 +159,11 @@
         0
       ],
       "color": "#B8874A",
-      "function": "由軸系帶動旋轉，將水向艉方加速，水對槳葉的反作用力形成向前推力；旋轉平面橫跨船長軸。"
+      "function": "Driven by the shafting, it rotates to accelerate water aft. The reaction force of the water on the blades produces forward thrust. The plane of rotation is perpendicular to the ship’s longitudinal axis."
     },
     {
       "id": "rudder",
-      "label": "船舵",
+      "label": "Rudder",
       "geometry": "panel",
       "position": [
         2.65,
@@ -181,29 +181,29 @@
         0
       ],
       "color": "#8A6248",
-      "function": "位於螺旋槳後方艉部水流中，轉舵改變水流方向並產生偏航力矩以操縱航向；不產生主要前進推力。"
+      "function": "Located in the stern flow behind the propeller. Turning the rudder changes the direction of the water flow and generates a yawing moment to steer the ship; it does not produce the main forward thrust."
     }
   ],
   "energyPath": [
-    "燃料燃燒提供熱能（以概念性外部熱源表示，未建模為零件）。",
-    "鍋爐把熱能傳給給水，產生高壓蒸汽。",
-    "蒸汽經管路進入汽缸，膨脹推動活塞往復。",
-    "連桿與曲柄將往復力轉為旋轉扭矩，傳至螺旋槳軸。",
-    "螺旋槳向艉方加速水流，水的反作用力推動船體向前；船舵偏轉水流以改變航向。"
+    "Fuel combustion supplies thermal energy (represented as a conceptual external heat source, not modeled as a component).",
+    "The boiler transfers heat to the feedwater, producing high-pressure steam.",
+    "Steam flows through the piping into the cylinder and expands, driving the piston back and forth.",
+    "The connecting rod and crank convert reciprocating force into rotational torque, which is transmitted to the propeller shaft.",
+    "The propeller accelerates water aft, and the reaction force of the water pushes the hull forward; the rudder deflects the flow to change heading."
   ],
-  "principle": "大型蒸汽船的推進不是由船體或船舵直接產生，而是熱能先轉成蒸汽的壓力能，再由汽缸轉成活塞往復機械能，經曲柄轉成旋轉能並沿軸系傳至螺旋槳。螺旋槳把水向後加速，依動量守恆與作用反作用形成向前推力。船體以排開水的浮力承載設備與載荷，船體結構承受浮力、重量及波浪造成的彎曲；舵在艉流中偏轉時產生側向水動力與偏航力矩，主要負責轉向。",
+  "principle": "A large steamship is not propelled directly by its hull or rudder. Instead, thermal energy is first converted into the pressure energy of steam, then into the reciprocating mechanical energy of the piston in the cylinder. The crank converts this motion into rotational energy, which is transmitted through the shafting to the propeller. The propeller accelerates water aft, producing forward thrust in accordance with conservation of momentum and action and reaction. The hull supports equipment and cargo through the buoyancy generated by displacing water. The hull structure withstands bending caused by buoyancy, weight, and waves. When the rudder deflects the stern flow, it generates lateral hydrodynamic forces and a yawing moment, primarily for steering.",
   "animationStages": [
     {
-      "title": "產汽",
-      "explanation": "鍋爐受熱使給水汽化，蒸汽沿管路朝汽缸流動；此階段建立蒸汽壓力來源。",
+      "title": "Steam Generation",
+      "explanation": "Heat vaporizes the boiler feedwater, and steam flows through the piping toward the cylinder. This stage establishes the source of steam pressure.",
       "activeParts": [
         "boiler",
         "steamline"
       ]
     },
     {
-      "title": "活塞作功",
-      "explanation": "蒸汽交替作用於活塞兩側，活塞往復並推拉連桿；動畫以往復行程示意，不表現無限單向直線運動。",
+      "title": "Piston Work",
+      "explanation": "Steam acts alternately on both sides of the piston, causing it to reciprocate and push and pull the connecting rod. The animation illustrates the reciprocating stroke, not infinite one-way linear motion.",
       "activeParts": [
         "steamline",
         "engine",
@@ -211,8 +211,8 @@
       ]
     },
     {
-      "title": "扭矩傳至螺旋槳",
-      "explanation": "曲柄把往復運動轉成旋轉，螺旋槳軸傳遞扭矩並帶動艉部螺旋槳旋轉。",
+      "title": "Torque Transmitted to the Propeller",
+      "explanation": "The crank converts reciprocating motion into rotation, and the propeller shaft transmits torque to turn the stern propeller.",
       "activeParts": [
         "crank",
         "shaft",
@@ -220,8 +220,8 @@
       ]
     },
     {
-      "title": "推船與操向",
-      "explanation": "旋轉中的螺旋槳將水向艉方推送，船體受到向前反作用力；舵偏轉艉流，船體產生轉向力矩。",
+      "title": "Propulsion and Steering",
+      "explanation": "The rotating propeller drives water aft, and the hull experiences a forward reaction force. The rudder deflects the stern flow, generating a turning moment on the hull.",
       "activeParts": [
         "hull",
         "propeller",
@@ -297,165 +297,165 @@
     "rudder"
   ],
   "learningObjectives": [
-    "依序指出鍋爐、蒸汽管路、汽缸、曲柄、軸與螺旋槳的能量轉換與傳遞關係。",
-    "解釋螺旋槳向後加速水流如何產生船舶向前推力，並區分舵的操向功能。",
-    "辨識船體浮力與結構承載角色，說明推進設備如何由船體支承並配置於艉部軸系。"
+    "Identify in sequence the energy conversion and transmission through the boiler, steam piping, cylinder, crank, shaft, and propeller.",
+    "Explain how the propeller’s aftward acceleration of water produces forward thrust on the ship, and distinguish this from the rudder’s steering function.",
+    "Identify the roles of the hull in providing buoyancy and carrying structural loads, and explain how the hull supports the propulsion machinery and accommodates the stern shafting."
   ],
-  "studyQuestion": "若螺旋槳仍正常旋轉但船舵卡在正中位置，船仍可能向前航行嗎？請沿能量與推力因果鏈說明原因，並指出失去的功能。",
-  "caveat": "此為教學用概念工程模型，整合典型大型蒸汽船的通用推進原理與船體關係，並非特定歷史船舶或可考證實物的精確復原。鍋爐、汽缸、軸系配置及尺寸均為示意；未呈現燃燒爐、冷凝器、閥門、支承細節或特定年代設計，不能據此推定真實船型規格。",
+  "studyQuestion": "If the propeller continues to rotate normally but the rudder is jammed in the centered position, can the ship still travel forward? Explain why by tracing the energy and thrust causal chain, and identify which function is lost.",
+  "caveat": "This is a conceptual engineering model for teaching that combines general propulsion principles typical of large steamships with their relationship to the hull. It is not an accurate reconstruction of any particular historical vessel or verifiable real-world artifact. The boiler, cylinder, and shafting arrangements and dimensions are illustrative. The combustion furnace, condenser, valves, support details, and designs from any specific era are not shown, so actual ship specifications cannot be inferred from this model.",
   "mathCourse": {
     "id": "1-12",
-    "title": "大型船",
+    "title": "Large Ship",
     "equations": [
       {
-        "name": "阿基米德浮力定律",
-        "equation": "Fᵦ = ρ水 g V排",
+        "name": "Archimedes’ Principle of Buoyancy",
+        "equation": "F_b = ρ_water g V_displaced",
         "variables": [
           {
-            "symbol": "Fᵦ",
-            "meaning": "水對船體的向上浮力",
+            "symbol": "F_b",
+            "meaning": "Upward buoyant force of the water on the hull",
             "unit": "N"
           },
           {
-            "symbol": "ρ水",
-            "meaning": "周圍水的質量密度",
+            "symbol": "ρ_water",
+            "meaning": "Mass density of the surrounding water",
             "unit": "kg/m³"
           },
           {
             "symbol": "g",
-            "meaning": "重力加速度",
+            "meaning": "Acceleration due to gravity",
             "unit": "m/s²"
           },
           {
-            "symbol": "V排",
-            "meaning": "船體排開水的體積",
+            "symbol": "V_displaced",
+            "meaning": "Volume of water displaced by the hull",
             "unit": "m³"
           }
         ],
-        "assumptions": "用靜水、近似均勻密度的流體計算浮力；船在垂直方向靜止或平衡時，浮力可與船及載荷的總重量比較。波浪、加速度、密度分層與局部流動會使簡化估算不足；此式不能單獨判定船體結構安全。",
+        "assumptions": "Use this to calculate buoyancy in still fluids of approximately uniform density. When a ship is stationary or in equilibrium in the vertical direction, the buoyant force can be compared with the total weight of the ship and its load. Waves, acceleration, density stratification, and local flow can make this simplified estimate inadequate; this equation alone cannot determine the structural safety of the hull.",
         "workedExample": {
-          "question": "教學用假設：船體排開 0.020 m³ 的水，水密度取 1000 kg/m³，g 取 9.8 m/s²。浮力是多少？",
+          "question": "Teaching assumption: The hull displaces 0.020 m³ of water, the water density is taken as 1000 kg/m³, and g is taken as 9.8 m/s². What is the buoyant force?",
           "steps": [
-            "代入 Fᵦ = ρ水 g V排。",
-            "計算 1000 kg/m³ × 9.8 m/s² × 0.020 m³ = 196 kg·m/s²。"
+            "Substitute into F_b = ρwater g Vdisplaced.",
+            "Calculate 1000 kg/m³ × 9.8 m/s² × 0.020 m³ = 196 kg·m/s²."
           ],
-          "answer": "浮力為 196 N，方向向上；數值僅為教學例題。"
+          "answer": "The buoyant force is 196 N, directed upward; this value is for a teaching example only."
         }
       },
       {
-        "name": "旋轉軸功率與扭矩關係",
+        "name": "Relationship between Rotational Shaft Power and Torque",
         "equation": "P = τ ω",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "軸傳遞的機械功率",
+            "meaning": "Mechanical power transmitted by the shaft",
             "unit": "W"
           },
           {
             "symbol": "τ",
-            "meaning": "軸上的扭矩",
+            "meaning": "Torque on the shaft",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "軸角速度",
+            "meaning": "Angular velocity of the shaft",
             "unit": "rad/s"
           }
         ],
-        "assumptions": "描述曲柄帶動軸系並向螺旋槳傳遞旋轉功率；採用同一軸截面的扭矩與角速度，且忽略傳動損失時才可把輸入功率視為輸出功率。實際軸承摩擦、振動、扭轉彈性與負載變動會造成差異。",
+        "assumptions": "Describes a crank driving the shaft system and transmitting rotational power to the propeller. Input power can be treated as output power only when torque and angular velocity are taken at the same shaft cross-section and transmission losses are ignored. Actual bearing friction, vibration, torsional elasticity, and load variations cause differences.",
         "workedExample": {
-          "question": "教學用假設：蒸汽機軸在某一瞬間扭矩為 12 N·m、角速度為 5 rad/s，軸功率是多少？",
+          "question": "Teaching assumption: At a particular instant, a steam engine shaft has a torque of 12 N·m and an angular velocity of 5 rad/s. What is the shaft power?",
           "steps": [
-            "使用 P = τω，將 12 N·m 與 5 rad/s 相乘。",
-            "P = 12 × 5 = 60 N·m·rad/s；弧度為無因次量，因此單位為 W。"
+            "Use P = τω and multiply 12 N·m by 5 rad/s.",
+            "P = 12 × 5 = 60 N·m·rad/s; the radian is dimensionless, so the unit is W."
           ],
-          "answer": "軸功率為 60 W，僅為自訂教學數值，不代表實船性能。"
+          "answer": "The shaft power is 60 W. This is an illustrative teaching value and does not represent the performance of a real ship."
         }
       },
       {
-        "name": "理想螺旋槳控制體動量推力",
-        "equation": "T = ṁ (v艉 − v前)",
+        "name": "Ideal Propeller Control-Volume Momentum Thrust",
+        "equation": "T = ṁ (v_stern − v_front)",
         "variables": [
           {
             "symbol": "T",
-            "meaning": "水對推進器／船的理想軸向推力大小",
+            "meaning": "Magnitude of the ideal axial thrust exerted by the water on the propulsor/ship",
             "unit": "N"
           },
           {
             "symbol": "ṁ",
-            "meaning": "穿越推進器控制體的水質量流率",
+            "meaning": "Mass flow rate of water through the propulsor control volume",
             "unit": "kg/s"
           },
           {
-            "symbol": "v艉",
-            "meaning": "水流離開推進器後向艉方的速度分量",
+            "symbol": "v_stern",
+            "meaning": "Aftward velocity component of the water as it leaves the propulsor",
             "unit": "m/s"
           },
           {
-            "symbol": "v前",
-            "meaning": "水流進入推進器前向艉方的速度分量",
+            "symbol": "v_front",
+            "meaning": "Aftward velocity component of the water before it enters the propulsor",
             "unit": "m/s"
           }
         ],
-        "assumptions": "以穩態、軸向一維控制體的動量變化估算推力，速度正方向取向艉；不含周圍船體與自由液面的複雜影響。真實推進器有旋流、非均勻流、船殼干擾及損失，故此簡式不是螺旋槳性能曲線或設計公式。",
+        "assumptions": "Estimate thrust from the momentum change in a steady, one-dimensional axial control volume, taking aft as the positive velocity direction; this does not include the complex effects of the surrounding hull and free surface. Real propulsors have swirl, nonuniform flow, hull interaction, and losses, so this simplified equation is not a propeller performance curve or design formula.",
         "workedExample": {
-          "question": "教學用假設：每秒有 0.40 kg 水通過控制體，水的向艉速度分量由 1.0 m/s 增至 2.5 m/s。理想推力大小是多少？",
+          "question": "Teaching assumption: 0.40 kg of water passes through the control volume each second, and the water’s aftward velocity component increases from 1.0 m/s to 2.5 m/s. What is the magnitude of the ideal thrust?",
           "steps": [
-            "速度變化為 Δv = 2.5 − 1.0 = 1.5 m/s。",
-            "代入 T = ṁΔv = 0.40 kg/s × 1.5 m/s = 0.60 kg·m/s²。"
+            "The velocity change is Δv = 2.5 − 1.0 = 1.5 m/s.",
+            "Substitute into T = ṁΔv = 0.40 kg/s × 1.5 m/s = 0.60 kg·m/s²."
           ],
-          "answer": "理想軸向推力大小為 0.60 N，船受力方向向前；此為自訂教學例題。"
+          "answer": "The magnitude of the ideal axial thrust is 0.60 N, and the force on the ship is directed forward; this is an illustrative teaching example."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能沿著鍋爐、蒸汽管、活塞、曲柄、軸與螺旋槳說出能量如何一路傳到水中，並指出船舵主要用來改變方向。",
-        "prerequisites": "能觀察物體浮沉，並辨認推、拉、轉動與往復運動。",
-        "lesson": "鍋爐加熱水產生蒸汽，蒸汽推動汽缸內的活塞來回移動。連桿和曲柄把來回運動變成旋轉，軸再帶動船尾螺旋槳把水推向後方，船因此受到向前的反作用力。船體排開水而得到向上的浮力；舵偏轉水流來協助轉向，不是主要的前進推進器。",
-        "activity": "用水盆、浮體和可轉動紙槳觀察排水與水流方向，畫出船體、螺旋槳及舵的力和功能箭頭。",
-        "challenge": "假設螺旋槳仍轉動而舵保持正中，說明船為何仍可能前進，以及操向能力會有何改變。"
+        "level": "Elementary School",
+        "objective": "Can describe how energy is transmitted through the boiler, steam pipe, piston, crank, shaft, and propeller to the water, and identify that the rudder is mainly used to change direction.",
+        "prerequisites": "Can observe whether objects float or sink and identify pushing, pulling, rotation, and reciprocating motion.",
+        "lesson": "The boiler heats water to produce steam, which pushes the piston back and forth inside the cylinder. The connecting rod and crank convert this reciprocating motion into rotation. The shaft then drives the stern propeller, which pushes water backward, so the ship experiences an equal and opposite force forward. The hull displaces water and receives an upward buoyant force. The rudder deflects the water flow to help turn the ship; it is not the main means of forward propulsion.",
+        "activity": "Use a basin of water, a floating object, and a rotatable paper propeller to observe water displacement and flow direction. Draw arrows showing the forces and functions of the hull, propeller, and rudder.",
+        "challenge": "Assume the propeller is still rotating while the rudder remains centered. Explain why the ship may still move forward and how its steering ability would change."
       },
       {
-        "level": "國中",
-        "objective": "能用浮力公式及軸功率關係代入數值，並以比例推理解釋排水量、扭矩、轉速與推進水流變化。",
-        "prerequisites": "理解質量、體積、密度、力、速度與功率的基本概念，能進行單位換算。",
-        "lesson": "在靜水近似下，浮力等於水的密度、重力加速度與排水體積的乘積，因此排水體積增加會使浮力按比例增加。旋轉軸的功率等於扭矩乘角速度，說明蒸汽機經曲柄輸出的旋轉能如何由軸傳給螺旋槳。螺旋槳使水向艉方加速，水的動量改變對應船受到的向前推力；舵則以偏轉艉流產生操向作用。",
-        "activity": "使用自訂的排水體積、水密度、扭矩及角速度數據，分別代入浮力與軸功率公式，並逐項核對 SI 單位。",
-        "challenge": "若排水體積加倍而流體密度不變，浮力如何改變？若軸角速度固定而扭矩加倍，軸功率如何改變？說明兩題的前提。"
+        "level": "Middle School",
+        "objective": "Can substitute values into the buoyancy formula and shaft power relationship, and use proportional reasoning to explain changes in displacement, torque, rotational speed, and propeller-driven water flow.",
+        "prerequisites": "Understands the basic concepts of mass, volume, density, force, velocity, and power, and can convert units.",
+        "lesson": "Under the still-water approximation, buoyant force equals the product of water density, gravitational acceleration, and displaced volume. Therefore, increasing displaced volume increases buoyant force proportionally. Rotational shaft power equals torque multiplied by angular velocity, illustrating how rotational energy output by the steam engine through the crank is transmitted along the shaft to the propeller. The propeller accelerates water aft; the corresponding change in the water’s momentum produces a forward thrust on the ship. The rudder steers by deflecting the stern flow.",
+        "activity": "Use specified example values for displaced volume, water density, torque, and angular velocity. Substitute them into the buoyancy and shaft power formulas, respectively, and check the SI units at each step.",
+        "challenge": "If the displaced volume doubles while the fluid density remains unchanged, how does the buoyant force change? If shaft angular velocity is fixed and torque doubles, how does shaft power change? State the assumptions for both questions."
       },
       {
-        "level": "高中",
-        "objective": "能代數整理浮力、旋轉功率和動量推力模型，檢查量綱，並用表格或圖表比較變數改變的趨勢。",
-        "prerequisites": "能解一次代數式、讀取簡單圖表，並理解向量方向與牛頓運動定律。",
-        "lesson": "以 Fᵦ = ρ水gV排描述靜水浮力，將船及載荷重量與浮力平衡連結，可理解吃水變化的方向性，但不能從此式推得船體強度。以 P = τω 表示曲柄軸系的旋轉功率，並區分角速度與轉速的單位。對螺旋槳周圍的水取控制體，穩態軸向動量改變給出 T = ṁ(v艉 − v前)；速度分量的方向定義不可與推力方向混淆。",
-        "activity": "建立一組明確標為教學假設的數據表，繪製排水體積對浮力、角速度對固定扭矩下功率、速度增量對固定質量流率下推力的圖。",
-        "challenge": "給定自訂水流質量流率與前後速度，計算理想推力並檢查 N 的量綱；再指出哪些真實船舶效應未納入此估算。"
+        "level": "High School",
+        "objective": "Can rearrange the buoyancy, rotational power, and momentum-thrust models algebraically, check dimensions, and compare trends as variables change using tables or graphs.",
+        "prerequisites": "Can solve linear equations, read simple graphs, and understand vector directions and Newton’s laws of motion.",
+        "lesson": "Use F_b = ρwatergVdisplaced to describe buoyancy in still water and relate the weight of the ship and its load to buoyancy equilibrium. This helps explain the direction of draft changes, but the equation cannot be used to infer hull strength. Use P = τω to express the rotational power of the crankshaft system, and distinguish angular velocity from rotational speed and their units. For a control volume around the propeller, the steady axial momentum change gives T = ṁ(vaft − vforward); the definitions of the velocity component directions must not be confused with the thrust direction.",
+        "activity": "Create a data table explicitly labeled as using teaching assumptions, then plot displaced volume versus buoyant force, angular velocity versus power at fixed torque, and velocity increment versus thrust at fixed mass flow rate.",
+        "challenge": "Given specified example values for water mass flow rate and upstream and downstream velocities, calculate ideal thrust and check that its dimensions are N. Then identify real ship effects that are not included in this estimate."
       },
       {
-        "level": "大學",
-        "objective": "能以自由體圖、功率流及向量控制體模型連結船體浮航、蒸汽機軸系與水動量推力，並判斷理想化模型的邊界。",
-        "prerequisites": "具備微積分、向量、工程力學、流體靜力學及基本熱力學概念。",
-        "lesson": "對船體作垂直方向自由體分析，以靜水壓力積分理解浮力，並以排水體積形式寫成阿基米德關係；波浪載荷與船體梁彎曲需另建結構模型。汽缸的壓力作用經活塞、連桿與曲柄產生軸扭矩，瞬時機械功率可寫成 τω，且實際軸系需計入摩擦與扭振。對螺旋槳建立控制體並積分動量通量，可得理想軸向推力；偏轉艉流的舵會產生側向力與偏航力矩，須與前進推力區分。",
-        "activity": "繪製能量路徑與船體自由體圖，使用自訂工況計算軸功率及理想推力，並以控制體邊界圖標示流入、流出速度和作用方向。",
-        "challenge": "說明若流場不均勻或存在旋流，為何只用單一代表速度的動量式可能偏差；提出需量測的速度場或軸扭矩資料以改善模型。"
+        "level": "University",
+        "objective": "Can connect ship flotation, the steam engine shaft system, and water-momentum thrust using free-body diagrams, power flow, and vector control-volume models, and assess the limits of idealized models.",
+        "prerequisites": "Has a foundation in calculus, vectors, engineering mechanics, fluid statics, and basic thermodynamics.",
+        "lesson": "Perform a vertical free-body analysis of the hull and use integration of hydrostatic pressure to understand buoyancy, expressing the result in terms of displaced volume as Archimedes’ relation. Wave loading and hull-girder bending require separate structural models. Pressure in the cylinder acts through the piston, connecting rod, and crank to produce shaft torque; instantaneous mechanical power can be written as τω, and actual shaft systems must account for friction and torsional vibration. Establish a control volume around the propeller and integrate the momentum flux to obtain ideal axial thrust. A rudder that deflects the stern flow generates lateral force and yawing moment, which must be distinguished from forward thrust.",
+        "activity": "Draw an energy pathway and a free-body diagram of the hull. Use specified operating conditions to calculate shaft power and ideal thrust, and use a control-volume boundary diagram to indicate inflow and outflow velocities and force directions.",
+        "challenge": "Explain why using a single representative velocity in the momentum equation may produce errors when the flow is nonuniform or contains swirl. Identify the velocity-field or shaft-torque data that would need to be measured to improve the model."
       },
       {
-        "level": "研究所",
-        "objective": "能建立並批判大型蒸汽船推進與船體的耦合模型，運用無因次分析、數值方法或系統辨識探討尺度與非理想效應。",
-        "prerequisites": "具備流體力學、船舶工程或機械振動基礎，並能使用數值計算、資料處理與誤差分析方法。",
-        "lesson": "將推進器視為控制體時，可由質量與動量守恆建立推力估算，並討論流率、速度分布與船體伴流對結果的影響。以雷諾數等無因次量組織模型試驗與尺度效應，但相似性仍須考慮自由液面與推進器工況。軸系扭矩、角速度與功率資料可用於系統辨識；鍋爐供汽與活塞往復造成的非定常輸入，不宜一概視為理想穩態。",
-        "activity": "以可重現的自訂資料或教學量測資料，對不同控制體／代表速度定義計算推力，進行網格或時間步長敏感度分析，並列出模型假設與誤差來源。",
-        "challenge": "設計一個能區分伴流影響與推進器自身變化的辨識方案，說明所需感測量、無因次參數、模型可辨識性限制及不確定度傳播。"
+        "level": "Graduate School",
+        "objective": "Can develop and critically assess coupled models of large steamship propulsion and hull dynamics, using dimensional analysis, numerical methods, or system identification to investigate scale and non-ideal effects.",
+        "prerequisites": "Has a foundation in fluid mechanics, naval architecture, or mechanical vibrations, and can use numerical computation, data processing, and error-analysis methods.",
+        "lesson": "When treating a propulsor as a control volume, thrust can be estimated from mass and momentum conservation, with discussion of the effects of flow rate, velocity distribution, and hull wake on the result. Use dimensionless quantities such as the Reynolds number to organize model tests and scale effects, while recognizing that similarity must also account for the free surface and propulsor operating conditions. Shaft torque, angular velocity, and power data can be used for system identification. The unsteady input from boiler steam supply and piston reciprocation should not simply be treated as ideally steady.",
+        "activity": "Using reproducible, specified example data or teaching measurements, calculate thrust for different control-volume or representative-velocity definitions, perform grid or time-step sensitivity analysis, and list model assumptions and sources of error.",
+        "challenge": "Design an identification scheme that can distinguish wake effects from changes in the propulsor itself. Explain the required sensor measurements, dimensionless parameters, limits on model identifiability, and uncertainty propagation."
       },
       {
-        "level": "博士",
-        "objective": "能提出可驗證的大型蒸汽船系統研究問題，發展適當的多物理模型或實驗方法，並以不確定度與可重現性支撐結論。",
-        "prerequisites": "具備船舶推進、流體／結構耦合、熱機系統或實驗方法中的相關研究訓練，且能批判性閱讀模型與測量證據。",
-        "lesson": "研究可從蒸汽機非定常扭矩如何經軸系傳遞、螺旋槳尾流如何與船體及舵耦合，或船體縱向彎曲載荷如何隨波浪改變等問題切入。可依問題採用守恆方程、多尺度數值模型、縮尺試驗或系統辨識，並明確陳述幾何、邊界條件與尺度相似的限制。對結論應追蹤感測器校正、數值離散、參數估計及模型形式的不確定度；不同研究路徑可依研究問題選擇，並非唯一課程終點。",
-        "activity": "撰寫一頁研究設計，提出可反駁的假說、控制體或耦合模型、測量配置、驗證資料及不確定度預算，並規劃至少一項獨立驗證。",
-        "challenge": "延伸探索如何在可控實驗中分離推進器推力、舵的偏航力矩與船體波浪彎曲載荷，並提出資料共享、模型驗證及結果可重現的研究方案。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate a verifiable research question about large steamship systems, develop an appropriate multiphysics model or experimental method, and support conclusions with uncertainty analysis and reproducibility.",
+        "prerequisites": "Relevant research training in ship propulsion, fluid/structure interaction, thermomechanical systems, or experimental methods, and the ability to critically assess models and measurement evidence.",
+        "lesson": "Research can begin with questions such as how the unsteady torque of a steam engine is transmitted through the shafting, how a propeller wake interacts with the hull and rudder, or how longitudinal hull bending loads change with waves. Depending on the question, methods may include conservation equations, multiscale numerical models, scaled experiments, or system identification; clearly state the limitations relating to geometry, boundary conditions, and scaling similarity. For conclusions, trace uncertainties arising from sensor calibration, numerical discretization, parameter estimation, and model form. Different research paths can be selected according to the research question; there is no single required endpoint for the course.",
+        "activity": "Write a one-page research design that proposes a falsifiable hypothesis, a control volume or coupled model, a measurement setup, validation data, and an uncertainty budget, and plans at least one independent validation.",
+        "challenge": "Explore further how to separate propulsor thrust, the rudder’s yawing moment, and hull wave-bending loads in a controlled experiment, and propose a research plan for data sharing, model validation, and reproducibility of results."
       }
     ]
   }

@@ -1,15 +1,15 @@
 {
   "id": "1-3",
   "chapter": 1,
-  "chapterTitle": "劃時代的機械",
-  "name": "自動織布機",
-  "detail": "以十八世紀末至十九世紀初自動化織布機的基本織造原理為教學核心，拆解經紗、梭子、打緯構件與傳動控制機構，呈現經紗開口、引入緯紗、打緯成布的連續循環。模型採側面剖析式佈局，讓織物路徑及往復機構容易辨認。",
-  "modelFamily": "往復梭式機械織布機（概念化教學剖析模型）",
-  "designStatus": "概念工程模型",
+  "chapterTitle": "Revolutionary Machines",
+  "name": "Automatic Loom",
+  "detail": "Using the basic weaving principles of automated looms from the late eighteenth to early nineteenth century as the core of the lesson, this model breaks down the warp, shuttle, beat-up assembly, and drive and control mechanisms. It illustrates the continuous cycle of shedding the warp, inserting the weft, and beating it into the fabric. The model uses a side-on sectional layout so the fabric path and reciprocating mechanisms are easy to identify.",
+  "modelFamily": "Shuttle-Type Reciprocating Power Loom (Conceptual Teaching Cutaway Model)",
+  "designStatus": "Conceptual Engineering Model",
   "parts": [
     {
       "id": "frame",
-      "label": "機架",
+      "label": "Frame",
       "geometry": "box",
       "position": [
         0,
@@ -27,11 +27,11 @@
         -1.4
       ],
       "color": "#596579",
-      "function": "承載並定位各織造構件；前後橫梁與側架形成剛性支撐，不直接參與織造動作。"
+      "function": "Supports and positions the weaving components. The front and rear crossbeams and side frames form a rigid support and do not directly participate in the weaving motion."
     },
     {
       "id": "warpBeam",
-      "label": "經紗軸",
+      "label": "Warp Beam",
       "geometry": "cylinder",
       "position": [
         -1.25,
@@ -49,11 +49,11 @@
         0
       ],
       "color": "#A66B43",
-      "function": "供給沿機身方向延伸的經紗；隨布料消耗緩慢放出經紗，並非梭子的動力來源。"
+      "function": "Supplies the warp threads that extend along the length of the machine. It gradually releases warp as fabric is taken up; it is not the shuttle’s power source."
     },
     {
       "id": "warpSheet",
-      "label": "經紗片",
+      "label": "Warp Sheet",
       "geometry": "panel",
       "position": [
         0,
@@ -71,11 +71,11 @@
         0.6
       ],
       "color": "#E4CFA6",
-      "function": "多根平行經紗構成的示意帶，從經紗軸穿過開口區延伸至織口；上下分層以形成梭子通道。"
+      "function": "A schematic band formed by multiple parallel warp threads, extending from the warp beam through the shedding zone to the fell of the cloth. The threads are separated into upper and lower layers to form a passage for the shuttle."
     },
     {
       "id": "heddleShed",
-      "label": "綜框與開口機構",
+      "label": "Heddle Frames and Shedding Mechanism",
       "geometry": "panel",
       "position": [
         -0.05,
@@ -93,11 +93,11 @@
         1.05
       ],
       "color": "#477F9E",
-      "function": "提起一組、放下一組經紗，交替形成梭口；此處以框體表現綜框與其導引關係，非單一實物零件的精確複製。"
+      "function": "Raises one group of warp threads and lowers another to form the shed in alternation. Here, frames illustrate the heddle frames and their guiding relationship; they are not an exact reproduction of a single physical component."
     },
     {
       "id": "shuttle",
-      "label": "梭子與緯紗",
+      "label": "Shuttle and Weft",
       "geometry": "capsule",
       "position": [
         0,
@@ -115,11 +115,11 @@
         1.15
       ],
       "color": "#D58B3D",
-      "function": "沿梭口橫向往返，攜帶緯紗穿過上下分開的經紗；梭子通過後留下橫向緯紗。"
+      "function": "Moves back and forth across the shed, carrying the weft through the warp threads separated into upper and lower layers. The shuttle leaves a transverse weft thread behind as it passes."
     },
     {
       "id": "reed",
-      "label": "筘與筘座",
+      "label": "Reed and Sley",
       "geometry": "panel",
       "position": [
         0.85,
@@ -137,11 +137,11 @@
         0.9
       ],
       "color": "#7AA68A",
-      "function": "筘齒間隙讓經紗通過，筘座帶動筘向織口擺擊，把新引入的緯紗推靠已織成的布邊。"
+      "function": "The gaps between the reed teeth allow the warp threads to pass through. The sley swings the reed toward the fell of the cloth to push the newly inserted weft against the edge of the woven fabric."
     },
     {
       "id": "crankLink",
-      "label": "曲柄連桿傳動",
+      "label": "Crank-and-Connecting-Rod Drive",
       "geometry": "rod",
       "position": [
         1.18,
@@ -159,11 +159,11 @@
         -0.6
       ],
       "color": "#B85B52",
-      "function": "將外部旋轉動力傳至往復構件，協調筘座打緯及織造循環；圖示不限定特定年代或廠牌的傳動細節。"
+      "function": "Transmits external rotary power to the reciprocating components, coordinating the sley’s beat-up motion with the weaving cycle. The illustration does not specify the drive details of any particular period or manufacturer."
     },
     {
       "id": "clothTakeup",
-      "label": "布卷與卷取軸",
+      "label": "Cloth Roll and Take-Up Roller",
       "geometry": "cylinder",
       "position": [
         1.38,
@@ -181,21 +181,21 @@
         0.2
       ],
       "color": "#7862A6",
-      "function": "卷取已織成的布，維持織口向前推進，使新形成的布料離開織造區；不代表每種早期織機均採相同卷取配置。"
+      "function": "Takes up the woven fabric, keeping the fell of the cloth advancing so newly formed fabric moves out of the weaving zone. It does not imply that all early looms used the same take-up arrangement."
     }
   ],
   "energyPath": [
-    "外部人力、蒸汽機或其他原動機提供旋轉機械能，傳至曲柄連桿傳動；模型未指定單一動力來源。",
-    "曲柄連桿的週期運動協調綜框升降與筘座往復，形成開口並在梭子通過後完成打緯。",
-    "綜框交替分開經紗形成梭口；梭子在機構驅動或導引下穿梭，將緯紗帶過經紗。",
-    "筘座擺向織口，筘將新緯紗推緊；經紗與緯紗交織，布料逐步形成。",
-    "卷取軸收取成布、經紗軸放出經紗，物料路徑持續前進以進入下一循環。"
+    "External human power, a steam engine, or another prime mover supplies rotary mechanical energy, which is transmitted to the crank-and-connecting-rod drive. The model does not specify a single power source.",
+    "The cyclic motion of the crank-and-connecting-rod drive coordinates the raising and lowering of the heddle frames with the reciprocating motion of the sley, forming the shed and completing beat-up after the shuttle passes.",
+    "The heddle frames alternately separate the warp threads to form a shed. Driven or guided by the mechanism, the shuttle passes through it, carrying the weft across the warp.",
+    "The sley swings toward the fell of the cloth, and the reed pushes the new weft firmly into place. The warp and weft interlace, gradually forming the fabric.",
+    "The take-up roller collects the woven fabric while the warp beam releases warp. The material path continues to advance in preparation for the next cycle."
   ],
-  "principle": "梭式織布的基本原理是讓經紗分成上下兩層形成梭口，梭子攜帶緯紗穿過梭口，再由筘將緯紗打向布邊。經紗開口、梭子引緯與筘打緯須按正確時序重複；卷取與放經則維持布料及經紗供應。機械化的關鍵在於以連續動力和連桿等機構協調原本需人工完成的動作。本模型是說明原理的概念工程模型，不宣稱重現某一具體歷史機型的完整構造。",
+  "principle": "The basic principle of shuttle weaving is to separate the warp threads into upper and lower layers to form a shed, pass the shuttle carrying the weft through the shed, and then use the reed to beat the weft toward the edge of the fabric. Shedding, weft insertion by the shuttle, and beat-up by the reed must be repeated in the correct sequence; take-up and warp let-off maintain the fabric and warp supply. The key to mechanization is using continuous power and mechanisms such as linkages to coordinate actions that originally had to be performed by hand. This model is a conceptual engineering model for explaining the principles; it does not claim to reproduce the complete construction of any specific historical loom.",
   "animationStages": [
     {
-      "title": "一、經紗分層，形成梭口",
-      "explanation": "綜框使兩組經紗上下分開，筘座退離織口，為梭子留出通道。",
+      "title": "1. Separate the Warp Threads to Form a Shed",
+      "explanation": "The heddle frames separate the two groups of warp threads vertically, while the sley moves away from the fell of the cloth to make way for the shuttle.",
       "activeParts": [
         "heddleShed",
         "warpSheet",
@@ -204,8 +204,8 @@
       ]
     },
     {
-      "title": "二、梭子穿越並引入緯紗",
-      "explanation": "梭子沿梭口橫向通過，把緯紗帶到另一側；此時經紗仍保持開口，避免緯紗無法穿越。",
+      "title": "2. Pass the Shuttle Through to Insert the Weft",
+      "explanation": "The shuttle travels across the shed, carrying the weft to the other side. The warp threads remain separated during this step to allow the weft to pass through.",
       "activeParts": [
         "shuttle",
         "heddleShed",
@@ -214,8 +214,8 @@
       ]
     },
     {
-      "title": "三、閉合梭口並打緯",
-      "explanation": "綜框轉換經紗上下位置，筘座向織口擺擊，筘將剛引入的緯紗推緊至布邊。",
+      "title": "3. Close the Shed and Beat Up",
+      "explanation": "The heddle frames switch the upper and lower positions of the warp threads, and the sley swings toward the fell of the cloth, pushing the newly inserted weft firmly against the fabric edge with the reed.",
       "activeParts": [
         "heddleShed",
         "reed",
@@ -224,8 +224,8 @@
       ]
     },
     {
-      "title": "四、卷取成布並準備再織",
-      "explanation": "卷取軸收取已交織的布，經紗軸放出所需經紗；機構再次開口，開始下一次引緯循環。",
+      "title": "4. Take Up the Fabric and Prepare to Weave Again",
+      "explanation": "The take-up roller collects the interwoven fabric, while the warp beam releases the required warp. The mechanism opens the shed again to begin the next weft-insertion cycle.",
       "activeParts": [
         "clothTakeup",
         "warpBeam",
@@ -303,165 +303,165 @@
     "clothTakeup"
   ],
   "learningObjectives": [
-    "能指出經紗、緯紗、梭口、梭子與筘各自的功能，並說明經緯紗如何交織成布。",
-    "能依序解釋開口、引緯、打緯及卷取四步驟，並辨認錯置步驟會如何妨礙織造。",
-    "能說明外部動力如何經傳動機構協調往復動作，以及自動化如何減少重複人工操作。"
+    "Can identify the functions of the warp, weft, shed, shuttle, and reed, and explain how the warp and weft interlace to form fabric.",
+    "Can explain the four steps—shedding, weft insertion, beat-up, and take-up—in sequence, and identify how performing them out of order would interfere with weaving.",
+    "Can explain how external power is coordinated through a drive mechanism to produce reciprocating motion, and how automation reduces repetitive manual operations."
   ],
-  "studyQuestion": "若梭子尚未穿過梭口，筘座就先完成打緯，接下來的引緯與織布會受到什麼影響？請用經紗開口、緯紗位置和筘的作用說明。",
-  "caveat": "此為概念工程模型，用於教學展示梭式機械織布的通用因果流程；歷史上的自動織布機在動力來源、梭子驅動、綜框控制與卷取機構上因年代及機型而異。本模型並非特定實物的精確復原，未經考證的結構細節不應解讀為所有歷史機型均具備。",
+  "studyQuestion": "If the sley completes beat-up before the shuttle has passed through the shed, how would this affect the subsequent weft insertion and weaving? Explain with reference to the warp shed, the position of the weft, and the function of the reed.",
+  "caveat": "This is a conceptual engineering model for teaching the general cause-and-effect sequence of shuttle weaving. Historical automatic looms varied in their power sources, shuttle drives, heddle-frame controls, and take-up mechanisms depending on their period and type. This model is not an exact reconstruction of a specific physical loom; structural details that have not been historically verified should not be interpreted as features common to all historical looms.",
   "mathCourse": {
     "id": "1-3",
-    "title": "自動織布機",
+    "title": "Automatic loom",
     "equations": [
       {
-        "name": "梭子穿越梭口的平均速度",
+        "name": "Average speed of the shuttle as it passes through the shed",
         "equation": "v̄ = Δx / Δt",
         "variables": [
           {
             "symbol": "v̄",
-            "meaning": "梭子在所考察穿越行程中的平均速度",
+            "meaning": "Average speed of the shuttle over the passage being considered",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "Δx",
-            "meaning": "梭子沿梭口橫向移動的位移",
+            "meaning": "The shuttle’s displacement across the shed",
             "unit": "m"
           },
           {
             "symbol": "Δt",
-            "meaning": "該段位移所經時間",
+            "meaning": "Time taken for that displacement",
             "unit": "s"
           }
         ],
-        "assumptions": "適用於描述梭子在已形成且足以通過的梭口內完成一段行程的平均運動；不表示速度恆定，也不描述梭子加速、碰撞、導引接觸或經紗受力。梭口未形成、路徑改變或往返運動需分段分析時，單一平均值不足以描述過程。",
+        "assumptions": "Applicable for describing the shuttle’s average motion over a passage through a shed that has formed and is wide enough for it to pass through; it does not imply constant speed or describe shuttle acceleration, collisions, guide contact, or forces on the warp yarns. A single average value is insufficient to describe the process when the shed has not formed, the path changes, or back-and-forth motion must be analyzed in segments.",
         "workedExample": {
-          "question": "概念練習中，梭子沿梭口橫向移動 0.90 m，耗時 0.30 s，求這段穿越行程的平均速度。",
+          "question": "In a conceptual exercise, the shuttle moves 0.90 m across the shed in 0.30 s. Find its average speed over this passage.",
           "steps": [
-            "使用 v̄ = Δx / Δt，代入 Δx = 0.90 m、Δt = 0.30 s。",
-            "計算 0.90 m ÷ 0.30 s = 3.0 m·s⁻¹。"
+            "Use v̄ = Δx / Δt, substituting Δx = 0.90 m and Δt = 0.30 s.",
+            "Calculate 0.90 m ÷ 0.30 s = 3.0 m·s⁻¹."
           ],
-          "answer": "梭子的平均速度為 3.0 m·s⁻¹；此為自訂教學數值，不代表任何實機性能。"
+          "answer": "The shuttle’s average speed is 3.0 m·s⁻¹; this is an invented instructional value and does not represent the performance of any actual machine."
         }
       },
       {
-        "name": "曲柄連桿輸入的旋轉機械功率",
+        "name": "Rotational mechanical power input from the crank linkage",
         "equation": "P = τω",
         "variables": [
           {
             "symbol": "P",
-            "meaning": "旋轉軸傳遞的機械功率",
+            "meaning": "Mechanical power transmitted by the rotating shaft",
             "unit": "W"
           },
           {
             "symbol": "τ",
-            "meaning": "曲柄軸所受的力矩",
+            "meaning": "Torque on the crankshaft",
             "unit": "N·m"
           },
           {
             "symbol": "ω",
-            "meaning": "曲柄軸的角速度",
+            "meaning": "Angular velocity of the crankshaft",
             "unit": "rad·s⁻¹"
           }
         ],
-        "assumptions": "適用於軸上力矩與角速度在所考察時刻的乘積；若力矩或速度隨曲柄角度與時間變化，應用 P(t)=τ(t)ω(t) 並對週期取平均。此式不含軸承摩擦、連桿慣性、振動及傳動損失；實際輸入功率需另計損失，且模型未指定人力、蒸汽或其他原動機。",
+        "assumptions": "Applicable to the product of the shaft torque and angular velocity at the instant being considered; if torque or speed varies with crank angle and time, use P(t)=τ(t)ω(t) and average it over a cycle. This expression does not include bearing friction, link inertia, vibration, or transmission losses; actual input power requires accounting for additional losses, and the model does not specify whether the prime mover is human, steam-powered, or something else.",
         "workedExample": {
-          "question": "一個概念化織造循環中，曲柄軸瞬時力矩為 2.4 N·m，角速度為 5.0 rad·s⁻¹，求瞬時軸功率。",
+          "question": "During a conceptual weaving cycle, the instantaneous torque on the crankshaft is 2.4 N·m and its angular velocity is 5.0 rad·s⁻¹. Find the instantaneous shaft power.",
           "steps": [
-            "使用 P = τω，代入 τ = 2.4 N·m、ω = 5.0 rad·s⁻¹。",
-            "計算 2.4 × 5.0 = 12；單位為 N·m·rad·s⁻¹，弧度視為無因次，等於 W。"
+            "Use P = τω, substituting τ = 2.4 N·m and ω = 5.0 rad·s⁻¹.",
+            "Calculate 2.4 × 5.0 = 12; the units are N·m·rad·s⁻¹, which equals W because radians are treated as dimensionless."
           ],
-          "answer": "瞬時旋轉機械功率為 12 W。此自訂練習值不代表特定織機的輸入功率。"
+          "answer": "The instantaneous rotational mechanical power is 12 W. This invented exercise value does not represent the input power of any particular loom."
         }
       },
       {
-        "name": "緯紗密度與理想卷取進給率",
-        "equation": "p = N / L；v_f = f / p",
+        "name": "Weft density and ideal take-up feed rate",
+        "equation": "p = N / L;v_f = f / p",
         "variables": [
           {
             "symbol": "p",
-            "meaning": "沿布長方向每單位長度的緯紗根數（緯密）",
+            "meaning": "Number of weft yarns per unit length along the fabric (weft density)",
             "unit": "m⁻¹"
           },
           {
             "symbol": "N",
-            "meaning": "所計布段中的緯紗根數",
-            "unit": "1（根數）"
+            "meaning": "Number of weft yarns in the fabric segment being measured",
+            "unit": "1 (count)"
           },
           {
             "symbol": "L",
-            "meaning": "所計布段的布長",
+            "meaning": "Length of the fabric segment being measured",
             "unit": "m"
           },
           {
             "symbol": "v_f",
-            "meaning": "理想平均卷取布速",
+            "meaning": "Ideal average fabric take-up speed",
             "unit": "m·s⁻¹"
           },
           {
             "symbol": "f",
-            "meaning": "每秒完成的引緯循環數",
+            "meaning": "Weft insertion cycles completed per second",
             "unit": "s⁻¹"
           }
         ],
-        "assumptions": "假設每個循環引入一根緯紗，布面緯密均勻，且卷取的布長等於新形成布長；故進給率由循環頻率除以每米緯紗根數得到。實際織造可能有停機、滑移、布料伸縮、張力與卷取直徑變化；若循環並非每次成功引緯或密度不均，需修正模型。公式描述物料進給關係，不決定卷取軸轉速。",
+        "assumptions": "Assume that each cycle inserts one weft yarn, the fabric has uniform weft density, and the length of fabric taken up equals the length newly formed. The feed rate is therefore the cycle frequency divided by the number of weft yarns per meter. Actual weaving may involve stoppages, slippage, fabric stretching, tension, and changes in take-up diameter; if not every cycle successfully inserts a weft yarn or the density is nonuniform, the model must be adjusted. The formula describes the material feed relationship; it does not determine the take-up shaft speed.",
         "workedExample": {
-          "question": "自訂概念布段長 0.50 m 含 250 根緯紗；若每秒完成 2.0 次引緯，求緯密及理想平均卷取布速。",
+          "question": "An invented conceptual fabric segment 0.50 m long contains 250 weft yarns. If 2.0 weft insertion cycles are completed per second, find the weft density and the ideal average fabric take-up speed.",
           "steps": [
-            "緯密 p = N/L = 250 根 ÷ 0.50 m = 500 根·m⁻¹。",
-            "假設每循環成功引入一根緯紗，v_f = f/p = 2.0 s⁻¹ ÷ 500 m⁻¹ = 0.0040 m·s⁻¹。"
+            "Weft density p = N/L = 250 yarns ÷ 0.50 m = 500 yarns·m⁻¹.",
+            "Assuming that each cycle successfully inserts one weft yarn, v_f = f/p = 2.0 s⁻¹ ÷ 500 m⁻¹ = 0.0040 m·s⁻¹."
           ],
-          "answer": "緯密為 500 根·m⁻¹，理想平均卷取布速為 0.0040 m·s⁻¹（即 4.0 mm·s⁻¹）。數值為自訂教學例，不是特定設備規格。"
+          "answer": "The weft density is 500 yarns·m⁻¹, and the ideal average fabric take-up speed is 0.0040 m·s⁻¹ (i.e., 4.0 mm·s⁻¹). These are invented instructional values, not specifications for any particular equipment."
         }
       }
     ],
     "levels": [
       {
-        "level": "小學",
-        "objective": "能指出經紗、緯紗、綜框形成的梭口、梭子、筘與布卷，並用觀察說明梭子通過後筘會把緯紗推向布邊。",
-        "prerequisites": "能辨認布料中的縱向與橫向線條，並能依先後順序描述日常活動。",
-        "lesson": "把經紗想成平行的直線，綜框讓其中兩組上下分開，形成梭子可通過的梭口。梭子帶緯紗穿過後，筘把新緯紗推近已織好的布；再卷取成布並放出經紗，循環重新開始。先觀察四個動作的先後，不要求計算機器尺寸或速度。",
-        "activity": "用兩種顏色的紙條分別代表經紗與緯紗，手動分開經紗做出通道、讓代表梭子的紙片穿過，再用尺輕推緯紗，觀察交織與打緯的差別。",
-        "challenge": "如果梭子尚未通過，筘就先把緯紗推向布邊，下一根緯紗可能遇到什麼障礙？請根據梭口是否空出說明。"
+        "level": "Elementary School",
+        "objective": "Can identify the warp yarns, weft yarns, shed formed by the heddle frames, shuttle, reed, and fabric roll, and use observations to explain that after the shuttle passes, the reed pushes the weft yarn toward the fabric edge.",
+        "prerequisites": "Can distinguish lengthwise and crosswise lines in fabric and describe everyday activities in sequence.",
+        "lesson": "Think of the warp yarns as parallel straight lines. The heddle frames separate them into two groups, one up and one down, forming a shed that the shuttle can pass through. After the shuttle carries the weft yarn through, the reed pushes the new weft yarn toward the fabric already woven. The fabric is then taken up and more warp yarn is let off, and the cycle starts again. First observe the sequence of these four actions; calculating machine dimensions or speeds is not required.",
+        "activity": "Use paper strips in two colors to represent the warp and weft yarns. Manually separate the warp yarns to make a passage, slide a paper piece representing the shuttle through it, and then gently push the weft yarn with a ruler. Observe the difference between interlacing and beating-up.",
+        "challenge": "If the reed pushes the weft yarn toward the fabric edge before the shuttle has passed through, what obstacle might the next weft yarn encounter? Explain based on whether the shed is clear."
       },
       {
-        "level": "國中",
-        "objective": "能以位移除以時間求梭子的平均速度，並用每段布長的緯紗根數解釋緯密與卷取進給的比例關係。",
-        "prerequisites": "能使用長度、時間、速度的 SI 單位並完成比例與除法計算；已理解織造循環的步驟。",
-        "lesson": "梭子沿梭口移動的平均速度等於位移除以所需時間，這只概括整段行程，不代表每一刻都同速。緯密是每米布長包含的緯紗根數；若每個循環成功引入一根緯紗，循環越頻繁，為維持相同緯密所需的卷取布速也越高。經紗軸供紗、卷取軸收布，兩者是物料路徑而不是梭子的速度來源。",
-        "activity": "以自訂的位移與時間資料計算梭子平均速度，再用不同緯紗根數與布長資料計算緯密；換算每秒循環數所對應的理想進給率，並標註單位。",
-        "challenge": "在緯密保持不變時，若每秒引緯循環數加倍，理想卷取布速應如何改變？說出公式中的比例理由，並指出哪項實際情況會使理想估算偏離。"
+        "level": "Middle School",
+        "objective": "Can calculate the shuttle’s average speed by dividing displacement by time, and explain the proportional relationship between weft density and take-up feed using the number of weft yarns per fabric segment.",
+        "prerequisites": "Can use SI units for length, time, and speed and complete ratio and division calculations; understands the steps in a weaving cycle.",
+        "lesson": "The shuttle’s average speed as it moves through the shed equals its displacement divided by the time taken. This summarizes the whole passage and does not mean the shuttle moves at the same speed at every instant. Weft density is the number of weft yarns per meter of fabric; if each cycle successfully inserts one weft yarn, a higher cycle frequency requires a higher fabric take-up speed to maintain the same weft density. The warp beam supplies yarn and the take-up shaft collects fabric; these are parts of the material path, not sources of the shuttle’s speed.",
+        "activity": "Use invented displacement and time data to calculate the shuttle’s average speed, then calculate weft density from different numbers of weft yarns and fabric lengths. Convert cycles per second to the corresponding ideal feed rate and label the units.",
+        "challenge": "If the number of weft insertion cycles per second doubles while weft density remains constant, how should the ideal fabric take-up speed change? Explain the proportional relationship in the formula and identify one real-world condition that could cause the ideal estimate to differ."
       },
       {
-        "level": "高中",
-        "objective": "能以代數整理三個模型、進行單位檢查，並用表格或圖表比較循環頻率、緯密、卷取速度與旋轉軸功率。",
-        "prerequisites": "能操作一次函數與比例關係、解代數式，並理解功率、力矩和角速度的基本物理量。",
-        "lesson": "利用 v̄=Δx/Δt 比較不同穿越時間，並以 P=τω 表示曲柄軸的瞬時功率輸入；瓦特可由 N·m·s⁻¹ 檢核。緯密模型可整理為 v_f=f/p，固定緯密時布速與循環頻率成正比，固定循環頻率時布速與緯密成反比。用圖表辨認這些關係時，須寫明每次循環成功引入一根緯紗等假設，且曲柄功率不等於扣除損失後的有效織造功率。",
-        "activity": "建立一張自訂參數表，分別繪出固定 p 時 v_f 對 f 的圖，以及固定 f 時 v_f 對 p 的圖；另計算一組曲柄的 P，對每個結果進行量綱與單位檢查。",
-        "challenge": "若提高循環頻率但卷取布速未同步增加，緯密會如何改變？用 p=f/v_f 推導答案，並討論此理想模型忽略的布料滑移或停機影響。"
+        "level": "High School",
+        "objective": "Can rearrange the three models algebraically, check units, and use tables or graphs to compare cycle frequency, weft density, take-up speed, and rotating shaft power.",
+        "prerequisites": "Can work with linear functions and proportional relationships, solve algebraic equations, and understands the basic physical quantities of power, torque, and angular velocity.",
+        "lesson": "Use v̄=Δx/Δt to compare different passage times, and express the instantaneous power input to the crankshaft as P=τω; verify watts using N·m·s⁻¹. The weft density model can be rearranged as v_f=f/p. At constant weft density, fabric speed is proportional to cycle frequency; at constant cycle frequency, fabric speed is inversely proportional to weft density. When using graphs to identify these relationships, state assumptions such as one weft yarn being successfully inserted per cycle, and note that crank power is not the effective weaving power after losses are deducted.",
+        "activity": "Create a table of invented parameters and plot v_f against f at fixed p, and v_f against p at fixed f. Also calculate P for one set of crank parameters and check the dimensions and units of each result.",
+        "challenge": "If cycle frequency increases but fabric take-up speed does not increase accordingly, how will weft density change? Derive the answer using p=f/v_f and discuss the effects of fabric slippage or stoppages that the ideal model ignores."
       },
       {
-        "level": "大學",
-        "objective": "能將開口、梭子往返、筘座打緯與卷取表示為週期性工程系統，運用向量運動或微積分延伸平均模型，並辨析輸入與輸出功率。",
-        "prerequisites": "具備微積分、向量與基礎工程力學概念，能區分瞬時量、平均量、週期與能量轉換。",
-        "lesson": "把梭子位置寫成 x(t)，其瞬時速度為 dx/dt，而平均速度是位移對時間的比值；往返行程應依穿梭方向分段，不能把淨位移誤當總路程。曲柄角速度 ω 與力矩 τ 決定瞬時輸入功率，整個循環的平均功率需對 P(t) 在週期上取平均。卷取進給模型則以材料守恆連結循環頻率與布長增量，並可把不完全引緯、滑移或布料伸長表示為需要量測的修正項。",
-        "activity": "為一個假想周期建立分段 x(t) 示意圖，求各段平均速度並比較總路程與淨位移；另以曲柄角度為自變數畫出假設的 τ(θ)，說明如何與 ω(θ) 組合估計週期功率。",
-        "challenge": "設計一個不含機器特定尺寸的量測方案，利用可觀察的循環計數與布長變化估計有效卷取率，並說明如何區分量測誤差和模型中的滑移偏差。"
+        "level": "University",
+        "objective": "Can represent shed formation, shuttle reciprocation, reed beat-up, and take-up as a periodic engineering system, extend the average models using vector kinematics or calculus, and distinguish input from output power.",
+        "prerequisites": "Has a foundation in calculus, vectors, and engineering mechanics, and can distinguish instantaneous quantities, averages, cycles, and energy conversion.",
+        "lesson": "Write the shuttle position as x(t); its instantaneous velocity is dx/dt, while its average velocity is the ratio of displacement to time. A reciprocating path should be analyzed in segments according to shuttle direction; net displacement must not be mistaken for total distance traveled. The crank angular velocity ω and torque τ determine instantaneous input power, and average power over an entire cycle requires averaging P(t) over the cycle. The take-up feed model links cycle frequency and fabric length increment through material conservation; incomplete weft insertion, slippage, or fabric elongation can be represented as correction terms that need to be measured.",
+        "activity": "Create a piecewise x(t) diagram for a hypothetical cycle, calculate the average velocity for each segment, and compare total distance with net displacement. Also plot an assumed τ(θ) as a function of crank angle and explain how to combine it with ω(θ) to estimate power over a cycle.",
+        "challenge": "Design a measurement plan that does not depend on machine-specific dimensions. Use observable cycle counts and changes in fabric length to estimate the effective take-up rate, and explain how to distinguish measurement error from slippage bias in the model."
       },
       {
-        "level": "研究所",
-        "objective": "能以無因次分析、數值方法及系統辨識建立可檢驗的簡化織造模型，評估週期時序與卷取關係的假設範圍。",
-        "prerequisites": "具備動態系統、數值分析與實驗資料處理基礎，能設計取樣、擬合模型並描述參數不確定度。",
-        "lesson": "對梭子運動，可用行程尺度與特徵時間建立速度尺度，並檢查無因次位置曲線是否能跨不同測試條件比較；無因次化本身不證明歷史機型具有相同動態。對曲柄輸入，需區分週期平均能量需求與瞬時功率波動，並以時間步進或週期積分檢查數值收斂。將循環計數、梭子位置與布長增量作為輸入輸出，可辨識有效引緯率或卷取偏差，但可辨識性受感測器取樣與事件同步精度限制。",
-        "activity": "以自製或模擬的週期位置與布長資料，擬合簡化的往復運動曲線及有效進給係數；改變取樣間隔進行數值收斂檢查，並報告殘差、參數區間與事件標記誤差。",
-        "challenge": "提出一個比較兩種卷取假設的辨識策略，說明需要哪些可量測輸出、如何處理週期不同步，以及何種殘差模式會顯示目前模型不足。"
+        "level": "Graduate School",
+        "objective": "Can develop a testable simplified weaving model using dimensional analysis, numerical methods, and system identification, and evaluate the assumptions and applicable ranges of cycle timing and take-up relationships.",
+        "prerequisites": "Has a foundation in dynamic systems, numerical analysis, and experimental data processing, and can design sampling, fit models, and describe parameter uncertainty.",
+        "lesson": "For shuttle motion, establish a velocity scale using the travel distance and a characteristic time, and check whether dimensionless position curves can be compared across different test conditions; nondimensionalization alone does not prove that historical machine models have identical dynamics. For crank input, distinguish average energy demand over a cycle from instantaneous power fluctuations, and check numerical convergence using time stepping or cycle integration. Using cycle counts, shuttle position, and fabric-length increments as inputs and outputs, one can identify effective weft insertion rates or take-up deviations, but identifiability is limited by sensor sampling and event synchronization accuracy.",
+        "activity": "Fit a simplified reciprocating-motion curve and an effective feed coefficient to self-generated or simulated cycle position and fabric-length data. Check numerical convergence by varying the sampling interval, and report residuals, parameter intervals, and event-marking error.",
+        "challenge": "Propose an identification strategy that compares two take-up assumptions. Explain which outputs need to be measurable, how to handle cycle asynchrony, and what residual patterns would indicate that the current model is inadequate."
       },
       {
-        "level": "博士",
-        "objective": "能提出具原創性且可驗證的自動織布機研究問題，將機構時序、材料進給與測量不確定度納入研究設計，並論證模型適用界限。",
-        "prerequisites": "具備機械系統建模與實驗方法訓練，能評讀模型識別、誤差傳播及可重現研究的基本要求。",
-        "lesson": "研究可從開口—引緯—打緯的事件同步如何影響有效循環率出發，將概念模型擴展為帶有可觀測狀態與誤差項的週期系統；這是可選研究方向，而非唯一學習路徑。可用量綱分析建立候選相似參數，再以數值模型與獨立量測檢驗哪些尺度或時序可比較，避免把概念模型誤作特定歷史設備的復原。實驗報告應傳播梭子位移、事件時間、循環計數與布長量測的不確定度，並公開失效條件、資料處理方法及可重現性限制。",
-        "activity": "設計一份研究提案，明定可否證假說、梭口與打緯事件的操作定義、非侵入式量測方式、取樣同步方案及預先指定的模型比較指標；以合成資料演練不確定度傳播。",
-        "challenge": "提出一項關於週期時序或卷取誤差的延伸研究問題，說明可能的競爭機制、區分它們所需的實驗觀測、信賴區間或敏感度分析，以及在何種結果下應修正或放棄現有模型。"
+        "level": "Doctoral Level",
+        "objective": "Can formulate original, testable research questions about automatic looms, incorporate mechanism timing, material feed, and measurement uncertainty into the research design, and justify the model’s limits of applicability.",
+        "prerequisites": "Has training in mechanical-system modeling and experimental methods, and can critically assess the basic requirements of model identification, error propagation, and reproducible research.",
+        "lesson": "Research could begin by examining how synchronization of shedding, weft insertion, and beat-up events affects the effective cycle rate, then extend the conceptual model into a periodic system with observable states and error terms. This is an optional research direction, not the only learning pathway. Dimensional analysis can be used to establish candidate similarity parameters, followed by numerical models and independent measurements to test which scales or timings are comparable, avoiding the mistake of treating a conceptual model as a reconstruction of a specific historical machine. Experimental reports should propagate uncertainty in shuttle displacement, event timing, cycle counts, and cloth-length measurements, and disclose failure conditions, data-processing methods, and limitations on reproducibility.",
+        "activity": "Design a research proposal that defines a falsifiable hypothesis, operational definitions of shedding and beat-up events, non-invasive measurement methods, a sampling synchronization scheme, and model-comparison metrics specified in advance; use synthetic data to rehearse uncertainty propagation.",
+        "challenge": "Propose an extension research question about periodic timing or take-up error. Explain the possible competing mechanisms, the experimental observations needed to distinguish them, the confidence intervals or sensitivity analysis required, and what results would warrant revising or abandoning the current model."
       }
     ]
   }

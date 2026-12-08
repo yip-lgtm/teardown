@@ -1,112 +1,156 @@
 {
   "id": "6-8",
-  "title": "氣球炸彈",
+  "title": "Balloon Bomb",
   "equations": [
     {
-      "name": "阿基米德浮力與垂直合力",
+      "name": "Archimedean Buoyancy and Net Vertical Force",
       "equation": "F_net = (ρ_air V − m) g",
       "variables": [
-        { "symbol": "F_net", "meaning": "垂直方向合力，正值代表向上", "unit": "N" },
-        { "symbol": "ρ_air", "meaning": "周圍空氣密度", "unit": "kg/m³" },
-        { "symbol": "V", "meaning": "排開空氣的體積", "unit": "m³" },
-        { "symbol": "m", "meaning": "載具概念模型的總質量", "unit": "kg" },
-        { "symbol": "g", "meaning": "重力加速度大小", "unit": "m/s²" }
+        {
+          "symbol": "F_net",
+          "meaning": "Net force in the vertical direction; positive values indicate upward",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρ_air",
+          "meaning": "Ambient air density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "V",
+          "meaning": "Volume of displaced air",
+          "unit": "m³"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Total mass of the vehicle conceptual model",
+          "unit": "kg"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Magnitude of gravitational acceleration",
+          "unit": "m/s²"
+        }
       ],
-      "assumptions": "假設外部空氣密度均勻、排開體積固定，並將所有質量合併為 m；忽略垂直氣流、阻力與繫掛力細節。若密度隨高度變化、外形變形或有顯著氣動力，此簡化合力不足以描述運動。",
+      "assumptions": "Assume uniform external air density, fixed displaced volume, and combine all masses into m; ignore vertical airflow, drag, and details of suspension forces. If density varies with altitude, the shape deforms, or significant aerodynamic forces are present, this simplified net force is insufficient to describe the motion.",
       "workedExample": {
-        "question": "一個純教學假想的封閉浮力外形排開 0.50 m³ 空氣，周圍空氣密度取 1.20 kg/m³，概念模型總質量為 0.55 kg，取 g = 9.81 m/s²。其垂直合力為何？",
+        "question": "A purely hypothetical, educational enclosed buoyant shape displaces 0.50 m³ of air. The ambient air density is taken as 1.20 kg/m³, the conceptual model's total mass is 0.55 kg, and g = 9.81 m/s². What is its net vertical force?",
         "steps": [
-          "先求排開空氣的質量：ρ_air V = 1.20 × 0.50 = 0.60 kg。",
-          "代入合力式：F_net = (0.60 − 0.55) × 9.81 = 0.4905 N。"
+          "First find the mass of the displaced air: ρ_air V = 1.20 × 0.50 = 0.60 kg.",
+          "Substitute into the net-force equation: F_net = (0.60 − 0.55) × 9.81 = 0.4905 N."
         ],
-        "answer": "垂直合力為 0.4905 N，方向向上；這是自訂教學數值，不代表任何實際設備性能。"
+        "answer": "The net vertical force is 0.4905 N, directed upward. These are arbitrary educational values and do not represent the performance of any actual equipment."
       }
     },
     {
-      "name": "均勻風場中的水平平流位移",
+      "name": "Horizontal Advection Displacement in a Uniform Wind Field",
       "equation": "Δx = u_w t",
       "variables": [
-        { "symbol": "Δx", "meaning": "水平位移在風向上的分量", "unit": "m" },
-        { "symbol": "u_w", "meaning": "均勻風場的水平風速分量", "unit": "m/s" },
-        { "symbol": "t", "meaning": "經過時間", "unit": "s" }
+        {
+          "symbol": "Δx",
+          "meaning": "Component of horizontal displacement along the wind direction",
+          "unit": "m"
+        },
+        {
+          "symbol": "u_w",
+          "meaning": "Horizontal wind velocity component in a uniform wind field",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Elapsed time",
+          "unit": "s"
+        }
       ],
-      "assumptions": "視載具水平速度等於局部風速，並假設風速與方向在所考慮時間及區域內不變；忽略載具相對風的阻力、慣性響應、湍流及風切。遇到變化風場時須改用時間積分或軌跡模型。",
+      "assumptions": "Treat the vehicle's horizontal velocity as equal to the local wind velocity, and assume that wind speed and direction remain constant over the time and region considered; ignore drag relative to the wind, inertial response, turbulence, and wind shear. For a varying wind field, use time integration or a trajectory model instead.",
       "workedExample": {
-        "question": "假設一個被動載具概念在均勻風場中隨風移動，沿風向風速為 2.0 m/s，持續 30 s，位移是多少？",
+        "question": "Assume a passive vehicle concept moves with the wind in a uniform wind field. If the wind speed along the wind direction is 2.0 m/s for 30 s, what is the displacement?",
         "steps": [
-          "確認風速與時間單位相乘得到長度：m/s × s = m。",
-          "計算 Δx = 2.0 × 30 = 60 m。"
+          "Check that multiplying wind speed by time gives a length: m/s × s = m.",
+          "Calculate Δx = 2.0 × 30 = 60 m."
         ],
-        "answer": "理想化水平位移為 60 m，方向與風速分量相同；這是自訂示例，不是實際航行預測。"
+        "answer": "The idealized horizontal displacement is 60 m, in the same direction as the wind velocity component. This is an arbitrary example, not an actual navigation forecast."
       }
     },
     {
-      "name": "小角度懸掛擺動週期",
+      "name": "Small-Angle Suspended Pendulum Period",
       "equation": "T = 2π√(L/g)",
       "variables": [
-        { "symbol": "T", "meaning": "一次完整小幅擺動的週期", "unit": "s" },
-        { "symbol": "L", "meaning": "理想擺的懸掛點至等效質心距離", "unit": "m" },
-        { "symbol": "g", "meaning": "重力加速度大小", "unit": "m/s²" }
+        {
+          "symbol": "T",
+          "meaning": "Period of one complete small-amplitude oscillation",
+          "unit": "s"
+        },
+        {
+          "symbol": "L",
+          "meaning": "Distance from the suspension point to the equivalent center of mass of the ideal pendulum",
+          "unit": "m"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Magnitude of gravitational acceleration",
+          "unit": "m/s²"
+        }
       ],
-      "assumptions": "將懸掛連結與承載外殼簡化為質點擺，假設連結無質量且不可伸長、擺角小、支點固定，並忽略空氣阻力及氣囊耦合。若擺幅大、連結有彈性或遭受顯著風力，週期公式不再充分。",
+      "assumptions": "Simplify the suspended connection and supporting shell as a point-mass pendulum. Assume the connection is massless and inextensible, the pendulum angle is small, and the pivot is fixed; ignore air resistance and coupling with the balloon. If the oscillation amplitude is large, the connection is elastic, or significant wind forces act on it, the period formula is no longer sufficient.",
       "workedExample": {
-        "question": "以教學用理想擺近似懸掛外殼，等效長度 L = 0.40 m，取 g = 9.81 m/s²，小角度週期約為多少？",
+        "question": "Approximate a suspended shell as an ideal pendulum for teaching purposes, with equivalent length L = 0.40 m and g = 9.81 m/s². What is the approximate small-angle period?",
         "steps": [
-          "計算根號內量值：L/g = 0.40/9.81 ≈ 0.04077 s²。",
-          "T = 2π√0.04077 ≈ 2π × 0.2019 ≈ 1.27 s。"
+          "Calculate the quantity under the square root: L/g = 0.40/9.81 ≈ 0.04077 s².",
+          "T = 2π√0.04077 ≈ 2π × 0.2019 ≈ 1.27 s."
         ],
-        "answer": "理想小角度週期約為 1.27 s；長度是自訂教學值，不代表示意模型的實際構造。"
+        "answer": "The ideal small-angle period is approximately 1.27 s. The length is an arbitrary educational value and does not represent the actual construction of the conceptual model."
       }
     }
   ],
   "levels": [
     {
-      "level": "小學",
-      "objective": "能以觀察描述氣囊外形受到向上的浮力趨勢、整體受到向下的重力，以及風會帶來水平漂移。",
-      "prerequisites": "能辨別上、下、左、右方向，並知道物體有重量、空氣會流動。",
-      "lesson": "觀察氣囊外形、懸掛示意繩組與中性承載外殼，指出各部分在圖示中的相對位置。用手勢分別表示浮力向上、重力向下和風帶來的水平移動。強調這是封閉、不可運作的歷史概念示意，不包含可操作武器功能。",
-      "activity": "以紙上箭頭為模型標出浮力、重力與風的方向，再改變風向箭頭並口述水平漂移方向是否改變。",
-      "challenge": "若只改變風向而不改變浮力與重力，說明哪一種運動最可能改變，並指出你的回答依據哪個觀察。"
+      "level": "Elementary School",
+      "objective": "Can describe through observation the upward buoyant tendency acting on the balloon shape, the downward weight acting on the whole assembly, and the horizontal drift caused by wind.",
+      "prerequisites": "Can distinguish up, down, left, and right, and know that objects have weight and air can flow.",
+      "lesson": "Observe the balloon shape, the schematic suspension cords, and the neutral supporting shell; identify the relative positions of each part in the diagram. Use gestures to show buoyancy upward, gravity downward, and wind-driven horizontal motion. Emphasize that this is a closed, nonfunctional historical conceptual illustration and does not include any operable weapon function.",
+      "activity": "Use arrows on paper to model the directions of buoyancy, gravity, and wind. Then change the wind-direction arrow and say whether the direction of horizontal drift changes.",
+      "challenge": "If only the wind direction changes, while buoyancy and gravity remain unchanged, explain which type of motion is most likely to change and identify the observation that supports your answer."
     },
     {
-      "level": "國中",
-      "objective": "能以比例和單位代入簡化浮力、風場平流及懸掛擺動公式，並解釋變數改變的方向。",
-      "prerequisites": "理解質量、體積、速度、時間與力的基本概念，能進行比例計算及單位換算。",
-      "lesson": "使用 F_net = (ρ_air V − m)g 比較排開空氣的質量與總質量，判斷理想化合力方向。使用 Δx = u_w t 說明在風速固定時，漂移距離與時間成正比。再把懸掛示意連結視為理想擺，理解週期隨等效長度增加而變長。",
-      "activity": "用自訂的密度、體積、總質量與風速數值分別代入三式，計算合力符號、漂移位移與擺動週期，並檢查答案單位。",
-      "challenge": "若均勻風速加倍而作用時間不變，求水平位移如何改變；另說明這個比例結論在哪種風況下不可靠。"
+      "level": "Middle School",
+      "objective": "Can substitute ratios and units into simplified buoyancy, wind-field advection, and suspended-pendulum oscillation equations, and explain the direction in which variables change.",
+      "prerequisites": "Understand the basic concepts of mass, volume, velocity, time, and force; can calculate proportions and convert units.",
+      "lesson": "Use F_net = (ρ_air V − m)g to compare the mass of the displaced air with the total mass and determine the direction of the idealized net force. Use Δx = u_w t to explain that, at constant wind speed, drift distance is proportional to time. Then treat the schematic suspension connection as an ideal pendulum and understand that the period increases with equivalent length.",
+      "activity": "Substitute arbitrary values for density, volume, total mass, and wind speed into the three equations, calculate the net-force sign, displacement, and oscillation period, and check the units of the answers.",
+      "challenge": "If the uniform wind speed doubles while the duration remains unchanged, determine how the horizontal displacement changes. Also explain under what wind conditions this proportional relationship is unreliable."
     },
     {
-      "level": "高中",
-      "objective": "能以代數重排和圖表呈現浮力平衡、風速—位移關係及小角度週期對懸掛長度的依賴。",
-      "prerequisites": "熟悉代數式、函數圖表、向量方向、牛頓第二定律及平方根運算。",
-      "lesson": "將垂直合力寫成質量差形式，並用 F_net = ma 討論理想初始垂直加速度，而不把合力誤認為穩定速度。將風場位移視為水平速度的時間累積，繪出固定風速下位移對時間的直線圖。由 T = 2π√(L/g) 推論週期對 √L 作圖呈線性，並指出空氣阻力與大擺角會造成偏差。",
-      "activity": "以一組自訂參數製作 F_net 對總質量的圖，以及 Δx 對時間的圖；比較理想直線模型與加入定性擾動後的預期差異。",
-      "challenge": "對兩個不同等效懸掛長度的假想擺，利用週期公式求週期比，並用圖表說明風速變化不會直接改變該理想模型的固有週期。"
+      "level": "High School",
+      "objective": "Can use algebraic rearrangement and graphs to represent buoyancy balance, the wind-speed–displacement relationship, and the dependence of small-angle period on suspension length.",
+      "prerequisites": "Familiar with algebraic expressions, function graphs, vector directions, Newton's second law, and square-root operations.",
+      "lesson": "Write the net vertical force in terms of the mass difference, and use F_net = ma to discuss ideal initial vertical acceleration without mistaking net force for constant velocity. Treat wind-field displacement as the time accumulation of horizontal velocity and plot displacement versus time as a straight line for fixed wind speed. From T = 2π√(L/g), infer that a plot of period against √L is linear, and identify air resistance and large pendulum angles as sources of deviation.",
+      "activity": "Use a set of arbitrary parameters to create a graph of F_net versus total mass and a graph of Δx versus time; compare the ideal straight-line model with the expected differences when qualitative disturbances are included.",
+      "challenge": "For two hypothetical pendulums with different equivalent suspension lengths, use the period formula to find the period ratio, and use a graph to explain that changes in wind speed do not directly change the natural period of this ideal model."
     },
     {
-      "level": "大學",
-      "objective": "能以向量和微積分建立非操作性的載具概念模型，辨識簡化方程所忽略的氣動、耦合與邊界條件。",
-      "prerequisites": "具備微積分、牛頓力學、向量分解與常微分方程入門知識。",
-      "lesson": "將浮力與重力表示為垂直方向的力向量，並由牛頓第二定律加入加速度；需要時把阻力列為額外但未定參數的力項。對非均勻風場，以 Δx = ∫u_w(t)dt 的形式取代定風速乘時間，並區分地面座標與氣流相對運動。把懸掛擺動寫成小角度線性模型，討論支點運動和氣流造成的耦合如何破壞獨立擺假設。",
-      "activity": "以符號參數建立簡化垂直力平衡和水平漂移的常微分方程，使用指定的自訂初始條件做量綱檢查與數值積分，並標示模型適用範圍。",
-      "challenge": "提出一種把時變風速與擺動耦合納入的方程組，說明哪些參數目前不可由概念示意圖取得，因此不能據此宣稱特定性能。"
+      "level": "University",
+      "objective": "Can use vectors and calculus to build a non-operational conceptual vehicle model and identify the aerodynamic effects, coupling, and boundary conditions omitted by simplified equations.",
+      "prerequisites": "Foundational knowledge of calculus, Newtonian mechanics, vector decomposition, and ordinary differential equations.",
+      "lesson": "Represent buoyancy and gravity as vertical force vectors, and include acceleration using Newton's second law; when needed, include drag as an additional force term with unspecified parameters. For a nonuniform wind field, replace constant wind speed multiplied by time with the form Δx = ∫u_w(t)dt, and distinguish ground coordinates from motion relative to the airflow. Write the suspended oscillation as a small-angle linear model, and discuss how coupling caused by pivot motion and airflow can invalidate the independent-pendulum assumption.",
+      "activity": "Use symbolic parameters to formulate simplified ordinary differential equations for vertical force balance and horizontal drift. Perform dimensional checks and numerical integration using specified, arbitrary initial conditions, and state the model's range of applicability.",
+      "challenge": "Propose a system of equations that incorporates time-varying wind speed and coupled oscillation. Explain which parameters cannot currently be obtained from the conceptual illustration and therefore cannot support claims of specific performance."
     },
     {
-      "level": "研究所",
-      "objective": "能以無因次分析、數值方法與系統辨識規劃被動浮力載具概念的安全教學研究。",
-      "prerequisites": "具備流體力學基礎、數值常微分方程、誤差分析及基本實驗設計能力。",
-      "lesson": "比較浮力與重量的無因次比值 ρ_air V/m，以及以風速、長度和重力形成的尺度比，判斷主導狀態與模型相似性。以數值積分處理時變風場，並檢查步長、初始條件與模型形式對水平軌跡及擺動的影響。利用安全的非運作桌上模型或合成資料，辨識等效懸掛長度與阻尼等參數，同時避免把示意尺寸當作真實器材資料。",
-      "activity": "對自訂合成風速序列執行數值積分，進行步長收斂測試，再以含量測雜訊的模擬擺動資料估計週期並比較理論值。",
-      "challenge": "設計一個可區分風場不確定度與參數辨識誤差的分析流程，並提出一項模型簡化可能造成系統性偏差的檢驗方式。"
+      "level": "Graduate School",
+      "objective": "Can use nondimensional analysis, numerical methods, and system identification to plan safe educational research on passive buoyant vehicle concepts.",
+      "prerequisites": "Foundational ability in fluid mechanics, numerical ordinary differential equations, error analysis, and basic experimental design.",
+      "lesson": "Compare the dimensionless ratio of buoyancy to weight, ρ_air V/m, and scale ratios formed from wind speed, length, and gravity to determine the dominant regime and model similarity. Use numerical integration for time-varying wind fields, and examine how step size, initial conditions, and model formulation affect horizontal trajectories and oscillations. Use safe, non-operational tabletop models or synthetic data to identify parameters such as equivalent suspension length and damping, while avoiding treating schematic dimensions as data for real equipment.",
+      "activity": "Perform numerical integration for an arbitrary synthetic wind-speed sequence and conduct a step-size convergence test. Then use simulated oscillation data with measurement noise to estimate the period and compare it with the theoretical value.",
+      "challenge": "Design an analysis workflow that distinguishes wind-field uncertainty from parameter-identification error, and propose a test for detecting systematic bias that may result from a model simplification."
     },
     {
-      "level": "博士",
-      "objective": "能提出可驗證、具不確定度量化的研究問題，並評估簡化氣球載具模型在不同環境尺度下的效度。",
-      "prerequisites": "具備進階流體與力學建模、統計推論、實驗量測及科學研究倫理基礎；研究路徑可依專長調整。",
-      "lesson": "可延伸研究包括分層大氣下浮力密度變化、非定常風場與懸掛擺動的雙向耦合，或外形氣動係數在低速環境中的可辨識性。以可重現的桌上非運作實驗或合成資料建立假說，事先定義觀測量、對照模型及失效判準。透過參數後驗分布、敏感度分析與不確定度傳遞，檢驗結論是否依賴未驗證假設；研究應限於一般物理與歷史教育，不延伸為武器設計或操作。",
-      "activity": "撰寫一頁研究計畫，提出一個關於風場—懸掛耦合的可檢驗問題，設計安全量測方法，並規劃重複試驗、模型比較和不確定度報告。",
-      "challenge": "選擇一個研究方向，說明如何以獨立資料驗證模型、量化參數與量測誤差，並界定哪些結果只能支持一般物理推論而不能外推至歷史實物性能。"
+      "level": "Doctoral Level",
+      "objective": "Can formulate verifiable research questions with quantified uncertainty and assess the validity of simplified balloon-vehicle models at different environmental scales.",
+      "prerequisites": "Foundational knowledge of advanced fluid and mechanical modeling, statistical inference, experimental measurement, and research ethics; the research path can be adapted to individual areas of expertise.",
+      "lesson": "Possible extensions include changes in buoyant density in a stratified atmosphere, two-way coupling between unsteady wind fields and suspended motion, or the identifiability of aerodynamic coefficients for a given shape in low-speed environments. Formulate hypotheses using reproducible, non-operational benchtop experiments or synthetic data, and define the observables, comparison models, and failure criteria in advance. Use parameter posterior distributions, sensitivity analysis, and uncertainty propagation to test whether conclusions depend on unverified assumptions; the research should remain within general physics and history education and should not extend to weapon design or operation.",
+      "activity": "Write a one-page research proposal that poses a testable question about wind-field–suspension coupling, designs a safe measurement method, and plans for repeated trials, model comparison, and uncertainty reporting.",
+      "challenge": "Choose one research direction and explain how to validate the model using independent data, quantify parameter and measurement errors, and specify which results can support only general physical inferences and cannot be extrapolated to the performance of historical objects."
     }
   ]
 }
