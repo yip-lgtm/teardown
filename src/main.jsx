@@ -88,7 +88,18 @@ function MathCoursePanel({ course, topicId }) {
   </section>;
 }
 
+const navigationCopy = {
+  en: { simulator: '3D Simulator', index: 'Chapter Index', study: 'Study Path', source: 'Source Code', language: '繁中' },
+  zh: { simulator: '3D 模擬器', index: '課程目錄', study: '自學路徑', source: '原始碼', language: 'EN' },
+};
+
 function App() {
+  const [language, setLanguage] = useState(() => localStorage.getItem('teardown-language') === 'zh' ? 'zh' : 'en');
+  const copy = navigationCopy[language];
+  useEffect(() => {
+    document.documentElement.lang = language === 'zh' ? 'zh-Hant' : 'en';
+    localStorage.setItem('teardown-language', language);
+  }, [language]);
   const [query, setQuery] = useState('');
   const [chapterFilter, setChapterFilter] = useState(0);
   const [topicId, setTopicId] = useState(allTopics[0].id);
@@ -117,7 +128,7 @@ function App() {
   const copyInstall = async () => { try { await navigator.clipboard.writeText(install); setCopied(true); setTimeout(() => setCopied(false), 1800); } catch { document.querySelector('#install-cmd')?.select(); } };
   const copyPrompt = async () => { const prompt = `Create a disassemblable 3D mechanical simulator for “${topic.name}”. Explain ${topic.detail || 'its structure and operating principles'} and introduce the main components step by step.`; try { await navigator.clipboard.writeText(prompt); setCopied(true); setTimeout(() => setCopied(false), 1800); } catch {} };
   return <>
-    <header className="topbar"><a className="brand" href="#top"><span className="brand-icon"><i/><i/><i/></span><span>TEARDOWN<span className="brand-dot">.</span></span><span className="brand-sub">MECHANICAL ATLAS</span></a><nav className={menu ? 'nav open' : 'nav'}><a href="#simulator">3D Simulator</a><a href="#catalog">Chapter Index</a><a href="#study">Study Path</a><a className="github-link" href="https://github.com/yip-lgtm/teardown" target="_blank" rel="noreferrer">Source Code <ArrowUpRight size={14}/></a></nav><button className="menu-btn" onClick={()=>setMenu(!menu)} aria-label="Open navigation menu">{menu?<X/>:<Menu/>}</button></header>
+    <header className="topbar"><a className="brand" href="#top"><span className="brand-icon"><i/><i/><i/></span><span>TEARDOWN<span className="brand-dot">.</span></span><span className="brand-sub">MECHANICAL ATLAS</span></a><nav className={menu ? 'nav open' : 'nav'}><a href="#simulator">{copy.simulator}</a><a href="#catalog">{copy.index}</a><a href="#study">{copy.study}</a><a className="github-link" href="https://github.com/yip-lgtm/teardown" target="_blank" rel="noreferrer">{copy.source} <ArrowUpRight size={14}/></a></nav><button className="language-toggle" type="button" onClick={() => setLanguage(value => value === 'en' ? 'zh' : 'en')} aria-label={language === 'en' ? 'Switch interface to Traditional Chinese' : 'Switch interface to English'}>{copy.language}</button><button className="menu-btn" onClick={()=>setMenu(!menu)} aria-label="Open navigation menu">{menu?<X/>:<Menu/>}</button></header>
     <main id="top">
       <section className="learn-hero"><div className="learn-hero-copy"><div className="eyebrow"><span className="live-dot"/> OPEN MECHANICAL LEARNING ATLAS <span className="eyebrow-divider"/> 10 CHAPTERS</div><h1>Mechanical Engineering,<br/><span>Start by Taking It Apart.</span></h1><p>Choose a machine that interests you. Rotate it, take it apart, and trace its power path. From everyday devices to transportation, learn mechanical principles through dedicated 3D models and motion cycles.</p><div className="learn-hero-actions"><a className="btn-primary" href="#simulator">Open the 3D Simulator <ArrowRight size={16}/></a><a className="text-link" href="#catalog">Explore the 10-Chapter Index <ArrowDown size={15}/></a></div><div className="hero-chapter-count"><strong>10</strong><span>Chapters</span><b/><strong>151</strong><span>Lesson-Specific Model Specs</span><b/><strong>08</strong><span>Disassemblable Model Parts</span></div></div><div className="atlas-preview"><img src="/demos/bee.webp" alt="Interactive robotic bee mechanism demonstration"/><div className="preview-frame"><span>OPEN MECHANICAL ATLAS</span><span>FIG. 01 — HB-7 ROBOTIC BEE</span></div><div className="preview-callout">How does power<br/>reach the wings?</div></div><div className="learn-ticker"><span>OBSERVE&nbsp; / &nbsp;ROTATE&nbsp; / &nbsp;DISASSEMBLE&nbsp; / &nbsp;UNDERSTAND</span><span>OBSERVE&nbsp; / &nbsp;ROTATE&nbsp; / &nbsp;DISASSEMBLE&nbsp; / &nbsp;UNDERSTAND</span></div></section>
       <section className="simulator-section" id="simulator"><div className="section-wrap"><div className="section-kicker light"><span>01 / INTERACTIVE MODEL</span><span>Select a lesson to begin disassembly</span></div><div className="simulator-heading"><div><span className="chapter-label">CHAPTER {String(topic.chapter).padStart(2,'0')} / {chapter.title}</span><h2>{topic.name}</h2><p>{topic.detail || 'Mechanical structure and operating principles'}</p></div><button className="outline-button" onClick={copyPrompt}><Copy size={15}/>{copied?'Copied':'Copy Claude Prompt'}</button></div>
