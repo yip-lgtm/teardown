@@ -59,3 +59,6 @@
 .language-toggle{flex:none;border:1px solid #535648;background:#1a1d18;color:#c6fa65;padding:8px 11px;font:10px 'DM Mono',monospace;letter-spacing:.05em;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
 .language-toggle:hover,.language-toggle:focus-visible{background:#c6fa65;border-color:#c6fa65;color:#171911;outline:none}
 @media(max-width:620px){.language-toggle{margin-left:auto;margin-right:12px;padding:7px 9px}.menu-btn{flex:none}}
+
+/* Lesson-specific teardown detail card */
+.selected-part-note{margin:12px 0 0;padding:13px 15px;border:1px solid #566544;background:linear-gradient(135deg,#232a1d,#191d17);box-shadow:inset 3px 0 0 #c6fa65}.selected-part-note strong{display:block;color:#d9f4ad;font-size:12px;line-height:1.45}.selected-part-note p{margin:7px 0 0;color:#c4c9bb;font-size:10px;line-height:1.75}.part-chips button.selected{border-color:#c6fa65;background:#364329;color:#eff8df;box-shadow:0 0 0 1px #c6fa6540,inset 2px 0 0 #c6fa65}

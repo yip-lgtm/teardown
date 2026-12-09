@@ -80,9 +80,20 @@ function makeProfileObject(part, material) {
   if (part.geometry === 'sphere') {
     object = new THREE.Mesh(new THREE.SphereGeometry(.5, 32, 20), material);
     object.scale.set(...size);
-  } else if (part.geometry === 'torus' || part.geometry === 'belt') {
-    object = new THREE.Mesh(new THREE.TorusGeometry(.38, .12, 12, 48), material);
+  } else if (part.geometry === 'torus') {
+    object = new THREE.Mesh(new THREE.TorusGeometry(.38, .12, 16, 64), material);
     object.scale.set(size[0], size[1], size[2] / .24);
+  } else if (part.geometry === 'belt') {
+    object = new THREE.Group();
+    const loop = new THREE.Mesh(new THREE.TorusGeometry(.38, .105, 12, 64), material);
+    loop.scale.set(size[0], size[1], size[2] / .21); object.add(loop);
+    // Cleats make a belt or track read as a moving transmission surface.
+    for (let i = 0; i < 20; i++) {
+      const a = i * Math.PI * 2 / 20;
+      const cleat = box(.075, .035, .19, i % 2 ? DARK : STEEL);
+      cleat.position.set(Math.cos(a) * .38 * size[0], Math.sin(a) * .38 * size[1], 0);
+      cleat.rotation.z = a; cleat.scale.set(size[0], size[1], size[2] / .21); object.add(cleat);
+    }
   } else if (part.geometry === 'spring') {
     const points = [];
     for (let i = 0; i <= 120; i++) {
@@ -108,14 +119,30 @@ function makeProfileObject(part, material) {
     const axis = shortestAxis(size), radius = Math.max(...size.filter((_, index) => index !== axis)) * .43;
     object.add(cylinder(Math.min(size[axis] * .55, .18), size[axis], material, [0, 0, 0], 'y'));
     for (let i = 0; i < 3; i++) {
-      const blade = box(radius * 1.45, Math.max(.06, size[axis] * .28), Math.max(.05, radius * .2), material);
-      blade.position.x = radius * .52;
+      const shape = new THREE.Shape();
+      shape.moveTo(-.055, .08); shape.quadraticCurveTo(.12, radius * .25, .13, radius * .58);
+      shape.lineTo(.07, radius); shape.quadraticCurveTo(-.06, radius * .94, -.08, radius * .62);
+      shape.quadraticCurveTo(-.18, radius * .32, -.055, .08);
+      const blade = new THREE.Mesh(new THREE.ExtrudeGeometry(shape, { depth: Math.max(.035, size[axis] * .22), bevelEnabled: true, bevelSegments: 2, bevelSize: .018, bevelThickness: .012 }), material);
+      blade.position.z = -Math.max(.035, size[axis] * .11);
+      blade.rotation.x = Math.PI / 2;
       blade.rotation.y = i * Math.PI * 2 / 3;
       object.add(blade);
     }
     orientAlongAxis(object, axis);
     object.scale.set(size[0] / Math.max(...size), size[1] / Math.max(...size), size[2] / Math.max(...size));
-  } else if (part.geometry === 'hull' || part.geometry === 'capsule') {
+  } else if (part.geometry === 'hull') {
+    const axis = longestAxis(size);
+    const mappedScale = axis === 0 ? [size[1], size[0], size[2]] : axis === 2 ? [size[0], size[2], size[1]] : size;
+    const profile = [new THREE.Vector2(0, -.5), new THREE.Vector2(.18, -.46), new THREE.Vector2(.38, -.30), new THREE.Vector2(.48, -.12), new THREE.Vector2(.5, .12), new THREE.Vector2(.38, .32), new THREE.Vector2(.2, .46), new THREE.Vector2(0, .5)];
+    object = new THREE.Mesh(new THREE.LatheGeometry(profile, 32), material);
+    object.scale.set(...mappedScale); orientAlongAxis(object, axis);
+    const label = `${part.label || ''} ${part.id || ''}`.toLowerCase();
+    if (/submarine|ship|boat|hull|fuselage|aircraft|airship|capsule|vehicle/.test(label)) {
+      const deck = box(.72, .14, .56, BLUE, [0, .18, 0]);
+      object.add(deck);
+    }
+  } else if (part.geometry === 'capsule') {
     const axis = longestAxis(size);
     const mappedScale = axis === 0 ? [size[1], size[0], size[2]] : axis === 2 ? [size[0], size[2], size[1]] : size;
     object = new THREE.Mesh(new THREE.CapsuleGeometry(.32, .36, 5, 16), material);
@@ -152,19 +179,115 @@ function makeProfileObject(part, material) {
   return object;
 }
 
+// Add readable engineering details to every lesson-specific primitive.  The source
+// profiles remain the authority for dimensions, layout, color, labels and motion;
+// this renderer turns their schematic primitives into recognizable assemblies.
+function makeDetailedPart(part, material) {
+  const size = part.scale.map(value => Math.max(.04, Math.abs(value)));
+  const base = makeProfileObject(part, material);
+  const root = new THREE.Group();
+  root.add(base);
+  const detail = new THREE.Group();
+  root.add(detail);
+  const geometry = part.geometry;
+  const label = `${part.label || ''} ${part.id || ''} ${part.function || ''}`.toLowerCase();
+  const max = Math.max(...size), axis = longestAxis(size);
+  const boltRadius = Math.max(.018, Math.min(.055, max * .035));
+  const boltMaterial = GOLD;
+  const addBolt = (x, y, z) => {
+    const bolt = new THREE.Mesh(new THREE.CylinderGeometry(boltRadius, boltRadius, boltRadius * .55, 12), boltMaterial);
+    bolt.position.set(x, y, z); bolt.castShadow = true; detail.add(bolt);
+    const slot = box(boltRadius * 1.2, boltRadius * .12, boltRadius * .18, DARK, [x, y + boltRadius * .29, z]);
+    detail.add(slot);
+  };
+  const addRib = (x, y, z, w, h, d, color = STEEL) => detail.add(box(w, h, d, color, [x, y, z]));
+
+  if (geometry === 'box' || geometry === 'panel') {
+    // Panel seams, fasteners and edge rails make enclosures and structural plates legible.
+    const topY = size[1] / 2 + .004;
+    for (const x of [-1, 1]) for (const z of [-1, 1]) addBolt(x * size[0] * .42, topY, z * size[2] * .42);
+    if (size[0] > .38 && size[2] > .3) {
+      addRib(0, topY, 0, size[0] * .52, .012, .014, DARK);
+      if (/engine|motor|generator|pump|compressor|turbine|gearbox|transmission/.test(label)) {
+        const count = Math.min(9, Math.max(3, Math.floor(size[0] * 4)));
+        for (let i = 0; i < count; i++) {
+          const x = -size[0] * .34 + i * (size[0] * .68 / Math.max(1, count - 1));
+          addRib(x, 0, size[2] * .505, size[0] * .018, size[1] * .68, size[2] * .018, COPPER);
+        }
+      }
+    }
+  } else if (geometry === 'rod') {
+    // Hinge eyes and pin caps distinguish a linkage from a plain cylinder.
+    const start = [-size[0] / 2, 0, 0], end = [size[0] / 2, 0, 0];
+    const points = axis === 0 ? [start, end] : axis === 1 ? [[0, -size[1] / 2, 0], [0, size[1] / 2, 0]] : [[0, 0, -size[2] / 2], [0, 0, size[2] / 2]];
+    for (const p of points) {
+      const eye = new THREE.Mesh(new THREE.SphereGeometry(Math.max(.05, boltRadius * 2.3), 16, 12), COPPER);
+      eye.position.set(...p); detail.add(eye);
+      const pin = cylinder(boltRadius * 1.2, Math.max(.04, size[(axis + 1) % 3] * .34), GOLD, p, axis === 0 ? 'x' : axis === 1 ? 'y' : 'z');
+      detail.add(pin);
+    }
+  } else if (geometry === 'cylinder' || geometry === 'disc' || geometry === 'pipe') {
+    // Machined shoulders, bolted flanges and cooling fins read as real subassemblies.
+    const radius = Math.min(size[(axis + 1) % 3], size[(axis + 2) % 3]) * .48;
+    for (const side of [-1, 1]) {
+      const p = [0, 0, 0]; p[axis] = side * (size[axis] * .45);
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(Math.max(.025, radius * .91), Math.max(.012, radius * .06), 8, 32), GOLD);
+      ring.rotation[axis === 0 ? 'y' : axis === 1 ? 'x' : 'z'] = Math.PI / 2;
+      ring.position.set(...p); detail.add(ring);
+      if (geometry !== 'pipe') {
+        for (let i = 0; i < 6; i++) {
+          const a = i * Math.PI / 3, q = [...p];
+          q[(axis + 1) % 3] += Math.cos(a) * radius * .78;
+          q[(axis + 2) % 3] += Math.sin(a) * radius * .78;
+          addBolt(...q);
+        }
+      }
+    }
+    if (/motor|alternator|generator|compressor|pump|engine|turbine/.test(label) && radius > .12) {
+      const count = Math.min(12, Math.max(5, Math.floor(size[axis] * 5)));
+      for (let i = 0; i < count; i++) {
+        const p = [0, 0, 0]; p[axis] = (i / (count - 1) - .5) * size[axis] * .7;
+        const fin = new THREE.Mesh(new THREE.TorusGeometry(radius * 1.03, Math.max(.012, radius * .035), 6, 24), DARK);
+        fin.rotation[axis === 0 ? 'y' : axis === 1 ? 'x' : 'z'] = Math.PI / 2;
+        fin.position.set(...p); detail.add(fin);
+      }
+    }
+  } else if (geometry === 'wing') {
+    // Spars and ribs reveal an airfoil as a load-bearing structure, not a flat plank.
+    const span = axis === 0 ? size[0] : axis === 1 ? size[1] : size[2];
+    const ribCount = Math.min(14, Math.max(4, Math.floor(span * 3)));
+    for (let i = 0; i < ribCount; i++) {
+      const p = (i / Math.max(1, ribCount - 1) - .5) * span * .88;
+      const pos = axis === 0 ? [p, 0, 0] : axis === 1 ? [0, p, 0] : [0, 0, p];
+      detail.add(cylinder(.018, Math.max(.08, size[axis === 2 ? 0 : 2] * .45), GOLD, pos, axis === 2 ? 'x' : 'z'));
+    }
+    const spar = rodBetween(axis === 0 ? [-span * .42, 0, 0] : [0, 0, -span * .42], axis === 0 ? [span * .42, 0, 0] : [0, 0, span * .42], .025, BLUE);
+    detail.add(spar);
+  } else if (geometry === 'sphere') {
+    // Add a meridian band and attachment boss for bearings, weights and pressure vessels.
+    const r = Math.max(...size) * .49;
+    const band = new THREE.Mesh(new THREE.TorusGeometry(r, Math.max(.012, r * .035), 8, 32), GOLD);
+    band.rotation.x = Math.PI / 2; detail.add(band);
+    detail.add(cylinder(Math.max(.035, r * .16), Math.max(.06, r * .3), DARK, [0, r * .88, 0], 'y'));
+  }
+  root.traverse(child => { if (child.isMesh) { child.castShadow = true; child.receiveShadow = true; } });
+  return root;
+}
+
 function buildProfileAssembly(profile) {
   const assembly = new THREE.Group();
   let explosionProgress = 0;
   const parts = profile.parts.map(part => {
     const group = new THREE.Group();
     const material = new THREE.MeshStandardMaterial({ color: part.color || '#8c989f', metalness: .56, roughness: .35 });
-    group.add(makeProfileObject(part, material));
+    group.add(makeDetailedPart(part, material));
     const basePosition = new THREE.Vector3(...part.position);
     group.position.copy(basePosition);
     assembly.add(group);
     return {
       id: part.id,
       name: part.label,
+      description: part.function || '',
       group,
       basePosition,
       explodeOffset: new THREE.Vector3(...part.explodeOffset),
@@ -536,8 +659,28 @@ export default function MechanismViewer({ topic, profile, language = 'en' }) {
     });
   }, [explosion, topic.id]);
 
+  useEffect(() => {
+    if (!mechanics.current) return;
+    for (const part of mechanics.current.parts) {
+      const active = part.name === selectedPart;
+      part.group.traverse(child => {
+        if (!child.isMesh) return;
+        if (!child.userData.selectionMaterial) {
+          child.material = Array.isArray(child.material) ? child.material.map(m => m.clone()) : child.material.clone();
+          child.userData.selectionMaterial = true;
+        }
+        const materials = Array.isArray(child.material) ? child.material : [child.material];
+        for (const material of materials) {
+          if (material.emissive) material.emissive.set(active ? '#8acb4a' : '#000000');
+          if (material.emissiveIntensity !== undefined) material.emissiveIntensity = active ? .42 : 0;
+        }
+      });
+    }
+  }, [selectedPart, topic.id]);
+
   const activeStage = animationSteps[steamPhase];
   const activePartLabels = new Set((profile?.parts || []).filter(part => activeStage?.activeParts?.includes(part.id)).map(part => part.label));
+  const selectedProfilePart = (profile?.parts || []).find(part => part.label === selectedPart);
 
   return <div className="viewer-shell">
     <div className="viewer-topline"><span><i/> {zh ? '3D 機構模擬器' : '3D Mechanism Simulator'}</span><span>{zh ? '第' : 'Chapter '}{String(topic.chapter).padStart(2, '0')} / {String(topic.number).padStart(2, '0')}{zh ? ' 題' : ''}</span></div>
@@ -549,6 +692,7 @@ export default function MechanismViewer({ topic, profile, language = 'en' }) {
     </div>
     <div className="exploder-control"><div className="range-label"><label htmlFor="explosion">{zh ? '拆解程度' : 'Disassembly'}</label><span>{explosion}%</span></div><input id="explosion" type="range" min="0" max="100" value={explosion} onChange={e => setExplosion(Number(e.target.value))}/><div className="range-ends"><span>{zh ? '組裝' : 'Assembled'}</span><span>{zh ? '爆炸分解' : 'Exploded'}</span></div></div>
     <div className="viewer-part-list"><div className="parts-title"><Scan size={14}/> {zh ? '模型零件' : 'Model Components'} <span>{zh ? '點選零件' : 'Click to Select'}</span></div><div className="part-chips">{partNames.map(name => <button key={name} className={`${selectedPart === name ? 'selected ' : ''}${activePartLabels.has(name) ? 'stage-active' : ''}`} onClick={() => setSelectedPart(selectedPart === name ? '' : name)}>{selectedPart === name && <i/>}{name}</button>)}</div></div>
+    {selectedProfilePart?.function && <div className="selected-part-note"><strong>{selectedProfilePart.label}</strong><p>{selectedProfilePart.function}</p></div>}
     {activeStage && <div className="steam-cycle"><div className="steam-cycle-head"><span>{isSteam ? (zh ? '蒸汽動力循環' : 'Steam Power Cycle') : (zh ? '機構運動循環' : 'Mechanism Cycle')}</span><span>{zh ? '動畫步驟' : 'Animation Step'} {steamPhase + 1} / {animationSteps.length}</span></div><div className="steam-cycle-track">{animationSteps.map((step, index) => <button key={step.title} className={steamPhase === index ? 'active' : ''} onClick={() => setSteamPhase(index)}><i>{String(index + 1).padStart(2, '0')}</i><span>{step.title}</span></button>)}</div><p><b>{activeStage.title}:</b> {activeStage.explanation}</p></div>}
     <p className="viewer-disclaimer">{zh ? '教學示意模型；非實際比例，亦非製造用途或工程級物理分析資料。' : 'Illustrative teaching model; not to scale and not intended for manufacturing or engineering-grade physical analysis.'}</p>
   </div>;
