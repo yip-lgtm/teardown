@@ -12,3 +12,46 @@
 .part-chips button.stage-active{border-color:#c6fa65;background:#2c3422;color:#e7f3c9;box-shadow:inset 2px 0 0 #c6fa65}.steam-cycle-track button:hover{border-color:#99bc50;color:#e9e8e2}
 
 .math-course{margin-top:19px;padding-top:17px;border-top:1px solid #3a3e33}.math-course-title,.course-level-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.math-course-title>span:last-child,.course-level-heading>span:last-child{font:8px 'DM Mono',monospace;color:#929688}.course-loading{font-size:10px;color:#a9ac9f;line-height:1.8}.equation-list{display:grid;gap:8px;margin-top:12px}.equation-card{border:1px solid #3a3f34;background:#1f231c}.equation-card summary{display:flex;flex-direction:column;gap:7px;padding:10px;cursor:pointer;list-style:none}.equation-card summary::-webkit-details-marker{display:none}.equation-card summary span{font-size:10px;color:#dfe2d5}.equation-card summary code{color:#c6fa65;font:12px 'DM Mono',monospace;white-space:normal;overflow-wrap:anywhere}.equation-body{padding:0 10px 11px}.equation-assumptions{margin:0 0 8px;color:#aeb1a4;font-size:9px;line-height:1.7}.equation-vars{display:grid;gap:4px;margin:0}.equation-vars>div{display:grid;grid-template-columns:44px 1fr;gap:5px}.equation-vars dt{color:#d1e59b;font:9px 'DM Mono',monospace}.equation-vars dd{margin:0;color:#bdc0b4;font-size:8px;line-height:1.6}.equation-vars i{color:#888c7f;font-style:normal}.worked-example{margin-top:10px;padding:9px;background:#191c17;border-left:2px solid #8ca953}.worked-example>b{font-size:9px;color:#c6fa65}.worked-example p,.worked-example li{font-size:8px;line-height:1.7;color:#c2c5b9}.worked-example p{margin:6px 0}.worked-example ol{margin:4px 0;padding-left:18px}.worked-example strong{font-size:8px;line-height:1.7;color:#e5e8dc}.course-levels{margin-top:16px}.course-level-heading{margin-bottom:9px}.level-tabs{display:flex;flex-wrap:wrap;gap:5px}.level-tabs button{border:1px solid #454a3d;background:#22261f;color:#adb0a3;padding:6px 7px;font-size:8px;cursor:pointer}.level-tabs button.active{background:#c6fa65;border-color:#c6fa65;color:#171911}.level-card{margin-top:9px;padding:11px;background:#22261f;border:1px solid #3c4135}.level-card h4{margin:0 0 8px;color:#e4e6db;font-size:10px;line-height:1.6}.level-card p{margin:6px 0;color:#b9bcb0;font-size:9px;line-height:1.8}.level-card p b{color:#d0e49d}.course-note{margin:9px 0 0;color:#797d71;font-size:8px;line-height:1.8}
+
+/* Expanded lesson notes: give the learning content room to breathe. */
+.simulator-grid{grid-template-columns:minmax(0,1fr);align-items:start}
+.lesson-panel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 26px;padding:26px 28px}
+.lesson-top,.lesson-source,.concept-pills,.math-course{grid-column:1/-1}
+.lesson-top{padding-bottom:20px;font-size:13px}
+.lesson-top span:last-child{font-size:10px}
+.lesson-block{padding:22px 0;align-self:start}
+.lesson-index{font-size:10px;letter-spacing:.12em}
+.lesson-block>p{font-size:14px;line-height:1.9;margin-top:12px}
+.power-flow{gap:7px;margin-top:13px}
+.power-flow span{padding:10px 12px;font-size:12px;line-height:1.65}
+.power-flow i{font-size:12px}
+.concept-pills{gap:8px;margin:5px 0 18px}
+.concept-pills span{padding:7px 10px;font-size:10px}
+.lesson-source{padding-top:17px;font-size:10px;line-height:1.8}
+.math-course{margin-top:24px;padding-top:22px}
+.math-course-title>span:first-child{font-size:11px}
+.math-course-title>span:last-child,.course-level-heading>span:last-child{font-size:10px}
+.equation-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.equation-card summary{gap:9px;padding:14px}
+.equation-card summary span{font-size:13px;line-height:1.55}
+.equation-card summary code{font-size:15px;line-height:1.6}
+.equation-body{padding:0 14px 15px}
+.equation-assumptions{font-size:12px;line-height:1.8}
+.equation-vars{gap:7px}
+.equation-vars>div{grid-template-columns:58px 1fr;gap:9px}
+.equation-vars dt{font-size:12px}
+.equation-vars dd{font-size:11px;line-height:1.7}
+.worked-example{margin-top:13px;padding:12px}
+.worked-example>b{font-size:11px}
+.worked-example p,.worked-example li,.worked-example strong{font-size:11px;line-height:1.8}
+.course-levels{margin-top:22px}
+.course-level-heading{margin-bottom:12px}
+.course-level-heading .lesson-index{font-size:10px}
+.level-tabs{gap:7px}
+.level-tabs button{padding:8px 10px;font-size:10px}
+.level-card{padding:16px;margin-top:12px}
+.level-card h4{font-size:13px;margin-bottom:10px}
+.level-card p{font-size:12px;line-height:1.85}
+.course-note{font-size:10px;line-height:1.8}
+@media(max-width:850px){.lesson-panel{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;padding:22px}.equation-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.lesson-panel{grid-template-columns:1fr;gap:0;padding:18px}.lesson-top,.lesson-source,.concept-pills,.math-course{grid-column:1}.lesson-top{font-size:11px;padding-bottom:15px}.lesson-block{padding:17px 0}.lesson-block>p{font-size:12px}.power-flow span{font-size:10px;padding:8px 10px}.concept-pills{margin-top:4px}.concept-pills span{font-size:9px}.lesson-source{font-size:9px}.math-course{margin-top:19px;padding-top:17px}.equation-list{grid-template-columns:1fr;gap:9px}.equation-card summary{padding:11px}.equation-card summary span{font-size:11px}.equation-card summary code{font-size:13px}.equation-assumptions{font-size:10px}.equation-vars dt{font-size:10px}.equation-vars dd{font-size:9px}.worked-example p,.worked-example li,.worked-example strong{font-size:9px}.level-card h4{font-size:11px}.level-card p{font-size:10px}}
