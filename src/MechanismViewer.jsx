@@ -440,7 +440,8 @@ function buildAssembly(topic, profile) {
   return { assembly, parts, moving, kind };
 }
 
-export default function MechanismViewer({ topic, profile }) {
+export default function MechanismViewer({ topic, profile, language = 'en' }) {
+  const zh = language === 'zh';
   const host = useRef(null);
   const mechanics = useRef(null);
   const runningRef = useRef(true);
@@ -459,7 +460,7 @@ export default function MechanismViewer({ topic, profile }) {
   ];
 
   useEffect(() => { runningRef.current = running; }, [running]);
-  const animationSteps = isSteam
+  const animationSteps = isSteam && !zh
     ? steamSteps.map(([title, explanation]) => ({ title, explanation, activeParts: [] }))
     : (profile?.animationStages || []);
   useEffect(() => {
@@ -539,16 +540,16 @@ export default function MechanismViewer({ topic, profile }) {
   const activePartLabels = new Set((profile?.parts || []).filter(part => activeStage?.activeParts?.includes(part.id)).map(part => part.label));
 
   return <div className="viewer-shell">
-    <div className="viewer-topline"><span><i/> 3D Mechanism Simulator</span><span>Chapter {String(topic.chapter).padStart(2, '0')} / {String(topic.number).padStart(2, '0')}</span></div>
+    <div className="viewer-topline"><span><i/> {zh ? '3D 機構模擬器' : '3D Mechanism Simulator'}</span><span>{zh ? '第' : 'Chapter '}{String(topic.chapter).padStart(2, '0')} / {String(topic.number).padStart(2, '0')}{zh ? ' 題' : ''}</span></div>
     <div className="viewer-stage" ref={host}>
-      <div className="viewer-hud top-left">Conceptual Mechanical Model <b>·</b> Rotate / Zoom</div>
-      <div className="viewer-hud top-right">X&nbsp; {explosion.toString().padStart(3, '0')}% Disassembled</div>
-      <div className="viewer-hud bottom-left"><span className="hud-dot"/> {running ? 'Animation Playing' : 'Animation Paused'}</div>
-      <div className="viewer-tools"><button aria-label="Toggle Animation" onClick={() => setRunning(!running)}>{running ? <Pause size={15}/> : <Play size={15}/>}</button><button aria-label="Reset View" onClick={() => setResetView(value => value + 1)}><RotateCcw size={15}/></button><span><ZoomIn size={14}/> Scroll to Zoom</span></div>
+      <div className="viewer-hud top-left">{zh ? '概念機械模型 · 旋轉／縮放' : 'Conceptual Mechanical Model · Rotate / Zoom'}</div>
+      <div className="viewer-hud top-right">X&nbsp; {explosion.toString().padStart(3, '0')}% {zh ? '已拆解' : 'Disassembled'}</div>
+      <div className="viewer-hud bottom-left"><span className="hud-dot"/> {running ? (zh ? '動畫播放中' : 'Animation Playing') : (zh ? '動畫已暫停' : 'Animation Paused')}</div>
+      <div className="viewer-tools"><button aria-label={zh ? '切換動畫' : 'Toggle Animation'} onClick={() => setRunning(!running)}>{running ? <Pause size={15}/> : <Play size={15}/>}</button><button aria-label={zh ? '重設視角' : 'Reset View'} onClick={() => setResetView(value => value + 1)}><RotateCcw size={15}/></button><span><ZoomIn size={14}/> {zh ? '捲動縮放' : 'Scroll to Zoom'}</span></div>
     </div>
-    <div className="exploder-control"><div className="range-label"><label htmlFor="explosion">Disassembly</label><span>{explosion}%</span></div><input id="explosion" type="range" min="0" max="100" value={explosion} onChange={e => setExplosion(Number(e.target.value))}/><div className="range-ends"><span>Assembled</span><span>Exploded</span></div></div>
-    <div className="viewer-part-list"><div className="parts-title"><Scan size={14}/> Model Components <span>Click to Select</span></div><div className="part-chips">{partNames.map(name => <button key={name} className={`${selectedPart === name ? 'selected ' : ''}${activePartLabels.has(name) ? 'stage-active' : ''}`} onClick={() => setSelectedPart(selectedPart === name ? '' : name)}>{selectedPart === name && <i/>}{name}</button>)}</div></div>
-    {activeStage && <div className="steam-cycle"><div className="steam-cycle-head"><span>{isSteam ? 'Steam Power Cycle' : 'Mechanism Cycle'}</span><span>Animation Step {steamPhase + 1} / {animationSteps.length}</span></div><div className="steam-cycle-track">{animationSteps.map((step, index) => <button key={step.title} className={steamPhase === index ? 'active' : ''} onClick={() => setSteamPhase(index)}><i>{String(index + 1).padStart(2, '0')}</i><span>{step.title}</span></button>)}</div><p><b>{activeStage.title}:</b> {activeStage.explanation}</p></div>}
-    <p className="viewer-disclaimer">Illustrative teaching model; not to scale and not intended for manufacturing or engineering-grade physical analysis.</p>
+    <div className="exploder-control"><div className="range-label"><label htmlFor="explosion">{zh ? '拆解程度' : 'Disassembly'}</label><span>{explosion}%</span></div><input id="explosion" type="range" min="0" max="100" value={explosion} onChange={e => setExplosion(Number(e.target.value))}/><div className="range-ends"><span>{zh ? '組裝' : 'Assembled'}</span><span>{zh ? '爆炸分解' : 'Exploded'}</span></div></div>
+    <div className="viewer-part-list"><div className="parts-title"><Scan size={14}/> {zh ? '模型零件' : 'Model Components'} <span>{zh ? '點選零件' : 'Click to Select'}</span></div><div className="part-chips">{partNames.map(name => <button key={name} className={`${selectedPart === name ? 'selected ' : ''}${activePartLabels.has(name) ? 'stage-active' : ''}`} onClick={() => setSelectedPart(selectedPart === name ? '' : name)}>{selectedPart === name && <i/>}{name}</button>)}</div></div>
+    {activeStage && <div className="steam-cycle"><div className="steam-cycle-head"><span>{isSteam ? (zh ? '蒸汽動力循環' : 'Steam Power Cycle') : (zh ? '機構運動循環' : 'Mechanism Cycle')}</span><span>{zh ? '動畫步驟' : 'Animation Step'} {steamPhase + 1} / {animationSteps.length}</span></div><div className="steam-cycle-track">{animationSteps.map((step, index) => <button key={step.title} className={steamPhase === index ? 'active' : ''} onClick={() => setSteamPhase(index)}><i>{String(index + 1).padStart(2, '0')}</i><span>{step.title}</span></button>)}</div><p><b>{activeStage.title}:</b> {activeStage.explanation}</p></div>}
+    <p className="viewer-disclaimer">{zh ? '教學示意模型；非實際比例，亦非製造用途或工程級物理分析資料。' : 'Illustrative teaching model; not to scale and not intended for manufacturing or engineering-grade physical analysis.'}</p>
   </div>;
 }
