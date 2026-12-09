@@ -10,6 +10,7 @@ const LIME = mat('#c6fa65', .45, .3);
 const COPPER = mat('#c4773d', .66, .3);
 const BLUE = mat('#4376a5', .58, .3);
 const GOLD = mat('#d7a952', .65, .24);
+const SHARED_MATERIALS = new Set([STEEL, DARK, LIME, COPPER, BLUE, GOLD]);
 
 function box(w, h, d, material, position = [0, 0, 0]) {
   const mesh = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), material);
@@ -327,9 +328,18 @@ function buildProfileAssembly(profile) {
 function buildSteamLocomotive() {
   const assembly = new THREE.Group();
   const parts = [];
+  const specIds = {
+    'Chassis and Track': 'chassis',
+    'Boiler and Steam Dome': 'boiler',
+    'Smokebox and Chimney': 'smokestack',
+    'Firebox and Combustion Chamber': 'firebox',
+    'Steam Cylinders and Piston Rods': 'cylinder',
+    'Driving Wheels, Axles, and Coupling Rods': 'driveWheel',
+    'Dual-Sided Piston Sliders': 'pistonRod',
+  };
   const addPart = (name, group, axis, distance) => {
     assembly.add(group);
-    parts.push({ name, group, axis: axis.clone().normalize(), distance });
+    parts.push({ id: specIds[name], name, group, axis: axis.clone().normalize(), distance });
   };
 
   const chassis = new THREE.Group();
@@ -629,8 +639,42 @@ export default function MechanismViewer({ topic, profile, language = 'en' }) {
     const built = buildAssembly(topic, profile);
     const { assembly, parts, moving, update } = built;
     setPartNames(parts.map(part => part.name));
-    mechanics.current = { parts, moving, update, setExplosion: built.setExplosion };
+    mechanics.current = { parts, moving, update, selectionOriginals: new Set(), setExplosion: built.setExplosion };
     scene.add(assembly);
+    parts.forEach(part => part.group.traverse(child => {
+      if (child.isMesh) child.userData.partName = part.name;
+    }));
+    const raycaster = new THREE.Raycaster();
+    const pointer = new THREE.Vector2();
+    let pointerStart = null;
+    const updatePointer = event => {
+      const rect = renderer.domElement.getBoundingClientRect();
+      pointer.set(((event.clientX - rect.left) / rect.width) * 2 - 1, -((event.clientY - rect.top) / rect.height) * 2 + 1);
+      raycaster.setFromCamera(pointer, camera);
+    };
+    const onPointerDown = event => {
+      if (event.button !== 0) return;
+      pointerStart = { x: event.clientX, y: event.clientY, pointerId: event.pointerId };
+    };
+    const onPointerUp = event => {
+      if (!pointerStart || pointerStart.pointerId !== event.pointerId) return;
+      const distance = Math.hypot(event.clientX - pointerStart.x, event.clientY - pointerStart.y);
+      pointerStart = null;
+      if (distance > 7) return;
+      updatePointer(event);
+      const hit = raycaster.intersectObject(assembly, true).find(item => item.object.userData.partName);
+      if (hit) setSelectedPart(hit.object.userData.partName);
+    };
+    const onPointerMove = event => {
+      if (pointerStart) return;
+      updatePointer(event);
+      const hit = raycaster.intersectObject(assembly, true).some(item => item.object.userData.partName);
+      renderer.domElement.style.cursor = hit ? 'pointer' : 'grab';
+    };
+    renderer.domElement.style.cursor = 'grab';
+    renderer.domElement.addEventListener('pointerdown', onPointerDown);
+    renderer.domElement.addEventListener('pointerup', onPointerUp);
+    renderer.domElement.addEventListener('pointermove', onPointerMove);
     let frame;
     const clock = new THREE.Clock();
     const animate = () => {
@@ -652,7 +696,7 @@ export default function MechanismViewer({ topic, profile, language = 'en' }) {
     animate();
     const resize = () => { if (!root.clientWidth || !root.clientHeight) return; camera.aspect = root.clientWidth / root.clientHeight; camera.updateProjectionMatrix(); renderer.setSize(root.clientWidth, root.clientHeight); };
     const observer = new ResizeObserver(resize); observer.observe(root);
-    return () => { cancelAnimationFrame(frame); observer.disconnect(); controls.dispose(); renderer.dispose(); if (renderer.domElement.parentNode === root) root.removeChild(renderer.domElement); scene.traverse(obj => { if (obj.isMesh) { obj.geometry.dispose(); if (Array.isArray(obj.material)) obj.material.forEach(m => m.dispose()); else obj.material.dispose(); } }); mechanics.current = null; };
+    return () => { cancelAnimationFrame(frame); observer.disconnect(); renderer.domElement.removeEventListener('pointerdown', onPointerDown); renderer.domElement.removeEventListener('pointerup', onPointerUp); renderer.domElement.removeEventListener('pointermove', onPointerMove); controls.dispose(); renderer.dispose(); if (renderer.domElement.parentNode === root) root.removeChild(renderer.domElement); scene.traverse(obj => { if (obj.isMesh) { obj.geometry.dispose(); if (Array.isArray(obj.material)) obj.material.forEach(m => m.dispose()); else obj.material.dispose(); } }); mechanics.current?.selectionOriginals?.forEach(material => material.dispose()); mechanics.current = null; };
   }, [topic.id, resetView, profile]);
 
   useEffect(() => {
@@ -677,6 +721,8 @@ export default function MechanismViewer({ topic, profile, language = 'en' }) {
       part.group.traverse(child => {
         if (!child.isMesh) return;
         if (!child.userData.selectionMaterial) {
+          const originalMaterials = Array.isArray(child.material) ? child.material : [child.material];
+          originalMaterials.forEach(material => { if (!SHARED_MATERIALS.has(material)) mechanics.current.selectionOriginals.add(material); });
           child.material = Array.isArray(child.material) ? child.material.map(m => m.clone()) : child.material.clone();
           child.userData.selectionMaterial = true;
         }
@@ -715,12 +761,29 @@ export default function MechanismViewer({ topic, profile, language = 'en' }) {
 
   const activeStage = animationSteps[steamPhase];
   const activePartLabels = new Set((profile?.parts || []).filter(part => activeStage?.activeParts?.includes(part.id)).map(part => part.label));
-  const selectedProfilePart = (profile?.parts || []).find(part => part.label === selectedPart);
+  const selectedRuntimePart = mechanics.current?.parts.find(part => part.name === selectedPart);
+  const selectedProfilePart = (profile?.parts || []).find(part => part.label === selectedPart || part.id === selectedRuntimePart?.id);
+  const selectedMotionPlans = selectedProfilePart ? (profile?.motionPlans || []).filter(motion => motion.partId === selectedProfilePart.id) : [];
+  let renderedBounds = null;
+  if (selectedRuntimePart?.group && !selectedProfilePart) {
+    selectedRuntimePart.group.updateWorldMatrix(true, true);
+    const bounds = new THREE.Box3().setFromObject(selectedRuntimePart.group);
+    renderedBounds = { size: bounds.getSize(new THREE.Vector3()).toArray(), center: bounds.getCenter(new THREE.Vector3()).toArray() };
+  }
+  const vectorText = values => Array.isArray(values) ? values.map(value => Number(value).toFixed(2)).join(' / ') : '—';
+  const geometryLabels = {
+    box: zh ? '箱體' : 'Box', panel: zh ? '板件' : 'Panel', cylinder: zh ? '圓柱' : 'Cylinder', rod: zh ? '桿件' : 'Rod',
+    pipe: zh ? '管件' : 'Pipe', sphere: zh ? '球體' : 'Sphere', disc: zh ? '圓盤' : 'Disc', gear: zh ? '齒輪' : 'Gear',
+    spring: zh ? '彈簧' : 'Spring', belt: zh ? '皮帶／履帶' : 'Belt / Track', wing: zh ? '翼面' : 'Wing', propeller: zh ? '螺旋槳' : 'Propeller',
+    hull: zh ? '船體／外殼' : 'Hull / Shell', capsule: zh ? '膠囊體' : 'Capsule', torus: zh ? '環形體' : 'Torus', cone: zh ? '圓錐' : 'Cone',
+  };
+  const motionLabels = { rotate: zh ? '旋轉' : 'Rotate', swing: zh ? '擺動' : 'Swing', flow: zh ? '流動' : 'Flow', oscillate: zh ? '往復振盪' : 'Oscillate', translate: zh ? '平移' : 'Translate', pulse: zh ? '脈動' : 'Pulse', inflate: zh ? '膨脹' : 'Inflate' };
+  const selectedColor = selectedProfilePart?.color;
 
   return <div className="viewer-shell">
     <div className="viewer-topline"><span><i/> {zh ? '3D 機構模擬器' : '3D Mechanism Simulator'}</span><span>{zh ? '第' : 'Chapter '}{String(topic.chapter).padStart(2, '0')} / {String(topic.number).padStart(2, '0')}{zh ? ' 題' : ''}</span></div>
     <div className="viewer-stage" ref={host}>
-      <div className="viewer-hud top-left">{zh ? '概念機械模型 · 旋轉／縮放' : 'Conceptual Mechanical Model · Rotate / Zoom'}</div>
+      <div className="viewer-hud top-left">{zh ? '點擊零件查看規格 · 拖曳旋轉／縮放' : 'Click a part for specs · Drag to rotate / zoom'}</div>
       <div className="viewer-hud top-right">X&nbsp; {explosion.toString().padStart(3, '0')}% {zh ? '已拆解' : 'Disassembled'}</div>
       <div className="viewer-hud bottom-left"><span className="hud-dot"/> {running ? (zh ? '動畫播放中' : 'Animation Playing') : (zh ? '動畫已暫停' : 'Animation Paused')}</div>
       <div className="viewer-tools"><button aria-label={zh ? '切換動畫' : 'Toggle Animation'} onClick={() => setRunning(!running)}>{running ? <Pause size={15}/> : <Play size={15}/>}</button><button aria-label={zh ? '重設視角' : 'Reset View'} onClick={() => setResetView(value => value + 1)}><RotateCcw size={15}/></button><span><ZoomIn size={14}/> {zh ? '捲動縮放' : 'Scroll to Zoom'}</span></div>
@@ -728,7 +791,19 @@ export default function MechanismViewer({ topic, profile, language = 'en' }) {
     <div className="exploder-control"><div className="range-label"><label htmlFor="explosion">{zh ? '拆解程度' : 'Disassembly'}</label><span>{explosion}%</span></div><input id="explosion" type="range" min="0" max="100" value={explosion} onChange={e => setExplosion(Number(e.target.value))}/><div className="range-ends"><span>{zh ? '組裝' : 'Assembled'}</span><span>{zh ? '爆炸分解' : 'Exploded'}</span></div></div>
     <div className="viewer-material-controls"><div className="material-picker"><span className="visual-control-label"><Layers size={14}/>{zh ? '表面材質' : 'Surface Finish'}</span><div className="material-options"><button className={materialMode === 'factory' ? 'active' : ''} onClick={() => setMaterialMode('factory')}>{zh ? '原色' : 'Factory'}</button><button className={materialMode === 'alloy' ? 'active' : ''} onClick={() => setMaterialMode('alloy')}>{zh ? '金屬' : 'Alloy'}</button><button className={materialMode === 'xray' ? 'active' : ''} onClick={() => setMaterialMode('xray')}>{zh ? '透視' : 'X-Ray'}</button></div></div><label className="light-control"><span className="visual-control-label"><Sun size={14}/>{zh ? '動態光照' : 'Light Sweep'} <b>{lightIntensity}%</b></span><input aria-label={zh ? '動態光照強度' : 'Dynamic light intensity'} type="range" min="0" max="140" value={lightIntensity} onChange={e => setLightIntensity(Number(e.target.value))}/></label></div>
     <div className="viewer-part-list"><div className="parts-title"><Scan size={14}/> {zh ? '模型零件' : 'Model Components'} <span>{zh ? '點選零件' : 'Click to Select'}</span></div><div className="part-chips">{partNames.map(name => <button key={name} className={`${selectedPart === name ? 'selected ' : ''}${activePartLabels.has(name) ? 'stage-active' : ''}`} onClick={() => setSelectedPart(selectedPart === name ? '' : name)}>{selectedPart === name && <i/>}{name}</button>)}</div></div>
-    {selectedProfilePart?.function && <div className="selected-part-note"><strong>{selectedProfilePart.label}</strong><p>{selectedProfilePart.function}</p></div>}
+    {selectedPart && <section className="selected-part-note" aria-live="polite">
+      <div className="selected-part-heading"><strong>{selectedPart}</strong><span>{zh ? '零件規格' : 'PART SPECIFICATION'}</span></div>
+      <p>{selectedProfilePart?.function || (zh ? '自訂教學組件；其畫面量測值為模型示意資訊。' : 'Custom teaching assembly component; rendered measurements are illustrative model data.')}</p>
+      <div className="part-spec-grid">
+        <div><span>{zh ? '幾何' : 'Geometry'}</span><b>{selectedProfilePart ? (geometryLabels[selectedProfilePart.geometry] || selectedProfilePart.geometry) : (zh ? '自訂組件' : 'Custom assembly')}</b></div>
+        <div><span>{zh ? '相對尺寸 X / Y / Z' : 'Relative size X / Y / Z'}</span><b>{vectorText(selectedProfilePart?.scale || renderedBounds?.size)}</b></div>
+        <div><span>{zh ? '模型位置 X / Y / Z' : 'Model position X / Y / Z'}</span><b>{vectorText(selectedProfilePart?.position || renderedBounds?.center)}</b></div>
+        <div><span>{zh ? '拆解位移 X / Y / Z' : 'Exploded offset X / Y / Z'}</span><b>{vectorText(selectedProfilePart?.explodeOffset || (selectedRuntimePart?.axis ? selectedRuntimePart.axis.clone().multiplyScalar(selectedRuntimePart.distance).toArray() : null))}</b></div>
+        <div className="part-spec-color"><span>{zh ? '規格色碼' : 'Profile color'}</span><b>{selectedColor ? <><i style={{ backgroundColor: selectedColor }}/> {selectedColor.toUpperCase()}</> : '—'}</b></div>
+      </div>
+      {selectedMotionPlans.length > 0 && <div className="part-motion-specs"><b>{zh ? '運動參數（教學動畫）' : 'Motion parameters (teaching animation)'}</b>{selectedMotionPlans.map((motion, index) => <p key={`${motion.partId}-${index}`}><span>{motionLabels[motion.mode] || motion.mode}</span><span>{zh ? '軸' : 'Axis'} {vectorText(motion.axis)}</span><span>{zh ? '振幅係數' : 'Amplitude'} {Number(motion.amplitude).toFixed(2)}</span><span>{zh ? '速率係數' : 'Rate'} {Number(motion.rate).toFixed(2)}</span></p>)}</div>}
+      <small>{zh ? '所有向量、尺寸及動畫參數皆為相對教學模型單位，不是實物尺寸、材料規格或製造公差。' : 'Vectors, sizes and animation parameters use relative teaching-model units; they are not real-world dimensions, material specifications or manufacturing tolerances.'}</small>
+    </section>}
     {activeStage && <div className="steam-cycle"><div className="steam-cycle-head"><span>{isSteam ? (zh ? '蒸汽動力循環' : 'Steam Power Cycle') : (zh ? '機構運動循環' : 'Mechanism Cycle')}</span><span>{zh ? '動畫步驟' : 'Animation Step'} {steamPhase + 1} / {animationSteps.length}</span></div><div className="steam-cycle-track">{animationSteps.map((step, index) => <button key={step.title} className={steamPhase === index ? 'active' : ''} onClick={() => setSteamPhase(index)}><i>{String(index + 1).padStart(2, '0')}</i><span>{step.title}</span></button>)}</div><p><b>{activeStage.title}:</b> {activeStage.explanation}</p></div>}
     <p className="viewer-disclaimer">{zh ? '教學示意模型；非實際比例，亦非製造用途或工程級物理分析資料。' : 'Illustrative teaching model; not to scale and not intended for manufacturing or engineering-grade physical analysis.'}</p>
   </div>;
