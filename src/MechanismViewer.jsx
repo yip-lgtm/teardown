@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { Pause, Play, RotateCcw, Scan, ZoomIn } from 'lucide-react';
+import { Pause, Play, RotateCcw, Scan, ZoomIn, Sun, Layers } from 'lucide-react';
 
 const mat = (color, metalness = .72, roughness = .3) => new THREE.MeshStandardMaterial({ color, metalness, roughness });
 const STEEL = mat('#97a4ad');
@@ -572,8 +572,11 @@ export default function MechanismViewer({ topic, profile, language = 'en' }) {
   const [running, setRunning] = useState(true);
   const [resetView, setResetView] = useState(0);
   const [selectedPart, setSelectedPart] = useState('');
+  const [materialMode, setMaterialMode] = useState('factory');
+  const [lightIntensity, setLightIntensity] = useState(82);
   const [steamPhase, setSteamPhase] = useState(0);
   const [partNames, setPartNames] = useState([]);
+  const lightIntensityRef = useRef(lightIntensity);
   const isSteam = topic.chapter === 1 && topic.id === '1-1';
   const steamSteps = [
     ['Combustion and Heating', 'Fuel burns in the firebox, transferring heat to the water in the boiler.'],
@@ -583,6 +586,7 @@ export default function MechanismViewer({ topic, profile, language = 'en' }) {
   ];
 
   useEffect(() => { runningRef.current = running; }, [running]);
+  useEffect(() => { lightIntensityRef.current = lightIntensity / 100; }, [lightIntensity]);
   const animationSteps = isSteam && !zh
     ? steamSteps.map(([title, explanation]) => ({ title, explanation, activeParts: [] }))
     : (profile?.animationStages || []);
@@ -617,6 +621,8 @@ export default function MechanismViewer({ topic, profile, language = 'en' }) {
     scene.add(new THREE.HemisphereLight('#c6d4de', '#32332b', 2.1));
     const key = new THREE.DirectionalLight('#fff5df', 3.1); key.position.set(4, 8, 5); key.castShadow = true; scene.add(key);
     const rim = new THREE.PointLight('#b9fa62', 45, 15); rim.position.set(-4, 2.4, -2.5); scene.add(rim);
+    const sweepLight = new THREE.PointLight('#b9fa62', 18, 13, 1.7); sweepLight.position.set(4, 2.5, 0); scene.add(sweepLight);
+    const coolLight = new THREE.PointLight('#61c9f2', 12, 11, 1.8); coolLight.position.set(-3, 1.8, 0); scene.add(coolLight);
     const grid = new THREE.GridHelper(20, 40, '#48513c', '#252a22'); grid.position.y = -1.08; scene.add(grid);
     const floor = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), mat('#151813', .18, .86));
     floor.rotation.x = -Math.PI / 2; floor.position.y = -1.1; floor.receiveShadow = true; scene.add(floor);
@@ -630,6 +636,11 @@ export default function MechanismViewer({ topic, profile, language = 'en' }) {
     const animate = () => {
       frame = requestAnimationFrame(animate);
       const delta = Math.min(clock.getDelta(), .05);
+      const lightTime = clock.elapsedTime, intensity = lightIntensityRef.current;
+      sweepLight.position.set(Math.cos(lightTime * .55) * 4.2, 1.7 + Math.sin(lightTime * .8) * .65, Math.sin(lightTime * .55) * 3.6);
+      sweepLight.intensity = 18 * intensity * (.72 + .28 * Math.sin(lightTime * 1.4));
+      coolLight.position.set(Math.cos(-lightTime * .34 + 2) * 3.8, 2.8 + Math.cos(lightTime * .6) * .45, Math.sin(-lightTime * .34 + 2) * 3.4);
+      coolLight.intensity = 12 * intensity * (.78 + .22 * Math.cos(lightTime * 1.1));
       if (runningRef.current) {
         moving.forEach((piece, i) => { piece.rotation.y += delta * (i % 2 ? -1 : 1) * .68; });
         if (update) update(clock.elapsedTime);
@@ -678,6 +689,30 @@ export default function MechanismViewer({ topic, profile, language = 'en' }) {
     }
   }, [selectedPart, topic.id]);
 
+  useEffect(() => {
+    if (!mechanics.current) return;
+    const accent = new THREE.Color('#62bfe8');
+    for (const part of mechanics.current.parts) part.group.traverse(child => {
+      if (!child.isMesh) return;
+      const materials = Array.isArray(child.material) ? child.material : [child.material];
+      for (const material of materials) {
+        if (!material.userData.baseSurface) material.userData.baseSurface = {
+          color: material.color?.clone(), metalness: material.metalness, roughness: material.roughness,
+          opacity: material.opacity, transparent: material.transparent, depthWrite: material.depthWrite,
+          clearcoat: material.clearcoat, side: material.side,
+        };
+        const base = material.userData.baseSurface;
+        if (material.color && base.color) material.color.copy(base.color);
+        if (material.isMeshStandardMaterial || material.isMeshPhysicalMaterial) {
+          if (materialMode === 'alloy') { material.metalness = .96; material.roughness = .2; if ('clearcoat' in material) material.clearcoat = .45; }
+          else if (materialMode === 'xray') { material.color?.lerp(accent, .52); material.metalness = .32; material.roughness = .24; material.opacity = .26; material.transparent = true; material.depthWrite = false; material.side = THREE.DoubleSide; }
+          else { material.metalness = base.metalness; material.roughness = base.roughness; material.opacity = base.opacity; material.transparent = base.transparent; material.depthWrite = base.depthWrite; material.side = base.side; if ('clearcoat' in material) material.clearcoat = base.clearcoat; }
+          material.needsUpdate = true;
+        }
+      }
+    });
+  }, [materialMode, topic.id, profile]);
+
   const activeStage = animationSteps[steamPhase];
   const activePartLabels = new Set((profile?.parts || []).filter(part => activeStage?.activeParts?.includes(part.id)).map(part => part.label));
   const selectedProfilePart = (profile?.parts || []).find(part => part.label === selectedPart);
@@ -691,6 +726,7 @@ export default function MechanismViewer({ topic, profile, language = 'en' }) {
       <div className="viewer-tools"><button aria-label={zh ? '切換動畫' : 'Toggle Animation'} onClick={() => setRunning(!running)}>{running ? <Pause size={15}/> : <Play size={15}/>}</button><button aria-label={zh ? '重設視角' : 'Reset View'} onClick={() => setResetView(value => value + 1)}><RotateCcw size={15}/></button><span><ZoomIn size={14}/> {zh ? '捲動縮放' : 'Scroll to Zoom'}</span></div>
     </div>
     <div className="exploder-control"><div className="range-label"><label htmlFor="explosion">{zh ? '拆解程度' : 'Disassembly'}</label><span>{explosion}%</span></div><input id="explosion" type="range" min="0" max="100" value={explosion} onChange={e => setExplosion(Number(e.target.value))}/><div className="range-ends"><span>{zh ? '組裝' : 'Assembled'}</span><span>{zh ? '爆炸分解' : 'Exploded'}</span></div></div>
+    <div className="viewer-material-controls"><div className="material-picker"><span className="visual-control-label"><Layers size={14}/>{zh ? '表面材質' : 'Surface Finish'}</span><div className="material-options"><button className={materialMode === 'factory' ? 'active' : ''} onClick={() => setMaterialMode('factory')}>{zh ? '原色' : 'Factory'}</button><button className={materialMode === 'alloy' ? 'active' : ''} onClick={() => setMaterialMode('alloy')}>{zh ? '金屬' : 'Alloy'}</button><button className={materialMode === 'xray' ? 'active' : ''} onClick={() => setMaterialMode('xray')}>{zh ? '透視' : 'X-Ray'}</button></div></div><label className="light-control"><span className="visual-control-label"><Sun size={14}/>{zh ? '動態光照' : 'Light Sweep'} <b>{lightIntensity}%</b></span><input aria-label={zh ? '動態光照強度' : 'Dynamic light intensity'} type="range" min="0" max="140" value={lightIntensity} onChange={e => setLightIntensity(Number(e.target.value))}/></label></div>
     <div className="viewer-part-list"><div className="parts-title"><Scan size={14}/> {zh ? '模型零件' : 'Model Components'} <span>{zh ? '點選零件' : 'Click to Select'}</span></div><div className="part-chips">{partNames.map(name => <button key={name} className={`${selectedPart === name ? 'selected ' : ''}${activePartLabels.has(name) ? 'stage-active' : ''}`} onClick={() => setSelectedPart(selectedPart === name ? '' : name)}>{selectedPart === name && <i/>}{name}</button>)}</div></div>
     {selectedProfilePart?.function && <div className="selected-part-note"><strong>{selectedProfilePart.label}</strong><p>{selectedProfilePart.function}</p></div>}
     {activeStage && <div className="steam-cycle"><div className="steam-cycle-head"><span>{isSteam ? (zh ? '蒸汽動力循環' : 'Steam Power Cycle') : (zh ? '機構運動循環' : 'Mechanism Cycle')}</span><span>{zh ? '動畫步驟' : 'Animation Step'} {steamPhase + 1} / {animationSteps.length}</span></div><div className="steam-cycle-track">{animationSteps.map((step, index) => <button key={step.title} className={steamPhase === index ? 'active' : ''} onClick={() => setSteamPhase(index)}><i>{String(index + 1).padStart(2, '0')}</i><span>{step.title}</span></button>)}</div><p><b>{activeStage.title}:</b> {activeStage.explanation}</p></div>}
