@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
+    "test:viewer": "node --test scripts/test-viewer-interaction.test.mjs",
     "build": "vite build",
     "build:profiles": "node scripts/build-model-profiles.mjs",
     "preview": "vite preview --host 0.0.0.0"
