@@ -62,3 +62,11 @@
 
 /* Lesson-specific teardown detail card */
 .selected-part-note{margin:12px 0 0;padding:13px 15px;border:1px solid #566544;background:linear-gradient(135deg,#232a1d,#191d17);box-shadow:inset 3px 0 0 #c6fa65}.selected-part-note strong{display:block;color:#d9f4ad;font-size:12px;line-height:1.45}.selected-part-note p{margin:7px 0 0;color:#c4c9bb;font-size:10px;line-height:1.75}.part-chips button.selected{border-color:#c6fa65;background:#364329;color:#eff8df;box-shadow:0 0 0 1px #c6fa6540,inset 2px 0 0 #c6fa65}
+
+/* Site-wide readability pass: strengthen body copy, controls and compact labels. */
+body{font-weight:500;-webkit-font-smoothing:auto}
+:where(p,a,button,input,label,li,dt,dd,summary,span,small){font-weight:500}
+:where(.eyebrow,.section-kicker,.mono,.hero-foot,.visual-top,.visual-bottom,.vertical-label,.coordinate,.demo-corner,.demo-meta,.install-footer,.footer-right>span,.lesson-index,.topic-code,.catalog-status,.viewer-hud,.viewer-topline,.parts-title,.range-label,.range-ends,.steam-cycle-head,.steam-cycle-track i){font-weight:500}
+:where(.lesson-block p,.power-flow,.concept-pills span,.course-note,.equation-assumptions,.equation-vars dd,.worked-example p,.level-card p,.topic-detail,.chapter-tabs button,.nav a,.footer p,.install-step p){font-weight:500}
+.eyebrow,.section-kicker,.mono,.hero-foot,.visual-top,.visual-bottom,.vertical-label,.coordinate,.demo-corner,.demo-meta,.install-footer,.footer-right>span,.lesson-index,.topic-code,.catalog-status,.viewer-hud,.viewer-topline,.parts-title,.range-label,.range-ends,.steam-cycle-head,.steam-cycle-track i{font-weight:500}
+.lesson-block p,.power-flow,.concept-pills span,.course-note,.equation-assumptions,.equation-vars dd,.worked-example p,.level-card p,.topic-detail,.chapter-tabs button,.nav a,.footer p,.install-step p{font-weight:500}
